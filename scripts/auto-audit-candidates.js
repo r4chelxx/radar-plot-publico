@@ -165,6 +165,7 @@ for(const item of blockers){
  const row=categoryFunnel[category]||(categoryFunnel[category]={inspected:0,htmlFetched:0,blocked:0,pageStatus:{},blockers:{},reclassifiedTo:{}});
  row.blocked++;
  const decisionCategory=item.decisionCategory||category;
+ row.reclassifiedTo=row.reclassifiedTo||{};
  if(decisionCategory!==category)row.reclassifiedTo[decisionCategory]=(row.reclassifiedTo[decisionCategory]||0)+1;
  for(const reason of item.blockers||[])row.blockers[reason]=(row.blockers[reason]||0)+1;
 }
