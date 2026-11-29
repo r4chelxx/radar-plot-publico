@@ -17,6 +17,9 @@ test('inspected product generates proof, record and approval; article and newsle
   assert.equal(out.decisions.length,1);assert.equal(out.decisions[0].record.name,'Beautiful Soup');
   assert.equal(out.decisions[0].publicationReviewV1.decision,'approved');
   assert.equal(out.blockers.length,5);
+  assert.equal(out.summary.byCategory.tools.inspected,6);
+  assert.equal(out.summary.byCategory.tools.blocked,5);
+  assert.ok(out.summary.byCategory.tools.reclassifiedTo.uncategorized>0);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
 

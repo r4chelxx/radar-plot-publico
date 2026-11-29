@@ -107,7 +107,7 @@ for(const lead of results){
    const reasons=[...(lead.pageStatus!=='html-fetched'?['página não inspecionada como HTML']:[]),...semantic.missing,...(drafts.drafts[0]?.missingFields||[]).map(x=>'campo da ficha ausente: '+x)];
    if(matches.length)reasons.push('possível duplicidade ainda não resolvida');
    for(const [key,value] of Object.entries(result.summary.skipped||{}))if(value)reasons.push('gate de publicação: '+key);
-   blockers.push({url:lead.url,category:semantic.category,blockers:reasons.length?reasons:['evidência insuficiente para ficha']});
+   blockers.push({url:lead.url,category:lead.category||'uncategorized',decisionCategory:semantic.category||'uncategorized',blockers:reasons.length?reasons:['evidência insuficiente para ficha']});
   }
   continue;
  }
@@ -149,7 +149,7 @@ for(const lead of results){
  } else fail.push('categoria não classificada');
  const publicationReviewV1=lead.publicationReviewV1||r?.publicationReviewV1;
  if(!validPublicationReview(publicationReviewV1,lead.category,url))fail.push('comprovante individual compatível com Radar evidence gate v1 ausente ou inválido');
- if(fail.length){blockers.push({url:lead.url,category:lead.category,blockers:fail});continue}
+ if(fail.length){blockers.push({url:lead.url,category:lead.category||'uncategorized',decisionCategory:lead.category||'uncategorized',blockers:fail});continue}
  decisions.push({...base,status:'approved',officialUrl:url,publicationReviewV1,reason:record.id.startsWith('auto-')?'Fonte primária HTTPS, página HTML acessível, domínio preservado e metadados estruturados explícitos da própria fonte confirmam os campos publicados; o registro neutro não infere dados ausentes.':'Fonte primária HTTPS, página HTML acessível, domínio preservado, prazo/eligibilidade/status e duplicidade verificados automaticamente; ficha pública completa anexada.',record});
 }
 const uniqueDecisions=[...new Map(decisions.map(d=>[urlKey(d.url),d])).values()];
@@ -162,8 +162,11 @@ for(const item of results){
 }
 for(const item of blockers){
  const category=item.category||'uncategorized';
- const row=categoryFunnel[category]||(categoryFunnel[category]={inspected:0,htmlFetched:0,blocked:0,pageStatus:{},blockers:{}});
+ const row=categoryFunnel[category]||(categoryFunnel[category]={inspected:0,htmlFetched:0,blocked:0,pageStatus:{},blockers:{},reclassifiedTo:{}});
  row.blocked++;
+ const decisionCategory=item.decisionCategory||category;
+ row.reclassifiedTo=row.reclassifiedTo||{};
+ if(decisionCategory!==category)row.reclassifiedTo[decisionCategory]=(row.reclassifiedTo[decisionCategory]||0)+1;
  for(const reason of item.blockers||[])row.blockers[reason]=(row.blockers[reason]||0)+1;
 }
 for(const category of ['opportunities','datasets','tools','uncategorized'])if(!categoryFunnel[category])categoryFunnel[category]={inspected:0,htmlFetched:0,blocked:0,pageStatus:{},blockers:{}};
