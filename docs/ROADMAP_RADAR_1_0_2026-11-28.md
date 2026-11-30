@@ -1,10 +1,10 @@
-# Radar PLOT 1.0 — diagnóstico do funil e roadmap (29/11/2026)
+# Radar PLOT 1.0 — diagnóstico do funil e roadmap (30/11/2026)
 
 ## Resultado executivo
 
 O Radar encontra muito mais links do que consegue transformar em registros publicáveis porque os contadores de descoberta incluem URLs repetidas e páginas ainda sem valor editorial confirmado. Mesmo depois de reduzir duplicatas, o fluxo examina um lote limitado; parte das páginas falha no acesso; e as que carregam precisam fornecer evidência específica para sua categoria. A última publicação diária terminou com **0 oportunidades, 0 ferramentas e 0 bases/dados novos**. A meta de 2 por categoria não foi atingida.
 
-A validação não deve ser afrouxada. A extração de fatos da página oficial foi corrigida no PR #524, mas a rodada real seguinte ainda aprovou apenas 1 de 480 inspeções. O revisor semântico também não reconheceu a frase “Journalists at risk from abroad can apply”, embora a fonte a declare explicitamente. O PR #526 corrige essa linguagem e a atribuição de bloqueios por categoria; os checks de descoberta, dados e intake passaram no último commit, e o teste de navegador ainda está em execução. A correção só será integrada após todos os checks passarem e ainda precisará ser comprovada em execução real.
+A validação permanece conservadora. O PR #524 melhorou a extração da página oficial; o PR #526 corrigiu a leitura da elegibilidade expressa e a atribuição de bloqueios à categoria de origem, com todos os checks aprovados. A execução real de 30/11 confirmou que a matriz agora reconcilia as categorias, mas a aprovação continuou em 1 de 480 e nenhuma ficha nova foi publicada. O próximo lote, PR #528, corrige dois campos que ainda se perdiam na construção das fichas.
 
 ## Cadeia observada
 
@@ -50,9 +50,23 @@ Há casos em que a validação corretamente impede publicações — notícia, p
 - A coleta web reportou **3.154 links encontrados**. A triagem reteve **1.964 link leads**, dos quais **1.831 ainda não estavam verificados editorialmente**. Esses contadores representam links/candidatos, não oportunidades novas.
 - O histórico viu **3.656 URLs**, com **7 inéditas no histórico**, 3.649 recorrentes e 2 alteradas. “Inédita” segue significando URL nova na memória, não item elegível.
 - A execução inspecionou **480 candidatos**: **392 tiveram HTML**, 41 deram erro HTTP, 34 falharam na busca, 12 não eram HTML e 1 foi bloqueado. A fila de candidatos persistida chegou a **5.120**.
-- A auditoria aprovou **1** e bloqueou **479**. A matriz por categoria não era confiável: mostrava 99 bloqueios em “não classificado” embora nenhum candidato dessa categoria tivesse sido inspecionado. A causa era contar pela categoria semântica reclassificada, não pela categoria de origem. A PR #526 passa a preservar as duas dimensões e inclui regressão.
+- A auditoria aprovou **1** e bloqueou **479**. A matriz por categoria não era confiável: mostrava 99 bloqueios em “não classificado” embora nenhum candidato dessa categoria tivesse sido inspecionado. A causa era contar pela categoria semântica reclassificada, não pela categoria de origem. A PR #526 agora preserva as duas dimensões, validado na execução de 30/11.
 - Na publicação subsequente, o workflow terminou com sucesso técnico, mas identificou **0 registros novos**; as 123 aprovações estavam presentes no catálogo. A meta diária continuou não atingida.
 - A saúde da coleta web mostrou **35 fontes saudáveis, 5 falhas e 523 candidatos**; 441 ainda aguardavam revisão e 82 correspondiam a itens do catálogo. Gmail estava indisponível por OAuth HTTP 400 (invalid_grant). Feed, DVS e buscas públicas continuaram coletando; a falha de Gmail reduz cobertura e deve ser tratada separadamente.
+
+## Atualização verificada — execução de 30/11
+
+- A cobertura reportou 3.211 leads brutos; a triagem reteve 2.029 link leads e 1.895 ainda aguardavam verificação. O histórico viu 3.718 URLs; 11 eram novas para a memória persistida, sem que isso implique 11 oportunidades novas.
+- A auditoria inspecionou 480 candidatos: 375 respostas HTML, 57 erros HTTP, 35 falhas de busca, 12 respostas não HTML e 1 URL bloqueada. Apenas 1 passou; 479 ficaram bloqueados.
+- Com a correção de categoria integrada, a matriz agora reconcilia os 479 bloqueios com a categoria de entrada: oportunidades 235, bases/dados 121 e ferramentas 123. Ela registra separadamente reclassificações para “não classificado”: 30 oportunidades, 4 bases e 70 ferramentas; uma ferramenta foi reclassificada como oportunidade.
+- Nos bloqueios de oportunidades, os motivos mais frequentes foram prazo/fluxo contínuo ausente (138), elegibilidade (89), escopo jornalístico (58) e chamada identificável (69). São contagens sobrepostas. A fellowship da TAZ evidenciou uma falha adicional: o revisor reconhecia elegibilidade, mas o construtor não copiava a frase explícita para o campo “escopo”.
+- Em bases/dados, apareceram 55 fichas sem organização, 24 sem acesso direto/API, 16 sem formato e 9 sem cobertura. O construtor tinha um caminho que calculava metadado explícito de organização, mas não o usava no registro da base.
+- A publicação agendada de 30/11 terminou com 0 registros novos: havia 123 aprovações já presentes, 4 rascunhos elegíveis, 0 fichas prontas para publicação e 3 rascunhos com campos obrigatórios ausentes. A meta de duas publicações por categoria continuou não atingida.
+- O Gmail não falhou por nomes de segredos ausentes: o workflow confirmou que as chaves esperadas estavam configuradas. O Google recusou a renovação do acesso com HTTP 400 `invalid_grant`; isso aponta para refresh token inválido/revogado/expirado ou associado a outro cliente OAuth. Os valores permanecem mascarados, então a causa específica não pode ser distinguida pelo log. Fontes web e feeds seguiram ativas.
+
+### Lote seguinte em validação — PR #528
+
+A PR #528 corrige os dois defeitos de construção de ficha sem alterar os gates: transforma frases explícitas de grupo de candidatos em escopo e permite usar a organização estruturada somente quando ela também aparece no texto capturado da fonte oficial. Foram adicionados testes para a frase da TAZ e para a atribuição da organização de uma base. Aguardando os checks antes de integrar; a próxima execução real precisa confirmar se esses campos ausentes diminuem.
 
 ## Correções integradas nesta rodada
 
@@ -60,7 +74,7 @@ Há casos em que a validação corretamente impede publicações — notícia, p
 - **PR #524:** corrige a leitura de elegibilidade explícita como “journalists at risk from abroad can apply”; remove menus, cabeçalhos, rodapés, barras laterais, scripts e estilos do texto usado para extrair fatos; reconhece organizações nomeadas no conteúdo principal; usa o dia local da Bahia para limites de datas; rejeita datas impossíveis. O gate e os critérios de publicação permanecem iguais.
 - **PR #524:** adiciona matriz de auditoria por categoria, status da página e motivo de bloqueio para que o relatório deixe de somar todos os problemas em um único total.
 
-Os testes de descoberta, validação de dados e navegador passaram antes da integração. A execução real posterior ao PR #524 ocorreu na noite de 28/11 (horário de Salvador): o parser extraiu melhor a página TAZ, mas a aprovação permaneceu baixa. O PR #526 ainda aguarda o último check de navegador; não há evidência de que suas correções tenham aumentado aprovações ou publicações reais.
+Os testes de descoberta, validação de dados e navegador do PR #526 passaram antes da integração. A execução de 30/11 confirmou a correção da matriz, mas ainda aprovou só 1 candidato e não produziu publicação nova. A PR #528 está em validação; o efeito das correções de construção de ficha dependerá da próxima auditoria real.
 
 ## Próximas prioridades
 
