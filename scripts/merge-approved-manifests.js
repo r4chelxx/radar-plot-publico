@@ -4,8 +4,8 @@ function canonicalUrl(value){
  try{
   const url=new URL(String(value||''));
   url.hash='';
-  url.hostname=url.hostname.toLowerCase().replace(/^www\\./,'');
-  return url.toString().replace(/\\/$/,'');
+  url.hostname=url.hostname.toLowerCase().replace(/^www\./,'');
+  return url.toString().replace(/\/$/,'');
  }catch{return ''}
 }
 function entryUrls(entry){
