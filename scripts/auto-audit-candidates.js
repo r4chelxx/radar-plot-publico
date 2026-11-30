@@ -12,7 +12,7 @@ const allowedStatus=new Set(['aberta','monitorar']);
 const isoDate=x=>typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x);
 const host=x=>{try{return new URL(x).hostname.toLowerCase()}catch{return null}};
 const future=x=>isoDate(x)&&x>=today;
-const safeOrganization=x=>{const value=String(x||'').trim();return value.length>0&&value.length<=120&&/^[A-ZÀ-Þ]/u.test(value)&&!/^(?:that|which|who|this|these|those)\\b/i.test(value)&&!/(?:will assume|must assume|can apply|should apply|is open to|are open to)\\b/i.test(value)};
+const safeOrganization=x=>{const value=String(x||'').trim();return value.length>0&&value.length<=120&&/^[A-ZÀ-Þ]/u.test(value)&&!/^(?:that|which|who|this|these|those)\b/i.test(value)&&!/(?:will assume|must assume|can apply|should apply|is open to|are open to)\b/i.test(value)};
 const derivedId=url=>'auto-'+crypto.createHash('sha256').update(String(url)).digest('hex').slice(0,16);
 function validPublicationReview(proof,category,url){
  if(!proof||proof.reviewedBy!=='Radar evidence gate v1'||proof.reviewPolicyVersion!=='radar-evidence-v1'||proof.decision!=='approved')return false;
