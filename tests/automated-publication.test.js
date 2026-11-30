@@ -43,3 +43,10 @@ test('does not add a machine approval when a human approval already owns the sam
  assert.equal(result.summary.automaticallyApproved,0);
  assert.equal(result.summary.skipped.duplicate,1);
 });
+
+test('does not auto-approve a tool when source evidence lacks access terms',()=>{
+ const unsupported={...complete,evidence:{...complete.evidence,sourceExcerpt:'Official product page describes a data analysis tool that lets researchers create interactive charts from public records.'}};
+ const result=buildAutomaticPublications({drafts:[unsupported]},{approved:[]},now);
+ assert.equal(result.summary.automaticallyApproved,0);
+ assert.equal(result.summary.skipped.failedEvidenceChecks,1);
+});
