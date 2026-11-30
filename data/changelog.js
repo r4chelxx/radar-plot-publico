@@ -6,9 +6,9 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-11-30",
   "items": [
     {
-      "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
-      "title": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de"
-    }
+  "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
+  "title": "Rest & Resilience Fellowship 2027"
+}
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de."
 }, 
