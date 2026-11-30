@@ -17,3 +17,10 @@ test('retries failed links after three days',()=>{
  const r=summarizeBacklog({a:{category:'tools',classification:'needs-editorial-review',pageStatus:'http-error',lastInspectedAt:'2026-10-25T12:00:00Z'}},now);
  assert.equal(r.overdueRechecks,1);
 });
+
+test('uses the configured daily inspection capacity in the first-pass estimate',()=>{
+ const leads=Object.fromEntries(Array.from({length:1200},(_,i)=>['lead-'+i,{classification:'needs-editorial-review',firstSeen:'2026-10-01'}]));
+ const result=summarizeBacklog(leads,now,600);
+ assert.equal(result.capacityTarget,600);
+ assert.equal(result.estimatedFirstPassDays,2);
+});
