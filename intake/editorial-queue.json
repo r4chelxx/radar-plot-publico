@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T20:08:23.462Z",
+  "updatedAt": "2026-11-30T20:12:02.587Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -76619,7 +76619,7 @@
       },
       "firstSeen": "2026-11-26T20:13:10.500Z",
       "lastSeen": "2026-11-30T20:08:23.232Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "high"
     },
     {
