@@ -88,3 +88,9 @@ test('index and wiki-category pages do not consume the daily inspection window',
  const result=selectBacklog(state(bad),[],10,now);
  assert.deepEqual(result.selected,[]);
 });
+
+test('configured daily batch can rotate through 600 actionable leads',()=>{
+ const all=Array.from({length:650},(_,i)=>lead(i));
+ const result=selectBacklog(state(all),[],600,now);
+ assert.equal(result.total,650);assert.equal(result.selected.length,600);
+});
