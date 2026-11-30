@@ -176,3 +176,20 @@ test('shared automatic publication gate blocks identifier strings as organizatio
  assert.equal(result.manifest.approved.length,0);
  assert.equal(result.summary.skipped.invalidOrganization,1);
 });
+
+test('legacy auto-audit blocks an identifier used as opportunity organization',()=>{
+ const d=fs.mkdtempSync(path.join(os.tmpdir(),'radar-auto-audit-org-id-'));
+ try{
+  fs.mkdirSync(path.join(d,'intake'));fs.mkdirSync(path.join(d,'scripts'));
+  for(const name of ['auto-audit-candidates','editorial-text'])fs.copyFileSync('scripts/'+name+'.js',path.join(d,'scripts',name+'.js'));
+  const url='https://official.example/grant',future=new Date(Date.now()+86400000*30).toISOString().slice(0,10);
+  const record={id:'hash-org-legacy',title:'International Journalism Grant',org:'0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb',summary:'Grant for journalists worldwide with a verified application process.',rules:url,deadline:future,eligibility:'elegível',status:'aberta'};
+  const lead={url,finalUrl:url,pageStatus:'html-fetched',category:'opportunities',deadline:future,eligibility:'elegível',status:'aberta',publicationRecord:record,publicationReviewV1:publicationReviewV1('opportunities',url)};
+  fs.writeFileSync(path.join(d,'intake/lead-evidence.json'),JSON.stringify({results:[lead]}));
+  fs.writeFileSync(path.join(d,'intake/editorial-review.json'),JSON.stringify({candidates:[]}));
+  cp.execFileSync(process.execPath,['scripts/auto-audit-candidates.js'],{cwd:d});
+  const out=JSON.parse(fs.readFileSync(path.join(d,'intake/auto-editorial-decisions.json')));
+  assert.equal(out.decisions.length,0);
+  assert.ok(out.blockers[0].blockers.includes('nome da organização não parece um nome institucional válido'));
+ }finally{fs.rmSync(d,{recursive:true,force:true})}
+});
