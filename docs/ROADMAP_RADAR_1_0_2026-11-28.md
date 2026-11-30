@@ -4,7 +4,7 @@
 
 O Radar encontra muito mais links do que consegue transformar em registros publicáveis porque os contadores de descoberta incluem URLs repetidas e páginas ainda sem valor editorial confirmado. Mesmo depois de reduzir duplicatas, o fluxo examina um lote limitado; parte das páginas falha no acesso; e as que carregam precisam fornecer evidência específica para sua categoria. A última publicação diária terminou com **0 oportunidades, 0 ferramentas e 0 bases/dados novos**. A meta de 2 por categoria não foi atingida.
 
-A validação permanece conservadora. O PR #524 melhorou a extração da página oficial; o PR #526 corrigiu a leitura da elegibilidade expressa e a atribuição de bloqueios à categoria de origem, com todos os checks aprovados. A execução real de 30/11 confirmou que a matriz agora reconcilia as categorias, mas a aprovação continuou em 1 de 480 e nenhuma ficha nova foi publicada. O próximo lote, PR #528, corrige dois campos que ainda se perdiam na construção das fichas.
+A validação permanece conservadora. Os PRs #524 e #526 corrigiram a extração de fatos explícitos e a matriz de bloqueios. O PR #528 corrigiu campos que se perdiam na ficha e foi confirmado em execução real: os dois rascunhos de oportunidades ficaram sem campos obrigatórios ausentes. Ainda assim, a execução posterior aprovou apenas 1 de 480 candidatos e não publicou registros novos. Os PRs #530 e #532 corrigiram, respectivamente, a atribuição explícita de organização em bases e a validação de nomes institucionais antes da aprovação; ambos foram integrados após os checks. O efeito de #530/#532 na operação real ainda precisa ser medido.
 
 ## Cadeia observada
 
@@ -54,19 +54,23 @@ Há casos em que a validação corretamente impede publicações — notícia, p
 - Na publicação subsequente, o workflow terminou com sucesso técnico, mas identificou **0 registros novos**; as 123 aprovações estavam presentes no catálogo. A meta diária continuou não atingida.
 - A saúde da coleta web mostrou **35 fontes saudáveis, 5 falhas e 523 candidatos**; 441 ainda aguardavam revisão e 82 correspondiam a itens do catálogo. Gmail estava indisponível por OAuth HTTP 400 (invalid_grant). Feed, DVS e buscas públicas continuaram coletando; a falha de Gmail reduz cobertura e deve ser tratada separadamente.
 
-## Atualização verificada — execução de 30/11
+## Atualização verificada — execução real após PR #528 (30/11)
 
-- A cobertura reportou 3.211 leads brutos; a triagem reteve 2.029 link leads e 1.895 ainda aguardavam verificação. O histórico viu 3.718 URLs; 11 eram novas para a memória persistida, sem que isso implique 11 oportunidades novas.
-- A auditoria inspecionou 480 candidatos: 375 respostas HTML, 57 erros HTTP, 35 falhas de busca, 12 respostas não HTML e 1 URL bloqueada. Apenas 1 passou; 479 ficaram bloqueados.
-- Com a correção de categoria integrada, a matriz agora reconcilia os 479 bloqueios com a categoria de entrada: oportunidades 235, bases/dados 121 e ferramentas 123. Ela registra separadamente reclassificações para “não classificado”: 30 oportunidades, 4 bases e 70 ferramentas; uma ferramenta foi reclassificada como oportunidade.
-- Nos bloqueios de oportunidades, os motivos mais frequentes foram prazo/fluxo contínuo ausente (138), elegibilidade (89), escopo jornalístico (58) e chamada identificável (69). São contagens sobrepostas. A fellowship da TAZ evidenciou uma falha adicional: o revisor reconhecia elegibilidade, mas o construtor não copiava a frase explícita para o campo “escopo”.
-- Em bases/dados, apareceram 55 fichas sem organização, 24 sem acesso direto/API, 16 sem formato e 9 sem cobertura. O construtor tinha um caminho que calculava metadado explícito de organização, mas não o usava no registro da base.
-- A publicação agendada de 30/11 terminou com 0 registros novos: havia 123 aprovações já presentes, 4 rascunhos elegíveis, 0 fichas prontas para publicação e 3 rascunhos com campos obrigatórios ausentes. A meta de duas publicações por categoria continuou não atingida.
-- O Gmail não falhou por nomes de segredos ausentes: o workflow confirmou que as chaves esperadas estavam configuradas. O Google recusou a renovação do acesso com HTTP 400 `invalid_grant`; isso aponta para refresh token inválido/revogado/expirado ou associado a outro cliente OAuth. Os valores permanecem mascarados, então a causa específica não pode ser distinguida pelo log. Fontes web e feeds seguiram ativas.
+- A coleta reportou **3.331 leads brutos**; a triagem reteve **2.003 link leads**, dos quais **1.865 aguardavam verificação editorial**. O histórico registrou 5.477 URLs armazenadas e 3.689 vistas na rodada; 7 eram novas para o histórico, 3.682 recorrentes e nenhuma mudou. URL nova no histórico não significa oportunidade nova.
+- A execução inspecionou **480 candidatos**: 374 respostas HTML, 43 erros HTTP, 47 falhas de busca, 6 URLs bloqueadas e 10 respostas não HTML. O sucesso de acesso ficou em 77,9%.
+- A aprovação automática passou **1 candidato e bloqueou 479**. A matriz por categoria registrou oportunidades 233, bases/dados 122 e ferramentas 125. Os bloqueios se sobrepõem: oportunidades tiveram 145 sem prazo/fluxo contínuo, 96 sem elegibilidade, 76 sem sinal de chamada e 62 sem escopo jornalístico; bases tiveram 62 sem organização, 21 sem acesso direto/API, 13 sem formato e 8 sem cobertura; ferramentas tiveram 15 sem função e 4 sem condições de acesso.
+- A rodada do publisher, iniciada pela execução, terminou com sucesso técnico, mas **0 registros novos**. Produziu 4 rascunhos (2 oportunidades e 2 bases), nenhum pronto para publicar. A correção do PR #528 foi confirmada parcialmente: os rascunhos de oportunidades ficaram sem campos obrigatórios ausentes; as duas bases continuaram sem organização.
+- O gate ainda deixou uma aprovação passar com o campo de organização preenchido por uma string hexadecimal. O publisher final a rejeitou como nome institucional inválido. Esse vazamento motivou o PR #532, que valida o nome antes da aprovação automática e inclui teste de regressão. O OpenAlex também ficou bloqueado por já existir no catálogo; duplicata não conta como publicação nova.
+- O PR #530 ampliou a extração de atribuições explícitas na página primária (“published/produced/maintained/managed by”) e removeu pontuação final do nome extraído. Os testes da primeira versão detectaram a pontuação; após a correção, os testes de fonte e navegador passaram. Nenhum proprietário é inferido pelo domínio.
+- Os PRs #530 e #532 foram integrados. A execução de PR que confirmou o teste do #532 aprovou a regressão (15/15 testes em auto-audit), mas foi uma validação sem publicação; ela não comprova recuperação da meta diária. A próxima rodada operacional precisa medir se caem os bloqueios de organização e se novas fichas completas chegam ao catálogo.
+- Gmail: o workflow encontrou os nomes dos segredos esperados configurados, mas a renovação OAuth foi recusada com HTTP 400 `invalid_grant`. Portanto, não há evidência de chave ausente; o token de renovação foi rejeitado pelo Google. Como o valor fica mascarado, o log não distingue expiração, revogação ou divergência entre token e cliente OAuth. A cobertura web e feeds continua coletando sem depender dessa fonte.
 
-### Lote seguinte em validação — PR #528
+### Estado dos lotes
 
-A PR #528 corrige os dois defeitos de construção de ficha sem alterar os gates: transforma frases explícitas de grupo de candidatos em escopo e permite usar a organização estruturada somente quando ela também aparece no texto capturado da fonte oficial. Foram adicionados testes para a frase da TAZ e para a atribuição da organização de uma base. Aguardando os checks antes de integrar; a próxima execução real precisa confirmar se esses campos ausentes diminuem.
+- **PR #528 — integrado:** copia escopo explícito de elegibilidade e usa organização estruturada somente quando corroborada no texto da fonte primária.
+- **PR #530 — integrado:** extrai verbos adicionais de atribuição institucional explícita e normaliza pontuação terminal.
+- **PR #532 — integrado:** rejeita organização que não passa a mesma validação institucional aplicada no publisher final, antes de criar aprovação.
+- **Meta diária:** permanece não atingida. Última rodada operacional observada publicou 0 oportunidades, 0 ferramentas e 0 bases/dados.
 
 ## Correções integradas nesta rodada
 
@@ -74,14 +78,14 @@ A PR #528 corrige os dois defeitos de construção de ficha sem alterar os gates
 - **PR #524:** corrige a leitura de elegibilidade explícita como “journalists at risk from abroad can apply”; remove menus, cabeçalhos, rodapés, barras laterais, scripts e estilos do texto usado para extrair fatos; reconhece organizações nomeadas no conteúdo principal; usa o dia local da Bahia para limites de datas; rejeita datas impossíveis. O gate e os critérios de publicação permanecem iguais.
 - **PR #524:** adiciona matriz de auditoria por categoria, status da página e motivo de bloqueio para que o relatório deixe de somar todos os problemas em um único total.
 
-Os testes de descoberta, validação de dados e navegador do PR #526 passaram antes da integração. A execução de 30/11 confirmou a correção da matriz, mas ainda aprovou só 1 candidato e não produziu publicação nova. A PR #528 está em validação; o efeito das correções de construção de ficha dependerá da próxima auditoria real.
+Os testes de descoberta, validação de dados e navegador dos PRs #526, #530 e #532 passaram. A execução real após #528 confirmou a melhora nos rascunhos de oportunidades, mas ainda aprovou só 1 candidato e não produziu publicação nova. Os efeitos dos PRs #530 e #532 dependem da próxima execução operacional.
 
 ## Próximas prioridades
 
-### P0 — confirmar a extração corrigida em execução real
-1. Conferir o resultado de descoberta iniciado pelo merge do PR #524.
-2. Verificar se a chamada de fellowship do exemplo é estruturada corretamente e passa todos os gates, incluindo duplicidade, URL oficial e ficha completa.
-3. Usar a nova matriz por categoria para escolher exemplos reais de bloqueio de dados e ferramentas e corrigir extração apenas onde a fonte primária comprove o campo.
+### P0 — medir o efeito de #530 e #532 em execução real
+1. Conferir se as atribuições explícitas de organização reduzem o bloqueio de bases sem nome institucional sem inferência por domínio.
+2. Confirmar que hashes/IDs e frases não institucionais são bloqueados antes de aparecerem em aprovações.
+3. Investigar os bloqueios restantes por amostras de fonte primária, categoria por categoria, e corrigir a extração somente quando o fato estiver comprovado.
 
 ### P1 — recuperar conteúdo de páginas inacessíveis
 1. Tratar 403/429 como inconclusivos e buscar alternativas oficiais (feeds, APIs, páginas espelho oficiais e links de candidatura).
