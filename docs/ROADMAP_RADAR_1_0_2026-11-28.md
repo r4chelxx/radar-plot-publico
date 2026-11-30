@@ -108,3 +108,12 @@ A cada dia, contar **novos IDs incorporados ao catálogo** em oportunidades, fer
 ## Critério de conclusão
 
 O Radar só será declarado plenamente funcional depois que um ciclo agendado de ponta a ponta encontrar, verificar e publicar 2 novos itens em cada categoria, confirmar esses seis ou mais novos registros no catálogo e changelog públicos e demonstrar que não são páginas genéricas, duplicatas, itens encerrados ou itens classificados incorretamente.
+
+
+## Atualização operacional — execução #872 e correções de 30/11
+
+- O PR #537 elevou o teto de inspeção de 480 para 600. Na execução real #872, foram auditados **600 links** (505 HTML; 84,2% de sucesso), com **6 URLs novas** na rodada. A aprovação gerou 1 candidato, mas ele já estava coberto por estado anterior; a publicação permaneceu em **0 novos registros**. A meta diária segue abaixo de 2 por categoria.
+- O artefato da rodada revelou uma falsa ferramenta: `https://ai.planet.com/signin` foi tratada como ferramenta a partir do título do produto, e o caminho de login foi contado como evidência de acesso. O PR #538 alinhou a evidência de termos ao gate final. Lote seguinte remove o atalho que tratava login como prova de acesso e transforma o caso em regressão explícita.
+- A mesma execução encontrou uma oportunidade real da taz Panter Foundation com prazo e elegibilidade expressos. O nome foi extraído como `the taz Panter Foundation`, mas bloqueado porque o validador exigia primeira letra maiúscula. O lote seguinte normaliza o artigo inicial para `The taz Panter Foundation` sem inferir entidade ou alterar a grafia da marca e valida a ficha contra o gate de publicação.
+- Foi identificado um defeito de automação: os arquivos `scripts/build-automated-publications.js` e `tests/automated-publication.test.js` não estavam nos filtros de caminhos do workflow de source discovery. Assim, alterações nesse gate não disparavam uma nova auditoria real. Este lote adiciona script e teste aos gatilhos e executa a regressão de publicação nos checks de descoberta.
+- O workflow de publicação concluiu sem erro técnico, mas removeu a ferramenta Planet e manteve **0 novos registros**. Workflow verde não é considerado sucesso editorial.
