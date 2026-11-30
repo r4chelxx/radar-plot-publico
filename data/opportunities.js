@@ -2,15 +2,14 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
   "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
-  "title": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de",
+  "title": "Rest & Resilience Fellowship 2027",
   "org": "The taz Panter Foundation",
   "summary": "Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
   "type": "Fellowship",
   "themes": [
-    "Meio ambiente",
     "Jornalismo"
   ],
-  "scope": "' zoom-200 ': ' ' ]\" data-pageId=\"2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2\"> taz Panter Foundation Call for Applications – The Rest & Resilience Fellowship 2027 Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. Applicants must be able to communicate well in a professional context. A passport valid for at least twelve more months at the time of application (or applicants must be able to renew it independently).",
+  "scope": "Jornalistas profissionais de países com restrições à liberdade de imprensa e informação, que enfrentem risco ligado à atividade e possam retornar ao país de origem. Exige experiência profissional, inglês funcional e passaporte válido por ao menos 12 meses; o programa dura seis meses em Berlim.",
   "fit": 6,
   "deadline": "2026-12-06",
   "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",

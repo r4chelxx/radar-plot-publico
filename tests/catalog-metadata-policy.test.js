@@ -36,3 +36,16 @@ test('summarizes quality without changing records',()=>{
   assert.equal(result.total,1);
   assert.equal(JSON.stringify(items),before);
 });
+
+
+test('published Rest & Resilience opportunity contains clean, relevant metadata',()=>{
+ const fs=require('node:fs'),vm=require('node:vm');
+ const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
+ vm.runInContext(fs.readFileSync('data/opportunities.js','utf8'),context);
+ const record=context.window.RADAR_PARTS.opportunities.find(x=>x.id==='0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb');
+ assert.ok(record);
+ assert.equal(record.title,'Rest & Resilience Fellowship 2027');
+ assert.deepEqual(Array.from(record.themes),['Jornalismo']);
+ assert.match(record.scope,/Jornalistas profissionais/);
+ assert.doesNotMatch(record.scope,/zoom-200|data-pageId|window\.|dpr|environment/i);
+});
