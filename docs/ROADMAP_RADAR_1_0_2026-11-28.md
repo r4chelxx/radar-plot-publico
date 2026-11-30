@@ -1,4 +1,4 @@
-# Radar PLOT 1.0 — diagnóstico do funil e roadmap (29/11/2026)
+# Radar PLOT 1.0 — diagnóstico do funil e roadmap (30/11/2026)
 
 ## Resultado executivo
 
@@ -53,6 +53,20 @@ Há casos em que a validação corretamente impede publicações — notícia, p
 - A auditoria aprovou **1** e bloqueou **479**. A matriz por categoria não era confiável: mostrava 99 bloqueios em “não classificado” embora nenhum candidato dessa categoria tivesse sido inspecionado. A causa era contar pela categoria semântica reclassificada, não pela categoria de origem. A PR #526 passa a preservar as duas dimensões e inclui regressão.
 - Na publicação subsequente, o workflow terminou com sucesso técnico, mas identificou **0 registros novos**; as 123 aprovações estavam presentes no catálogo. A meta diária continuou não atingida.
 - A saúde da coleta web mostrou **35 fontes saudáveis, 5 falhas e 523 candidatos**; 441 ainda aguardavam revisão e 82 correspondiam a itens do catálogo. Gmail estava indisponível por OAuth HTTP 400 (invalid_grant). Feed, DVS e buscas públicas continuaram coletando; a falha de Gmail reduz cobertura e deve ser tratada separadamente.
+
+## Atualização verificada — execução de 30/11
+
+- A cobertura reportou 3.211 leads brutos; a triagem reteve 2.029 link leads e 1.895 ainda aguardavam verificação. O histórico viu 3.718 URLs; 11 eram novas para a memória persistida, sem que isso implique 11 oportunidades novas.
+- A auditoria inspecionou 480 candidatos: 375 respostas HTML, 57 erros HTTP, 35 falhas de busca, 12 respostas não HTML e 1 URL bloqueada. Apenas 1 passou; 479 ficaram bloqueados.
+- Com a correção de categoria integrada, a matriz agora reconcilia os 479 bloqueios com a categoria de entrada: oportunidades 235, bases/dados 121 e ferramentas 123. Ela registra separadamente reclassificações para “não classificado”: 30 oportunidades, 4 bases e 70 ferramentas; uma ferramenta foi reclassificada como oportunidade.
+- Nos bloqueios de oportunidades, os motivos mais frequentes foram prazo/fluxo contínuo ausente (138), elegibilidade (89), escopo jornalístico (58) e chamada identificável (69). São contagens sobrepostas. A fellowship da TAZ evidenciou uma falha adicional: o revisor reconhecia elegibilidade, mas o construtor não copiava a frase explícita para o campo “escopo”.
+- Em bases/dados, apareceram 55 fichas sem organização, 24 sem acesso direto/API, 16 sem formato e 9 sem cobertura. O construtor tinha um caminho que calculava metadado explícito de organização, mas não o usava no registro da base.
+- A publicação agendada de 30/11 terminou com 0 registros novos: havia 123 aprovações já presentes, 4 rascunhos elegíveis, 0 fichas prontas para publicação e 3 rascunhos com campos obrigatórios ausentes. A meta de duas publicações por categoria continuou não atingida.
+- O Gmail não falhou por nomes de segredos ausentes: o workflow confirmou que as chaves esperadas estavam configuradas. O Google recusou a renovação do acesso com HTTP 400 `invalid_grant`; isso aponta para refresh token inválido/revogado/expirado ou associado a outro cliente OAuth. Os valores permanecem mascarados, então a causa específica não pode ser distinguida pelo log. Fontes web e feeds seguiram ativas.
+
+### Lote seguinte em validação — PR #528
+
+A PR #528 corrige os dois defeitos de construção de ficha sem alterar os gates: transforma frases explícitas de grupo de candidatos em escopo e permite usar a organização estruturada somente quando ela também aparece no texto capturado da fonte oficial. Foram adicionados testes para a frase da TAZ e para a atribuição da organização de uma base. Aguardando os checks antes de integrar; a próxima execução real precisa confirmar se esses campos ausentes diminuem.
 
 ## Correções integradas nesta rodada
 
