@@ -34,3 +34,10 @@ assert.doesNotMatch(cleanText(cutResponse),/this\.gbar_|function broken/);
 const truncated=extractEvidence(cutResponse,'https://toolbox.google.com/factcheck/explorer');
 assert.match(truncated.evidenceText,/Search fact-check results/);
 assert.doesNotMatch(truncated.evidenceText,/this\.gbar_|function broken/);
+
+
+const frameworkMarkup='<main><div :class="[isLarge ? (dpr > 1.5 ? \'zoom-200\' : \'zoom\') : \'\']" data-pageId="source-123"><h1>Rest &amp; Resilience Fellowship</h1><p>Journalists at risk from abroad can apply.</p><script>window.internalState = true;</script></div></main>';
+const frameworkText=extractEvidence(frameworkMarkup,'https://example.org/call').evidenceText;
+assert.match(frameworkText,/Rest & Resilience Fellowship/);
+assert.match(frameworkText,/Journalists at risk from abroad can apply/);
+assert.doesNotMatch(frameworkText,/dpr|zoom-200|data-pageId|internalState/);
