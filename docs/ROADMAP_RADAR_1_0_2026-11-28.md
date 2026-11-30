@@ -129,5 +129,5 @@ O Radar só será declarado plenamente funcional depois que um ciclo agendado de
 ### 2026-11-30 — reconciliação de aprovações e temas editoriais
 - A extração de texto agora respeita aspas em atributos HTML, evitando que `>` dentro de atributos interrompa a remoção de tags.
 - Os temas de oportunidades são inferidos pelo título e pela elegibilidade verificada, sem usar menções incidentais da descrição geral da página.
-- O merge das aprovações deduplica URLs oficiais entre campos `url`, `rules`, `apply` e `review.officialUrl`; a aprovação antiga da taz, já substituída no catálogo, foi removida do manifesto ativo.
+- O merge das aprovações deduplica URLs oficiais entre campos `url`, `rules`, `apply` e `review.officialUrl`; a aprovação antiga da taz, já substituída no catálogo, foi removida do manifesto ativo. Conflitos da mesma identidade continuam bloqueados; só aliases com IDs diferentes e a mesma URL oficial são descartados.
 - A descoberta segue bloqueada por evidência insuficiente; esse lote corrige qualidade e persistência sem afrouxar os critérios editoriais.
