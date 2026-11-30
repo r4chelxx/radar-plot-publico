@@ -1,12 +1,30 @@
 #!/usr/bin/env node
 const fs=require('node:fs');
+function canonicalUrl(value){
+ try{
+  const url=new URL(String(value||''));
+  url.hash='';
+  url.hostname=url.hostname.toLowerCase().replace(/^www\\./,'');
+  return url.toString().replace(/\\/$/,'');
+ }catch{return ''}
+}
+function entryUrls(entry){
+ const record=entry.record||{},review=entry.review||{};
+ return [...new Set([record.url,record.rules,record.apply,review.officialUrl].map(canonicalUrl).filter(Boolean))];
+}
 function mergeApprovedManifests(current,incoming){
  const merged={...current,approved:[...(current.approved||[])]};
  const byKey=new Map(merged.approved.map(x=>[(x.category||'')+':'+(x.record?.id||x.review?.officialUrl||''),x]));
- const byOfficial=new Map(merged.approved.filter(x=>x.review?.officialUrl).map(x=>[x.review.officialUrl,x]));
+ const byOfficial=new Map();
+ const byUrl=new Map();
+ for(const item of merged.approved){
+  for(const url of entryUrls(item))byUrl.set((item.category||'')+':'+url,item);
+  if(item.review?.officialUrl)byOfficial.set(canonicalUrl(item.review.officialUrl),item);
+ }
  for(const entry of incoming.approved||[]){
   const key=(entry.category||'')+':'+(entry.record?.id||entry.review?.officialUrl||'');
-  const existing=byKey.get(key)||byOfficial.get(entry.review?.officialUrl);
+  const existing=byKey.get(key)||byOfficial.get(canonicalUrl(entry.review?.officialUrl))
+   ||entryUrls(entry).map(url=>byUrl.get((entry.category||'')+':'+url)).find(Boolean);
   if(existing){
    if(JSON.stringify(existing)!==JSON.stringify(entry)){
     const facts=item=>{const record={...item.record};delete record.name;delete record.title;return {...item,record};};
@@ -16,7 +34,9 @@ function mergeApprovedManifests(current,incoming){
    }
    continue;
   }
-  merged.approved.push(entry);byKey.set(key,entry);if(entry.review?.officialUrl)byOfficial.set(entry.review.officialUrl,entry);
+  merged.approved.push(entry);byKey.set(key,entry);
+  if(entry.review?.officialUrl)byOfficial.set(canonicalUrl(entry.review.officialUrl),entry);
+  for(const url of entryUrls(entry))byUrl.set((entry.category||'')+':'+url,entry);
  }
  return merged;
 }
