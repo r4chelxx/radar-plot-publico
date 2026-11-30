@@ -23,8 +23,11 @@ function mergeApprovedManifests(current,incoming){
  }
  for(const entry of incoming.approved||[]){
   const key=(entry.category||'')+':'+(entry.record?.id||entry.review?.officialUrl||'');
-  const existing=byKey.get(key)||byOfficial.get(canonicalUrl(entry.review?.officialUrl))
-   ||entryUrls(entry).map(url=>byUrl.get((entry.category||'')+':'+url)).find(Boolean);
+  const existing=byKey.get(key)||byOfficial.get(canonicalUrl(entry.review?.officialUrl));
+  const urlDuplicate=entryUrls(entry).map(url=>byUrl.get((entry.category||'')+':'+url)).find(Boolean);
+  // Different IDs that point to the same category-specific official page are aliases.
+  // Preserve strict conflict detection when the approval identity itself matches.
+  if(urlDuplicate&&!existing)continue;
   if(existing){
    if(JSON.stringify(existing)!==JSON.stringify(entry)){
     const facts=item=>{const record={...item.record};delete record.name;delete record.title;return {...item,record};};
