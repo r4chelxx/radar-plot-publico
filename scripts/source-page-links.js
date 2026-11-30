@@ -1,5 +1,4 @@
 const {URL}=require('node:url');
-function clean(s){return String(s||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,180)}
 function clean(s){
  return String(s||'')
   .replace(/<!--[\s\S]*?-->/g,' ')
