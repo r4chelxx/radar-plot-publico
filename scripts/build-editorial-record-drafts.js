@@ -51,6 +51,8 @@ function eligibilityScope(text){
   if(scoped.length>=20)return scoped;
  }
  const scope=sentence(normalized,/applicants?[^.!?]{0,180}(?:globally|worldwide|world-wide)[^.!?]*(?:may enter|can apply|eligible)/i)
+  ||sentence(normalized,/(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}(?:can|may|are eligible|qualify)\b/i)
+  ||sentence(normalized,/(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}(?:podem|poderão|são elegíveis|estão habilitados)\b/i)
   ||sentence(normalized,/(eligible|eligibility|who (?:can|may) (?:apply|enter|participate)|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar)/i);
  const restrictions=normalized.split(/(?<=[.!?])\s+/).filter(x=>/citizens?|green card|permanent residen|eligible countries|must (?:be|reside)|nacionalidade/i.test(x));
  return scope?[...new Set([scope,...restrictions])].join(' ').slice(0,1200):null;
@@ -183,7 +185,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.rules=url;record.apply=url;
   }else if(result.category==='datasets'){
    const data=structured(audit,/dataset/i),formats=[data.encodingFormat,data.distribution?.encodingFormat].flat().filter(Boolean);
-   record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=org||explicitOrganization(text)||knownOrganizationForUrl(url);
+   record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=org||explicitOrganization(text)||verifiedMetadataOrganization||knownOrganizationForUrl(url);
    // An institutional suffix is attributable only when structured organization
    // identity points to this official site's own section, not a discovery feed.
    if(!record.org&&organization.url){
