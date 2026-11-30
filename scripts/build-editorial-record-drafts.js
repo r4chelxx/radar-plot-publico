@@ -176,10 +176,12 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const typeMatch=/(fellowship|grant|scholarship|award|prize|contest|competition|bolsa|edital|premia[cç][aã]o|mentorship|mentoria|training|workshop|internship|residency|pitches|pitch)/i.exec(pageTitle+' '+text);
    record.type=typeMatch?typeMatch[0]:'Chamada editorial com financiamento ou prêmio';
    const topicMap=[[/climate|environment|clima|ambiental/i,'Meio ambiente'],[/data journalism|data visualization|dados|visualiza[cç][aã]o/i,'Jornalismo de dados'],[/investigativ|investiga[cç][aã]o/i,'Jornalismo investigativo'],[/gender|women|gênero|mulheres/i,'Gênero'],[/photo|fotografia/i,'Fotografia'],[/journalism|journalist|jornalismo|jornalista/i,'Jornalismo']];
-   const topicalEvidence=[pageTitle,record.summary,record.scope].filter(Boolean).join(' ');
+   record.scope=eligibilityScope(text);
+   // Themes come from the call title and verified eligibility scope; page-wide descriptions
+   // can mention unrelated topics (for example, an organization's work environment).
+   const topicalEvidence=[pageTitle,record.scope].filter(Boolean).join(' ');
    record.themes=[...new Set(topicMap.filter(([rx])=>rx.test(topicalEvidence)).map(([,label])=>label))];
    if(!record.themes.length)record.themes=['Oportunidades editoriais'];
-   record.scope=eligibilityScope(text);
    record.fit=editorialFit(pageTitle,text+' '+record.scope);
    record.deadline=result.checks.deadline||null;
    record.deadlineStatus=record.deadline?'Prazo confirmado na fonte consultada; conferir horário e fuso no edital.':result.checks.rolling?'Fluxo contínuo confirmado na chamada; sem data final anunciada.':null;
