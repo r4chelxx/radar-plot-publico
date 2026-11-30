@@ -13,13 +13,28 @@ function decodeEntities(value){
  });
 }
 
+function stripHtmlTags(value){
+ const source=String(value||'');let output='',inTag=false,quote='';
+ for(let i=0;i<source.length;i++){
+  const ch=source[i];
+  if(!inTag){
+   if(ch==='<'&&/[A-Za-z/!?]/.test(source[i+1]||'')){inTag=true;quote='';}
+   else output+=ch;
+   continue;
+  }
+  if(quote){if(ch===quote)quote='';continue;}
+  if(ch==='"'||ch==="'"){quote=ch;continue;}
+  if(ch==='>'){inTag=false;output+=' ';}
+ }
+ return output;
+}
+
 function cleanText(value,max=4000){
- // A response can be truncated inside an active block. Drop it through EOF
- // when no closing tag is present so client JavaScript cannot become copy.
- return decodeEntities(String(value||'')
+ // Remove non-visible blocks first; scan tags with quote handling because framework attributes may contain >.
+ const source=String(value||'')
   .replace(/<(script|style|noscript|template|svg)\b[^>]*>[\s\S]*?(?:<\/\1\s*>|$)/gi,' ')
-  .replace(/<!--([\s\S]*?)(?:-->|$)/g,' ')
-  .replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim()).slice(0,max);
+  .replace(/<!--([\s\S]*?)(?:-->|$)/g,' ');
+ return decodeEntities(stripHtmlTags(source).replace(/\s+/g,' ').trim()).slice(0,max);
 }
 
 function cleanTitle(value,organization=''){
