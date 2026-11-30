@@ -14,7 +14,8 @@ const evidence=read('lead-evidence.json');
 const pageAccessible=x=>['accessible','html-fetched'].includes(x.pageStatus);
 const state=read('lead-history-next.json'),leads=Object.values(state.leads||{});
 const historical=leads.filter(x=>x.classification==='needs-editorial-review');
-const backlog=summarizeBacklog(state.leads);
+const dailyCapacity=Math.min(600,Math.max(1,Number(evidence.capacity?.effective||process.env.LEAD_PAGE_LIMIT||600)));
+const backlog=summarizeBacklog(state.leads,new Date(),dailyCapacity);
 const visited=historical.filter(x=>x.lastInspectedAt).length;
 const reviewed=historical.filter(x=>x.reviewedAt).length;
 const approved=historical.filter(x=>x.editorialStatus==='approved').length;
@@ -63,7 +64,7 @@ const rows=[
  '| Links recorrentes | '+(s.returning??0)+' |',
  '| Links com mudanças detectadas | '+(s.changed??0)+' |',
  '',
- '**Pressão da fila:** '+backlog.status+'; a estimativa de dias é um limite teórico com 40 inspeções/dia e não garante prazo.',
+ '**Pressão da fila:** '+backlog.status+'; estimativa teórica baseada na capacidade configurada de '+dailyCapacity+' inspeções/dia, sem novas entradas e sem garantir prazo.',
  '**Diagnóstico de fontes:** HTTP 200 não confirma extração produtiva; links temáticos ainda não são oportunidades verificadas.',
  ...sourceDiagnostics.slice(0,30).map(x=>'- '+String(x.name||'Fonte sem nome').replace(/[|\\n\\r]/g,' ')+' — '+x.status),
  sourceDiagnostics.length>30?'- Mais '+(sourceDiagnostics.length-30)+' fontes com lacunas no artefato source-review.json.':'',
