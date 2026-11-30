@@ -176,7 +176,8 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const typeMatch=/(fellowship|grant|scholarship|award|prize|contest|competition|bolsa|edital|premia[cç][aã]o|mentorship|mentoria|training|workshop|internship|residency|pitches|pitch)/i.exec(pageTitle+' '+text);
    record.type=typeMatch?typeMatch[0]:'Chamada editorial com financiamento ou prêmio';
    const topicMap=[[/climate|environment|clima|ambiental/i,'Meio ambiente'],[/data journalism|data visualization|dados|visualiza[cç][aã]o/i,'Jornalismo de dados'],[/investigativ|investiga[cç][aã]o/i,'Jornalismo investigativo'],[/gender|women|gênero|mulheres/i,'Gênero'],[/photo|fotografia/i,'Fotografia'],[/journalism|journalist|jornalismo|jornalista/i,'Jornalismo']];
-   record.themes=[...new Set(topicMap.filter(([rx])=>rx.test(pageTitle+' '+text)).map(([,label])=>label))];
+   const topicalEvidence=[pageTitle,record.summary,record.scope].filter(Boolean).join(' ');
+   record.themes=[...new Set(topicMap.filter(([rx])=>rx.test(topicalEvidence)).map(([,label])=>label))];
    if(!record.themes.length)record.themes=['Oportunidades editoriais'];
    record.scope=eligibilityScope(text);
    record.fit=editorialFit(pageTitle,text+' '+record.scope);
