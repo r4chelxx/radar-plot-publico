@@ -184,7 +184,8 @@ function review(c){
   checks.productSignal=!!d||toolIdentity(c,title,docs);
   checks.function=!!(d?.applicationCategory||d?.featureList||d?.description)||toolFunction(text,docs);
   const signInEndpoint=(()=>{try{return /\/(?:sign-?in|log-?in)(?:\/|$)/i.test(new URL(c.url||'https://invalid.local').pathname)}catch{return false}})();
-  checks.access=!!(d?.offers||d?.operatingSystem)||signInEndpoint||/(free|open source|pricing|subscription|account|download|install|web app|browser|online|cloud|desktop|api|documentation|docs|github|cran|npm|python|trial|commercial|gratuito|licença|conta|preço|instala|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(text);
+  // A login route proves only that authentication exists, not that this is the product's access path or terms.
+  checks.access=!signInEndpoint&&(!!(d?.offers||d?.operatingSystem)||/(free|open source|pricing|subscription|account|download|install|web app|browser|online|cloud|desktop|api|documentation|docs|github|cran|npm|python|trial|commercial|gratuito|licença|conta|preço|instala|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(text));
   checks.license=!!d?.license||/(license|licen[çc]a|mit license|apache license|gpl|bsd license)/i.test(text);
   checks.licenseStatus=checks.license?'stated':'not stated in captured source';
   if(!checks.productSignal)missing.push('produto ou software identificável');

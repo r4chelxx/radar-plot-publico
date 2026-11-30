@@ -6,7 +6,7 @@ const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
 const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
 const {hasDocumentedToolFunction,isEditorialPage}=require('../scripts/tool-publication-evidence');
 
-test('specific functions and access paths qualify real investigative tools without article evidence',()=>{
+test('specific functions qualify a real tool, while a sign-in page alone does not',()=>{
  const checkedAt='2026-11-27T19:00:00.000Z';
  const examples=[
   {
@@ -28,20 +28,17 @@ test('specific functions and access paths qualify real investigative tools witho
  }));
  const reviewed=candidates.map(reviewCandidate);
  assert.deepEqual(reviewed.map(x=>x.category),['tools','tools']);
- assert.deepEqual(reviewed.map(x=>x.decision),['evidence_complete_for_record_draft','evidence_complete_for_record_draft']);
+ assert.deepEqual(reviewed.map(x=>x.decision),['evidence_complete_for_record_draft','pending_more_evidence']);
+ assert.ok(reviewed[1].missing.includes('condições de acesso minimamente descritas'));
  const drafts=buildDrafts({candidates},{records:reviewed},checkedAt);
- assert.equal(drafts.drafts.length,2);
- const decopy=drafts.drafts.find(x=>x.id==='reverse-image-search');
- const planet=drafts.drafts.find(x=>x.id==='planet-satellite-explorer');
+ assert.equal(drafts.drafts.length,1);
+ const decopy=drafts.drafts[0];
  assert.equal(decopy.recordDraft.name,'Reverse Image Search');
  assert.equal(decopy.recordDraft.kind,'Pesquisa reversa de imagens');
- assert.equal(planet.recordDraft.kind,'Exploração e análise de imagens de satélite');
- for(const draft of drafts.drafts){
-  assert.deepEqual(draft.missingFields,[]);
-  assert.equal(hasDocumentedToolFunction(draft.recordDraft.desc),true);
-  assert.equal(isEditorialPage(draft.recordDraft,{evidence:draft.evidence.sourceExcerpt}),false);
- }
+ assert.deepEqual(decopy.missingFields,[]);
+ assert.equal(hasDocumentedToolFunction(decopy.recordDraft.desc),true);
+ assert.equal(isEditorialPage(decopy.recordDraft,{evidence:decopy.evidence.sourceExcerpt}),false);
  const now=new Date('2026-11-27T19:01:00.000Z');
  const published=buildAutomaticPublications(drafts,{approved:[]},now);
- assert.equal(published.summary.automaticallyApproved,2);
+ assert.equal(published.summary.automaticallyApproved,1);
 });

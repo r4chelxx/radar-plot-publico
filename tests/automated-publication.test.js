@@ -50,3 +50,9 @@ test('does not auto-approve a tool when source evidence lacks access terms',()=>
  assert.equal(result.summary.automaticallyApproved,0);
  assert.equal(result.summary.skipped.failedEvidenceChecks,1);
 });
+
+test('accepts explicit phone or PC access paths as access evidence',()=>{
+ const mobile={...complete,evidence:{...complete.evidence,sourceExcerpt:'Official data analysis software lets users explore public records on your phone or PC.'}};
+ const result=buildAutomaticPublications({drafts:[mobile]},{approved:[]},now);
+ assert.equal(result.summary.automaticallyApproved,1);
+});
