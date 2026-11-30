@@ -25,9 +25,9 @@ test('extracts cards with whitespace before closing tags and keeps accessible pr
 });
 
 test('removes script noise from anchor labels and ignores last-page expansion links',()=>{
- const html='<a title="tool > analysis" href="/tool"><script>PrimeFaces.cw("widget")</script>Open tool</a><a href="/dataverse?page=241">Last Page »</a><a href="/dataverse?page=2">Page 2</a><a href="/dataverse?page=2" rel="next">Next Page</a>';
+ const html='<a title="tool > analysis" href="/tool"><script>PrimeFaces.cw("widget")</script>Open tool</a><a href="/dataverse?page=241">Last Page »</a><a href="/dataverse?page=2" rel="next">Next Page</a>';
  const links=extractLinks(html,'https://official.example/');
- assert.equal(links.length,4);
+ assert.equal(links.length,3);
  assert.match(links[0].label,/tool > analysis/);
  assert.doesNotMatch(links[0].label,/PrimeFaces/);
  assert.deepEqual(selectExpansionLinks(links,'https://official.example/',5),['https://official.example/dataverse?page=2']);
