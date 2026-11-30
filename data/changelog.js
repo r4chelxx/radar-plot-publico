@@ -1,6 +1,18 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-11-30",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-11-30",
+  "items": [
+    {
+      "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
+      "title": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de."
+}, 
+{
   "date": "2026-11-27",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-11-27",

@@ -1,5 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
+  "title": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de",
+  "org": "The taz Panter Foundation",
+  "summary": "Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
+  "type": "Fellowship",
+  "themes": [
+    "Meio ambiente",
+    "Jornalismo"
+  ],
+  "scope": "' zoom-200 ': ' ' ]\" data-pageId=\"2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2\"> taz Panter Foundation Call for Applications – The Rest & Resilience Fellowship 2027 Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. Applicants must be able to communicate well in a professional context. A passport valid for at least twelve more months at the time of application (or applicants must be able to renew it independently).",
+  "fit": 6,
+  "deadline": "2026-12-06",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
+  "apply": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
+}, 
   {
     "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
     "title": "Journalism, Media & Communication Training - Poynter",
