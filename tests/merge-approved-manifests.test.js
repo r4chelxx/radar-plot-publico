@@ -20,3 +20,10 @@ test('fails on conflicting approval with same official URL',()=>{
  const a=entry('one','https://same.example/tool'),b={...entry('two','https://same.example/tool'),review:{...entry('two','https://same.example/tool').review,evidence:'Conflito'}};
  assert.throws(()=>mergeApprovedManifests({approved:[a]},{approved:[b]}),/Conflicting approved publication entry/);
 });
+
+test('drops a cross-ID approval when its official URL is already approved through record fields',()=>{
+ const current={category:'opportunities',record:{id:'canonical',rules:'https://taz.de/fellowship/?v=verified'},review:{decision:'approved',evidence:'Official call independently checked.'}};
+ const incoming={category:'opportunities',record:{id:'auto-alias',apply:'https://www.taz.de/fellowship/?v=verified#application'},review:{decision:'approved',officialUrl:'https://taz.de/fellowship/?v=verified',evidence:'Official call independently checked.'}};
+ const result=mergeApprovedManifests({approved:[current]},{approved:[incoming]});
+ assert.deepEqual(result.approved.map(x=>x.record.id),['canonical']);
+});
