@@ -2,6 +2,8 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { buildDrafts } = require('../scripts/build-editorial-record-drafts');
+const { reviewCandidate } = require('../scripts/review-editorial-evidence');
+const { buildAutomaticPublications } = require('../scripts/build-automated-publications');
 
 test('attributes CVM CKAN dataset pages to the agency and removes the portal suffix', () => {
   const id = 'cvm-dataset-fixture';
@@ -86,4 +88,20 @@ test('uses source-verified organization metadata for a dataset record', () => {
   assert.equal(result.drafts.length, 1);
   assert.equal(result.drafts[0].recordDraft.org, 'Salvador Environmental Data Office');
   assert.ok(!result.drafts[0].missingFields.includes('org'));
+});
+
+
+test('preserves an explicitly attributed lowercase brand in the Taz fellowship organization',()=>{
+  const id='rest-resilience-2027';
+  const url='https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=fixture/';
+  const checkedAt='2026-11-30T18:21:15.117Z';
+  const text='The Rest & Resilience Fellowship 2027. Journalists at risk from abroad can apply for the program. The fellowship has been held by the taz Panter Foundation annually since 2015. The call for applications is now open for 2027. Application deadline: December 6, 2026, at 11:59 p.m. (CET).';
+  const candidate={id,category:'opportunities',status:'pending',title:'Rest & Resilience Fellowship 2027',url,audit:{finalUrl:url,httpStatus:200,contentType:'text/html; charset=utf-8',checkedAt,pageTitle:'Call for Applications — The Rest & Resilience Fellowship 2027 | taz.de',pageDescription:text,evidenceText:text,structuredData:[],structuredEvidence:{title:'Call for Applications — The Rest & Resilience Fellowship 2027',description:text,organization:'the taz Panter Foundation',deadline:'2026-12-06',eligibility:'Journalists at risk from abroad can apply for the program.',eligibilityExplicit:true,status:'aberta',sourceType:'Offer'},resourceLinks:[],tabularData:[]}};
+  const review=reviewCandidate(candidate);
+  assert.equal(review.decision,'evidence_complete_for_record_draft');
+  const draft=buildDrafts({candidates:[candidate]},{records:[review]},checkedAt);
+  assert.equal(draft.drafts[0].recordDraft.org,'The taz Panter Foundation');
+  assert.deepEqual(draft.drafts[0].missingFields,[]);
+  const publication=buildAutomaticPublications(draft,{approved:[]},new Date(checkedAt));
+  assert.equal(publication.summary.automaticallyApproved,1);
 });
