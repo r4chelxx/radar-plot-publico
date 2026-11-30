@@ -1,141 +1,141 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
-{
-  "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-  "title": "Journalism, Media & Communication Training - Poynter",
-  "org": "The Poynter Institute",
-  "summary": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
-  "type": "Training",
-  "themes": [
-    "Gênero",
-    "Jornalismo"
-  ],
-  "scope": "Attend three free webinars and become eligible to apply for reporting grants worth up… Online Reporting on Families Impacted by Incarceration (2026) Learn how to report on the hidden impact of incarceration on children, parents, guardians, and communities.",
-  "fit": 6,
-  "deadline": "2027-01-08",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.poynter.org/shop/",
-  "apply": "https://www.poynter.org/shop/"
-}, 
-{
-  "id": "auto-83e4332c60dac292",
-  "title": "John S. Knight Journalism Fellowships",
-  "org": "John S. Knight Journalism Fellowships",
-  "summary": "Thinking about applying to the JSK Fellowships? Our updated FAQ answers the questions applicants ask most: stipend, tuition, health insurance, family, application checklist… it’s all in there.",
-  "type": "Fellowship",
-  "themes": [
-    "Jornalismo"
-  ],
-  "scope": "US and international journalists, those working in operations or strategy roles in news organizations and those working with organizations that support or collaborate directly with journalists (sometimes described as journalism support organizations). It does not matter whether you are doing the work as an employee or as an independent contractor. But if you are an independent contractor or freelancer, the majority of your work needs to be within the journalism sector. (This means, at minimum, more than 50 percent of your professional work.) You need to have at least five years of professional experience. While student work and internships are valuable, they don’t count toward the five-year requirement. A college degree or experience inside a traditional newsroom isn’t required.",
-  "fit": 6,
-  "deadline": "2026-12-02",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://jsk.stanford.edu/become-a-fellow/faq",
-  "apply": "https://jsk.stanford.edu/become-a-fellow/faq"
-},
-{
-  "id": "auto-88af5c980681b9a5",
-  "title": "IJ4EU Impact Award",
-  "org": "IJ4EU",
-  "summary": "IJ4EU (Investigative Journalism for Europe) is a fund supporting cross-border investigative journalism in and around the European Union. We provide grants to teams of journalists or news organisations in Europe investigating topics of public interest. IJ4EU’s mission is to strengthen the watchdog role of investigative journalism in Europe. Its purpose is to foster and strengthen collaboration among European journalists and newsrooms by providing them with grant funding, mentoring, training, expert support and networking opportunities. It also seeks to raise the value of and incentivise quality investigative journalism and build trust in the Fourth Estate. Our core activity is providing grants to cross-border investigative journalism . To date, the IJ4EU fund has disbursed more than €4 million in grants to high-impact, cross-border projects. In 2024/25, IJ4EU will allocate an additional €",
-  "type": "Award",
-  "themes": [
-    "Meio ambiente",
-    "Jornalismo investigativo",
-    "Jornalismo"
-  ],
-  "scope": "In 2020, IJ4EU launched a monetary prize for cross-border investigative journalism in Europe, open to all journalists and not only those who received an IJ4EU grant. All applications must be submitted in English via our secure Good Grants platform . All applications must be submitted through the Good Grants platform . Eligible countries include all 27 EU member states and the following non-EU countries: Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine. Eligibility is based on residency (where you live and work) and not nationality (citizenship). Team members based in countries anywhere in the world are welcome to take part, but they must be part of teams that fulfil the core geographical criteria described above. In other words, they must be part of teams with members based in at least two participating Creative Europe countries in Europe. Furthermore, the following conditions apply to journalists participating from places outside the “core” countries listed above: Their involvement should not form too substantial a part of the investigation; Their involvement must be necessary and relevant for the investigati",
-  "fit": 7,
-  "deadline": "2026-12-01",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "restrita",
-  "status": "aberta",
-  "rules": "https://investigativejournalismforeu.net/faq/",
-  "apply": "https://investigativejournalismforeu.net/faq/"
-}, 
-{
-  "id": "auto-d245cd20c8cc5461",
-  "title": "Journalism and Media Opportunities | LinkedIn",
-  "org": "Journalism and Media Opportunities",
-  "summary": "Journalism and Media Opportunities | 257,088 followers on LinkedIn. Journalism and Media Opportunities | We are a community of young and upcoming, seasoned and experienced journalists and media professionals, dedicated to helping each other succeed in this exciting and constantly evolving field. Whether you're interested in broadcast journalism, public relations, print journalism, or any of the other areas listed above, we've got you covered. As a member of our community, you'll have access to a wide range of resources designed to help you grow and improve in your career.",
-  "type": "internship",
-  "themes": [
-    "Meio ambiente",
-    "Jornalismo investigativo",
-    "Jornalismo"
-  ],
-  "scope": "The awards are open to content published in any African language, by anyone based anywhere on the continent.",
-  "fit": 7,
-  "deadline": "2027-01-18",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://ke.linkedin.com/company/journalism-and-media-opportunities?trk=similar-pages",
-  "apply": "https://ke.linkedin.com/company/journalism-and-media-opportunities?trk=similar-pages"
-}, 
-{
-  "id": "auto-bb0102a309c11199",
-  "title": "National Press Club Scholarship Opportunities - Journalism Institute",
-  "org": "National Press Club Journalism Institute",
-  "summary": "2027 National Press Club scholarship applications are open through March 15. Opportunities for high school, college, and graduate student journalists.",
-  "type": "Scholarship",
-  "themes": [
-    "Jornalismo"
-  ],
-  "scope": "See details and eligibility requirements below. To be eligible, applicants must: be a high school senior in the process of applying for admission to an accredited college or university in the US have a 3.0 grade-point average or higher plan to pursue a career in journalism Students do not need to be a US citizen to apply for this scholarship. Students do not need to be a US citizen to apply for this scholarship. to take place during the semester they would receive the scholarship Provide a letter or email of acceptance showing they have secured an on-site journalism internship in Washington, D.C., to take place during the semester they would receive the scholarship (this is not needed at the time of application) Plan to pursue a career in journalism Students do not need to be a US citizen to apply but must attend an accredited college or university in the US for this scholarship. To be eligible, applicants must: be a rising junior or senior college student demonstrated sports writing experience plan to pursue a career in sports writing Students do not need to be a US citizen to apply but must attend an accredited college or university in the US for this scholarship. To be eligible,",
-  "fit": 5,
-  "deadline": "2027-03-15",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-  "apply": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/"
-}, 
-{
-  "id": "auto-af617f7cd9e07ba7",
-  "title": "RSF Berlin Fellowship Program",
-  "org": "Reporters Without Borders",
-  "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program.",
-  "type": "Fellowship",
-  "themes": [
-    "Meio ambiente",
-    "Jornalismo investigativo",
-    "Jornalismo"
-  ],
-  "scope": "Journalists operating in dangerous areas",
-  "fit": 6,
-  "deadline": "2026-12-15",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
-  "apply": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/"
-}, 
-{
-  "id": "auto-573df7014317ef17",
-  "title": "Pulitzer Center Rainforest Reporting Grant",
-  "org": "Pulitzer Center",
-  "summary": "The Pulitzer Center Rainforest Reporting Grant provides project-based funding support to journalists reporting on tropical rainforests.",
-  "type": "Grant",
-  "themes": [
-    "Meio ambiente",
-    "Gênero",
-    "Fotografia",
-    "Jornalismo"
-  ],
-  "scope": "All staff and freelance journalists are eligible to apply",
-  "fit": 5,
-  "deadline": null,
-  "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/",
-  "apply": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/"
-}, 
+  {
+    "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+    "title": "Journalism, Media & Communication Training - Poynter",
+    "org": "The Poynter Institute",
+    "summary": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
+    "type": "Training",
+    "themes": [
+      "Gênero",
+      "Jornalismo"
+    ],
+    "scope": "Participants learn to find diverse sources, understand systemic barriers and get replay… September 9, 2025 Kerwin Speight $ 0.00 Free The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… Online Covering Vulnerable Sources: A Mental Health Reporting Project Webinar The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… May 20, 2025 Kerwin Speight $ 0.00 Free How can journalists effectively report on social isolation and loneliness?",
+    "fit": 6,
+    "deadline": "2027-01-08",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.poynter.org/shop/",
+    "apply": "https://www.poynter.org/shop/"
+  },
+  {
+    "id": "auto-83e4332c60dac292",
+    "title": "John S. Knight Journalism Fellowships",
+    "org": "John S. Knight Journalism Fellowships",
+    "summary": "Thinking about applying to the JSK Fellowships? Our updated FAQ answers the questions applicants ask most: stipend, tuition, health insurance, family, application checklist… it’s all in there.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "US and international journalists, those working in operations or strategy roles in news organizations and those working with organizations that support or collaborate directly with journalists (sometimes described as journalism support organizations). It does not matter whether you are doing the work as an employee or as an independent contractor. But if you are an independent contractor or freelancer, the majority of your work needs to be within the journalism sector. (This means, at minimum, more than 50 percent of your professional work.) You need to have at least five years of professional experience. While student work and internships are valuable, they don’t count toward the five-year requirement. A college degree or experience inside a traditional newsroom isn’t required.",
+    "fit": 6,
+    "deadline": "2026-12-02",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://jsk.stanford.edu/become-a-fellow/faq",
+    "apply": "https://jsk.stanford.edu/become-a-fellow/faq"
+  },
+  {
+    "id": "auto-88af5c980681b9a5",
+    "title": "IJ4EU Impact Award",
+    "org": "IJ4EU",
+    "summary": "IJ4EU (Investigative Journalism for Europe) is a fund supporting cross-border investigative journalism in and around the European Union. We provide grants to teams of journalists or news organisations in Europe investigating topics of public interest. IJ4EU’s mission is to strengthen the watchdog role of investigative journalism in Europe. Its purpose is to foster and strengthen collaboration among European journalists and newsrooms by providing them with grant funding, mentoring, training, expert support and networking opportunities. It also seeks to raise the value of and incentivise quality investigative journalism and build trust in the Fourth Estate. Our core activity is providing grants to cross-border investigative journalism . To date, the IJ4EU fund has disbursed more than €4 million in grants to high-impact, cross-border projects. In 2024/25, IJ4EU will allocate an additional €",
+    "type": "Award",
+    "themes": [
+      "Meio ambiente",
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "In 2020, IJ4EU launched a monetary prize for cross-border investigative journalism in Europe, open to all journalists and not only those who received an IJ4EU grant. All applications must be submitted in English via our secure Good Grants platform . All applications must be submitted through the Good Grants platform . Eligible countries include all 27 EU member states and the following non-EU countries: Albania, Bosnia and Herzegovina, Georgia, Iceland, Liechtenstein, Montenegro, North Macedonia, Norway, Serbia and Ukraine. Eligibility is based on residency (where you live and work) and not nationality (citizenship). Team members based in countries anywhere in the world are welcome to take part, but they must be part of teams that fulfil the core geographical criteria described above. In other words, they must be part of teams with members based in at least two participating Creative Europe countries in Europe. Furthermore, the following conditions apply to journalists participating from places outside the “core” countries listed above: Their involvement should not form too substantial a part of the investigation; Their involvement must be necessary and relevant for the investigati",
+    "fit": 7,
+    "deadline": "2026-12-01",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "restrita",
+    "status": "aberta",
+    "rules": "https://investigativejournalismforeu.net/faq/",
+    "apply": "https://investigativejournalismforeu.net/faq/"
+  },
+  {
+    "id": "auto-d245cd20c8cc5461",
+    "title": "Journalism and Media Opportunities | LinkedIn",
+    "org": "Journalism and Media Opportunities",
+    "summary": "Journalism and Media Opportunities | 257,088 followers on LinkedIn. Journalism and Media Opportunities | We are a community of young and upcoming, seasoned and experienced journalists and media professionals, dedicated to helping each other succeed in this exciting and constantly evolving field. Whether you're interested in broadcast journalism, public relations, print journalism, or any of the other areas listed above, we've got you covered. As a member of our community, you'll have access to a wide range of resources designed to help you grow and improve in your career.",
+    "type": "internship",
+    "themes": [
+      "Meio ambiente",
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "The awards are open to content published in any African language, by anyone based anywhere on the continent.",
+    "fit": 7,
+    "deadline": "2027-01-18",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://ke.linkedin.com/company/journalism-and-media-opportunities?trk=similar-pages",
+    "apply": "https://ke.linkedin.com/company/journalism-and-media-opportunities?trk=similar-pages"
+  },
+  {
+    "id": "auto-bb0102a309c11199",
+    "title": "National Press Club Scholarship Opportunities - Journalism Institute",
+    "org": "National Press Club Journalism Institute",
+    "summary": "2027 National Press Club scholarship applications are open through March 15. Opportunities for high school, college, and graduate student journalists.",
+    "type": "Scholarship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "See details and eligibility requirements below. To be eligible, applicants must: be a high school senior in the process of applying for admission to an accredited college or university in the US have a 3.0 grade-point average or higher plan to pursue a career in journalism Students do not need to be a US citizen to apply for this scholarship. Students do not need to be a US citizen to apply for this scholarship. to take place during the semester they would receive the scholarship Provide a letter or email of acceptance showing they have secured an on-site journalism internship in Washington, D.C., to take place during the semester they would receive the scholarship (this is not needed at the time of application) Plan to pursue a career in journalism Students do not need to be a US citizen to apply but must attend an accredited college or university in the US for this scholarship. To be eligible, applicants must: be a rising junior or senior college student demonstrated sports writing experience plan to pursue a career in sports writing Students do not need to be a US citizen to apply but must attend an accredited college or university in the US for this scholarship. To be eligible,",
+    "fit": 5,
+    "deadline": "2027-03-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
+    "apply": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/"
+  },
+  {
+    "id": "auto-af617f7cd9e07ba7",
+    "title": "RSF Berlin Fellowship Program",
+    "org": "Reporters Without Borders",
+    "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program.",
+    "type": "Fellowship",
+    "themes": [
+      "Meio ambiente",
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "Journalists operating in dangerous areas",
+    "fit": 6,
+    "deadline": "2026-12-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
+    "apply": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/"
+  },
+  {
+    "id": "auto-573df7014317ef17",
+    "title": "Pulitzer Center Rainforest Reporting Grant",
+    "org": "Pulitzer Center",
+    "summary": "The Pulitzer Center Rainforest Reporting Grant provides project-based funding support to journalists reporting on tropical rainforests.",
+    "type": "Grant",
+    "themes": [
+      "Meio ambiente",
+      "Gênero",
+      "Fotografia",
+      "Jornalismo"
+    ],
+    "scope": "All staff and freelance journalists are eligible to apply",
+    "fit": 5,
+    "deadline": null,
+    "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/",
+    "apply": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/"
+  },
   {
     "id": "auto-4e15f03a4129d1d8",
     "title": "Fellowship for Advancing Science Journalism in Africa and the Middle East",
