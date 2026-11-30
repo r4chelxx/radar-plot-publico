@@ -21,7 +21,9 @@ function structured(audit,pattern){
 function publisherName(data){
  const raw=data.publisher||data.author||data.creator||data.provider||{};
  const type=String(Array.isArray(data['@type'])?data['@type'].join(' '):data['@type']||'').toLowerCase();
- return clean(typeof raw==='string'?raw:raw.name)||(/organization/.test(type)?clean(data.name):'')||null;
+ const name=clean(typeof raw==='string'?raw:raw.name)||(/organization/.test(type)?clean(data.name):'')||null;
+ // Preserve the verified source name while normalizing its leading English article for validation.
+ return name?name.replace(/^the\s+/i,'The '):null;
 }
 function explicitOrganization(text){
  const source=clean(text);
@@ -164,7 +166,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   }
   const organization=structured(audit,/organization|dataset|softwareapplication|softwareproduct/i);
   const metadataOrganization=clean(audit.structuredEvidence?.organization)||null;
-  const verifiedMetadataOrganization=metadataOrganization&&text.toLowerCase().includes(metadataOrganization.toLowerCase())?metadataOrganization:null;
+  const verifiedMetadataOrganization=metadataOrganization&&text.toLowerCase().includes(metadataOrganization.toLowerCase())?metadataOrganization.replace(/^the\s+/i,'The '):null;
   const org=publisherName(organization)||null;
   const id=slug(candidate.id||url);
   const record={id};
