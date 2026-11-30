@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T09:52:38.700Z",
-  "sourceQueueUpdatedAt": "2026-11-30T09:52:29.708Z",
+  "generatedAt": "2026-11-30T19:45:40.138Z",
+  "sourceQueueUpdatedAt": "2026-11-30T19:45:29.607Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 4,
-    "drafts": 4,
+    "eligibleForDrafting": 3,
+    "drafts": 3,
     "byCategory": {
-      "opportunities": 2,
+      "opportunities": 1,
       "datasets": 2,
       "tools": 0
     },
@@ -256,84 +256,6 @@
       "missingFields": [
         "org"
       ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-        "discoveryProviders": [
-          "GFMD funding"
-        ],
-        "pageTitle": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de",
-        "checkedAt": "2026-11-30T09:51:59.320Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2026-12-06",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de = 1024 && ( dpr >= 2.5 || (dpr >= 1.5 && vw evaluateEffectiveZoom()) window.matchMedia('(resolution)').addEventListener('change', () => evaluateEffectiveZoom()) } \" :class=\"[ menuIsActive || wingIsActive ? 'is-clipped' : '', isHighEffectiveZoom ? ' zoom-200 ': ' ' ]\" data-pageId=\"2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2\"> taz Panter Foundation Call for Applications – The Rest & Resilience Fellowship 2027 Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015. { activateButton(); } ); if ($store.campaign.selectedPraemienid !== 0 || $store.campaign.praemienLength === 0) {activateButton()} function activateButton(){ $($el).find('button[disabled]').removeAttr('disabled'); $($el).find('button.disabled').removeClass('disabled'); } \"> { $store.campaign.campaignNoLandingPage && $store.campaign.praemienLength === 0 ? $dispatch('goto-formwrapper') : '' })\" @click=\"$dispatch('goto-formwrapper')\" @goto-formwrapper.window=\"if ($store.campaign.statamicBlueprint === 'kontakt_kampagne') { marOtaz_de.scrollToCrossbrowser('.module.kontakt', { block: 'start', extraOffset: 0, smooth: true, }); return; } // save dynamic selected data for praemien summary let selectedId = $store.campaign.selectedPraemienid; $store.campaign.summaryBountyPicHtml = $('#' + selectedId).find('figure.image').first().prop('outerHTML'); $store.campaign.summaryBountyTitle = $('#' + selectedId).find('.headline').first().text(); $store.campaign.summaryBountyAboPreis = $('#' + selectedId).find('.abo-preis').first().text(); $store.campaign.summaryBountyZuzahlung = $('#' + selectedId).find('.zuzahlung').first().text(); if ($store.campaign.campaignDoNotHideForm != true ) { // default: close initial display $store.campaign.pagesShow['initial-display'] = false; marOtaz_de.scrollTop(); } else { marOtaz_de.scrollToCrossbrowser(`.main[data-role='form-wrapper']`, { block: 'start', extraOffset: 0, smooth: true, }); } $store.campaign.pagesShow['bounty-select'] = false; $store.campaign.pagesShow['form-wrapper'] = true; loadForm($store.campaign);\" disabled=\"disabled\" class=\" primary-button typo-button-text button has-background-main-light-hover has-background-main-light-active disabled \" :class=\"[$($el).closest('.campaign__cta_sales_dynamic_counter').length ? 'mgl-0 typo-button-text-tzi primary-button mgt-auto tzi-button button mgt-large-mobile ' : '', $store.campaign.bountyState() == 'teaser' || $store.campaign.bountyState() == 'selected' || ($store.campaign.praemienLength === 1 && $store.campaign.bountyState() == 'detail') ? 'mgt-0 mgh-small has-background-main-light-hover has-background-main-light-active ' : '' ]\"> Apply now Call for Applications – Details The Rest & Resilience Fellowship is a program of the taz Panter Foundation, which has been held annually since 2015. The call for applications is now open for 2027. Application deadline: December 6, 2026, at 11:59 p.m. (CET) Planned fellowship period in Berlin: May 1 – October 31, 2027 minHeightToScrollBackOnCloseReadmore){ setTimeout(function() { $el.closest('.module').style.scrollMarginTop = '47px'; $el.closest('.module').scrollIntoView({ block: 'start' }); }, readMoreAnimationTime); }; \" class=\"link icon-link-wrapper textlink show_hide is-align-items-center is-flex mgt-medium typo-link-grey-onpage\" aria-controls=\"accordion-panel-y1outsxdba\" :class=\"{ 'show true': show === true, 'show false': show !== true }\" id=\"accordion-header-y1outsxdba\"> {heightOfHiddenText = $el.scrollHeight +20});\" :style=\"show ? 'max-height: ' + heightOfHiddenText + 'px ' : 'max-height: 0px'\" aria-labelledby=\"accordion-header-y1outsxdba\" :aria-hidden=\"show !== true\" :inert=\"show !== true\"> WHO WE ARE The taz Panter Foundation supports critical journalists as well as the civic engagement of independent initiatives in Germany and worldwide, in close cooperation with the daily newspaper taz THE FELLOWSHIP We invite two journalists from countries with restricted press and information freedoms to Berlin for a six-month stay. During their time in Berlin, the media professionals can take a break from their daily responsibilities, recover from difficult working conditions, and broaden their personal and professional horizons. At the end of the six months, the fellows return to their home countries with renewed energy and new perspectives to continue their journalistic work. If they wish, participants may withdraw completely from public life. However, the fellowship includes various workshops for professional development and networking, and participation in these is strongly recommended. In addition, the stay in Berlin offers the opportunity to connect with international journalists from around the world, get to know German newsrooms, attend language courses, and—if desired—receive individual psychosocial counseling. COSTS COVERED BY THE PROGRAM Visa and travel costs Furnished apartment in Berlin Travel health insurance for the six-month stay in Berlin A monthly budget to cover living expenses for each of the six months Psychological support Workshops (e.g., digital security training, stress management) Professional journalistic and/or personal development opportunities PLANNED FELLOWSHIP PERIOD The stay in Berlin is limited to six months. The anticipated fellowship period is from May 1 to October 31, 2027. REQUIREMENTS FOR A SUCCESSFUL APPLICATION Suitability for the program. Applicants should have a clear idea of how the six-month fellowship in Berlin will positively impact their current work situation. Note: The fellowship is intended to support personal development and, if applicable, career realignment; journalists should be able to return to their home countries with refreshed energy and new perspectives. Several years of professional experience as a journalist Please note: Although the work of human rights activists is highly valuable, we are unable to invite individuals who are not professional journalists. A personal risk profile due to journalistic work, or difficult working conditions caused by external risk factors Documented English language skills. Applicants must be able to communicate well in a professional context. A passport valid for at least twelve more months at the time of application (or applicants must be able to renew it independently). A state of health compatible with long-distance travel and a six-month stay abroad, as well as sufficient independence to manage daily life in a foreign environment. Ability and willingness to return to the home country after the fellowship. Please note: Applications from journalists who cannot return to their home country due to the political situation or their personal risk cannot be considered. This is primarily because German authorities do not issue visas without the possibility of return. We actively seek to promote diversity and encourage candidates from a wide variety of backgrounds to apply. APPLICATION DOCUMENTS Your application must include the following documents: The completed and signed application form, including: A curriculum vitae (CV) A motivation letter (1 page) explaining why you are applying for the Rest & Resilience Fellowship If you are unable to register and complete the form, please contact us at: rest.resilience@taz.de No applications will be accepted after the deadline. The application deadline is December 6, 2026, at 11:59 p.m. (CET). INFORMATION SESSION (FAQs) There will be an open information session online on Wednesday November 18, 2026 from 14:30 to 15:30 p.m. (CET) . If you would like to join, please follow this link: https://meet.jit.si/Rest_Resilience_2027_FAQs No need to register. DATA PROTECTION We process your information solely to handle your request. The data will be deleted once it is no longer required for processing or if you submit a request for deletion. Legal requirements may prevent immediate deletion in some cases. Further information about data processing, the legal basis, and your rights can be found in our data protection notices. The Rest & Resilience Fellowship is conducted in close collaboration with RSF. To directly apply to next year's RSF BERLIN FELLOWSHIP PROGRAM: EMPOWERING & PROTECTING JOURNALISTS IN THE DIGITAL FIELD, please visit their online application portal: https://www.reporter-ohne-grenzen.de/stipendien Details zu Ausschreibung Das Rest & Resilience Stipendium ist ein Programm der taz Panter Stiftung, das seit 2015 jährlich stattfindet. Für das Jahr 2027 ist die Ausschreibung jetzt öffentlich. Bewerbungsschluss: 6. Dezember 2026, um 23:59 Uhr (MEZ) Geplanter Stipendiums Zeitraum in Berlin: 1. Mai – 31. Oktober 2027. minHeightToScrollBackOnCloseReadmore){ setTimeout(function() { $el.closest('.module').style.scrollMarginTop = '47px'; $el.closest('.module').scrollIntoView({ block: 'start' }); }, readMoreAnimationTime); }; \" class=\"link icon-link-wrapper textlink show_hide is-align-items-center is-flex mgt-medium typo-link-grey-onpage\" aria-controls=\"accordion-panel-ijzs4xh2kj\" :class=\"{ 'show true': show === true, 'show false': show !== true }\" id=\"accordion-header-ijzs4xh2kj\"> {heightOfHiddenText = $el.scrollHeight +20});\" :style=\"show ? 'max-height: ' + heightOfHiddenText + 'px ' : 'max-height: 0px'\" aria-labelledby=\"accordion-header-ijzs4xh2kj\" :aria-hidden=\"show !== true\" :inert=\"show !== true\"> WER WIR SIND Die taz Panter Stiftung unterstützt kritische Journalist:innen sowie das gesellschaftliche Engagement unabhängiger Initiativen in Deutschland und weltweit in enger Zusammenarbeit mit der tageszeitung (taz). DAS STIPENDIUM Wir laden zwei Journalist:innen aus Ländern mit eingeschränkter Presse- und Informationsfreiheit für einen auf sechs Monate begrenzten Zeitraum nach Berlin ein. Während ihres Aufenthalts nehmen sich die Medienschaffenden eine Auszeit von ihren täglichen Verpflichtungen, um sich von ihren schwierigen Arbeitsbedingungen zu erholen und ihren persönlichen und beruflichen Horizont zu erweitern. Am Ende der sechs Monate kehren die Stipendiat:innen mit neuer Energie und neuen Perspektiven in ihre Heimatländer zurück, um ihre journalistische Arbeit fortzusetzen. Wenn sie es wünschen, können sich die Teilnehmer:innen vollständig aus dem öffentlichen Leben zurückziehen. Allerdings werden im Rahmen der Stipendien verschiedene Workshops zur Fortbildung und Vernetzung angeboten, deren Teilnahme dringend empfohlen wird. Darüber hinaus bietet der Aufenthalt in Berlin die Möglichkeit, sich mit internationalen Journalist:innen aus aller Welt auszutauschen, deutsche Redaktionen kennenzulernen, Sprachkurse zu belegen und auf Wunsch individuelle psychosoziale Beratung in Anspruch zu nehmen. DIESE KOSTEN ÜBERNEHMEN WIR Visum und Reisekosten Möblierte Wohnung in Berlin Reisekrankenversicherung für die sechs Monate in Berlin Ein monatliches Budget zur Deckung der Lebenshaltungskosten für jeden der sechs Monate Psychologische Unterstützung Workshops (z.B. zum digitalen Sicherheitstraining, Stressmanagement) Professionelle journalistische und/oder persönliche Weiterbildungsmöglichkeiten VORGESEHENE AUFENTHALTSZEITRAUM Der Aufenthalt in Berlin ist auf sechs Monate begrenzt. Der voraussichtliche Zeitraum für die Stipendien ist vom 1. Mai bis 31. Oktober 2027 VORAUSSETZUNGEN FÜR EINE ERFOLGREICHE BEWERBUNG Die Bewerber:innen haben eine konkrete Vorstellung davon, wie sich das sechsmonatige Stipendium in Berlin positiv auf ihre aktuelle Arbeitssituation auswirken kann. Hinweis: Das Stipendium soll der persönlichen Weiterentwicklung und ggf. der beruflichen Neuorientierung dienen; die Journalist:innen können mit neuen Sichtweisen und aufgetankter Energie in ihre Heimatländer zurückkehren. Mehrjährige Berufserfahrung als professioneller Journalist:in Bitte beachten Sie: Obwohl die Arbeit von Menschenrechtsaktivisten sehr wertvoll ist, können wir Personen, die keine professionellen Journalisten sind, nicht einladen. Persönliches Bedrohungsprofil aufgrund der journalistischen Arbeit oder schwierige Arbeitsbedingungen aufgrund externer Risikofaktoren Nachgewiesene Kenntnisse der englischen Sprache. Die Bewerber:innen müssen in der Lage sein, sich in einem beruflichen Kontext gut zu verständigen. Ein Reisepass, der zum Zeitpunkt der Bewerbung noch mindestens zwölf Monate gültig ist (oder selbstständig neu beantragt/verlängert werden kann). Ein Gesundheitszustand, der eine längere Reise und den sechsmonatigen Aufenthalt im Gastland erlaubt, sowie eine ausreichende Selbstständigkeit, um die alltäglichen Angelegenheiten in einem fremden Umfeld allein zu bewältigen. Fähigkeit und Bereitschaft, nach der Stipendienlaufzeit in das Herkunftsland zurückzukehren. Bitte beachten Sie: Bewerbungen von Journalist:innen, die aufgrund der politischen Lage oder ihrer eigenen Bedrohungssituation nicht in ihr Heimatland zurückkehren können, können im Bewerbungsverfahren leider nicht berücksichtigt werden. Dies liegt vor allem daran, dass ohne Rückkehrmöglichkeit kein Visum von den deutschen Behörden ausgestellt wird. Wir bemühen uns aktiv um eine Vielfalt von Bewerber:innen und ermutigen Kandidat:innen mit unterschiedlichsten Hintergründen, sich zu bewerben. BEWERBUNGSUNTERLAGEN Ihre Bewerbung muss die folgenden Dokumente enthalten: Das ausgefüllte und unterschriebene Antragsformular, inklusive: Ein tabellarischer Lebenslauf (Curriculum Vitae). Ein Motivationsschreiben (1-2 Seiten), in dem Sie erklären, warum Sie sich für das Rest & Resilience Fellowship bewerben. Sollten Sie nicht in der Lage sein, sich zu registrieren und das Formular auszufüllen, kontaktieren Sie uns bitte über: rest.resilience@taz.de Nach Ablauf der Frist werden keine Bewerbungen mehr angenommen. Die Bewerbungsfrist endet am 6. Dezember 2026 um 23:59 Uhr (MEZ). FAQs ONLINE VERANSTALTUNG Am Mittwoch, dem 18. November 2026, findet von 14:30 bis 15:30 Uhr (MEZ) eine offene Online-Informationsveranstaltung statt. Wenn Sie daran teilnehmen möchten, folgen Sie bitte diesem Link: https://meet.jit.si/Rest_Resilience_2027_FAQs Eine Anmeldung ist nicht erforderlich. DATENSCHUTZ Wir verarbeiten Ihre Eingaben nur, um Ihre Anfrage bearbeiten zu können. Die Daten werden gelöscht, wenn sie für die Bearbeitung nicht mehr erforderlich sind oder wenn Sie einen Antrag auf Löschung stellen. Gesetzliche Bestimmungen können einer sofortigen Löschung entgegenstehen. Weitere Informationen über die Verarbeitung Ihrer Daten, die Rechtsgrundlage und Ihre Rechte finden Sie in unseren Datenschutzhinweisen. Das Rest & Resilience Fellowship wird in enger Zusammenarbeit mit RSF durchgeführt. Um sich direkt für das RSF BERLIN FELLOWSHIP PROGRAM: EMPOWERING & PROTECTING JOURNALISTS IN THE DIGITAL FIELD im nächsten Jahr zu bewerben, besuchen Sie bitte das Online-Bewerbungsportal: https://www.reporter-ohne-grenzen.de/stipendien Fragen? Wir helfen Ihnen gerne weiter Das Stiftungsteam freut sich auf Ihre Kontaktaufnahme. taz panterstiftung Mo-Fr, 9-17 Uhr Telefon +49 (0) 30 25 902 -213 E-Mail stiftung@taz.de Postanschrift Friedrichstraße 21 10969 Berlin Thank you for your application. You will receive a summary of your application via email. You have aborted the process. We will be happy to answer any questions you may have at rest.resilience@taz.de . An error has occurred. Please try again later. If the problem persists, please contact us at rest.resilience@taz.de Zurück zu taz.de",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "url": "https://taz.de/",
-            "publisher": {
-              "@type": "NewsMediaOrganization",
-              "name": "TAZ Verlags- und Vertriebs GmbH",
-              "url": "https://taz.de/"
-            }
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "Product",
-            "name": "taz Panter Foundation:  Call for Applications – The Rest & Resilience Fellowship 2027",
-            "description": "Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
-            "offers": {
-              "@type": "Offer",
-              "url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-            }
-          },
-          {
-            "@type": "ContactPoint",
-            "description": "Das Stiftungsteam freut sich auf Ihre Kontaktaufnahme.",
-            "url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
-        "title": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de",
-        "org": "the taz Panter Foundation",
-        "summary": "Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
-        "type": "Fellowship",
-        "themes": [
-          "Meio ambiente",
-          "Jornalismo"
-        ],
-        "scope": "' zoom-200 ': ' ' ]\" data-pageId=\"2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2\"> taz Panter Foundation Call for Applications – The Rest & Resilience Fellowship 2027 Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. Applicants must be able to communicate well in a professional context. A passport valid for at least twelve more months at the time of application (or applicants must be able to renew it independently).",
-        "fit": 6,
-        "deadline": "2026-12-06",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-        "apply": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-      },
-      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
