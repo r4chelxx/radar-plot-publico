@@ -168,3 +168,11 @@ test('followed primary page keeps discovery URL as history identity',()=>{
   assert.equal(out.decisions[0].officialUrl,officialUrl);
  }finally{fs.rmSync(d,{recursive:true,force:true})}
 });
+
+test('shared automatic publication gate blocks identifier strings as organization names',()=>{
+ const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
+ const checkedAt=new Date().toISOString(),url='https://official.example/grant';
+ const result=buildAutomaticPublications({drafts:[{status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',category:'opportunities',recordDraft:{id:'hash-org',title:'International Journalism Grant',org:'0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb',summary:'Grant for journalists worldwide with a verified application process.',type:'Grant',scope:'Journalists worldwide',deadline:'2099-01-01',deadlineStatus:'deadline stated',eligibility:'eligible',status:'aberta',rules:url},missingFields:[],source:{url,httpStatus:200,contentType:'text/html; charset=utf-8',checkedAt},evidence:{sourceExcerpt:'Applications are open to journalists worldwide. Apply through the official grant page.',checks:{callSignal:true,eligibility:true}}}]});
+ assert.equal(result.manifest.approved.length,0);
+ assert.equal(result.summary.skipped.invalidOrganization,1);
+});
