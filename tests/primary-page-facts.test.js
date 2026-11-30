@@ -25,3 +25,12 @@ test('a topical mention alone does not count as eligibility',()=>{
  assert.equal(facts.eligibility,null);
  assert.equal(facts.eligibilityExplicit,false);
 });
+
+test('extracts dataset publisher from explicit primary-page attribution',()=>{
+ const facts=explicitPageFacts('<main><h1>Municipal indicators</h1><p>Published by National Statistical Institute.</p></main>');
+ assert.equal(facts.organization,'National Statistical Institute');
+});
+test('extracts data maintainer from explicit primary-page attribution',()=>{
+ const facts=explicitPageFacts('<main><p>Data maintained by Coastal Research Agency.</p></main>');
+ assert.equal(facts.organization,'Coastal Research Agency');
+});
