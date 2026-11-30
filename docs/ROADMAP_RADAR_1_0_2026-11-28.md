@@ -117,3 +117,10 @@ O Radar só será declarado plenamente funcional depois que um ciclo agendado de
 - A mesma execução encontrou uma oportunidade real da taz Panter Foundation com prazo e elegibilidade expressos. O nome foi extraído como `the taz Panter Foundation`, mas bloqueado porque o validador exigia primeira letra maiúscula. O lote seguinte normaliza o artigo inicial para `The taz Panter Foundation` sem inferir entidade ou alterar a grafia da marca e valida a ficha contra o gate de publicação.
 - Foi identificado um defeito de automação: os arquivos `scripts/build-automated-publications.js` e `tests/automated-publication.test.js` não estavam nos filtros de caminhos do workflow de source discovery. Assim, alterações nesse gate não disparavam uma nova auditoria real. Este lote adiciona script e teste aos gatilhos e executa a regressão de publicação nos checks de descoberta.
 - O workflow de publicação concluiu sem erro técnico, mas removeu a ferramenta Planet e manteve **0 novos registros**. Workflow verde não é considerado sucesso editorial.
+
+
+## Qualidade da ficha publicada em 30/11
+
+- A execução #46498400011, já com as correções #538/#539, inspecionou 600 links (442 HTML; 73,7% de sucesso técnico). A oportunidade taz foi aprovada com fonte oficial, prazo e atribuição de organização confirmados. O publicador incorporou 1 nova oportunidade; a meta diária de 2 por categoria continua pendente.
+- A revisão da ficha publicada encontrou outro defeito: atributos Vue contendo operadores `>` atravessaram a remoção de tags regex e entraram no escopo; a busca temática varria o texto integral da página e adicionou “Meio ambiente” sem relação com a chamada. O lote atual substitui a remoção frágil por leitura de tags com controle de aspas, restringe temas a título/resumo/escopo e limpa a ficha publicada com base na fonte oficial.
+- O reprocessamento após a primeira publicação reconheceu a fellowship como já existente e não criou duplicata. A atualização atual preserva o ID e a URL oficial.
