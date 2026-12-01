@@ -1,6 +1,16 @@
 # Radar PLOT 1.0 — diagnóstico do funil e roadmap (30/11/2026)
 
-## Resultado executivo
+### Atualização verificada — bloqueio de execução e rodada automática (01/12/2026)
+
+- A execução `Radar source discovery` no commit `9d3438c` falhou antes de buscar fontes. A suíte executada no início do workflow revalidou o catálogo e parou porque três oportunidades ainda estavam marcadas como abertas com prazo 30/11 vencido em horário da Bahia. As etapas de coleta e auditoria foram puladas; o publisher foi igualmente pulado.
+- PR #544 reconcilia os estados: ONU DPoA e Vital Impacts encerradas, conforme páginas oficiais; CFR Murrow em monitoramento durante a divergência entre a data exibida na página e o fechamento do formulário em 01/12 às 05:00 UTC (02:00 na Bahia).
+- PR #545 altera prazo vencido para aviso de qualidade na validação geral, sem mexer nos gates de evidência/publicação. A regressão e as validações do PR passaram. Isso impede que um vencimento de catálogo derrube toda a busca.
+- A rodada real do próprio workflow após o merge do #545 concluiu em cerca de **4min50s** e inspecionou **600** candidatos: **486 HTML** (81%), 42 erros HTTP, 51 falhas de busca, 17 respostas não HTML e 4 URLs bloqueadas. Foram **2.674 links brutos** e **2.078 link leads**; 1.933 ainda não verificados editorialmente. A cobertura esperada foi 26 fontes diárias: 20 acessíveis e 6 falharam; 18 fontes ficaram bloqueadas/erro HTTP.
+- A auditoria automática aprovou **0/600**. Por categoria: 271 oportunidades, 162 bases/dados e 167 ferramentas inspecionadas. Os bloqueios mais frequentes foram prazo/chamada/elegibilidade nas oportunidades; falta de organização e comprovação de acesso/formato nas bases; falta de evidência de função e categoria nas ferramentas.
+- O publisher automático terminou, mas publicou **0/0/0**. Gerou 3 rascunhos; nenhum estava pronto: 2 bases sem organização confirmada e 1 oportunidade desatualizada. As 122 aprovações existentes eram idempotentes e não viraram novos registros. A meta diária segue não atingida.
+- Estado atual: o pipeline voltou a executar ponta a ponta, mas a qualidade/extração ainda não converte achados em itens válidos. Próximo lote deve priorizar recuperação dos fatos explícitos das páginas primárias (especialmente prazo, elegibilidade e organização) e reduzir a parcela não HTML, sem relaxar os requisitos. Gmail continua sendo uma falha de cobertura separada já documentada acima.
+
+# Resultado executivo
 
 O Radar encontra muito mais links do que consegue transformar em registros publicáveis porque os contadores de descoberta incluem URLs repetidas e páginas ainda sem valor editorial confirmado. Mesmo depois de reduzir duplicatas, o fluxo examina um lote limitado; parte das páginas falha no acesso; e as que carregam precisam fornecer evidência específica para sua categoria. A última publicação diária terminou com **0 oportunidades, 0 ferramentas e 0 bases/dados novos**. A meta de 2 por categoria não foi atingida.
 
