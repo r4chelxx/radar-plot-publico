@@ -25,6 +25,16 @@ function extractStructuredMetadata(html,baseUrl){
   try{items.push(...flatten(JSON.parse(body.trim())))}catch{}
  }
  const base=new URL(baseUrl);
+ const byId=new Map(items.filter(item=>item['@id']).map(item=>[String(item['@id']),item]));
+ const referencedName=value=>{
+  if(Array.isArray(value)){for(const item of value){const name=referencedName(item);if(name)return name}return ''}
+  if(typeof value==='string')return clean(value,180);
+  if(!value||typeof value!=='object')return '';
+  if(value.name)return clean(value.name,180);
+  const id=String(value['@id']||'');
+  const target=byId.get(id)||byId.get(new URL(id,base).toString());
+  return target&&target!==value?(target.name?clean(target.name,180):''):'';
+ };
  // The official catalog's SEO title is shortened; its page state contains the
  // complete identity of this exact dataset. Never use a recommendation/list item.
  if(base.hostname==='datacatalog.worldbank.org'){
@@ -54,7 +64,7 @@ function extractStructuredMetadata(html,baseUrl){
   const rawUrl=item.url||item['@id']||item.mainEntityOfPage;
   let url=null;try{url=rawUrl?new URL(typeof rawUrl==='object'?rawUrl['@id']||rawUrl.url:rawUrl,base).toString():null}catch{}
   const org=item.organizer||item.publisher||item.provider||item.author||item.isPartOf||item.sourceOrganization;
-  const organization=typeof org==='string'?clean(org,180):clean(org?.name,180)||clean(item.organization,180);
+  const organization=referencedName(org)||clean(item.organization,180);
   const offer=item.offers||item.isPartOf;
   const deadline=isoDate(item.endDate||item.deadline||item.applicationDeadline||offer?.validThrough);
   const eligibilityExplicit=Boolean(item.eligibility||item.eligibleFor||item.eligibilityCriteria);
