@@ -4,9 +4,12 @@ function selectSourceSweep(sources, options={}) {
   const unique = Array.isArray(sources) ? sources : [];
   const configuredLimit = options.limit;
   const defaultLimit = 60;
-  const limit = configuredLimit !== undefined && configuredLimit !== null && String(configuredLimit).toLowerCase() !== 'all'
-    ? Math.max(1, Math.floor(Number(configuredLimit) || 1))
-    : Math.max(1, Math.min(defaultLimit, unique.length));
+  const requestedAll = String(configuredLimit ?? '').toLowerCase() === 'all';
+  const limit = requestedAll
+    ? Math.max(1, unique.length)
+    : configuredLimit !== undefined && configuredLimit !== null
+      ? Math.max(1, Math.floor(Number(configuredLimit) || 1))
+      : Math.max(1, Math.min(defaultLimit, unique.length));
   const daily = unique.filter(source => source.cadence === 'diária');
   const rotating = unique.filter(source => source.cadence !== 'diária');
   const batchCount = Math.max(1, Math.ceil(rotating.length / limit));
