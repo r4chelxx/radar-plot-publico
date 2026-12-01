@@ -6,6 +6,7 @@ const {cleanText,cleanTitle,cleanSummary}=require('./editorial-text');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
 const {hasDocumentedToolFunction,isEditorialPage}=require('./tool-publication-evidence');
+const {loadRecords,projectPublicOpportunities,writePublicOpportunities}=require('./public-opportunity-projection');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
 if(!Array.isArray(source.approved))throw Error('Manifest requires approved[]');
@@ -189,6 +190,7 @@ const pacificToday=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angele
 const expired=new Set(D.opportunities.filter(record=>record.status==='aberta'&&
  /^\d{4}-\d{2}-\d{2}$/.test(record.deadline)&&
  record.deadline<(/23h59 do Pacífico/i.test(record.deadlineStatus)?pacificToday:today)).map(record=>record.id));
+const expiredIds=new Set(expired);
 const archived=expired.size;
 if(archived){
  const file=spec.opportunities.path;
@@ -213,10 +215,21 @@ function prepend(path,variable,records){
  fs.writeFileSync(path,content);
 }
 for(const [category,records] of Object.entries(insertions))prepend(spec[category].path,category,records);
+const publicPresent=[...new Set([...insertions.opportunities.map(record=>record.id),...expiredIds])];
+const publicAbsent=[...duplicateAliases];
+if(publicPresent.length||publicAbsent.length){
+ const sourceRecords=loadRecords(spec.opportunities.path,'opportunities');
+ const publicRecords=loadRecords('data/public-opportunities.js','opportunities');
+ const projected=projectPublicOpportunities(sourceRecords,publicRecords,publicPresent,publicAbsent);
+ writePublicOpportunities('data/public-opportunities.js',projected);
+}
+
 const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===rule.type)})).filter(x=>x.items.length).map(({rule,items})=>({
  date:today,type:rule.type,title:'Publicação editorial verificada — '+today,
  items:items.map(x=>({id:x.id,title:x.title})),
  detail:'Registros aprovados individualmente com documentação oficial e evidência editorial: '+items.map(x=>x.title).join('; ')+'.'
 }));
 prepend('data/changelog.js','changelog',updates);
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+const publicationResult={date:today,approved:source.approved.length,published:log.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length])),publicChanges:{present:[...Object.entries(insertions).flatMap(([category,records])=>records.map(record=>({id:record.id,category}))),...([...expiredIds].map(id=>({id,category:'opportunities'})))],absent:publicAbsent.map(id=>({id,category:'opportunities'}))}};
+if(process.env.RADAR_PUBLICATION_RESULT_PATH)fs.writeFileSync(process.env.RADAR_PUBLICATION_RESULT_PATH,JSON.stringify(publicationResult,null,2)+'\n');
+console.log(JSON.stringify(publicationResult));
