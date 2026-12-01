@@ -41,3 +41,11 @@ const frameworkText=extractEvidence(frameworkMarkup,'https://example.org/call').
 assert.match(frameworkText,/Rest & Resilience Fellowship/);
 assert.match(frameworkText,/Journalists at risk from abroad can apply/);
 assert.doesNotMatch(frameworkText,/dpr|zoom-200|data-pageId|internalState/);
+
+test('extracts JSON-LD evidence when attributes contain a greater-than sign',()=>{
+ const url='https://data.example/catalog';
+ const html='<script data-component="widget > dataset" type="application/ld+json">'+JSON.stringify({'@type':'Dataset',name:'Municipal Data',publisher:{'@type':'Organization',name:'Example Data Office'},description:'Annual records.'})+'</script>';
+ const result=extractEvidence(html,url);
+ assert.equal(result.structuredData.length,1);
+ assert.match(JSON.stringify(result.structuredData[0]),/Example Data Office/);
+});
