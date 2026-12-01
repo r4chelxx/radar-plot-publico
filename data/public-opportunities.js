@@ -1,6 +1,22 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "auto-16657c34a2c8492d",
+    "title": "RSF Berlin Fellowship 2027: Applications Now Open",
+    "org": "Reporters Without Borders (RSF) Germany",
+    "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. Please apply online starting November 15th, 2026 until December 15th, 2026. Reporters Without Borders (RSF) Germany will once again invite journalists from countries with…",
+    "type": "Fellowship",
+    "scope": "WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes.",
+    "themes": [
+      "Jornalismo"
+    ],
+    "deadline": "2026-12-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
+    "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
+  },
+  {
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",
     "org": "Pulitzer Center",
