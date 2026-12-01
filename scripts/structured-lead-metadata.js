@@ -1,4 +1,5 @@
 const {URL}=require('node:url');
+const {jsonLdScripts,scriptById}=require('./html-scripts');
 function clean(value,max=500){return String(value||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,max)}
 function isoDate(value){
  const s=clean(value,80);
@@ -20,17 +21,17 @@ function flatten(value,out=[]){
 }
 function extractStructuredMetadata(html,baseUrl){
  const items=[];
- for(const match of String(html||'').matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
-  try{items.push(...flatten(JSON.parse(match[1].trim())))}catch{}
+ for(const body of jsonLdScripts(html)){
+  try{items.push(...flatten(JSON.parse(body.trim())))}catch{}
  }
  const base=new URL(baseUrl);
  // The official catalog's SEO title is shortened; its page state contains the
  // complete identity of this exact dataset. Never use a recommendation/list item.
  if(base.hostname==='datacatalog.worldbank.org'){
   const id=base.pathname.match(/\/dataset\/(\d+)(?:\/|$)/)?.[1];
-  const next=String(html||'').match(/<script\b[^>]*id=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/i);
+  const next=scriptById(html,'__NEXT_DATA__');
   if(id&&next)try{
-   const data=JSON.parse(next[1]).props?.pageProps?.dataset;
+   const data=JSON.parse(next).props?.pageProps?.dataset;
    if(String(data?.dataset_unique_id)===id){
     const title=data.identification?.title||data.name;
     if(title)items.unshift({'@type':'Dataset',name:title,url:base.toString(),description:data.identification?.description||'',publisher:{name:'World Bank'}});

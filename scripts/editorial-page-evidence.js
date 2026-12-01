@@ -2,6 +2,7 @@
 // Extract a bounded, auditable snapshot from a public page. This is evidence input,
 // never an approval decision. Keep only fields relevant to category-specific review.
 const {cleanText}=require('./editorial-text');
+const {jsonLdScripts}=require('./html-scripts');
 const FIELDS=['@type','name','description','url','license','publisher','author','creator','provider','organizer','distribution','datePublished','dateModified','startDate','endDate','validThrough','applicationDeadline','closingDate','deadline','temporalCoverage','spatialCoverage','encodingFormat','contentUrl','applicationCategory','operatingSystem','offers','featureList','softwareVersion'];
 function decode(text){return String(text||'').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));}
 function compact(value,depth=0){
@@ -19,9 +20,9 @@ function compact(value,depth=0){
 function extractEvidence(html,baseUrl=''){
  const source=String(html||'').slice(0,500000);
  const jsonLd=[];
- for(const match of source.matchAll(/<script\b[^>]*type\s*=\s*['"]application\/ld\+json['"][^>]*>([\s\S]*?)<\/script\s*>/gi)){
+ for(const body of jsonLdScripts(source)){
   try{
-   const parsed=JSON.parse(decode(match[1]).trim());
+   const parsed=JSON.parse(decode(body).trim());
    const roots=Array.isArray(parsed)?parsed:[parsed];
    for(const root of roots){
     const values=[root,...(Array.isArray(root?.['@graph'])?root['@graph']:[])];

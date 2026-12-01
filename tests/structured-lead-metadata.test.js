@@ -1,7 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const {extractStructuredMetadata,metadataForLink}=require('../scripts/structured-lead-metadata');
 test('official catalog dataset identity overrides truncated SEO metadata only for the matching dataset',()=>{
- const html='<meta property="og:title" content="Ethiopia - High Frequency Phone Survey - World Bank..."><script id="__NEXT_DATA__" type="application/json">'+JSON.stringify({props:{pageProps:{dataset:{dataset_unique_id:'0048099',identification:{title:'Ethiopia - High Frequency Phone Survey 2020-2024'}}}}})+'</script>';
+ const html='<meta property="og:title" content="Ethiopia - High Frequency Phone Survey - World Bank..."><script data-hydration="a > b" id="__NEXT_DATA__" type="application/json">'+JSON.stringify({props:{pageProps:{dataset:{dataset_unique_id:'0048099',identification:{title:'Ethiopia - High Frequency Phone Survey 2020-2024'}}}}})+'</script>';
  const url='https://datacatalog.worldbank.org/search/dataset/0048099/ethiopia';
  assert.equal(metadataForLink(extractStructuredMetadata(html,url),url).title,'Ethiopia - High Frequency Phone Survey 2020-2024');
  const other='https://datacatalog.worldbank.org/search/dataset/9999999/other';
@@ -36,4 +36,12 @@ test('extracts OpenGraph metadata when content appears before property',()=>{
  const all=extractStructuredMetadata(html,'https://official.example/grant');
  const page=metadataForLink(all,'https://official.example/grant');
  assert.equal(page.title,'Grant 2027');assert.equal(page.description,'Official opportunity description');assert.equal(page.organization,'Official Org');
+});
+
+test('extracts JSON-LD metadata when a script attribute contains a greater-than sign',()=>{
+ const url='https://data.example/datasets/municipal-records';
+ const html='<script data-component="widget > dataset" type="application/ld+json">'+JSON.stringify({'@type':'Dataset',name:'Municipal Records',url,publisher:{'@type':'Organization',name:'Official Data Office'},description:'Annual municipal records.'})+'</script>';
+ const metadata=metadataForLink(extractStructuredMetadata(html,url),url);
+ assert.equal(metadata.title,'Municipal Records');
+ assert.equal(metadata.organization,'Official Data Office');
 });
