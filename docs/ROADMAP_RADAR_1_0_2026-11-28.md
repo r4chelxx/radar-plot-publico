@@ -137,3 +137,9 @@ O Radar só será declarado plenamente funcional depois que um ciclo agendado de
 - A extração dos links internos agora remove conteúdo executável dentro de âncoras e só expande paginação explícita de avanço, evitando seguir links “Last Page” e rótulos PrimeFaces.
 - A estimativa de primeira passagem da fila usa a capacidade efetiva reportada pela auditoria (limite configurado de até 600 por rodada), em vez do valor antigo fixo de 40.
 - A fila ainda exige revisão editorial independente; a redução de ruído e a correção da estimativa não aprovam nem publicam candidatos.
+
+
+### 2026-12-01 — extração de metadados estruturados
+- Os extratores de JSON-LD e do estado da página agora respeitam aspas em atributos `<script>`, inclusive quando um atributo contém `>`.
+- A correção cobre metadados de oportunidades, datasets e evidências editoriais e inclui regressões para JSON-LD e `__NEXT_DATA__`.
+- O objetivo é recuperar campos comprováveis, como organização, sem preencher valores por inferência nem relaxar o gate de publicação.
