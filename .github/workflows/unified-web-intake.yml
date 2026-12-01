@@ -115,6 +115,23 @@ jobs:
           node --check scripts/build-editorial-record-drafts.js
           node --check scripts/validate-editorial-record-drafts.js
           node --check scripts/editorial-page-evidence.js
+          node - <<'NODE'
+          const fs=require('node:fs');
+          const yaml=fs.readFileSync('.github/workflows/unified-web-intake.yml','utf8');
+          const start=yaml.indexOf('- name: Persist candidates on radar-state branch');
+          const end=yaml.indexOf('\n      - name:',start+1);
+          const block=yaml.slice(start,end<0?undefined:end);
+          const staged=new Map();
+          for(const match of block.matchAll(/^\s*cp scripts\/([^\s]+\.js) \/tmp\/([^\s]+\.js)\s*$/gm)){
+            staged.set(match[2],fs.readFileSync('scripts/'+match[1],'utf8'));
+          }
+          for(const [file,source] of staged){
+            for(const dependency of source.matchAll(/require\(['"]\.\/([^'"]+)['"]\)/g)){
+              const target=dependency[1]+'.js';
+              if(!staged.has(target))throw new Error('Unstaged /tmp dependency: '+file+' requires '+target);
+            }
+          }
+          NODE
       - name: Test primary-source evidence extraction
         run: node tests/editorial-page-evidence.test.js
       - name: Test category-specific editorial evidence review
@@ -323,6 +340,7 @@ jobs:
           cp scripts/lead-identity.js /tmp/lead-identity.js
           cp scripts/audit-editorial-queue.js /tmp/audit-editorial-queue.js
           cp scripts/editorial-page-evidence.js /tmp/editorial-page-evidence.js
+          cp scripts/html-scripts.js /tmp/html-scripts.js
           cp scripts/editorial-text.js /tmp/editorial-text.js
           cp scripts/structured-lead-metadata.js /tmp/structured-lead-metadata.js
           cp scripts/review-editorial-evidence.js /tmp/review-editorial-evidence.js
