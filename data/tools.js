@@ -1,6 +1,13 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "auto-5dffdac7e17f971c",
+  "name": "From broadcast news to streaming and platforms",
+  "kind": "software para análise de dados",
+  "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/broadcast-streaming-platforms-changing-landscape-news-video",
+  "desc": "Broadcast television has long been a popular format for audiences wanting to know about – and see – the biggest news stories of the day. But changes in technology and audience habits have been happening for some time now, altering the video news landscape. This year, we take a deeper dive into online news video, looking at where consumption is (and isn’t) happening. The picture may not be of much solace to traditional broadcasters, who are seeing viewership drift away. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+}, 
+{
   "id": "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e",
   "name": "FaceSeek",
   "kind": "Pesquisa reversa de imagens",
