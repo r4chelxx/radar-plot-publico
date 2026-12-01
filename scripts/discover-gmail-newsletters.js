@@ -13,11 +13,19 @@ function extract(message){
  const obviousNoise=/(?:substack\\.com\\/redirect|beehiiv\\.com\\/cdn-cgi|\\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\\.com\\/|(?:threads\\.net|youtu\\.be|youtube\\.com|t\\.me)\\/|\\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\\/)/i;
  const candidates=[];
  const anchors=[...body.matchAll(/<a\\b[^>]*href=["'](https?:\\/\\/[^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi)];
- for(const match of anchors)candidates.push({raw:match[1],context:String(match[2]).replace(/<[^>]+>/g,' ')});
- // Judge an anchored URL from its own link text. Remove complete anchors before
+ const anchorUrls=new Set();
+ for(const match of anchors){
+  candidates.push({raw:match[1],context:String(match[2]).replace(/<[^>]+>/g,' ')});
+  try{anchorUrls.add(canonical(match[1]))}catch{}
+ }
+ // A link must be judged by its own anchor text. Remove complete anchors before
  // scanning bare URLs so nearby newsletter copy cannot relabel menu/social links.
  const plainText=contextText.replace(/<a\\b[^>]*>[\\s\\S]*?<\\/a>/gi,' ');
- for(const match of plainText.matchAll(/https?:\\/\\/[^\\s<>"')]+/g))candidates.push({raw:match[0],context:plainText.slice(Math.max(0,match.index-180),match.index+220)});
+ for(const match of plainText.matchAll(/https?:\\/\\/[^\\s<>"')]+/g)){
+  let url;try{url=canonical(match[0])}catch{continue}
+  if(anchorUrls.has(url))continue;
+  candidates.push({raw:match[0],context:plainText.slice(Math.max(0,match.index-180),match.index+220)});
+ }
  const seen=new Set();
  return candidates.filter(item=>{
   let url;try{url=canonical(item.raw)}catch{return false}
