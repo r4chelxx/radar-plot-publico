@@ -231,5 +231,5 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
 }));
 prepend('data/changelog.js','changelog',updates);
 const publicationResult={date:today,approved:source.approved.length,published:log.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length])),publicChanges:{present:publicPresent,absent:publicAbsent}};
-if(process.env.RADAR_PUBLICATION_RESULT_PATH)fs.writeFileSync(process.env.RADAR_PUBLICATION_RESULT_PATH,JSON.stringify(publicationResult,null,2)+'\\n');
+if(process.env.RADAR_PUBLICATION_RESULT_PATH)fs.writeFileSync(process.env.RADAR_PUBLICATION_RESULT_PATH,JSON.stringify(publicationResult,null,2)+'\n');
 console.log(JSON.stringify(publicationResult));
