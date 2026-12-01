@@ -60,6 +60,15 @@ test('Gmail insufficient-scope 403 asks for read-only authorization',async()=>{
  assert.match(r.health[0].recommendedAction,/gmail.readonly/);
 });
 test('Gmail metadata links are unverified candidates',()=>{const r=gmail.extract({subject:'Journalism grant applications',snippet:'Apply https://example.org/grant'});assert.equal(r.length,1);assert.equal(r[0].editorialStatus,'unverified')});
+test('Gmail does not let newsletter context relabel unrelated anchored links',()=>{
+ const body='<p>Grant opportunities for journalists this week.</p><a href="https://www.linkedin.com/company/example">Follow our page</a><a href="https://forms.gle/example">Survey</a><a href="https://example.org/fellowship">2027 Fellowship: apply now</a>';
+ const results=gmail.extract({subject:'Journalism grants',body});
+ assert.deepEqual(results.map(x=>x.url),['https://example.org/fellowship']);
+});
+test('Gmail still recognizes an unlinked official URL with nearby relevant text',()=>{
+ const results=gmail.extract({subject:'Weekly digest',body:'Applications open: https://official.example/grant-2027'});
+ assert.deepEqual(results.map(x=>x.url),['https://official.example/grant-2027']);
+});
 test('Gmail keeps hidden HTML button destinations and replays older parser checkpoints once',async()=>{
  const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),crypto=require('node:crypto');
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-html-')),cursor=path.join(dir,'cursor.json');let reads=0;
