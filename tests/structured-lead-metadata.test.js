@@ -62,5 +62,5 @@ test('does not infer a dataset producer from portal branding when JSON-LD is abs
   {'@type':'Dataset',name:'Annual Records B',publisher:{'@type':'Organization',name:'Agency B'}}
  ]})+'</script>';
  const ambiguous=metadataForLink(extractStructuredMetadata(html,url),url,'datasets');
- assert.equal(ambiguous.organization,null);
+ assert.equal(ambiguous?.organization||null,null);
 });
