@@ -34,3 +34,12 @@ test('extracts data maintainer from explicit primary-page attribution',()=>{
  const facts=explicitPageFacts('<main><p>Data maintained by Coastal Research Agency.</p></main>');
  assert.equal(facts.organization,'Coastal Research Agency');
 });
+
+test('identifies an explicitly named fellowship inviter as the organizer',()=>{
+ const facts=explicitPageFacts('<main><p>Reporters Without Borders (RSF) Germany will once again invite journalists to Berlin for our annual fellowship program.</p><p>The program is funded by the Berlin Senate Department for Economic Affairs, Energy and Public Enterprises.</p></main>');
+ assert.equal(facts.organization,'Reporters Without Borders (RSF) Germany');
+});
+test('does not mistake a funder for the opportunity organizer when no organizer is named',()=>{
+ const facts=explicitPageFacts('<main><p>The fellowship program is funded by the Berlin Senate Department for Economic Affairs.</p></main>');
+ assert.equal(facts.organization,null);
+});
