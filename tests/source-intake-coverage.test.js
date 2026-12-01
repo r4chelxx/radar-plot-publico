@@ -1,5 +1,5 @@
 'use strict';
-// CI guard for the daily-cadence collector and full-catalog default.
+// CI guard for daily priorities and a bounded, complete rotation across non-daily sources.
 const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
@@ -11,11 +11,18 @@ new vm.Script(source,{filename:'scripts/source-intake.js'});
 const {sources}=loadSources();
 const daily=sources.filter(s=>s.cadence==='diária');
 assert.ok(daily.length>=20,'Daily source coverage unexpectedly dropped below 20 unique URLs');
-const full=selectSourceSweep(sources,{now:Date.UTC(2026,10,6)});
-assert.equal(full.batchCount,1,'Default daily discovery must not rotate away catalog sources');
-assert.equal(full.selectedSources.length,sources.length,'Default daily discovery must inspect every registered source');
-assert.equal(full.selected.length,full.rotating.length,'Default daily discovery must include every non-daily source');
-assert.ok(full.daily.every(s=>full.selectedSources.some(x=>x.url===s.url)),'Every daily source must be selected');
+const scheduled=selectSourceSweep(sources,{now:Date.UTC(2026,10,6)});
+assert.equal(scheduled.limit,60,'Default production sweep should inspect 60 rotating sources');
+assert.equal(scheduled.batchCount,Math.ceil(scheduled.rotating.length/60),'Every rotating source must fit within the configured cycle');
+assert.ok(scheduled.selected.length<=60,'A scheduled batch must stay within its source limit');
+assert.ok(scheduled.daily.every(s=>scheduled.selectedSources.some(x=>x.url===s.url)),'Every daily source must be selected');
+const rotated=new Set();
+for(let day=0;day<scheduled.batchCount;day++){
+  const batch=selectSourceSweep(sources,{now:Date.UTC(2026,10,6)+day*86400000});
+  for(const source of batch.selected)rotated.add(source.url);
+}
+assert.equal(rotated.size,scheduled.rotating.length,'The scheduled cycle must reach every non-daily source');
+
 const diagnostic=selectSourceSweep(sources,{limit:15,now:Date.UTC(2026,10,6)});
 assert.ok(diagnostic.selected.length<=15,'Explicit diagnostic batches may be limited');
 assert.ok(diagnostic.daily.every(s=>diagnostic.selectedSources.some(x=>x.url===s.url)),'Diagnostic batches must retain daily sources');
