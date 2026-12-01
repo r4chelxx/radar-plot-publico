@@ -6,6 +6,18 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-01",
   "items": [
     {
+      "id": "auto-e5020333d57e268f",
+      "title": "Rules and Eligibility"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Rules and Eligibility."
+}, 
+{
+  "date": "2026-12-01",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-01",
+  "items": [
+    {
       "id": "auto-16657c34a2c8492d",
       "title": "RSF Berlin Fellowship 2027: Applications Now Open"
     }
