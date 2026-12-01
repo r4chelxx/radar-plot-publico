@@ -29,6 +29,6 @@ function projectPublicOpportunities(sourceRecords,publicRecords,changedIds=[],re
  return result;
 }
 function writePublicOpportunities(file,records){
- fs.writeFileSync(file,'window.RADAR_PARTS=window.RADAR_PARTS||{};\\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(records,null,2)+';\\n');
+ fs.writeFileSync(file,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(records,null,2)+';\n');
 }
 module.exports={PRIVATE_FIELDS,loadRecords,sanitizeOpportunity,projectPublicOpportunities,writePublicOpportunities};
