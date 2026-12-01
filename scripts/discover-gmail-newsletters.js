@@ -10,9 +10,9 @@ function extract(message){
  const subject=String(message.subject||'');
  const contextText=[message.snippet||'',body].join(' ');
  const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
- const obviousNoise=/(?:substack\\.com\\/redirect|beehiiv\\.com\\/cdn-cgi|\\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\\.com\\/|(?:threads\\.net|youtu\\.be|youtube\\.com|t\\.me)\\/|\\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\\/)/i;
+ const obviousNoise=/(?:substack\.com\/redirect|beehiiv\.com\/cdn-cgi|\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\.com\/|(?:threads\.net|youtu\.be|youtube\.com|t\.me)\/|\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\/)/i;
  const candidates=[];
- const anchors=[...body.matchAll(/<a\\b[^>]*href=["'](https?:\\/\\/[^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi)];
+ const anchors=[...body.matchAll(/<a\b[^>]*href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
  const anchorUrls=new Set();
  for(const match of anchors){
   candidates.push({raw:match[1],context:String(match[2]).replace(/<[^>]+>/g,' ')});
@@ -20,8 +20,8 @@ function extract(message){
  }
  // A link must be judged by its own anchor text. Remove complete anchors before
  // scanning bare URLs so nearby newsletter copy cannot relabel menu/social links.
- const plainText=contextText.replace(/<a\\b[^>]*>[\\s\\S]*?<\\/a>/gi,' ');
- for(const match of plainText.matchAll(/https?:\\/\\/[^\\s<>"')]+/g)){
+ const plainText=contextText.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,' ');
+ for(const match of plainText.matchAll(/https?:\/\/[^\s<>"')]+/g)){
   let url;try{url=canonical(match[0])}catch{continue}
   if(anchorUrls.has(url))continue;
   candidates.push({raw:match[0],context:plainText.slice(Math.max(0,match.index-180),match.index+220)});
