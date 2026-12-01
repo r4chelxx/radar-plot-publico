@@ -45,3 +45,22 @@ test('extracts JSON-LD metadata when a script attribute contains a greater-than 
  assert.equal(metadata.title,'Municipal Records');
  assert.equal(metadata.organization,'Official Data Office');
 });
+
+test('attributes one URL-less Dataset JSON-LD node to its explicit publisher, not the portal brand',()=>{
+ const url='https://catalog.example.org/dataset/annual-records';
+ const html='<meta property="og:site_name" content="Catalog Platform"><script type="application/ld+json">'+JSON.stringify({'@graph':[{'@type':'Dataset',name:'Annual Records',description:'Annual statistical records.',publisher:{'@type':'Organization',name:'National Statistics Office'}}]})+'</script>';
+ const metadata=metadataForLink(extractStructuredMetadata(html,url),url,'datasets');
+ assert.equal(metadata.title,'Annual Records');
+ assert.equal(metadata.organization,'National Statistics Office');
+});
+test('does not infer a dataset producer from portal branding when JSON-LD is absent or ambiguous',()=>{
+ const url='https://catalog.example.org/dataset/annual-records';
+ const portal=metadataForLink(extractStructuredMetadata('<meta property="og:site_name" content="Catalog Platform">',url),url,'datasets');
+ assert.equal(portal.organization,null);
+ const html='<script type="application/ld+json">'+JSON.stringify({'@graph':[
+  {'@type':'Dataset',name:'Annual Records A',publisher:{'@type':'Organization',name:'Agency A'}},
+  {'@type':'Dataset',name:'Annual Records B',publisher:{'@type':'Organization',name:'Agency B'}}
+ ]})+'</script>';
+ const ambiguous=metadataForLink(extractStructuredMetadata(html,url),url,'datasets');
+ assert.equal(ambiguous.organization,null);
+});
