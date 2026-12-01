@@ -42,8 +42,9 @@ function relevant(label,url='',options={}){
  const toolCard=options.includeToolCards&&/glue-card|card[_-]select|tool-card|product-card/i.test(String(options.attrs||''));
  const explicitOpportunity=/grant|fellowship|bolsa|financiamento|funding|opportunit(?:y|ies)|award|prize|residen(?:cy|cies)|stipend|grantmak(?:er|ing)|competition|contest|open call|call for|chamada|edital|scholarship/i.test(text);
  const explicitDataset=/dataset|dados abertos|open data|data catalog|data portal|microdata|microdados|base de dados/i.test(text);
- const genericNavigation=/^(?:home|about|journalism|program(?:me)?s?|tools?|resources?|apply|application|read more|learn more|more|see all|view all|next|previous)$/i.test(labelText);
- const specificTool=!genericNavigation&&/tool|ferramenta|software|platform|application|library|framework|plugin|extension/i.test(text);
+ const genericNavigation=/^(?:home|about|journalism|program(?:me)?s?|tools?|resources?|apply|application|read more|learn more|more|see all|view all|next(?: page)?|previous(?: page)?|last page|search(?: site)?|skip to .*|menu|log in|sign in|register|contact|privacy|terms|cookie settings)$/i.test(labelText);
+ const specificTool=/tool|ferramenta|software|platform|application|library|framework|plugin|extension/i.test(text);
+ if(genericNavigation)return false;
  return toolCard||explicitOpportunity||explicitDataset||specificTool;
 }
 module.exports={extractLinks,selectExpansionLinks,relevant};
