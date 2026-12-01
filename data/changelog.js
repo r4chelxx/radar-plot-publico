@@ -1,830 +1,817 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
-{
-  "date": "2026-12-01",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-01",
-  "items": [
-    {
-      "id": "auto-5dffdac7e17f971c",
-      "title": "From broadcast news to streaming and platforms"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: From broadcast news to streaming and platforms."
-}, 
-{
-  "date": "2026-11-30",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-30",
-  "items": [
-    {
-  "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
-  "title": "Rest & Resilience Fellowship 2027"
-}
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de."
-}, 
-{
-  "date": "2026-11-27",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-      "title": "Journalism, Media & Communication Training - Poynter"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism, Media & Communication Training - Poynter."
-},
-{
-  "date": "2026-11-27",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e",
-      "title": "FaceSeek"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FaceSeek."
-}, 
-{
-  "date": "2026-11-27",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "auto-83e4332c60dac292",
-      "title": "John S. Knight Journalism Fellowships"
-    },
-    {
-      "id": "auto-88af5c980681b9a5",
-      "title": "IJ4EU Impact Award"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: John S. Knight Journalism Fellowships; IJ4EU Impact Award."
-},
-{
-  "date": "2026-11-27",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "auto-e277ea3c0af04e5d",
-      "title": "Reverse Image Search"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Reverse Image Search."
-}, 
-{
-  "date": "2026-11-27",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "1d3a4f475ff98df12cbe47c2a314ee3460ad77f8b3a5744ceb3cc4c8f8510584",
-      "title": "Archivarix Retrace"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Archivarix Retrace."
-}, 
-{
-  "date": "2026-11-27",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "auto-83480c8cdaeeb15d",
-      "title": "FII: Documentos: Informe Anual Estruturado"
-    },
-    {
-      "id": "auto-b2e94b570218c329",
-      "title": "FII: Documentos: Demonstrações Financeiras"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FII: Documentos: Informe Anual Estruturado; FII: Documentos: Demonstrações Financeiras."
-}, 
-{
-  "date": "2026-11-27",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-11-27",
-  "items": [
-    {
-      "id": "auto-729194d057f52cb7",
-      "title": "FII: Documentos: Informe Trimestral Estruturado"
-    },
-    {
-      "id": "auto-cc79e77c0ae52283",
-      "title": "Securitizadoras: Documentos: Informe Mensal de CRI"
-    },
-    {
-      "id": "auto-d971394f88d46707",
-      "title": "Securitizadoras: Documentos: Demonstrações Financeiras de CRI"
-    },
-    {
-      "id": "auto-dfd51aba7b86432f",
-      "title": "Securitizadoras: Documentos: Informe Mensal de Outros Títulos de Securitização"
-    },
-    {
-      "id": "auto-e3e9c4ce87628549",
-      "title": "Administradores de Carteira: Informação Cadastral"
-    },
-    {
-      "id": "auto-e7971ac46df9c109",
-      "title": "Cias Abertas: Documentos: Valores Mobiliários Negociados e Detidos"
-    },
-    {
-      "id": "auto-f35425bef92f7679",
-      "title": "Processos Sancionadores"
-    },
-    {
-      "id": "auto-f4a1c3f519f8f6ea",
-      "title": "FII: Documentos: Informe Mensal Estruturado"
-    },
-    {
-      "id": "auto-f612dfb08a219292",
-      "title": "Cias Abertas: Documentos: Formulário de Demonstrações Financeiras Padronizadas (DFP)"
-    },
-    {
-      "id": "auto-0cafceaec29768c1",
-      "title": "Cias Abertas: Documentos: Informe do Código de Governança (ICBGC)"
-    },
-    {
-      "id": "auto-26be25265da6a03e",
-      "title": "Securitizadoras: Documentos: Demonstrações Financeiras de CRA"
-    },
-    {
-      "id": "auto-33bff49dbea03538",
-      "title": "Cias Abertas: Documentos: Periódicos e Eventuais (IPE)"
-    },
-    {
-      "id": "auto-347f12fca921fdf1",
-      "title": "Administradores de FII: Informação Cadastral"
-    },
-    {
-      "id": "auto-3aeb02bb3dc220df",
-      "title": "Atos Declaratórios"
-    },
-    {
-      "id": "auto-3f3a7881d3d4bcb6",
-      "title": "Cias Abertas: Documentos: Formulário de Informações Trimestrais (ITR)"
-    },
-    {
-      "id": "auto-49725114db09f51d",
-      "title": "Securitizadoras: Documentos: Informe Mensal de CRA"
-    },
-    {
-      "id": "auto-4ea36db8277d2c6b",
-      "title": "Emissores de CEPAC: Informação Cadastral"
-    },
-    {
-      "id": "auto-523383c4bc88a78a",
-      "title": "Agentes Fiduciários: Informação Cadastral"
-    },
-    {
-      "id": "auto-6c973df3c7981d72",
-      "title": "Cias Abertas: Eventos Societários Especiais: Programa de Recompra de Ações"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FII: Documentos: Informe Trimestral Estruturado; Securitizadoras: Documentos: Informe Mensal de CRI; Securitizadoras: Documentos: Demonstrações Financeiras de CRI; Securitizadoras: Documentos: Informe Mensal de Outros Títulos de Securitização; Administradores de Carteira: Informação Cadastral; Cias Abertas: Documentos: Valores Mobiliários Negociados e Detidos; Processos Sancionadores; FII: Documentos: Informe Mensal Estruturado; Cias Abertas: Documentos: Formulário de Demonstrações Financeiras Padronizadas (DFP); Cias Abertas: Documentos: Informe do Código de Governança (ICBGC); Securitizadoras: Documentos: Demonstrações Financeiras de CRA; Cias Abertas: Documentos: Periódicos e Eventuais (IPE); Administradores de FII: Informação Cadastral; Atos Declaratórios; Cias Abertas: Documentos: Formulário de Informações Trimestrais (ITR); Securitizadoras: Documentos: Informe Mensal de CRA; Emissores de CEPAC: Informação Cadastral; Agentes Fiduciários: Informação Cadastral; Cias Abertas: Eventos Societários Especiais: Programa de Recompra de Ações."
-}, 
- 
-{
-  "date": "2026-11-24",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-24",
-  "items": [
-    {
-      "id": "auto-d245cd20c8cc5461",
-      "title": "Journalism and Media Opportunities | LinkedIn"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism and Media Opportunities | LinkedIn."
-}, 
-{
-  "date": "2026-11-20",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-11-20",
-  "items": [
-    {
-      "id": "osint-vault-data-fbi-vault",
-      "title": "Fbi Vault"
-    },
-    {
-      "id": "osint-vault-data-sec-edgar",
-      "title": "Sec Edgar"
-    },
-    {
-      "id": "osint-vault-data-uk-companies-house",
-      "title": "Uk Companies House"
-    },
-    {
-      "id": "osint-vault-data-judyrecords",
-      "title": "Judyrecords"
-    },
-    {
-      "id": "osint-vault-data-public-accountability-project",
-      "title": "Public Accountability Project"
-    },
-    {
-      "id": "osint-vault-data-osint-grid",
-      "title": "Osint Grid"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fbi Vault; Sec Edgar; Uk Companies House; Judyrecords; Public Accountability Project; Osint Grid."
-},
-{
-  "date": "2026-11-20",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-20",
-  "items": [
-    {
-      "id": "osint-vault-shademap",
-      "title": "Shademap"
-    },
-    {
-      "id": "osint-vault-crt-sh",
-      "title": "crt.sh"
-    },
-    {
-      "id": "osint-vault-certificate-transparency-apis",
-      "title": "Certificate Transparency Apis"
-    },
-    {
-      "id": "osint-vault-ripestat",
-      "title": "Ripestat"
-    },
-    {
-      "id": "osint-vault-hurricane-electric-bgp-toolkit",
-      "title": "Hurricane Electric Bgp Toolkit"
-    },
-    {
-      "id": "osint-vault-wayback-machine",
-      "title": "Wayback Machine"
-    },
-    {
-      "id": "osint-vault-tor-archive",
-      "title": "Tor Archive"
-    },
-    {
-      "id": "osint-vault-shodan",
-      "title": "Shodan"
-    },
-    {
-      "id": "osint-vault-builtwith",
-      "title": "Builtwith"
-    },
-    {
-      "id": "osint-vault-leakix",
-      "title": "Leakix"
-    },
-    {
-      "id": "osint-vault-dnsdumpster",
-      "title": "Dnsdumpster"
-    },
-    {
-      "id": "osint-vault-securitytrails",
-      "title": "Securitytrails"
-    },
-    {
-      "id": "osint-vault-censys-search",
-      "title": "Censys Search"
-    },
-    {
-      "id": "osint-vault-netlas",
-      "title": "Netlas"
-    },
-    {
-      "id": "osint-vault-domaintools-whois",
-      "title": "Domaintools Whois"
-    },
-    {
-      "id": "osint-vault-viewdns",
-      "title": "Viewdns"
-    },
-    {
-      "id": "osint-vault-ipinfo",
-      "title": "Ipinfo"
-    },
-    {
-      "id": "osint-vault-pulsedive",
-      "title": "Pulsedive"
-    },
-    {
-      "id": "osint-vault-onyphe",
-      "title": "Onyphe"
-    },
-    {
-      "id": "osint-vault-fofa",
-      "title": "Fofa"
-    },
-    {
-      "id": "osint-vault-heyutils-dns-lookup",
-      "title": "Heyutils Dns Lookup"
-    },
-    {
-      "id": "osint-vault-apify",
-      "title": "Apify"
-    },
-    {
-      "id": "osint-vault-domain-dossier",
-      "title": "Domain Dossier"
-    },
-    {
-      "id": "osint-vault-dnslytics",
-      "title": "Dnslytics"
-    },
-    {
-      "id": "osint-vault-spyonweb",
-      "title": "Spyonweb"
-    },
-    {
-      "id": "osint-vault-visualping",
-      "title": "Visualping"
-    },
-    {
-      "id": "osint-vault-pentest-tools-subdomain-finder",
-      "title": "Pentest Tools Subdomain Finder"
-    },
-    {
-      "id": "osint-vault-virustotal",
-      "title": "Virustotal"
-    },
-    {
-      "id": "osint-vault-usersearch-io",
-      "title": "Usersearch.Io"
-    },
-    {
-      "id": "osint-vault-namechk",
-      "title": "Namechk"
-    },
-    {
-      "id": "osint-vault-instant-username-search",
-      "title": "Instant Username Search"
-    },
-    {
-      "id": "osint-vault-sherlock-project",
-      "title": "Sherlock Project"
-    },
-    {
-      "id": "osint-vault-namecheckup",
-      "title": "Namecheckup"
-    },
-    {
-      "id": "osint-vault-blackbird",
-      "title": "Blackbird"
-    },
-    {
-      "id": "osint-vault-nexfil",
-      "title": "Nexfil"
-    },
-    {
-      "id": "osint-vault-socialscan",
-      "title": "Socialscan"
-    },
-    {
-      "id": "osint-vault-hunter-io",
-      "title": "Hunter.Io"
-    },
-    {
-      "id": "osint-vault-phoneinfoga",
-      "title": "Phoneinfoga"
-    },
-    {
-      "id": "osint-vault-mxtoolbox",
-      "title": "Mxtoolbox"
-    },
-    {
-      "id": "osint-vault-ignorant",
-      "title": "Ignorant"
-    },
-    {
-      "id": "osint-vault-inteltechniques-phone-tools",
-      "title": "Inteltechniques Phone Tools"
-    },
-    {
-      "id": "osint-vault-numverify",
-      "title": "Numverify"
-    },
-    {
-      "id": "osint-vault-ghunt",
-      "title": "Ghunt"
-    },
-    {
-      "id": "osint-vault-abuse-ch-malwarebazaar",
-      "title": "Abuse.Ch Malwarebazaar"
-    },
-    {
-      "id": "osint-vault-abuse-ch-urlhaus",
-      "title": "Abuse.Ch Urlhaus"
-    },
-    {
-      "id": "osint-vault-misp-threat-sharing-project",
-      "title": "Misp Threat Sharing Project"
-    },
-    {
-      "id": "osint-vault-hudson-rock-free-cybercrime",
-      "title": "Hudson Rock Free Cybercrime"
-    },
-    {
-      "id": "osint-vault-abuseipdb",
-      "title": "Abuseipdb"
-    },
-    {
-      "id": "osint-vault-urlscan-io",
-      "title": "Urlscan.Io"
-    },
-    {
-      "id": "osint-vault-greynoise",
-      "title": "Greynoise"
-    },
-    {
-      "id": "osint-vault-have-i-been-pwned",
-      "title": "Have I Been Pwned"
-    },
-    {
-      "id": "osint-vault-theharvester",
-      "title": "Theharvester"
-    },
-    {
-      "id": "osint-vault-holehe",
-      "title": "Holehe"
-    },
-    {
-      "id": "osint-vault-gitcolombo",
-      "title": "Gitcolombo"
-    },
-    {
-      "id": "osint-vault-grep-app",
-      "title": "Grep.App"
-    },
-    {
-      "id": "osint-vault-social-searcher",
-      "title": "Social Searcher"
-    },
-    {
-      "id": "osint-vault-igdatahub",
-      "title": "Igdatahub"
-    },
-    {
-      "id": "osint-vault-invid",
-      "title": "Invid"
-    },
-    {
-      "id": "osint-vault-mapillary",
-      "title": "Mapillary"
-    },
-    {
-      "id": "osint-vault-telepathy",
-      "title": "Telepathy"
-    },
-    {
-      "id": "osint-vault-who-posted-what",
-      "title": "Who Posted What"
-    },
-    {
-      "id": "osint-vault-inteltechniques-linkedin-search",
-      "title": "Inteltechniques Linkedin Search"
-    },
-    {
-      "id": "osint-vault-fotoforensics",
-      "title": "Fotoforensics"
-    },
-    {
-      "id": "osint-vault-forensically-29a-ch",
-      "title": "Forensically (29A.Ch)"
-    },
-    {
-      "id": "osint-vault-exif-tools",
-      "title": "Exif.Tools"
-    },
-    {
-      "id": "osint-vault-metadata2go",
-      "title": "Metadata2Go"
-    },
-    {
-      "id": "osint-vault-jimpl",
-      "title": "Jimpl"
-    },
-    {
-      "id": "osint-vault-metadata-remover-ai",
-      "title": "Metadata Remover Ai"
-    },
-    {
-      "id": "osint-vault-tineye",
-      "title": "Tineye"
-    },
-    {
-      "id": "osint-vault-ubikron",
-      "title": "Ubikron"
-    },
-    {
-      "id": "osint-vault-spiderfoot",
-      "title": "Spiderfoot"
-    },
-    {
-      "id": "osint-vault-maltego",
-      "title": "Maltego"
-    },
-    {
-      "id": "osint-vault-recon-ng",
-      "title": "Recon-Ng"
-    },
-    {
-      "id": "osint-vault-sentinel-hub",
-      "title": "Sentinel Hub"
-    },
-    {
-      "id": "osint-vault-privacytools-io",
-      "title": "Privacytools.Io"
-    },
-    {
-      "id": "osint-vault-neat-labs",
-      "title": "Neat Labs"
-    },
-    {
-      "id": "osint-vault-refloow-geo-forensics",
-      "title": "Refloow Geo Forensics"
-    },
-    {
-      "id": "osint-vault-frametra",
-      "title": "Frametra"
-    },
-    {
-      "id": "osint-vault-reveye-reverse-image-search",
-      "title": "Reveye Reverse Image Search"
-    },
-    {
-      "id": "osint-vault-singlefile",
-      "title": "Singlefile"
-    },
-    {
-      "id": "osint-vault-osint-framework",
-      "title": "Osint Framework"
-    },
-    {
-      "id": "osint-vault-clockedf12",
-      "title": "Clockedf12"
-    },
-    {
-      "id": "osint-vault-omerta",
-      "title": "Omertà"
-    },
-    {
-      "id": "osint-vault-telltale",
-      "title": "Telltale"
-    },
-    {
-      "id": "osint-vault-multi-search-launcher",
-      "title": "Multi-Search Launcher"
-    },
-    {
-      "id": "osint-vault-google-dork-generator",
-      "title": "Google Dork Generator"
-    },
-    {
-      "id": "osint-vault-report-composer",
-      "title": "Report Composer"
-    },
-    {
-      "id": "osint-vault-bookmarklet-library",
-      "title": "Bookmarklet Library"
-    },
-    {
-      "id": "osint-vault-notes-organizer",
-      "title": "Notes Organizer"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Shademap; crt.sh; Certificate Transparency Apis; Ripestat; Hurricane Electric Bgp Toolkit; Wayback Machine; Tor Archive; Shodan; Builtwith; Leakix; Dnsdumpster; Securitytrails; Censys Search; Netlas; Domaintools Whois; Viewdns; Ipinfo; Pulsedive; Onyphe; Fofa; Heyutils Dns Lookup; Apify; Domain Dossier; Dnslytics; Spyonweb; Visualping; Pentest Tools Subdomain Finder; Virustotal; Usersearch.Io; Namechk; Instant Username Search; Sherlock Project; Namecheckup; Blackbird; Nexfil; Socialscan; Hunter.Io; Phoneinfoga; Mxtoolbox; Ignorant; Inteltechniques Phone Tools; Numverify; Ghunt; Abuse.Ch Malwarebazaar; Abuse.Ch Urlhaus; Misp Threat Sharing Project; Hudson Rock Free Cybercrime; Abuseipdb; Urlscan.Io; Greynoise; Have I Been Pwned; Theharvester; Holehe; Gitcolombo; Grep.App; Social Searcher; Igdatahub; Invid; Mapillary; Telepathy; Who Posted What; Inteltechniques Linkedin Search; Fotoforensics; Forensically (29A.Ch); Exif.Tools; Metadata2Go; Jimpl; Metadata Remover Ai; Tineye; Ubikron; Spiderfoot; Maltego; Recon-Ng; Sentinel Hub; Privacytools.Io; Neat Labs; Refloow Geo Forensics; Frametra; Reveye Reverse Image Search; Singlefile; Osint Framework; Clockedf12; Omertà; Telltale; Multi-Search Launcher; Google Dork Generator; Report Composer; Bookmarklet Library; Notes Organizer."
-},
-{
-  "date": "2026-11-20",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-20",
-  "items": [
-    {
-      "id": "auto-bb0102a309c11199",
-      "title": "National Press Club Scholarship Opportunities - Journalism Institute"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: National Press Club Scholarship Opportunities - Journalism Institute."
-},
-{
-  "date": "2026-11-20",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-20",
-  "items": [
-    {
-      "id": "auto-af617f7cd9e07ba7",
-      "title": "RSF Berlin Fellowship Program"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: RSF Berlin Fellowship Program."
-},
-{
-  "date": "2026-11-20",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-11-20",
-  "items": [
-    {
-      "id": "manual-20261120-conectividade-na-educacao",
-      "title": "Conectividade na Educação"
-    },
-    {
-      "id": "manual-20261120-inep-taxas-rendimento",
-      "title": "INEP · taxas de rendimento"
-    },
-    {
-      "id": "manual-20261120-inep-distorcao-idade-serie",
-      "title": "INEP · distorção idade-série"
-    },
-    {
-      "id": "manual-20261120-inep-adequacao-formacao-docente",
-      "title": "INEP · adequação da formação docente"
-    },
-    {
-      "id": "manual-20261120-inep-inse",
-      "title": "INEP · Indicador de Nível Socioeconômico (INSE)"
-    },
-    {
-      "id": "manual-20261120-inep-esforco-docente",
-      "title": "INEP · esforço docente"
-    },
-    {
-      "id": "manual-20261120-inep-regularidade-docente",
-      "title": "INEP · regularidade do corpo docente"
-    },
-    {
-      "id": "manual-20261120-inep-complexidade-gestao",
-      "title": "INEP · complexidade de gestão da escola"
-    },
-    {
-      "id": "manual-20261120-inep-alunos-por-turma",
-      "title": "INEP · alunos por turma"
-    },
-    {
-      "id": "manual-20261120-inep-horas-aula",
-      "title": "INEP · horas-aula diárias"
-    },
-    {
-      "id": "manual-20261120-inep-docentes-curso-superior",
-      "title": "INEP · docentes com curso superior"
-    },
-    {
-      "id": "manual-20261120-atencao-primaria-pmmb-relatorio-historico-cadastro-cnes",
-      "title": "PMMB, histórico de cadastro no CNES"
-    },
-    {
-      "id": "manual-20261120-atencao-primaria-siaps-cadastro-individual",
-      "title": "SIAPS · cadastro individual"
-    },
-    {
-      "id": "manual-20261120-atencao-primaria-pmme-instituicoes-formadoras",
-      "title": "PMME · instituições formadoras"
-    },
-    {
-      "id": "manual-20261120-ciencia-tecnologia-dgits-controle-pcdt",
-      "title": "Controle de PCDT"
-    },
-    {
-      "id": "manual-20261120-macrorregiao-e-regiao-de-saude-municipio",
-      "title": "Macrorregião e região de saúde"
-    },
-    {
-      "id": "manual-20261120-prevencao-e-promocao-distribuicao-epi-insumo",
-      "title": "Distribuição de insumos (EPI)"
-    },
-    {
-      "id": "manual-20261120-saude-indigena-sesai-assistencia-farmaceutica",
-      "title": "SESAI · assistência farmacêutica"
-    },
-    {
-      "id": "manual-20261120-vigilancia-e-meio-ambiente-svsa-populacao-residente",
-      "title": "População residente (SVSA)"
-    },
-    {
-      "id": "manual-20261120-ibge-localidades-municipios",
-      "title": "IBGE · localidades, municípios"
-    },
-    {
-      "id": "manual-20261120-ibge-localidades-distritos",
-      "title": "IBGE · localidades, distritos"
-    },
-    {
-      "id": "manual-20261120-cnae-classes",
-      "title": "CNAE · classes"
-    },
-    {
-      "id": "manual-20261120-cnae-subclasses",
-      "title": "CNAE · subclasses"
-    },
-    {
-      "id": "manual-20261120-siconfi-dca-despesa-funcao",
-      "title": "SICONFI — API de declarações fiscais"
-    },
-    {
-      "id": "manual-20261120-ipeadata-series",
-      "title": "Ipeadata — API de séries e metadados"
-    },
-    {
-      "id": "manual-20261120-bcb-sicor-custeio-municipio",
-      "title": "SICOR — API de crédito rural"
-    },
-    {
-      "id": "manual-20261120-rio-iqar-diario",
-      "title": "Rio de Janeiro — índice diário de qualidade do ar"
-    },
-    {
-      "id": "manual-20261120-fhemig-indicadores-hospitalares",
-      "title": "FHEMIG — catálogo de indicadores hospitalares"
-    },
-    {
-      "id": "manual-20261120-iarc-monografias-classificacoes",
-      "title": "IARC — classificações das Monografias"
-    },
-    {
-      "id": "manual-20261120-siab-situacao-saude",
-      "title": "SIAB — atenção básica e Saúde da Família (1998–2015)"
-    },
-    {
-      "id": "manual-20261120-sim-obitos-fetais",
-      "title": "SIM — tabulações de mortalidade desde 1996"
-    },
-    {
-      "id": "manual-20261120-ibge-pnad-covid19",
-      "title": "PNAD COVID-19 — microdados históricos"
-    },
-    {
-      "id": "manual-20261120-ibge-censo2022-amostra",
-      "title": "Censo 2022 — acesso aos microdados da amostra"
-    },
-    {
-      "id": "manual-20261120-mte-caged-antigo",
-      "title": "MTE — microdados RAIS e CAGED"
-    },
-    {
-      "id": "manual-20261120-ibge-ipca-grupos",
-      "title": "IPCA · grupos, subgrupos e itens"
-    },
-    {
-      "id": "manual-20261120-ibge-inpc-grupos",
-      "title": "INPC · grupos, subgrupos e itens"
-    },
-    {
-      "id": "manual-20261120-ibge-ipca15-grupos",
-      "title": "IPCA-15 · grupos, subgrupos e itens"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Conectividade na Educação; INEP · taxas de rendimento; INEP · distorção idade-série; INEP · adequação da formação docente; INEP · Indicador de Nível Socioeconômico (INSE); INEP · esforço docente; INEP · regularidade do corpo docente; INEP · complexidade de gestão da escola; INEP · alunos por turma; INEP · horas-aula diárias; INEP · docentes com curso superior; PMMB, histórico de cadastro no CNES; SIAPS · cadastro individual; PMME · instituições formadoras; Controle de PCDT; Macrorregião e região de saúde; Distribuição de insumos (EPI); SESAI · assistência farmacêutica; População residente (SVSA); IBGE · localidades, municípios; IBGE · localidades, distritos; CNAE · classes; CNAE · subclasses; SICONFI — API de declarações fiscais; Ipeadata — API de séries e metadados; SICOR — API de crédito rural; Rio de Janeiro — índice diário de qualidade do ar; FHEMIG — catálogo de indicadores hospitalares; IARC — classificações das Monografias; SIAB — atenção básica e Saúde da Família (1998–2015); SIM — tabulações de mortalidade desde 1996; PNAD COVID-19 — microdados históricos; Censo 2022 — acesso aos microdados da amostra; MTE — microdados RAIS e CAGED; IPCA · grupos, subgrupos e itens; INPC · grupos, subgrupos e itens; IPCA-15 · grupos, subgrupos e itens."
-},
-{
-  "date": "2026-11-20",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-20",
-  "items": [
-    {
-      "id": "manual-20261120-pesquisa-diario-oficial-uniao",
-      "title": "Pesquisa no Diário Oficial da União"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pesquisa no Diário Oficial da União."
-},
-{
-  "date": "2026-11-18",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-18",
-  "items": [
-    {
-      "id": "auto-66644b564251d5a6",
-      "title": "Fact Check Explorer"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fact Check Explorer."
-},
-{
-  "date": "2026-11-18",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-11-18",
-  "items": [
-    {
-      "id": "auto-cf35ab1a6098d860",
-      "title": "earthkit"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: earthkit."
-},
-{
-  "date": "2026-11-18",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-11-18",
-  "items": [
-    {
-      "id": "auto-573df7014317ef17",
-      "title": "Pulitzer Center Rainforest Reporting Grant"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Rainforest Reporting Grant."
-},
+  {
+    "date": "2026-11-30",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-30",
+    "items": [
+      {
+        "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
+        "title": "Rest & Resilience Fellowship 2027"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+        "title": "Journalism, Media & Communication Training - Poynter"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism, Media & Communication Training - Poynter."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e",
+        "title": "FaceSeek"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FaceSeek."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "auto-83e4332c60dac292",
+        "title": "John S. Knight Journalism Fellowships"
+      },
+      {
+        "id": "auto-88af5c980681b9a5",
+        "title": "IJ4EU Impact Award"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: John S. Knight Journalism Fellowships; IJ4EU Impact Award."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "auto-e277ea3c0af04e5d",
+        "title": "Reverse Image Search"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Reverse Image Search."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "1d3a4f475ff98df12cbe47c2a314ee3460ad77f8b3a5744ceb3cc4c8f8510584",
+        "title": "Archivarix Retrace"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Archivarix Retrace."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "auto-83480c8cdaeeb15d",
+        "title": "FII: Documentos: Informe Anual Estruturado"
+      },
+      {
+        "id": "auto-b2e94b570218c329",
+        "title": "FII: Documentos: Demonstrações Financeiras"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FII: Documentos: Informe Anual Estruturado; FII: Documentos: Demonstrações Financeiras."
+  },
+  {
+    "date": "2026-11-27",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-11-27",
+    "items": [
+      {
+        "id": "auto-729194d057f52cb7",
+        "title": "FII: Documentos: Informe Trimestral Estruturado"
+      },
+      {
+        "id": "auto-cc79e77c0ae52283",
+        "title": "Securitizadoras: Documentos: Informe Mensal de CRI"
+      },
+      {
+        "id": "auto-d971394f88d46707",
+        "title": "Securitizadoras: Documentos: Demonstrações Financeiras de CRI"
+      },
+      {
+        "id": "auto-dfd51aba7b86432f",
+        "title": "Securitizadoras: Documentos: Informe Mensal de Outros Títulos de Securitização"
+      },
+      {
+        "id": "auto-e3e9c4ce87628549",
+        "title": "Administradores de Carteira: Informação Cadastral"
+      },
+      {
+        "id": "auto-e7971ac46df9c109",
+        "title": "Cias Abertas: Documentos: Valores Mobiliários Negociados e Detidos"
+      },
+      {
+        "id": "auto-f35425bef92f7679",
+        "title": "Processos Sancionadores"
+      },
+      {
+        "id": "auto-f4a1c3f519f8f6ea",
+        "title": "FII: Documentos: Informe Mensal Estruturado"
+      },
+      {
+        "id": "auto-f612dfb08a219292",
+        "title": "Cias Abertas: Documentos: Formulário de Demonstrações Financeiras Padronizadas (DFP)"
+      },
+      {
+        "id": "auto-0cafceaec29768c1",
+        "title": "Cias Abertas: Documentos: Informe do Código de Governança (ICBGC)"
+      },
+      {
+        "id": "auto-26be25265da6a03e",
+        "title": "Securitizadoras: Documentos: Demonstrações Financeiras de CRA"
+      },
+      {
+        "id": "auto-33bff49dbea03538",
+        "title": "Cias Abertas: Documentos: Periódicos e Eventuais (IPE)"
+      },
+      {
+        "id": "auto-347f12fca921fdf1",
+        "title": "Administradores de FII: Informação Cadastral"
+      },
+      {
+        "id": "auto-3aeb02bb3dc220df",
+        "title": "Atos Declaratórios"
+      },
+      {
+        "id": "auto-3f3a7881d3d4bcb6",
+        "title": "Cias Abertas: Documentos: Formulário de Informações Trimestrais (ITR)"
+      },
+      {
+        "id": "auto-49725114db09f51d",
+        "title": "Securitizadoras: Documentos: Informe Mensal de CRA"
+      },
+      {
+        "id": "auto-4ea36db8277d2c6b",
+        "title": "Emissores de CEPAC: Informação Cadastral"
+      },
+      {
+        "id": "auto-523383c4bc88a78a",
+        "title": "Agentes Fiduciários: Informação Cadastral"
+      },
+      {
+        "id": "auto-6c973df3c7981d72",
+        "title": "Cias Abertas: Eventos Societários Especiais: Programa de Recompra de Ações"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FII: Documentos: Informe Trimestral Estruturado; Securitizadoras: Documentos: Informe Mensal de CRI; Securitizadoras: Documentos: Demonstrações Financeiras de CRI; Securitizadoras: Documentos: Informe Mensal de Outros Títulos de Securitização; Administradores de Carteira: Informação Cadastral; Cias Abertas: Documentos: Valores Mobiliários Negociados e Detidos; Processos Sancionadores; FII: Documentos: Informe Mensal Estruturado; Cias Abertas: Documentos: Formulário de Demonstrações Financeiras Padronizadas (DFP); Cias Abertas: Documentos: Informe do Código de Governança (ICBGC); Securitizadoras: Documentos: Demonstrações Financeiras de CRA; Cias Abertas: Documentos: Periódicos e Eventuais (IPE); Administradores de FII: Informação Cadastral; Atos Declaratórios; Cias Abertas: Documentos: Formulário de Informações Trimestrais (ITR); Securitizadoras: Documentos: Informe Mensal de CRA; Emissores de CEPAC: Informação Cadastral; Agentes Fiduciários: Informação Cadastral; Cias Abertas: Eventos Societários Especiais: Programa de Recompra de Ações."
+  },
+  {
+    "date": "2026-11-24",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-24",
+    "items": [
+      {
+        "id": "auto-d245cd20c8cc5461",
+        "title": "Journalism and Media Opportunities | LinkedIn"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism and Media Opportunities | LinkedIn."
+  },
+  {
+    "date": "2026-11-20",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-11-20",
+    "items": [
+      {
+        "id": "osint-vault-data-fbi-vault",
+        "title": "Fbi Vault"
+      },
+      {
+        "id": "osint-vault-data-sec-edgar",
+        "title": "Sec Edgar"
+      },
+      {
+        "id": "osint-vault-data-uk-companies-house",
+        "title": "Uk Companies House"
+      },
+      {
+        "id": "osint-vault-data-judyrecords",
+        "title": "Judyrecords"
+      },
+      {
+        "id": "osint-vault-data-public-accountability-project",
+        "title": "Public Accountability Project"
+      },
+      {
+        "id": "osint-vault-data-osint-grid",
+        "title": "Osint Grid"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fbi Vault; Sec Edgar; Uk Companies House; Judyrecords; Public Accountability Project; Osint Grid."
+  },
+  {
+    "date": "2026-11-20",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-20",
+    "items": [
+      {
+        "id": "osint-vault-shademap",
+        "title": "Shademap"
+      },
+      {
+        "id": "osint-vault-crt-sh",
+        "title": "crt.sh"
+      },
+      {
+        "id": "osint-vault-certificate-transparency-apis",
+        "title": "Certificate Transparency Apis"
+      },
+      {
+        "id": "osint-vault-ripestat",
+        "title": "Ripestat"
+      },
+      {
+        "id": "osint-vault-hurricane-electric-bgp-toolkit",
+        "title": "Hurricane Electric Bgp Toolkit"
+      },
+      {
+        "id": "osint-vault-wayback-machine",
+        "title": "Wayback Machine"
+      },
+      {
+        "id": "osint-vault-tor-archive",
+        "title": "Tor Archive"
+      },
+      {
+        "id": "osint-vault-shodan",
+        "title": "Shodan"
+      },
+      {
+        "id": "osint-vault-builtwith",
+        "title": "Builtwith"
+      },
+      {
+        "id": "osint-vault-leakix",
+        "title": "Leakix"
+      },
+      {
+        "id": "osint-vault-dnsdumpster",
+        "title": "Dnsdumpster"
+      },
+      {
+        "id": "osint-vault-securitytrails",
+        "title": "Securitytrails"
+      },
+      {
+        "id": "osint-vault-censys-search",
+        "title": "Censys Search"
+      },
+      {
+        "id": "osint-vault-netlas",
+        "title": "Netlas"
+      },
+      {
+        "id": "osint-vault-domaintools-whois",
+        "title": "Domaintools Whois"
+      },
+      {
+        "id": "osint-vault-viewdns",
+        "title": "Viewdns"
+      },
+      {
+        "id": "osint-vault-ipinfo",
+        "title": "Ipinfo"
+      },
+      {
+        "id": "osint-vault-pulsedive",
+        "title": "Pulsedive"
+      },
+      {
+        "id": "osint-vault-onyphe",
+        "title": "Onyphe"
+      },
+      {
+        "id": "osint-vault-fofa",
+        "title": "Fofa"
+      },
+      {
+        "id": "osint-vault-heyutils-dns-lookup",
+        "title": "Heyutils Dns Lookup"
+      },
+      {
+        "id": "osint-vault-apify",
+        "title": "Apify"
+      },
+      {
+        "id": "osint-vault-domain-dossier",
+        "title": "Domain Dossier"
+      },
+      {
+        "id": "osint-vault-dnslytics",
+        "title": "Dnslytics"
+      },
+      {
+        "id": "osint-vault-spyonweb",
+        "title": "Spyonweb"
+      },
+      {
+        "id": "osint-vault-visualping",
+        "title": "Visualping"
+      },
+      {
+        "id": "osint-vault-pentest-tools-subdomain-finder",
+        "title": "Pentest Tools Subdomain Finder"
+      },
+      {
+        "id": "osint-vault-virustotal",
+        "title": "Virustotal"
+      },
+      {
+        "id": "osint-vault-usersearch-io",
+        "title": "Usersearch.Io"
+      },
+      {
+        "id": "osint-vault-namechk",
+        "title": "Namechk"
+      },
+      {
+        "id": "osint-vault-instant-username-search",
+        "title": "Instant Username Search"
+      },
+      {
+        "id": "osint-vault-sherlock-project",
+        "title": "Sherlock Project"
+      },
+      {
+        "id": "osint-vault-namecheckup",
+        "title": "Namecheckup"
+      },
+      {
+        "id": "osint-vault-blackbird",
+        "title": "Blackbird"
+      },
+      {
+        "id": "osint-vault-nexfil",
+        "title": "Nexfil"
+      },
+      {
+        "id": "osint-vault-socialscan",
+        "title": "Socialscan"
+      },
+      {
+        "id": "osint-vault-hunter-io",
+        "title": "Hunter.Io"
+      },
+      {
+        "id": "osint-vault-phoneinfoga",
+        "title": "Phoneinfoga"
+      },
+      {
+        "id": "osint-vault-mxtoolbox",
+        "title": "Mxtoolbox"
+      },
+      {
+        "id": "osint-vault-ignorant",
+        "title": "Ignorant"
+      },
+      {
+        "id": "osint-vault-inteltechniques-phone-tools",
+        "title": "Inteltechniques Phone Tools"
+      },
+      {
+        "id": "osint-vault-numverify",
+        "title": "Numverify"
+      },
+      {
+        "id": "osint-vault-ghunt",
+        "title": "Ghunt"
+      },
+      {
+        "id": "osint-vault-abuse-ch-malwarebazaar",
+        "title": "Abuse.Ch Malwarebazaar"
+      },
+      {
+        "id": "osint-vault-abuse-ch-urlhaus",
+        "title": "Abuse.Ch Urlhaus"
+      },
+      {
+        "id": "osint-vault-misp-threat-sharing-project",
+        "title": "Misp Threat Sharing Project"
+      },
+      {
+        "id": "osint-vault-hudson-rock-free-cybercrime",
+        "title": "Hudson Rock Free Cybercrime"
+      },
+      {
+        "id": "osint-vault-abuseipdb",
+        "title": "Abuseipdb"
+      },
+      {
+        "id": "osint-vault-urlscan-io",
+        "title": "Urlscan.Io"
+      },
+      {
+        "id": "osint-vault-greynoise",
+        "title": "Greynoise"
+      },
+      {
+        "id": "osint-vault-have-i-been-pwned",
+        "title": "Have I Been Pwned"
+      },
+      {
+        "id": "osint-vault-theharvester",
+        "title": "Theharvester"
+      },
+      {
+        "id": "osint-vault-holehe",
+        "title": "Holehe"
+      },
+      {
+        "id": "osint-vault-gitcolombo",
+        "title": "Gitcolombo"
+      },
+      {
+        "id": "osint-vault-grep-app",
+        "title": "Grep.App"
+      },
+      {
+        "id": "osint-vault-social-searcher",
+        "title": "Social Searcher"
+      },
+      {
+        "id": "osint-vault-igdatahub",
+        "title": "Igdatahub"
+      },
+      {
+        "id": "osint-vault-invid",
+        "title": "Invid"
+      },
+      {
+        "id": "osint-vault-mapillary",
+        "title": "Mapillary"
+      },
+      {
+        "id": "osint-vault-telepathy",
+        "title": "Telepathy"
+      },
+      {
+        "id": "osint-vault-who-posted-what",
+        "title": "Who Posted What"
+      },
+      {
+        "id": "osint-vault-inteltechniques-linkedin-search",
+        "title": "Inteltechniques Linkedin Search"
+      },
+      {
+        "id": "osint-vault-fotoforensics",
+        "title": "Fotoforensics"
+      },
+      {
+        "id": "osint-vault-forensically-29a-ch",
+        "title": "Forensically (29A.Ch)"
+      },
+      {
+        "id": "osint-vault-exif-tools",
+        "title": "Exif.Tools"
+      },
+      {
+        "id": "osint-vault-metadata2go",
+        "title": "Metadata2Go"
+      },
+      {
+        "id": "osint-vault-jimpl",
+        "title": "Jimpl"
+      },
+      {
+        "id": "osint-vault-metadata-remover-ai",
+        "title": "Metadata Remover Ai"
+      },
+      {
+        "id": "osint-vault-tineye",
+        "title": "Tineye"
+      },
+      {
+        "id": "osint-vault-ubikron",
+        "title": "Ubikron"
+      },
+      {
+        "id": "osint-vault-spiderfoot",
+        "title": "Spiderfoot"
+      },
+      {
+        "id": "osint-vault-maltego",
+        "title": "Maltego"
+      },
+      {
+        "id": "osint-vault-recon-ng",
+        "title": "Recon-Ng"
+      },
+      {
+        "id": "osint-vault-sentinel-hub",
+        "title": "Sentinel Hub"
+      },
+      {
+        "id": "osint-vault-privacytools-io",
+        "title": "Privacytools.Io"
+      },
+      {
+        "id": "osint-vault-neat-labs",
+        "title": "Neat Labs"
+      },
+      {
+        "id": "osint-vault-refloow-geo-forensics",
+        "title": "Refloow Geo Forensics"
+      },
+      {
+        "id": "osint-vault-frametra",
+        "title": "Frametra"
+      },
+      {
+        "id": "osint-vault-reveye-reverse-image-search",
+        "title": "Reveye Reverse Image Search"
+      },
+      {
+        "id": "osint-vault-singlefile",
+        "title": "Singlefile"
+      },
+      {
+        "id": "osint-vault-osint-framework",
+        "title": "Osint Framework"
+      },
+      {
+        "id": "osint-vault-clockedf12",
+        "title": "Clockedf12"
+      },
+      {
+        "id": "osint-vault-omerta",
+        "title": "Omertà"
+      },
+      {
+        "id": "osint-vault-telltale",
+        "title": "Telltale"
+      },
+      {
+        "id": "osint-vault-multi-search-launcher",
+        "title": "Multi-Search Launcher"
+      },
+      {
+        "id": "osint-vault-google-dork-generator",
+        "title": "Google Dork Generator"
+      },
+      {
+        "id": "osint-vault-report-composer",
+        "title": "Report Composer"
+      },
+      {
+        "id": "osint-vault-bookmarklet-library",
+        "title": "Bookmarklet Library"
+      },
+      {
+        "id": "osint-vault-notes-organizer",
+        "title": "Notes Organizer"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Shademap; crt.sh; Certificate Transparency Apis; Ripestat; Hurricane Electric Bgp Toolkit; Wayback Machine; Tor Archive; Shodan; Builtwith; Leakix; Dnsdumpster; Securitytrails; Censys Search; Netlas; Domaintools Whois; Viewdns; Ipinfo; Pulsedive; Onyphe; Fofa; Heyutils Dns Lookup; Apify; Domain Dossier; Dnslytics; Spyonweb; Visualping; Pentest Tools Subdomain Finder; Virustotal; Usersearch.Io; Namechk; Instant Username Search; Sherlock Project; Namecheckup; Blackbird; Nexfil; Socialscan; Hunter.Io; Phoneinfoga; Mxtoolbox; Ignorant; Inteltechniques Phone Tools; Numverify; Ghunt; Abuse.Ch Malwarebazaar; Abuse.Ch Urlhaus; Misp Threat Sharing Project; Hudson Rock Free Cybercrime; Abuseipdb; Urlscan.Io; Greynoise; Have I Been Pwned; Theharvester; Holehe; Gitcolombo; Grep.App; Social Searcher; Igdatahub; Invid; Mapillary; Telepathy; Who Posted What; Inteltechniques Linkedin Search; Fotoforensics; Forensically (29A.Ch); Exif.Tools; Metadata2Go; Jimpl; Metadata Remover Ai; Tineye; Ubikron; Spiderfoot; Maltego; Recon-Ng; Sentinel Hub; Privacytools.Io; Neat Labs; Refloow Geo Forensics; Frametra; Reveye Reverse Image Search; Singlefile; Osint Framework; Clockedf12; Omertà; Telltale; Multi-Search Launcher; Google Dork Generator; Report Composer; Bookmarklet Library; Notes Organizer."
+  },
+  {
+    "date": "2026-11-20",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-20",
+    "items": [
+      {
+        "id": "auto-bb0102a309c11199",
+        "title": "National Press Club Scholarship Opportunities - Journalism Institute"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: National Press Club Scholarship Opportunities - Journalism Institute."
+  },
+  {
+    "date": "2026-11-20",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-20",
+    "items": [
+      {
+        "id": "auto-af617f7cd9e07ba7",
+        "title": "RSF Berlin Fellowship Program"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: RSF Berlin Fellowship Program."
+  },
+  {
+    "date": "2026-11-20",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-11-20",
+    "items": [
+      {
+        "id": "manual-20261120-conectividade-na-educacao",
+        "title": "Conectividade na Educação"
+      },
+      {
+        "id": "manual-20261120-inep-taxas-rendimento",
+        "title": "INEP · taxas de rendimento"
+      },
+      {
+        "id": "manual-20261120-inep-distorcao-idade-serie",
+        "title": "INEP · distorção idade-série"
+      },
+      {
+        "id": "manual-20261120-inep-adequacao-formacao-docente",
+        "title": "INEP · adequação da formação docente"
+      },
+      {
+        "id": "manual-20261120-inep-inse",
+        "title": "INEP · Indicador de Nível Socioeconômico (INSE)"
+      },
+      {
+        "id": "manual-20261120-inep-esforco-docente",
+        "title": "INEP · esforço docente"
+      },
+      {
+        "id": "manual-20261120-inep-regularidade-docente",
+        "title": "INEP · regularidade do corpo docente"
+      },
+      {
+        "id": "manual-20261120-inep-complexidade-gestao",
+        "title": "INEP · complexidade de gestão da escola"
+      },
+      {
+        "id": "manual-20261120-inep-alunos-por-turma",
+        "title": "INEP · alunos por turma"
+      },
+      {
+        "id": "manual-20261120-inep-horas-aula",
+        "title": "INEP · horas-aula diárias"
+      },
+      {
+        "id": "manual-20261120-inep-docentes-curso-superior",
+        "title": "INEP · docentes com curso superior"
+      },
+      {
+        "id": "manual-20261120-atencao-primaria-pmmb-relatorio-historico-cadastro-cnes",
+        "title": "PMMB, histórico de cadastro no CNES"
+      },
+      {
+        "id": "manual-20261120-atencao-primaria-siaps-cadastro-individual",
+        "title": "SIAPS · cadastro individual"
+      },
+      {
+        "id": "manual-20261120-atencao-primaria-pmme-instituicoes-formadoras",
+        "title": "PMME · instituições formadoras"
+      },
+      {
+        "id": "manual-20261120-ciencia-tecnologia-dgits-controle-pcdt",
+        "title": "Controle de PCDT"
+      },
+      {
+        "id": "manual-20261120-macrorregiao-e-regiao-de-saude-municipio",
+        "title": "Macrorregião e região de saúde"
+      },
+      {
+        "id": "manual-20261120-prevencao-e-promocao-distribuicao-epi-insumo",
+        "title": "Distribuição de insumos (EPI)"
+      },
+      {
+        "id": "manual-20261120-saude-indigena-sesai-assistencia-farmaceutica",
+        "title": "SESAI · assistência farmacêutica"
+      },
+      {
+        "id": "manual-20261120-vigilancia-e-meio-ambiente-svsa-populacao-residente",
+        "title": "População residente (SVSA)"
+      },
+      {
+        "id": "manual-20261120-ibge-localidades-municipios",
+        "title": "IBGE · localidades, municípios"
+      },
+      {
+        "id": "manual-20261120-ibge-localidades-distritos",
+        "title": "IBGE · localidades, distritos"
+      },
+      {
+        "id": "manual-20261120-cnae-classes",
+        "title": "CNAE · classes"
+      },
+      {
+        "id": "manual-20261120-cnae-subclasses",
+        "title": "CNAE · subclasses"
+      },
+      {
+        "id": "manual-20261120-siconfi-dca-despesa-funcao",
+        "title": "SICONFI — API de declarações fiscais"
+      },
+      {
+        "id": "manual-20261120-ipeadata-series",
+        "title": "Ipeadata — API de séries e metadados"
+      },
+      {
+        "id": "manual-20261120-bcb-sicor-custeio-municipio",
+        "title": "SICOR — API de crédito rural"
+      },
+      {
+        "id": "manual-20261120-rio-iqar-diario",
+        "title": "Rio de Janeiro — índice diário de qualidade do ar"
+      },
+      {
+        "id": "manual-20261120-fhemig-indicadores-hospitalares",
+        "title": "FHEMIG — catálogo de indicadores hospitalares"
+      },
+      {
+        "id": "manual-20261120-iarc-monografias-classificacoes",
+        "title": "IARC — classificações das Monografias"
+      },
+      {
+        "id": "manual-20261120-siab-situacao-saude",
+        "title": "SIAB — atenção básica e Saúde da Família (1998–2015)"
+      },
+      {
+        "id": "manual-20261120-sim-obitos-fetais",
+        "title": "SIM — tabulações de mortalidade desde 1996"
+      },
+      {
+        "id": "manual-20261120-ibge-pnad-covid19",
+        "title": "PNAD COVID-19 — microdados históricos"
+      },
+      {
+        "id": "manual-20261120-ibge-censo2022-amostra",
+        "title": "Censo 2022 — acesso aos microdados da amostra"
+      },
+      {
+        "id": "manual-20261120-mte-caged-antigo",
+        "title": "MTE — microdados RAIS e CAGED"
+      },
+      {
+        "id": "manual-20261120-ibge-ipca-grupos",
+        "title": "IPCA · grupos, subgrupos e itens"
+      },
+      {
+        "id": "manual-20261120-ibge-inpc-grupos",
+        "title": "INPC · grupos, subgrupos e itens"
+      },
+      {
+        "id": "manual-20261120-ibge-ipca15-grupos",
+        "title": "IPCA-15 · grupos, subgrupos e itens"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Conectividade na Educação; INEP · taxas de rendimento; INEP · distorção idade-série; INEP · adequação da formação docente; INEP · Indicador de Nível Socioeconômico (INSE); INEP · esforço docente; INEP · regularidade do corpo docente; INEP · complexidade de gestão da escola; INEP · alunos por turma; INEP · horas-aula diárias; INEP · docentes com curso superior; PMMB, histórico de cadastro no CNES; SIAPS · cadastro individual; PMME · instituições formadoras; Controle de PCDT; Macrorregião e região de saúde; Distribuição de insumos (EPI); SESAI · assistência farmacêutica; População residente (SVSA); IBGE · localidades, municípios; IBGE · localidades, distritos; CNAE · classes; CNAE · subclasses; SICONFI — API de declarações fiscais; Ipeadata — API de séries e metadados; SICOR — API de crédito rural; Rio de Janeiro — índice diário de qualidade do ar; FHEMIG — catálogo de indicadores hospitalares; IARC — classificações das Monografias; SIAB — atenção básica e Saúde da Família (1998–2015); SIM — tabulações de mortalidade desde 1996; PNAD COVID-19 — microdados históricos; Censo 2022 — acesso aos microdados da amostra; MTE — microdados RAIS e CAGED; IPCA · grupos, subgrupos e itens; INPC · grupos, subgrupos e itens; IPCA-15 · grupos, subgrupos e itens."
+  },
+  {
+    "date": "2026-11-20",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-20",
+    "items": [
+      {
+        "id": "manual-20261120-pesquisa-diario-oficial-uniao",
+        "title": "Pesquisa no Diário Oficial da União"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pesquisa no Diário Oficial da União."
+  },
+  {
+    "date": "2026-11-18",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-18",
+    "items": [
+      {
+        "id": "auto-66644b564251d5a6",
+        "title": "Fact Check Explorer"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fact Check Explorer."
+  },
+  {
+    "date": "2026-11-18",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-11-18",
+    "items": [
+      {
+        "id": "auto-cf35ab1a6098d860",
+        "title": "earthkit"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: earthkit."
+  },
+  {
+    "date": "2026-11-18",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-11-18",
+    "items": [
+      {
+        "id": "auto-573df7014317ef17",
+        "title": "Pulitzer Center Rainforest Reporting Grant"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Rainforest Reporting Grant."
+  },
   {
     "date": "2026-11-18",
     "type": "dados",
