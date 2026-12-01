@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 'use strict';
+const test=require('node:test');
 const assert=require('node:assert/strict');
 const {extractEvidence}=require('../scripts/editorial-page-evidence');
 const sample=`<html><header>Top menu</header><nav>Navigation links</nav><main>
