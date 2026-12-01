@@ -12,6 +12,7 @@ try{
  item('grant','opportunities',{evidenceText:'Grant applications close 2099-12-31. Eligibility: who can apply is limited to journalists.',structuredData:[]}),
  item('taz-rest-resilience','opportunities',{pageTitle:'Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de',pageDescription:'Journalists at risk from abroad can apply for the Rest & Resilience program. The fellowship has been held by the taz Panter Foundation.',evidenceText:'The Rest & Resilience Fellowship 2027. Journalists at risk from abroad can apply for the program. The call for applications is now open for 2027. Application deadline: December 6, 2026 at 11:59 p.m. (CET).',structuredData:[]},'https://taz.de/taz-panterstiftung/rest-resilience-fellowship/'),
  item('structured-deadline','opportunities',{pageTitle:'Global Data Journalism Award',evidenceText:'Applications are open to journalists worldwide. Eligibility is stated on this page.',structuredData:[{'@type':'Event',name:'Global Data Journalism Award',endDate:'2099-12-31'}]}),
+ item('primary-page-deadline','opportunities',{pageTitle:'Global Data Journalism Fellowship 2027',pageDescription:'A fellowship for data journalists.',evidenceText:'The Global Data Journalism Fellowship 2027 is open. Journalists worldwide may apply. See the specific eligibility criteria for applicants.',structuredEvidence:{deadline:'2027-01-03',eligibility:'Journalists worldwide may apply',eligibilityExplicit:true,status:'aberta'},structuredData:[]}),
  item('fake-grant','opportunities',{evidenceText:'Welcome to our news blog about awards.',structuredData:[]}),
  item('generic-application-page','opportunities',{pageTitle:'How To Apply',evidenceText:'The Pulitzer Center provides grants to cover the hard costs of reporting projects. Grants are open to all journalists. DEADLINE: ROLLING. Eligibility: open to journalists worldwide.',structuredData:[]}),
  item('news-story-as-tool','tools',{pageTitle:'Google AI falsely links Auckland anaesthetic technician to drink-driving convictions',evidenceText:'window.Fusion.globalContent={"type":"story","subtype":"news","template":"story"}; Google AI uses tools to make predictions. The AI model is available online and can create content.',structuredData:[]},'https://news.example.org/nz/auckland/google-ai-falsely-links-person-to-convictions/ABC123/'),
@@ -63,6 +64,8 @@ try{
  assert.equal(taz.checks.eligibility,true);
  assert.equal(result.records.find(x=>x.id==='structured-deadline').decision,'evidence_complete_for_record_draft');
  assert.equal(result.records.find(x=>x.id==='structured-deadline').checks.deadline,'2099-12-31');
+ assert.equal(result.records.find(x=>x.id==='primary-page-deadline').decision,'evidence_complete_for_record_draft');
+ assert.equal(result.records.find(x=>x.id==='primary-page-deadline').checks.deadline,'2027-01-03');
  assert.equal(result.records.find(x=>x.id==='fake-grant').decision,'pending_more_evidence');
  assert.equal(result.records.find(x=>x.id==='generic-application-page').decision,'pending_more_evidence');
  assert.match(result.records.find(x=>x.id==='generic-application-page').missing.join(' '),/nome específico da chamada ausente/);
