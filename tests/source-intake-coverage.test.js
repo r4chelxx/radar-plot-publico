@@ -30,7 +30,7 @@ const all=selectSourceSweep(sources,{limit:'all',now:Date.UTC(2026,10,6)});
 assert.equal(all.selectedSources.length,sources.length,'SOURCE_LIMIT=all must select the complete registry');
 assert.match(source,/Promise\.all\(selectedSources\.slice\(i,i\+concurrency\)\.map\(inspect\)\)/,'Full source sweep must use bounded concurrency');
 assert.match(source,/sourceSweepComplete:results\.length===unique\.length/,'Run output must state whether the complete catalog was scanned');
-assert.match(source,/scanMode:limit>=rotating\.length\?'full-catalog':'diagnostic-rotation'/,'Run output must distinguish full and diagnostic sweeps');
+assert.ok(source.includes("scanMode:limit>=rotating.length?'full-catalog':(process.env.SOURCE_LIMIT?'diagnostic-rotation':'scheduled-rotation')"),'Run output must distinguish scheduled rotation from diagnostic limits');
 assert.match(source,/dailyFailures/);
 assert.match(source,/accessSummary/);
 assert.match(source,/const blockedSources=results\.filter\(item=>item\.httpStatus===403\|\|item\.httpStatus===429\)/);
