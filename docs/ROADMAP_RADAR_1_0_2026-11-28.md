@@ -131,3 +131,9 @@ O Radar só será declarado plenamente funcional depois que um ciclo agendado de
 - Os temas de oportunidades são inferidos pelo título e pela elegibilidade verificada, sem usar menções incidentais da descrição geral da página.
 - O merge das aprovações deduplica URLs oficiais entre campos `url`, `rules`, `apply` e `review.officialUrl`; a aprovação antiga da taz, já substituída no catálogo, foi removida do manifesto ativo. Conflitos da mesma identidade continuam bloqueados; só aliases com IDs diferentes e a mesma URL oficial são descartados.
 - A descoberta segue bloqueada por evidência insuficiente; esse lote corrige qualidade e persistência sem afrouxar os critérios editoriais.
+
+
+### 2026-11-30 — ruído de links e capacidade real
+- A extração dos links internos agora remove conteúdo executável dentro de âncoras e só expande paginação explícita de avanço, evitando seguir links “Last Page” e rótulos PrimeFaces.
+- A estimativa de primeira passagem da fila usa a capacidade efetiva reportada pela auditoria (limite configurado de até 600 por rodada), em vez do valor antigo fixo de 40.
+- A fila ainda exige revisão editorial independente; a redução de ruído e a correção da estimativa não aprovam nem publicam candidatos.

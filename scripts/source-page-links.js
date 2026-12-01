@@ -1,9 +1,25 @@
 const {URL}=require('node:url');
-function clean(s){return String(s||'').replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').replace(/\s+/g,' ').trim().slice(0,180)}
+function clean(s){
+ return String(s||'')
+  .replace(/<!--[\s\S]*?-->/g,' ')
+  .replace(/<(script|style|noscript|template)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
+  .replace(/<[^>]*>/g,' ')
+  .replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
+  .replace(/&nbsp;/gi,' ').replace(/\s+/g,' ').trim().slice(0,180);
+}
 function extractLinks(html,baseUrl){
  const out=[];const seen=new Set();
- for(const m of String(html||'').matchAll(/<a\b([^>]*)href=["']([^"']+)["']([^>]*)>([\s\S]*?)<\/a\s*>/gi)){
-  try{const url=new URL(m[2],baseUrl).toString();if(!/^https?:$/i.test(new URL(url).protocol))continue;const rawAttrs=m[1]+' '+m[3];const attrs=rawAttrs.toLowerCase();const accessible=[...rawAttrs.matchAll(/\b(?:aria-label|title)=["']([^"']+)["']/gi)].map(x=>clean(x[1])).join(' ');const label=clean(accessible+' '+m[4]);const key=url.replace(/\/$/,'');if(!seen.has(key)){seen.add(key);out.push({url,label,attrs})}}catch{}
+ const pattern=/<a\b((?:"[^"]*"|'[^']*'|[^'">])*)>([\s\S]*?)<\/a\s*>/gi;
+ for(const m of String(html||'').matchAll(pattern)){
+  try{
+   const attrs=m[1],href=attrs.match(/\bhref\s*=\s*(["'])(.*?)\1/i)?.[2];
+   if(!href)continue;
+   const url=new URL(href,baseUrl).toString();
+   if(!/^https?:$/i.test(new URL(url).protocol))continue;
+   const accessible=[...attrs.matchAll(/\b(?:aria-label|title)=["']([^"']+)["']/gi)].map(x=>clean(x[1])).join(' ');
+   const label=clean(accessible+' '+m[2]),key=url.replace(/\/$/,'');
+   if(!seen.has(key)){seen.add(key);out.push({url,label,attrs})}
+  }catch{}
  }
  return out;
 }
@@ -13,7 +29,7 @@ function selectExpansionLinks(links,baseUrl,limit=3){
   try{
    const u=new URL(x.url);if(u.hostname!==base.hostname)continue;
    const text=(x.label+' '+x.attrs).toLowerCase();
-   const pagination=/rel=["']?next|\b(next|older|more|load more|ver mais|mais oportunidades|próxim|pagina|page)\b/i.test(text);
+   const pagination=/\b(next|older|more|load more|ver mais|mais oportunidades|próxim|seguinte)\b/i.test(text);
    if(!pagination||seen.has(u.toString()))continue;
    seen.add(u.toString());out.push(u.toString());if(out.length>=limit)break;
   }catch{}
