@@ -9,6 +9,11 @@ test('recognizes relevant URL slugs even when link label is generic',()=>{
  assert.equal(relevant('Read more','https://official.example/opportunities/cega-visiting-fellowship-2027'),true);
  assert.equal(relevant('Read more','https://official.example/about'),false);
 });
+test('generic page-chrome labels do not become leads from topical URLs',()=>{
+ for(const label of ['Search site','Skip to main content','Skip to primary navigation','Next page','Cookie settings']){
+  assert.equal(relevant(label,'https://official.example/opportunities/global-journalism-fellowship-2027'),false,label);
+ }
+});
 test('generic journalism and program navigation labels do not create leads',()=>{
  for(const label of ['Journalism','Programs','Programme','Tools','Resources','Apply','Read more']){
   assert.equal(relevant(label,'https://official.example/'),false,label);
