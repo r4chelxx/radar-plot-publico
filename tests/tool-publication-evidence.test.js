@@ -27,6 +27,14 @@ test('article structured data is recognized on an otherwise generic URL', () => 
   ), true);
 });
 
+test('a Reuters Institute Digital News Report chapter cannot pass as a software tool', () => {
+  const record = {
+    name: 'From broadcast news to streaming and platforms',
+    url: 'https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/broadcast-streaming-platforms-changing-landscape-news-video'
+  };
+  assert.equal(isEditorialPage(record, { evidence: 'Explore the data. Analysis by market. Download PDF Report.' }), true);
+});
+
 test('a direct software product and documentation page remains eligible for review', () => {
   assert.equal(isEditorialPage(
     { name: 'Data Explorer', url: 'https://example.org/products/data-explorer' },

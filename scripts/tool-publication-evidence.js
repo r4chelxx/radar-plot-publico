@@ -3,6 +3,7 @@
 // A direct press/article path is strong evidence. "newsroom" alone is not:
 // usable products can serve newsrooms without being editorial pages.
 const editorialPath = /\/(?:press-releases?|articles?|blog|posts?)(?:\/|$)/i;
+const editorialReportRoute = /\/digital-news-report\/20\d{2}(?:\/|$)/i;
 const articleStructuredData = /["']@type["']\s*:\s*["'](?:NewsArticle|Article|BlogPosting|Report|ScholarlyArticle)["']/i;
 const editorialReportHeadline = /\b(?:news|research) report\s+20\d{2}\b/i;
 const editorialStoryData = /globalContent\s*=\s*\{[\s\S]{0,1400}?["']type["']\s*:\s*["']story["'][\s\S]{0,300}?["']subtype["']\s*:\s*["']news["']/i;
@@ -11,7 +12,7 @@ function isEditorialPage(record, proof = {}) {
   const url = String(record?.url || record?.rules || '');
   try {
     const parsed = new URL(url);
-    if (editorialPath.test(decodeURIComponent(parsed.pathname))) return true;
+    if (editorialPath.test(decodeURIComponent(parsed.pathname)) || editorialReportRoute.test(decodeURIComponent(parsed.pathname))) return true;
   } catch {}
 
   const evidence = String(proof?.evidence || '');
