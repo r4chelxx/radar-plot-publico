@@ -20,7 +20,8 @@ function editorialReportPage(c,title=''){
  const editorialTypes=types.length>0&&types.every(x=>/^(?:NewsArticle|Article|BlogPosting)$/i.test(x));
  return types.some(x=>/^(?:Report|ScholarlyArticle)$/i.test(x))||editorialTypes
   ||/\b(?:news|research) report\s+20\d{2}\b/i.test(text)
-  ||/\/reports?\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''));
+  ||/\/reports?\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))
+  ||/\/digital-news-report\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''));
 }
 function genericToolListing(c,title=''){
  const a=c.audit||{},value=[title,c.title||'',a.pageTitle||''].join(' ').replace(/\s*[|—–-]\s*(?:data|who|world health organization).*$/i,'').trim();

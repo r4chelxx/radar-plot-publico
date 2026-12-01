@@ -1,18 +1,6 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
-  "date": "2026-12-01",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-01",
-  "items": [
-    {
-      "id": "auto-5dffdac7e17f971c",
-      "title": "From broadcast news to streaming and platforms"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: From broadcast news to streaming and platforms."
-}, 
-{
   "date": "2026-11-30",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-11-30",
