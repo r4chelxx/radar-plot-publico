@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "auto-e5020333d57e268f",
+  "title": "Rules and Eligibility",
+  "org": "Online Journalism Awards",
+  "summary": "Review this page before starting your submission. If you have more specific questions about rules and eligibility, please contact us at awards@vip-local.vipdev.lndo.site. General Eligibility The Online Journalism Awards are open to newsrooms of all types, websites, micro sites, blogs, podcasts ... Read More",
+  "type": "Award",
+  "scope": "In categories that do not include a specific option to enter as a micro newsroom, organizations may submit under the small newsroom category. Entries must be available online for one year from date of submission. — that number must be included when determining size. If an independent creator or freelancer creates content for or that is published on another brand (e.g., a newsroom’s site), it must be submitted under that other brand and reflect its size requirements. Entries must be submitted through the online platform , which will be updated before the submission window opens. Checks must be received by June 17, 2026 or your submission may be disqualified.",
+  "themes": [
+    "Oportunidades editoriais"
+  ],
+  "fit": 6,
+  "deadline": null,
+  "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://awards.journalists.org/rules-and-eligibility/",
+  "apply": "https://awards.journalists.org/rules-and-eligibility/"
+}, 
+{
   "id": "auto-16657c34a2c8492d",
   "title": "RSF Berlin Fellowship 2027: Applications Now Open",
   "org": "The Berlin Senate Department",
