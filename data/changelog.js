@@ -1,5 +1,17 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
+{
+  "date": "2026-12-01",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-01",
+  "items": [
+    {
+      "id": "auto-16657c34a2c8492d",
+      "title": "RSF Berlin Fellowship 2027: Applications Now Open"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: RSF Berlin Fellowship 2027: Applications Now Open."
+}, 
   {
     "date": "2026-11-30",
     "type": "nova-oportunidade",
