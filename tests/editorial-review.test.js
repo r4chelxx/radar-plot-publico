@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict');
-const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process'),vm=require('node:vm');
 const script=path.resolve(__dirname,'../scripts/build-editorial-review.js');
 test('legacy source approvals use the same semantic resource check as unified intake',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-legacy-gate-'));
@@ -22,6 +22,12 @@ test('catalog duplicate-key check ignores examples in descriptions but rejects a
   const write=body=>fs.writeFileSync(dir+'/data/tools.js','window.RADAR_PARTS.tools=['+body+'];');
   write(JSON.stringify({id:'sample',name:'Software',kind:'analysis',url:'https://example.org/',desc:'Documentation example: {key: 1, key: 2}'}));
   let r=cp.spawnSync(process.execPath,[path.resolve('scripts/validate-data.js')],{cwd:dir,encoding:'utf8'});assert.equal(r.status,0,r.stdout+r.stderr);
+  const context={window:{RADAR_PARTS:{}}};vm.runInNewContext(fs.readFileSync(dir+'/data/opportunities.js','utf8'),context);
+  const expired=context.window.RADAR_PARTS.opportunities.find(x=>x.id==='un-dpoa-mtr-journalism-fellowship-2027');
+  expired.status='aberta';expired.deadline='2000-01-01';
+  fs.writeFileSync(dir+'/data/opportunities.js','window.RADAR_PARTS=window.RADAR_PARTS||{};\\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(context.window.RADAR_PARTS.opportunities)+';');
+  r=cp.spawnSync(process.execPath,[path.resolve('scripts/validate-data.js')],{cwd:dir,encoding:'utf8'});
+  assert.equal(r.status,0,r.stdout+r.stderr);assert.match(r.stdout,/WARNINGS[\\s\\S]*open status has past deadline 2000-01-01/);
   write('{"id":"one","id":"two","name":"Software","kind":"analysis","url":"https://example.org/"}');
   r=cp.spawnSync(process.execPath,[path.resolve('scripts/validate-data.js')],{cwd:dir,encoding:'utf8'});assert.notEqual(r.status,0);assert.match(r.stdout+r.stderr,/duplicate key/);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
