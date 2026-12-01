@@ -9,6 +9,13 @@ test('recognizes relevant URL slugs even when link label is generic',()=>{
  assert.equal(relevant('Read more','https://official.example/opportunities/cega-visiting-fellowship-2027'),true);
  assert.equal(relevant('Read more','https://official.example/about'),false);
 });
+test('generic journalism and program navigation labels do not create leads',()=>{
+ for(const label of ['Journalism','Programs','Programme','Tools','Resources','Apply','Read more']){
+  assert.equal(relevant(label,'https://official.example/'),false,label);
+ }
+ assert.equal(relevant('Global Journalism Fellowship 2027','https://official.example/fellowship'),true);
+ assert.equal(relevant('Journalism data tool for investigations','https://official.example/tool'),true);
+});
 
 test('does not follow external or unrelated links',()=>{
  const links=extractLinks('<a href="https://evil.example/x">Next</a><a href="/about">About</a>','https://official.example/');
