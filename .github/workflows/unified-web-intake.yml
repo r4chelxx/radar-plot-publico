@@ -122,11 +122,11 @@ jobs:
           const end=yaml.indexOf('\n      - name:',start+1);
           const block=yaml.slice(start,end<0?undefined:end);
           const staged=new Map();
-          for(const match of block.matchAll(/^\\s*cp scripts\\/([^\\s]+\\.js) \\/tmp\\/([^\\s]+\\.js)\\s*$/gm)){
+          for(const match of block.matchAll(/^\s*cp scripts\/([^\s]+\.js) \/tmp\/([^\s]+\.js)\s*$/gm)){
             staged.set(match[2],fs.readFileSync('scripts/'+match[1],'utf8'));
           }
           for(const [file,source] of staged){
-            for(const dependency of source.matchAll(/require\\(['"]\\.\\/([^'"]+)['"]\\)/g)){
+            for(const dependency of source.matchAll(/require\(['"]\.\/([^'"]+)['"]\)/g)){
               const target=dependency[1]+'.js';
               if(!staged.has(target))throw new Error('Unstaged /tmp dependency: '+file+' requires '+target);
             }
