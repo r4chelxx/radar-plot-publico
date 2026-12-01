@@ -81,8 +81,8 @@ function metadataForLink(metadata,url,category){
  if(prefixDataset)return prefixDataset;
  const datasetNodes=metadata.filter(isDataset);
  if(datasetNodes.length===1)return datasetNodes[0];
- const page=exact.find(x=>x.__pageMeta)||metadata.find(x=>x.__pageMeta);
- if(page)return {...page,organization:null};
- return exact[0]||null;
+ // Keep the exact page title/description, but never use the portal brand as dataset producer.
+ if(exact[0])return {...exact[0],organization:null};
+ return null;
 }
 module.exports={extractStructuredMetadata,metadataForLink};
