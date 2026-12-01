@@ -1,6 +1,18 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
 const {filterRejected}=require('../scripts/filter-rejected-approvals');
+test('explicit editorial URL rejections remove stale approvals even when the live catalog entry is absent',()=>{
+ const {removeExplicitEditorialRejections}=require('../scripts/filter-rejected-approvals');
+ const url='https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/broadcast-streaming-platforms-changing-landscape-news-video';
+ const result=removeExplicitEditorialRejections([
+  {category:'tools',record:{id:'stale-report',url:url+'?utm_source=newsletter'},review:{officialUrl:url}},
+  {category:'tools',record:{id:'valid-tool',url:'https://example.org/tool'}}
+ ],[{status:'rejected',url,officialUrl:url}]);
+ assert.equal(result.removed.length,1);
+ assert.equal(result.removed[0].record.id,'stale-report');
+ assert.equal(result.approved.length,1);
+ assert.equal(result.approved[0].record.id,'valid-tool');
+});
 test('filters only manifest entries rejected by the production publication gate',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-filter-test-'));
  try{
