@@ -44,7 +44,7 @@ function relevant(label,url='',options={}){
  const explicitDataset=/dataset|dados abertos|open data|data catalog|data portal|microdata|microdados|base de dados/i.test(text);
  const genericNavigation=/^(?:home|about|journalism|program(?:me)?s?|tools?|resources?|apply|application|read more|learn more|more|see all|view all|next|previous)$/i.test(labelText);
  const pageChrome=/^(?:next(?: page)?|previous(?: page)?|last page|search(?: site)?|skip to .*|menu|log in|sign in|register|contact|privacy|terms|cookie settings)$/i.test(labelText);
- const specificTool=/tool|ferramenta|software|platform|application|library|framework|plugin|extension/i.test(text);
+ const specificTool=!genericNavigation&&/tool|ferramenta|software|platform|application|library|framework|plugin|extension/i.test(text);
  if(pageChrome)return false;
  return toolCard||explicitOpportunity||explicitDataset||specificTool;
 }
