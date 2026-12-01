@@ -65,8 +65,24 @@ function extractStructuredMetadata(html,baseUrl){
   return {url,title,description,organization,deadline,eligibility,eligibilityExplicit,sourceType:item['@type']||null,distribution:item.distribution||null,encodingFormat:item.encodingFormat||null,temporalCoverage:item.temporalCoverage||null,spatialCoverage:item.spatialCoverage||null,license:item.license||null};
  }).filter(Boolean);
 }
-function metadataForLink(metadata,url){
+function metadataForLink(metadata,url,category){
  const canonical=String(url||'').replace(/\/$/,'');
- return metadata.find(x=>x.url&&x.url.replace(/\/$/,'')===canonical)||metadata.find(x=>x.url&&canonical.startsWith(x.url.replace(/\/$/,'')+'/'))||metadata.find(x=>x.__pageMeta)||null;
+ const normalized=x=>String(x.url||'').replace(/\/$/,'');
+ const exact=metadata.filter(x=>x.url&&normalized(x)===canonical);
+ const isDataset=x=>/(?:^|[,\s])Dataset(?:$|[,\s])/i.test(String(x.sourceType||''));
+ if(category!=='datasets'){
+  return exact[0]||metadata.find(x=>x.url&&canonical.startsWith(normalized(x)+'/'))||metadata.find(x=>x.__pageMeta)||null;
+ }
+ // On dataset pages, only a Dataset JSON-LD node can establish the producer.
+ // A portal's og:site_name is not proof that the portal created the dataset.
+ const exactDataset=exact.find(isDataset);
+ if(exactDataset)return exactDataset;
+ const prefixDataset=metadata.find(x=>x.url&&isDataset(x)&&canonical.startsWith(normalized(x)+'/'));
+ if(prefixDataset)return prefixDataset;
+ const datasetNodes=metadata.filter(isDataset);
+ if(datasetNodes.length===1)return datasetNodes[0];
+ const page=exact.find(x=>x.__pageMeta)||metadata.find(x=>x.__pageMeta);
+ if(page)return {...page,organization:null};
+ return exact[0]||null;
 }
 module.exports={extractStructuredMetadata,metadataForLink};
