@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-12-01T05:57:01.786Z",
+  "checkedAt": "2026-12-01T06:24:24.518Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "ok": 1409,
-    "blocked": 88,
-    "network": 106,
-    "server": 6,
+    "ok": 1407,
+    "blocked": 89,
+    "network": 110,
+    "server": 3,
     "broken": 1,
-    "persistentInconclusive": 128
+    "persistentInconclusive": 127
   },
   "diagnostics": {
     "persistentInconclusive": [
@@ -550,15 +550,6 @@
         "streak": 9,
         "networkCode": null,
         "status": 403
-      },
-      {
-        "type": "tool",
-        "id": "manual-20261120-pesquisa-diario-oficial-uniao",
-        "url": "https://www.in.gov.br/consulta",
-        "class": "server",
-        "streak": 3,
-        "networkCode": null,
-        "status": 502
       },
       {
         "type": "tool",
@@ -1929,19 +1920,6 @@
       },
       {
         "type": "tool",
-        "id": "manual-20261120-pesquisa-diario-oficial-uniao",
-        "urls": [
-          "https://www.in.gov.br/consulta"
-        ],
-        "classes": {
-          "server": 1
-        },
-        "statuses": [
-          502
-        ]
-      },
-      {
-        "type": "tool",
         "id": "govteca-participacao-assembleia-legislativa-de-minas-gerais",
         "urls": [
           "https://www.almg.gov.br/participacao/inicial"
@@ -2785,7 +2763,7 @@
       "opportunity": 22,
       "dataset": 66,
       "source": 12,
-      "tool": 28
+      "tool": 27
     },
     "byTypeAndClass": {
       "opportunity": {
@@ -2794,10 +2772,10 @@
         "network": 1
       },
       "dataset": {
-        "ok": 885,
+        "ok": 882,
         "blocked": 23,
-        "network": 102,
-        "server": 3,
+        "network": 106,
+        "server": 2,
         "broken": 1
       },
       "source": {
@@ -2806,9 +2784,9 @@
         "network": 2
       },
       "tool": {
-        "ok": 245,
-        "blocked": 28,
-        "server": 3,
+        "ok": 246,
+        "blocked": 29,
+        "server": 1,
         "network": 1
       }
     }
@@ -3115,7 +3093,6 @@
       "finalUrl": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas/",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         "TypeError:fetch failed",
         200
       ],
@@ -6514,7 +6491,7 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "ECONNRESET",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
         "AbortError:This operation was aborted",
         "TypeError:fetch failed"
@@ -7701,16 +7678,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://geocuritiba.ippuc.org.br/mapacadastral/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 11,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8661,13 +8635,15 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://prefeitura.pbh.gov.br/transparencia/mais-transparencia/obras-publicas",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 13,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9667,6 +9643,7 @@
       "finalUrl": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 12,
@@ -9707,14 +9684,13 @@
           "field": "url"
         }
       ],
-      "status": 502,
+      "status": 200,
       "finalUrl": "https://dados.mg.gov.br/dataset/hanseniase",
-      "class": "server",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        502
+        200
       ],
-      "streak": 1,
+      "streak": 8,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9804,7 +9780,6 @@
       "finalUrl": "https://tabnet.datasus.gov.br/cgi/sbucal/sb96.zip",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 13,
@@ -10568,13 +10543,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dados.pb.gov.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -10590,13 +10568,16 @@
           "field": "api"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://api.dados.pb.gov.br/swagger/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -10612,13 +10593,16 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://codata.pb.gov.br/noticias/codata-desenvolve-nova-versao-do-portal-da-transparencia-da-paraiba-lancada-pelo-governo-do-estado/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11212,7 +11196,6 @@
       "finalUrl": "https://dadosabertos.compras.gov.br/swagger-ui/index.html",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 13,
@@ -11677,7 +11660,6 @@
       "finalUrl": "https://www.transparencia.ba.gov.br/Portal",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 5,
@@ -11892,6 +11874,7 @@
       "finalUrl": "https://www.ba.gov.br/saude/suvisa/vigilancia-epidemiologica",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 13,
@@ -12054,6 +12037,7 @@
       "finalUrl": "https://biobr.saude.ba.gov.br/static/obitomaterno.php",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 3,
@@ -13180,6 +13164,7 @@
       "finalUrl": "https://overpass-turbo.eu/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 5,
@@ -14129,8 +14114,8 @@
       "finalUrl": "https://crt.sh/?q=%25",
       "class": "server",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
+        502,
+        502,
         502
       ],
       "streak": 3,
@@ -15580,16 +15565,14 @@
           "field": "url"
         }
       ],
-      "status": 502,
+      "status": 200,
       "finalUrl": "https://www.in.gov.br/consulta",
-      "class": "server",
+      "class": "ok",
       "attempts": [
-        502,
-        502,
-        502
+        200
       ],
-      "streak": 3,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "server"
     },
     {
@@ -17764,7 +17747,6 @@
       "finalUrl": "https://digga.dev/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 13,
@@ -19771,7 +19753,6 @@
       "finalUrl": "https://terrabrasilis.dpi.inpe.br/",
       "class": "ok",
       "attempts": [
-        502,
         200
       ],
       "streak": 13,
@@ -20151,7 +20132,6 @@
       "finalUrl": "https://dados.mg.gov.br/dataset/aids_hiv",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 8,
@@ -20541,13 +20521,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dados.pb.gov.br/about",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -22656,6 +22639,7 @@
       "finalUrl": "https://dados.cvm.gov.br/dataset/fii-doc-dfin",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 6,
@@ -22948,7 +22932,6 @@
       "finalUrl": "https://terrabrasilis.dpi.inpe.br/ams/",
       "class": "ok",
       "attempts": [
-        502,
         200
       ],
       "streak": 13,
@@ -23752,7 +23735,6 @@
       "finalUrl": "https://www.ba.gov.br/inema/servicos/dados-geoespaciais",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 13,
@@ -24347,7 +24329,7 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "ECONNRESET",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
         "AbortError:This operation was aborted",
         "TypeError:fetch failed"
@@ -28296,13 +28278,13 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28362,13 +28344,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://theosintvault.io/investigation-notebook",
-      "class": "ok",
+      "status": 403,
+      "finalUrl": "https://theosintvault.io/investigation-notebook.html",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28724,13 +28706,13 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 1,
+      "streak": 3,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -31978,14 +31960,13 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": 503,
+      "status": 200,
       "finalUrl": "https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md",
-      "class": "server",
+      "class": "ok",
       "attempts": [
-        503,
-        503
+        200
       ],
-      "streak": 1,
+      "streak": 4,
       "persistent": false,
       "previousClass": "ok"
     },
