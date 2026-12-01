@@ -153,3 +153,11 @@ O Radar só será declarado plenamente funcional depois que um ciclo agendado de
 - Os extratores de JSON-LD e do estado da página agora respeitam aspas em atributos `<script>`, inclusive quando um atributo contém `>`.
 - A correção cobre metadados de oportunidades, datasets e evidências editoriais e inclui regressões para JSON-LD e `__NEXT_DATA__`.
 - O objetivo é recuperar campos comprováveis, como organização, sem preencher valores por inferência nem relaxar o gate de publicação.
+
+
+### 2026-12-01 — validação após #547 e gargalos ainda abertos
+- A execução automática #46574796186 (push no commit #547) terminou tecnicamente bem, mas examinou 600 páginas, com 478 HTML (79,7%), gerou **0 aprovações automáticas** e não acrescentou novas aprovações ao catálogo. O publicador #46575359987 e a rodada agendada #46575447110 terminaram com **0 novos registros**; meta diária não atingida.
+- Na amostra, os bloqueios mais frequentes continuam sendo, para oportunidades, prazo (163), elegibilidade (120), sinal de chamada (89) e escopo (69); para datasets, produtor ausente (81); para ferramentas, evidência de categoria (117) e função (21). Os números são bloqueios de revisão, não confirmação de que cada candidato seja válido.
+- O fallback de publisher explícito em JSON-LD do #547 não reduziu o bloqueio de produtor nesta execução. Não há evidência para declarar melhora operacional; investigar a estrutura dos 81 casos antes de escolher um novo parser.
+- O workflow separado de auditoria de URLs #46566017474 terminou: 1.471 OK, 49 falhas de rede, 85 bloqueios, 4 respostas de servidor, 1 suspeita e 125 inconclusivos persistentes. Essa auditoria não substitui a busca diária nem gera publicação.
+- Pendências prioritárias: (1) inspecionar exemplos reais dos bloqueios por categoria no artefato da execução para separar dados ausentes de extração defeituosa; (2) corrigir extração de metadados só onde a evidência primária sustentar; (3) repetir uma execução automática do Radar e aferir candidatos aprovados, novos registros e meta por categoria; (4) verificar que ferramenta ou dataset falsamente classificados não entrem no catálogo. Critérios de publicação permanecem íntegros.
