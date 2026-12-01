@@ -32,7 +32,8 @@ function extractStructuredMetadata(html,baseUrl){
   if(!value||typeof value!=='object')return '';
   if(value.name)return clean(value.name,180);
   const id=String(value['@id']||'');
-  const target=byId.get(id)||byId.get(new URL(id,base).toString());
+  let target=byId.get(id);if(!target){try{target=byId.get(new URL(id,base).toString())}catch{}}
+
   return target&&target!==value?(target.name?clean(target.name,180):''):'';
  };
  // The official catalog's SEO title is shortened; its page state contains the
