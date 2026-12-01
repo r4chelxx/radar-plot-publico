@@ -17,17 +17,18 @@ function editorialText(html){
  return cleanText(match?match[1]:source,3000);
 }
 const {isoDate,explicitPageFacts}=require('./primary-page-facts');
+const {jsonLdScripts}=require('./html-scripts');
 function structuredPageFacts(html){
  const out={};
- const scripts=[...String(html||'').matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
+ const scripts=jsonLdScripts(html);
  const values=[];
  const visit=value=>{
   if(!value)return;
   if(Array.isArray(value)){value.forEach(visit);return}
   if(typeof value==='object'){values.push(value);Object.values(value).forEach(visit)}
  };
- for(const match of scripts){
-  try{visit(JSON.parse(match[1].replace(/<!--[\s\S]*?-->/g,' ').trim()))}catch{}
+ for(const body of scripts){
+  try{visit(JSON.parse(body.replace(/<!--[\s\S]*?-->/g,' ').trim()))}catch{}
  }
  const first=(keys)=>{
   for(const item of values){
