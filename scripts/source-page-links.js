@@ -37,9 +37,13 @@ function selectExpansionLinks(links,baseUrl,limit=3){
  return out;
 }
 function relevant(label,url='',options={}){
- const text=String(label||'')+' '+String(url||'');
- const path=String(url||'').replace(/^https?:\/\/[^/]+/i,'');
+ const labelText=clean(label).toLowerCase();
+ const text=labelText+' '+String(url||'');
  const toolCard=options.includeToolCards&&/glue-card|card[_-]select|tool-card|product-card/i.test(String(options.attrs||''));
- return toolCard||/grant|fellowship|bolsa|financiamento|funding|opportunit(?:y|ies)|award|prize|residen(?:cy|cies)|stipend|grantmak(?:er|ing)|journalis(?:m|t)|program(?:me)?|competition|contest|open call|call for|chamada|edital|application|apply|dataset|dados abertos|open data|tool|ferramenta|award|prize|scholarship/i.test(text)||/(?:grant|fellowship|scholarship|funding|call-for|open-call|edital|bolsa|premio|prize)/i.test(path);
+ const explicitOpportunity=/grant|fellowship|bolsa|financiamento|funding|opportunit(?:y|ies)|award|prize|residen(?:cy|cies)|stipend|grantmak(?:er|ing)|competition|contest|open call|call for|chamada|edital|scholarship/i.test(text);
+ const explicitDataset=/dataset|dados abertos|open data|data catalog|data portal|microdata|microdados|base de dados/i.test(text);
+ const genericNavigation=/^(?:home|about|journalism|program(?:me)?s?|tools?|resources?|apply|application|read more|learn more|more|see all|view all|next|previous)$/i.test(labelText);
+ const specificTool=!genericNavigation&&/tool|ferramenta|software|platform|application|library|framework|plugin|extension/i.test(text);
+ return toolCard||explicitOpportunity||explicitDataset||specificTool;
 }
 module.exports={extractLinks,selectExpansionLinks,relevant};
