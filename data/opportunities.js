@@ -759,51 +759,56 @@ window.RADAR_PARTS.opportunities=[
     ]
   },
   {
-    "id": "un-dpoa-mtr-journalism-fellowship-2027",
-    "title": "ONU — DPoA MTR Journalism Fellowship 2027",
-    "org": "United Nations / UN-OHRLLS",
-    "summary": "Fellowship com viagem e diárias para jornalistas nacionais de 44 países menos desenvolvidos cobrirem revisão do Programa de Ação de Doha em março de 2027.",
-    "type": "Fellowship de cobertura internacional",
-    "themes": [
-      "Desenvolvimento sustentável",
-      "Jornalismo internacional",
-      "Mudanças climáticas",
-      "Políticas públicas",
-      "Nações Unidas"
-    ],
-    "scope": "Apenas nacionais dos 44 países classificados pela ONU como Least Developed Countries (LDC); Brasil não elegível",
-    "deadline": "2026-11-30",
-    "deadlineStatus": "Página e homepage oficiais indicam 30/11/2026, mas cronograma interno menciona 19/11; confirmar imediatamente no formulário antes de candidatar-se",
-    "eligibility": "restrita",
-    "fit": 4,
-    "status": "aberta",
-    "value": "Viagem aérea econômica, diárias para hospedagem e alimentação, acesso a briefings; valor monetário não fixado",
-    "duration": "Cobertura da revisão de 25 a 27/03/2027; entregas até 30/04/2027",
-    "modality": "Fellowship presencial em Doha, Catar, com orientação e três produtos jornalísticos",
-    "documents": [
-      "Biografia até 300 palavras",
-      "Duas amostras de trabalhos publicados, ao menos uma sobre desenvolvimento",
-      "Proposta de reportagem até 400 palavras"
-    ],
-    "restrictions": [
-      "Nacionalidade de um dos 44 países menos desenvolvidos listados no edital; jornalistas brasileiros não elegíveis por nacionalidade brasileira",
-      "Pelo menos dois anos de experiência profissional em jornalismo",
-      "Jornalista freelancer ou vinculado a veículo com trabalhos publicados",
-      "Compromisso com três reportagens antes, durante e após o encontro; viagem sujeita a visto e credenciamento"
-    ],
-    "rules": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship",
-    "apply": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship",
-    "verified": "2026-10-31",
-    "desc": "O edital oficial informa prazo de 30/11, mas a tabela de marcos do próprio site menciona 19/11 para o período de chamada. Recomendável tratar 19/11 como alerta antecipado e confirmar no formulário; elegibilidade estritamente limitada aos 44 LDCs.",
-    "discoveryUrl": "https://www.un.org/ohrlls/",
-    "verificationHistory": [
-      {
-        "date": "2026-10-31",
-        "status": "aberta",
-        "source": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship"
-      }
-    ]
-  },
+  "id": "un-dpoa-mtr-journalism-fellowship-2027",
+  "title": "ONU — DPoA MTR Journalism Fellowship 2027",
+  "org": "United Nations / UN-OHRLLS",
+  "summary": "Fellowship com viagem e diárias para jornalistas nacionais de 44 países menos desenvolvidos cobrirem revisão do Programa de Ação de Doha em março de 2027.",
+  "type": "Fellowship de cobertura internacional",
+  "themes": [
+    "Desenvolvimento sustentável",
+    "Jornalismo internacional",
+    "Mudanças climáticas",
+    "Políticas públicas",
+    "Nações Unidas"
+  ],
+  "scope": "Apenas nacionais dos 44 países classificados pela ONU como Least Developed Countries (LDC); Brasil não elegível",
+  "deadline": "2026-11-30",
+  "deadlineStatus": "Inscrições encerradas em 30/11/2026, conforme a página e a homepage oficiais.",
+  "eligibility": "restrita",
+  "fit": 4,
+  "status": "encerrada",
+  "value": "Viagem aérea econômica, diárias para hospedagem e alimentação, acesso a briefings; valor monetário não fixado",
+  "duration": "Cobertura da revisão de 25 a 27/03/2027; entregas até 30/04/2027",
+  "modality": "Fellowship presencial em Doha, Catar, com orientação e três produtos jornalísticos",
+  "documents": [
+    "Biografia até 300 palavras",
+    "Duas amostras de trabalhos publicados, ao menos uma sobre desenvolvimento",
+    "Proposta de reportagem até 400 palavras"
+  ],
+  "restrictions": [
+    "Nacionalidade de um dos 44 países menos desenvolvidos listados no edital; jornalistas brasileiros não elegíveis por nacionalidade brasileira",
+    "Pelo menos dois anos de experiência profissional em jornalismo",
+    "Jornalista freelancer ou vinculado a veículo com trabalhos publicados",
+    "Compromisso com três reportagens antes, durante e após o encontro; viagem sujeita a visto e credenciamento"
+  ],
+  "rules": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship",
+  "apply": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship",
+  "verified": "2026-12-01",
+  "desc": "O edital oficial informa prazo de 30/11, mas a tabela de marcos do próprio site menciona 19/11 para o período de chamada. Recomendável tratar 19/11 como alerta antecipado e confirmar no formulário; elegibilidade estritamente limitada aos 44 LDCs. Inscrições encerradas em 30/11/2026, segundo a fonte oficial.",
+  "discoveryUrl": "https://www.un.org/ohrlls/",
+  "verificationHistory": [
+    {
+      "date": "2026-10-31",
+      "status": "aberta",
+      "source": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "encerrada",
+      "source": "https://www.un.org/ohrlls/content/dpoa-mtr-journalism-fellowship"
+    }
+  ]
+},
   {
     "id": "eu-journalism-partnerships-pluralism-2027",
     "title": "União Europeia — Journalism Partnerships: Pluralism 2027",
@@ -897,49 +902,54 @@ window.RADAR_PARTS.opportunities=[
     ]
   },
   {
-    "id": "cfr-edward-r-murrow-press-fellowship-2027-28",
-    "title": "CFR — Edward R. Murrow Press Fellowship 2027–28",
-    "org": "Council on Foreign Relations (CFR)",
-    "summary": "Bolsa presencial de dez meses para correspondente internacional ou editor sênior com cidadania norte-americana; apoio de US$ 100 mil e verba modesta de viagem.",
-    "type": "Fellowship de jornalismo internacional",
-    "themes": [
-      "Jornalismo internacional",
-      "Política externa",
-      "Investigação",
-      "Pesquisa"
-    ],
-    "scope": "Estados Unidos — somente cidadãos norte-americanos",
-    "deadline": "2026-11-30",
-    "deadlineStatus": "Confirmado pela página oficial: 30/11/2026; formulário apresenta fechamento em 01/12/2026 05h UTC",
-    "eligibility": "restrita",
-    "fit": 4,
-    "status": "aberta",
-    "value": "US$ 100.000 de estipêndio e apoio modesto para viagem",
-    "duration": "10 meses, a partir de setembro de 2027",
-    "modality": "Presencial em Nova York ou Washington, ao menos quatro dias por semana",
-    "documents": [
-      "Proposta de pesquisa sobre política externa ou questão global",
-      "Informações biográficas, educacionais e profissionais",
-      "Duas cartas de apoio"
-    ],
-    "restrictions": [
-      "Cidadania dos EUA obrigatória",
-      "Histórico distinguido como correspondente internacional ou editor em mídia amplamente disponível nos EUA",
-      "Preferência por profissionais seniores; apenas uma bolsa por ano"
-    ],
-    "rules": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship",
-    "apply": "https://apply.cfr.org/submit",
-    "verified": "2026-10-31",
-    "desc": "Fellowship restrita a cidadãos dos EUA com trajetória destacada em cobertura internacional. A seleção é competitiva e presencial; não é elegível para jornalistas sem cidadania norte-americana.",
-    "discoveryUrl": "https://grantsforjournalists.com/grant/edward-r-murrow-press-fellowship",
-    "verificationHistory": [
-      {
-        "date": "2026-10-31",
-        "status": "aberta",
-        "source": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship"
-      }
-    ]
-  },
+  "id": "cfr-edward-r-murrow-press-fellowship-2027-28",
+  "title": "CFR — Edward R. Murrow Press Fellowship 2027–28",
+  "org": "Council on Foreign Relations (CFR)",
+  "summary": "Bolsa presencial de dez meses para correspondente internacional ou editor sênior com cidadania norte-americana; apoio de US$ 100 mil e verba modesta de viagem.",
+  "type": "Fellowship de jornalismo internacional",
+  "themes": [
+    "Jornalismo internacional",
+    "Política externa",
+    "Investigação",
+    "Pesquisa"
+  ],
+  "scope": "Estados Unidos — somente cidadãos norte-americanos",
+  "deadline": "2026-11-30",
+  "deadlineStatus": "A página do CFR informa 30/11/2026; o formulário oficial informa encerramento em 01/12/2026 às 05:00 UTC (02:00 na Bahia). Status monitorado durante essa diferença de horário.",
+  "eligibility": "restrita",
+  "fit": 4,
+  "status": "monitorar",
+  "value": "US$ 100.000 de estipêndio e apoio modesto para viagem",
+  "duration": "10 meses, a partir de setembro de 2027",
+  "modality": "Presencial em Nova York ou Washington, ao menos quatro dias por semana",
+  "documents": [
+    "Proposta de pesquisa sobre política externa ou questão global",
+    "Informações biográficas, educacionais e profissionais",
+    "Duas cartas de apoio"
+  ],
+  "restrictions": [
+    "Cidadania dos EUA obrigatória",
+    "Histórico distinguido como correspondente internacional ou editor em mídia amplamente disponível nos EUA",
+    "Preferência por profissionais seniores; apenas uma bolsa por ano"
+  ],
+  "rules": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship",
+  "apply": "https://apply.cfr.org/submit",
+  "verified": "2026-12-01",
+  "desc": "Fellowship restrita a cidadãos dos EUA com trajetória destacada em cobertura internacional. A página do CFR lista prazo de 30/11/2026; o formulário oficial segue aberto até 01/12/2026 às 05:00 UTC (02:00 na Bahia).",
+  "discoveryUrl": "https://grantsforjournalists.com/grant/edward-r-murrow-press-fellowship",
+  "verificationHistory": [
+    {
+      "date": "2026-10-31",
+      "status": "aberta",
+      "source": "https://www.cfr.org/fellowships/edward-r-murrow-press-fellowship"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "monitorar",
+      "source": "https://apply.cfr.org/submit/365854/2027-28-edward-r-murrow-press-fellowship"
+    }
+  ]
+},
   {
     "id": "mozilla-foundation-fellowships-2027-28",
     "title": "Mozilla Foundation — Fellowships 2027–28",
@@ -1212,54 +1222,59 @@ window.RADAR_PARTS.opportunities=[
     ]
   },
   {
-    "id": "vital-impacts-environmental-photography-2027",
-    "title": "Vital Impacts — Environmental Photography Fellowships 2027",
-    "org": "Vital Impacts",
-    "summary": "Uma bolsa de US$ 20 mil e seis de US$ 5 mil para projetos documentais fotográficos de longo prazo sobre meio ambiente, conservação e soluções comunitárias; dez mentorias adicionais.",
-    "type": "Fellowship / bolsa de fotografia documental",
-    "themes": [
-      "Meio ambiente",
-      "Fotojornalismo",
-      "Conservação",
-      "Biodiversidade",
-      "Comunidades",
-      "Narrativas visuais"
-    ],
-    "scope": "Internacional",
-    "deadline": "2026-11-30",
-    "deadlineStatus": "confirmado (horário exato não especificado na página consultada)",
-    "eligibility": "elegível",
-    "fit": 8,
-    "status": "aberta",
-    "value": "Uma bolsa de US$ 20.000; seis bolsas de US$ 5.000; dez mentorias sem bolsa informada",
-    "duration": "Projetos desenvolvidos ao longo de 2027, com acompanhamento editorial e mentoria",
-    "modality": "Fellowship para projeto de fotografia documental",
-    "documents": [
-      "Portfólio de até 20 fotografias JPEG, organizado em um ou dois trabalhos",
-      "Sinopse do projeto em 25 palavras",
-      "Proposta de projeto em até 500 palavras",
-      "Biografia de até 1.500 caracteres",
-      "Concordância com código de ética e termos"
-    ],
-    "restrictions": [
-      "Projetos documentais fotográficos ambientais de longo prazo com foco em soluções e relações sustentadas com comunidades",
-      "A experiência de publicação anterior não é exigida",
-      "Taxa de inscrição de US$ 25; isenção para candidatos de países em desenvolvimento ou por dificuldade financeira, mediante solicitação",
-      "Não usar IA generativa para criar ou alterar materialmente conteúdo fotográfico"
-    ],
-    "rules": "https://vitalimpacts.org/pages/the-vital-impacts-environmental-photography-grant",
-    "apply": "https://site.picter.com/vital-impacts-environmental-photography-fellowship-2027",
-    "verified": "2026-10-23",
-    "desc": "Edital internacional para fotógrafos documentais que já tenham relação significativa com as comunidades e questões ambientais retratadas. A organização confirma uma bolsa de US$ 20 mil, seis de US$ 5 mil e dez mentorias, com prazo de 30/11/2026. Taxa de US$ 25 com isenções previstas. Conferir horário final no formulário e termos completos antes de enviar.",
-    "discoveryUrl": "https://www.sej.org/calendar/deadline-vital-impacts-environmental-photography-fellowships-and-mentorships",
-    "verificationHistory": [
-      {
-        "date": "2026-10-23",
-        "status": "aberta",
-        "source": "https://vitalimpacts.org/pages/the-vital-impacts-environmental-photography-grant"
-      }
-    ]
-  },
+  "id": "vital-impacts-environmental-photography-2027",
+  "title": "Vital Impacts — Environmental Photography Fellowships 2027",
+  "org": "Vital Impacts",
+  "summary": "Uma bolsa de US$ 20 mil e seis de US$ 5 mil para projetos documentais fotográficos de longo prazo sobre meio ambiente, conservação e soluções comunitárias; dez mentorias adicionais.",
+  "type": "Fellowship / bolsa de fotografia documental",
+  "themes": [
+    "Meio ambiente",
+    "Fotojornalismo",
+    "Conservação",
+    "Biodiversidade",
+    "Comunidades",
+    "Narrativas visuais"
+  ],
+  "scope": "Internacional",
+  "deadline": "2026-11-30",
+  "deadlineStatus": "Inscrições encerradas em 30/11/2026, conforme a página oficial da organização.",
+  "eligibility": "elegível",
+  "fit": 8,
+  "status": "encerrada",
+  "value": "Uma bolsa de US$ 20.000; seis bolsas de US$ 5.000; dez mentorias sem bolsa informada",
+  "duration": "Projetos desenvolvidos ao longo de 2027, com acompanhamento editorial e mentoria",
+  "modality": "Fellowship para projeto de fotografia documental",
+  "documents": [
+    "Portfólio de até 20 fotografias JPEG, organizado em um ou dois trabalhos",
+    "Sinopse do projeto em 25 palavras",
+    "Proposta de projeto em até 500 palavras",
+    "Biografia de até 1.500 caracteres",
+    "Concordância com código de ética e termos"
+  ],
+  "restrictions": [
+    "Projetos documentais fotográficos ambientais de longo prazo com foco em soluções e relações sustentadas com comunidades",
+    "A experiência de publicação anterior não é exigida",
+    "Taxa de inscrição de US$ 25; isenção para candidatos de países em desenvolvimento ou por dificuldade financeira, mediante solicitação",
+    "Não usar IA generativa para criar ou alterar materialmente conteúdo fotográfico"
+  ],
+  "rules": "https://vitalimpacts.org/pages/the-vital-impacts-environmental-photography-grant",
+  "apply": "https://site.picter.com/vital-impacts-environmental-photography-fellowship-2027",
+  "verified": "2026-12-01",
+  "desc": "Edital internacional para fotógrafos documentais que já tenham relação significativa com as comunidades e questões ambientais retratadas. A organização confirma uma bolsa de US$ 20 mil, seis de US$ 5 mil e dez mentorias, com prazo de 30/11/2026. Taxa de US$ 25 com isenções previstas. Conferir horário final no formulário e termos completos antes de enviar. Inscrições encerradas em 30/11/2026, segundo a fonte oficial.",
+  "discoveryUrl": "https://www.sej.org/calendar/deadline-vital-impacts-environmental-photography-fellowships-and-mentorships",
+  "verificationHistory": [
+    {
+      "date": "2026-10-23",
+      "status": "aberta",
+      "source": "https://vitalimpacts.org/pages/the-vital-impacts-environmental-photography-grant"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "encerrada",
+      "source": "https://vitalimpacts.org/pages/the-vital-impacts-environmental-photography-grant"
+    }
+  ]
+},
   {
     "id": "ipys-transnational-investigations-2026",
     "title": "IPYS — Financiamento de investigações transnacionais 2026",
