@@ -152,7 +152,8 @@ function review(c){
   checks.callSignal=(!genericPage||!!namedCall)&&(verifiedOpportunityEvidence||actionableOpportunity(callTitle,text))&&!/newsletter|podcast|directory|portfolio/i.test(title);
   if(genericPage&&!namedCall)missing.push('nome específico da chamada ausente; página genérica de inscrição não pode ser publicada como oportunidade');
   const pageDeadline=String(a.structuredEvidence?.deadline||'');
-  const pageDeadlineDate=/^\\d{4}-\\d{2}-\\d{2}$/.test(pageDeadline)&&new Date(pageDeadline+'T00:00:00Z').toISOString().slice(0,10)===pageDeadline?pageDeadline:null;
+  const pageDeadlineTime=/^\d{4}-\d{2}-\d{2}$/.test(pageDeadline)?Date.parse(pageDeadline+'T00:00:00Z'):NaN;
+  const pageDeadlineDate=Number.isFinite(pageDeadlineTime)&&new Date(pageDeadlineTime).toISOString().slice(0,10)===pageDeadline?pageDeadline:null;
   checks.deadline=deadlineDates(text,checks.callSignal).find(d=>d>=today)||pageDeadlineDate||structuredDeadline(docs); if(checks.deadline&&checks.deadline<today)checks.deadline=null;
   const extractedEligibility=a.structuredEvidence?.eligibilityExplicit===true&&String(a.structuredEvidence.eligibility||'').trim().length>=20;
   const applicantCanApply=/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}\b(?:can|may)\s+(?:apply|enter|participate|submit)\b|\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}\b(?:podem|poderão)\s+(?:se candidatar|se inscrever|participar|enviar)\b/i.test(text);
