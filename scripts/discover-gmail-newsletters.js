@@ -52,7 +52,7 @@ function extract(message){
  const anchorUrls=new Set();
  for(const match of anchors){
   const fallback=String(match[2]).replace(/<[^>]+>/g,' ');
-  const label=nearbyHeading(body,match.index,fallback)||fallback;
+  const label=isSubstackRedirect(match[1])?(nearbyHeading(body,match.index,fallback)||fallback):fallback;
   candidates.push({raw:match[1],context:label,title:label});
   try{anchorUrls.add(canonical(match[1]))}catch{}
  }
@@ -72,7 +72,7 @@ function extract(message){
   if(!/^https:\/\//.test(url)||(!isSubstackRedirect(url)&&obviousNoise.test(url))||seen.has(url))return false;
   if(!relevant.test(item.context)&&!relevant.test(url))return false;
   seen.add(url);return true;
- }).map(item=>({url:canonical(item.raw),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:'uncategorized',sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
+ }).map(item=>({url:canonical(item.raw),...(isSubstackRedirect(item.raw)?{redirectUrl:new URL(item.raw).toString()}:{}),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:'uncategorized',sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
 }
 async function collect(fetcher=fetch,env=process.env){
  const health={source:'Gmail Radar PLOT',status:'unconfigured',items:0,coverageStatus:'unavailable'};
@@ -154,8 +154,10 @@ async function collect(fetcher=fetch,env=process.env){
    if(!allowed.test(subject+' '+(item.snippet||'')+' '+body))continue;
    for(const candidate of extract({subject,snippet:item.snippet,body})){
     let lead=candidate;
-    if(isSubstackRedirect(candidate.url)){
-     try{const destination=await resolveSubstackRedirect(candidate.url,fetcher);if(destination)lead={...candidate,url:destination}}catch{}
+    if(candidate.redirectUrl){
+     let destination=null;
+     try{destination=await resolveSubstackRedirect(candidate.redirectUrl,fetcher)}catch{}
+     lead={...candidate,url:destination||candidate.url};delete lead.redirectUrl;
     }
     if(!seen.has(lead.url)){seen.add(lead.url);leads.push(lead)}
    }
