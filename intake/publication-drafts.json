@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T09:00:56.866Z",
-  "sourceQueueUpdatedAt": "2026-12-01T09:00:48.669Z",
+  "generatedAt": "2026-12-02T09:03:59.162Z",
+  "sourceQueueUpdatedAt": "2026-12-02T09:03:42.480Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 5,
-    "drafts": 5,
+    "eligibleForDrafting": 4,
+    "drafts": 4,
     "byCategory": {
-      "opportunities": 3,
+      "opportunities": 2,
       "datasets": 2,
       "tools": 0
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 2,
+      "opportunities": 1,
       "datasets": 2,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 2
+        "org": 1
       },
       "datasets": {
         "org": 2
@@ -28,6 +28,63 @@
     }
   },
   "drafts": [
+    {
+      "schemaVersion": 1,
+      "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.tableau.com/community/iron-viz",
+        "discoveryProviders": [
+          "Data Visualization Society"
+        ],
+        "pageTitle": "Iron Viz | 2027 Qualifiers Now Open",
+        "checkedAt": "2026-12-02T09:03:42.480Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-18",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Iron Viz | 2027 Qualifiers Now Open | Tableau Skip to content Submit your entry 1. Download Tableau Desktop You must create your visualization with Tableau Desktop. Download and install the free version, Tableau Desktop Public Edition. Download now 2. Create a Tableau Public profile Vizzes must be published on Tableau Public to be considered as valid contest entries. Create a profile 3. Tell a data story Find any data that’s relevant to the theme and start storytelling — it’s your time to shine! Prep your data 4. Send it Publish your work on Tableau Public and submit a link to your visualization by Monday, January 18, 2027 at 11:59 a.m. PT. Submit now While Tableau Data Apps aren’t eligible for Iron Viz submissions, get ready to put your Data Apps skills to the test in a big way in the future — stay tuned! Find your 'why.' It’s not just about winning or comparing your viz to others. Build something you love, challenge your skills, and try something new. There are countless reasons to enter—and the community has your back. You won’t regret it. CJ Mayes Tableau Visionary and Iron Viz Finalist, London, UK 2026 Food and drink View food and drink vizzes 2025 Entertainment View entertainment vizzes 2024 Love View love vizzes Browse the Iron Viz gallery Design Visual elements add meaning and understanding Interactivity and layout are user-friendly, instructed/specified, and purposeful Charts clearly present the data and contribute to the story Charts contain a title, summary, and/or caption Accessible design: colorblind/low vision (contrast) friendly palette, limited use of images to convey text, 12pt+ font size Analysis Viz topic aligns with contest theme Dataset and calculations appear to be accurate and clean Analysis illustrates profound insights grasped from visualizations Analysis supports the storytelling Analysis mostly produced within Tableau Analysis highlights a broad range of Tableau capabilities Storytelling Clear, engaging storytelling Story flows through visualizations and guides consumers from question to insight Visualizations and animations support the narrative Presents a unique idea or perspective The story’s complexities elevate the vizzes Storytelling captures and maintains interest from start to finish What is Iron Viz? Iron Viz is the world’s largest data visualization competition. Three worthy contestants will advance from the qualifier round to the stage at Tableau Conference 2027. The viz wizzes will compete LIVE in front of a global audience, racing the clock to tell a compelling and awe-inspiring story in 20 minutes using the same data set. What is the theme? And when is the submission deadline? This year’s Iron Viz Qualifier theme is Time . All qualifier submissions are due by Monday, January 18, 2027 at 11:59 a.m. PT. What are the terms of participation? Please review the Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules for the full terms and conditions, and note that all entries must be native Tableau workbooks (data apps are not permitted). Can I submit a Data App for Iron Viz? No. Tableau Data Apps are not permitted for the Iron Viz competition. All entries must be built natively in Tableau Desktop or Tableau Desktop Public Edition and published as a standard workbook to your Tableau Public profile. That said, we love seeing what you’re building! A new way to put those data apps skills to the test is in the works — stay tuned for updates. How many entries per person? Participation is limited to one entry per person. Can I use any data? Yes, you can use any data that’s interesting to you and germane to this year’s theme of time . See tips for how to prepare your data for submission. Am I required to make my dataset(s) or viz downloadable? Yes. In order for our judges to thoroughly review your workbook and calculations, you must keep workbook downloads enabled on Tableau Public. Who can I contact if I’m having issues with Tableau Public? Post in the #tableau-public channel in the Tableau Community Slack to get peer advice or email public@tableau.com. How is the winner chosen? A panel of volunteer community judges will evaluate all submissions based on the following criteria: Design Storytelling Analysis Analysis will be the tiebreaker in case two vizzes have the same overall score. Should the Analysis score also be tied, the judges will make a final decision. Why isn’t my country included in the list of eligible countries for participation? Country eligibility is governed by local contest laws and U.S. trade regulations, which restrict us from awarding prizes in certain jurisdictions. How is the Iron Viz: Student Edition different from Iron Viz? Iron Viz: Student Edition is now integrated into the main Global Qualifiers as a Top-Scoring Student recognition category. Students compete under the exact same rules and self-sourced data requirements as everyone else, and are eligible if they meet the Official Contest Rules and are enrolled at an accredited higher-education institution. Submit your entry Install Tableau Desktop Free Edition",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://www.tableau.com/products/public/download",
+            "label": "Get Tableau for free"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+        "title": "Iron Viz | 2027 Qualifiers Now Open",
+        "org": null,
+        "summary": "The 2027 Iron Viz Qualifiers have officially begun. Submit your time-themed viz to enter in the world’s largest data visualization competition.",
+        "type": "contest",
+        "scope": "Submit now While Tableau Data Apps aren’t eligible for Iron Viz submissions, get ready to put your Data Apps skills to the test in a big way in the future — stay tuned! Create a Tableau Public profile Vizzes must be published on Tableau Public to be considered as valid contest entries. Please review the Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules for the full terms and conditions, and note that all entries must be native Tableau workbooks (data apps are not permitted). All entries must be built natively in Tableau Desktop or Tableau Desktop Public Edition and published as a standard workbook to your Tableau Public profile. Why isn’t my country included in the list of eligible countries for participation?",
+        "themes": [
+          "Oportunidades editoriais"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-18",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.tableau.com/community/iron-viz",
+        "apply": "https://www.tableau.com/community/iron-viz"
+      },
+      "missingFields": [
+        "org"
+      ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
     {
       "schemaVersion": 1,
       "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
@@ -40,7 +97,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "Journalism, Media & Communication Training - Poynter",
-        "checkedAt": "2026-12-01T05:25:04.891Z",
+        "checkedAt": "2026-12-02T09:03:42.480Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -121,7 +178,7 @@
         "url": "https://www.hydrosheds.org/hydrosheds-core-downloads",
         "discoveryProviders": [],
         "pageTitle": "Download HydroSHEDS Core Products",
-        "checkedAt": "2026-12-01T00:06:53.873Z",
+        "checkedAt": "2026-12-02T09:03:42.480Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -188,7 +245,7 @@
         "api": null,
         "docs": "https://www.hydrosheds.org/hydrosheds-core-downloads",
         "limitations": "A página consultada não detalha todas as limitações, a atualização e a qualidade do recurso; conferir documentação e licença antes do uso editorial.",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-02",
         "url": "https://www.hydrosheds.org/hydrosheds-core-downloads",
         "description": "This page provides data downloads for HydroSHEDS core raster data products."
       },
@@ -208,7 +265,7 @@
         "url": "https://docs.isric.org/globaldata/soilgrids/index.html",
         "discoveryProviders": [],
         "pageTitle": "SoilGrids - global gridded soil information – SoilGrids Documentation",
-        "checkedAt": "2026-12-01T00:06:53.873Z",
+        "checkedAt": "2026-12-02T09:03:42.480Z",
         "httpStatus": 200,
         "contentType": "text/html"
       },
@@ -250,165 +307,9 @@
         "api": "https://files.isric.org/soilgrids/latest/data/",
         "docs": "https://docs.isric.org/globaldata/soilgrids/index.html",
         "limitations": "A página consultada não detalha todas as limitações, a atualização e a qualidade do recurso; conferir documentação e licença antes do uso editorial.",
-        "lastChecked": "2026-11-30",
+        "lastChecked": "2026-12-02",
         "url": "https://docs.isric.org/globaldata/soilgrids/index.html",
         "description": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses."
-      },
-      "missingFields": [
-        "org"
-      ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "3fdc210f2cc913ed66c48ee3e0d76d5698974e22b2160aa54997f1323b2bf870",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-        "discoveryProviders": [
-          "Opportunity Desk"
-        ],
-        "pageTitle": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de",
-        "checkedAt": "2026-12-01T05:31:54.124Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2026-12-06",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de taz Panter Foundation Call for Applications – The Rest & Resilience Fellowship 2027 Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015. Apply now Call for Applications – Details The Rest & Resilience Fellowship is a program of the taz Panter Foundation, which has been held annually since 2015. The call for applications is now open for 2027. Application deadline: December 6, 2026, at 11:59 p.m. (CET) Planned fellowship period in Berlin: May 1 – October 31, 2027 WHO WE ARE The taz Panter Foundation supports critical journalists as well as the civic engagement of independent initiatives in Germany and worldwide, in close cooperation with the daily newspaper taz THE FELLOWSHIP We invite two journalists from countries with restricted press and information freedoms to Berlin for a six-month stay. During their time in Berlin, the media professionals can take a break from their daily responsibilities, recover from difficult working conditions, and broaden their personal and professional horizons. At the end of the six months, the fellows return to their home countries with renewed energy and new perspectives to continue their journalistic work. If they wish, participants may withdraw completely from public life. However, the fellowship includes various workshops for professional development and networking, and participation in these is strongly recommended. In addition, the stay in Berlin offers the opportunity to connect with international journalists from around the world, get to know German newsrooms, attend language courses, and—if desired—receive individual psychosocial counseling. COSTS COVERED BY THE PROGRAM Visa and travel costs Furnished apartment in Berlin Travel health insurance for the six-month stay in Berlin A monthly budget to cover living expenses for each of the six months Psychological support Workshops (e.g., digital security training, stress management) Professional journalistic and/or personal development opportunities PLANNED FELLOWSHIP PERIOD The stay in Berlin is limited to six months. The anticipated fellowship period is from May 1 to October 31, 2027. REQUIREMENTS FOR A SUCCESSFUL APPLICATION Suitability for the program. Applicants should have a clear idea of how the six-month fellowship in Berlin will positively impact their current work situation. Note: The fellowship is intended to support personal development and, if applicable, career realignment; journalists should be able to return to their home countries with refreshed energy and new perspectives. Several years of professional experience as a journalist Please note: Although the work of human rights activists is highly valuable, we are unable to invite individuals who are not professional journalists. A personal risk profile due to journalistic work, or difficult working conditions caused by external risk factors Documented English language skills. Applicants must be able to communicate well in a professional context. A passport valid for at least twelve more months at the time of application (or applicants must be able to renew it independently). A state of health compatible with long-distance travel and a six-month stay abroad, as well as sufficient independence to manage daily life in a foreign environment. Ability and willingness to return to the home country after the fellowship. Please note: Applications from journalists who cannot return to their home country due to the political situation or their personal risk cannot be considered. This is primarily because German authorities do not issue visas without the possibility of return. We actively seek to promote diversity and encourage candidates from a wide variety of backgrounds to apply. APPLICATION DOCUMENTS Your application must include the following documents: The completed and signed application form, including: A curriculum vitae (CV) A motivation letter (1 page) explaining why you are applying for the Rest & Resilience Fellowship If you are unable to register and complete the form, please contact us at: rest.resilience@taz.de No applications will be accepted after the deadline. The application deadline is December 6, 2026, at 11:59 p.m. (CET). INFORMATION SESSION (FAQs) There will be an open information session online on Wednesday November 18, 2026 from 14:30 to 15:30 p.m. (CET) . If you would like to join, please follow this link: https://meet.jit.si/Rest_Resilience_2027_FAQs No need to register. DATA PROTECTION We process your information solely to handle your request. The data will be deleted once it is no longer required for processing or if you submit a request for deletion. Legal requirements may prevent immediate deletion in some cases. Further information about data processing, the legal basis, and your rights can be found in our data protection notices. The Rest & Resilience Fellowship is conducted in close collaboration with RSF. To directly apply to next year's RSF BERLIN FELLOWSHIP PROGRAM: EMPOWERING & PROTECTING JOURNALISTS IN THE DIGITAL FIELD, please visit their online application portal: https://www.reporter-ohne-grenzen.de/stipendien Details zu Ausschreibung Das Rest & Resilience Stipendium ist ein Programm der taz Panter Stiftung, das seit 2015 jährlich stattfindet. Für das Jahr 2027 ist die Ausschreibung jetzt öffentlich. Bewerbungsschluss: 6. Dezember 2026, um 23:59 Uhr (MEZ) Geplanter Stipendiums Zeitraum in Berlin: 1. Mai – 31. Oktober 2027. WER WIR SIND Die taz Panter Stiftung unterstützt kritische Journalist:innen sowie das gesellschaftliche Engagement unabhängiger Initiativen in Deutschland und weltweit in enger Zusammenarbeit mit der tageszeitung (taz). DAS STIPENDIUM Wir laden zwei Journalist:innen aus Ländern mit eingeschränkter Presse- und Informationsfreiheit für einen auf sechs Monate begrenzten Zeitraum nach Berlin ein. Während ihres Aufenthalts nehmen sich die Medienschaffenden eine Auszeit von ihren täglichen Verpflichtungen, um sich von ihren schwierigen Arbeitsbedingungen zu erholen und ihren persönlichen und beruflichen Horizont zu erweitern. Am Ende der sechs Monate kehren die Stipendiat:innen mit neuer Energie und neuen Perspektiven in ihre Heimatländer zurück, um ihre journalistische Arbeit fortzusetzen. Wenn sie es wünschen, können sich die Teilnehmer:innen vollständig aus dem öffentlichen Leben zurückziehen. Allerdings werden im Rahmen der Stipendien verschiedene Workshops zur Fortbildung und Vernetzung angeboten, deren Teilnahme dringend empfohlen wird. Darüber hinaus bietet der Aufenthalt in Berlin die Möglichkeit, sich mit internationalen Journalist:innen aus aller Welt auszutauschen, deutsche Redaktionen kennenzulernen, Sprachkurse zu belegen und auf Wunsch individuelle psychosoziale Beratung in Anspruch zu nehmen. DIESE KOSTEN ÜBERNEHMEN WIR Visum und Reisekosten Möblierte Wohnung in Berlin Reisekrankenversicherung für die sechs Monate in Berlin Ein monatliches Budget zur Deckung der Lebenshaltungskosten für jeden der sechs Monate Psychologische Unterstützung Workshops (z.B. zum digitalen Sicherheitstraining, Stressmanagement) Professionelle journalistische und/oder persönliche Weiterbildungsmöglichkeiten VORGESEHENE AUFENTHALTSZEITRAUM Der Aufenthalt in Berlin ist auf sechs Monate begrenzt. Der voraussichtliche Zeitraum für die Stipendien ist vom 1. Mai bis 31. Oktober 2027 VORAUSSETZUNGEN FÜR EINE ERFOLGREICHE BEWERBUNG Die Bewerber:innen haben eine konkrete Vorstellung davon, wie sich das sechsmonatige Stipendium in Berlin positiv auf ihre aktuelle Arbeitssituation auswirken kann. Hinweis: Das Stipendium soll der persönlichen Weiterentwicklung und ggf. der beruflichen Neuorientierung dienen; die Journalist:innen können mit neuen Sichtweisen und aufgetankter Energie in ihre Heimatländer zurückkehren. Mehrjährige Berufserfahrung als professioneller Journalist:in Bitte beachten Sie: Obwohl die Arbeit von Menschenrechtsaktivisten sehr wertvoll ist, können wir Personen, die keine professionellen Journalisten sind, nicht einladen. Persönliches Bedrohungsprofil aufgrund der journalistischen Arbeit oder schwierige Arbeitsbedingungen aufgrund externer Risikofaktoren Nachgewiesene Kenntnisse der englischen Sprache. Die Bewerber:innen müssen in der Lage sein, sich in einem beruflichen Kontext gut zu verständigen. Ein Reisepass, der zum Zeitpunkt der Bewerbung noch mindestens zwölf Monate gültig ist (oder selbstständig neu beantragt/verlängert werden kann). Ein Gesundheitszustand, der eine längere Reise und den sechsmonatigen Aufenthalt im Gastland erlaubt, sowie eine ausreichende Selbstständigkeit, um die alltäglichen Angelegenheiten in einem fremden Umfeld allein zu bewältigen. Fähigkeit und Bereitschaft, nach der Stipendienlaufzeit in das Herkunftsland zurückzukehren. Bitte beachten Sie: Bewerbungen von Journalist:innen, die aufgrund der politischen Lage oder ihrer eigenen Bedrohungssituation nicht in ihr Heimatland zurückkehren können, können im Bewerbungsverfahren leider nicht berücksichtigt werden. Dies liegt vor allem daran, dass ohne Rückkehrmöglichkeit kein Visum von den deutschen Behörden ausgestellt wird. Wir bemühen uns aktiv um eine Vielfalt von Bewerber:innen und ermutigen Kandidat:innen mit unterschiedlichsten Hintergründen, sich zu bewerben. BEWERBUNGSUNTERLAGEN Ihre Bewerbung muss die folgenden Dokumente enthalten: Das ausgefüllte und unterschriebene Antragsformular, inklusive: Ein tabellarischer Lebenslauf (Curriculum Vitae). Ein Motivationsschreiben (1-2 Seiten), in dem Sie erklären, warum Sie sich für das Rest & Resilience Fellowship bewerben. Sollten Sie nicht in der Lage sein, sich zu registrieren und das Formular auszufüllen, kontaktieren Sie uns bitte über: rest.resilience@taz.de Nach Ablauf der Frist werden keine Bewerbungen mehr angenommen. Die Bewerbungsfrist endet am 6. Dezember 2026 um 23:59 Uhr (MEZ). FAQs ONLINE VERANSTALTUNG Am Mittwoch, dem 18. November 2026, findet von 14:30 bis 15:30 Uhr (MEZ) eine offene Online-Informationsveranstaltung statt. Wenn Sie daran teilnehmen möchten, folgen Sie bitte diesem Link: https://meet.jit.si/Rest_Resilience_2027_FAQs Eine Anmeldung ist nicht erforderlich. DATENSCHUTZ Wir verarbeiten Ihre Eingaben nur, um Ihre Anfrage bearbeiten zu können. Die Daten werden gelöscht, wenn sie für die Bearbeitung nicht mehr erforderlich sind oder wenn Sie einen Antrag auf Löschung stellen. Gesetzliche Bestimmungen können einer sofortigen Löschung entgegenstehen. Weitere Informationen über die Verarbeitung Ihrer Daten, die Rechtsgrundlage und Ihre Rechte finden Sie in unseren Datenschutzhinweisen. Das Rest & Resilience Fellowship wird in enger Zusammenarbeit mit RSF durchgeführt. Um sich direkt für das RSF BERLIN FELLOWSHIP PROGRAM: EMPOWERING & PROTECTING JOURNALISTS IN THE DIGITAL FIELD im nächsten Jahr zu bewerben, besuchen Sie bitte das Online-Bewerbungsportal: https://www.reporter-ohne-grenzen.de/stipendien Fragen? Wir helfen Ihnen gerne weiter Das Stiftungsteam freut sich auf Ihre Kontaktaufnahme. taz panterstiftung Mo-Fr, 9-17 Uhr Telefon +49 (0) 30 25 902 -213 E-Mail stiftung@taz.de Postanschrift Friedrichstraße 21 10969 Berlin Thank you for your application. You will receive a summary of your application via email. You have aborted the process. We will be happy to answer any questions you may have at rest.resilience@taz.de . An error has occurred. Please try again later. If the problem persists, please contact us at rest.resilience@taz.de Zurück zu taz.de",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "url": "https://taz.de/",
-            "publisher": {
-              "@type": "NewsMediaOrganization",
-              "name": "TAZ Verlags- und Vertriebs GmbH",
-              "url": "https://taz.de/"
-            }
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "Product",
-            "name": "taz Panter Foundation:  Call for Applications – The Rest & Resilience Fellowship 2027",
-            "description": "Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
-            "offers": {
-              "@type": "Offer",
-              "url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-            }
-          },
-          {
-            "@type": "ContactPoint",
-            "description": "Das Stiftungsteam freut sich auf Ihre Kontaktaufnahme.",
-            "url": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://taz.de/abo/taz-digital-download/!v=cc10271f-4e70-40eb-babd-65117b993b88/",
-            "label": "Downloads für Abonnierende"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "3fdc210f2cc913ed66c48ee3e0d76d5698974e22b2160aa54997f1323b2bf870",
-        "title": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de",
-        "org": null,
-        "summary": "Journalists at risk from abroad can apply for the &#34;Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
-        "type": "Fellowship",
-        "scope": "Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de taz Panter Foundation Call for Applications – The Rest & Resilience Fellowship 2027 Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. Applicants must be able to communicate well in a professional context. A passport valid for at least twelve more months at the time of application (or applicants must be able to renew it independently).",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2026-12-06",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-        "apply": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-      },
-      "missingFields": [
-        "org"
-      ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
-        "discoveryProviders": [
-          "Opportunity Desk"
-        ],
-        "pageTitle": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-        "checkedAt": "2026-12-01T05:31:54.124Z",
-        "httpStatus": 200,
-        "contentType": "text/html;charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2026-12-07",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS 0 Call for Applications: JAWS 2027 Health Journalism Fellowship Oct 20 Written by Journalism & Women Symposium Application deadline: Monday, December 7, 2026 $4,000 reporting stipend Early career U.S. journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship . This unique opportunity includes a $4,000 stipend, workshops, mentoring and more! The fellowship is open* to women and individuals who identify as women with 2 to 7 years of professional journalism experience. This fellowship, made possible with support from The Commonwealth Fund, is in keeping with JAWS’ mission to advance the professional empowerment and personal growth of women in journalism and advocate for more inclusive coverage of the diverse experiences and cultures that comprise our society. Learn from veteran health journalists/mentors and outside experts while you report and produce an in-depth project on a key component of healthcare, including but not limited to: Health equity/disparities Cost and quality of care Healthcare coverage and access Women’s health/women’s reproductive health Delivery system reform Medicare/Medicaid The fellows will present their work at JAWS CAMP 2027, with complimentary travel expenses and registration (a $3,500 value) and receive a one-year complimentary membership to JAWS (a $75 value). Both staff reporters and independent journalists in all mediums are encouraged to apply. Questions? Contact Liz Seegert, project director, liz@jaws.com * Open to applicants within the U.S. only APPLY NOW Journalism & Women Symposium Previous Previous JAWS CAMP 2026 Photo & Video Recap Next Next JAWS Announces 2027 Board of Directors Election Winners",
-        "structuredData": [
-          {
-            "@type": "WebSite",
-            "name": "JAWS",
-            "url": "https://www.jaws.org"
-          },
-          {
-            "@type": "Article",
-            "name": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-            "url": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
-            "publisher": {
-              "@type": "Organization",
-              "name": "JAWS"
-            },
-            "author": "Journalism & Women Symposium",
-            "datePublished": "2026-10-20T16:17:46-0400",
-            "dateModified": "2026-10-27T17:45:17-0400"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-        "title": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-        "org": null,
-        "summary": "Application deadline: Monday, December 7, 2026&nbsp; $4,000 reporting stipend Early career U.S. journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship . This unique opportunity includes a $4,000 stipend, workshops, mentori",
-        "type": "Fellowship",
-        "scope": "Contact Liz Seegert, project director, liz@jaws.com * Open to applicants within the US only APPLY NOW Journalism & Women Symposium Previous Previous JAWS CAMP 2026 Photo & Video Recap Next Next JAWS Announces 2027 Board of Directors Election Winners Application deadline: Monday, December 7, 2026&nbsp; $4,000 reporting stipend Early career US journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship .",
-        "themes": [
-          "Gênero",
-          "Fotografia",
-          "Jornalismo"
-        ],
-        "fit": 5,
-        "deadline": "2026-12-07",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "restrita",
-        "status": "aberta",
-        "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
-        "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
       },
       "missingFields": [
         "org"
