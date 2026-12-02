@@ -2066,7 +2066,8 @@ window.RADAR_PARTS.sources=[
     "cadence": "quinzenal",
     "category": "tecnologia/política pública",
     "lastChecked": "2026-10-12",
-    "checkStatus": "auditoria inicial"
+    "checkStatus": "auditoria inicial",
+    "sourcePageAsLead": true
   },
   {
     "name": "Princeton CITP",
