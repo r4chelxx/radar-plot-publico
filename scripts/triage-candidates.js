@@ -30,7 +30,7 @@ for(const source of intake.results||[])for(const link of source.leads||[]){
  const years=[...label.matchAll(/\b20(?:1\d|2\d|3\d)\b/g)].map(x=>Number(x[0]));
  const currentYear=new Date().getUTCFullYear();
  const historical=years.length>0&&Math.max(...years)<currentYear;
- const homepage=sourceUrls.has(url);
+ const homepage=sourceUrls.has(url)&&!link.sourcePageAsLead;
  const target=new URL(url);
  const navigation=/^\/(?:signup|login|feed\/hashtag)(?:\/|$)/i.test(target.pathname)&&/(^|\.)linkedin\.com$/i.test(target.hostname);
  const externalHomepage=(target.pathname==='/'||target.pathname==='')&&!target.search&&/^(?:https?:\/\/|www\.)/i.test(label.trim());
