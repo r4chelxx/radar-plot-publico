@@ -48,4 +48,14 @@ function relevant(label,url='',options={}){
  if(pageChrome)return false;
  return toolCard||explicitOpportunity||explicitDataset||specificTool;
 }
-module.exports={extractLinks,selectExpansionLinks,relevant};
+function directSourcePageLead(source,title,pageUrl){
+ if(source?.sourcePageAsLead!==true)return null;
+ const label=clean(title);
+ if(label.length<8)return null;
+ try{
+  const url=new URL(pageUrl||source.url);
+  if(!/^https?:$/i.test(url.protocol))return null;
+  return {url:url.toString(),label,attrs:'data-radar-source-page="true"',sourcePageAsLead:true};
+ }catch{return null}
+}
+module.exports={extractLinks,selectExpansionLinks,relevant,directSourcePageLead};
