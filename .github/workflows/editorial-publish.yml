@@ -5,6 +5,7 @@ on:
   pull_request:
     paths:
       - '.github/workflows/editorial-publish.yml'
+      - 'intake/historical-decisions.json'
       - 'scripts/check-daily-publication-target.js'
       - 'tests/daily-publication-target.test.js'
       - 'scripts/publish-approved.js'
@@ -20,6 +21,7 @@ on:
       - 'data/opportunities.js'
       - 'data/changelog.js'
       - 'intake/approved-publications.json'
+      - 'intake/historical-decisions.json'
   push:
     branches: [main]
     paths:

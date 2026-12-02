@@ -790,6 +790,14 @@
       "status": "rejected",
       "officialUrl": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2026/broadcast-streaming-platforms-changing-landscape-news-video",
       "reason": "A página é um capítulo de relatório sobre consumo de vídeo jornalístico, não um software. Removida do catálogo e do manifesto de aprovações; evidências sobre ferramentas mencionadas em uma reportagem não mudam a identidade da página."
+    },
+    {
+      "url": "https://awards.journalists.org/rules-and-eligibility/",
+      "status": "rejected",
+      "officialUrl": "https://awards.journalists.org/rules-and-eligibility/",
+      "reason": "Não é uma chamada de oportunidade: é a página geral de regras dos Online Journalism Awards 2026. A própria fonte fixa o encerramento em 21/05/2026; a menção a candidaturas contínuas na mesma página pertence ao Podcasting, Seriously Awards Fund, programa distinto. Remover a ficha do catálogo, do manifesto e do changelog; manter rejeição pela URL canônica para impedir reaprovação automática da página de regras.",
+      "reviewedBy": "Radar PLOT — revisão editorial assistida",
+      "reviewedAt": "2026-12-02"
     }
   ]
 }
