@@ -19,3 +19,44 @@ test('run summary counts HTML-fetched pages as accessible inspections',()=>{
   assert.match(summary,/\| Pistas sem página acessível confirmada \| 2 \|/);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('workflow_run on main reports persistence through the separate persist job',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-run-summary-workflow-run-'));
+ try{
+  fs.mkdirSync(path.join(root,'intake'));
+  const write=(name,value)=>fs.writeFileSync(path.join(root,'intake',name),JSON.stringify(value));
+  write('source-review.json',{coverage:{},results:[]});
+  write('candidate-triage.json',{summary:{}});
+  write('editorial-review.json',{counts:{},historyPrioritization:{},candidates:[]});
+  write('lead-history-delta.json',{summary:{stateLoaded:true}});
+  write('lead-evidence.json',{archivedRechecks:0});
+  write('lead-history-next.json',{leads:{}});
+  cp.execFileSync(process.execPath,[path.resolve('scripts/write-run-summary.js')],{
+   cwd:root,encoding:'utf8',
+   env:{...process.env,GITHUB_EVENT_NAME:'workflow_run',GITHUB_REF:'refs/heads/main'}
+  });
+  const summary=fs.readFileSync(path.join(root,'intake/run-summary.md'),'utf8');
+  assert.ok(summary.includes('**Persistência:** gravação programada em job separado; confirmar sucesso do job persist.'));
+  assert.ok(!summary.includes('**Persistência:** não gravada'));
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
+
+test('push to main does not claim persistence when the persist job is skipped',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-run-summary-push-'));
+ try{
+  fs.mkdirSync(path.join(root,'intake'));
+  const write=(name,value)=>fs.writeFileSync(path.join(root,'intake',name),JSON.stringify(value));
+  write('source-review.json',{coverage:{},results:[]});
+  write('candidate-triage.json',{summary:{}});
+  write('editorial-review.json',{counts:{},historyPrioritization:{},candidates:[]});
+  write('lead-history-delta.json',{summary:{stateLoaded:true}});
+  write('lead-evidence.json',{archivedRechecks:0});
+  write('lead-history-next.json',{leads:{}});
+  cp.execFileSync(process.execPath,[path.resolve('scripts/write-run-summary.js')],{
+   cwd:root,encoding:'utf8',
+   env:{...process.env,GITHUB_EVENT_NAME:'push',GITHUB_REF:'refs/heads/main'}
+  });
+  const summary=fs.readFileSync(path.join(root,'intake/run-summary.md'),'utf8');
+  assert.ok(summary.includes('**Persistência:** não gravada (execução de teste/PR).'));
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
