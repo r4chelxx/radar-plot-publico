@@ -1,5 +1,5 @@
 const test=require('node:test'),assert=require('node:assert/strict');
-const {extractLinks,selectExpansionLinks,relevant}=require('../scripts/source-page-links');
+const {extractLinks,selectExpansionLinks,relevant,directSourcePageLead}=require('../scripts/source-page-links');
 test('extracts same-page links and selects bounded pagination',()=>{
  const html='<a href="/grants?page=2" rel="next">Next</a><a href="https://other.example/x">More</a><a href="/grant">Grant</a>';
  const links=extractLinks(html,'https://official.example/');
@@ -43,4 +43,13 @@ test('removes script noise from anchor labels and ignores last-page expansion li
  assert.match(links[0].label,/tool > analysis/);
  assert.doesNotMatch(links[0].label,/PrimeFaces/);
  assert.deepEqual(selectExpansionLinks(links,'https://official.example/',5),['https://official.example/dataverse?page=2']);
+});
+
+test('direct source pages become leads only when explicitly opted in',()=>{
+ const source={url:'https://example.org/opportunity',sourcePageAsLead:true};
+ assert.deepEqual(directSourcePageLead(source,'Current Fellowship','https://example.org/opportunity/'),{
+  url:'https://example.org/opportunity/',label:'Current Fellowship',attrs:'data-radar-source-page="true"',sourcePageAsLead:true
+ });
+ assert.equal(directSourcePageLead({url:source.url},'Current Fellowship',source.url),null);
+ assert.equal(directSourcePageLead(source,'',source.url),null);
 });

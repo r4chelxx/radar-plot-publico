@@ -2066,7 +2066,8 @@ window.RADAR_PARTS.sources=[
     "cadence": "quinzenal",
     "category": "tecnologia/política pública",
     "lastChecked": "2026-10-12",
-    "checkStatus": "auditoria inicial"
+    "checkStatus": "auditoria inicial",
+    "sourcePageAsLead": true
   },
   {
     "name": "Princeton CITP",
@@ -2256,7 +2257,8 @@ window.RADAR_PARTS.sources=[
     "cadence": "semanal",
     "category": "oportunidades",
     "lastChecked": "2026-10-19",
-    "checkStatus": "verificada"
+    "checkStatus": "verificada",
+    "sourcePageAsLead": true
   },
   {
     "name": "Global Center for Journalism & Trauma — Fellowships",

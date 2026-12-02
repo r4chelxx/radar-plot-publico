@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const crypto = require('node:crypto');
 const {normalizeLink}=require('./normalize-lead-link');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
-const {extractLinks,selectExpansionLinks,relevant}=require('./source-page-links');
+const {extractLinks,selectExpansionLinks,relevant,directSourcePageLead}=require('./source-page-links');
 // The previous 100 KB truncation cut off product cards on large official catalogs.
 const MAX_SOURCE_HTML_CHARS=350000;
 async function readSourceHtml(response){return (await response.text()).slice(0,MAX_SOURCE_HTML_CHARS)}
@@ -31,8 +31,9 @@ async function inspect(s) {
         if(page.ok && /text\/(html|xhtml\+xml)/i.test(page.headers.get('content-type')||''))pages.push({url:page.url||pageUrl,body:(await readSourceHtml(page))});
       }catch{}
     }
-    const allLinks=pages.flatMap(page=>extractLinks(page.body,page.url));
     const structuredMetadata=pages.flatMap(page=>extractStructuredMetadata(page.body,page.url));
+    const sourcePageLead=response.ok?directSourcePageLead(s,title,response.url||s.url):null;
+    const allLinks=[...pages.flatMap(page=>extractLinks(page.body,page.url)),...(sourcePageLead?[sourcePageLead]:[])];
     const links=allLinks.map(x=>{try{return {...x,url:normalizeLink(x.url,response.url)}}catch{return null}}).filter(x=>x&&/^https?:/.test(x.url)&&x.label.length>=8);
     const toolCatalog=/tool|ferrament|product|produto/i.test(`${s.name||''} ${s.type||''}`);
     const leads=(response.ok?links:[]).filter(x=>relevant(x.label,x.url,{includeToolCards:toolCatalog,attrs:x.attrs})).slice(0,200).map(x=>({...x,structuredEvidence:metadataForLink(structuredMetadata,x.url)}));
