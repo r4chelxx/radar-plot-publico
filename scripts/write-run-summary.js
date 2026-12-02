@@ -20,7 +20,7 @@ const visited=historical.filter(x=>x.lastInspectedAt).length;
 const reviewed=historical.filter(x=>x.reviewedAt).length;
 const approved=historical.filter(x=>x.editorialStatus==='approved').length;
 const published=historical.filter(x=>x.editorialStatus==='published').length;
-const persistent=['schedule','workflow_dispatch','push'].includes(process.env.GITHUB_EVENT_NAME) && process.env.GITHUB_REF==='refs/heads/main';
+const persistent=['schedule','workflow_dispatch','push','workflow_run'].includes(process.env.GITHUB_EVENT_NAME) && process.env.GITHUB_REF==='refs/heads/main';
 const rows=[
  '# Radar PLOT — relatório de descoberta',
  '',
