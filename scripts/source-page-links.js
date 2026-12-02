@@ -51,7 +51,7 @@ function relevant(label,url='',options={}){
 }
 function directSourcePageLead(source,title,pageUrl){
  if(source?.sourcePageAsLead!==true)return null;
- const label=clean(title);
+ const label=clean(source.sourcePageLabel||title);
  if(label.length<8)return null;
  try{
   const url=new URL(pageUrl||source.url);
