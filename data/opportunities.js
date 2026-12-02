@@ -3537,7 +3537,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/",
     "apply": "https://knightwallacefellowshipapplications.secure-platform.com/",
     "verified": "2026-12-02",
-    "desc": "As inscrições para 2027–28 estão abertas a cidadãos dos EUA até 1º de fevereiro de 2027. O prazo internacional foi 1º de dezembro de 2026. Exige ao menos cinco anos de experiência e atuação atual em jornalismo; candidatura sem assistência de IA."
+    "desc": "As inscrições para 2027–28 estão abertas a cidadãos dos EUA até 1º de fevereiro de 2027. O prazo internacional foi 1º de dezembro de 2026. Exige ao menos cinco anos de experiência e atuação atual em jornalismo."
   },
   {
     "value": "taxas cobertas + £2.000/mês + viagem e visto",
@@ -5971,7 +5971,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "discoveredVia": [
-      "Rachel Mercês"
+      "8º Prêmio C6 de Jornalismo — fonte oficial"
     ],
     "discoveryUrl": "https://premioc6.com.br/"
   },
@@ -6015,7 +6015,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "discoveredVia": [
-      "Rachel Mercês"
+      "Abraji — chamada oficial"
     ],
     "discoveryUrl": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo"
   },
@@ -6060,7 +6060,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "discoveredVia": [
-      "Rachel Mercês"
+      "Ida B. Wells Society — chamada oficial"
     ],
     "discoveryUrl": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/"
   }
