@@ -51,6 +51,7 @@ test('direct source pages become leads only when explicitly opted in',()=>{
   url:'https://example.org/opportunity/',label:'Current Fellowship',attrs:'data-radar-source-page="true"',sourcePageAsLead:true
  });
  assert.equal(directSourcePageLead({url:source.url},'Current Fellowship',source.url),null);
+ assert.equal(directSourcePageLead({url:source.url,sourcePageAsLead:true,sourcePageLabel:'CatchLight Global Fellowship'},'CatchLight Global | CatchLight',source.url).label,'CatchLight Global Fellowship');
  assert.equal(directSourcePageLead(source,'',source.url),null);
 });
 
