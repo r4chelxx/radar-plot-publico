@@ -1959,15 +1959,17 @@ window.RADAR_PARTS.sources=[
     "checkStatus": "auditoria inicial"
   },
   {
-    "name": "CatchLight",
-    "type": "Visual storytelling / fellowships",
+    "name": "CatchLight Global Fellowship",
+    "type": "Fellowship / visual journalism / storytelling",
     "scope": "Global",
     "priority": "Alta",
-    "url": "https://www.catchlight.io/",
-    "cadence": "quinzenal",
-    "category": "dados/visual",
+    "url": "https://catchlight.io/catchlight-global/",
+    "cadence": "semanal",
+    "category": "oportunidades/financiamento",
     "lastChecked": "2026-10-12",
-    "checkStatus": "auditoria inicial"
+    "checkStatus": "próxima chamada global prevista para 2027; inscrições não confirmadas",
+    "sourcePageAsLead": true,
+    "sourcePageLabel": "CatchLight Global Fellowship"
   },
   {
     "name": "Society of Environmental Journalists",
