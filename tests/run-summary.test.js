@@ -36,7 +36,7 @@ test('workflow_run on main reports persistence through the separate persist job'
    env:{...process.env,GITHUB_EVENT_NAME:'workflow_run',GITHUB_REF:'refs/heads/main'}
   });
   const summary=fs.readFileSync(path.join(root,'intake/run-summary.md'),'utf8');
-  assert.match(summary,/\\*\\*Persistência:\\*\\* gravação programada em job separado; confirmar sucesso do job persist\\./);
-  assert.doesNotMatch(summary,/Persistência:\\*\\* não gravada/);
+  assert.ok(summary.includes('**Persistência:** gravação programada em job separado; confirmar sucesso do job persist.'));
+  assert.ok(!summary.includes('**Persistência:** não gravada'));
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
