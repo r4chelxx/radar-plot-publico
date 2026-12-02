@@ -85,6 +85,20 @@ window.RADAR_PARTS.sources=[
   "lastChecked": "2026-10-29",
   "checkStatus": "verificada como fonte de descoberta; execução diária ainda depende do workflow"
 },
+{
+  "name": "Abraji — 1º Prêmio Brasileiro de Jornalismo Investigativo 2026",
+  "url": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo",
+  "type": "Prêmio e chamadas jornalísticas",
+  "scope": "Brasil e internacional",
+  "role": "Chamada oficial aberta para a 1ª edição; monitorar datas e atualizações do regulamento",
+  "priority": "Média",
+  "cadence": "semanal",
+  "category": "oportunidades/jornalismo",
+  "lastChecked": "2026-12-02",
+  "checkStatus": "verificada",
+  "sourcePageAsLead": true,
+  "sourcePageLabel": "1º Prêmio Brasileiro de Jornalismo Investigativo"
+},
   {
     "name": "Portal de Dados Abertos da Paraíba",
     "url": "https://dados.pb.gov.br/",
@@ -2297,6 +2311,48 @@ window.RADAR_PARTS.sources=[
     "category": "dados/transparência",
     "lastChecked": "2026-10-24",
     "checkStatus": "verificada"
-  }
+  },
+{
+  "name": "8º Prêmio C6 de Jornalismo — fonte oficial",
+  "url": "https://premioc6.com.br/",
+  "type": "Prêmio de jornalismo",
+  "scope": "Brasil",
+  "role": "Página oficial da edição 2026; monitorar chamadas, prazos e regulamento",
+  "priority": "Alta",
+  "cadence": "semanal",
+  "category": "oportunidades/jornalismo",
+  "lastChecked": "2026-12-02",
+  "checkStatus": "verificada",
+  "sourcePageAsLead": true,
+  "sourcePageLabel": "8º Prêmio C6 de Jornalismo"
+},
+{
+  "name": "Ida B. Wells Society — Investigative Reporting Fellowship 2027",
+  "url": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
+  "type": "Fellowship de jornalismo investigativo",
+  "scope": "Estados Unidos",
+  "role": "Chamada oficial 2027; elegibilidade restrita a jornalistas baseados nos EUA",
+  "priority": "Alta",
+  "cadence": "semanal",
+  "category": "oportunidades/jornalismo",
+  "lastChecked": "2026-12-02",
+  "checkStatus": "verificada",
+  "sourcePageAsLead": true,
+  "sourcePageLabel": "Ida B. Wells Society Investigative Reporting Fellowship 2027"
+},
+{
+  "name": "Knight-Wallace Fellowship — prazos e candidatura 2027–28",
+  "url": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/",
+  "type": "Fellowship de jornalismo",
+  "scope": "Estados Unidos e internacional, com prazos e critérios distintos por cidadania",
+  "role": "Página oficial com calendário de candidatura internacional e dos EUA",
+  "priority": "Alta",
+  "cadence": "semanal",
+  "category": "oportunidades/jornalismo",
+  "lastChecked": "2026-12-02",
+  "checkStatus": "verificada",
+  "sourcePageAsLead": true,
+  "sourcePageLabel": "Knight-Wallace Fellowship 2027–28"
+}
 ];
 

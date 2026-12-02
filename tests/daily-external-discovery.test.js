@@ -80,7 +80,7 @@ test('Gmail keeps hidden HTML button destinations and replays older parser check
   const first=await gmail.collect(fetcher,env);assert.equal(first.health[0].status,'ok');assert.equal(first.leads.length,2);assert.equal(reads,1);
   assert(first.leads.some(x=>x.url==='https://official.example/fellowship'));
   assert(!JSON.stringify(first).includes('<p>'));
-  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,3);
+  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,4);
   await gmail.collect(fetcher,env);assert.equal(reads,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
@@ -185,5 +185,30 @@ test('Gmail resets a legacy exhausted checkpoint instead of reusing its stale pa
   const r=await gmail.collect(fetcher,{RADAR_GMAIL_CLIENT_ID:'x',RADAR_GMAIL_CLIENT_SECRET:'y',RADAR_GMAIL_REFRESH_TOKEN:'z',RADAR_GMAIL_CURSOR_FILE:cursor});
   assert.equal(r.health[0].status,'ok');
   assert.equal(r.health[0].cursorReset,'stale-or-legacy-checkpoint');
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
+
+test('Gmail unwraps opportunity links in Substack emails and names the item from its section heading',async()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-substack-'));
+ const wrapper='https://substack.com/redirect/61f5262b-094d-4971-a261-7975ef6aa63d?j=test';
+ const body=['FASPE abre inscrições para bolsa de ética jornalística na Alemanha e na Polônia','A organização abriu candidaturas para jornalistas. Inscrições até 3 de janeiro de 2027. Aplique aqui: '+wrapper].join(String.fromCharCode(10));
+ const fetcher=async(url,options={})=>{
+  const u=String(url);
+  if(u.includes('oauth2.googleapis.com'))return {ok:true,json:async()=>({access_token:'test'})};
+  if(u.endsWith('/labels'))return {ok:true,json:async()=>({labels:[{id:'L',name:'Radar PLOT.'}]})};
+  if(u.includes('/messages?'))return {ok:true,json:async()=>({messages:[{id:'newsletter-1'}]})};
+  if(u.includes('/messages/newsletter-1?format=full'))return {ok:true,json:async()=>({payload:{headers:[{name:'Subject',value:'Newsletter semanal'}],body:{data:Buffer.from(body).toString('base64url')}},snippet:'Resumo semanal'})};
+  if(u===wrapper){assert.equal(options.redirect,'manual');return {status:302,headers:{get:name=>name.toLowerCase()==='location'?'https://www.faspe-ethics.org/how-to-apply/':null}}}
+  throw Error('Unexpected URL '+u);
+ };
+ try{
+  const r=await gmail.collect(fetcher,{RADAR_GMAIL_CLIENT_ID:'x',RADAR_GMAIL_CLIENT_SECRET:'y',RADAR_GMAIL_REFRESH_TOKEN:'z',RADAR_GMAIL_CURSOR_FILE:path.join(dir,'cursor.json')});
+  assert.equal(r.health[0].status,'ok');
+  assert.equal(r.leads.length,1);
+  assert.equal(r.leads[0].url,'https://www.faspe-ethics.org/how-to-apply');
+  assert.match(r.leads[0].title,/FASPE abre inscri/);
+  assert.equal(r.leads[0].editorialStatus,'unverified');
+  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,4);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });

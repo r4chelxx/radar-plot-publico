@@ -2161,6 +2161,11 @@ window.RADAR_PARTS.opportunities=[
         "date": "2026-10-19",
         "status": "aberta",
         "source": "https://www.faspe-ethics.org/journalism/"
+      },
+      {
+        "date": "2026-12-02",
+        "status": "aberta",
+        "source": "https://www.faspe-ethics.org/journalism/"
       }
     ],
     "id": "faspe-journalism-fellowship-2027",
@@ -2182,8 +2187,8 @@ window.RADAR_PARTS.opportunities=[
     "status": "aberta",
     "rules": "https://www.faspe-ethics.org/journalism/",
     "apply": "https://www.faspe-ethics.org/how-to-apply/",
-    "verified": "2026-10-19",
-    "notes": "A candidatura brasileira depende do enquadramento individual nos critérios profissionais e acadêmicos.",
+    "verified": "2026-12-02",
+    "notes": "Verificada novamente em 02/12/2026: inscrições 2027 abertas até 03/01/2027 às 23h59 ET; programa integralmente financiado. A elegibilidade exige experiência jornalística e enquadramento em uma das categorias do edital.",
     "discoveredVia": [
       "FASPE — Journalism Fellowship"
     ],
@@ -3506,11 +3511,16 @@ window.RADAR_PARTS.opportunities=[
         "date": "2026-10-02",
         "status": "aberta",
         "source": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/international-applicants/"
+      },
+      {
+        "date": "2026-12-02",
+        "status": "aberta para cidadãos dos EUA; internacional encerrada",
+        "source": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/"
       }
     ],
     "id": "kw",
     "summary": "Fellowship presencial de oito meses para jornalistas experientes desenvolverem um projeto de estudo próprio.",
-    "title": "Knight-Wallace Fellowship 2027–28",
+    "title": "Knight-Wallace Fellowship 2027–28 (candidaturas dos EUA)",
     "org": "Wallace House / University of Michigan",
     "type": "Fellowship",
     "themes": [
@@ -3518,16 +3528,16 @@ window.RADAR_PARTS.opportunities=[
       "Dados",
       "Visual"
     ],
-    "scope": "Internacional",
-    "deadline": "2026-12-01",
-    "deadlineStatus": "confirmado",
-    "eligibility": "elegível",
+    "scope": "Cidadãos dos EUA; a chamada internacional encerrou em 01/12/2026. Para cidadãos americanos, o prazo da edição 2027–28 é 01/02/2027.",
+    "deadline": "2027-02-01",
+    "deadlineStatus": "confirmado · prazo dos candidatos dos EUA; candidatura internacional encerrada",
+    "eligibility": "restrita",
     "fit": 10,
-    "status": "encerrada",
-    "rules": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/international-applicants/",
+    "status": "aberta",
+    "rules": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/",
     "apply": "https://knightwallacefellowshipapplications.secure-platform.com/",
-    "verified": "2026-10-02",
-    "desc": "Candidaturas internacionais abertas para 2027–28, com prazo em 01/12/2026. Exige mínimo de cinco anos de experiência e atuação atual em jornalismo. A candidatura deve ser escrita pela própria candidata, sem apoio de IA."
+    "verified": "2026-12-02",
+    "desc": "As inscrições para 2027–28 estão abertas a cidadãos dos EUA até 1º de fevereiro de 2027. O prazo internacional foi 1º de dezembro de 2026. Exige ao menos cinco anos de experiência e atuação atual em jornalismo."
   },
   {
     "value": "taxas cobertas + £2.000/mês + viagem e visto",
@@ -5920,5 +5930,138 @@ window.RADAR_PARTS.opportunities=[
       "Apoio editorial"
     ],
     "desc": "FIRE aceita freelancers investigativos fora dos EUA e sem restrição de cidadania, mas trabalha apenas com histórias para veículos em inglês. O caminho real começa pela FIRE Consultancy; grants da Virtual Newsroom dependem de convite posterior."
+  },
+  {
+    "id": "premio-c6-jornalismo-2026",
+    "title": "8º Prêmio C6 de Jornalismo",
+    "org": "C6 Bank",
+    "summary": "Premia reportagens em português sobre educação financeira e finanças pessoais, macroeconomia ou tecnologia e inovação. Quatro categorias por formato: Texto, Áudio, Vídeo e Série especial.",
+    "type": "Prêmio de jornalismo",
+    "themes": [
+      "Educação financeira",
+      "Macroeconomia",
+      "Tecnologia e inovação",
+      "Jornalismo"
+    ],
+    "scope": "Brasil · trabalhos em português publicados em veículos pertencentes a empresas privadas com sede ou representação no país.",
+    "deadline": "2026-12-18",
+    "deadlineStatus": "confirmado · inscrições até 18h (horário de Brasília)",
+    "eligibility": "restrita",
+    "fit": 7,
+    "status": "aberta",
+    "value": "R$ 15 mil nas categorias Texto, Áudio e Vídeo; R$ 20 mil em Série especial (valores brutos).",
+    "documents": [
+      "Reportagem publicada no período elegível",
+      "Inscrição online na categoria correspondente"
+    ],
+    "restrictions": [
+      "Participantes maiores de 18 anos",
+      "Trabalho publicado entre 23/12/2025 e 18/12/2026",
+      "Até três inscrições por participante",
+      "Temas e veículo devem atender ao regulamento"
+    ],
+    "rules": "https://premioc6.com.br/docs/regulamento-8-premio-c6-de-jornalismo-2026.pdf",
+    "apply": "https://premioc6.com.br/",
+    "verified": "2026-12-02",
+    "verificationHistory": [
+      {
+        "date": "2026-12-02",
+        "status": "aberta",
+        "source": "https://premioc6.com.br/docs/regulamento-8-premio-c6-de-jornalismo-2026.pdf"
+      }
+    ],
+    "discoveredVia": [
+      "8º Prêmio C6 de Jornalismo — fonte oficial"
+    ],
+    "discoveryUrl": "https://premioc6.com.br/"
+  },
+  {
+    "id": "premio-brasileiro-jornalismo-investigativo-abraji-2026",
+    "title": "1º Prêmio Brasileiro de Jornalismo Investigativo",
+    "org": "Abraji e Transparência Internacional — Brasil",
+    "summary": "Reconhece reportagens investigativas de interesse público publicadas em 2026. Categorias: reportagem investigativa nacional, local/regional, série ou cobertura e investigação guiada por dados. Prêmio honorífico, sem pagamento em dinheiro.",
+    "type": "Prêmio de jornalismo investigativo",
+    "themes": [
+      "Jornalismo investigativo",
+      "Dados",
+      "Direitos humanos",
+      "Meio ambiente",
+      "Transparência"
+    ],
+    "scope": "Brasil · reportagens investigativas publicadas entre 01/01/2026 e 31/12/2026 e enquadradas nos temas e categorias do regulamento.",
+    "deadline": "2027-01-08",
+    "deadlineStatus": "confirmado · inscrições gratuitas até 23h59; fuso não especificado na chamada",
+    "eligibility": "restrita",
+    "fit": 8,
+    "status": "aberta",
+    "value": "Sem prêmio em dinheiro; os vencedores recebem passagem e hospedagem para apresentar os trabalhos no Congresso Abraji em julho de 2027.",
+    "documents": [
+      "Reportagem publicada em 2026",
+      "Inscrição online na categoria correspondente"
+    ],
+    "restrictions": [
+      "A reportagem não pode ser inscrita em mais de uma categoria",
+      "Cada pessoa pode ser citada em até dois trabalhos",
+      "Devem ser atendidos os temas e critérios do regulamento"
+    ],
+    "rules": "https://abraji.org.br/regulamento-do-1o-premio-brasileiro-de-jornalismo-investigativo",
+    "apply": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo",
+    "verified": "2026-12-02",
+    "verificationHistory": [
+      {
+        "date": "2026-12-02",
+        "status": "aberta",
+        "source": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo"
+      }
+    ],
+    "discoveredVia": [
+      "Abraji — 1º Prêmio Brasileiro de Jornalismo Investigativo 2026"
+    ],
+    "discoveryUrl": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo"
+  },
+  {
+    "id": "ida-b-wells-investigative-reporting-fellowship-2027",
+    "title": "Ida B. Wells Society Investigative Reporting Fellowship 2027",
+    "org": "Ida B. Wells Society for Investigative Reporting",
+    "summary": "Programa intensivo sem custo para jornalistas desenvolverem uma investigação com treinamento e orientação em Atlanta, em quatro períodos presenciais entre março e outubro de 2027.",
+    "type": "Fellowship de formação",
+    "themes": [
+      "Jornalismo investigativo",
+      "Jornalismo de dados"
+    ],
+    "scope": "Estados Unidos · jornalistas baseados nos EUA, com pelo menos três anos de experiência profissional em reportagem.",
+    "deadline": "2027-01-04",
+    "deadlineStatus": "confirmado · até 23h59 ET",
+    "eligibility": "restrita",
+    "fit": 6,
+    "status": "aberta",
+    "value": "Programa sem custo; a fonte informa manutenção do salário durante os treinamentos, conforme condições do empregador.",
+    "modality": "Quatro treinamentos presenciais em Atlanta, de março a outubro de 2027",
+    "documents": [
+      "Currículo",
+      "Amostras de trabalhos publicados",
+      "Proposta de investigação",
+      "Cartas de apoio do empregador ou de organização jornalística para freelancers"
+    ],
+    "restrictions": [
+      "Não estar atualmente alocado a uma equipe investigativa",
+      "Mínimo de três anos de experiência",
+      "Disponibilidade para quatro períodos presenciais em Atlanta",
+      "Empregador deve autorizar participação e publicação do trabalho; freelancers precisam de organização parceira"
+    ],
+    "rules": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
+    "apply": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
+    "verified": "2026-12-02",
+    "verificationHistory": [
+      {
+        "date": "2026-12-02",
+        "status": "aberta",
+        "source": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/"
+      }
+    ],
+    "discoveredVia": [
+      "Ida B. Wells Society — Investigative Reporting Fellowship 2027"
+    ],
+    "discoveryUrl": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/"
   }
 ];
