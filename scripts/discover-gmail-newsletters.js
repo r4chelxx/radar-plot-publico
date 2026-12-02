@@ -8,24 +8,24 @@ const allowed=/grant|fellowship|funding|scholarship|award|bolsa|edital|financiam
 const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
 const opportunityHeading=/(?:grant|fellowship|scholarship|award|prize|pr[eê]mio|bolsa|edital|financiamento|call for|opportunit|resid[eê]ncia)/i;
 function textOnly(s){
- return String(s||'').replace(/<(script|style|noscript)\\b[^>]*>[\\s\\S]*?<\\/\\1\\s*>/gi,' ')
-  .replace(/<br\\b[^>]*>|<\\/(?:p|div|li|tr|h[1-6])\\s*>/gi,'\\n')
+ return String(s||'').replace(/<(script|style|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
+  .replace(/<br\b[^>]*>|<\/(?:p|div|li|tr|h[1-6])\s*>/gi,'\n')
   .replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ')
   .replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
-  .replace(/&#(\\d+);/g,(_,n)=>String.fromCodePoint(Number(n)))
-  .replace(/[ \\t]+/g,' ').replace(/ *\\n */g,'\\n').trim();
+  .replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n)))
+  .replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').trim();
 }
 function nearbyHeading(source,index,fallback=''){
  const before=String(source||'').slice(Math.max(0,index-5000),index);
- const tagged=[...before.matchAll(/<h[1-6]\\b[^>]*>([\\s\\S]*?)<\\/h[1-6]\\s*>/gi)];
+ const tagged=[...before.matchAll(/<h[1-6]\b[^>]*>([\s\S]*?)<\/h[1-6]\s*>/gi)];
  if(tagged.length){const heading=textOnly(tagged[tagged.length-1][1]);if(heading.length>=8&&heading.length<=220)return heading}
- const lines=textOnly(before).split(/\\r?\\n/).map(x=>x.trim()).filter(Boolean);
- for(let i=lines.length-1;i>=0;i--){const line=lines[i].replace(/https?:\\/\\/\\S+/gi,'').trim();if(line.length>=12&&line.length<=220&&opportunityHeading.test(line))return line}
- const clean=textOnly(fallback).replace(/https?:\\/\\/\\S+/gi,' ').replace(/\\s+/g,' ').trim();
+ const lines=textOnly(before).split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+ for(let i=lines.length-1;i>=0;i--){const line=lines[i].replace(/https?:\/\/\S+/gi,'').trim();if(line.length>=12&&line.length<=220&&opportunityHeading.test(line))return line}
+ const clean=textOnly(fallback).replace(/https?:\/\/\S+/gi,' ').replace(/\s+/g,' ').trim();
  return clean.length>=12?clean.slice(0,220):'';
 }
 function isSubstackRedirect(raw){
- try{const u=new URL(raw);return u.protocol==='https:'&&u.hostname==='substack.com'&&/^\\/redirect\\//.test(u.pathname)}catch{return false}
+ try{const u=new URL(raw);return u.protocol==='https:'&&u.hostname==='substack.com'&&/^\/redirect\//.test(u.pathname)}catch{return false}
 }
 async function resolveSubstackRedirect(raw,fetcher=fetch){
  if(!isSubstackRedirect(raw))return null;
@@ -37,7 +37,7 @@ async function resolveSubstackRedirect(raw,fetcher=fetch){
   const location=response.headers?.get?.('location');if(!location)return null;
   let next;try{next=new URL(location,current)}catch{return null}
   if(next.protocol!=='https:')return null;
-  if(next.hostname==='substack.com'&&/^\\/redirect\\//.test(next.pathname)){current=next;continue}
+  if(next.hostname==='substack.com'&&/^\/redirect\//.test(next.pathname)){current=next;continue}
   return canonical(next.toString());
  }
  return null;
@@ -46,19 +46,20 @@ function extract(message){
  const body=String(message.body||'');
  const subject=String(message.subject||'');
  const contextText=[message.snippet||'',body].join(' ');
- const obviousNoise=/(?:beehiiv\\.com\\/cdn-cgi|\\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\\.com\\/|(?:threads\\.net|youtu\\.be|youtube\\.com|t\\.me)\\/|\\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\\/)/i;
+ const obviousNoise=/(?:beehiiv\.com\/cdn-cgi|\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\.com\/|(?:threads\.net|youtu\.be|youtube\.com|t\.me)\/|\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\/)/i;
  const candidates=[];
- const anchors=[...body.matchAll(/<a\\b[^>]*href=["'](https?:\\/\\/[^"']+)["'][^>]*>([\\s\\S]*?)<\\/a>/gi)];
+ const anchors=[...body.matchAll(/<a\b[^>]*href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
  const anchorUrls=new Set();
  for(const match of anchors){
-  const label=nearbyHeading(body,match.index,String(match[2]).replace(/<[^>]+>/g,' '))||String(match[2]).replace(/<[^>]+>/g,' ');
+  const fallback=String(match[2]).replace(/<[^>]+>/g,' ');
+  const label=nearbyHeading(body,match.index,fallback)||fallback;
   candidates.push({raw:match[1],context:label,title:label});
   try{anchorUrls.add(canonical(match[1]))}catch{}
  }
- // A link is checked against its own section heading. Newsletter tracking links are
- // retained only as provisional candidates, then unwrapped to their final HTTPS URL.
- const plainText=contextText.replace(/<a\\b[^>]*>[\\s\\S]*?<\\/a>/gi,' ');
- for(const match of plainText.matchAll(/https?:\\/\\/[^\\s<>"')]+/g)){
+ // Retain only contextually relevant links; resolve Substack tracking wrappers
+ // before handing candidate URLs to the evidence gate.
+ const plainText=contextText.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,' ');
+ for(const match of plainText.matchAll(/https?:\/\/[^\s<>"')]+/g)){
   let url;try{url=canonical(match[0])}catch{continue}
   if(anchorUrls.has(url))continue;
   const context=plainText.slice(Math.max(0,match.index-1200),match.index+260);
@@ -68,7 +69,7 @@ function extract(message){
  const seen=new Set();
  return candidates.filter(item=>{
   let url;try{url=canonical(item.raw)}catch{return false}
-  if(!/^https:\\/\\//.test(url)||(!isSubstackRedirect(url)&&obviousNoise.test(url))||seen.has(url))return false;
+  if(!/^https:\/\//.test(url)||(!isSubstackRedirect(url)&&obviousNoise.test(url))||seen.has(url))return false;
   if(!relevant.test(item.context)&&!relevant.test(url))return false;
   seen.add(url);return true;
  }).map(item=>({url:canonical(item.raw),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:'uncategorized',sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
