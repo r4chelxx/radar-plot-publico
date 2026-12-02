@@ -154,13 +154,18 @@ function review(c){
   const pageDeadline=String(a.structuredEvidence?.deadline||'');
   const pageDeadlineTime=/^\d{4}-\d{2}-\d{2}$/.test(pageDeadline)?Date.parse(pageDeadline+'T00:00:00Z'):NaN;
   const pageDeadlineDate=Number.isFinite(pageDeadlineTime)&&new Date(pageDeadlineTime).toISOString().slice(0,10)===pageDeadline?pageDeadline:null;
-  checks.deadline=deadlineDates(text,checks.callSignal).find(d=>d>=today)||pageDeadlineDate||structuredDeadline(docs); if(checks.deadline&&checks.deadline<today)checks.deadline=null;
+  const deadlineCandidates=[...deadlineDates(text,checks.callSignal),pageDeadlineDate,structuredDeadline(docs)].filter(d=>/^\\d{4}-\\d{2}-\\d{2}$/.test(d||''));
+  checks.deadline=deadlineCandidates.find(d=>d>=today)||null;
+  const expiredExplicitDeadline=deadlineCandidates.some(d=>d<today)&&!checks.deadline;
+  if(expiredExplicitDeadline)missing.push('prazo explícito da chamada já passou');
   const extractedEligibility=a.structuredEvidence?.eligibilityExplicit===true&&String(a.structuredEvidence.eligibility||'').trim().length>=20;
   const applicantCanApply=/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}\b(?:can|may)\s+(?:apply|enter|participate|submit)\b|\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}\b(?:podem|poderão)\s+(?:se candidatar|se inscrever|participar|enviar)\b/i.test(text);
   checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar)\b/i.test(text)||applicantCanApply||extractedEligibility;
   if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas/i.test(text))missing.push('chamada explicitamente encerrada');
   if(!checks.callSignal)missing.push('chamada de financiamento/bolsa identificável');
-  checks.rolling=!checks.deadline&&rollingApplicationEvidence(text);
+  // A separate rolling program in a page footer cannot reopen a call whose
+  // only explicit submission deadline has already passed.
+  checks.rolling=!checks.deadline&&!expiredExplicitDeadline&&rollingApplicationEvidence(text);
   if(!checks.deadline&&!checks.rolling)missing.push('prazo futuro ou fluxo contínuo confirmado na chamada');
   if(!checks.eligibility)missing.push('elegibilidade expressa na fonte');
  }else if(category==='datasets'){
