@@ -5973,7 +5973,7 @@ window.RADAR_PARTS.datasets=[
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-cetesb-qualar",
     "limitations": "Documentação e parâmetros revisados no catálogo Guaraci; link da fonte identificado no adaptador público. Conferência HTTP de disponibilidade, sem baixar ou auditar o conjunto integral. Licença MIT do Guaraci não se transfere às bases: valem as condições de cada produtor. Volume estimado pelo Guaraci: volume: sob demanda.",
     "lastChecked": "2026-11-16",
-    "url": "https://servicos.cetesb.sp.gov.br/arcgis/rest/services/QUALAR/CETESB_QUALAR/MapServer",
+    "url": "https://arcgis.cetesb.sp.gov.br/server/rest/services/QUALAR/CETESB_QUALAR/MapServer",
     "description": "Índice horário de qualidade do ar por estação, últimas 48 horas (não é concentração). Cadastro geolocalizado das estações de qualidade do ar, com município e índice corrente.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-cetesb-qualar"
   },
