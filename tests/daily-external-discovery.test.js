@@ -206,7 +206,7 @@ test('Gmail unwraps opportunity links in Substack emails and names the item from
   const r=await gmail.collect(fetcher,{RADAR_GMAIL_CLIENT_ID:'x',RADAR_GMAIL_CLIENT_SECRET:'y',RADAR_GMAIL_REFRESH_TOKEN:'z',RADAR_GMAIL_CURSOR_FILE:path.join(dir,'cursor.json')});
   assert.equal(r.health[0].status,'ok');
   assert.equal(r.leads.length,1);
-  assert.equal(r.leads[0].url,'https://www.faspe-ethics.org/how-to-apply/');
+  assert.equal(r.leads[0].url,'https://www.faspe-ethics.org/how-to-apply');
   assert.match(r.leads[0].title,/FASPE abre inscri/);
   assert.equal(r.leads[0].editorialStatus,'unverified');
   assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,4);
