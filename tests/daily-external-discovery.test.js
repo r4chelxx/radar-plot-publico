@@ -80,7 +80,7 @@ test('Gmail keeps hidden HTML button destinations and replays older parser check
   const first=await gmail.collect(fetcher,env);assert.equal(first.health[0].status,'ok');assert.equal(first.leads.length,2);assert.equal(reads,1);
   assert(first.leads.some(x=>x.url==='https://official.example/fellowship'));
   assert(!JSON.stringify(first).includes('<p>'));
-  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,3);
+  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,4);
   await gmail.collect(fetcher,env);assert.equal(reads,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
@@ -192,7 +192,7 @@ test('Gmail unwraps opportunity links in Substack emails and names the item from
  const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-substack-'));
  const wrapper='https://substack.com/redirect/61f5262b-094d-4971-a261-7975ef6aa63d?j=test';
- const body='FASPE abre inscrições para bolsa de ética jornalística na Alemanha e na Polônia\\nA organização abriu candidaturas para jornalistas. Inscrições até 3 de janeiro de 2027. Aplique aqui: '+wrapper;
+ const body=['FASPE abre inscrições para bolsa de ética jornalística na Alemanha e na Polônia','A organização abriu candidaturas para jornalistas. Inscrições até 3 de janeiro de 2027. Aplique aqui: '+wrapper].join(String.fromCharCode(10));
  const fetcher=async(url,options={})=>{
   const u=String(url);
   if(u.includes('oauth2.googleapis.com'))return {ok:true,json:async()=>({access_token:'test'})};
