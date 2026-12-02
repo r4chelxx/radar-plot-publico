@@ -154,7 +154,7 @@ function review(c){
   const pageDeadline=String(a.structuredEvidence?.deadline||'');
   const pageDeadlineTime=/^\d{4}-\d{2}-\d{2}$/.test(pageDeadline)?Date.parse(pageDeadline+'T00:00:00Z'):NaN;
   const pageDeadlineDate=Number.isFinite(pageDeadlineTime)&&new Date(pageDeadlineTime).toISOString().slice(0,10)===pageDeadline?pageDeadline:null;
-  const deadlineCandidates=[...deadlineDates(text,checks.callSignal),pageDeadlineDate,structuredDeadline(docs)].filter(d=>/^\\d{4}-\\d{2}-\\d{2}$/.test(d||''));
+  const deadlineCandidates=[...deadlineDates(text,checks.callSignal),pageDeadlineDate,structuredDeadline(docs)].filter(d=>/^\d{4}-\\d{2}-\\d{2}$/.test(d||''));
   checks.deadline=deadlineCandidates.find(d=>d>=today)||null;
   const expiredExplicitDeadline=deadlineCandidates.some(d=>d<today)&&!checks.deadline;
   if(expiredExplicitDeadline)missing.push('prazo explícito da chamada já passou');
