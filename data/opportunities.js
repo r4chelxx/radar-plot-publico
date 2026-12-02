@@ -6015,7 +6015,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "discoveredVia": [
-      "Abraji — chamada oficial"
+      "Abraji — 1º Prêmio Brasileiro de Jornalismo Investigativo 2026"
     ],
     "discoveryUrl": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo"
   },
@@ -6060,7 +6060,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "discoveredVia": [
-      "Ida B. Wells Society — chamada oficial"
+      "Ida B. Wells Society — Investigative Reporting Fellowship 2027"
     ],
     "discoveryUrl": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/"
   }
