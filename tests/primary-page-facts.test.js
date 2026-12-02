@@ -34,3 +34,10 @@ test('extracts data maintainer from explicit primary-page attribution',()=>{
  const facts=explicitPageFacts('<main><p>Data maintained by Coastal Research Agency.</p></main>');
  assert.equal(facts.organization,'Coastal Research Agency');
 });
+
+test('an expired call deadline overrides unrelated open rolling text elsewhere on the page',()=>{
+ const html='<main><p>Online Journalism Awards deadline: May 21, 2026.</p><p>Applications are now open on a rolling basis for a separate awards fund.</p></main>';
+ const facts=explicitPageFacts(html,new Date('2026-12-02T12:00:00Z'));
+ assert.equal(facts.deadline,'2026-05-21');
+ assert.equal(facts.status,'encerrada');
+});
