@@ -53,3 +53,12 @@ test('direct source pages become leads only when explicitly opted in',()=>{
  assert.equal(directSourcePageLead({url:source.url},'Current Fellowship',source.url),null);
  assert.equal(directSourcePageLead(source,'',source.url),null);
 });
+
+test('recognizes specific Spanish opportunity labels but filters generic category links',()=>{
+ assert.equal(relevant('Beca Michael Jacobs de crónica viajera 2027','https://fundaciongabo.org/es/convocatorias/beca-michael-jacobs'),true);
+ assert.equal(relevant('Premio Gabo 2026','https://fundaciongabo.org/es/convocatorias/premio-gabo-2026'),true);
+ assert.equal(relevant('7.ª edición del Fondo para Nuevas Narrativas sobre Drogas','https://fundaciongabo.org/es/convocatorias/fondo-nuevas-narrativas'),true);
+ for(const label of ['Premios','Becas','Convocatorias','Concursos','Fondos','Awards','Funding opportunities']){
+  assert.equal(relevant(label,'https://fundaciongabo.org/es/convocatorias'),false,label);
+ }
+});
