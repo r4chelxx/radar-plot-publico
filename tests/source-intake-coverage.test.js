@@ -45,6 +45,11 @@ assert.match(source,/toolCatalog=\/tool\|ferrament\|product\|produto\/i/,'Produc
 const directPage=sources.find(s=>s.name==='Equality Fund — Journalism Fellowship');
 assert.equal(directPage?.sourcePageAsLead,true,'Known direct fellowship source page must be opted into candidate discovery');
 assert.equal(sources.find(s=>s.name==='USC Annenberg Innovation Lab')?.sourcePageAsLead,true,'Known direct civic media fellowship page must be opted into candidate discovery');
+const catchlight=sources.find(s=>s.name==='CatchLight Global Fellowship');
+assert.equal(catchlight?.url,'https://catchlight.io/catchlight-global/','Use the official Global Fellowship page instead of the generic homepage');
+assert.equal(catchlight?.category,'oportunidades/financiamento');
+assert.equal(catchlight?.sourcePageAsLead,true);
+assert.equal(catchlight?.sourcePageLabel,'CatchLight Global Fellowship');
 assert.match(source,/directSourcePageLead/,'Source intake must add explicitly monitored source pages to its lead set');
 assert.match(triage,/sourceUrls\.has\(url\)&&!link\.sourcePageAsLead/,'An explicitly monitored source homepage must enter editorial review');
 assert.match(source,/name:s\.name,type:s\.type\|\|''/,'Source type must travel with extracted product leads');
