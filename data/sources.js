@@ -74,6 +74,18 @@ window.RADAR_PARTS.sources=[
   "checkStatus": "fonte oficial consultada; extração diária a validar"
 },
 {
+  "name": "Opportunity Desk — oportunidades globais",
+  "url": "https://opportunitydesk.org/latest-posts/",
+  "type": "Agregador internacional de bolsas, grants, fellowships, prêmios e formação",
+  "scope": "Global",
+  "role": "Descoberta diária de chamadas individuais; confirmar datas, requisitos e inscrição na fonte oficial do organizador antes da publicação; elegibilidade geográfica não bloqueia cadastro",
+  "priority": "Alta",
+  "cadence": "diária",
+  "category": "oportunidades/financiamento",
+  "lastChecked": "2026-10-29",
+  "checkStatus": "verificada como fonte de descoberta; execução diária ainda depende do workflow"
+},
+{
   "name": "Abraji — 1º Prêmio Brasileiro de Jornalismo Investigativo 2026",
   "url": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo",
   "type": "Prêmio e chamadas jornalísticas",
