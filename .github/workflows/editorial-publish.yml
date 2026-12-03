@@ -35,7 +35,7 @@ on:
       - 'scripts/check-daily-publication-target.js'
       - 'tests/daily-publication-target.test.js'
   workflow_run:
-    workflows: ["Unified public web intake", "Radar source discovery"]
+    workflows: ["Radar source discovery"]
     types: [completed]
     branches: [main]
   schedule:
