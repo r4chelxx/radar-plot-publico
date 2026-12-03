@@ -19,3 +19,24 @@ test('failed search query does not discard successful independent queries',async
  assert.equal(result.health.filter(x=>x.status==='error').length,1);
  assert.equal(result.leads.length,1);
 });
+
+
+test('searches regional editions instead of sending every query to US English',async()=>{
+ const locales=new Set(queries.map(x=>x.hl));
+ for(const locale of ['en-US','en-GB','en-IN','en-CA','en-KE','en-AU','pt-BR','es-419','es-ES','fr-FR','de-DE'])assert.ok(locales.has(locale),locale);
+ const urls=[];
+ const result=await collect(async url=>{urls.push(url);return {ok:true,status:200,text:async()=>''}});
+ assert.equal(result.health.length,queries.length);
+ assert.ok(urls.some(url=>url.includes('hl=pt-BR')&&url.includes('gl=BR')&&url.includes('ceid=BR%3Apt-419')));
+ assert.ok(urls.some(url=>url.includes('hl=es-419')&&url.includes('gl=MX')));
+ assert.ok(urls.some(url=>url.includes('hl=fr-FR')&&url.includes('gl=FR')));
+});
+test('extracts relevant Portuguese, Spanish, French and German calls without broadening beyond journalism',()=>{
+ const xml='<rss><channel>'+
+ '<item><title>Beca de periodismo de investigación: convocatoria abierta</title><link>https://example.org/es</link></item>'+
+ '<item><title>Bourse de journalisme — appel à candidatures</title><link>https://example.org/fr</link></item>'+
+ '<item><title>Journalismus-Stipendium: Bewerbungen offen</title><link>https://example.org/de</link></item>'+
+ '<item><title>University physics scholarship applications open</title><link>https://example.org/physics</link></item>'+
+ '</channel></rss>';
+ assert.deepEqual(extract(xml).map(x=>x.url),['https://example.org/es','https://example.org/fr','https://example.org/de']);
+});
