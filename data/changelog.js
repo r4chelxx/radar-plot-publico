@@ -3,7 +3,7 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "28 ferramentas incluídas; Copernicus Browser atualizado",
+    "title": "32 ferramentas incluídas; Copernicus Browser atualizado",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
@@ -32,7 +32,11 @@ window.RADAR_PARTS.changelog=[
       {"id": "kit-timeline-storyteller", "title": "Timeline Storyteller"},
       {"id": "kit-datahub-cloud", "title": "DataHub Cloud"},
       {"id": "kit-csv-fingerprint", "title": "CSV Fingerprint"},
-      {"id": "kit-geonetwork", "title": "GeoNetwork opensource"}
+      {"id": "kit-geonetwork", "title": "GeoNetwork opensource"},
+      {"id": "bellingcat-chronotrains", "title": "Chronotrains"},
+      {"id": "bellingcat-deepfake-o-meter", "title": "DeepFake-O-Meter"},
+      {"id": "bellingcat-aqueduct-water-risk-atlas", "title": "Aqueduct Water Risk Atlas"},
+      {"id": "bellingcat-eia-global-environmental-crime-tracker", "title": "EIA Global Environmental Crime Tracker"}
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos. A ficha InVID-WeVerify foi atualizada para apontar ao plugin mantido atualmente; a do Copernicus Browser reflete a sucessão do EO Browser."
   },
