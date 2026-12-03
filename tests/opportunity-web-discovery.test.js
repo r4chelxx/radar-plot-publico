@@ -40,3 +40,28 @@ test('extracts relevant Portuguese, Spanish, French and German calls without bro
  '</channel></rss>';
  assert.deepEqual(extract(xml).map(x=>x.url),['https://example.org/es','https://example.org/fr','https://example.org/de']);
 });
+
+test('keeps isolated letters and prefers a publisher article URL from RSS description',()=>{
+ const xml='<rss><channel>'+
+ '<item><title>Investigative &lt;r&gt;eporting grant applications open</title>'+
+ '<link>https://news.google.com/rss/articles/example-id</link>'+
+ '<description>&lt;a href="https://newsroom.example.org/fellowship"&gt;Read the announcement&lt;/a&gt;</description>'+
+ '<source url="https://newsroom.example.org">Example News</source></item>'+
+ '</channel></rss>';
+ const [lead]=extract(xml);
+ assert.equal(lead.title,'Investigative reporting grant applications open');
+ assert.equal(lead.url,'https://newsroom.example.org/fellowship');
+ assert.equal(lead.discoveryUrl,'https://news.google.com/rss/articles/example-id');
+ assert.match(lead.sourceEvidence,/still requires primary-source verification/);
+ assert.match(lead.sourceName,/Example News/);
+});
+test('retains publisher attribution when the RSS does not expose a direct article link',()=>{
+ const xml='<rss><channel><item>'+
+ '<title>Journalism fellowship applications open</title>'+
+ '<link>https://news.google.com/rss/articles/example-id</link>'+
+ '<source url="https://newsroom.example.org">Example News</source>'+
+ '</item></channel></rss>';
+ const [lead]=extract(xml);
+ assert.equal(lead.url,'https://news.google.com/rss/articles/example-id');
+ assert.match(lead.sourceEvidence,/exact article URL was not resolved/);
+});
