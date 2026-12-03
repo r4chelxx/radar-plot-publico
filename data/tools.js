@@ -2785,5 +2785,313 @@ window.RADAR_PARTS.tools=[
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-infogram",
+    "name": "Infogram",
+    "kind": "publicação de gráficos, mapas e infográficos",
+    "url": "https://infogram.com/",
+    "desc": "Cria gráficos, mapas, tabelas, relatórios e infográficos interativos que podem ser incorporados em páginas. Serve para apresentar dados já conferidos; revise escala, fonte, rótulos, acessibilidade e a forma como o gráfico representa os valores antes de publicar.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-neo4j",
+    "name": "Neo4j",
+    "kind": "banco de dados em grafo e análise de relações",
+    "url": "https://neo4j.com/",
+    "desc": "Armazena entidades e conexões como um grafo consultável e oferece algoritmos para analisar relações. Pode organizar vínculos entre pessoas, organizações, locais e eventos; exige modelagem e consulta cuidadosas, e uma conexão no grafo não comprova relação causal ou irregularidade.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-ckan",
+    "name": "CKAN",
+    "kind": "publicação e gestão de catálogos de dados",
+    "url": "https://ckan.org/",
+    "desc": "Sistema de código aberto usado para criar portais de dados, com catálogo, metadados e recursos de busca e acesso. CKAN é a plataforma que organiza os dados; a qualidade, atualização, licença e cobertura dependem de cada órgão ou portal que a utiliza.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-cytoscape",
+    "name": "Cytoscape",
+    "kind": "análise e visualização de redes",
+    "url": "https://cytoscape.org/",
+    "desc": "Aplicativo de código aberto para visualizar redes e combinar conexões com atributos dos registros. Pode apoiar a exploração de relações em dados tabulares ou redes sociais; o desenho depende dos dados e das decisões de filtragem, não confirma vínculos por si só.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-voyant-tools",
+    "name": "Voyant Tools",
+    "kind": "análise exploratória de textos",
+    "url": "https://voyant-tools.org/",
+    "desc": "Ambiente web para explorar um corpus com frequências, contextos e padrões de palavras. Ajuda a localizar temas e trechos para leitura; resultados mudam conforme seleção dos textos, idioma, limpeza e tamanho do corpus.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-orange",
+    "name": "Orange Data Mining",
+    "kind": "análise visual e aprendizado de máquina",
+    "url": "https://orangedatamining.com/",
+    "desc": "Software de código aberto para montar fluxos visuais de análise, estatística, visualização e aprendizado de máquina sem escrever código em cada etapa. Modelos e agrupamentos servem para exploração; confira variáveis, amostra e desempenho antes de interpretar ou publicar.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-visidata",
+    "name": "VisiData",
+    "kind": "exploração de dados tabulares no terminal",
+    "url": "https://www.visidata.org/",
+    "desc": "Aplicativo de terminal para abrir e explorar tabelas de vários formatos, criar resumos, histogramas e visualizações rápidas e salvar sessões. É útil para inspeção inicial de arquivos grandes; os comandos alteram a visualização e a exportação deve ser conferida antes de substituir o original.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-opendronemap",
+    "name": "OpenDroneMap",
+    "kind": "processamento de imagens aéreas e de drones",
+    "url": "https://www.opendronemap.org/",
+    "desc": "Conjunto de ferramentas de código aberto para transformar imagens aéreas em mapas, nuvens de pontos, modelos 3D e modelos digitais de elevação. Exige imagens adequadas e recursos de processamento; resolução, sobreposição e condições de captura afetam o resultado.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-n8n",
+    "name": "n8n",
+    "kind": "automação de fluxos entre serviços e APIs",
+    "url": "https://n8n.io/",
+    "desc": "Editor de fluxos para conectar serviços, APIs e tarefas em sequências automatizadas. Pode reduzir trabalho repetitivo de coleta e tratamento; cada integração depende de permissões, limites e credenciais próprias, então teste o fluxo e registre o que ele altera.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-pdfplumber",
+    "name": "pdfplumber",
+    "kind": "extração de texto e tabelas de PDFs em Python",
+    "url": "https://github.com/jsvine/pdfplumber",
+    "desc": "Biblioteca Python para inspecionar PDFs e extrair texto, tabelas e coordenadas de elementos da página. Funciona melhor com PDFs que contêm texto selecionável; documentos digitalizados exigem OCR, e tabelas extraídas precisam de revisão contra o original.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-4cat",
+    "name": "4CAT",
+    "kind": "coleta e análise de dados de plataformas online",
+    "url": "https://4cat.nl/",
+    "desc": "Ferramenta web de pesquisa para coletar conjuntos de dados de plataformas e aplicar processadores de análise, com exportação em CSV ou JSON. O suporte direto informado inclui 4chan, Bluesky, Telegram e Tumblr; cobertura e acesso variam por plataforma e versão, e os resultados não representam toda a atividade publicada.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/4cat",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-adsb-exchange",
+    "name": "ADS-B Exchange",
+    "kind": "rastreamento de aeronaves por sinais ADS-B",
+    "url": "https://globe.adsbexchange.com/",
+    "desc": "Mapa para acompanhar aeronaves que transmitem sinais ADS-B e consultar dados do voo disponíveis. A cobertura depende de receptores e aeronaves transmissoras; posições ausentes ou aproximadas não confirmam que um avião não passou por uma área. Dados históricos podem exigir pagamento.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/adsb-exchange",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-atlos",
+    "name": "Atlos",
+    "kind": "organização colaborativa de investigações",
+    "url": "https://www.atlos.org/",
+    "desc": "Plataforma de equipe para organizar incidentes pesquisáveis, dividir tarefas, registrar alterações, arquivar material de origem e analisar registros. O plano e os recursos disponíveis dependem da conta; mantenha cópias das fontes e controle de acesso para dados sensíveis.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/atlos",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-deep-sea-mining-watch",
+    "name": "Deep-Sea Mining Watch",
+    "kind": "monitoramento cartográfico de embarcações ligadas à mineração no mar",
+    "url": "https://www.deepseaminingwatch.msi.ucsb.edu/",
+    "desc": "Mapa que reúne posições de embarcações associadas à mineração em águas profundas, áreas licenciadas e zonas protegidas. O sinal de rastreamento pode estar incompleto e a presença em uma área não prova atividade de mineração ou infração; use o mapa para localizar pistas e confirme com registros independentes.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/deep-sea-mining-watch",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-f4map",
+    "name": "F4Map",
+    "kind": "visualização 3D de dados do OpenStreetMap",
+    "url": "https://demo.f4map.com/",
+    "desc": "Mapa 3D que renderiza edifícios, vias e outros elementos disponíveis no OpenStreetMap, com controles de horário, clima e visualização. A cobertura e os detalhes variam por local e pelas contribuições do OSM; o recurso 3D exige navegador compatível com WebGL.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/f4map",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-f5bot",
+    "name": "F5Bot",
+    "kind": "alertas de palavras-chave em comunidades online",
+    "url": "https://f5bot.com/",
+    "desc": "Envia alertas por e-mail quando palavras-chave aparecem em publicações ou comentários no Reddit, Hacker News e Lobsters. Não monitora toda a web e pode não captar menções fora dessas plataformas; confirme cada resultado na publicação original.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/f5bot",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-geonames",
+    "name": "GeoNames",
+    "kind": "gazetteer e serviços de busca geográfica",
+    "url": "https://www.geonames.org/",
+    "desc": "Disponibiliza nomes geográficos, códigos e coordenadas para consulta, download e integração por API. Ajuda a padronizar localidades e geocodificar registros; nomes alternativos, precisão e cobertura variam, então confira a localidade em fonte oficial ou cartográfica.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/geonames",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-gephi",
+    "name": "Gephi",
+    "kind": "análise e visualização de redes",
+    "url": "https://gephi.org/",
+    "desc": "Software de código aberto para importar, visualizar e explorar redes de entidades e conexões, com filtros, métricas e layouts. A aparência do grafo depende do desenho e dos dados; documente critérios de inclusão e não trate proximidade visual como evidência de vínculo.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/gephi",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-hunchly",
+    "name": "Hunchly",
+    "kind": "captura e organização de páginas durante pesquisa web",
+    "url": "https://hunch.ly/",
+    "desc": "Registra páginas visitadas, URLs, horários e hashes e permite organizar capturas para consulta e elaboração de relatórios. É um produto pago com período de teste informado pelo fornecedor; a captura não substitui o registro da fonte, do contexto e do procedimento de verificação.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/hunchly",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-mapchecking",
+    "name": "MapChecking",
+    "kind": "estimativa de capacidade de público em uma área",
+    "url": "https://www.mapchecking.com/",
+    "desc": "Permite delimitar uma área no mapa e calcular cenários de lotação a partir da densidade escolhida. Serve para testar a plausibilidade de estimativas de público, não para contar pessoas presentes; distribuições uniformes e densidades superestimadas produzem resultados enganosos.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/mapchecking",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-shadowmap",
+    "name": "ShadowMap",
+    "kind": "simulação 3D de sombras urbanas",
+    "url": "https://app.shadowmap.org/",
+    "desc": "Mostra a incidência de luz e sombras projetadas por edifícios em um mapa 3D. A versão gratuita limita a data à data atual; a análise de outras datas depende de plano pago, conforme a documentação do Bellingcat. A precisão varia conforme a geometria disponível e não confirma, isoladamente, a hora ou o local de uma imagem.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/shadowmap",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-skyfi",
+    "name": "SkyFi",
+    "kind": "busca e aquisição de imagens de satélite",
+    "url": "https://skyfi.com/",
+    "desc": "Plataforma para buscar imagens de arquivo, solicitar novas capturas de satélite e consultar produtos geoespaciais. Há opções comerciais e um programa de dados abertos; resolução, data, cobertura, custo e condições de uso variam por sensor e produto.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/skyfi",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   }
 ];
