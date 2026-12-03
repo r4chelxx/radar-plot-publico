@@ -3,7 +3,7 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "21 ferramentas incluídas do Kit e do Bellingcat",
+    "title": "23 ferramentas incluídas; Copernicus Browser atualizado",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
@@ -25,9 +25,11 @@ window.RADAR_PARTS.changelog=[
       {"id": "kit-airtable", "title": "Airtable"},
       {"id": "kit-db-browser-sqlite", "title": "DB Browser for SQLite"},
       {"id": "kit-deepnote", "title": "Deepnote"},
-      {"id": "kit-graph-commons", "title": "Graph Commons"}
+      {"id": "kit-graph-commons", "title": "Graph Commons"},
+      {"id": "bellingcat-google-lens", "title": "Google Lens"},
+      {"id": "bellingcat-meta-content-library", "title": "Meta Content Library"}
     ],
-    "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos e nos registros do Bellingcat; as fichas explicam função, limites de cobertura e condições de acesso."
+    "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos e nos registros do Bellingcat. A ficha do Copernicus Browser foi atualizada para refletir a sucessão do EO Browser e os requisitos atuais de acesso."
   },
   {
     "date": "2026-12-02",
