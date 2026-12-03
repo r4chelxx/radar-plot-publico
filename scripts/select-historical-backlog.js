@@ -3,6 +3,7 @@ const {identity}=require('./lead-identity');
 const TERMINAL=new Set(['published','duplicate','rejected']);
 const isArchivedOpportunity=lead=>lead.editorialStatus==='archived'&&lead.archiveKind==='closed-opportunity';
 function recheckDays(lead){
+ if(/^https:\/\/news\.google\.com\/rss\/articles\//i.test(lead.url||'')&&!lead.sourceResolution?.primaryUrl)return lead.googleNewsResolutionError?1:0;
  if(isArchivedOpportunity(lead))return 30;
  if(lead.pageStatus==='http-error'&&Number(lead.httpStatus)===404)return 14;
  if(lead.pageStatus==='fetch-failed'||lead.pageStatus==='http-error')return 3;
@@ -55,9 +56,9 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   String(a.lastInspectedAt||a.firstSeen||'').localeCompare(String(b.lastInspectedAt||b.firstSeen||''))||
   String(a.id).localeCompare(String(b.id)));
  const cap=Math.min(Math.max(1,limit),600);
- const balancedTake=(items,n)=>{
+ const balancedTake=(items,n,reserved=[])=>{
   const categories=['opportunities','datasets','tools'];
-  const selected=[],used=new Set();
+  const selected=reserved.slice(0,n),used=new Set(selected.map(x=>x.id));
   const base=Math.floor(n/categories.length),remainder=n%categories.length;
   categories.forEach((category,index)=>{
    const quota=base+(index<remainder?1:0);
@@ -70,7 +71,10 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   for(const item of items){if(selected.length>=n)break;if(!used.has(item.id)){selected.push(item);used.add(item.id)}}
   return selected;
  };
- const selectedReady=balancedTake(ready,cap);
+ const googleNewsReserve=ready.filter(x=>/^https:\/\/news\.google\.com\/rss\/articles\//i.test(x.url||'')&&!x.sourceResolution?.primaryUrl)
+  .sort((a,b)=>String(a.lastInspectedAt||a.firstSeen||'').localeCompare(String(b.lastInspectedAt||b.firstSeen||''))||String(a.id).localeCompare(String(b.id)))
+  .slice(0,Math.min(6,Math.floor(cap/3)));
+ const selectedReady=balancedTake(ready,cap,googleNewsReserve);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
  // Keep the inspection pipeline productive even while all remaining leads are
  // inside their recheck window: fill unused capacity with the oldest historical
