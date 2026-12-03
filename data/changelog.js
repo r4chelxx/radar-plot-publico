@@ -3,7 +3,7 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "26 ferramentas incluídas; Copernicus Browser atualizado",
+    "title": "28 ferramentas incluídas; Copernicus Browser atualizado",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
@@ -30,9 +30,11 @@ window.RADAR_PARTS.changelog=[
       {"id": "bellingcat-meta-content-library", "title": "Meta Content Library"},
       {"id": "kit-google-data-gif-maker", "title": "Google Data GIF Maker"},
       {"id": "kit-timeline-storyteller", "title": "Timeline Storyteller"},
-      {"id": "kit-datahub-cloud", "title": "DataHub Cloud"}
+      {"id": "kit-datahub-cloud", "title": "DataHub Cloud"},
+      {"id": "kit-csv-fingerprint", "title": "CSV Fingerprint"},
+      {"id": "kit-geonetwork", "title": "GeoNetwork opensource"}
     ],
-    "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos e nos registros do Bellingcat. A ficha do Copernicus Browser foi atualizada para refletir a sucessão do EO Browser e os requisitos atuais de acesso."
+    "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos. A ficha InVID-WeVerify foi atualizada para apontar ao plugin mantido atualmente; a do Copernicus Browser reflete a sucessão do EO Browser."
   },
   {
     "date": "2026-12-02",
