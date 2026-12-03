@@ -43,6 +43,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check public catalog JavaScript syntax
+        run: node --check data/opportunities.js && node --check data/datasets.js && node --check data/tools.js && node --check data/sources.js && node --check data/changelog.js
       - name: Test public health failure detection
         run: node --test tests/public-health.test.js
       - name: Test daily editorial state consistency
@@ -100,9 +102,10 @@ jobs:
           RADAR_DEPLOY_RETRIES: '8'
           RADAR_DEPLOY_DELAY_MS: '5000'
         run: |
+          cp intake/approved-publications.json /tmp/radar-pr-approved-publications.json
           git fetch origin main --depth=1
           git checkout --detach FETCH_HEAD
-          node scripts/verify-published-records.js
+          RADAR_APPROVED_MANIFEST=/tmp/radar-pr-approved-publications.json node scripts/verify-published-records.js
       - name: Record health result
         if: always()
         run: |
