@@ -1,0 +1,62 @@
+'use strict';
+
+// Google News RSS links are opaque. Resolve only within the per-run budget in
+// inspect-lead-pages.js. This endpoint is undocumented; failures stay unverified.
+const BATCHEXECUTE='https://news.google.com/_/DotsSplashUi/data/batchexecute';
+const USER_AGENT='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
+
+function articleIdFromGoogleNewsUrl(value){
+ try{
+  const u=new URL(String(value||''));
+  if(u.hostname!=='news.google.com')return null;
+  return u.pathname.match(/\/(?:rss\/)?(?:articles|read)\/([\w-]+)/)?.[1]||null;
+ }catch{return null}
+}
+function decodeParams(html){
+ const source=String(html||'');
+ const sg=source.match(/data-n-a-sg="([^"]+)"/)?.[1];
+ const ts=source.match(/data-n-a-ts="([^"]+)"/)?.[1];
+ return sg&&ts?{sg,ts:Number(ts)}:null;
+}
+function batchexecuteBody(articleId,{sg,ts}){
+ const inner=JSON.stringify([
+  'garturlreq',
+  [['X','X',['X','X'],null,null,1,1,'US:en',null,1,null,null,null,null,null,0,1],'X','X',1,[1,1,1],1,1,null,0,0,null,0],
+  articleId,ts,sg
+ ]);
+ return 'f.req='+encodeURIComponent(JSON.stringify([[['Fbv4je',inner,null,'generic']]]));
+}
+function parseBatchexecute(text){
+ for(const line of String(text||'').split('\n')){
+  if(!line.startsWith('[['))continue;
+  let rows;try{rows=JSON.parse(line)}catch{continue}
+  for(const row of rows){
+   if(row[1]!=='Fbv4je'||typeof row[2]!=='string')continue;
+   try{
+    const url=JSON.parse(row[2])?.[1];
+    if(typeof url==='string'&&/^https:\/\//i.test(url))return url;
+   }catch{}
+  }
+ }
+ return null;
+}
+async function resolveGoogleNewsLinkFromPage(inputUrl,html,{fetch:fetchImpl=globalThis.fetch,signal}={}){
+ const articleId=articleIdFromGoogleNewsUrl(inputUrl),params=decodeParams(html);
+ if(!articleId||!params)return null;
+ const response=await fetchImpl(BATCHEXECUTE,{
+  method:'POST',
+  headers:{
+   'user-agent':USER_AGENT,
+   'accept-language':'en-US,en;q=0.9',
+   'content-type':'application/x-www-form-urlencoded;charset=UTF-8'
+  },
+  body:batchexecuteBody(articleId,params),
+  redirect:'follow',
+  ...(signal?{signal}:{})
+ });
+ if(!response.ok)throw new Error('Google News URL resolution HTTP '+response.status);
+ const url=parseBatchexecute(await response.text());
+ if(!url)throw new Error('Google News URL resolution returned no publisher URL');
+ return url;
+}
+module.exports={articleIdFromGoogleNewsUrl,decodeParams,batchexecuteBody,parseBatchexecute,resolveGoogleNewsLinkFromPage};
