@@ -43,6 +43,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Check public catalog JavaScript syntax
+        run: node --check data/opportunities.js && node --check data/datasets.js && node --check data/tools.js && node --check data/sources.js && node --check data/changelog.js
       - name: Test public health failure detection
         run: node --test tests/public-health.test.js
       - name: Test daily editorial state consistency
