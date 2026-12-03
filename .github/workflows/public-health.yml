@@ -100,9 +100,10 @@ jobs:
           RADAR_DEPLOY_RETRIES: '8'
           RADAR_DEPLOY_DELAY_MS: '5000'
         run: |
+          cp intake/approved-publications.json /tmp/radar-pr-approved-publications.json
           git fetch origin main --depth=1
           git checkout --detach FETCH_HEAD
-          node scripts/verify-published-records.js
+          RADAR_APPROVED_MANIFEST=/tmp/radar-pr-approved-publications.json node scripts/verify-published-records.js
       - name: Record health result
         if: always()
         run: |
