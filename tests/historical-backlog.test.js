@@ -102,7 +102,7 @@ test('at most six unresolved Google News wrappers consume an inspection batch',(
  const tools=Array.from({length:30},(_,i)=>lead('tool-budget-'+i,{category:'tools'}));
  const result=selectBacklog(state([...wrapped,...direct,...datasets,...tools]),[],60,now,{rotate:true});
  assert.equal(result.selected.length,60);
- assert.equal(result.selected.filter(x=>/^https:\/\/news\\.google\\.com\\//i.test(x.url)).length,6);
+ assert.equal(result.selected.filter(x=>/^https:\/\/news\.google\.com\//i.test(x.url)).length,6);
 });
 
 test('direct new page precedes indirect historical link',()=>{
