@@ -1,5 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
+const {identity}=require('../scripts/lead-identity');
 const script=path.resolve(__dirname,'../scripts/update-lead-history.js');
 test('history persists firstSeen and counts recurring links without duplicating them',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-history-'));
