@@ -2,6 +2,9 @@
 const {identity}=require('./lead-identity');
 const TERMINAL=new Set(['published','duplicate','rejected']);
 const isArchivedOpportunity=lead=>lead.editorialStatus==='archived'&&lead.archiveKind==='closed-opportunity';
+const isGoogleNewsWrapper=url=>/^https:\/\/news\.google\.com\/(?:rss\/)?articles\//i.test(String(url||''));
+const hasPublisherResolution=lead=>isGoogleNewsWrapper(lead.url)&&Boolean(lead.sourceResolution?.primaryUrl);
+const materializeResolution=lead=>hasPublisherResolution(lead)?{...lead,url:lead.sourceResolution.primaryUrl,historicalId:lead.id}:lead;
 function recheckDays(lead){
  if(/^https:\/\/news\.google\.com\/rss\/articles\//i.test(lead.url||'')&&!lead.sourceResolution?.primaryUrl)return lead.googleNewsResolutionError?1:0;
  if(isArchivedOpportunity(lead))return 30;
@@ -39,7 +42,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   if(x.category==='datasets'&&(/^(?:skip to main content|related changes|what links here|dados abertos|datasets?\s*\(\d[\d,.]*\)|research group|in[ií]cio|home|data sources|data dictionary|our bulk data distributions)$/i.test(title)||/mediawiki\.org\/wiki\/Special:/i.test(url)||/opensanctions\.org\/datasets\/sources\/?|opensanctions\.org\/reference\/?/i.test(url)||/#content$/i.test(url)))return true;
   return false;
  }
- const actionable=all.filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x));
+ const actionable=all.filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
 // First visit every historical lead; retries and recurring checks follow afterwards.
  const inspectedAnchor=x=>{
   if(!isArchivedOpportunity(x))return x.lastInspectedAt;
@@ -71,16 +74,22 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   for(const item of items){if(selected.length>=n)break;if(!used.has(item.id)){selected.push(item);used.add(item.id)}}
   return selected;
  };
- const googleNewsReserve=ready.filter(x=>/^https:\/\/news\.google\.com\/rss\/articles\//i.test(x.url||'')&&!x.sourceResolution?.primaryUrl)
+ const googleNewsReserve=ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl)
   .sort((a,b)=>String(a.lastInspectedAt||a.firstSeen||'').localeCompare(String(b.lastInspectedAt||b.firstSeen||''))||String(a.id).localeCompare(String(b.id)))
-  .slice(0,Math.min(6,Math.floor(cap/3)));
- const selectedReady=balancedTake(ready,cap,googleNewsReserve);
+  .slice(0,Math.min(6,Math.max(1,Math.floor(cap/3))));
+ const reserveIds=new Set(googleNewsReserve.map(x=>x.id));
+ // Only the reserved wrappers consume the small resolver budget. The rest stay
+ // in history and rotate on later runs without wasting HTML requests or slots.
+ const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
+ const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
+ const reservedFirst=cap>=18?googleNewsReserve:[];
+ const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
  // Keep the inspection pipeline productive even while all remaining leads are
  // inside their recheck window: fill unused capacity with the oldest historical
  // candidates. This is evidence refresh only; it never bypasses approval gates.
  const selectedIds=new Set(selectedReady.map(x=>x.id));
- const rotation=actionable.filter(x=>!selectedIds.has(x.id)).sort((a,b)=>
+ const rotation=actionable.filter(x=>!selectedIds.has(x.id)&&!excludedUnresolvedIds.has(x.id)).sort((a,b)=>
   Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   Number(Boolean(a.lastInspectedAt))-Number(Boolean(b.lastInspectedAt))||

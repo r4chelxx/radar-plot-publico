@@ -5,6 +5,7 @@
 // Google News RSS links are opaque. Resolve only within the per-run budget in
 // inspect-lead-pages.js. This endpoint is undocumented; failures stay unverified.
 const BATCHEXECUTE='https://news.google.com/_/DotsSplashUi/data/batchexecute';
+const GOOGLE_NEWS_COOKIE='CONSENT=YES+cb; SOCS=CAI';
 const USER_AGENT='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';
 
 function articleIdFromGoogleNewsUrl(value){
@@ -43,14 +44,18 @@ function parseBatchexecute(text){
  return null;
 }
 async function resolveGoogleNewsLinkFromPage(inputUrl,html,{fetch:fetchImpl=globalThis.fetch,signal}={}){
- const articleId=articleIdFromGoogleNewsUrl(inputUrl),params=decodeParams(html);
- if(!articleId||!params)return null;
+ const articleId=articleIdFromGoogleNewsUrl(inputUrl);
+ if(!articleId)return null;
+ const params=decodeParams(html);
+ if(!params)throw new Error('Google News article page lacked data-n-a-sg/data-n-a-ts (consent or block page possible)');
  const response=await fetchImpl(BATCHEXECUTE,{
   method:'POST',
   headers:{
    'user-agent':USER_AGENT,
    'accept-language':'en-US,en;q=0.9',
-   'content-type':'application/x-www-form-urlencoded;charset=UTF-8'
+   'content-type':'application/x-www-form-urlencoded;charset=UTF-8',
+   'cookie':GOOGLE_NEWS_COOKIE,
+   'referer':'https://news.google.com/'
   },
   body:batchexecuteBody(articleId,params),
   redirect:'follow',
@@ -61,4 +66,4 @@ async function resolveGoogleNewsLinkFromPage(inputUrl,html,{fetch:fetchImpl=glob
  if(!url)throw new Error('Google News URL resolution returned no publisher URL');
  return url;
 }
-module.exports={articleIdFromGoogleNewsUrl,decodeParams,batchexecuteBody,parseBatchexecute,resolveGoogleNewsLinkFromPage};
+module.exports={articleIdFromGoogleNewsUrl,decodeParams,batchexecuteBody,parseBatchexecute,resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE};
