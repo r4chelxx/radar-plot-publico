@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-03T16:07:44.216Z",
+  "checkedAt": "2026-12-03T16:23:16.306Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "blocked": 94,
+    "blocked": 97,
     "ok": 1566,
     "network": 46,
-    "server": 2,
+    "server": 3,
     "broken": 3,
     "persistentInconclusive": 136
   },
@@ -1146,15 +1146,6 @@
         "status": null
       },
       {
-        "type": "opportunity",
-        "id": "pulitzer-ml",
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/machine-learning-reporting-grants",
-        "class": "blocked",
-        "streak": 3,
-        "networkCode": null,
-        "status": 403
-      },
-      {
         "type": "tool",
         "id": "gijn-international-research-guide",
         "url": "https://gijn.org/resource/henk-van-ess-international-research-guide-online",
@@ -1216,6 +1207,15 @@
         "streak": 27,
         "networkCode": "UND_ERR_CONNECT_TIMEOUT",
         "status": null
+      },
+      {
+        "type": "opportunity",
+        "id": "pulitzer-global",
+        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants",
+        "class": "blocked",
+        "streak": 3,
+        "networkCode": null,
+        "status": 403
       },
       {
         "type": "dataset",
@@ -2799,19 +2799,6 @@
         ]
       },
       {
-        "type": "opportunity",
-        "id": "pulitzer-ml",
-        "urls": [
-          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/machine-learning-reporting-grants"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
         "type": "tool",
         "id": "gijn-international-research-guide",
         "urls": [
@@ -2903,6 +2890,19 @@
         ]
       },
       {
+        "type": "opportunity",
+        "id": "pulitzer-global",
+        "urls": [
+          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants"
+        ],
+        "classes": {
+          "blocked": 1
+        },
+        "statuses": [
+          403
+        ]
+      },
+      {
         "type": "dataset",
         "id": "guaraci-seade-ipvs-2010",
         "urls": [
@@ -2933,7 +2933,7 @@
       "opportunity": 192,
       "dataset": 1014,
       "source": 132,
-      "tool": 373
+      "tool": 377
     },
     "persistentByType": {
       "opportunity": 28,
@@ -2943,8 +2943,8 @@
     },
     "byTypeAndClass": {
       "opportunity": {
-        "blocked": 27,
-        "ok": 163,
+        "blocked": 30,
+        "ok": 160,
         "network": 2
       },
       "dataset": {
@@ -2954,13 +2954,13 @@
         "server": 1
       },
       "source": {
-        "ok": 119,
-        "blocked": 13
+        "ok": 120,
+        "blocked": 12
       },
       "tool": {
-        "ok": 337,
-        "blocked": 32,
-        "server": 1,
+        "ok": 339,
+        "blocked": 33,
+        "server": 2,
         "broken": 3
       }
     }
@@ -3456,6 +3456,7 @@
       "finalUrl": "https://portalamm.org.br/premio-amm-jornalismo",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 27,
@@ -4478,8 +4479,6 @@
       "finalUrl": "https://www.al.mt.gov.br/",
       "class": "ok",
       "attempts": [
-        404,
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 1,
@@ -4685,13 +4684,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://www.linkedin.com/company/grants-for-journalists/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 17,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8595,7 +8594,6 @@
       "finalUrl": "https://cpisp.org.br/direitosquilombolas/observatorio-terras-quilombolas/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 9,
@@ -11870,6 +11868,7 @@
       "finalUrl": "https://www.transparencia.ba.gov.br/Portal",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 19,
@@ -12084,6 +12083,7 @@
       "finalUrl": "https://www.ba.gov.br/saude/suvisa/vigilancia-epidemiologica",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 27,
@@ -12106,6 +12106,7 @@
       "finalUrl": "https://siconfi.tesouro.gov.br/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 27,
@@ -12154,6 +12155,7 @@
       "finalUrl": "https://sigeduc.educacao.ba.gov.br/sigeduc/public/transparencia/pages/consulta/relatorio_escolas/relEscolasEtapaModalidadeAnalitico.jsf",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 18,
@@ -12176,6 +12178,7 @@
       "finalUrl": "https://salvador.ba.gov.br/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 27,
@@ -12198,6 +12201,7 @@
       "finalUrl": "https://dadosabertos.tse.jus.br/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 27,
@@ -12382,6 +12386,7 @@
       "finalUrl": "https://inside.fifa.com/womens-football/fifa-benchmarking-report",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 1,
@@ -14327,11 +14332,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 502,
       "finalUrl": "https://crt.sh/?q=%25",
-      "class": "ok",
+      "class": "server",
       "attempts": [
-        200
+        502,
+        502,
+        502
       ],
       "streak": 1,
       "persistent": false,
@@ -17661,6 +17668,26 @@
           "type": "tool",
           "id": "kit-excalibur",
           "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-airtable",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-db-browser-sqlite",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-deepnote",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-graph-commons",
+          "field": "discoveryUrl"
         }
       ],
       "status": 403,
@@ -18945,7 +18972,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcE3Id4NdLKEIUFsmkRAJMR519fu1610xKNx1UQuR3QEe3CSb1-zZRlxe4zXAp0MSSYMwatScWnDP7sB-5gWYz91npWSSVK_92Xuk4TDtmc8sl-qu6X_VmVo9_V2s6wxFBFgyR-qElq8CH8nogd7IfHOuyIOSxT_yCOgNlfUKISUdFGKJhBUYZwTB8avOKFUNvZ63J_Z&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1489222685:1796313497155339",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcFwKYharkoaDhCUCnYMJJg1bWhpWhCKpT-r6pBFNnnuj-ZTVTar6y-xNY662ICGcZPgs8_rSDr38TS3cEiYTFufbSI_Yx7oSVoukMKqW55rH-JsIxRbCSCZwCrXvUpYMttbX2JyXB3cAEUL-5O5UpqIWEUj32ecDIVsvYP3ALp166lLxCjmRg5Cwh2GR3Y7gb3U2ExL&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S622419093:1796314443908662",
       "class": "ok",
       "attempts": [
         200
@@ -19417,6 +19444,72 @@
       "previousClass": null
     },
     {
+      "type": "tool",
+      "id": "kit-db-browser-sqlite",
+      "field": "url",
+      "url": "https://sqlitebrowser.org/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-db-browser-sqlite",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://sqlitebrowser.org/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-deepnote",
+      "field": "url",
+      "url": "https://deepnote.com/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-deepnote",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://deepnote.com/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-graph-commons",
+      "field": "url",
+      "url": "https://graphcommons.com/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-graph-commons",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://graphcommons.com/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
       "type": "source",
       "id": "Repórteres sem Fronteiras — Fellowships e oportunidades",
       "field": "url",
@@ -19626,6 +19719,7 @@
       "finalUrl": "https://www.generonumero.media/dados-abertos/",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 5,
@@ -19981,6 +20075,28 @@
       "streak": 27,
       "persistent": true,
       "previousClass": "blocked"
+    },
+    {
+      "type": "tool",
+      "id": "kit-airtable",
+      "field": "url",
+      "url": "https://airtable.com/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-airtable",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://www.airtable.com/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
     },
     {
       "type": "opportunity",
@@ -23775,6 +23891,7 @@
       "finalUrl": "https://www.generonumero.media/",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 5,
@@ -24519,7 +24636,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://data.opensanctions.org/artifacts/peps/20261202152705-hma/index.json",
+      "finalUrl": "https://data.opensanctions.org/artifacts/peps/20261203152836-jll/index.json",
       "class": "ok",
       "attempts": [
         200
@@ -25630,7 +25747,6 @@
       "finalUrl": "https://www.generonumero.media/artigos/cartilha-violencia-de-genero/",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -28538,13 +28654,13 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -29087,14 +29203,14 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/machine-learning-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 3,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -29682,13 +29798,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://theosintvault.io/osint-bookmarklet-library",
-      "class": "ok",
+      "status": 403,
+      "finalUrl": "https://theosintvault.io/osint-bookmarklet-library.html",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -30117,13 +30233,13 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -30586,14 +30702,14 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 1,
-      "persistent": false,
+      "streak": 3,
+      "persistent": true,
       "previousClass": "blocked"
     },
     {
@@ -30994,13 +31110,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://pulitzercenter.org/grants-fellowships",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://pulitzercenter.org/grantees",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -32870,7 +32986,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=VcluJTr-uIy6z4ib",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=WWhA75BcKboqF-1s",
       "class": "ok",
       "attempts": [
         200
