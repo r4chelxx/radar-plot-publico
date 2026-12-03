@@ -36,10 +36,13 @@ if(fs.existsSync(evidencePath)){
  const evidence=JSON.parse(fs.readFileSync(evidencePath,'utf8'));
  for(const item of evidence.results||[]){
   let id;try{id=identity(item.url).id}catch{continue}
+  const id=item.historicalId||identity(item.url).id;
   const old=next.leads[id]||previous.leads[id];
   if(!old)continue;
   next.leads[id]={...old,lastInspectedAt:now,pageStatus:item.pageStatus,
    inspectionCount:(old.inspectionCount||0)+1,
+   ...(item.sourceResolution?{sourceResolution:item.sourceResolution}:{}),
+   ...(item.googleNewsResolutionError?{googleNewsResolutionError:item.googleNewsResolutionError}:{googleNewsResolutionError:null}),
    // HTTP success or a fetched page is NOT an editorial decision.
    editorialStatus:old.editorialStatus||'unverified'};
   inspectedHistorical++;
