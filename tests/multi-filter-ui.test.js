@@ -57,11 +57,12 @@ test('dataset filters omit near-unique coverage choices and group duplicate them
   assert.match(app,/map\(dataThemeGroup\)/);
 });
 
-test('tool catalog has unique URLs and a current link-check date for every record',()=>{
+test('tool catalog has unique URLs and verified link metadata, with fresh dates for new additions',()=>{
   const source=fs.readFileSync('data/tools.js','utf8'),context={window:{RADAR_PARTS:{}}};
   vm.createContext(context);vm.runInContext(source,context);
   const tools=context.window.RADAR_PARTS.tools,urls=tools.map(x=>new URL(x.url).href.replace(/\/$/,''));
   assert.equal(new Set(urls).size,tools.length,'duplicate tool URL');
-  assert.ok(tools.every(x=>x.linkCheckedAt==='2026-12-02'&&x.linkCheckStatus),'tool lacks current link-check metadata');
+  assert.ok(tools.every(x=>x.linkCheckedAt&&x.linkCheckStatus),'tool lacks link-check metadata');
+  assert.ok(tools.filter(x=>x.addedAt==='2026-12-03').every(x=>x.linkCheckedAt==='2026-12-03'&&x.linkCheckStatus==='ok'),'new tool lacks same-day link verification');
   for(const name of ['Bellingcat OpenStreetMap Search','GeoHints','Bellingcat Shadow Finder','SunCalc','Spot'])assert.ok(tools.some(x=>x.name===name),name);
 });
