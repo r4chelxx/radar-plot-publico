@@ -15,12 +15,12 @@ test('parses the redirect signature and constructs the batchexecute request',()=
  const payload=JSON.parse(body);
  assert.equal(JSON.parse(payload[0][0][1])[0],'garturlreq');
  const result=[['wrb.fr','Fbv4je',JSON.stringify(['garturlres','https://publisher.example/story',1]),null]];
- assert.equal(parseBatchexecute(")]}'\n"+JSON.stringify(result)),'https://publisher.example/story');
+ assert.equal(parseBatchexecute(")]}'\\n"+JSON.stringify(result)),'https://publisher.example/story');
 });
-test('resolves a publisher URL from the already-fetched Google page using one POST',async()=>{
+test('resolves directly from the already-fetched page using one POST',async()=>{
  const calls=[];
  const result=[['wrb.fr','Fbv4je',JSON.stringify(['garturlres','https://publisher.example/story',1]),null,null,null,'generic'],['di',20]];
- const resultText=")]}'\n\n"+JSON.stringify(result);
+ const resultText=")]}'\\n\\n"+JSON.stringify(result);
  const target=await resolveGoogleNewsLinkFromPage(
   'https://news.google.com/rss/articles/'+ID,
   '<div data-n-a-sg="sig" data-n-a-ts="123"></div>',
@@ -31,11 +31,35 @@ test('resolves a publisher URL from the already-fetched Google page using one PO
  assert.equal(calls[0].init.method,'POST');
  assert.equal(calls[0].init.headers.cookie,'CONSENT=YES+cb; SOCS=CAI');
  assert.equal(calls[0].init.headers.referer,'https://news.google.com/');
- assert.match(calls[0].init.body,/^f\.req=/);
+ assert.match(calls[0].init.body,/^f\\.req=/);
 });
-test('does not call Google when the URL or page signature is missing',async()=>{
+test('retries a missing signature once through the canonical article route',async()=>{
+ const calls=[];
+ const result=[['wrb.fr','Fbv4je',JSON.stringify(['garturlres','https://publisher.example/fallback-story',1]),null]];
+ const target=await resolveGoogleNewsLinkFromPage(
+  'https://news.google.com/rss/articles/'+ID,
+  '<html>RSS wrapper page</html>',
+  {fetch:async(url,init)=>{
+   calls.push({url,init});
+   if(init.method==='POST')return {ok:true,text:async()=>"\\n"+JSON.stringify(result)};
+   return {ok:true,text:async()=>'<div data-n-a-sg="fallback-sig" data-n-a-ts="456"></div>'};
+  }}
+ );
+ assert.equal(target,'https://publisher.example/fallback-story');
+ assert.equal(calls.length,2);
+ assert.equal(calls[0].url,'https://news.google.com/articles/'+ID+'?hl=en-US&gl=US&ceid=US:en');
+ assert.equal(calls[0].init.headers.cookie,'CONSENT=YES+cb; SOCS=CAI');
+ assert.equal(calls[0].init.headers.referer,'https://news.google.com/rss/articles/'+ID);
+ assert.equal(calls[1].init.method,'POST');
+ const inner=JSON.parse(decodeURIComponent(calls[1].init.body.slice('f.req='.length)))[0][0][1];
+ assert.equal(JSON.parse(inner)[4],'fallback-sig');
+});
+test('does not call Google for non-Google URLs and fails clearly if both article routes omit the signature',async()=>{
  let calls=0;
  assert.equal(await resolveGoogleNewsLinkFromPage('https://example.org/a','<html></html>',{fetch:async()=>{calls++}}),null);
- await assert.rejects(resolveGoogleNewsLinkFromPage('https://news.google.com/rss/articles/'+ID,'<html></html>',{fetch:async()=>{calls++}}),/lacked data-n-a-sg\/data-n-a-ts/);
- assert.equal(calls,0);
+ await assert.rejects(
+  resolveGoogleNewsLinkFromPage('https://news.google.com/rss/articles/'+ID,'<html></html>',{fetch:async(url,init)=>{calls++;assert.equal(init.method,undefined);return {ok:true,text:async()=>'<html>consent page</html>'}}}),
+  /article routes lacked data-n-a-sg\\/data-n-a-ts/
+ );
+ assert.equal(calls,1);
 });
