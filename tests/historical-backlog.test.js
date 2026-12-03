@@ -128,3 +128,18 @@ test('configured daily batch can rotate through 600 actionable leads',()=>{
  const result=selectBacklog(state(all),[],600,now);
  assert.equal(result.total,650);assert.equal(result.selected.length,600);
 });
+
+
+test('Google News wrappers deferred by a per-run cap stay eligible for the next rotation',()=>{
+ const recent=new Date(now.getTime()-30*60*1000).toISOString();
+ const wrapped=Array.from({length:12},(_,i)=>lead('rss-over-cap-'+i,{
+  url:'https://news.google.com/rss/articles/over-cap-'+i,
+  lastInspectedAt:recent,
+  pageStatus:'non-informative',
+  googleNewsResolutionError:'Per-run Google News resolution limit reached'
+ }));
+ const result=selectBacklog(state(wrapped),[],60,now,{rotate:true});
+ const selected=result.selected.filter(x=>/^https:\/\/news\.google\.com\//i.test(x.url));
+ assert.equal(selected.length,6);
+ assert.equal(result.ready,12);
+});

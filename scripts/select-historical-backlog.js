@@ -6,7 +6,7 @@ const isGoogleNewsWrapper=url=>/^https:\/\/news\.google\.com\/(?:rss\/)?articles
 const hasPublisherResolution=lead=>isGoogleNewsWrapper(lead.url)&&Boolean(lead.sourceResolution?.primaryUrl);
 const materializeResolution=lead=>hasPublisherResolution(lead)?{...lead,url:lead.sourceResolution.primaryUrl,historicalId:lead.id}:lead;
 function recheckDays(lead){
- if(/^https:\/\/news\.google\.com\/rss\/articles\//i.test(lead.url||'')&&!lead.sourceResolution?.primaryUrl)return lead.googleNewsResolutionError?1:0;
+ if(/^https:\/\/news\.google\.com\/(?:rss\/)?articles\//i.test(lead.url||'')&&!lead.sourceResolution?.primaryUrl)return 0;
  if(isArchivedOpportunity(lead))return 30;
  if(lead.pageStatus==='http-error'&&Number(lead.httpStatus)===404)return 14;
  if(lead.pageStatus==='fetch-failed'||lead.pageStatus==='http-error')return 3;
