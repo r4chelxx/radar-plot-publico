@@ -3,7 +3,7 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "23 ferramentas incluídas; Copernicus Browser atualizado",
+    "title": "26 ferramentas incluídas; Copernicus Browser atualizado",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
@@ -27,7 +27,10 @@ window.RADAR_PARTS.changelog=[
       {"id": "kit-deepnote", "title": "Deepnote"},
       {"id": "kit-graph-commons", "title": "Graph Commons"},
       {"id": "bellingcat-google-lens", "title": "Google Lens"},
-      {"id": "bellingcat-meta-content-library", "title": "Meta Content Library"}
+      {"id": "bellingcat-meta-content-library", "title": "Meta Content Library"},
+      {"id": "kit-google-data-gif-maker", "title": "Google Data GIF Maker"},
+      {"id": "kit-timeline-storyteller", "title": "Timeline Storyteller"},
+      {"id": "kit-datahub-cloud", "title": "DataHub Cloud"}
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos e nos registros do Bellingcat. A ficha do Copernicus Browser foi atualizada para refletir a sucessão do EO Browser e os requisitos atuais de acesso."
   },
