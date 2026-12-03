@@ -7,7 +7,7 @@ const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const {extractEvidence}=require('./editorial-page-evidence');
-const {resolveGoogleNewsLinkFromPage}=require('./google-news-link');
+const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE}=require('./google-news-link');
 const input=JSON.parse(fs.readFileSync('intake/candidate-triage.json','utf8'));
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
 const googleNewsResolveLimit=Math.max(0,Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT||6));
@@ -82,7 +82,7 @@ async function inspect(lead,options={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000);
  try{
   const googleNewsUrl=new URL(lead.url).hostname==='news.google.com';
-  const response=await fetch(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8'}});
+  const response=await fetch(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
   const contentType=response.headers.get('content-type')||'';
   if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
   const html=(await response.text()).slice(0,120000);
