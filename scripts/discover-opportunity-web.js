@@ -24,8 +24,8 @@ const opportunity=/\b(?:journalis(?:m|t|ts|me|mus)|journalist(?:in|innen)?|repor
 const funding=/\b(?:grants?|fellowships?|funding|fund|awards?|scholarships?|open call|applications?|bolsas?|edital(?:is)?|financiamento|inscri[cç][aã]o|chamada|becas?|convocatorias?|premios?|financiamiento|bourses?|bourse|financement|appel(?:s)? à candidatures|candidatures? ouvertes|stipendium|stipendien|journalismuspreis|förderung|foerderung|ausschreibung|bewerbungen|preis(?:e)?)\b/i;
 const decode=s=>String(s||'')
  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
- // Preserve isolated letter tokens if they appear as pseudo-tags in the RSS title.
- .replace(/<([a-z])>\s*/gi,(tag,letter,offset,source)=>{
+ // Preserve isolated letter tokens and keep any following word boundary.
+ .replace(/<([a-z])>/gi,(tag,letter,offset,source)=>{
   const hasClosingTag=new RegExp('</'+letter+'\\s*>','i').test(source.slice(offset+tag.length));
   return hasClosingTag?' ':letter;
  })
