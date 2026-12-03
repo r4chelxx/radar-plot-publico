@@ -89,6 +89,22 @@ test('resolved Google News links are not included in the resolver reserve',()=>{
  const result=selectBacklog(state([resolved,...direct]),[],3,now);
  assert.equal(result.selected.some(x=>x.url===resolved.url),false);
 });
+test('resolved Google News history is inspected at the publisher URL under the wrapper id',()=>{
+ const wrapped=lead('rss-resolved-overdue',{url:'https://news.google.com/rss/articles/resolved',sourceResolution:{kind:'google-news-url-resolution',primaryUrl:'https://publisher.example/story'},lastInspectedAt:'2026-10-01T00:00:00Z'});
+ const result=selectBacklog(state([wrapped]),[],1,now,{rotate:true});
+ assert.equal(result.selected[0].url,'https://publisher.example/story');
+ assert.equal(result.selected[0].historicalId,identity(wrapped.url).id);
+});
+test('at most six unresolved Google News wrappers consume an inspection batch',()=>{
+ const wrapped=Array.from({length:20},(_,i)=>lead('rss-budget-'+i,{url:'https://news.google.com/rss/articles/budget-'+i,lastInspectedAt:'2026-10-20T00:00:00Z'}));
+ const direct=Array.from({length:4},(_,i)=>lead('direct-budget-'+i));
+ const datasets=Array.from({length:30},(_,i)=>lead('dataset-budget-'+i,{category:'datasets'}));
+ const tools=Array.from({length:30},(_,i)=>lead('tool-budget-'+i,{category:'tools'}));
+ const result=selectBacklog(state([...wrapped,...direct,...datasets,...tools]),[],60,now,{rotate:true});
+ assert.equal(result.selected.length,60);
+ assert.equal(result.selected.filter(x=>/^https:\/\/news\\.google\\.com\\//i.test(x.url)).length,6);
+});
+
 test('direct new page precedes indirect historical link',()=>{
  const indirect=lead('rss',{url:'https://news.google.com/rss/articles/old'});
  const direct=lead('direct');
