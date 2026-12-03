@@ -13,20 +13,22 @@ test('parses the redirect signature and constructs the batchexecute request',()=
  const body=decodeURIComponent(batchexecuteBody(ID,params).slice('f.req='.length));
  const payload=JSON.parse(body);
  assert.equal(JSON.parse(payload[0][0][1])[0],'garturlreq');
- assert.equal(parseBatchexecute(')]}\\'\\n[["wrb.fr","Fbv4je","[\\\\\"garturlres\\\\\",\\\\\"https://publisher.example/story\\\\\",1]",null]]'),'https://publisher.example/story');
+ const result=[['wrb.fr','Fbv4je',JSON.stringify(['garturlres','https://publisher.example/story',1]),null]];
+ assert.equal(parseBatchexecute(")]}'\n"+JSON.stringify(result)),'https://publisher.example/story');
 });
 test('resolves a publisher URL from the already-fetched Google page using one POST',async()=>{
  const calls=[];
- const responseText=')]}\\'\\n\\n[["wrb.fr","Fbv4je","[\\\\\"garturlres\\\\\",\\\\\"https://publisher.example/story\\\\\",1]",null,null,null,"generic"],["di",20]]';
- const result=await resolveGoogleNewsLinkFromPage(
+ const result=[['wrb.fr','Fbv4je',JSON.stringify(['garturlres','https://publisher.example/story',1]),null,null,null,'generic'],['di',20]];
+ const resultText=")]}'\n\n"+JSON.stringify(result);
+ const target=await resolveGoogleNewsLinkFromPage(
   'https://news.google.com/rss/articles/'+ID,
   '<div data-n-a-sg="sig" data-n-a-ts="123"></div>',
-  {fetch:async(url,init)=>{calls.push({url,init});return {ok:true,text:async()=>responseText}}}
+  {fetch:async(url,init)=>{calls.push({url,init});return {ok:true,text:async()=>resultText}}}
  );
- assert.equal(result,'https://publisher.example/story');
+ assert.equal(target,'https://publisher.example/story');
  assert.equal(calls.length,1);
  assert.equal(calls[0].init.method,'POST');
- assert.match(calls[0].init.body,/^f\\.req=/);
+ assert.match(calls[0].init.body,/^f\.req=/);
 });
 test('does not call Google when the URL or page signature is missing',async()=>{
  let calls=0;
