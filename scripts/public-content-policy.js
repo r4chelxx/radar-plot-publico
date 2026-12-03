@@ -1,0 +1,47 @@
+const PROCESS_LANGUAGE = /\b(?:nesta (?:ficha|revis[aã]o|leitura)|ficha de descoberta|fonte de descoberta|revis[aã]o assistida|publicad[oa] manualmente|extra[ií]d[oa] de|respondeu http|source note|captured page|(?:n[aã]o )?(?:foi|foram) (?:testad|conferid|verificad|confirmad)|metadados? (?:confirmad|verificad)|fora do pipeline)\b/i;
+const NAVIGATION_NOISE = /\b(?:back to all|jump to content|main menu|navigation|create account|log in|contact us|all rights reserved|page discussion|read edit view history)\b/i;
+const TAG_DUMP = /(?:^|\.\s)(?:[A-Z][A-Z0-9-]{2,}\s+){3,}[A-Z][A-Z0-9-]{2,}(?:\.|$)/;
+const ENGLISH = /\b(?:the|and|for|with|from|that|this|your|into|using|search|tool|data|free|online|website|information|allows|provides)\b/gi;
+const PORTUGUESE = /\b(?:o|a|os|as|de|do|da|em|para|com|que|por|uma|um|dados|ferramenta|permite|consulta|acesso|fonte|pode|oferece)\b/gi;
+
+const narrativeFields = {
+  opportunities: ['summary', 'desc', 'deadlineStatus'],
+  datasets: ['coverage', 'description', 'frequency', 'format', 'period', 'granularity', 'geoUnit', 'api', 'docs', 'limitations', 'access', 'license'],
+  tools: ['desc']
+};
+
+function englishDominant(value) {
+  const text=String(value||'');
+  const en=(text.match(ENGLISH)||[]).length,pt=(text.match(PORTUGUESE)||[]).length;
+  return text.length>=80&&en>=5&&en>pt*1.2;
+}
+
+function publicContentIssues(category,record) {
+  const issues=[];
+  for(const field of narrativeFields[category]||[]) {
+    const value=record?.[field];
+    if(typeof value!=='string'||!value.trim())continue;
+    if(PROCESS_LANGUAGE.test(value))issues.push(`${field}: linguagem de processo interno`);
+    if(NAVIGATION_NOISE.test(value))issues.push(`${field}: texto de navegação ou página copiado`);
+    if(TAG_DUMP.test(value))issues.push(`${field}: sequência de etiquetas copiada`);
+    if(englishDominant(value))issues.push(`${field}: texto editorial não está em português`);
+  }
+  const main=category==='opportunities'?record?.summary:category==='datasets'?[record?.description,record?.coverage,record?.period,record?.granularity,record?.format,record?.limitations].join(' '):record?.desc;
+  const minimum=category==='tools'?50:60;
+  if(typeof main!=='string'||main.trim().length<minimum)issues.push('descrição principal insuficiente para orientar o uso');
+  if(category==='datasets'&&(!record.limitations||String(record.limitations).trim().length<35))issues.push('limitações ausentes ou vagas');
+  if(category==='tools'&&!/[.!?]/.test(String(record.desc||'')))issues.push('descrição sem frases completas');
+  return [...new Set(issues)];
+}
+
+function assertPublicContent(category,record) {
+  const issues=publicContentIssues(category,record);
+  if(issues.length)throw new Error(`Public content policy rejected ${record?.id||'record'}: ${issues.join('; ')}`);
+}
+
+function assertPublicationContent(category,record) {
+  const blocking=publicContentIssues(category,record).filter(issue=>/processo interno|navegação|etiquetas copiada/.test(issue));
+  if(blocking.length)throw new Error(`Public content policy rejected ${record?.id||'record'}: ${blocking.join('; ')}`);
+}
+
+module.exports={publicContentIssues,assertPublicContent,assertPublicationContent,englishDominant};

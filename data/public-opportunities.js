@@ -4,7 +4,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",
     "org": "Pulitzer Center",
-    "summary": "The Pulitzer Center Rainforest Reporting Grant provides project-based funding support to journalists reporting on tropical rainforests.",
+    "summary": "Financia projetos de jornalistas profissionais sobre florestas tropicais, com apoio vinculado à produção da reportagem. Consulte a chamada oficial para valores, formatos aceitos e requisitos da rodada vigente.",
     "type": "Grant",
     "themes": [
       "Meio ambiente",
@@ -40,7 +40,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "4f8d53a2e6da3256e22435b61f80122508e27a9d28bcdfdc7f06d59bc794afad",
     "title": "Pulitzer Center Ocean and Fisheries Reporting Grants",
     "org": "Pulitzer Center",
-    "summary": "The Pulitzer Center is offering Ocean and Fisheries Reporting Grants to ambitious reporting proposals from freelance and staff journalists fwho wish to report on vital ocean and fisheries issues.",
+    "summary": "Financia propostas de jornalistas freelancers ou contratados sobre oceanos e pesca. A chamada oficial informa os temas prioritários, despesas cobertas e condições da rodada.",
     "type": "Grant",
     "themes": [
       "Meio ambiente",
@@ -75,7 +75,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "56c9f54211495a3c7d4e6a24422c89255fef3865246e9683380ac2a22bd3e35b",
     "title": "Spencer Fellowship for Education Reporting",
     "org": "Columbia Journalism School",
-    "summary": "The Spencer Fellowship for Education Reporting is open to journalists and educators who want to develop and publish an ambitious long-form journalism project that advances public understanding of education. Four fellows will be selected for this yearlong program based at Columbia Journalism School. The fellowship combines study and research with advising from faculty experts at Columbia, Teachers College and elsewhere. Applications for the 2027-28 academic year are due by 11:59 p.m. Officially, the first day of the fellowship is at the end of August, when the new Master of Arts class convenes for orientation for the academic year. There are residential and non-residential fellowship options. Each fellow is matched with a full-time faculty mentor from the Journalism School. In addition, each fellow selects an outside content advisor from any academic department outside the Journalism Scho",
+    "summary": "Seleciona quatro jornalistas ou educadores para desenvolver, ao longo de um ano, um projeto jornalístico extenso sobre educação na Columbia Journalism School. Há modalidades residencial e não residencial.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -91,14 +91,14 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-dd02e3a4796ccaa2",
     "title": "California Health Equity Fellowship",
     "org": "USC Center for Health Journalism",
-    "summary": "Breadcrumb Home California Health Equity Fellowship Deadline to apply December 16, 2026 APPLY NOW Upcoming fellowship dates Fellowship: March–July 2027 In-person training: Week of March 15, 2027 Description Image Journalists spending time together during our 2026 California Health Equity Fellowship Week in March in Los Angeles.",
+    "summary": "Fellowship para jornalistas que investiguem desigualdades de saúde na Califórnia. A edição de 2027 prevê atividades entre março e julho e uma semana presencial de treinamento em Los Angeles.",
     "type": "Oportunidade editorial",
     "themes": [
       "Oportunidade editorial"
     ],
     "scope": "Não especificado",
     "deadline": "2026-12-16",
-    "deadlineStatus": "prazo extraído de metadado estruturado da fonte oficial; horário e condições devem ser conferidos na página",
+    "deadlineStatus": "16/12/2026; horário-limite não informado na página cadastrada",
     "status": "aberta",
     "value": "Não informado na fonte estruturada",
     "duration": "Não informado na fonte estruturada",
@@ -108,7 +108,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://centerforhealthjournalism.org/fellowships-grants/california-fellowship",
     "apply": "https://centerforhealthjournalism.org/fellowships-grants/california-fellowship",
     "verified": "2026-11-15",
-    "desc": "Breadcrumb Home California Health Equity Fellowship Deadline to apply December 16, 2026 APPLY NOW Upcoming fellowship dates Fellowship: March–July 2027 In-person training: Week of March 15, 2027 Description Image Journalists spending time together during our 2026 California Health Equity Fellowship Week in March in Los Angeles.",
+    "desc": "Fellowship para jornalistas que investiguem desigualdades de saúde na Califórnia. A edição de 2027 prevê atividades entre março e julho e uma semana presencial de treinamento em Los Angeles.",
     "discoveryUrl": "https://centerforhealthjournalism.org/fellowships-grants/california-fellowship",
     "verificationHistory": [
       {
@@ -159,7 +159,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
     "title": "Knight-Wallace Fellowship (International Applicants)",
     "org": "Wallace House Center for Journalists",
-    "summary": "The Knight-Wallace Journalism Fellowships offer an academic year of study, collaborative learning and access to the resources of the University of Michigan for selected journalists to pursue ambitious journalism projects.",
+    "summary": "Oferece a jornalistas selecionados um ano acadêmico de estudo, colaboração e acesso aos recursos da Universidade de Michigan para desenvolver um projeto jornalístico ambicioso.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -175,7 +175,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "0fa208338a4bcde2366d9b583e4b5146aa53ad03993c853df2a6945051acceb1",
     "title": "Fund for Investigative Journalism seed and regular grants",
     "org": "Fund for Investigative Journalism",
-    "summary": "The Fund for Investigative Journalism provides grants and other support for reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact.",
+    "summary": "Concede financiamento inicial ou regular e apoio editorial a jornalistas que produzam investigações independentes, apartidárias e de interesse público.",
     "type": "grant",
     "themes": [
       "Jornalismo investigativo",
@@ -192,7 +192,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "1ce3ee0308c17d4729e3aa3c772a192ca488dde6407eb88cb91b5941437c1f01",
     "title": "The Gordon N. Fisher / Journalists for Human Rights Fellowship",
     "org": "Journalists for Human Rights",
-    "summary": "The Gordon N. Fisher / JHR Journalism Fellowship runs in tandem with the William Southam Journalism Fellowships. It offers one journalist from Sub-Saharan Africa or the Middle East a year of academic study at the University of Toronto.",
+    "summary": "Oferece a um jornalista da África Subsaariana ou do Oriente Médio um ano de estudos acadêmicos na Universidade de Toronto, em conjunto com as William Southam Journalism Fellowships.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -224,7 +224,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "2de5afaa39131e7ff861db2ee421b0f89093fb184f5519095b2b4da940402015",
     "title": "Equality Fund Global Journalism Fellowship 2026–2027",
     "org": "Equality Fund",
-    "summary": "The Equality Fund has launched its inaugural Global Journalism Fellowship, developed in partnership with Canadian Journalists for Free Expression (CJFE) and African Women in Media (AWiM).",
+    "summary": "Programa global de fellowship criado pelo Equality Fund em parceria com CJFE e African Women in Media. A chamada oficial informa público elegível, apoio oferecido e atividades previstas.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
@@ -258,7 +258,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810",
     "title": "Call for Proposals: Journalism Partnerships - Pluralism (2027)",
     "org": "European Commission",
-    "summary": "This call supports intermediary organisations that set up and distribute funds to news media in sectors of particular relevance to democracy, such as local and regional media, community media, investigative journalism, and public interest news. Projects are expected to start towards the end of 2027 and last 24 months.",
+    "summary": "Apoia organizações intermediárias que financiem mídia local, regional ou comunitária, jornalismo investigativo e notícias de interesse público. Os projetos devem durar 24 meses e começar no fim de 2027.",
     "type": "Grant",
     "themes": [
       "Jornalismo investigativo",
@@ -292,7 +292,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "293d94984420e56753951babff751db9ec0bfa21266971a89b9fcceda1102ff3",
     "title": "Human-Scale AI: Call for Proposals",
     "org": "Mozilla Foundation",
-    "summary": "Human-Scale AI: Call for Proposals - GFMD Escopo: Human-Scale AI: Call for Proposals - GFMD « Back to all Fundings Human-Scale AI: Call for Proposals Organisation: Mozilla Foundation Status: Open Type: Grant Theme: Artificial Intelligence (AI) Funding Size: $300,000 USD (potential maximum of $500,000) Deadline: 20/11/2026 Eligibility: Teams able to receive funding from a U.S.-based organisation Target region: Global Application language: English Mozilla Foundation is seeking seven projects that put Human-Scale AI into practice: bespoke, fit-for-purpose technology designed at the scale of the problem it’s meant to solve.. Prazo informado: 2026-11-20. Consulte a página oficial para confirmar elegibilidade, documentos e instruções de inscrição.",
+    "summary": "A Mozilla Foundation seleciona sete projetos de inteligência artificial concebidos na escala do problema que pretendem resolver. A chamada informa financiamento de US$ 300 mil, com máximo potencial de US$ 500 mil, para equipes aptas a receber recursos de uma organização dos EUA.",
     "type": "Grant",
     "themes": [
       "Meio ambiente"
@@ -303,13 +303,13 @@ window.RADAR_PARTS.opportunities=[
     "status": "aberta",
     "rules": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
     "apply": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
-    "desc": "Human-Scale AI: Call for Proposals - GFMD Escopo: Human-Scale AI: Call for Proposals - GFMD « Back to all Fundings Human-Scale AI: Call for Proposals Organisation: Mozilla Foundation Status: Open Type: Grant Theme: Artificial Intelligence (AI) Funding Size: $300,000 USD (potential maximum of $500,000) Deadline: 20/11/2026 Eligibility: Teams able to receive funding from a U.S.-based organisation Target region: Global Application language: English Mozilla Foundation is seeking seven projects that put Human-Scale AI into practice: bespoke, fit-for-purpose technology designed at the scale of the problem it’s meant to solve.. Prazo informado: 2026-11-20. Consulte a página oficial para confirmar elegibilidade, documentos e instruções de inscrição."
+    "desc": "A Mozilla Foundation seleciona sete projetos de inteligência artificial concebidos na escala do problema que pretendem resolver. A chamada informa financiamento de US$ 300 mil, com máximo potencial de US$ 500 mil, para equipes aptas a receber recursos de uma organização dos EUA."
   },
   {
     "id": "523a861d21eafb5ed7c23e495938271fdad067bc512470e5c737419607d68d02",
     "title": "2026 ArcGIS StoryMaps Competition",
     "org": "Esri",
-    "summary": "Enter the 2026 ArcGIS StoryMaps Competition. Get competition details and find inspiration for your story in our online gallery.",
+    "summary": "Competição de narrativas produzidas no ArcGIS StoryMaps. A página oficial reúne categorias, critérios, prazo, regras de envio e uma galeria de trabalhos de referência.",
     "type": "Competition",
     "themes": [
       "Meio ambiente"
@@ -4173,7 +4173,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "mcgraw-fall26",
-    "summary": "Fora do pipeline: exige cidadania/residência ou tributação nos EUA.",
+    "summary": "Programa restrito a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos. Consulte a chamada oficial para confirmar as condições de participação.",
     "title": "McGraw Fellowship for Business Journalism — Fall 2026",
     "org": "McGraw Center / CUNY",
     "type": "Grant",
@@ -4190,7 +4190,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.mcgrawcenter.org/the-harold-w-mcgraw-jr-business-journalism-fellowships/",
     "apply": "https://www.mcgrawcenter.org/the-harold-w-mcgraw-jr-business-journalism-fellowships/",
     "verified": "2026-10-01",
-    "desc": "Fora do pipeline: exige cidadania/residência ou tributação nos EUA."
+    "desc": "Programa restrito a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos. Consulte a chamada oficial para confirmar as condições de participação."
   },
   {
     "value": null,
@@ -4874,7 +4874,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "icfj-staiger27",
-    "summary": "Prêmio de jornalismo investigativo associado à rede OCCRP.",
+    "summary": "Prêmio de US$ 5 mil para reportagens investigativas produzidas por jornalistas afiliados à rede global da OCCRP. A edição cadastrada encerrou as inscrições em 15 de novembro de 2026.",
     "title": "Hans Staiger Investigative Reporting Award 2027",
     "org": "ICFJ + OCCRP",
     "type": "Grant",
@@ -4889,7 +4889,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.icfj.org/our-work/hans-staiger-investigative-reporting-award",
     "apply": "https://www.icfj.org/our-work/hans-staiger-investigative-reporting-award",
     "verified": "2026-10-02",
-    "desc": "Chamada 2027 exclusiva para jornalistas afiliados à rede global da OCCRP. O prêmio é de US$5 mil e recebe candidaturas até 15/11/2026, ; exige vínculo com a rede OCCRP."
+    "desc": "Prêmio de US$ 5 mil para reportagens investigativas produzidas por jornalistas afiliados à rede global da OCCRP. A edição cadastrada encerrou as inscrições em 15 de novembro de 2026."
   },
   {
     "value": null,

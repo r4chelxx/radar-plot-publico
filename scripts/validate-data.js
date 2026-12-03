@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 const fs=require("fs"),vm=require("vm"),path=require("path");
 const {summarizeQuality}=require('./catalog-metadata-policy');
+const {publicContentIssues}=require('./public-content-policy');
 const files=["data/opportunities.js","data/datasets.js","data/sources.js","data/tools.js","data/changelog.js"];
 let errors=[],warnings=[];
 function duplicateKeys(file,src){
@@ -29,6 +30,11 @@ for(const file of files){
   try{vm.runInContext(src,ctx,{filename:file})}catch(e){errors.push(file+": JavaScript parse/runtime error: "+e.message)}
 }
 const D=ctx.window.RADAR_PARTS, opps=D.opportunities||[], datasets=D.datasets||[], tools=D.tools||[];
+for(const [category,records] of Object.entries({opportunities:opps,datasets,tools})){
+  for(const record of records){
+    for(const issue of publicContentIssues(category,record))errors.push(`${category} ${record.id}: ${issue}`);
+  }
+}
 const dateRx=/^\d{4}-\d{2}-\d{2}$/;
 const opportunityStatuses=new Set(["aberta","monitorar","preparar","encerrada","descartada"]);
 const eligibilityStatuses=new Set(["elegível","parcial","inelegível","restrita"]);

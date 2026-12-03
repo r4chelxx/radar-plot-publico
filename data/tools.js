@@ -1,834 +1,834 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
-{
-  "id": "osint-vault-shademap",
-  "name": "Shademap",
-  "kind": "Plataformas de investigação",
-  "url": "https://shademap.app/",
-  "desc": "Simulates the position of the sun and shadows cast by buildings, terrain, and trees for any location, date, and time. Compare visible shadows in a photograph or video against simulated conditions to assess whether a proposed timestamp holds up when metadata is missing or unreliable. CHRONOLOCATION IMAGE VERIFICATION SHADOW ANALYSIS GEOLOCATION. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-crt-sh",
-  "name": "crt.sh",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://crt.sh/",
-  "desc": "Certificate Transparency log search - discover subdomains and certificates. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-certificate-transparency-apis",
-  "name": "Certificate Transparency Apis",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://transparencyreport.google.com/https/certificates",
-  "desc": "Google Certificate Transparency Report for investigating certificates. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-ripestat",
-  "name": "Ripestat",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://stat.ripe.net/",
-  "desc": "RIPEstat is a web-based interface that provides statistics and analysis on IP addresses and ASNs. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-hurricane-electric-bgp-toolkit",
-  "name": "Hurricane Electric Bgp Toolkit",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://bgp.he.net/",
-  "desc": "BGP routing information, AS paths, and network analysis tools. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-wayback-machine",
-  "name": "Wayback Machine",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://web.archive.org/",
-  "desc": "VAULT TESTED ARCHIVE HISTORY WAYBACK TIMELINE. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-tor-archive",
-  "name": "Tor Archive",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://tor-archive.github.io/",
-  "desc": "Comprehensive TOR node intelligence feed tracking 212,000+ unique IPs that have ever operated as TOR relays. Historical timeline, node role (exit/guard/middle), geolocation, and AS attribution. Updated every 3 hours from live network data. Search, filter, and export by date range, country, ASN, or port. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-shodan",
-  "name": "Shodan",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://shodan.io/",
-  "desc": "Search engine for Internet-connected devices and services. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-builtwith",
-  "name": "Builtwith",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://builtwith.com/",
-  "desc": "Technology lookup - find out what websites are built with. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-leakix",
-  "name": "Leakix",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://leakix.net/",
-  "desc": "Search engine for security leaks and vulnerabilities. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-dnsdumpster",
-  "name": "Dnsdumpster",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://dnsdumpster.com/",
-  "desc": "Domain reconnaissance, DNS mapping, and host discovery. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-securitytrails",
-  "name": "Securitytrails",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://securitytrails.com/",
-  "desc": "Domain, DNS, and historical infrastructure intelligence. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-censys-search",
-  "name": "Censys Search",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://search.censys.io/",
-  "desc": "Internet host and certificate search for exposed services. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-netlas",
-  "name": "Netlas",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://netlas.io/",
-  "desc": "Internet-wide scan search engine for hosts, services, and exposed assets. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-domaintools-whois",
-  "name": "Domaintools Whois",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://whois.domaintools.com/",
-  "desc": "Comprehensive WHOIS lookup and domain history intelligence for registration data, hosting changes, and registrant pivoting. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-viewdns",
-  "name": "Viewdns",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://viewdns.info/",
-  "desc": "Reverse DNS lookup, reverse WHOIS, and DNS history. Multiple DNS intelligence tools in one interface for rapid domain and IP pivoting. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-ipinfo",
-  "name": "Ipinfo",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://ipinfo.io/",
-  "desc": "IP geolocation, ASN details, and company information. Clean API for programmatic lookups. Reliable fLrIeNeK tEieDrI Nfor investigative use. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-pulsedive",
-  "name": "Pulsedive",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://pulsedive.com/",
-  "desc": "Threat intelligence search engine. Query IPs, domains, and URLs for threat indicators with clean interface and API access. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-onyphe",
-  "name": "Onyphe",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://www.onyphe.com/",
-  "desc": "Cyber defense search engine for infrastructure intelligence. Analyze exposed services, IP metadata, domain relationships, and vulnerability indicators at scale. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-fofa",
-  "name": "Fofa",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://fofa.info/",
-  "desc": "Internet asset search engine with strong coverage of Asian infrastructure. Scans global internet for exposeLdI NseKrEvDicINes, devices, and vulnerabilities with advanced query syntax. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-heyutils-dns-lookup",
-  "name": "Heyutils Dns Lookup",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://heyutils.com/tools/dns-lookup/",
-  "desc": "Free DNS lookup tool for checking current records through Google or Cloudflare resolvers. Supports common DNS record types and reverse DNS, with remaining TTL values, query timestamps, and options to copy records or raw JSON responses. No account required. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-apify",
-  "name": "Apify",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://apify.com/",
-  "desc": "Web data extraction and automation platform offering ready-to-run scraping tools, scheduled collection, API integrations, and structured data exports. Supports investigative collection from supported public websites, social platforms, business directories, and other online sources. A general collection platform rather than a standalone people-search service; individual Actors vary in sources, permissions, pricing, and output formats. Free tier with monthly usage credits, paid plans above it. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-domain-dossier",
-  "name": "Domain Dossier",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://centralops.net/co/domaindossier",
-  "desc": "identifying infrastructure details that open additional lines of research. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-dnslytics",
-  "name": "Dnslytics",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://dnslytics.com/reverse-ip/",
-  "desc": "Reverse IP research, DNS analysis, and related infrastructure searches. Identifies domains sharing the same IP address, nameservers, and other technical identifiers; treat those relationships as leads, not proof of shared ownership. REVERSE IP DNS NAMESERVERS INFRASTRUCTURE. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-spyonweb",
-  "name": "Spyonweb",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://spyonweb.net/",
-  "desc": "Finds relationships between websites through shared technical identifiers such as analytics codes, advertising identifiers, DNS records, and infrastructure details. Useful for surfacing domain connections that are not visible in page content. ANALYTICS ID ADSENSE SHARED INFRASTRUCTURE DOMAIN CONNECTIONS. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-visualping",
-  "name": "Visualping",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://visualping.io/",
-  "desc": "Monitors websites for changes and notifies you when selected content is updated. Useful for tracking public pages, company announcements, and revisions to online information over time. MONITORING CHANGE DETECTION ALERTS TRACKING. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-pentest-tools-subdomain-finder",
-  "name": "Pentest Tools Subdomain Finder",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://pentest-tools.com/information-gathering/find-subdomains-of-domain",
-  "desc": "Discovers subdomains associated with a specified domain. Subdomain research can reveal additional websites, services, and organizational infrastructure not linked from the primary homepage. SUBDOMAINS ENUMERATION RECONNAISSANCE DNS. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-virustotal",
-  "name": "Virustotal",
-  "kind": "Busca e análise de infraestrutura digital",
-  "url": "https://www.virustotal.com/",
-  "desc": "Threat intelligence and malware analysis platform for investigating suspicious files, URLs, domains, IP addresses, and file hashes (SHA256, SHA1, MD5). Aggregates detections from multiple security engines and reputation sources; a detection is an indicator, not conclusive proof on its own. Supports historical DNS and infrastructure relationships where available, file metadata and behavioral context, community comments, and investigative pivots. Basic web scanning and lookups are free for noncommercial use; the public API carries usage limits, and Intelligence, Hunting, expanded API access, and private scanning require paid licensing. Standard submissions are shared within the VirusTotal security ecosystem and are not confidential. Detecções são indicadores, não prova conclusiva. Envios padrão podem ser compartilhados no ecossistema de segurança; não enviar material sigiloso.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-usersearch-io",
-  "name": "Usersearch.Io",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://usersearch.io/",
-  "desc": "Username search engine across multiple platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-namechk",
-  "name": "Namechk",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://namechk.com/",
-  "desc": "Check username availability across multiple platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-instant-username-search",
-  "name": "Instant Username Search",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://instantusername.com/",
-  "desc": "Fast username search across social networks. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-sherlock-project",
-  "name": "Sherlock Project",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://github.com/sherlock-project/sherlock",
-  "desc": "Username investigation across hundreds of social platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-namecheckup",
-  "name": "Namecheckup",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://namecheckup.com/",
-  "desc": "Username and domain availability checks across major services. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-blackbird",
-  "name": "Blackbird",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://github.com/p1ngul1n0/blackbird",
-  "desc": "OSINT tool to hunt user accounts by handle across platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-nexfil",
-  "name": "Nexfil",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://github.com/thewhiteh4t/nexfil",
-  "desc": "Username and profile intelligence tool for cross-platform account discovery. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-socialscan",
-  "name": "Socialscan",
-  "kind": "Pesquisa de identificadores públicos",
-  "url": "https://github.com/iojw/socialscan",
-  "desc": "Checks username and email availability across major social networks and online services. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-hunter-io",
-  "name": "Hunter.Io",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://hunter.io/",
-  "desc": "Identifies professional email addresses associated with a company or domain, surfaces common naming patterns, and provides deliverability verification. Supports bulk searches and API access for larger datasets. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-phoneinfoga",
-  "name": "Phoneinfoga",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://sundowndev.github.io/phoneinfoga/",
-  "desc": "Phone number information gathering tool. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-mxtoolbox",
-  "name": "Mxtoolbox",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://mxtoolbox.com/",
-  "desc": "Email server diagnostics. SPF, DMARC, MX record lookups, blacklist checks, and DNS validation for email infrastructure analysis. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-ignorant",
-  "name": "Ignorant",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://github.com/megadose/ignorant",
-  "desc": "CLI tool that queries a phone number across multiple online services including Instagram and Snapchat. Best for command-line checks and automation pipelines. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-inteltechniques-phone-tools",
-  "name": "Inteltechniques Phone Tools",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://inteltechniques.com/tools",
-  "desc": "Web-based OSINT lookup tools with a phone number section for simultaneous searches across many services. Results open in separate tabs per service. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-numverify",
-  "name": "Numverify",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://numverify.com/",
-  "desc": "Online phone number verification service. Provides carrier metadata, line type, location, and validation. Useful for initial number validation and formatting checks. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-ghunt",
-  "name": "Ghunt",
-  "kind": "Investigação de e-mail e telefone",
-  "url": "https://github.com/mxrch/GHunt",
-  "desc": "OSINT tool for investigating Google accounts via Gmail address. Extract name, profile photo, Maps reviews, YouTube channels, and Google Calendar events. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-abuse-ch-malwarebazaar",
-  "name": "Abuse.Ch Malwarebazaar",
-  "kind": "Inteligência de ameaças",
-  "url": "https://bazaar.abuse.ch/",
-  "desc": "Search and pivot malware samples by hash, signature, and family. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-abuse-ch-urlhaus",
-  "name": "Abuse.Ch Urlhaus",
-  "kind": "Inteligência de ameaças",
-  "url": "https://urlhaus.abuse.ch/",
-  "desc": "Track malicious URLs and payload delivery infrastructure. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-misp-threat-sharing-project",
-  "name": "Misp Threat Sharing Project",
-  "kind": "Inteligência de ameaças",
-  "url": "https://www.misp-project.org/",
-  "desc": "Open standard platform for threat intelligence and IOC exchange. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-hudson-rock-free-cybercrime",
-  "name": "Hudson Rock Free Cybercrime",
-  "kind": "Inteligência de ameaças",
-  "url": "https://www.hudsonrock.com/free-tools",
-  "desc": "INTELLIGENCE TOOLSET Free cybercrime intelligence tools and threat data. Usar somente para verificar exposição documentada e sem republicar credenciais ou dados pessoais. Uma ocorrência exige confirmação contextual.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-abuseipdb",
-  "name": "Abuseipdb",
-  "kind": "Inteligência de ameaças",
-  "url": "https://www.abuseipdb.com/",
-  "desc": "Community-driven IP abuse reporting database. Check and report IPs involved in hacking attempts, spam, DDoS, and malicious activity. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-urlscan-io",
-  "name": "Urlscan.Io",
-  "kind": "Inteligência de ameaças",
-  "url": "https://urlscan.io/",
-  "desc": "Scan and analyze URLs to expose infrastructure, scripts, redirects, and IOCs. Returns a full screenshot, DOM snapshot, and network request log for any submitted URL. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-greynoise",
-  "name": "Greynoise",
-  "kind": "Inteligência de ameaças",
-  "url": "https://viz.greynoise.io/",
-  "desc": "Distinguish targeted attacks from internet background noise. Tag IPs as benign scanners, malicious actors, or unknown to cut false positives in threat investigations. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-have-i-been-pwned",
-  "name": "Have I Been Pwned",
-  "kind": "Inteligência de ameaças",
-  "url": "https://haveibeenpwned.com/",
-  "desc": "Checks whether an email address appears in known data breaches. A straightforward starting point for establishing whether an address has a documented exposure history, with context about the affected services and reported incidents. Usar somente para verificar exposição documentada e sem republicar credenciais ou dados pessoais. Uma ocorrência exige confirmação contextual.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-theharvester",
-  "name": "Theharvester",
-  "kind": "Ferramenta OSINT de linha de comando",
-  "url": "https://github.com/laramies/theHarvester",
-  "desc": "VAULT TESTED EMAIL SUBDOMAINS IPS OSINT. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-holehe",
-  "name": "Holehe",
-  "kind": "Ferramenta OSINT de linha de comando",
-  "url": "https://github.com/megadose/holehe",
-  "desc": "Check if an email is used on different sites like twitter, instagram and many more. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-gitcolombo",
-  "name": "Gitcolombo",
-  "kind": "Ferramenta OSINT de linha de comando",
-  "url": "https://gitcolombo.soxoj.com/",
-  "desc": "Automatically discovers email addresses associated with GitHub repositories and commit history. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-grep-app",
-  "name": "Grep.App",
-  "kind": "Ferramenta OSINT de linha de comando",
-  "url": "https://grep.app/",
-  "desc": "Search billions of lines of public source code across GitHub repositories and open-source projects. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-social-searcher",
-  "name": "Social Searcher",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://www.social-searcher.com/",
-  "desc": "VAULT TESTED SOCIAL-MEDIA MONITORING SEARCH CROSS-PLATFORM. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-igdatahub",
-  "name": "Igdatahub",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://igdatahub.com/",
-  "desc": "IGDataHub provides searchable analytics for public Instagram accounts, including profile information, follower history, engagement metrics, recent posts, and hashtag research. Investigators can compare accounts, examine public activity patterns, and export selected datasets as CSV files. Public lookups are free, with paid data exports available. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-invid",
-  "name": "Invid",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
-  "desc": "Video verification toolkit for keyframe extraction and source validation. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-mapillary",
-  "name": "Mapillary",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://www.mapillary.com/",
-  "desc": "Street-level imagery platform for visual geolocation and scene comparison. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-telepathy",
-  "name": "Telepathy",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://github.com/prose-intelligence-ltd/Telepathy-Community",
-  "desc": "Telegram-focused OSINT toolkit for collecting and analyzing publicly accessible Telegram intelligence. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-who-posted-what",
-  "name": "Who Posted What",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://whopostedwhat.com/",
-  "desc": "Non-public Facebook keyword search for investigators and journalists. Search public Facebook posts by keyword on a specific date or within a defined date range. Surfaces activity tied to events, locations, and subjects where standard Facebook search fails. Built for people who work in the public interest. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-inteltechniques-linkedin-search",
-  "name": "Inteltechniques Linkedin Search",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://inteltechniques.com/tools/Linkedin",
-  "desc": "LinkedIn-focused investigative search utility from IntelTechniques. Builds targeted searches using names, employers, job titles, schools, keywords, and other identifying details to assist professional identity research and LinkedIn profile discovery. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-fotoforensics",
-  "name": "Fotoforensics",
-  "kind": "Pesquisa e verificação em redes sociais",
-  "url": "https://fotoforensics.com/",
-  "desc": "Long-running image forensics service built around error level analysis. Upload a photo or paste a URL and compare the compression map against the original: edited regions light up at a different error level than untouched ones. Includes metadata view, tutorials on reading ELA correctly, and analysis history. Remember ELA is a signal, not a verdict. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. Resultados forenses exigem confirmação.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-forensically-29a-ch",
-  "name": "Forensically (29A.Ch)",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://29a.ch/photo-forensics/",
-  "desc": "Free browser-based photo forensics suite: clone detection, error level analysis, noise analysis, level sweep, and metadata extraction. Runs client-side and works offline once loaded, so sensitive images never leave your machine. Treat results as a magnifying glass, not a verdict. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-exif-tools",
-  "name": "Exif.Tools",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://exif.tools/",
-  "desc": "In-browser EXIF and file metadata viewer for photos, PDFs, and documents. Shows GPS coordinates, camera details, author fields, timestamps, and hashes. Processing happens locally in the browser. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-metadata2go",
-  "name": "Metadata2Go",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://www.metadata2go.com/",
-  "desc": "Online metadata viewer for images, video, audio, documents, and ebooks. Upload a file or paste a URL and it dumps the hidden metadata fields: EXIF, XMP, document properties, creation software. No installation. Mind what you upload; files go to their server. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. Resultados forenses exigem confirmação.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-jimpl",
-  "name": "Jimpl",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://jimpl.com/",
-  "desc": "coordinates when the device recorded them. Also strips EXIF on download, which is useful for checking whaLtI Na KsEcDruIbNbed image still carries. Uploads are deleted after 24 hours, but treat anything sensitive as exposed the moment it leaves your machine. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. Resultados forenses exigem confirmação.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-metadata-remover-ai",
-  "name": "Metadata Remover Ai",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://metadataremoverai.com/exif-viewer",
-  "desc": "Metadata Remover AI is a free, browser-based metadata viewer and removal tool for images and video. Inspect EXIF data, GPS coordinates, camera identifiers, timestamps, IPTC, XMP, embedded thumbnails, C2PA Content Credentials, and supported AI generation metadata. Supports JPEG, PNG, WebP, HEIC, AVIF, GIF, TIFF, MP4, and MOV through its available tools. File processing takes place locally in the browser, according to the developer. Metadata can be removed without re-encoding the underlying image or video data. Useful for image forensics, metadata inspection, and OPSEC checks before sharing files. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-tineye",
-  "name": "Tineye",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://tineye.com/",
-  "desc": "Reverse image search with a database of over 60 billion images. Finds exact and modified matches with historical tracking. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-ubikron",
-  "name": "Ubikron",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://ubikron.com/",
-  "desc": "Browser-based OSINT investigation workbench. Capture pages, extract entities, annotate clues, and build structured case files without leaving your browser. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-spiderfoot",
-  "name": "Spiderfoot",
-  "kind": "Verificação de imagem e metadados",
-  "url": "https://github.com/smicallef/spiderfoot",
-  "desc": "Automated OSINT reconnaissance and attack-surface discovery platform. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-maltego",
-  "name": "Maltego",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://www.maltego.com/",
-  "desc": "Graph-based link analysis and entity relationship investigation platform. Conferir instalação, permissões, modelo de acesso e política de dados no mantenedor; resultados automatizados exigem revisão humana.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-recon-ng",
-  "name": "Recon-Ng",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://github.com/lanmaster53/recon-ng",
-  "desc": "Modular web reconnaissance framework for advanced OSINT workflows. Conferir instalação, permissões, modelo de acesso e política de dados no mantenedor; resultados automatizados exigem revisão humana.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-sentinel-hub",
-  "name": "Sentinel Hub",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://www.sentinel-hub.com/",
-  "desc": "Satellite imagery analysis platform for geospatial monitoring and comparison. Conferir instalação, permissões, modelo de acesso e política de dados no mantenedor; resultados automatizados exigem revisão humana.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-privacytools-io",
-  "name": "Privacytools.Io",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://privacytools.io/",
-  "desc": "Curated directory of privacy-focused software, services, and operational security resources for investigators and privacy-conscious researchers. Conferir instalação, permissões, modelo de acesso e política de dados no mantenedor; resultados automatizados exigem revisão humana.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-neat-labs",
-  "name": "Neat Labs",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://neatlabs.ai/",
-  "desc": "Research and investigation platform for structured intelligence gathering and entity analysis. Conferir instalação, permissões, modelo de acesso e política de dados no mantenedor; resultados automatizados exigem revisão humana.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-refloow-geo-forensics",
-  "name": "Refloow Geo Forensics",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://github.com/Refloow/Refloow-Geo-Forensics",
-  "desc": "Open-source (AGPL-3.0) geolocation forensics tool that automates the mapping process. Runs locally on Windows with additional platform support coming. Conferir instalação, permissões, modelo de acesso e política de dados no mantenedor; resultados automatizados exigem revisão humana.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-frametra",
-  "name": "Frametra",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://frametra.com/",
-  "desc": "Structural media analysis browser extension that evaluates how an article is constructed and presented: claim pressure, evidence signals, editorial integrity, and source attribution. Produces a Structural Integrity Score with supporting analysis for examining how information is sourced, supported, and framed. Os padrões e escores apresentados são pistas para revisão humana; não provam autoria, intenção, falsidade ou uso de IA.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-reveye-reverse-image-search",
-  "name": "Reveye Reverse Image Search",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://github.com/steven2358/reveye",
-  "desc": "Right-click reverse image search extension that queries Google Lens, Bing, Yandex, and TinEye in one action, with support for custom engines. Traces an image back to earlier postings and original sources. Free, open source, no tracking. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-singlefile",
-  "name": "Singlefile",
-  "kind": "Análise investigativa e extensão",
-  "url": "https://www.getsinglefile.com/",
-  "desc": "Web preservation extension that saves a complete page, including images, stylesheets, fonts, and frames, as a single self-contained HTML file for offline evidence capture. Supports annotation, batch saves, auto-save, and SHA256 proof of existence. Free, open source. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-osint-framework",
-  "name": "Osint Framework",
-  "kind": "Diretório estruturado de recursos OSINT",
-  "url": "https://osintframework.com/",
-  "desc": "The original OSINT resource tree. Hundreds of free tools organized by data type: usernames, emails, domains, images, social networks, public records. Useful as a checklist when you think you have run out of pivots. Some branches go stale, so verify a node before you rely on it. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-clockedf12",
-  "name": "Clockedf12",
-  "kind": "Extensão para Chrome",
-  "url": "https://theosintvault.io/clockedf12",
-  "desc": "Executa inspeções orientadas de DevTools e apresenta dados de rede, APIs, JavaScript, página e navegador. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-omerta",
-  "name": "Omertà",
-  "kind": "Plataforma de investigação",
-  "url": "https://theosintvault.io/omerta",
-  "desc": "Pesquisa e correlaciona nomes, usuários, telefones, domínios, e-mails e outros identificadores digitais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-telltale",
-  "name": "Telltale",
-  "kind": "Análise de texto",
-  "url": "https://theosintvault.io/telltale",
-  "desc": "Examina caracteres ocultos, letras semelhantes, repetições, conflitos cronológicos e alegações sem apoio em textos. Os padrões e escores apresentados são pistas para revisão humana; não provam autoria, intenção, falsidade ou uso de IA.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-multi-search-launcher",
-  "name": "Multi-Search Launcher",
-  "kind": "Pesquisa multiplataforma",
-  "url": "https://theosintvault.io/multi-search-launcher.html",
-  "desc": "Distribui uma consulta de usuário, e-mail, domínio, IP ou telefone por múltiplas plataformas. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-google-dork-generator",
-  "name": "Google Dork Generator",
-  "kind": "Construtor de consultas",
-  "url": "https://theosintvault.io/google-dork-generator",
-  "desc": "Monta consultas com operadores site, filetype, intitle, inurl, datas e lógica booleana. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-report-composer",
-  "name": "Report Composer",
-  "kind": "Produção de relatórios",
-  "url": "https://theosintvault.io/report-composer.html",
-  "desc": "Estrutura achados e exporta relatórios em PDF, DOCX e Markdown; o site declara processamento no navegador. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-bookmarklet-library",
-  "name": "Bookmarklet Library",
-  "kind": "Biblioteca de scripts",
-  "url": "https://theosintvault.io/osint-bookmarklet-library.html",
-  "desc": "Coleção de bookmarklets para metadados, DNS, busca reversa de imagens, redes sociais e análise de fontes. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "osint-vault-notes-organizer",
-  "name": "Notes Organizer",
-  "kind": "Organização de notas",
-  "url": "https://theosintvault.io/investigation-notebook.html",
-  "desc": "Organiza notas em entidades, cronologias e fontes, identifica conflitos e permite exportação. Funcionalidade e página identificadas; limites de uso, preços, cobertura, retenção e condições de acesso devem ser confirmados no mantenedor.",
-  "lastChecked": "2026-11-20",
-  "discoveryUrl": "https://theosintvault.io/"
-},
-{
-  "id": "manual-20261120-pesquisa-diario-oficial-uniao",
-  "name": "Pesquisa no Diário Oficial da União",
-  "kind": "Busca documental oficial",
-  "url": "https://www.in.gov.br/consulta",
-  "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público; resultados, cobertura histórica, exportação e buscas complexas devem ser conferidos no próprio sistema.",
-  "lastChecked": "2026-11-20"
-},
-{
-  "id": "auto-66644b564251d5a6",
-  "name": "Fact Check Explorer",
-  "kind": "ferramenta de verificação de fatos",
-  "url": "https://toolbox.google.com/factcheck/explorer",
-  "desc": "Search fact-check results from the web about a topic or person. Consulte a documentação e as condições de acesso antes do uso editorial."
-},
-{
-  "id": "auto-cf35ab1a6098d860",
-  "name": "earthkit",
-  "kind": "DeveloperApplication",
-  "url": "https://earthkit.ecmwf.int/",
-  "desc": "Open-source tools for seamless earth science workflows with a format-agnostic Python interface for geospatial data. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
-},
+  {
+    "id": "osint-vault-shademap",
+    "name": "Shademap",
+    "kind": "Plataformas de investigação",
+    "url": "https://shademap.app/",
+    "desc": "Simula a posição do sol e as sombras de edifícios, relevo e árvores por local, data e hora, útil para comparar sombras visíveis em imagens com um horário alegado. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-crt-sh",
+    "name": "crt.sh",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://crt.sh/",
+    "desc": "Pesquisa certificados em registros de transparência para localizar subdomínios e certificados associados a um domínio. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-certificate-transparency-apis",
+    "name": "Certificate Transparency Apis",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://transparencyreport.google.com/https/certificates",
+    "desc": "Consulta relatórios de transparência de certificados do Google para investigar certificados e domínios relacionados. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-ripestat",
+    "name": "Ripestat",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://stat.ripe.net/",
+    "desc": "Apresenta estatísticas e análises sobre endereços IP, prefixos e sistemas autônomos (ASN). Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-hurricane-electric-bgp-toolkit",
+    "name": "Hurricane Electric Bgp Toolkit",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://bgp.he.net/",
+    "desc": "Consulta rotas BGP, caminhos entre sistemas autônomos e outras informações de infraestrutura de rede. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-wayback-machine",
+    "name": "Wayback Machine",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://web.archive.org/",
+    "desc": "Consulta versões arquivadas de páginas por URL e data. A ausência de captura não prova que a página nunca existiu, e arquivos podem estar incompletos.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-tor-archive",
+    "name": "Tor Archive",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://tor-archive.github.io/",
+    "desc": "Mantém histórico pesquisável de nós da rede Tor, com IP, função do nó, geolocalização e sistema autônomo; a fonte declara atualização a cada três horas. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-shodan",
+    "name": "Shodan",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://shodan.io/",
+    "desc": "Pesquisa dispositivos e serviços conectados à internet a partir de dados de varredura de portas e banners. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-builtwith",
+    "name": "Builtwith",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://builtwith.com/",
+    "desc": "Identifica tecnologias, serviços e bibliotecas detectadas em um site. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-leakix",
+    "name": "Leakix",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://leakix.net/",
+    "desc": "Pesquisa serviços expostos, vazamentos e vulnerabilidades identificados em ativos conectados à internet. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-dnsdumpster",
+    "name": "Dnsdumpster",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://dnsdumpster.com/",
+    "desc": "Mapeia registros DNS, hosts e subdomínios associados a um domínio. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-securitytrails",
+    "name": "Securitytrails",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://securitytrails.com/",
+    "desc": "Consulta dados atuais e históricos de domínios, DNS e infraestrutura relacionada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-censys-search",
+    "name": "Censys Search",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://search.censys.io/",
+    "desc": "Pesquisa hosts, serviços expostos e certificados observados na internet. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-netlas",
+    "name": "Netlas",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://netlas.io/",
+    "desc": "Pesquisa hosts, serviços e ativos expostos em varreduras da internet. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-domaintools-whois",
+    "name": "Domaintools Whois",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://whois.domaintools.com/",
+    "desc": "Consulta dados WHOIS atuais e históricos, mudanças de hospedagem e relações entre domínios. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-viewdns",
+    "name": "Viewdns",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://viewdns.info/",
+    "desc": "Oferece consultas de DNS reverso, WHOIS reverso e histórico de DNS. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-ipinfo",
+    "name": "Ipinfo",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://ipinfo.io/",
+    "desc": "Consulta geolocalização aproximada de IP, sistema autônomo e organização associada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-pulsedive",
+    "name": "Pulsedive",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://pulsedive.com/",
+    "desc": "Pesquisa indicadores de ameaça associados a IPs, domínios e URLs e oferece acesso por API. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-onyphe",
+    "name": "Onyphe",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://www.onyphe.com/",
+    "desc": "Pesquisa dados de infraestrutura digital e indicadores voltados à defesa cibernética. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-fofa",
+    "name": "Fofa",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://fofa.info/",
+    "desc": "Pesquisa ativos e serviços expostos na internet, com cobertura destacada de infraestrutura asiática e sintaxe de consulta avançada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-heyutils-dns-lookup",
+    "name": "Heyutils Dns Lookup",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://heyutils.com/tools/dns-lookup/",
+    "desc": "Consulta registros DNS atuais pelos resolvedores Google ou Cloudflare, incluindo DNS reverso, TTL, horário da consulta e resposta em JSON. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-apify",
+    "name": "Apify",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://apify.com/",
+    "desc": "Plataforma de coleta e automação web com extratores prontos, agendamento, APIs e exportação estruturada; cada extrator tem fontes, permissões e preços próprios. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-domain-dossier",
+    "name": "Domain Dossier",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://centralops.net/co/domaindossier",
+    "desc": "Reúne consultas de domínio, DNS, WHOIS e rede para abrir novas linhas de investigação sobre infraestrutura. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-dnslytics",
+    "name": "Dnslytics",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://dnslytics.com/reverse-ip/",
+    "desc": "Combina IP reverso, análise de DNS e busca de infraestrutura relacionada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-spyonweb",
+    "name": "Spyonweb",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://spyonweb.net/",
+    "desc": "Relaciona sites por identificadores técnicos compartilhados, como códigos de analytics e publicidade, registros DNS e infraestrutura. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-visualping",
+    "name": "Visualping",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://visualping.io/",
+    "desc": "Monitora mudanças em páginas selecionadas e envia alertas quando o conteúdo é alterado. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-pentest-tools-subdomain-finder",
+    "name": "Pentest Tools Subdomain Finder",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://pentest-tools.com/information-gathering/find-subdomains-of-domain",
+    "desc": "Localiza subdomínios associados a um domínio informado. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-virustotal",
+    "name": "Virustotal",
+    "kind": "Busca e análise de infraestrutura digital",
+    "url": "https://www.virustotal.com/",
+    "desc": "Analisa arquivos, URLs, domínios, IPs e hashes com múltiplos mecanismos de segurança e fontes de reputação; submissões comuns não são confidenciais. Detecções são indicadores, não prova conclusiva. Envios padrão podem ser compartilhados no ecossistema de segurança; não enviar material sigiloso.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-usersearch-io",
+    "name": "Usersearch.Io",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://usersearch.io/",
+    "desc": "Pesquisa um nome de usuário em múltiplas plataformas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-namechk",
+    "name": "Namechk",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://namechk.com/",
+    "desc": "Check username availability across multiple platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-instant-username-search",
+    "name": "Instant Username Search",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://instantusername.com/",
+    "desc": "Verifica rapidamente a presença ou disponibilidade de um nome de usuário em redes e serviços. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-sherlock-project",
+    "name": "Sherlock Project",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "desc": "Username investigation across hundreds of social platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-namecheckup",
+    "name": "Namecheckup",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://namecheckup.com/",
+    "desc": "Verifica disponibilidade de nomes de usuário e domínios em serviços conhecidos. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-blackbird",
+    "name": "Blackbird",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://github.com/p1ngul1n0/blackbird",
+    "desc": "Ferramenta de linha de comando que procura contas associadas a um nome de usuário em várias plataformas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-nexfil",
+    "name": "Nexfil",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://github.com/thewhiteh4t/nexfil",
+    "desc": "Localiza perfis e nomes de usuário em múltiplas plataformas para apoiar a comparação entre contas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-socialscan",
+    "name": "Socialscan",
+    "kind": "Pesquisa de identificadores públicos",
+    "url": "https://github.com/iojw/socialscan",
+    "desc": "Verifica a disponibilidade de nomes de usuário e e-mails em redes sociais e serviços online. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-hunter-io",
+    "name": "Hunter.Io",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://hunter.io/",
+    "desc": "Localiza e verifica endereços de e-mail profissionais associados a uma empresa ou domínio e identifica padrões de nomenclatura. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-phoneinfoga",
+    "name": "Phoneinfoga",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://sundowndev.github.io/phoneinfoga/",
+    "desc": "Reúne dados públicos e consultas auxiliares sobre um número de telefone. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-mxtoolbox",
+    "name": "Mxtoolbox",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://mxtoolbox.com/",
+    "desc": "Email server diagnostics. SPF, DMARC, MX record lookups, blacklist checks, and DNS validation for email infrastructure analysis.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-ignorant",
+    "name": "Ignorant",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://github.com/megadose/ignorant",
+    "desc": "Ferramenta de linha de comando que consulta um número de telefone em serviços como Instagram e Snapchat. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-inteltechniques-phone-tools",
+    "name": "Inteltechniques Phone Tools",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://inteltechniques.com/tools",
+    "desc": "Agrupa consultas web para pesquisar simultaneamente um número de telefone em diferentes serviços. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-numverify",
+    "name": "Numverify",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://numverify.com/",
+    "desc": "Valida formato e existência provável de números de telefone e informa operadora, tipo de linha e localização aproximada. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-ghunt",
+    "name": "Ghunt",
+    "kind": "Investigação de e-mail e telefone",
+    "url": "https://github.com/mxrch/GHunt",
+    "desc": "Investiga indícios públicos associados a uma conta Google a partir de um endereço Gmail. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-abuse-ch-malwarebazaar",
+    "name": "Abuse.Ch Malwarebazaar",
+    "kind": "Inteligência de ameaças",
+    "url": "https://bazaar.abuse.ch/",
+    "desc": "Pesquisa amostras de malware por hash, assinatura e família e permite navegar entre indicadores relacionados. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-abuse-ch-urlhaus",
+    "name": "Abuse.Ch Urlhaus",
+    "kind": "Inteligência de ameaças",
+    "url": "https://urlhaus.abuse.ch/",
+    "desc": "Pesquisa URLs maliciosas e infraestrutura usada para distribuir cargas maliciosas. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-misp-threat-sharing-project",
+    "name": "Misp Threat Sharing Project",
+    "kind": "Inteligência de ameaças",
+    "url": "https://www.misp-project.org/",
+    "desc": "Plataforma aberta para organizar e compartilhar indicadores de comprometimento e inteligência de ameaças. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-hudson-rock-free-cybercrime",
+    "name": "Hudson Rock Free Cybercrime",
+    "kind": "Inteligência de ameaças",
+    "url": "https://www.hudsonrock.com/free-tools",
+    "desc": "Conjunto gratuito de consultas sobre credenciais comprometidas, infostealers e outros dados de cibercrime declarados pela fonte. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-abuseipdb",
+    "name": "Abuseipdb",
+    "kind": "Inteligência de ameaças",
+    "url": "https://www.abuseipdb.com/",
+    "desc": "Community-driven IP abuse reporting database. Check and report IPs involved in hacking attempts, spam, DDoS, and malicious activity. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-urlscan-io",
+    "name": "Urlscan.Io",
+    "kind": "Inteligência de ameaças",
+    "url": "https://urlscan.io/",
+    "desc": "Carrega e analisa uma URL para expor requisições, scripts, redirecionamentos, capturas e infraestrutura relacionada. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-greynoise",
+    "name": "Greynoise",
+    "kind": "Inteligência de ameaças",
+    "url": "https://viz.greynoise.io/",
+    "desc": "Ajuda a distinguir varreduras automáticas comuns na internet de atividade potencialmente direcionada a um ativo. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-have-i-been-pwned",
+    "name": "Have I Been Pwned",
+    "kind": "Inteligência de ameaças",
+    "url": "https://haveibeenpwned.com/",
+    "desc": "Verifica se um endereço de e-mail aparece em vazamentos de dados conhecidos pela plataforma. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-theharvester",
+    "name": "Theharvester",
+    "kind": "Ferramenta OSINT de linha de comando",
+    "url": "https://github.com/laramies/theHarvester",
+    "desc": "Ferramenta de linha de comando que coleta e-mails, subdomínios, hosts e endereços IP em fontes públicas. Os resultados precisam ser confirmados na origem.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-holehe",
+    "name": "Holehe",
+    "kind": "Ferramenta OSINT de linha de comando",
+    "url": "https://github.com/megadose/holehe",
+    "desc": "Verifica se um endereço de e-mail parece estar cadastrado em diferentes serviços, sem revelar credenciais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-gitcolombo",
+    "name": "Gitcolombo",
+    "kind": "Ferramenta OSINT de linha de comando",
+    "url": "https://gitcolombo.soxoj.com/",
+    "desc": "Localiza endereços de e-mail presentes no histórico público de commits e repositórios do GitHub. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-grep-app",
+    "name": "Grep.App",
+    "kind": "Ferramenta OSINT de linha de comando",
+    "url": "https://grep.app/",
+    "desc": "Pesquisa texto em bilhões de linhas de código-fonte público de repositórios e projetos abertos. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-social-searcher",
+    "name": "Social Searcher",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://www.social-searcher.com/",
+    "desc": "Pesquisa e monitora menções públicas em diferentes redes sociais, conforme a cobertura oferecida pela plataforma. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-igdatahub",
+    "name": "Igdatahub",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://igdatahub.com/",
+    "desc": "Consulta métricas de contas públicas do Instagram, histórico de seguidores, engajamento, posts e hashtags, com exportação selecionada em CSV. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-invid",
+    "name": "Invid",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
+    "desc": "Extensão de verificação de vídeo com extração de quadros-chave, pesquisa reversa e ferramentas para examinar a origem do conteúdo. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-mapillary",
+    "name": "Mapillary",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://www.mapillary.com/",
+    "desc": "Consulta imagens de rua enviadas à plataforma para comparação visual e geolocalização de cenas. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-telepathy",
+    "name": "Telepathy",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://github.com/prose-intelligence-ltd/Telepathy-Community",
+    "desc": "Coleta e analisa conteúdo publicamente acessível do Telegram por meio de um conjunto de ferramentas de investigação. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-who-posted-what",
+    "name": "Who Posted What",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://whopostedwhat.com/",
+    "desc": "Pesquisa posts públicos do Facebook por palavra-chave e data para localizar atividade ligada a eventos, lugares ou temas. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-inteltechniques-linkedin-search",
+    "name": "Inteltechniques Linkedin Search",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://inteltechniques.com/tools/Linkedin",
+    "desc": "Monta buscas direcionadas no LinkedIn por nome, empregador, cargo, escola e outras características profissionais. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-fotoforensics",
+    "name": "Fotoforensics",
+    "kind": "Pesquisa e verificação em redes sociais",
+    "url": "https://fotoforensics.com/",
+    "desc": "Long-running image forensics service built around error level analysis. Upload a photo or paste a URL and compare the compression map against the original: edited regions light up at a different error level than untouched ones. Includes metadata view, tutorials on reading ELA correctly, and analysis history. Remember ELA is a signal, not a verdict. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. Resultados forenses exigem confirmação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-forensically-29a-ch",
+    "name": "Forensically (29A.Ch)",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://29a.ch/photo-forensics/",
+    "desc": "Suite no navegador para examinar clonagem, nível de erro, ruído, níveis e metadados de fotografias. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-exif-tools",
+    "name": "Exif.Tools",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://exif.tools/",
+    "desc": "Exibe no navegador metadados EXIF e campos de arquivos de imagem, PDF e documentos, como GPS, câmera, autoria, horários e hashes. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-metadata2go",
+    "name": "Metadata2Go",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://www.metadata2go.com/",
+    "desc": "Exibe metadados de imagens, vídeos, áudios, documentos e livros digitais enviados ao serviço. Resultados forenses exigem confirmação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-jimpl",
+    "name": "Jimpl",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://jimpl.com/",
+    "desc": "Exibe e remove metadados EXIF de imagens, incluindo coordenadas quando registradas pelo aparelho. Resultados forenses exigem confirmação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-metadata-remover-ai",
+    "name": "Metadata Remover Ai",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://metadataremoverai.com/exif-viewer",
+    "desc": "Exibe e remove metadados de imagens e vídeos no navegador, incluindo EXIF, GPS, IPTC, XMP, miniaturas e credenciais C2PA nos formatos suportados. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-tineye",
+    "name": "Tineye",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://tineye.com/",
+    "desc": "Faz pesquisa reversa de imagens para localizar ocorrências, versões e publicações anteriores no índice da plataforma. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-ubikron",
+    "name": "Ubikron",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://ubikron.com/",
+    "desc": "Browser-based OSINT investigation workbench. Capture pages, extract entities, annotate clues, and build structured case files without leaving your browser.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-spiderfoot",
+    "name": "Spiderfoot",
+    "kind": "Verificação de imagem e metadados",
+    "url": "https://github.com/smicallef/spiderfoot",
+    "desc": "Automatiza reconhecimento OSINT e descoberta de superfície de ataque a partir de módulos e múltiplas fontes. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-maltego",
+    "name": "Maltego",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://www.maltego.com/",
+    "desc": "Organiza entidades e relações em grafos para análise de vínculos e investigação visual. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-recon-ng",
+    "name": "Recon-Ng",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://github.com/lanmaster53/recon-ng",
+    "desc": "Framework modular de reconhecimento web para fluxos avançados de investigação OSINT. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-sentinel-hub",
+    "name": "Sentinel Hub",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://www.sentinel-hub.com/",
+    "desc": "Permite consultar, comparar e processar imagens de satélite para monitoramento geoespacial. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-privacytools-io",
+    "name": "Privacytools.Io",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://privacytools.io/",
+    "desc": "Diretório de softwares e serviços voltados a privacidade e segurança operacional. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-neat-labs",
+    "name": "Neat Labs",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://neatlabs.ai/",
+    "desc": "Plataforma de pesquisa que estrutura coleta de informações e análise de entidades. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-refloow-geo-forensics",
+    "name": "Refloow Geo Forensics",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://github.com/Refloow/Refloow-Geo-Forensics",
+    "desc": "Ferramenta aberta de geolocalização forense que automatiza a organização de pistas em mapas. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-frametra",
+    "name": "Frametra",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://frametra.com/",
+    "desc": "Extensão que examina estrutura, pressão de afirmações, sinais de evidência, integridade editorial e atribuição de fontes em artigos. Os padrões e escores apresentados são pistas para revisão humana; não provam autoria, intenção, falsidade ou uso de IA.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-reveye-reverse-image-search",
+    "name": "Reveye Reverse Image Search",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://github.com/steven2358/reveye",
+    "desc": "Extensão que envia uma imagem, com um clique, a Google Lens, Bing, Yandex e TinEye para pesquisa reversa. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-singlefile",
+    "name": "Singlefile",
+    "kind": "Análise investigativa e extensão",
+    "url": "https://www.getsinglefile.com/",
+    "desc": "Extensão que salva uma página completa, com imagens, estilos, fontes e quadros, em um único arquivo HTML para consulta offline. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-osint-framework",
+    "name": "Osint Framework",
+    "kind": "Diretório estruturado de recursos OSINT",
+    "url": "https://osintframework.com/",
+    "desc": "Diretório em árvore que organiza ferramentas e fontes OSINT por categoria. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-clockedf12",
+    "name": "Clockedf12",
+    "kind": "Extensão para Chrome",
+    "url": "https://theosintvault.io/clockedf12",
+    "desc": "Executa inspeções orientadas de DevTools e apresenta dados de rede, APIs, JavaScript, página e navegador. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-omerta",
+    "name": "Omertà",
+    "kind": "Plataforma de investigação",
+    "url": "https://theosintvault.io/omerta",
+    "desc": "Pesquisa e correlaciona nomes, usuários, telefones, domínios, e-mails e outros identificadores digitais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-telltale",
+    "name": "Telltale",
+    "kind": "Análise de texto",
+    "url": "https://theosintvault.io/telltale",
+    "desc": "Examina caracteres ocultos, letras semelhantes, repetições, conflitos cronológicos e alegações sem apoio em textos. Os padrões e escores apresentados são pistas para revisão humana; não provam autoria, intenção, falsidade ou uso de IA.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-multi-search-launcher",
+    "name": "Multi-Search Launcher",
+    "kind": "Pesquisa multiplataforma",
+    "url": "https://theosintvault.io/multi-search-launcher.html",
+    "desc": "Distribui uma consulta de usuário, e-mail, domínio, IP ou telefone por múltiplas plataformas.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-google-dork-generator",
+    "name": "Google Dork Generator",
+    "kind": "Construtor de consultas",
+    "url": "https://theosintvault.io/google-dork-generator",
+    "desc": "Monta consultas com operadores site, filetype, intitle, inurl, datas e lógica booleana.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-report-composer",
+    "name": "Report Composer",
+    "kind": "Produção de relatórios",
+    "url": "https://theosintvault.io/report-composer.html",
+    "desc": "Estrutura achados e exporta relatórios em PDF, DOCX e Markdown; o site declara processamento no navegador.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-bookmarklet-library",
+    "name": "Bookmarklet Library",
+    "kind": "Biblioteca de scripts",
+    "url": "https://theosintvault.io/osint-bookmarklet-library.html",
+    "desc": "Coleção de bookmarklets para metadados, DNS, busca reversa de imagens, redes sociais e análise de fontes. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "osint-vault-notes-organizer",
+    "name": "Notes Organizer",
+    "kind": "Organização de notas",
+    "url": "https://theosintvault.io/investigation-notebook.html",
+    "desc": "Organiza notas em entidades, cronologias e fontes, identifica conflitos e permite exportação.",
+    "lastChecked": "2026-11-20",
+    "discoveryUrl": "https://theosintvault.io/"
+  },
+  {
+    "id": "manual-20261120-pesquisa-diario-oficial-uniao",
+    "name": "Pesquisa no Diário Oficial da União",
+    "kind": "Busca documental oficial",
+    "url": "https://www.in.gov.br/consulta",
+    "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público; resultados, cobertura histórica, exportação e buscas complexas devem ser conferidos no próprio sistema.",
+    "lastChecked": "2026-11-20"
+  },
+  {
+    "id": "auto-66644b564251d5a6",
+    "name": "Fact Check Explorer",
+    "kind": "ferramenta de verificação de fatos",
+    "url": "https://toolbox.google.com/factcheck/explorer",
+    "desc": "Search fact-check results from the web about a topic or person. Consulte a documentação e as condições de acesso antes do uso editorial."
+  },
+  {
+    "id": "auto-cf35ab1a6098d860",
+    "name": "earthkit",
+    "kind": "DeveloperApplication",
+    "url": "https://earthkit.ecmwf.int/",
+    "desc": "Conjunto aberto de bibliotecas Python para acessar, transformar e visualizar dados de ciências da Terra por uma interface compatível com diferentes formatos. Confira a documentação de cada componente e sua licença."
+  },
   {
     "id": "govteca-busca-lai",
     "name": "Busca LAI",
     "kind": "Busca de pedidos de acesso à informação",
     "url": "https://buscalai.cgu.gov.br",
-    "desc": "Pesquisa pedidos de acesso à informação já respondidos pelo governo federal e decisões em recurso. Ficha de descoberta: Govteca. Conferida a identidade da página de destino; navegação interativa e exportação completa não foram testadas. Cobertura temporal, atualização e licença devem ser conferidas no recurso.",
+    "desc": "Pesquisa pedidos de acesso à informação já respondidos pelo governo federal e decisões em recurso.",
     "discoveryUrl": "https://govteca.com.br/f/busca-lai",
     "lastChecked": "2026-11-16"
   },
@@ -837,7 +837,7 @@ window.RADAR_PARTS.tools=[
     "name": "e-Cidadania (Senado Federal)",
     "kind": "Participação e consulta legislativa",
     "url": "https://www12.senado.leg.br/ecidadania",
-    "desc": "Opinião sobre projetos em tramitação no Senado, propostas de ideias legislativas e perguntas em audiências ao vivo. Ficha de descoberta: Govteca. Conferida a identidade da página de destino; navegação interativa e exportação completa não foram testadas. Cobertura temporal, atualização e licença devem ser conferidas no recurso.",
+    "desc": "Opinião sobre projetos em tramitação no Senado, propostas de ideias legislativas e perguntas em audiências ao vivo.",
     "discoveryUrl": "https://govteca.com.br/f/e-cidadania-senado-federal",
     "lastChecked": "2026-11-16"
   },
@@ -846,7 +846,7 @@ window.RADAR_PARTS.tools=[
     "name": "Olho Vivo SPTrans",
     "kind": "Consulta de transporte público em tempo real",
     "url": "https://olhovivo.sptrans.com.br",
-    "desc": "Posição dos ônibus em tempo real e previsão de chegada nos pontos da cidade de São Paulo. Ficha de descoberta: Govteca. Conferida a identidade da página de destino; navegação interativa e exportação completa não foram testadas. Cobertura temporal, atualização e licença devem ser conferidas no recurso.",
+    "desc": "Posição dos ônibus em tempo real e previsão de chegada nos pontos da cidade de São Paulo.",
     "discoveryUrl": "https://govteca.com.br/f/olho-vivo-sptrans",
     "lastChecked": "2026-11-16"
   },
@@ -855,7 +855,7 @@ window.RADAR_PARTS.tools=[
     "name": "Participação (Assembleia Legislativa de Minas Gerais)",
     "kind": "Participação legislativa",
     "url": "https://www.almg.gov.br/participacao/inicial",
-    "desc": "Opinião sobre projetos de lei mineiros, consultas públicas, enquetes e perguntas em reuniões interativas da ALMG. Ficha de descoberta: Govteca. Conferida a identidade da página de destino; navegação interativa e exportação completa não foram testadas. Cobertura temporal, atualização e licença devem ser conferidas no recurso.",
+    "desc": "Opinião sobre projetos de lei mineiros, consultas públicas, enquetes e perguntas em reuniões interativas da ALMG.",
     "discoveryUrl": "https://govteca.com.br/f/participacao-assembleia-legislativa-de-minas-gerais",
     "lastChecked": "2026-11-16"
   },
@@ -864,7 +864,7 @@ window.RADAR_PARTS.tools=[
     "name": "Pesquisa de Propostas Legislativas (Câmara dos Deputados)",
     "kind": "Pesquisa legislativa",
     "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada",
-    "desc": "Busca de projetos de lei e outras proposições da Câmara dos Deputados, com tramitação, autoria e situação. Ficha de descoberta: Govteca. Conferida a identidade da página de destino; navegação interativa e exportação completa não foram testadas. Cobertura temporal, atualização e licença devem ser conferidas no recurso.",
+    "desc": "Busca de projetos de lei e outras proposições da Câmara dos Deputados, com tramitação, autoria e situação.",
     "discoveryUrl": "https://govteca.com.br/f/pesquisa-de-propostas-legislativas-camara-dos-deputados",
     "lastChecked": "2026-11-16"
   },
@@ -873,7 +873,7 @@ window.RADAR_PARTS.tools=[
     "name": "POA Transporte",
     "kind": "Consulta de itinerários de transporte público",
     "url": "https://www.poatransporte.com.br",
-    "desc": "Busca de linhas de ônibus e lotação de Porto Alegre por código, nome ou endereço, com traçado no mapa. Ficha de descoberta: Govteca. Conferida a identidade da página de destino; navegação interativa e exportação completa não foram testadas. Cobertura temporal, atualização e licença devem ser conferidas no recurso.",
+    "desc": "Busca de linhas de ônibus e lotação de Porto Alegre por código, nome ou endereço, com traçado no mapa.",
     "discoveryUrl": "https://govteca.com.br/f/poa-transporte",
     "lastChecked": "2026-11-16"
   },
@@ -891,42 +891,42 @@ window.RADAR_PARTS.tools=[
     "name": "Three.js",
     "kind": "JavaScript 3D Library",
     "url": "https://threejs.org/",
-    "desc": "Three.js – JavaScript 3D Library Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Biblioteca JavaScript para criar e renderizar cenas, animações e visualizações tridimensionais no navegador com WebGL. Exige programação e testes de desempenho e acessibilidade."
   },
   {
     "id": "c2ee2f71ce77c43a7a985d95d7cbaa66f179f6fdbc4424ac9f4d85441953b2a8",
     "name": "Layer Cake",
     "kind": "Framework de gráficos e visualização",
     "url": "https://layercake.graphics/",
-    "desc": "A framework for mostly-reusable graphics with svelte Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Framework para construir gráficos reutilizáveis com Svelte, separando preparação dos dados e componentes visuais. O uso exige projeto em Svelte e desenvolvimento em código."
   },
   {
     "id": "d1d9f0e8c01b765eace5a461bb293de7d52b785ffc9cc6df2a3b0a40b3bde74f",
     "name": "Selenium",
     "kind": "Automação de navegador",
     "url": "https://www.selenium.dev/",
-    "desc": "Selenium is a browser automation tool that gives you full control over Chrome, Firefox, Edge and Safari. Write your scripts in Java, Python, C#, Ruby, JavaScript or Kotlin using the official W3C WebDriver standard. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Automatiza navegadores Chrome, Firefox, Edge e Safari pelo padrão WebDriver, com bibliotecas para Java, Python, C#, Ruby, JavaScript e Kotlin. Scripts exigem manutenção quando páginas ou seletores mudam."
   },
   {
     "id": "fb1f5945b6820ed90263a3164b11222cb5cbbd33823865ccd8e85e23468238a1",
     "name": "MuckRock",
     "kind": "Gestão de pedidos de acesso à informação",
     "url": "https://www.muckrock.com/?utm_source=substack&utm_medium=email",
-    "desc": "MuckRock is a collaborative news site that gives you the tools to hold the government accountable. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma colaborativa para registrar, enviar e acompanhar pedidos de acesso a informações públicas, especialmente nos Estados Unidos. Cobertura e recursos variam conforme a jurisdição."
   },
   {
     "id": "c6759019fe5266bd71d3bafd3ed26a4886df16ed8d2af2cf05be2aab0fdbd3e4",
     "name": "Buttondown",
     "kind": "BusinessApplication",
     "url": "https://buttondown.com/",
-    "desc": "Newsletter software for people like you. Everyone from Pulitzer Prize winners and Fortune 500s to study groups and first-time authors love Buttondown. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Serviço para criar, publicar e administrar newsletters por e-mail. Planos, limites de envio e recursos devem ser conferidos na tabela de preços."
   },
   {
     "id": "auto-ce5d51ff262e14cd",
     "name": "Beautiful Soup",
     "kind": "biblioteca de software",
     "url": "https://www.crummy.com/software/BeautifulSoup/",
-    "desc": "Beautiful Soup: We called him Tortoise because he taught us. [ Download | Documentation | Hall of Fame | For enterprise | Source | Changelog | Discussion group | Zine ] Beautiful Soup You didn't write that awful page. You're just trying to get some data out of it. Beautiful Soup is here to help. Since 2004, it's been saving programmers hours or days of work on quick-turnaround screen scraping projects. Beautiful Soup is a Python library designed for quick turnaround projects like screen-scraping. Three features make it powerful: Beautiful Soup provides a few simple methods and Pythonic idioms for navigating, searching, and modifying a parse tree: a toolkit for dissecting a document and extracting what you need. It doesn't take much code to write an application Beautiful Soup automatically converts incoming documents to Unicode and outgoing documents to UTF-8. You don't have to think about encodings, unless the document doesn't specify an encoding and Beautiful Soup can't detect one. Then you just have to specify the original encoding. Beautiful Soup sits on top of popular Python parsers like lxml and html5lib , allowing you to try out different parsing strategies or trade speed for Consultar documentação e licença antes do uso editorial.",
+    "desc": "Biblioteca Python para analisar HTML e XML, navegar na árvore do documento e extrair campos de páginas. A qualidade da extração depende da estrutura da página e do parser escolhido.",
     "discoveryUrl": "https://www.crummy.com/software/BeautifulSoup"
   },
   {
@@ -934,14 +934,14 @@ window.RADAR_PARTS.tools=[
     "name": "Figma: The collaborative canvas for design, code, and AI",
     "kind": "software para análise de dados",
     "url": "https://www.figma.com/",
-    "desc": "Figma is the canvas where design, code, and AI come together. From first idea to shipped product — go from concept to production with your whole team, in one place. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma colaborativa para criar interfaces, protótipos e sistemas de design no navegador. Recursos de equipe, armazenamento e inteligência artificial variam por plano."
   },
   {
     "id": "auto-393eaada993d30d1",
     "name": "datasette-enrichments",
     "kind": "plugin de dados",
     "url": "https://datasette.io/plugins/datasette-enrichments",
-    "desc": "Plugins > datasette-enrichments datasette-enrichments by datasette Star README source code datasette-enrichments Tools for running enrichments against data stored in Datasette Potential use-cases for enrichments include: Geocoding an address and populating a latitude and longitude column Executing a template to generate output based on the values in each row Fetching data from a URL and populating a column with the result Executing OCR against a linked image or PDF file Documentation for this plugin lives at enrichments.datasette.io . Development To set up this plugin locally, first checkout the code. Then create a new virtual environment: cd datasette-enrichments python3 -mvenv venv source venv/bin/activate Or if you are using pipenv : pipenv shell Now install the dependencies and test dependencies: pip install -e ' .[test] ' To run the tests: pytest Consultar documentação e licença antes do uso editorial.",
+    "desc": "Plugin do Datasette para enriquecer colunas com geocodificação, OCR, modelos ou respostas de URLs. Cada enriquecimento pode exigir serviços externos, credenciais e revisão dos resultados.",
     "discoveryUrl": "https://datasette.io/plugins/datasette-enrichments"
   },
   {
@@ -949,91 +949,91 @@ window.RADAR_PARTS.tools=[
     "name": "fedmatch",
     "kind": "record linkage e correspondência de dados",
     "url": "https://cran.r-project.org/package=fedmatch",
-    "desc": "Provides a flexible set of tools for matching two un-linked data sets. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Conjunto de ferramentas para vincular registros entre duas bases sem chave comum. A correspondência é probabilística e precisa de validação e medição de falsos positivos."
   },
   {
     "id": "87d587fb19392bb7866daeeb6b83219beda45f46b058d876c647f27e3e0253d4",
     "name": "Python Record Linkage Toolkit",
     "kind": "record linkage e correspondência de dados",
     "url": "https://recordlinkage.readthedocs.io/",
-    "desc": "Documentação oficial de Python Record Linkage Toolkit para uso em análise e tratamento de dados. Source note: consultar a documentação e a licença antes do uso editorial."
+    "desc": "Biblioteca Python para vinculação probabilística de registros, comparação de campos e classificação de pares. As correspondências precisam ser avaliadas com métricas e amostra manual."
   },
   {
     "id": "483c5944a10521dde5f808f0c5a7f8905fcf5f0d7041f337d200f27096fecbc5",
     "name": "The AI analytics platform",
     "kind": "Omni Analytics",
     "url": "https://omni.co/",
-    "desc": "Omni Analytics turns your data into a source of truth for AI, so anyone can get answers they trust. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma de análise que conecta fontes de dados, define uma camada semântica e oferece consultas e painéis. Integrações e recursos dependem do plano contratado."
   },
   {
     "id": "78b7a11294f5e332bf8ed33d08a8d7151c67f4de4588753cb629a48375d6c337",
     "name": "TabulaPDF",
     "kind": "ropensci/tabulapdf: Bindings for Tabula PDF Table Extractor Library · GitHub",
     "url": "https://github.com/ropensci/tabulapdf",
-    "desc": "Bindings for Tabula PDF Table Extractor Library. Contribute to ropensci/tabulapdf development by creating an account on GitHub. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Pacote R que usa o Tabula para extrair tabelas de arquivos PDF. Funciona melhor em PDFs com texto; documentos digitalizados podem exigir OCR e revisão manual."
   },
   {
     "id": "bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7",
     "name": "Data Analysis Expressions (DAX) Reference",
     "kind": "DAX | Microsoft Learn",
     "url": "https://learn.microsoft.com/en-us/dax",
-    "desc": "Data Analysis Expressions (DAX) is a library of functions and operators that can be combined to build calculation formula expressions. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Referência da linguagem DAX, usada para criar medidas, colunas calculadas e outras expressões em produtos de análise da Microsoft. A documentação não executa nem valida as fórmulas do usuário."
   },
   {
     "id": "dcfa0487c540be0e50474bdc6332858180f97a84e0b91c826ac43f897db13474",
     "name": "Cube",
     "kind": "The agentic analytics platform built on a semantic layer",
     "url": "https://cube.dev/",
-    "desc": "Cube is the agentic analytics platform, built on a semantic layer — AI-native business intelligence and embedded analytics with answers your team and your customers can trust. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma de análise baseada em camada semântica, com inteligência de negócios incorporada e consultas sobre armazéns de dados. Compatibilidade e recursos variam por integração e plano."
   },
   {
     "id": "6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621",
     "name": "Maigret",
     "kind": "soxoj/maigret: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites · GitHub",
     "url": "https://github.com/soxoj/maigret",
-    "desc": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites - soxoj/maigret Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Ferramenta de linha de comando que procura perfis associados a um nome de usuário em milhares de sites. Correspondências por apelido não comprovam identidade e exigem validação."
   },
   {
     "id": "9f08b5a99c6c9f62c7b1c97611500f5db6b140a14c8c8c4a5b34b00faaad2427",
     "name": "Tableau",
     "kind": "plataforma de análise de dados",
     "url": "https://www.tableau.com/",
-    "desc": "Tableau can help anyone see and understand their data. Connect to almost any database, drag and drop to create visualizations, and share with a click. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma para conectar bases, criar visualizações interativas e publicar painéis. Fontes compatíveis, colaboração e atualização automática variam entre produtos e licenças."
   },
   {
     "id": "a6943fe0aa51788e6f02a85895ba465cd40dfb9c7cc5462996acf7e81b148ff2",
     "name": "Vega",
     "kind": "visualização de dados",
     "url": "https://vega.github.io/",
-    "desc": "Vega is a declarative format for creating, saving, and sharing visualization designs. With Vega, visualizations are described in JSON, and generate interactive views using either HTML5 Canvas or SVG. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Gramática declarativa em JSON para criar visualizações interativas renderizadas em Canvas ou SVG. Exige definir dados, transformações, escalas e marcas no código da especificação."
   },
   {
     "id": "bf0f70ab6377c8041e340bdf48e30a2e326e89cb07d78998b89ba0c7ee5fb0be",
     "name": "Sigma",
     "kind": "BusinessApplication",
     "url": "https://www.sigmacomputing.com/",
-    "desc": "Sigma is the AI runtime for business. A governed platform where teams build and run AI apps and agents directly on live cloud warehouse data (Snowflake, Databricks, BigQuery, Redshift). Ask in natural language, build agents that act on your data, write back to close the loop, and analyze in a familiar spreadsheet interface, all governed. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma de análise sobre armazéns em nuvem, com interface semelhante a planilha, aplicativos e agentes. Conectores, governança e recursos de escrita dependem da infraestrutura e do plano."
   },
   {
     "id": "cbcf1207daf6bdd681a32b245a2509a15e85242808741c346412f447100b05fa",
     "name": "Microsoft Power BI",
     "kind": "plataforma de visualização e análise de dados",
     "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi",
-    "desc": "Microsoft Power BI is a business intelligence platform that helps you visualize data and infuse insights into your existing Microsoft 365 apps. Try it for free. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Plataforma de inteligência de negócios para conectar dados, modelar métricas, criar visualizações e compartilhar relatórios. Publicação, capacidade e colaboração variam por licença."
   },
   {
     "id": "d2f8e4e03f7039542269c22b68eb5b54fa341006c9685b6af22fd3ae39598778",
     "name": "Plotly para Python",
     "kind": "biblioteca Python de visualização de dados",
     "url": "https://plotly.com/python",
-    "desc": "Build interactive Python charts and graphs with Plotly Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Biblioteca Python para criar gráficos interativos, mapas e painéis renderizados no navegador. Publicações precisam de testes de acessibilidade, tamanho e compatibilidade."
   },
   {
     "id": "9074bd0330d7cf1e7b676cd5fa22eacf03a786e13009162ac6f99e121dca4cf6",
     "name": "Quanteda",
     "kind": "pacote R",
     "url": "https://quanteda.io/",
-    "desc": "A fast, flexible, and comprehensive framework for quantitative text analysis in R. Provides functionality for corpus management, creating and manipulating tokens and n-grams, exploring keywords in context, forming and manipulating sparse matrices of documents by features and feature co-occurrences, analyzing keywords, computing feature similarities and distances, applying content dictionaries, applying supervised and unsupervised machine learning, visually representing text and text analyses, and more. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Pacote R para análise quantitativa de texto, com corpora, tokens, n-gramas, matrizes documento-termo, dicionários e modelos supervisionados ou não supervisionados. Resultados dependem das decisões de pré-processamento."
   },
   {
     "id": "3a612d3b0026605c96abe95b17102fd7ec515303f91661745ecd97a722bed17a",
@@ -1054,21 +1054,21 @@ window.RADAR_PARTS.tools=[
     "name": "Zebra BI | Actionable Reporting Made Easy",
     "kind": "plataforma de análise de dados",
     "url": "https://zebrabi.com/",
-    "desc": "Zebra BI enables analytics teams to create jaw-dropping and actionable reports and deliver insights in record time. Try our tools today. Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+    "desc": "Extensão de visualização e relatórios para Power BI e Excel, com modelos voltados a indicadores e comparações. Recursos, exportação e colaboração dependem da licença."
   },
   {
     "id": "8c69a7bafba7ddd1615d7cb77a6d643e3f283bf08d2bf8f6f74bb96e26642a66",
     "name": "pandas - Python Data Analysis Library",
     "kind": "Python Data Analysis Library",
     "url": "https://pandas.pydata.org/",
-    "desc": "pandas - Python Data Analysis Library pandas pandas is a fast, powerful, flexible and easy to use open source data analysis and manipulation tool, built on top of the Python programming language. Source note: the captured page does not state detailed usage limitations; consult the official documentation and license before use."
+    "desc": "Biblioteca Python para limpeza, transformação e análise de dados tabulares com estruturas como DataFrame e Series. Bases grandes podem exigir otimização de memória ou ferramentas distribuídas."
   },
   {
     "id": "8ccdce543913e2af137941b13f03b4f34e9a544dfc8befeff78dafc28b85ebf5",
     "name": "Power BI Theme Generator - Create Professional Themes in Seconds | Power UI | Power UI",
     "kind": "DesignApplication",
     "url": "https://www.powerui.com/",
-    "desc": "Professional Power BI theme generator with visual editing, real-time preview, and comprehensive design system Source note: the captured page does not state detailed usage limitations; consult the official documentation and license before use."
+    "desc": "Editor visual de temas para Power BI com prévia em tempo real e controles de cores, tipografia e componentes. O tema gerado precisa ser testado no relatório e na versão do Power BI usada."
   },
   {
     "id": "samgeo-geospatial-image-segmentation",
@@ -1678,7 +1678,7 @@ window.RADAR_PARTS.tools=[
     "name": "Meaningfully",
     "kind": "busca semântica local em planilhas e arquivos CSV",
     "url": "https://github.com/jeremybmerrill/meaningfully",
-    "desc": "Aplicativo open-source criado para jornalistas pesquisarem por significado em uma coluna de texto, mesmo quando os registros não repetem as mesmas palavras. Importa CSV ou planilhas, gera embeddings localmente e permite opcionalmente usar uma chave da OpenAI; também pode ser executado pela linha de comando. É útil para localizar padrões e exemplos em respostas abertas, denúncias ou grandes listas, mas está em estágio alfa, pode ser lento, não é recomendado para mais de 100 mil linhas e os resultados semânticos precisam de revisão humana. Há instaladores para macOS e Linux; o suporte a Windows não foi testado pelo projeto.",
+    "desc": "Aplicativo open-source criado para jornalistas pesquisarem por significado em uma coluna de texto, mesmo quando os registros não repetem as mesmas palavras. Importa CSV ou planilhas, gera embeddings localmente e permite opcionalmente usar uma chave da OpenAI; também pode ser executado pela linha de comando. É útil para localizar padrões e exemplos em respostas abertas, denúncias ou grandes listas, mas está em estágio alfa, pode ser lento, não é recomendado para mais de 100 mil linhas e os resultados semânticos precisam de revisão humana. Há instaladores para macOS e Linux; o projeto não declara suporte validado ao Windows.",
     "discoveredVia": [
       "GIJN"
     ],
@@ -2016,7 +2016,7 @@ window.RADAR_PARTS.tools=[
     "name": "Datawrapper",
     "kind": "visualização",
     "url": "https://www.datawrapper.de/",
-    "desc": "Criação de gráficos, mapas e tabelas para publicação."
+    "desc": "Cria gráficos, mapas e tabelas responsivos para publicação na web, com edição visual e incorporação por código. Recursos de equipe e exportação variam por plano."
   },
   {
     "id": "react-simple-maps",

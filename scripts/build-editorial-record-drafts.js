@@ -220,8 +220,8 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.kind=toolKind(text,data.applicationCategory,titleKind)
      || (/record\s*linkage|matching two|un-linked data|linkage toolkit/i.test(text)?'record linkage e correspondência de dados':'software para análise de dados');
    record.url=url;
-   record.desc=sourceDescription?sourceDescription+' Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use.':null;
-   if(!record.desc)record.desc='Documentação oficial de '+record.name+' para uso em análise e tratamento de dados. Source note: consultar a documentação e a licença antes do uso editorial.';
+   record.desc=sourceDescription?sourceDescription+' A página do produto não detalha todos os limites de uso, preços, retenção ou licença; confira esses pontos antes de adotar a ferramenta.':null;
+   if(!record.desc)record.desc='Recurso técnico para análise e tratamento de dados. A documentação oficial deve informar funções, requisitos, licença e limites de uso antes da adoção.';
   }
   const missingFields=(categoryFields[result.category]||[]).filter(field=>{
    if(field==='deadline'&&result.category==='opportunities'&&result.checks.rolling)return false;
