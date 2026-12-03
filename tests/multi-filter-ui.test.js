@@ -13,15 +13,19 @@ test('multi-choice groups accept several alternatives and combine distinct crite
   assert.match(html,/type="checkbox" name="tema" value="Dados"/);
   assert.equal(vm.runInContext("matchesAny(['Saúde','Dados'],['Dados'])",context),true);
   assert.equal(vm.runInContext("matchesAny(['Saúde','Dados'],['Clima'])",context),false);
-  assert.match(app,/matchesAny\(types,\[o\.type\]\).*matchesAny\(themes,o\.themes/);
-  assert.match(app,/matchesAny\(k,\[d\.kind\]\).*matchesAny\(th,d\.themes/);
+  assert.match(app,/matchesAny\(types,\[opportunityTypeGroup\(o\.type\)\]\).*matchesAny\(themes,\(o\.themes\|\|\[\]\)\.map\(opportunityThemeGroup\)\)/);
+  assert.match(app,/matchesAny\(k,\[d\.kind\]\).*matchesAny\(th,\(d\.themes\|\|\[\]\)\.map\(dataThemeGroup\)\)/);
 });
 
-test('tools page has search, combined filters, result count and card layout',()=>{
+test('tools page has search, one category filter, current link checks and card layout',()=>{
   const app=fs.readFileSync('app.js','utf8'),css=fs.readFileSync('styles.css','utf8');
-  for(const marker of ['id="tq"','multiChoice("tkind"','multiChoice("torigin"','id="tcount"','function toolCards','function toolsFilters'])assert.ok(app.includes(marker),marker);
+  for(const marker of ['id="tq"','multiChoice("tkind"','id="tcount"','function toolCards','function toolsFilters','Link consultado em','linkCheckStatus'])assert.ok(app.includes(marker),marker);
+  assert.doesNotMatch(app,/multiChoice\("torigin"/);
+  assert.match(app,/matchesAny\(kinds,toolCategories\(t\)\)/);
+  assert.match(app,/toolSources\(t\)/);
   assert.match(css,/\.toolgrid\{display:grid/);
   assert.match(css,/\.multifilter/);
+  assert.match(css,/\.tooltoolbar\{display:grid/);
 });
 
 test('tools use a compact user-facing taxonomy instead of raw imported types',()=>{
@@ -33,4 +37,31 @@ test('tools use a compact user-facing taxonomy instead of raw imported types',()
   assert.deepEqual(Array.from(categories),['Mapas e geodados']);
   assert.match(app,/D\.tools\.flatMap\(toolCategories\)/);
   assert.match(app,/matchesAny\(kinds,toolCategories\(t\)\)/);
+});
+
+test('opportunity types, themes and situation use normalized user-facing values',()=>{
+  const app=fs.readFileSync('app.js','utf8');
+  assert.match(app,/function opportunityTypeGroup\(/);
+  assert.match(app,/function opportunityThemeGroup\(/);
+  assert.match(app,/function opportunitySituation\(/);
+  assert.match(app,/multiChoice\("oaction","Situação",situations\.map/);
+  assert.match(app,/matchesAny\(situations,\[opportunitySituation\(o\)\]\)/);
+  assert.match(app,/matchesAny\(themes,\(o\.themes\|\|\[\]\)\.map\(opportunityThemeGroup\)\)/);
+});
+
+test('dataset filters omit near-unique coverage choices and group duplicate theme labels',()=>{
+  const app=fs.readFileSync('app.js','utf8');
+  assert.match(app,/function dataThemeGroup\(/);
+  assert.match(app,/multiChoice\("dtheme","Temas",m\.themes\)/);
+  assert.doesNotMatch(app,/multiChoice\("dcoverage"/);
+  assert.match(app,/map\(dataThemeGroup\)/);
+});
+
+test('tool catalog has unique URLs and a current link-check date for every record',()=>{
+  const source=fs.readFileSync('data/tools.js','utf8'),context={window:{RADAR_PARTS:{}}};
+  vm.createContext(context);vm.runInContext(source,context);
+  const tools=context.window.RADAR_PARTS.tools,urls=tools.map(x=>new URL(x.url).href.replace(/\/$/,''));
+  assert.equal(new Set(urls).size,tools.length,'duplicate tool URL');
+  assert.ok(tools.every(x=>x.linkCheckedAt==='2026-12-02'&&x.linkCheckStatus),'tool lacks current link-check metadata');
+  for(const name of ['Bellingcat OpenStreetMap Search','GeoHints','Bellingcat Shadow Finder','SunCalc','Spot'])assert.ok(tools.some(x=>x.name===name),name);
 });
