@@ -27,3 +27,21 @@ test('history persists firstSeen and counts recurring links without duplicating 
   assert.equal(delta.summary.changed,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+
+test('Google News publisher resolution updates the original wrapper history id',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-google-history-'));
+ try{
+  fs.mkdirSync(path.join(dir,'intake'));
+  const wrapper='https://news.google.com/rss/articles/test-id';
+  const id=identity(wrapper).id;
+  fs.writeFileSync(path.join(dir,'intake/candidate-triage.json'),JSON.stringify({leads:[{url:wrapper,title:'Grant 2027',source:'Google News',category:'opportunities',classification:'needs-editorial-review'}]}));
+  fs.writeFileSync(path.join(dir,'intake/lead-history-previous.json'),JSON.stringify({schemaVersion:1,leads:{[id]:{url:wrapper,title:'Grant 2027',category:'opportunities',classification:'needs-editorial-review',editorialStatus:'unverified',lastInspectedAt:null,inspectionCount:0}}}));
+  fs.writeFileSync(path.join(dir,'intake/lead-evidence.json'),JSON.stringify({results:[{url:'https://publisher.example/grant',historicalId:id,pageStatus:'html-fetched',sourceResolution:{kind:'google-news-url-resolution',discoveryUrl:wrapper,primaryUrl:'https://publisher.example/grant'}}]}));
+  cp.execFileSync(process.execPath,[script],{cwd:dir});
+  const result=JSON.parse(fs.readFileSync(path.join(dir,'intake/lead-history-next.json')));
+  assert.equal(Object.keys(result.leads).length,1);
+  assert.equal(result.leads[id].sourceResolution.primaryUrl,'https://publisher.example/grant');
+  assert.equal(result.leads[id].lastInspectedAt!==null,true);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
