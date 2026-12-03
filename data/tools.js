@@ -2680,7 +2680,9 @@ window.RADAR_PARTS.tools=[
     "kind": "guia de investigação digital",
     "url": "https://indicator.media/p/27-tips-for-investigating-mobile-apps",
     "desc": "Guia sobre como consultar dados de lojas oficiais, identificar propriedade de aplicativos, analisar metadados, avaliações e sinais de alerta em apps Android e iOS. A prévia informa que não cobre análise de conexões de rede nem de código/SDK; o texto completo exige assinatura paga do Indicator.",
-    "discoveredVia": ["Indicator"],
+    "discoveredVia": [
+      "Indicator"
+    ],
     "discoveryUrl": "https://indicator.media/resources",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
@@ -2692,8 +2694,94 @@ window.RADAR_PARTS.tools=[
     "kind": "guia de investigação digital",
     "url": "https://indicator.media/p/28-osint-tips-and-tools-i-learned-at-usc-open-source-journalism-conference",
     "desc": "Relato de conferência que reúne pistas sobre investigação de perfis no GitHub, imagens de satélite, radar que atravessa nuvens e buscas avançadas no Google. A prévia pública não revela a lista completa; o artigo integral está disponível para assinantes do Indicator.",
-    "discoveredVia": ["Indicator"],
+    "discoveredVia": [
+      "Indicator"
+    ],
     "discoveryUrl": "https://indicator.media/resources",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-glovis",
+    "name": "GloVis",
+    "kind": "visualizador de imagens de satélite",
+    "url": "https://glovis.usgs.gov/",
+    "desc": "Visualizador do USGS para pesquisar cenas de sensoriamento remoto, comparar imagens em sequência temporal, consultar metadados e baixar imagens por banda. Usa dados como Landsat; é necessário selecionar produto e área, e o acesso a downloads pode exigir cadastro ERS. Confira sensor, resolução, bandas e data da cena antes de interpretar mudanças no território.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-pdftables",
+    "name": "PDFTables",
+    "kind": "extração de tabelas de PDFs",
+    "url": "https://pdftables.com/",
+    "desc": "Converte tabelas de documentos PDF para XLSX, CSV, XML ou HTML e oferece API para processar conversões em lote. O serviço opera por créditos de páginas comprados; a extração pode exigir revisão manual, sobretudo em PDFs digitalizados, tabelas quebradas ou com cabeçalhos complexos.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-infranodus",
+    "name": "InfraNodus",
+    "kind": "análise textual e visualização de redes",
+    "url": "https://infranodus.com/",
+    "desc": "Transforma textos em grafos de palavras e temas para visualizar conexões e lacunas na discussão. Pode apoiar a exploração de entrevistas, documentos e conjuntos de textos; resultados dependem da seleção e preparação do corpus, e os recursos de IA devem ser tratados como pistas para revisão, não como conclusões.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-dataplotly",
+    "name": "DataPlotly",
+    "kind": "gráficos interativos para QGIS",
+    "url": "https://github.com/ghtmtt/DataPlotly",
+    "desc": "Plugin de QGIS que cria gráficos interativos com Plotly a partir de camadas e tabelas do projeto. Útil para explorar atributos e comparar distribuições junto ao mapa; confira compatibilidade com sua versão do QGIS e valide filtros, campos e valores ausentes antes de exportar os resultados.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-carbondate",
+    "name": "CarbonDate",
+    "kind": "investigação de páginas e arquivos web",
+    "url": "https://carbondate.cs.odu.edu/",
+    "desc": "Projeto da Old Dominion University que estima a data de criação de uma página web combinando sinais disponíveis. A própria página informa que o cálculo pode ser lento e solicita que consultas em lote usem a versão local. A data é estimativa; registre URL e método e compare com arquivos históricos e outras evidências.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "kit-dedupelist",
+    "name": "DeDupeList",
+    "kind": "limpeza de listas de texto",
+    "url": "https://dedupelist.com/",
+    "desc": "Remove linhas duplicadas de uma lista colada no navegador, com opções para ignorar diferenças entre maiúsculas e minúsculas, preservar espaços iniciais e ordenar o resultado. A página informa que o processamento é local no navegador; confira a saída antes de substituir a lista original.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
