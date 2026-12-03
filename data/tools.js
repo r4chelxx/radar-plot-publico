@@ -2892,7 +2892,7 @@ window.RADAR_PARTS.tools=[
   {
     "id": "kit-visidata",
     "name": "VisiData",
-    "kind": "exploração de dados tabulares no terminal",
+    "kind": "exploração de bancos SQLite",
     "url": "https://www.visidata.org/",
     "desc": "Aplicativo de terminal para abrir e explorar tabelas de vários formatos, criar resumos, histogramas e visualizações rápidas e salvar sessões. É útil para inspeção inicial de arquivos grandes; os comandos alteram a visualização e a exportação deve ser conferida antes de substituir o original.",
     "discoveredVia": [
@@ -3450,6 +3450,54 @@ window.RADAR_PARTS.tools=[
     "desc": "Mapa e painéis para explorar perda de cobertura arbórea, alertas de distúrbio, incêndios e camadas sobre áreas protegidas e uso do solo. Cada camada tem resolução, cobertura e data de atualização próprias; alertas e perda de árvores não comprovam, por si, desmatamento ilegal ou sua causa.",
     "discoveredVia": ["Bellingcat"],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/global-forest-watch",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-airtable",
+    "name": "Airtable",
+    "kind": "publicação e exploração de dados",
+    "url": "https://airtable.com/",
+    "desc": "Organiza registros em tabelas relacionadas, com visualizações, formulários e automações; importa planilhas e arquivos CSV para estruturar dados de uma pauta ou projeto. O plano gratuito tem limites de registros e recursos, e bases de trabalho não são fontes públicas de dados por si só.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-db-browser-sqlite",
+    "name": "DB Browser for SQLite",
+    "kind": "exploração de bancos SQLite",
+    "url": "https://sqlitebrowser.org/",
+    "desc": "Aplicativo gratuito e de código aberto para abrir, pesquisar e editar bancos SQLite por interface gráfica ou consultas SQL, além de importar e exportar CSV. É indicado para arquivos locais; alterações podem modificar a base original, então trabalhe em uma cópia e confira a estrutura antes de editar.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-deepnote",
+    "name": "Deepnote",
+    "kind": "notebooks para análise e documentação de código",
+    "url": "https://deepnote.com/",
+    "desc": "Workspace em nuvem para analisar dados em notebooks colaborativos com Python, SQL e blocos visuais; permite conectar bases, agendar execuções e publicar painéis ou aplicações. Exige conta e conexão à internet; verifique permissões e políticas do serviço antes de carregar dados pessoais ou sigilosos.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-graph-commons",
+    "name": "Graph Commons",
+    "kind": "análise e visualização de redes",
+    "url": "https://graphcommons.com/",
+    "desc": "Monta e analisa mapas de relações entre pessoas, organizações e eventos, com importação de CSV, Excel e JSON e exportação em formatos como GraphML e CSV. O plano gratuito limita cada grafo a 100 nós e mantém os grafos públicos; não inclua dados sensíveis nesse plano, e confira cada relação com sua fonte.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok",
