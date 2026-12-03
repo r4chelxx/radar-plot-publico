@@ -1,23 +1,199 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
-{
-  "date": "2026-12-02",
-  "type": "produto",
-  "title": "Filtros combináveis e revisão dos textos públicos",
-  "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
-},
-{
-  "date": "2026-12-02",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-02",
-  "items": [
-    {
-      "id": "auto-26bf7fe0b4f71e85",
-      "title": "ClimateSET"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: ClimateSET."
-}, 
+  {
+    "date": "2026-12-02",
+    "type": "produto",
+    "title": "Filtros combináveis e revisão dos textos públicos",
+    "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
+  },
+  {
+    "date": "2026-12-02",
+    "type": "ferramentas",
+    "title": "Ferramentas e recursos incluídos — 2026-12-02",
+    "items": [
+      {
+        "id": "auto-26bf7fe0b4f71e85",
+        "title": "ClimateSET"
+      },
+      {
+        "id": "bellingcat-4cat",
+        "title": "4CAT"
+      },
+      {
+        "id": "bellingcat-adsb-exchange",
+        "title": "ADS-B Exchange"
+      },
+      {
+        "id": "bellingcat-atlos",
+        "title": "Atlos"
+      },
+      {
+        "id": "bellingcat-deep-sea-mining-watch",
+        "title": "Deep-Sea Mining Watch"
+      },
+      {
+        "id": "bellingcat-f4map",
+        "title": "F4Map"
+      },
+      {
+        "id": "bellingcat-f5bot",
+        "title": "F5Bot"
+      },
+      {
+        "id": "bellingcat-geonames",
+        "title": "GeoNames"
+      },
+      {
+        "id": "bellingcat-gephi",
+        "title": "Gephi"
+      },
+      {
+        "id": "bellingcat-hunchly",
+        "title": "Hunchly"
+      },
+      {
+        "id": "bellingcat-mapchecking",
+        "title": "MapChecking"
+      },
+      {
+        "id": "bellingcat-osm-search",
+        "title": "Bellingcat OpenStreetMap Search"
+      },
+      {
+        "id": "bellingcat-shadow-finder",
+        "title": "Bellingcat Shadow Finder"
+      },
+      {
+        "id": "bellingcat-shadowmap",
+        "title": "ShadowMap"
+      },
+      {
+        "id": "bellingcat-skyfi",
+        "title": "SkyFi"
+      },
+      {
+        "id": "geohints",
+        "title": "GeoHints"
+      },
+      {
+        "id": "indicator-mobile-app-investigation-guide",
+        "title": "Indicator — 27 dicas para investigar aplicativos móveis"
+      },
+      {
+        "id": "indicator-usc-osint-tips",
+        "title": "Indicator — 28 ferramentas e dicas de OSINT"
+      },
+      {
+        "id": "kit-carbondate",
+        "title": "CarbonDate"
+      },
+      {
+        "id": "kit-ckan",
+        "title": "CKAN"
+      },
+      {
+        "id": "kit-cytoscape",
+        "title": "Cytoscape"
+      },
+      {
+        "id": "kit-dataplotly",
+        "title": "DataPlotly"
+      },
+      {
+        "id": "kit-dedupelist",
+        "title": "DeDupeList"
+      },
+      {
+        "id": "kit-glovis",
+        "title": "GloVis"
+      },
+      {
+        "id": "kit-infogram",
+        "title": "Infogram"
+      },
+      {
+        "id": "kit-infranodus",
+        "title": "InfraNodus"
+      },
+      {
+        "id": "kit-n8n",
+        "title": "n8n"
+      },
+      {
+        "id": "kit-neo4j",
+        "title": "Neo4j"
+      },
+      {
+        "id": "kit-opendronemap",
+        "title": "OpenDroneMap"
+      },
+      {
+        "id": "kit-orange",
+        "title": "Orange Data Mining"
+      },
+      {
+        "id": "kit-pdfplumber",
+        "title": "pdfplumber"
+      },
+      {
+        "id": "kit-pdftables",
+        "title": "PDFTables"
+      },
+      {
+        "id": "kit-visidata",
+        "title": "VisiData"
+      },
+      {
+        "id": "kit-voyant-tools",
+        "title": "Voyant Tools"
+      },
+      {
+        "id": "kit-google-earth-studio",
+        "title": "Google Earth Studio"
+      },
+      {
+        "id": "kit-metabase",
+        "title": "Metabase"
+      },
+      {
+        "id": "kit-colorbrewer",
+        "title": "ColorBrewer 2.0"
+      },
+      {
+        "id": "kit-jupyter",
+        "title": "Jupyter"
+      },
+      {
+        "id": "kit-qgis2threejs",
+        "title": "Qgis2threejs"
+      },
+      {
+        "id": "kit-kumu",
+        "title": "Kumu"
+      },
+      {
+        "id": "bellingcat-global-fishing-watch",
+        "title": "Global Fishing Watch Map"
+      },
+      {
+        "id": "bellingcat-liveuamap",
+        "title": "Liveuamap"
+      },
+      {
+        "id": "bellingcat-nasa-worldview",
+        "title": "NASA Worldview"
+      },
+      {
+        "id": "spot-osm-search",
+        "title": "Spot"
+      },
+      {
+        "id": "suncalc",
+        "title": "SunCalc"
+      }
+    ],
+    "detail": "44 novos registros conferidos a partir do Kit de Jornalismo de Dados, do Bellingcat e do Indicator. Cada ficha descreve a função, a fonte e as limitações verificáveis."
+  },
   {
     "date": "2026-12-01",
     "type": "nova-oportunidade",

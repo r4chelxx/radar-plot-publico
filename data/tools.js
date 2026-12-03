@@ -2616,7 +2616,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/openstreetmap-search-tool",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "geohints",
@@ -2630,7 +2631,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/geohints",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "referenced"
+    "linkCheckStatus": "referenced",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-shadow-finder",
@@ -2644,7 +2646,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/shadow-finder",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "suncalc",
@@ -2658,7 +2661,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/suncalc",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "spot-osm-search",
@@ -2672,7 +2676,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/spot",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "indicator-mobile-app-investigation-guide",
@@ -2686,7 +2691,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://indicator.media/resources",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "indicator-usc-osint-tips",
@@ -2700,7 +2706,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://indicator.media/resources",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-glovis",
@@ -2714,7 +2721,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-pdftables",
@@ -2728,7 +2736,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-infranodus",
@@ -2742,7 +2751,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-dataplotly",
@@ -2756,7 +2766,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-carbondate",
@@ -2770,7 +2781,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-dedupelist",
@@ -2784,7 +2796,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-infogram",
@@ -2798,7 +2811,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-neo4j",
@@ -2812,7 +2826,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-ckan",
@@ -2826,7 +2841,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-cytoscape",
@@ -2840,7 +2856,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-voyant-tools",
@@ -2854,7 +2871,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-orange",
@@ -2868,7 +2886,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-visidata",
@@ -2882,7 +2901,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-opendronemap",
@@ -2896,7 +2916,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-n8n",
@@ -2910,7 +2931,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "kit-pdfplumber",
@@ -2924,7 +2946,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://kit.jornalismodedados.org.br/",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-4cat",
@@ -2938,7 +2961,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/4cat",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-adsb-exchange",
@@ -2952,7 +2976,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/adsb-exchange",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-atlos",
@@ -2966,7 +2991,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/atlos",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-deep-sea-mining-watch",
@@ -2980,7 +3006,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/deep-sea-mining-watch",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-f4map",
@@ -2994,7 +3021,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/f4map",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-f5bot",
@@ -3008,7 +3036,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/f5bot",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-geonames",
@@ -3022,7 +3051,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/geonames",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-gephi",
@@ -3036,7 +3066,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/gephi",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-hunchly",
@@ -3050,7 +3081,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/hunchly",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-mapchecking",
@@ -3064,7 +3096,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/mapchecking",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-shadowmap",
@@ -3078,7 +3111,8 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/shadowmap",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   },
   {
     "id": "bellingcat-skyfi",
@@ -3092,6 +3126,118 @@ window.RADAR_PARTS.tools=[
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/skyfi",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "kit-google-earth-studio",
+    "name": "Google Earth Studio",
+    "kind": "animação geográfica com imagens de satélite e modelos 3D",
+    "url": "https://earth.google.com/studio/",
+    "desc": "Cria animações com imagens de satélite e modelos 3D do Google Earth. O acesso exige conta Google e solicitação de uso; o resultado é uma visualização, não uma fonte de imagens para análise métrica ou prova de localização.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "kit-metabase",
+    "name": "Metabase",
+    "kind": "consulta de dados e painéis interativos",
+    "url": "https://www.metabase.com/",
+    "desc": "Permite consultar bancos de dados e montar gráficos e painéis, com interface visual ou SQL. A instalação e os conectores dependem do banco e da infraestrutura; resultados refletem a qualidade e as permissões dos dados conectados.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "kit-colorbrewer",
+    "name": "ColorBrewer 2.0",
+    "kind": "seleção de paletas para mapas e visualizações",
+    "url": "https://colorbrewer2.org/",
+    "desc": "Ajuda a escolher paletas para mapas temáticos por número de classes, tipo de dado e restrições de impressão ou percepção de cores. A ferramenta sugere cores; não valida a adequação estatística nem a acessibilidade do mapa final.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "kit-jupyter",
+    "name": "Jupyter",
+    "kind": "notebooks para análise e documentação de código",
+    "url": "https://jupyter.org/",
+    "desc": "Executa código em notebooks que combinam texto, tabelas, gráficos e resultados, usados em análises reproduzíveis. Requer ambiente local ou hospedado e conhecimento da linguagem e das bibliotecas escolhidas.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "kit-qgis2threejs",
+    "name": "Qgis2threejs",
+    "kind": "plugin do QGIS para mapas e cenas 3D",
+    "url": "https://plugins.qgis.org/plugins/Qgis2threejs/",
+    "desc": "Plugin do QGIS que exporta mapas, terrenos e dados vetoriais para visualizações 3D interativas na web. A instalação requer QGIS; a aparência e a precisão dependem dos dados, da projeção e das configurações de exportação.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "kit-kumu",
+    "name": "Kumu",
+    "kind": "mapeamento de relações, redes e sistemas",
+    "url": "https://kumu.io/",
+    "desc": "Monta mapas visuais de relações entre pessoas, organizações ou elementos de um sistema e permite explorar conexões. O desenho depende das relações inseridas; o mapa não confirma por si só que elas existem.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-global-fishing-watch",
+    "name": "Global Fishing Watch Map",
+    "kind": "mapa e análise de atividade de embarcações",
+    "url": "https://globalfishingwatch.org/map/",
+    "desc": "Mapa aberto para explorar atividade de pesca aparente, presença de embarcações, encontros e detecções por satélite. Parte dos sinais é modelada a partir de AIS e sensores; ausência ou presença no mapa não prova, isoladamente, pesca ilegal nem a identidade real de uma embarcação.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/global-fishing-watch-map",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-liveuamap",
+    "name": "Liveuamap",
+    "kind": "mapa de eventos noticiosos por região",
+    "url": "https://liveuamap.com/",
+    "desc": "Mapa que agrega notícias e eventos geolocalizados em temas e regiões cobertos pelo serviço. Use os links para verificar cada ocorrência na fonte original; a seleção editorial, a cobertura e a localização podem ser incompletas ou imprecisas.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/liveuamap",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-nasa-worldview",
+    "name": "NASA Worldview",
+    "kind": "visualização temporal de imagens e camadas de satélite",
+    "url": "https://worldview.earthdata.nasa.gov/",
+    "desc": "Permite visualizar imagens e camadas de observação da Terra em mapas, comparar datas e explorar eventos como incêndios, enchentes e nuvens. A data, resolução e frequência variam por camada; a visualização não substitui o download e a análise dos dados do sensor.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/nasa-worldview",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   }
 ];

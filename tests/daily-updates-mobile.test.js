@@ -31,6 +31,17 @@ test('daily update cards show each verified record description, not a repeated b
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
  }
 });
+test('every tool marked as newly added is listed in its dated homepage update',()=>{
+ const D=loadParts(),announced=new Map();
+ for(const entry of D.changelog.filter(x=>x.type==='ferramentas')){
+  const ids=announced.get(entry.date)||new Set();
+  for(const item of entry.items||[])if(item.id)ids.add(item.id);
+  announced.set(entry.date,ids);
+ }
+ for(const tool of D.tools.filter(x=>x.addedAt)){
+  assert(announced.get(tool.addedAt)?.has(tool.id),'homepage update missing '+tool.name+' ('+tool.id+')');
+ }
+});
 test('mobile sticky header is opaque and scripts have a fresh cache version',()=>{
  const css=fs.readFileSync('styles.css','utf8'),index=fs.readFileSync('index.html','utf8');
  assert(css.includes('header{background:var(--bg)}'));
@@ -38,4 +49,5 @@ test('mobile sticky header is opaque and scripts have a fresh cache version',()=
  const appVersion=index.match(/app\.js\?v=([^"']+)/)?.[1];
  assert(appVersion,'app.js must have an explicit cache version');
  assert(index.includes('data/tools.js?v='+appVersion),'catalog and app assets should share a cache version');
+ assert(index.includes('data/changelog.js?v='+appVersion),'homepage updates and catalog assets should share a cache version');
 });
