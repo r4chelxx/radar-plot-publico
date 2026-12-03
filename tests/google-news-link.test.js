@@ -28,11 +28,13 @@ test('resolves a publisher URL from the already-fetched Google page using one PO
  assert.equal(target,'https://publisher.example/story');
  assert.equal(calls.length,1);
  assert.equal(calls[0].init.method,'POST');
+ assert.equal(calls[0].init.headers.cookie,'CONSENT=YES+cb; SOCS=CAI');
+ assert.equal(calls[0].init.headers.referer,'https://news.google.com/');
  assert.match(calls[0].init.body,/^f\.req=/);
 });
 test('does not call Google when the URL or page signature is missing',async()=>{
  let calls=0;
  assert.equal(await resolveGoogleNewsLinkFromPage('https://example.org/a','<html></html>',{fetch:async()=>{calls++}}),null);
- assert.equal(await resolveGoogleNewsLinkFromPage('https://news.google.com/rss/articles/'+ID,'<html></html>',{fetch:async()=>{calls++}}),null);
+ await assert.rejects(resolveGoogleNewsLinkFromPage('https://news.google.com/rss/articles/'+ID,'<html></html>',{fetch:async()=>{calls++}}),/lacked data-n-a-sg\/data-n-a-ts/);
  assert.equal(calls,0);
 });
