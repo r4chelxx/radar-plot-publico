@@ -35,5 +35,7 @@ test('mobile sticky header is opaque and scripts have a fresh cache version',()=
  const css=fs.readFileSync('styles.css','utf8'),index=fs.readFileSync('index.html','utf8');
  assert(css.includes('header{background:var(--bg)}'));
  assert(css.includes('header{display:grid;grid-template-columns:'));
- assert(index.includes('app.js?v=20261202-filtros-editoriais-2'));
+ const appVersion=index.match(/app\.js\?v=([^"']+)/)?.[1];
+ assert(appVersion,'app.js must have an explicit cache version');
+ assert(index.includes('data/tools.js?v='+appVersion),'catalog and app assets should share a cache version');
 });
