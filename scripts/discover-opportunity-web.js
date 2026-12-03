@@ -23,27 +23,26 @@ const queries=[
 const opportunity=/\b(?:journalis(?:m|t|ts|me|mus)|journalist(?:in|innen)?|report(?:er|ers|ing)|newsroom|media|jornalism[oa]|jornalista[s]?|reportagem|imprensa|periodismo|periodista[s]?|journalisme)\b/i;
 const funding=/\b(?:grants?|fellowships?|funding|fund|awards?|scholarships?|open call|applications?|bolsas?|edital(?:is)?|financiamento|inscri[cç][aã]o|chamada|becas?|convocatorias?|premios?|financiamiento|bourses?|bourse|financement|appel(?:s)? à candidatures|candidatures? ouvertes|stipendium|stipendien|journalismuspreis|förderung|foerderung|ausschreibung|bewerbungen|preis(?:e)?)\b/i;
 const decode=s=>String(s||'')
- .replace(/<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>/g,'$1')
- // Some Google News titles contain isolated one-letter pseudo-tags. Preserve
- // their letters instead of dropping them with the generic markup stripper.
+ .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
+ // Preserve isolated letter tokens if they appear as pseudo-tags in the RSS title.
  .replace(/<([a-z])>(?=[a-z])/gi,(tag,letter)=>/[abipqsu]/i.test(letter)?' ':letter)
  .replace(/<[^>]+>/g,' ')
  .replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'")
- .replace(/\\s+/g,' ').trim();
-function field(body,name){return body.match(new RegExp('<'+name+'\\\\b[^>]*>([\\\\s\\\\S]*?)<\\\\/'+name+'\\\\s*>','i'))?.[1]||''}
+ .replace(/\s+/g,' ').trim();
+function field(body,name){return body.match(new RegExp('<'+name+'\\b[^>]*>([\\s\\S]*?)<\\/'+name+'\\s*>','i'))?.[1]||''}
 function publisherInfo(body){
- const match=body.match(/<source\\b([^>]*)>([\\s\\S]*?)<\\\\/source\\s*>/i);
+ const match=body.match(/<source\b([^>]*)>([\s\S]*?)<\/source\s*>/i);
  if(!match)return {name:'',url:''};
- const url=match[1].match(/\\burl\\s*=\\s*(['"])(.*?)\\1/i)?.[2]||'';
+ const url=match[1].match(/\burl\s*=\s*(['"])(.*?)\1/i)?.[2]||'';
  return {name:decode(match[2]),url:decode(url)};
 }
 function externalArticleLink(body){
- let description=field(body,'description').replace(/<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>/g,'$1')
+ let description=field(body,'description').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
   .replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&amp;/g,'&');
- for(const match of description.matchAll(/<a\\b[^>]*href\\s*=\\s*(['"])(.*?)\\1/gi)){
+ for(const match of description.matchAll(/<a\b[^>]*href\s*=\s*(['"])(.*?)\1/gi)){
   try{
    const url=new URL(decode(match[2]));
-   if(url.protocol!=='https:'||/(^|\\.)news\\.google\\.com$/i.test(url.hostname)||/(^|\\.)google\\.com$/i.test(url.hostname))continue;
+   if(url.protocol!=='https:'||/(^|\.)news\.google\.com$/i.test(url.hostname)||/(^|\.)google\.com$/i.test(url.hostname))continue;
    return url.href;
   }catch{}
  }
@@ -51,12 +50,12 @@ function externalArticleLink(body){
 }
 function extract(xml){
  const leads=[],seen=new Set();
- for(const match of xml.matchAll(/<item\\b[^>]*>([\\s\\S]*?)<\\/item>/gi)){
-  const body=match[1],title=decode(body.match(/<title>([\\s\\S]*?)<\\/title>/i)?.[1]),raw=decode(body.match(/<link>([\\s\\S]*?)<\\/link>/i)?.[1]);
+ for(const match of xml.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)){
+  const body=match[1],title=decode(body.match(/<title>([\s\S]*?)<\/title>/i)?.[1]),raw=decode(body.match(/<link>([\s\S]*?)<\/link>/i)?.[1]);
   if(!opportunity.test(title)||!funding.test(title)||!raw)continue;
   try{
    const discoveryUrl=canonical(raw),directUrl=externalArticleLink(body),url=canonical(directUrl||raw);
-   if(!/^https?:\\/\\//.test(url)||seen.has(url))continue;
+   if(!/^https?:\/\//.test(url)||seen.has(url))continue;
    const publisher=publisherInfo(body);
    seen.add(url);
    const lead={url,title,category:'opportunities',sourceName:publisher.name?'Targeted public web search — '+publisher.name:'Targeted public web search',editorialStatus:'unverified',verificationRequired:true};
@@ -68,7 +67,6 @@ function extract(xml){
    }
    leads.push(lead);
   }catch{}
- }
  }
  return leads;
 }
