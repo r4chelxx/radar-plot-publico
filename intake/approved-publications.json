@@ -4560,6 +4560,35 @@
           "rolling": false
         }
       }
+    },
+    {
+      "category": "tools",
+      "record": {
+        "id": "auto-26bf7fe0b4f71e85",
+        "name": "ClimateSET",
+        "kind": "mapeamento e cartografia",
+        "url": "https://forum.ecmwf.int/t/climateset-a-new-c3s-tool-for-climate-hazard-screening/15738",
+        "desc": "We are pleased to announce the launch of ClimateSET (Climate Hazard Screening and Exploring Tool): ClimateSET is a new open application developed by the Copernicus Climate Change Service (C3S) in cooperation with the … Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-03",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://forum.ecmwf.int/t/climateset-a-new-c3s-tool-for-climate-hazard-screening/15738",
+        "checkedAt": "2026-12-03T00:20:27.048Z",
+        "evidence": "ClimateSET: a new C3S tool for climate hazard screening - C3S - Announcements - Forum ClimateSET: a new C3S tool for climate hazard screening Announcements C3S - Announcements c3s Anabelle 2 December 2026 15:41 1 We are pleased to announce the launch of ClimateSET (Climate Hazard Screening and Exploring Tool) : ClimateSET: Screen assets for climte hazards in three steps Screen physical climate hazards for your investments. An open tool developed by the European Investment Bank and the Copernicus Climate Change Service. ClimateSET is a new open application developed by the Copernicus Climate Change Service (C3S) in cooperation with the European Investment Bank (EIB). The tool makes C3S climate information more accessible for the initial screening of physical climate hazards affecting investments and economic activities. With ClimateSET, users can: screen climate hazards for up to 10 locations based on the economic sector and expected lifetime of an asset; explore hazards relating to Temperature, Wind, Water and Solid Mass ; investigate climate projections and historical reference information using EURO-CORDEX and CERRA for Europe , and CMIP6 and ERA5 globally ; compare locations and explore the underlying climate information through interactive maps; and download and share the resulting screening report. The application is aimed particularly at users managing physical climate risks, including financial institutions, fund managers, project developers, utilities and infrastructure operators, and can support the initial stages of climate risk and vulnerability assessments. ClimateSET provides an initial hazard screening and does not replace a detailed project-specific climate-risk and vulnerability assessment or guarantee regulatory compliance. Find out more in the C3S ClimateSET article . For any enquiries regarding ClimateSET, please contact us (ECMWF login required). ECMWF Support",
+        "evidenceHash": "ffdc95c6a5da46c234a6134bacac2272d1ded880a9765f425bd94d2d25f506d7",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
     }
   ],
   "pending": [
