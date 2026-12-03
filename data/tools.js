@@ -294,7 +294,7 @@ window.RADAR_PARTS.tools=[
     "name": "Namechk",
     "kind": "Pesquisa de identificadores públicos",
     "url": "https://namechk.com/",
-    "desc": "Check username availability across multiple platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "desc": "Verifica a disponibilidade de um nome de usuário em múltiplas plataformas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/"
   },
@@ -312,7 +312,7 @@ window.RADAR_PARTS.tools=[
     "name": "Sherlock Project",
     "kind": "Pesquisa de identificadores públicos",
     "url": "https://github.com/sherlock-project/sherlock",
-    "desc": "Username investigation across hundreds of social platforms. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
+    "desc": "Procura um nome de usuário em centenas de plataformas sociais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/"
   },
@@ -375,7 +375,7 @@ window.RADAR_PARTS.tools=[
     "name": "Mxtoolbox",
     "kind": "Investigação de e-mail e telefone",
     "url": "https://mxtoolbox.com/",
-    "desc": "Email server diagnostics. SPF, DMARC, MX record lookups, blacklist checks, and DNS validation for email infrastructure analysis.",
+    "desc": "Executa diagnósticos de servidores de e-mail, com consultas de registros MX, SPF e DMARC, listas de bloqueio e validação de DNS. Os resultados descrevem a configuração observada e não comprovam autoria, controle ou atividade maliciosa.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/"
   },
@@ -456,7 +456,7 @@ window.RADAR_PARTS.tools=[
     "name": "Abuseipdb",
     "kind": "Inteligência de ameaças",
     "url": "https://www.abuseipdb.com/",
-    "desc": "Community-driven IP abuse reporting database. Check and report IPs involved in hacking attempts, spam, DDoS, and malicious activity. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
+    "desc": "Consulta relatos comunitários de abuso associados a endereços IP, como spam, tentativas de invasão e ataques de negação de serviço. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/"
   },
@@ -591,7 +591,7 @@ window.RADAR_PARTS.tools=[
     "name": "Fotoforensics",
     "kind": "Pesquisa e verificação em redes sociais",
     "url": "https://fotoforensics.com/",
-    "desc": "Long-running image forensics service built around error level analysis. Upload a photo or paste a URL and compare the compression map against the original: edited regions light up at a different error level than untouched ones. Includes metadata view, tutorials on reading ELA correctly, and analysis history. Remember ELA is a signal, not a verdict. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. Resultados forenses exigem confirmação.",
+    "desc": "Analisa imagens por nível de erro de compressão e exibe metadados para destacar regiões que merecem inspeção. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. A análise de nível de erro é apenas um sinal e não comprova manipulação.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/"
   },
@@ -654,7 +654,7 @@ window.RADAR_PARTS.tools=[
     "name": "Ubikron",
     "kind": "Verificação de imagem e metadados",
     "url": "https://ubikron.com/",
-    "desc": "Browser-based OSINT investigation workbench. Capture pages, extract entities, annotate clues, and build structured case files without leaving your browser.",
+    "desc": "Ambiente de investigação OSINT no navegador para capturar páginas, extrair entidades, anotar pistas e organizar achados em dossiês estruturados. Confirme cada informação na fonte original e avalie a exposição de dados sensíveis antes de registrar um caso.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/"
   },
@@ -842,12 +842,12 @@ window.RADAR_PARTS.tools=[
     "name": "Fact Check Explorer",
     "kind": "ferramenta de verificação de fatos",
     "url": "https://toolbox.google.com/factcheck/explorer",
-    "desc": "Search fact-check results from the web about a topic or person. Consulte a documentação e as condições de acesso antes do uso editorial."
+    "desc": "Pesquisa checagens publicadas na web por tema, pessoa ou afirmação. A cobertura depende das organizações indexadas; abra a checagem original e confirme data, escopo e evidências antes de reutilizar a conclusão."
   },
   {
     "id": "auto-cf35ab1a6098d860",
     "name": "earthkit",
-    "kind": "DeveloperApplication",
+    "kind": "Bibliotecas para dados climáticos",
     "url": "https://earthkit.ecmwf.int/",
     "desc": "Conjunto aberto de bibliotecas Python para acessar, transformar e visualizar dados de ciências da Terra por uma interface compatível com diferentes formatos. Confira a documentação de cada componente e sua licença."
   },
@@ -917,7 +917,7 @@ window.RADAR_PARTS.tools=[
   {
     "id": "be9e40b9672b7d79a68ce0c91d7c97b541c7e742d6681c8ed5f43e55e2401e5b",
     "name": "Three.js",
-    "kind": "JavaScript 3D Library",
+    "kind": "Biblioteca JavaScript para visualização 3D",
     "url": "https://threejs.org/",
     "desc": "Biblioteca JavaScript para criar e renderizar cenas, animações e visualizações tridimensionais no navegador com WebGL. Exige programação e testes de desempenho e acessibilidade."
   },
@@ -945,7 +945,7 @@ window.RADAR_PARTS.tools=[
   {
     "id": "c6759019fe5266bd71d3bafd3ed26a4886df16ed8d2af2cf05be2aab0fdbd3e4",
     "name": "Buttondown",
-    "kind": "BusinessApplication",
+    "kind": "Publicação de newsletters",
     "url": "https://buttondown.com/",
     "desc": "Serviço para criar, publicar e administrar newsletters por e-mail. Planos, limites de envio e recursos devem ser conferidos na tabela de preços."
   },
@@ -959,8 +959,8 @@ window.RADAR_PARTS.tools=[
   },
   {
     "id": "68fedf64924894e13bb99abb21c12be64ecfb0387bc39c7acd2c64cd5949932f",
-    "name": "Figma: The collaborative canvas for design, code, and AI",
-    "kind": "software para análise de dados",
+    "name": "Figma",
+    "kind": "Design e prototipação colaborativa",
     "url": "https://www.figma.com/",
     "desc": "Plataforma colaborativa para criar interfaces, protótipos e sistemas de design no navegador. Recursos de equipe, armazenamento e inteligência artificial variam por plano."
   },
@@ -988,36 +988,36 @@ window.RADAR_PARTS.tools=[
   },
   {
     "id": "483c5944a10521dde5f808f0c5a7f8905fcf5f0d7041f337d200f27096fecbc5",
-    "name": "The AI analytics platform",
-    "kind": "Omni Analytics",
+    "name": "Omni",
+    "kind": "Plataforma de análise de dados",
     "url": "https://omni.co/",
     "desc": "Plataforma de análise que conecta fontes de dados, define uma camada semântica e oferece consultas e painéis. Integrações e recursos dependem do plano contratado."
   },
   {
     "id": "78b7a11294f5e332bf8ed33d08a8d7151c67f4de4588753cb629a48375d6c337",
     "name": "TabulaPDF",
-    "kind": "ropensci/tabulapdf: Bindings for Tabula PDF Table Extractor Library · GitHub",
+    "kind": "Extração de tabelas de PDF com R",
     "url": "https://github.com/ropensci/tabulapdf",
     "desc": "Pacote R que usa o Tabula para extrair tabelas de arquivos PDF. Funciona melhor em PDFs com texto; documentos digitalizados podem exigir OCR e revisão manual."
   },
   {
     "id": "bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7",
     "name": "Data Analysis Expressions (DAX) Reference",
-    "kind": "DAX | Microsoft Learn",
+    "kind": "Referência de linguagem para análise de dados",
     "url": "https://learn.microsoft.com/en-us/dax",
     "desc": "Referência da linguagem DAX, usada para criar medidas, colunas calculadas e outras expressões em produtos de análise da Microsoft. A documentação não executa nem valida as fórmulas do usuário."
   },
   {
     "id": "dcfa0487c540be0e50474bdc6332858180f97a84e0b91c826ac43f897db13474",
     "name": "Cube",
-    "kind": "The agentic analytics platform built on a semantic layer",
+    "kind": "Plataforma de análise de dados",
     "url": "https://cube.dev/",
     "desc": "Plataforma de análise baseada em camada semântica, com inteligência de negócios incorporada e consultas sobre armazéns de dados. Compatibilidade e recursos variam por integração e plano."
   },
   {
     "id": "6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621",
     "name": "Maigret",
-    "kind": "soxoj/maigret: 🕵️‍♂️ Collect a dossier on a person by username from 6K websites · GitHub",
+    "kind": "Pesquisa de nomes de usuário",
     "url": "https://github.com/soxoj/maigret",
     "desc": "Ferramenta de linha de comando que procura perfis associados a um nome de usuário em milhares de sites. Correspondências por apelido não comprovam identidade e exigem validação."
   },
@@ -1038,7 +1038,7 @@ window.RADAR_PARTS.tools=[
   {
     "id": "bf0f70ab6377c8041e340bdf48e30a2e326e89cb07d78998b89ba0c7ee5fb0be",
     "name": "Sigma",
-    "kind": "BusinessApplication",
+    "kind": "Plataforma de análise de dados",
     "url": "https://www.sigmacomputing.com/",
     "desc": "Plataforma de análise sobre armazéns em nuvem, com interface semelhante a planilha, aplicativos e agentes. Conectores, governança e recursos de escrita dependem da infraestrutura e do plano."
   },
@@ -1079,22 +1079,22 @@ window.RADAR_PARTS.tools=[
   },
   {
     "id": "80b3a36bc32b874256e675493db452de9c5e04cb25b98648d340a315a67a3fbd",
-    "name": "Zebra BI | Actionable Reporting Made Easy",
+    "name": "Zebra BI",
     "kind": "plataforma de análise de dados",
     "url": "https://zebrabi.com/",
     "desc": "Extensão de visualização e relatórios para Power BI e Excel, com modelos voltados a indicadores e comparações. Recursos, exportação e colaboração dependem da licença."
   },
   {
     "id": "8c69a7bafba7ddd1615d7cb77a6d643e3f283bf08d2bf8f6f74bb96e26642a66",
-    "name": "pandas - Python Data Analysis Library",
-    "kind": "Python Data Analysis Library",
+    "name": "pandas",
+    "kind": "Biblioteca Python para análise de dados",
     "url": "https://pandas.pydata.org/",
     "desc": "Biblioteca Python para limpeza, transformação e análise de dados tabulares com estruturas como DataFrame e Series. Bases grandes podem exigir otimização de memória ou ferramentas distribuídas."
   },
   {
     "id": "8ccdce543913e2af137941b13f03b4f34e9a544dfc8befeff78dafc28b85ebf5",
-    "name": "Power BI Theme Generator - Create Professional Themes in Seconds | Power UI | Power UI",
-    "kind": "DesignApplication",
+    "name": "Power BI Theme Generator",
+    "kind": "Design de temas para Power BI",
     "url": "https://www.powerui.com/",
     "desc": "Editor visual de temas para Power BI com prévia em tempo real e controles de cores, tipografia e componentes. O tema gerado precisa ser testado no relatório e na versão do Power BI usada."
   },

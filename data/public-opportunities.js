@@ -23,7 +23,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-4e15f03a4129d1d8",
     "title": "Fellowship for Advancing Science Journalism in Africa and the Middle East",
     "org": "The Knight Science Journalism Program @MIT",
-    "summary": "A new one-semester fellowship, hosted by the Knight Science Journalism Program, was inspired by the life and career of Egyptian science journalist Mohammed Yahia.",
+    "summary": "Fellowship de um semestre do Knight Science Journalism Program, criada em homenagem ao jornalista científico egípcio Mohammed Yahia. A chamada oficial informa público elegível, apoio e calendário da edição.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
@@ -57,7 +57,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "fd84e850b51d43d439eea917135e10b90b79fedd62c5f808a56248c50fb77c50",
     "title": "SA|AJP Investigative Journalism Grants (Southern Africa Accountability Journalism Project)",
     "org": "Henry Nxumalo Foundation",
-    "summary": "The Southern Africa Accountability Journalism Project provides investigative journalism grants and comprehensive editorial support to journalists.",
+    "summary": "O Southern Africa Accountability Journalism Project concede bolsas para reportagens investigativas e oferece acompanhamento editorial a jornalistas da região. Consulte a chamada oficial para países elegíveis, valores e prazos.",
     "type": "Grant",
     "themes": [
       "Jornalismo investigativo",
@@ -141,7 +141,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "b45070e9d4dabfb55eb4edbe6a851ffcd200473f6429555a374f7c0ac7db3e88",
     "title": "Knight-Wallace Fellowship at the University of Michigan – Grants for Journalists",
     "org": "University of Michigan",
-    "summary": "Knight-Wallace Fellowship at the University of Michigan – Grants for Journalists Escopo: Location All Locations (Open to Anyone) Funding Type Fellowship Organization University of Michigan Focus Area Subject Area Professional Development Award Size $85,000, plus $5,000 relocation Career Stage mid-career Editor's Note Deadline for international applicants is December 1, 2026.. Prazo informado: 2026-12-01. Consulte a página oficial para confirmar elegibilidade, documentos e instruções de inscrição.",
+    "summary": "Fellowship da Universidade de Michigan para jornalistas em meio de carreira, com apoio informado de US$ 85 mil e US$ 5 mil para mudança. O prazo cadastrado para candidaturas internacionais foi 1º de dezembro de 2026.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
@@ -153,7 +153,7 @@ window.RADAR_PARTS.opportunities=[
     "status": "aberta",
     "rules": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
     "apply": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
-    "desc": "Knight-Wallace Fellowship at the University of Michigan – Grants for Journalists Escopo: Location All Locations (Open to Anyone) Funding Type Fellowship Organization University of Michigan Focus Area Subject Area Professional Development Award Size $85,000, plus $5,000 relocation Career Stage mid-career Editor's Note Deadline for international applicants is December 1, 2026.. Prazo informado: 2026-12-01. Consulte a página oficial para confirmar elegibilidade, documentos e instruções de inscrição."
+    "desc": "Fellowship da Universidade de Michigan para jornalistas em meio de carreira, com apoio informado de US$ 85 mil e US$ 5 mil para mudança. O prazo cadastrado para candidaturas internacionais foi 1º de dezembro de 2026."
   },
   {
     "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
@@ -208,7 +208,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "25f3ecac9078807ca06cb298c039f7081cf070b5cc38669093b8dccb9283f94b",
     "title": "International Nieman Fellowship",
     "org": "Nieman Foundation",
-    "summary": "The Nieman Fellowship gives working journalists a year at Harvard to pursue a self-designed programme of study. The International Nieman Fellowship is for non-U.S. citizens, including those working in the U.S.",
+    "summary": "Oferece a jornalistas em atividade um ano em Harvard para desenvolver um programa próprio de estudos. A modalidade internacional é destinada a pessoas sem cidadania dos Estados Unidos, inclusive quem trabalha no país.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -242,7 +242,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "2f8dbafd33f988df9c4c2792e6eafc2e4e67f6786c175432f1171eadfa3dc793",
     "title": "Call for Proposals - Cross-border Media Literacy (2027)",
     "org": "European Commission",
-    "summary": "Commission launches Creative Europe Call (EUR 3.5 M) for innovative cross-border media literacy projects, aiming to boost societal resilience against disinformation and information manipulation.",
+    "summary": "Chamada do Creative Europe com orçamento total informado de € 3,5 milhões para projetos transfronteiriços de educação midiática contra desinformação e manipulação informacional. A página oficial detalha consórcios elegíveis, duração e despesas aceitas.",
     "type": "Grant",
     "themes": [
       "Oportunidades editoriais"
@@ -275,7 +275,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61",
     "title": "Call for Proposals: Journalism Partnerships - Collaborations (2027)",
     "org": "European Commission",
-    "summary": "This 7th yearly call supports cross-border, collaborative proposals between news media organisations focusing on innovative business models and/or journalistic projects across Europe. It aims to help European news media become more sustainable and resilient by supporting cross-border media collaborations. Projects are expected to last 24 months.",
+    "summary": "Sétima chamada anual para colaborações transfronteiriças entre organizações de mídia europeias, com foco em modelos de negócio inovadores ou projetos jornalísticos. Os projetos selecionados devem durar 24 meses.",
     "type": "Grant",
     "themes": [
       "Jornalismo de dados",
