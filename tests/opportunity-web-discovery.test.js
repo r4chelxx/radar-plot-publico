@@ -69,9 +69,9 @@ test('retains publisher attribution when the RSS does not expose a direct articl
 
 test('preserves Google News single-letter title tokens in multilingual calls while stripping paired formatting tags',()=>{
  const xml='<rss><channel>'+
- '<item><title>Togo /UL : Appel à ca&lt;n&gt; didatu&lt;t&gt;ures pou&lt;r&gt; &lt;u&gt;ne lice&lt;n&gt;ce p&lt;r&gt;ofessio&lt;n&gt;nelle e&lt;n&gt; jou&lt;r&gt;alisme - YOP L-FRII</title>'+
+ '<item><title>Togo /UL : Appel à ca<n> didatu<t>ures pou<r> <u>ne lice<n>ce p<r>ofessio<n>nelle e<n> jou<r>alisme - YOP L-FRII</title>'+
  '<link>https://news.google.com/rss/articles/example-french-id</link></item>'+
- '<item><title>&lt;b&gt;Journalism&lt;/b&gt; fellowship applications open</title>'+
+ '<item><title><b>Journalism</b> fellowship applications open</title>'+
  '<link>https://news.google.com/rss/articles/example-bold-id</link></item>'+
  '</channel></rss>';
  const leads=extract(xml);
