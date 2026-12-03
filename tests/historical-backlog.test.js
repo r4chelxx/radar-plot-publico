@@ -71,6 +71,24 @@ test('direct primary source precedes indirect Google News RSS link within the sa
  assert.equal(result.selected[1].url,indirect.url);
 });
 
+test('unresolved Google News leads get a bounded inspection reserve alongside balanced categories',()=>{
+ const wrapped=Array.from({length:18},(_,i)=>lead('rss-'+i,{url:'https://news.google.com/rss/articles/article-'+i,lastInspectedAt:'2026-10-20T00:00:00Z',pageStatus:'html-fetched'}));
+ const direct=Array.from({length:90},(_,i)=>lead('direct-'+i,{firstSeen:'2026-10-01T00:00:00Z'}));
+ const datasets=Array.from({length:30},(_,i)=>lead('dataset-'+i,{category:'datasets'}));
+ const tools=Array.from({length:30},(_,i)=>lead('tool-'+i,{category:'tools'}));
+ const result=selectBacklog(state([...wrapped,...direct,...datasets,...tools]),[],30,now);
+ assert.equal(result.selected.length,30);
+ assert.equal(result.selected.filter(x=>/news\\.google\\.com/i.test(x.url)).length,6);
+ assert.equal(result.selected.filter(x=>x.category==='opportunities').length,10);
+ assert.equal(result.selected.filter(x=>x.category==='datasets').length,10);
+ assert.equal(result.selected.filter(x=>x.category==='tools').length,10);
+});
+test('resolved Google News links are not included in the resolver reserve',()=>{
+ const resolved=lead('rss-resolved',{url:'https://news.google.com/rss/articles/resolved',sourceResolution:{kind:'google-news-url-resolution',primaryUrl:'https://publisher.example/story'},lastInspectedAt:now.toISOString()});
+ const direct=Array.from({length:6},(_,i)=>lead('direct-'+i));
+ const result=selectBacklog(state([resolved,...direct]),[],3,now);
+ assert.equal(result.selected.some(x=>x.url===resolved.url),false);
+});
 test('direct new page precedes indirect historical link',()=>{
  const indirect=lead('rss',{url:'https://news.google.com/rss/articles/old'});
  const direct=lead('direct');
