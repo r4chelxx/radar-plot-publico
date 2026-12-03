@@ -3528,5 +3528,42 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-google-data-gif-maker",
+    "name": "Google Data GIF Maker",
+    "kind": "animação web e narrativas visuais",
+    "url": "https://datagifmaker.withgoogle.com/",
+    "desc": "Cria GIFs simples para comparar a variação de interesse em dois termos ao longo do tempo usando dados do Google Trends. É uma visualização de interesse relativo de busca, não de volume absoluto, opinião pública ou comportamento de toda a população; a própria Google indica uso em computador com Chrome.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-timeline-storyteller",
+    "name": "Timeline Storyteller",
+    "kind": "linha do tempo interativa e narrativa visual",
+    "url": "https://timelinestoryteller.com/",
+    "desc": "Organiza eventos em linhas do tempo interativas com diferentes escalas e representações visuais, além de filtros, destaques e anotações. Aceita dados em CSV, JSON e planilhas Google; confira o estado atual do serviço e teste a importação antes de usar em produção, pois o projeto aberto pode ter limitações de manutenção.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-datahub-cloud",
+    "name": "DataHub Cloud",
+    "kind": "publicação de aplicações, painéis e reportagens de dados",
+    "url": "https://datahub.io/",
+    "desc": "Publica conjuntos de dados e histórias interativas em páginas compartilháveis, a partir de arquivos e projetos armazenados no GitHub. O serviço atual usa repositórios GitHub como origem; verifique os limites do plano e se os arquivos do repositório podem ser publicados antes de conectar dados.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
   }
 ];
+
