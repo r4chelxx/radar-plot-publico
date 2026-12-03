@@ -172,6 +172,18 @@ window.RADAR_PARTS.changelog=[
         "title": "Kumu"
       },
       {
+        "id": "bellingcat-global-fishing-watch",
+        "title": "Global Fishing Watch Map"
+      },
+      {
+        "id": "bellingcat-liveuamap",
+        "title": "Liveuamap"
+      },
+      {
+        "id": "bellingcat-nasa-worldview",
+        "title": "NASA Worldview"
+      },
+      {
         "id": "spot-osm-search",
         "title": "Spot"
       },
@@ -180,7 +192,7 @@ window.RADAR_PARTS.changelog=[
         "title": "SunCalc"
       }
     ],
-    "detail": "41 novos registros conferidos a partir do Kit de Jornalismo de Dados, do Bellingcat e do Indicator. Cada ficha descreve a função, a fonte e as limitações verificáveis."
+    "detail": "44 novos registros conferidos a partir do Kit de Jornalismo de Dados, do Bellingcat e do Indicator. Cada ficha descreve a função, a fonte e as limitações verificáveis."
   },
   {
     "date": "2026-12-01",

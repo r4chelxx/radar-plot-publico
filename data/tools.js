@@ -3200,5 +3200,44 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-global-fishing-watch",
+    "name": "Global Fishing Watch Map",
+    "kind": "mapa e análise de atividade de embarcações",
+    "url": "https://globalfishingwatch.org/map/",
+    "desc": "Mapa aberto para explorar atividade de pesca aparente, presença de embarcações, encontros e detecções por satélite. Parte dos sinais é modelada a partir de AIS e sensores; ausência ou presença no mapa não prova, isoladamente, pesca ilegal nem a identidade real de uma embarcação.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/global-fishing-watch-map",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-liveuamap",
+    "name": "Liveuamap",
+    "kind": "mapa de eventos noticiosos por região",
+    "url": "https://liveuamap.com/",
+    "desc": "Mapa que agrega notícias e eventos geolocalizados em temas e regiões cobertos pelo serviço. Use os links para verificar cada ocorrência na fonte original; a seleção editorial, a cobertura e a localização podem ser incompletas ou imprecisas.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/liveuamap",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-nasa-worldview",
+    "name": "NASA Worldview",
+    "kind": "visualização temporal de imagens e camadas de satélite",
+    "url": "https://worldview.earthdata.nasa.gov/",
+    "desc": "Permite visualizar imagens e camadas de observação da Terra em mapas, comparar datas e explorar eventos como incêndios, enchentes e nuvens. A data, resolução e frequência variam por camada; a visualização não substitui o download e a análise dos dados do sensor.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/nasa-worldview",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-02"
   }
 ];
