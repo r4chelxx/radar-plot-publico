@@ -13,7 +13,11 @@ const narrativeFields = {
 function englishDominant(value) {
   const text=String(value||'');
   const en=(text.match(ENGLISH)||[]).length,pt=(text.match(PORTUGUESE)||[]).length;
-  return text.length>=80&&en>=5&&en>pt*1.2;
+  if(text.length>=80&&en>=5&&en>pt*1.2)return true;
+  return text.split(/(?<=[.!?])\s+/).some(sentence=>{
+    const sentenceEn=(sentence.match(ENGLISH)||[]).length,sentencePt=(sentence.match(PORTUGUESE)||[]).length;
+    return sentence.length>=35&&sentenceEn>=2&&sentenceEn>sentencePt*1.5;
+  });
 }
 
 function publicContentIssues(category,record) {
@@ -24,7 +28,7 @@ function publicContentIssues(category,record) {
     if(PROCESS_LANGUAGE.test(value))issues.push(`${field}: linguagem de processo interno`);
     if(NAVIGATION_NOISE.test(value))issues.push(`${field}: texto de navegação ou página copiado`);
     if(TAG_DUMP.test(value))issues.push(`${field}: sequência de etiquetas copiada`);
-    if(englishDominant(value))issues.push(`${field}: texto editorial não está em português`);
+    if(!/^https?:\/\//i.test(value)&&englishDominant(value))issues.push(`${field}: texto editorial não está em português`);
   }
   const main=category==='opportunities'?record?.summary:category==='datasets'?[record?.description,record?.coverage,record?.period,record?.granularity,record?.format,record?.limitations].join(' '):record?.desc;
   const minimum=category==='tools'?50:60;

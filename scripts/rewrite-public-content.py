@@ -7,6 +7,13 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
 OPPORTUNITIES={
+"auto-bb0102a309c11199":"Bolsas do National Press Club para estudantes de jornalismo do ensino médio, graduação e pós-graduação. As inscrições para a edição de 2027 ficam abertas até 15 de março.",
+"auto-4e15f03a4129d1d8":"Fellowship de um semestre do Knight Science Journalism Program, criada em homenagem ao jornalista científico egípcio Mohammed Yahia. A chamada oficial informa público elegível, apoio e calendário da edição.",
+"fd84e850b51d43d439eea917135e10b90b79fedd62c5f808a56248c50fb77c50":"O Southern Africa Accountability Journalism Project concede bolsas para reportagens investigativas e oferece acompanhamento editorial a jornalistas da região. Consulte a chamada oficial para países elegíveis, valores e prazos.",
+"b45070e9d4dabfb55eb4edbe6a851ffcd200473f6429555a374f7c0ac7db3e88":"Fellowship da Universidade de Michigan para jornalistas em meio de carreira, com apoio informado de US$ 85 mil e US$ 5 mil para mudança. O prazo cadastrado para candidaturas internacionais foi 1º de dezembro de 2026.",
+"25f3ecac9078807ca06cb298c039f7081cf070b5cc38669093b8dccb9283f94b":"Oferece a jornalistas em atividade um ano em Harvard para desenvolver um programa próprio de estudos. A modalidade internacional é destinada a pessoas sem cidadania dos Estados Unidos, inclusive quem trabalha no país.",
+"2f8dbafd33f988df9c4c2792e6eafc2e4e67f6786c175432f1171eadfa3dc793":"Chamada do Creative Europe com orçamento total informado de € 3,5 milhões para projetos transfronteiriços de educação midiática contra desinformação e manipulação informacional. A página oficial detalha consórcios elegíveis, duração e despesas aceitas.",
+"578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61":"Sétima chamada anual para colaborações transfronteiriças entre organizações de mídia europeias, com foco em modelos de negócio inovadores ou projetos jornalísticos. Os projetos selecionados devem durar 24 meses.",
 "auto-16657c34a2c8492d":"Recebe em Berlim jornalistas com ao menos três anos de experiência que trabalham em países com restrições à liberdade de imprensa. A edição de 2027 aceita inscrições até 15 de dezembro de 2026 e exige possibilidade de retorno ao país de residência após o programa.",
 "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb":"Oferece seis meses em Berlim a jornalistas profissionais estrangeiros em situação de risco por causa do trabalho. Exige inglês funcional, passaporte válido e possibilidade de retorno ao país de origem; a edição cadastrada recebe inscrições até 6 de dezembro de 2026.",
 "auto-88af5c980681b9a5":"Premia investigações jornalísticas transfronteiriças realizadas por equipes com integrantes em pelo menos dois países participantes do Creative Europe. A candidatura deve ser enviada em inglês; a edição cadastrada encerrou as inscrições em 1º de dezembro de 2026.",
@@ -27,6 +34,10 @@ OPPORTUNITIES={
 }
 
 DATASETS={
+"auto-0b9fcaaa0bc8c6aa":"Reúne pessoas e empresas implicadas ou condenadas por atividades criminosas, incluindo listas de procurados de diferentes países e autoridades internacionais.",
+"auto-a4be04b7843e7db5":"Reúne dados de referência, registros empresariais e bases de beneficiários finais usados para enriquecer e reconciliar informações sobre empresas.",
+"auto-593b8be36a972ae1":"Reúne pessoas e entidades sujeitas a ações ou restrições regulatórias registradas pelas fontes agregadas.",
+"auto-8729547975882e61":"Pesquisa telefônica de alta frequência realizada na Etiópia entre 2020 e 2024 para acompanhar impactos da pandemia de COVID-19 sobre o bem-estar dos domicílios.",
 "auto-c0272f4740f6c9ff":"Reúne embarcações, operadores e proprietários presentes em listas de sanções marítimas, com cobertura declarada de 216 países.",
 "auto-cc64ce6bf358c3c2":"Reúne empresas sancionadas em listas selecionadas da Europa e dos Estados Unidos e seus identificadores de valores mobiliários, como LEI e ISIN.",
 "auto-2f111b3df643d1e8":"Consolida entidades sancionadas por países e organizações internacionais, incluindo restrições militares, comerciais e de viagem.",
@@ -66,7 +77,9 @@ TOOL_LEADS={
 "osint-vault-pentest-tools-subdomain-finder":"Localiza subdomínios associados a um domínio informado.",
 "osint-vault-virustotal":"Analisa arquivos, URLs, domínios, IPs e hashes com múltiplos mecanismos de segurança e fontes de reputação; submissões comuns não são confidenciais.",
 "osint-vault-usersearch-io":"Pesquisa um nome de usuário em múltiplas plataformas.",
+"osint-vault-namechk":"Verifica a disponibilidade de um nome de usuário em múltiplas plataformas.",
 "osint-vault-instant-username-search":"Verifica rapidamente a presença ou disponibilidade de um nome de usuário em redes e serviços.",
+"osint-vault-sherlock-project":"Procura um nome de usuário em centenas de plataformas sociais.",
 "osint-vault-namecheckup":"Verifica disponibilidade de nomes de usuário e domínios em serviços conhecidos.",
 "osint-vault-blackbird":"Ferramenta de linha de comando que procura contas associadas a um nome de usuário em várias plataformas.",
 "osint-vault-nexfil":"Localiza perfis e nomes de usuário em múltiplas plataformas para apoiar a comparação entre contas.",
@@ -84,6 +97,8 @@ TOOL_LEADS={
 "osint-vault-urlscan-io":"Carrega e analisa uma URL para expor requisições, scripts, redirecionamentos, capturas e infraestrutura relacionada.",
 "osint-vault-greynoise":"Ajuda a distinguir varreduras automáticas comuns na internet de atividade potencialmente direcionada a um ativo.",
 "osint-vault-have-i-been-pwned":"Verifica se um endereço de e-mail aparece em vazamentos de dados conhecidos pela plataforma.",
+"osint-vault-mxtoolbox":"Executa diagnósticos de servidores de e-mail, com consultas de registros MX, SPF e DMARC, listas de bloqueio e validação de DNS.",
+"osint-vault-abuseipdb":"Consulta relatos comunitários de abuso associados a endereços IP, como spam, tentativas de invasão e ataques de negação de serviço.",
 "osint-vault-holehe":"Verifica se um endereço de e-mail parece estar cadastrado em diferentes serviços, sem revelar credenciais.",
 "osint-vault-gitcolombo":"Localiza endereços de e-mail presentes no histórico público de commits e repositórios do GitHub.",
 "osint-vault-grep-app":"Pesquisa texto em bilhões de linhas de código-fonte público de repositórios e projetos abertos.",
@@ -96,10 +111,12 @@ TOOL_LEADS={
 "osint-vault-inteltechniques-linkedin-search":"Monta buscas direcionadas no LinkedIn por nome, empregador, cargo, escola e outras características profissionais.",
 "osint-vault-forensically-29a-ch":"Suite no navegador para examinar clonagem, nível de erro, ruído, níveis e metadados de fotografias.",
 "osint-vault-exif-tools":"Exibe no navegador metadados EXIF e campos de arquivos de imagem, PDF e documentos, como GPS, câmera, autoria, horários e hashes.",
+"osint-vault-fotoforensics":"Analisa imagens por nível de erro de compressão e exibe metadados para destacar regiões que merecem inspeção.",
 "osint-vault-metadata2go":"Exibe metadados de imagens, vídeos, áudios, documentos e livros digitais enviados ao serviço.",
 "osint-vault-jimpl":"Exibe e remove metadados EXIF de imagens, incluindo coordenadas quando registradas pelo aparelho.",
 "osint-vault-metadata-remover-ai":"Exibe e remove metadados de imagens e vídeos no navegador, incluindo EXIF, GPS, IPTC, XMP, miniaturas e credenciais C2PA nos formatos suportados.",
 "osint-vault-tineye":"Faz pesquisa reversa de imagens para localizar ocorrências, versões e publicações anteriores no índice da plataforma.",
+"osint-vault-ubikron":"Ambiente de investigação OSINT no navegador para capturar páginas, extrair entidades, anotar pistas e organizar achados em dossiês estruturados.",
 "osint-vault-spiderfoot":"Automatiza reconhecimento OSINT e descoberta de superfície de ataque a partir de módulos e múltiplas fontes.",
 "osint-vault-maltego":"Organiza entidades e relações em grafos para análise de vínculos e investigação visual.",
 "osint-vault-recon-ng":"Framework modular de reconhecimento web para fluxos avançados de investigação OSINT.",
@@ -114,7 +131,12 @@ TOOL_LEADS={
 }
 
 OTHER_TOOLS={
+"osint-vault-mxtoolbox":"Executa diagnósticos de servidores de e-mail, com consultas de registros MX, SPF e DMARC, listas de bloqueio e validação de DNS. Os resultados descrevem a configuração observada e não comprovam autoria, controle ou atividade maliciosa.",
+"osint-vault-abuseipdb":"Consulta relatos comunitários de abuso associados a endereços IP, como spam, tentativas de invasão e ataques de negação de serviço. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
+"osint-vault-fotoforensics":"Analisa imagens por nível de erro de compressão e exibe metadados para destacar regiões que merecem inspeção. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. A análise de nível de erro é apenas um sinal e não comprova manipulação.",
+"osint-vault-ubikron":"Ambiente de investigação OSINT no navegador para capturar páginas, extrair entidades, anotar pistas e organizar achados em dossiês estruturados. Confirme cada informação na fonte original e avalie a exposição de dados sensíveis antes de registrar um caso.",
 "auto-26bf7fe0b4f71e85":"Aplicação do Copernicus Climate Change Service para explorar e comparar riscos climáticos em diferentes lugares e cenários. Resultados dependem dos conjuntos e modelos disponíveis; consulte a documentação antes de usá-los como evidência.",
+"auto-66644b564251d5a6":"Pesquisa checagens publicadas na web por tema, pessoa ou afirmação. A cobertura depende das organizações indexadas; abra a checagem original e confirme data, escopo e evidências antes de reutilizar a conclusão.",
 "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e":"Faz pesquisa reversa de rosto a partir de uma fotografia e retorna páginas candidatas encontradas no índice do serviço. Semelhança facial não comprova identidade; confirme cada resultado na fonte e considere privacidade, proporcionalidade e termos de uso.",
 "auto-e277ea3c0af04e5d":"Envia uma imagem a mecanismos como Google e Bing para localizar fontes, versões semelhantes, rostos ou lugares. A cobertura varia entre os buscadores e uma correspondência visual precisa ser confirmada no contexto original.",
 "1d3a4f475ff98df12cbe47c2a314ee3460ad77f8b3a5744ceb3cc4c8f8510584":"Faz pesquisa reversa de imagem e apresenta cópias anteriores, data de primeira ocorrência e localização indicada pela fonte, com links de referência. Datas e mapas dependem do índice do serviço e devem ser confirmados nas páginas originais.",
@@ -147,6 +169,22 @@ OTHER_TOOLS={
 "d2f8e4e03f7039542269c22b68eb5b54fa341006c9685b6af22fd3ae39598778":"Biblioteca Python para criar gráficos interativos, mapas e painéis renderizados no navegador. Publicações precisam de testes de acessibilidade, tamanho e compatibilidade.",
 "80b3a36bc32b874256e675493db452de9c5e04cb25b98648d340a315a67a3fbd":"Extensão de visualização e relatórios para Power BI e Excel, com modelos voltados a indicadores e comparações. Recursos, exportação e colaboração dependem da licença.",
 "datawrapper":"Cria gráficos, mapas e tabelas responsivos para publicação na web, com edição visual e incorporação por código. Recursos de equipe e exportação variam por plano."
+}
+
+TOOL_LABELS={
+"auto-cf35ab1a6098d860":{"kind":"Bibliotecas para dados climáticos"},
+"be9e40b9672b7d79a68ce0c91d7c97b541c7e742d6681c8ed5f43e55e2401e5b":{"kind":"Biblioteca JavaScript para visualização 3D"},
+"c6759019fe5266bd71d3bafd3ed26a4886df16ed8d2af2cf05be2aab0fdbd3e4":{"kind":"Publicação de newsletters"},
+"68fedf64924894e13bb99abb21c12be64ecfb0387bc39c7acd2c64cd5949932f":{"name":"Figma","kind":"Design e prototipação colaborativa"},
+"483c5944a10521dde5f808f0c5a7f8905fcf5f0d7041f337d200f27096fecbc5":{"name":"Omni","kind":"Plataforma de análise de dados"},
+"78b7a11294f5e332bf8ed33d08a8d7151c67f4de4588753cb629a48375d6c337":{"kind":"Extração de tabelas de PDF com R"},
+"bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7":{"kind":"Referência de linguagem para análise de dados"},
+"dcfa0487c540be0e50474bdc6332858180f97a84e0b91c826ac43f897db13474":{"kind":"Plataforma de análise de dados"},
+"6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621":{"kind":"Pesquisa de nomes de usuário"},
+"bf0f70ab6377c8041e340bdf48e30a2e326e89cb07d78998b89ba0c7ee5fb0be":{"kind":"Plataforma de análise de dados"},
+"80b3a36bc32b874256e675493db452de9c5e04cb25b98648d340a315a67a3fbd":{"name":"Zebra BI"},
+"8c69a7bafba7ddd1615d7cb77a6d643e3f283bf08d2bf8f6f74bb96e26642a66":{"name":"pandas","kind":"Biblioteca Python para análise de dados"},
+"8ccdce543913e2af137941b13f03b4f34e9a544dfc8befeff78dafc28b85ebf5":{"name":"Power BI Theme Generator","kind":"Design de temas para Power BI"}
 }
 
 PT_CAVEAT=re.compile(r"(?=(?:Relações|Correspondências|Resultados|Detecções|O site|Metadados|Os padrões|Revisar)\b)")
@@ -192,6 +230,7 @@ def clean_dataset(d):
 
 def clean_tool(t):
     tid=t["id"]
+    t.update(TOOL_LABELS.get(tid,{}))
     if tid in TOOL_LEADS:
         parts=PT_CAVEAT.split(t.get("desc","") ,maxsplit=1)
         caveat=parts[1].strip() if len(parts)>1 else "Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação."
@@ -217,7 +256,7 @@ def main():
     for row in rows:clean_dataset(row)
     translated_fields={
       "69113ed0b823c72b5e77e5a4dc488e18bb492814785734c71bb305b1b4ccade7":{"frequency":"Conforme a edição de cada conjunto.","format":"Arquivos para download e documentação técnica.","period":"Varia conforme a camada do catálogo.","geoUnit":"Cobertura global com diferentes unidades territoriais."},
-      "deff0b3866c2aa499128f6ea642ccb9e9d57cb45189f04e3fc7f5d5fca596325":{"frequency":"Atualização declarada em 15/10/2026.","format":"Camadas geoespaciais para consulta e download.","geoUnit":"Cobertura global em células e feições de água superficial."}
+      "deff0b3866c2aa499128f6ea642ccb9e9d57cb45189f04e3fc7f5d5fca596325":{"frequency":"Atualização declarada em 15/10/2026.","format":"Camadas geoespaciais para consulta e download.","period":"A cobertura geral vai de 1984 a 2024; as camadas de sazonalidade e históricos mensal e anual informadas na página cobrem apenas 2022 a 2024.","geoUnit":"Cobertura global em células e feições de água superficial."}
     }
     for row in rows:
         for key,value in translated_fields.get(row["id"],{}).items():row[key]=value

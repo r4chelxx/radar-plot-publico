@@ -23,3 +23,14 @@ test('tools page has search, combined filters, result count and card layout',()=
   assert.match(css,/\.toolgrid\{display:grid/);
   assert.match(css,/\.multifilter/);
 });
+
+test('tools use a compact user-facing taxonomy instead of raw imported types',()=>{
+  const app=fs.readFileSync('app.js','utf8');
+  const from=app.indexOf('const TOOL_CATEGORY_RULES='),to=app.indexOf('function toolCards(',from);
+  const context={normText:value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()};
+  vm.createContext(context);vm.runInContext(app.slice(from,to),context);
+  const categories=vm.runInContext("toolCategories({name:'QGIS',kind:'análise geoespacial e cartografia',desc:'Software para cruzar camadas e produzir mapas.'})",context);
+  assert.deepEqual(Array.from(categories),['Mapas e geodados']);
+  assert.match(app,/D\.tools\.flatMap\(toolCategories\)/);
+  assert.match(app,/matchesAny\(kinds,toolCategories\(t\)\)/);
+});

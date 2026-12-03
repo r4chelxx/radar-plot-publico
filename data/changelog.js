@@ -4,7 +4,7 @@ window.RADAR_PARTS.changelog=[
   "date": "2026-12-02",
   "type": "produto",
   "title": "Filtros combináveis e revisão dos textos públicos",
-  "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias, origens, ordenação e cartões. Descrições copiadas, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
+  "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
 },
 {
   "date": "2026-12-02",

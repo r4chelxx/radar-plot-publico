@@ -19,8 +19,8 @@ for(const p of paths) {
  new vm.Script(s,{filename:p});
 }
 // Global catalog must not be filtered by a user's private editorial decision.
-assert(/function presetOk\(o\)[\s\S]*?return true\}function personalOk\(o\)/.test(app),
-  "Default opportunity listing must not exclude personal sem_interesse state");
+assert(/personalValues=state\?\[state\]:\["decidir"\][\s\S]*?matchesAny\(personal,personalValues\)/.test(app),
+  "Default opportunity listing must leave personal state unrestricted until the user selects a filter");
 assert(/factual:o=>\["encerrada","descartada"\]\.includes\(o\.status\)/.test(app),
   "Factual archive must be based on factual status, not personal eligibility");
 assert(!/return st!==["']sem_interesse["']/.test(app),

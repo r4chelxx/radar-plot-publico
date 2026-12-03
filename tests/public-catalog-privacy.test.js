@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),fs=require(
 
 test('public HTML loads the sanitized catalog and never the editorial source bundle',()=>{
  const html=fs.readFileSync('index.html','utf8');
- assert.match(html,/data\/public-opportunities\.js\?v=20261202-conteudo-filtros/);
+ assert.match(html,/data\/public-opportunities\.js\?v=20261202-filtros-editoriais-2/);
  assert.doesNotMatch(html,/data\/opportunities\.js/);
 });
 
