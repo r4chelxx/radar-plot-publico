@@ -75,6 +75,13 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/select-historical-backlog.js'
+      - 'scripts/update-lead-history.js'
+      - 'scripts/inspect-lead-pages.js'
+      - 'scripts/google-news-link.js'
+      - 'tests/historical-backlog.test.js'
+      - 'tests/lead-history.test.js'
+      - 'tests/google-news-link.test.js'
       - 'scripts/discover-gmail-newsletters.js'
       - 'scripts/require-gmail-health.js'
       - 'tests/daily-external-discovery.test.js'
