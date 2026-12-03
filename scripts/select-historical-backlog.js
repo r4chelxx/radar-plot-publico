@@ -82,7 +82,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  // in history and rotate on later runs without wasting HTML requests or slots.
  const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
- const reservedFirst=cap===1||cap>=18?googleNewsReserve:[];
+ const reservedFirst=cap>=18?googleNewsReserve:[];
  const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
  // Keep the inspection pipeline productive even while all remaining leads are
