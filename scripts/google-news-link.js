@@ -12,7 +12,7 @@ function articleIdFromGoogleNewsUrl(value){
  try{
   const u=new URL(String(value||''));
   if(u.hostname!=='news.google.com')return null;
-  return u.pathname.match(/\/(?:rss\/)?(?:articles|read)\/([\w-]+)/)?.[1]||null;
+  return u.pathname.match(/\\/(?:rss\\/)?(?:articles|read)\\/([\\w-]+)/)?.[1]||null;
  }catch{return null}
 }
 function decodeParams(html){
@@ -30,14 +30,14 @@ function batchexecuteBody(articleId,{sg,ts}){
  return 'f.req='+encodeURIComponent(JSON.stringify([[['Fbv4je',inner,null,'generic']]]));
 }
 function parseBatchexecute(text){
- for(const line of String(text||'').split('\n')){
+ for(const line of String(text||'').split('\\n')){
   if(!line.startsWith('[['))continue;
   let rows;try{rows=JSON.parse(line)}catch{continue}
   for(const row of rows){
    if(row[1]!=='Fbv4je'||typeof row[2]!=='string')continue;
    try{
     const url=JSON.parse(row[2])?.[1];
-    if(typeof url==='string'&&/^https:\/\//i.test(url))return url;
+    if(typeof url==='string'&&/^https:\\/\\//i.test(url))return url;
    }catch{}
   }
  }
@@ -46,8 +46,27 @@ function parseBatchexecute(text){
 async function resolveGoogleNewsLinkFromPage(inputUrl,html,{fetch:fetchImpl=globalThis.fetch,signal}={}){
  const articleId=articleIdFromGoogleNewsUrl(inputUrl);
  if(!articleId)return null;
- const params=decodeParams(html);
- if(!params)throw new Error('Google News article page lacked data-n-a-sg/data-n-a-ts (consent or block page possible)');
+ let params=decodeParams(html);
+ if(!params){
+  // Some responses omit the signed attributes on /rss/articles/. Retry the
+  // canonical article route once; keep the same abort signal and request budget.
+  const fallbackUrl=new URL('/articles/'+encodeURIComponent(articleId), 'https://news.google.com');
+  fallbackUrl.search='?hl=en-US&gl=US&ceid=US:en';
+  const response=await fetchImpl(fallbackUrl.href,{
+   headers:{
+    'user-agent':USER_AGENT,
+    'accept-language':'en-US,en;q=0.9',
+    'accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',
+    'cookie':GOOGLE_NEWS_COOKIE,
+    'referer':inputUrl
+   },
+   redirect:'follow',
+   ...(signal?{signal}:{})
+  });
+  if(!response.ok)throw new Error('Google News canonical article fallback HTTP '+response.status);
+  params=decodeParams(await response.text());
+ }
+ if(!params)throw new Error('Google News article routes lacked data-n-a-sg/data-n-a-ts (consent or block page possible)');
  const response=await fetchImpl(BATCHEXECUTE,{
   method:'POST',
   headers:{
