@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T02:32:05.905Z",
+  "generatedAt": "2026-12-03T02:41:15.849Z",
   "policy": "Evidence-based category triage. Missing license is recorded as unknown when not found; complete means draft eligibility only, never approval or publication.",
   "counts": {
     "pending_more_evidence": 1995,
     "evidence_complete_for_record_draft": 3
   },
   "categoryCounts": {
-    "uncategorized": 1863,
-    "opportunities": 47,
+    "uncategorized": 1861,
+    "opportunities": 49,
     "tools": 30,
     "datasets": 58
   },
@@ -2941,7 +2941,7 @@
       "url": "https://www.eventbrite.com/o/data-visualization-society-44097727323",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-03T02:22:21.075Z",
+      "checkedAt": "2026-12-03T02:40:53.829Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -3065,7 +3065,7 @@
       "url": "https://rss.org.uk/journalism-awards",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:01:51.825Z",
+      "checkedAt": "2026-12-03T02:40:43.511Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -3695,7 +3695,7 @@
       "url": "https://thefix.media/2026/10/02/press-gazette-launches-a-tool-for-newsrooms-to-help-flag-ai-generated-content",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-03T02:31:53.349Z",
+      "checkedAt": "2026-12-03T02:40:56.033Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -3784,12 +3784,17 @@
     {
       "id": "00293a5f4b7af09c4f1590ff0a9c0eb52224411b8431397cd03fd6817e9810b1",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMGRjbWcyUm5FN3loWXhobUZhb3piYVFydUhMT3ZSYUFQcnVWVTNJbndkcVdvUjV5alZWdFM3NDlpV1BxS3VfY25zQmVCMUlOS1pVejFGSUpGQjdWb1Ztei11aXA1MXpxRkNVYWQyVUpFdjlUUGZBSU9KR3ZrdEtPb1lUaExDcE1ROHJmVHdhYnJRNFlXQm5OV0puYw",
-      "category": "uncategorized",
+      "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:01:53.606Z",
-      "checks": {},
+      "checkedAt": "2026-12-03T02:40:41.932Z",
+      "checks": {
+        "callSignal": true,
+        "deadline": null,
+        "eligibility": true,
+        "rolling": false
+      },
       "missing": [
-        "categoria específica sem evidência suficiente"
+        "prazo futuro ou fluxo contínuo confirmado na chamada"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -17134,7 +17139,7 @@
       "url": "https://www.gbif.org/dataset/7e276a96-73ea-4efc-8ffb-e74ef573ef6c",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17291,7 +17296,7 @@
       "url": "https://www.gbif.org/dataset/c33ce2f2-c3cc-43a5-a380-fe4526d63650",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17529,7 +17534,7 @@
       "url": "https://www.gbif.org/dataset/9ca92552-f23a-41a8-a140-01abaa31c931",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17567,7 +17572,7 @@
       "url": "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17627,7 +17632,7 @@
       "url": "https://www.gbif.org/dataset/90d9e8a6-0ce1-472d-b682-3451095dbc5a",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17774,7 +17779,7 @@
       "url": "https://www.gbif.org/dataset/61a5f178-b5fb-4484-b6d8-9b129739e59d",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17813,7 +17818,7 @@
       "url": "https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -17998,7 +18003,7 @@
       "url": "https://www.gbif.org/dataset/f382f0ce-323a-4091-bb9f-add557f3a9a2",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -18120,7 +18125,7 @@
       "url": "https://www.gbif.org/dataset/19491596-35ae-4a91-9a98-85cf505f1bd3",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -18247,7 +18252,7 @@
       "url": "https://www.gbif.org/dataset/3ee6fce9-9056-48f5-96fb-a2339bdb947e",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -18348,7 +18353,7 @@
       "url": "https://www.gbif.org/dataset/4fa7b334-ce0d-4e88-aaae-2e0c138d049e",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -18401,7 +18406,7 @@
       "url": "https://www.gbif.org/dataset/0e61f8fe-7d25-4f81-ada7-d970bbb2c6d6",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:57.301Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "datasetSignal": false,
         "directResource": false,
@@ -21076,7 +21081,7 @@
       "url": "https://www.hydrosheds.org/hydrosheds-core-downloads",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-03T02:31:48.093Z",
+      "checkedAt": "2026-12-03T02:40:50.737Z",
       "checks": {
         "datasetSignal": false,
         "directResource": true,
@@ -22147,7 +22152,7 @@
       "url": "https://x.com/TaraCopp/status/2120175487439781932",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -22160,7 +22165,7 @@
       "url": "https://kyivindependent.com/the-quiet-death-of-novaya-gazeta-how-a-once-powerful-newspaper-refused-to-leave-russia-and-slowly-lost-its-voice",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22173,7 +22178,7 @@
       "url": "https://maldita.es/",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22186,7 +22191,7 @@
       "url": "https://fonts.gstatic.com/s/inter/v18/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcWdtRipWFsevceSGM.woff2",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22200,7 +22205,7 @@
       "url": "https://www.cjr.org/feature/crooked-con-hottest-takes-podcasters-creator-journalists-political-operatives-midterms-blue-wave-washington-dc.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22213,7 +22218,7 @@
       "url": "https://brasis.ajor.org.br/p/fim-inquerito-fake-news-mineradora-abrolhos",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22226,7 +22231,7 @@
       "url": "https://fonts.gstatic.com/s/inter/v18/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcWdBRipWFsevceSGM.woff2",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22253,7 +22258,7 @@
       "url": "https://www.theringer.com/2026/11/10/tech/jensen-huang-nvidia-spy-scandal-alice-huang",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22266,9 +22271,10 @@
       "url": "https://substack.com/redirect/26806ef1-8be0-41d9-958c-b2a2d6d079b9",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22279,7 +22285,7 @@
       "url": "https://www.washingtonpost.com/business/2026/11/10/appeals-court-says-voa-director-was-fired-illegally-by-former-head-kari-lake",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22292,7 +22298,7 @@
       "url": "https://fonts.gstatic.com/s/inter/v18/UcC73FwrK3iLTeHuS_fjbvMwCp500DAa1ZL7W0Q5nw.woff2",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22306,7 +22312,7 @@
       "url": "https://indicator.media/p/show-tell-how-a-haaretz-reporter-infiltrates-companies-offering-disinformation-as-a-service",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22319,7 +22325,7 @@
       "url": "https://www.washingtonsun.com/legal/appeals-court-blocks-doj-demand-journalists-linkedin-data",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22332,7 +22338,7 @@
       "url": "https://fonts.gstatic.com/s/inter/v18/UcC73FwrK3iLTeHuS_fjbvMwCp50Szca1ZL7W0Q5nw.woff2",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22346,7 +22352,7 @@
       "url": "https://csmapnyu.org/",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22359,7 +22365,7 @@
       "url": "https://www.poynter.org/commentary/2026/trump-claims-midterms-rigged",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22372,7 +22378,7 @@
       "url": "https://substack.com/redirect/4a20be94-edd6-4400-ab10-67d12a28db83",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22386,7 +22392,7 @@
       "url": "https://www.samrabiyah.com/",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22399,7 +22405,7 @@
       "url": "https://fonts.gstatic.com/s/inter/v18/UcC73FwrK3iLTeHuS_fjbvMwCp504jEa1ZL7W0Q5nw.woff2",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22413,9 +22419,10 @@
       "url": "https://substack.com/redirect/40313bae-2473-4bc2-bb4d-d9ab785f5f62",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22445,7 +22452,7 @@
       "url": "https://www.aosfatos.org/noticias/enem-questoes-matematica",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22458,7 +22465,7 @@
       "url": "https://us.list-manage.com/wPy53Jslj6a",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -22477,7 +22484,7 @@
       "url": "https://us.list-manage.com/1Ae_v0NF0HL",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22490,9 +22497,10 @@
       "url": "https://us.list-manage.com/IhcePU8Jwll",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22516,7 +22524,7 @@
       "url": "https://www.aosfatos.org/noticias/falso-post-janones-bolsonarista-morrer-queimado",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22529,7 +22537,7 @@
       "url": "https://www.aosfatos.org/noticias/lula-aplaudido-japao-2025-cop31",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22542,7 +22550,7 @@
       "url": "https://us.list-manage.com/xTu2MF5n10E",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22555,7 +22563,7 @@
       "url": "https://us.list-manage.com/hAxRSs6WKJO",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22569,7 +22577,7 @@
       "url": "https://us.list-manage.com/2epI2i76SVW",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22583,7 +22591,7 @@
       "url": "https://us.list-manage.com/wPqWfahX_G3",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22596,7 +22604,7 @@
       "url": "https://www.aosfatos.org/noticias/pf-investigacao-repasses-vorcaro-dark-horse",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22609,10 +22617,9 @@
       "url": "https://us.list-manage.com/V6KVZcuic85",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
-        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22623,7 +22630,7 @@
       "url": "https://us.list-manage.com/dfA7RDpHqfS",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22636,7 +22643,7 @@
       "url": "https://us.list-manage.com/wHewclDELVf",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -22655,7 +22662,7 @@
       "url": "https://us.list-manage.com/10PcmJJLcUz",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22668,7 +22675,7 @@
       "url": "https://us.list-manage.com/wOjk10sWpqz",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22681,7 +22688,7 @@
       "url": "https://www.cjr.org/tow_center/ohio-midterms-prove-pink-slime-news-is-bipartisan.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22694,7 +22701,7 @@
       "url": "https://x.com/jeremymbarr/status/2120643520897978437",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -22707,9 +22714,10 @@
       "url": "https://substack.com/redirect/7317436b-566c-4ad7-9131-4cabb45f789d",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22720,7 +22728,7 @@
       "url": "https://www.poynter.org/fact-checking/2026/ai-generated-political-ads-2026-midterm-elections",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22733,7 +22741,7 @@
       "url": "https://www.factcheck.org/2026/09/__trashed-5",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22746,7 +22754,7 @@
       "url": "https://www.theatlantic.com/books/2026/11/french-ai-literary-scandal-and-black-writers/689375",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22760,9 +22768,10 @@
       "url": "https://www.nytimes.com/2026/10/20/us/politics/ramaswamy-campaign-ad-acton-estranged-mother-donna-arthur.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22786,7 +22795,7 @@
       "url": "https://thevillagereporter.com/northwest-ohio-loses-another-media-outlet",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22799,9 +22808,10 @@
       "url": "https://substack.com/redirect/2a1fbe80-d86c-4054-9681-80ff3ff5cdc0",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22812,7 +22822,7 @@
       "url": "https://tiffinohio.net/posts/husted-helped-pass-hb-6-for-a-company-paying-him-now-ohioans-pay-663-more-a-year-for-electricity",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22826,7 +22836,7 @@
       "url": "https://awfulannouncing.com/espn/rex-ryan-arrested-after-hitting-pedestrians-with-truck.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22839,7 +22849,7 @@
       "url": "https://brasis.ajor.org.br/p/fundo-florestais-cop31-trabalho-sem-direitos-pedreiras",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22878,7 +22888,7 @@
       "url": "https://www.cjr.org/the_media_today/states-newsroom-local-politics-policy-model.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22891,7 +22901,7 @@
       "url": "https://thefostoriafreepress.com/tiffin-who-runs-tiffinohio-net-popular-local-news-page-is-operated-by-a-chicago-based-company-whose-publisher-has-democratic-campaign-ties",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22905,7 +22915,7 @@
       "url": "https://www.status.news/p/face-the-nation-margaret-brennan-mary-hager-anne-hsu",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22918,7 +22928,7 @@
       "url": "https://www.cjr.org/kicker/is-it-crazy-to-go-to-journalism-school-jonny-pena.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22931,7 +22941,7 @@
       "url": "https://www.cjr.org/news/toledo-blade-shocking-inevitable-news-block-communications-closure-layoffs-bci-john-allan-ohio-newsguild-pittsburgh-post-gazette-baltimore-banner.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22944,7 +22954,7 @@
       "url": "https://mailchi.mp/poynter/cx9kghijsw-5288329",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22957,9 +22967,10 @@
       "url": "https://substack.com/redirect/304b74a2-b868-4727-a7b5-7eeffe6e6169",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22970,7 +22981,7 @@
       "url": "https://www.newsguardrealitycheck.com/p/gop-funded-pink-slime-targets-michigan",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T19:27:34.535Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22984,7 +22995,7 @@
       "url": "https://www.wsj.com/tech/ai/three-states-where-the-ai-boom-could-slow-after-the-midterms-a84ab30f",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -22998,7 +23009,7 @@
       "url": "https://ohiocapitaljournal.com/republishing-guidelines",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23012,7 +23023,7 @@
       "url": "https://www.tmz.com/2026/11/11/rex-ryan-arrested-for-hitting-pedestrians-running-over-feet",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23025,7 +23036,7 @@
       "url": "https://www.theatlantic.com/politics/2026/11/christian-nationalism-trump-elections/689373",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23052,7 +23063,7 @@
       "url": "https://awfulannouncing.com/nfl/dianna-russini-comeback-over-before-started-livestream-plagued-tech-issues.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23065,10 +23076,9 @@
       "url": "https://tiffinohio.net/posts/merrin-promises-ohio-jobs-while-distributing-bangladesh-made-shirts",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
-        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -23079,7 +23089,7 @@
       "url": "https://substack.com/redirect/30f2320c-acc1-4dcd-9b59-208820300cd4",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23093,7 +23103,7 @@
       "url": "https://substack.com/redirect/ff832a37-690e-4e63-adb7-174a9035696e",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23107,7 +23117,7 @@
       "url": "https://www.cjr.org/tow_center_reports/hundreds-of-pink-slime-local-news-outlets-are-distributing-algorithmic-stories-conservative-talking-points.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23120,7 +23130,7 @@
       "url": "https://www.cleveland19.com/2026/10/14/husted-addresses-hb-6-ties-rising-prices-ohio-senate-push",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23133,7 +23143,7 @@
       "url": "https://northstarcivic.com/publications",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23146,7 +23156,7 @@
       "url": "https://www.latimes.com/california/story/2026-10-25/california-group-linked-to-news-site-promoting-controversial-ramaswamy-ad",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23159,7 +23169,7 @@
       "url": "https://www.politico.com/news/magazine/2026/09/25/midterms-partisan-ai-chatbots-01092138",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23173,7 +23183,7 @@
       "url": "https://www.journalists.org/news/a-strategic-shift-for-ona",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23186,7 +23196,7 @@
       "url": "https://www.wvxu.org/politics/2026-08-07/analysis-house-bill-6-bribery-case-ohio-attorney-general-race",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23199,7 +23209,7 @@
       "url": "https://www.13abc.com/2026/09/08/toledo-blade-warns-it-could-cease-exist",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23212,7 +23222,7 @@
       "url": "https://tiffinohio.net/about-us",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23225,7 +23235,7 @@
       "url": "https://tiffinohio.net/posts/gary-click-lashes-out-after-weakest-win-of-career",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23238,7 +23248,7 @@
       "url": "https://northstarcivic.com/",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23251,7 +23261,7 @@
       "url": "https://substack.com/redirect/71d46575-889e-4ce6-96f3-b59926bef7a5",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23265,7 +23275,7 @@
       "url": "https://mailchi.mp/poynter/face-the-changes-two-top-leaders-are-leaving-cbs-news-face-the-nation",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23278,7 +23288,7 @@
       "url": "https://substack.com/redirect/527fcbb8-d2c4-4340-bca6-677fba22a1c9",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23292,7 +23302,7 @@
       "url": "https://substack.com/redirect/0066fa5c-618e-4996-a273-2f29af4a8244",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23306,7 +23316,7 @@
       "url": "https://awfulannouncing.com/podcasts/rex-ryan-foot-fetish-wife.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23319,7 +23329,7 @@
       "url": "https://web.archive.org/web/20261110213105/https://tiffinohio.net/authors",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23332,7 +23342,7 @@
       "url": "https://www.marionstar.com/story/news/2020/03/02/ohio-senate-reineke-accuses-ackison-campaign-democrats-party-primary-election/4897145002",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23346,7 +23356,7 @@
       "url": "https://ohioindependent.com/",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23360,7 +23370,7 @@
       "url": "https://www.cjr.org/tow_center/pink-slime-networks-are-weaponizing-foia.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23373,7 +23383,7 @@
       "url": "https://substack.com/redirect/6e50a2f1-8136-46fe-96d6-675aa829087d",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23387,7 +23397,7 @@
       "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9icmFzaXMuYWpvci5vcmcuYnIvYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE16VXlNak14TENKd2IzTjBYMmxrSWpveU1qUTFNakU1TXpnc0ltbGhkQ0k2TVRjNU5EUTRNRGswTWl3aVpYaHdJam94T0RJMk1ERTJPVFF5TENKcGMzTWlPaUp3ZFdJdE1UQTBOekEzTUNJc0luTjFZaUk2SW1ScGMyRmliR1ZmWlcxaGFXd2lmUS5sZzIxS1ZQTlVobTVtTzc0ejRnRFNOaHY1Tm5aZGVEMW1DTmtDZW9rdWY4IiwicCI6MjI0NTIxOTM4LCJzIjoxMDQ3MDcwLCJmIjp0cnVlLCJ1IjoxMzUyMjMxLCJpYXQiOjE3OTQ0ODA5NDIsImV4cCI6MjExMDA1Njk0MiwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.5Rjc5BzZHKrxml8t3Ug2kf8Ug5R4FSMhs50lNdJV7ZI",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23401,7 +23411,7 @@
       "url": "https://variety.com/2026/tv/news/mary-hager-cbs-news-face-the-nation-retire-exit-1236945610",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23414,7 +23424,7 @@
       "url": "https://tiffinohio.net/posts/husted-rents-dc-home-from-meta-lobbyist-rent-undisclosed",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23427,7 +23437,7 @@
       "url": "https://www.newsguardtech.com/special-reports/american-independent-pink-slime-network",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23440,7 +23450,7 @@
       "url": "https://tiffinohio.net/posts/dewine-refuses-campaign-ramaswamy-endorsement-stands",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23453,7 +23463,7 @@
       "url": "https://www.cnn.com/2026/11/11/politics/hegseth-reprimanded-guard-tomb-unknown-soldier",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23479,7 +23489,7 @@
       "url": "https://towcenter.columbia.edu/sites/towcenter.columbia.edu/files/content/%E2%80%9CPink%20Slime%E2%80%9D_%20Partisan%20journalism%20and%20the%20future%20of%20local%20news%20",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23493,7 +23503,7 @@
       "url": "https://substack.com/redirect/4679df3f-a75e-41f9-bc82-bec227a75028",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23507,7 +23517,7 @@
       "url": "https://people.com/joe-biden-new-interview-video-exclusive-12247044",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23521,7 +23531,7 @@
       "url": "https://www.cjr.org/tow_center/pink-slime-partisan-journalism-and-the-future-of-local-news.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23534,7 +23544,7 @@
       "url": "https://www.niemanlab.org/2026/11/a-government-that-gets-it-canada-recommits-to-federal-funding-for-news",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-18T07:07:34.864Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23547,7 +23557,7 @@
       "url": "https://www.aosfatos.org/noticias/video-congestionamento-paraguai",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23560,7 +23570,7 @@
       "url": "https://www.aosfatos.org/noticias/flavio-dino-fim-escala-6x1",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23599,7 +23609,7 @@
       "url": "https://www.aosfatos.org/noticias/video-lula-presidentes-cop31",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23631,7 +23641,7 @@
       "url": "https://www.aosfatos.org/noticias/investigacao-fazendas-ia-aos-fatos-subsidia-decisao-tse-meta",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23644,7 +23654,7 @@
       "url": "https://substack.com/redirect/fc6957d4-bbd1-4eab-bf47-60abdfd2f55c",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23658,7 +23668,7 @@
       "url": "https://www.yahoo.com/news/us/articles/bari-weiss-most-loyal-soldier-134611303.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23684,7 +23694,7 @@
       "url": "https://www.poynter.org/ethics-trust/2026/journalist-creators-media-trust-social-media",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23697,7 +23707,7 @@
       "url": "https://www.cjr.org/the-interview/ali-breland-online-far-right-nick-fuentes-white-nationalism-trump-minneapolis-somali.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23730,7 +23740,7 @@
       "url": "https://www.occrp.org/en/investigation/in-the-russian-penal-colony-they-called-him-dr-evil",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23743,7 +23753,7 @@
       "url": "https://www.occrp.org/en/news/interpol-crackdown-on-migrant-smuggling-nets-262-arrests",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23756,7 +23766,7 @@
       "url": "https://substack.com/redirect/c99f5ee8-0e11-48ef-89f4-f0babb47026a",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23770,7 +23780,7 @@
       "url": "https://substack.com/redirect/32ef3cdb-57ff-452a-92d1-7c302bdc77d1",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23784,7 +23794,7 @@
       "url": "https://substack.com/redirect/1df721b6-108d-41be-ab81-7b71b2ba8667",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23798,7 +23808,7 @@
       "url": "https://www.instagram.com/p/Dfr2cSyFwg-",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -23811,7 +23821,7 @@
       "url": "https://www.occrp.org/en/news/ex-belgrade-police-chief-denies-charges-in-body-in-a-barrel-case",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23824,7 +23834,7 @@
       "url": "https://substack.com/redirect/ef5b96d3-8e41-482b-9ff0-1eb63f0d4614",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23838,9 +23848,10 @@
       "url": "https://www.nytimes.com/athletic/7776092/2026/11/12/nbc-sports-dan-hicks-death-career",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -23851,7 +23862,7 @@
       "url": "https://www.occrp.org/en/investigation/from-politicians-to-academics-hundreds-around-the-globe-interviewed-and-featured-in-notorious-russian-disinformation-campaign",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23898,7 +23909,7 @@
       "url": "https://www.occrp.org/en/news/kazakh-wealth-fund-railway-chiefs-detained-in-corruption-probe",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23911,7 +23922,7 @@
       "url": "https://substack.com/redirect/072c7d37-bf55-48db-a603-47c2f5b242a1",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23925,7 +23936,7 @@
       "url": "https://substack.com/redirect/12245ad5-8246-4792-a6c2-293a9f169e77",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23939,7 +23950,7 @@
       "url": "https://mcusercontent.com/bfd7b727587f7abc6467ba892/images/9d68e9dc-3f23-40c6-88f1-1b5a79ba9e57.gif",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23953,7 +23964,7 @@
       "url": "https://substack.com/redirect/4a1a8539-1747-4b02-9a74-11ba6ea38a7d",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23967,7 +23978,7 @@
       "url": "https://www.washingtonpost.com/dc-md-va/2026/11/12/logan-circle-shooter-matt-lambert-appeared-frustrated-over-metropole-maintenance",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23980,7 +23991,7 @@
       "url": "https://substack.com/redirect/04273060-a971-4eb8-b210-59436dc11071",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24007,7 +24018,7 @@
       "url": "https://www.occrp.org/en/feature/five-questions-future-global-anticorruption-efforts-trump-era",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24020,7 +24031,7 @@
       "url": "https://apnews.com/article/mexico-journalists-threatened-free-press-d3d4d8cc11e8ad5ada9962f28fb941f9",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24034,7 +24045,7 @@
       "url": "https://www.occrp.org/en/news/high-profile-smuggling-raids-in-hungary-point-to-former-pms-brother",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24047,7 +24058,7 @@
       "url": "https://www.poynter.org/ethics-trust/2026/scott-pelley-cbs-news-midterm-results",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24060,7 +24071,7 @@
       "url": "https://substack.com/redirect/5f24baec-dcb5-4ae8-a7f7-b3d3044661dc",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24074,7 +24085,7 @@
       "url": "https://substack.com/redirect/b8c4d91a-9bee-4229-b538-447a3cb8043a",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24088,7 +24099,7 @@
       "url": "https://mailchi.mp/poynter/its-been-a-great-year-for-investigative-reporting-but-theres-a-catch",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24114,7 +24125,7 @@
       "url": "https://www.adweek.com/media/the-washington-post-nears-breakeven-after-hundreds-and-hundreds-of-millions-in-losses",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24127,7 +24138,7 @@
       "url": "https://www.occrp.org/en/news/us-prosecutors-ask-judge-to-allow-bribery-evidence-in-south-american-drug-trafficking-case",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24140,7 +24151,7 @@
       "url": "https://substack.com/redirect/4c9573a6-1512-4e17-948e-cf3289117e8d",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24154,7 +24165,7 @@
       "url": "https://substack.com/redirect/caf73b7b-585f-4fef-8d58-9c6b0886bfa0",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24202,7 +24213,7 @@
       "url": "https://substack.com/redirect/4677d3e2-fecb-459c-96c0-04c36f3e5136",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24216,7 +24227,7 @@
       "url": "https://www.poynter.org/subscribe-to-the-mediawise-newsletter",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24229,7 +24240,7 @@
       "url": "https://www.occrp.org/en/news/uk-arrests-349-in-nationwide-money-laundering-crackdown",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24242,7 +24253,7 @@
       "url": "https://x.com/JackBenjaminPxP/status/1934366016659669118",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-11-16T21:03:11.068Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -27007,7 +27018,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVlFRM3BsOUdxczMxY2tXMmJHSlhzZkp4R0hnemlnZVJYNHJiVGZxUGh6UzNoZVV3YllwLWpyTC16SVFiTlNjcWJyMFVxdm9NMmc1QndSTzRDMlkyZkJPVHVObk12TFFGTFBMdG40R25TYXFfdUdFUURwS0ZYeFVmaEJ0d2JsV1ZXc1hLaURNV2hqWnNL0gGaAUFVX3lxTE96dkNhS3hrdEdwXzd2U3pfMHE2YXF1a2VvNGhxVmlSbENmVTNEYVJVc3pZNDVFdUszdDdJT0pfZHd0TUN5SUVMbjhFcDJad0lIU1EtaWNyM0VWVVJSSklVUVlhXzJCQmp3R19HeUlwcEZLOGtQMUZONWN0cmdBNHFiQ3NKVzZiazNDZU9TNHJCbzkwa20ycHV6SWc",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:01:56.290Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -27020,7 +27031,7 @@
       "url": "https://opportunitydesk.org/2026/11/30/icsi-youth-fellowship-programme-2027-2028",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:15:18.494Z",
+      "checkedAt": "2026-12-03T02:40:44.660Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -27179,7 +27190,7 @@
       "url": "https://opportunitydesk.org/2026/12/01/jacobs-cifar-research-fellowship-program-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:02:06.175Z",
+      "checkedAt": "2026-12-03T02:40:41.825Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -27205,7 +27216,7 @@
       "url": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:02:06.175Z",
+      "checkedAt": "2026-12-03T02:40:46.292Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -27298,7 +27309,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUDFua19fRnByM25JQWtYWnBZV1NiRW9FNnctWS1YdmU1cWZSOVo0NVdlNExoNXV3SllzUktDXzE1OUlUQVFkUE5abndHZV8wdFZCVjl3dExDWHVqSWkzMTBLbTk4UGNkZWkwRXk5eERnZ3BJR0oyMll2bWRKakRBT28wS2FERTctNjNHLXA2U0dnVFpsNC1wVHJNdThvX0JL0gGmAUFVX3lxTE43VzVTaEY2S0hmTHc4U2k2SzV2TGlJdlB2c3Q4X0MxdF9ISGdZM190S0w5YzhZaHZhSkJscGhwa3VUN2sxZ2k2WFU3dWZlSGpwejZoc3pOODAtWDI4RHVUaV9RUTYxNXc3bjAyVmZuU0ZXckhCZy1kdW1SOGlrZm9HamhyWFRFckhoRy1oV0plLVdsMjBhMVM3ci0zZGhaOFcwQ1AwRHc",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:02:06.175Z",
+      "checkedAt": "2026-12-03T02:41:04.103Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -27583,12 +27594,18 @@
     {
       "id": "081146c98c38bc40211bc0c0a5444a894b1c00a91395bfc964519a50ed3fc236",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGZXRWpQeWZmTjIwX2NaUFJEUV9WQmFBcnMzMDRObWhzZkNpUWp6NlpVdW40VGVEUzE2MWl4ZllsSHhIRi04eEhoLTZRZ0g4UkVfanRnR25QVzR5cHlpTGdERzVBOS1uTlgzUW9ENVFJUGFCc1dmZTZLTGZVRTBqWXBLSjBXclRhQjNpeXIzOHU0dw",
-      "category": "uncategorized",
+      "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-03T02:15:35.285Z",
-      "checks": {},
+      "checkedAt": "2026-12-03T02:40:40.915Z",
+      "checks": {
+        "callSignal": true,
+        "deadline": null,
+        "eligibility": true,
+        "rolling": false
+      },
       "missing": [
-        "categoria específica sem evidência suficiente"
+        "prazo explícito da chamada já passou",
+        "prazo futuro ou fluxo contínuo confirmado na chamada"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
