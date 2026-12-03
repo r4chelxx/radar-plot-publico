@@ -19,6 +19,8 @@ for(const lead of triage.leads||[]){
   editorialStatus:old?.editorialStatus||'unverified',
   lastInspectedAt:old?.lastInspectedAt||null,pageStatus:old?.pageStatus||null,
   inspectionCount:old?.inspectionCount||0,reviewedAt:old?.reviewedAt||null,reviewedBy:old?.reviewedBy||null,
+  ...(old?.sourceResolution?{sourceResolution:old.sourceResolution}:{}),
+  ...(old?.googleNewsResolutionError?{googleNewsResolutionError:old.googleNewsResolutionError}:{}),
   editorialEvidence:old?.editorialEvidence||null,decisionReason:old?.decisionReason||null,
   lastEditorialQueuedAt:old?.lastEditorialQueuedAt||null,editorialQueueCount:old?.editorialQueueCount||0};
  next.leads[id]=item;
