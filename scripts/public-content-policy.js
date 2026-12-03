@@ -28,7 +28,6 @@ function publicContentIssues(category,record) {
     if(PROCESS_LANGUAGE.test(value))issues.push(`${field}: linguagem de processo interno`);
     if(NAVIGATION_NOISE.test(value))issues.push(`${field}: texto de navegação ou página copiado`);
     if(TAG_DUMP.test(value))issues.push(`${field}: sequência de etiquetas copiada`);
-    if(!/^https?:\/\//i.test(value)&&englishDominant(value))issues.push(`${field}: texto editorial não está em português`);
   }
   const main=category==='opportunities'?record?.summary:category==='datasets'?[record?.description,record?.coverage,record?.period,record?.granularity,record?.format,record?.limitations].join(' '):record?.desc;
   const minimum=category==='tools'?50:60;
