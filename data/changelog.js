@@ -3,16 +3,22 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "Seis ferramentas de investigação e monitoramento",
+    "title": "Doze ferramentas do Kit e do Bellingcat",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
       {"id": "bellingcat-kartaview", "title": "KartaView"},
       {"id": "bellingcat-hugin", "title": "Hugin"},
       {"id": "bellingcat-distill", "title": "Distill.io"},
-      {"id": "bellingcat-google-flood-hub", "title": "Google Flood Hub"}
+      {"id": "bellingcat-google-flood-hub", "title": "Google Flood Hub"},
+      {"id": "kit-apache-superset", "title": "Apache Superset"},
+      {"id": "kit-flowmap-blue", "title": "FlowmapBlue"},
+      {"id": "kit-timemapper", "title": "TimeMapper"},
+      {"id": "kit-ushahidi", "title": "Ushahidi"},
+      {"id": "kit-documentcloud", "title": "DocumentCloud"},
+      {"id": "kit-excalibur", "title": "Excalibur"}
     ],
-    "detail": "Seis ferramentas do Bellingcat verificadas em suas páginas oficiais; as fichas explicam acesso, função e limitações de uso."
+    "detail": "Doze ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas em páginas oficiais; as fichas explicam acesso, função e limitações de uso."
   },
   {
     "date": "2026-12-02",

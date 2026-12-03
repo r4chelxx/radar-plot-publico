@@ -3317,5 +3317,77 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-apache-superset",
+    "name": "Apache Superset",
+    "kind": "exploração de dados, gráficos e painéis",
+    "url": "https://superset.apache.org/",
+    "desc": "Plataforma de código aberto para conectar bancos de dados, explorar tabelas, criar gráficos e montar painéis. Requer instalação e acesso a uma base compatível; resultados dependem das consultas, permissões e qualidade da fonte conectada.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-flowmap-blue",
+    "name": "FlowmapBlue",
+    "kind": "mapas de fluxo entre origens e destinos",
+    "url": "https://www.flowmap.blue/",
+    "desc": "Cria mapas interativos de movimentos entre lugares a partir de uma tabela com origens, destinos e quantidades. Pode ler uma planilha publicada ou trabalhar no navegador com CSV; os dados e agregações precisam estar preparados antes. O uso gratuito do código é não comercial, conforme a licença do projeto.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-timemapper",
+    "name": "TimeMapper",
+    "kind": "mapas e linhas do tempo a partir de planilhas",
+    "url": "https://timemapper.okfnlabs.org/",
+    "desc": "Combina datas e lugares de uma planilha em uma linha do tempo, mapa ou visualização dos dois. Para criar e compartilhar, a planilha precisa ser publicada na web; não use dados privados ou sensíveis nesse fluxo.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-ushahidi",
+    "name": "Ushahidi",
+    "kind": "coleta colaborativa de relatos e mapeamento de ocorrências",
+    "url": "https://www.ushahidi.com/",
+    "desc": "Plataforma para coletar, organizar e mapear relatos enviados por comunidades, usada em monitoramento cívico e respostas a crises. Cada implantação depende de configuração e regras próprias; relatos recebidos são pistas e precisam de verificação, proteção de dados e moderação.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-documentcloud",
+    "name": "DocumentCloud",
+    "kind": "pesquisa, anotação e publicação de documentos",
+    "url": "https://www.documentcloud.org/",
+    "desc": "Permite organizar documentos, pesquisar o texto extraído, fazer anotações e publicar visualizações incorporadas em páginas. PDFs digitalizados passam por OCR, que pode conter erros; revise o texto reconhecido e confira as opções de acesso antes de enviar documentos sensíveis.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "kit-excalibur",
+    "name": "Excalibur",
+    "kind": "extração de tabelas de PDFs e exportação de dados",
+    "url": "https://github.com/camelot-dev/excalibur",
+    "desc": "Interface web instalável para selecionar tabelas em PDFs e exportá-las em CSV, Excel, JSON ou HTML, com processamento na máquina ou servidor configurado. Funciona apenas com PDFs que contêm texto selecionável; exige Python e Ghostscript e não substitui OCR em documentos digitalizados.",
+    "discoveryUrl": "https://kit.jornalismodedados.org.br/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
   }
 ];
