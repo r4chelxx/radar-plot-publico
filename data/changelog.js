@@ -1,5 +1,17 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
+{
+  "date": "2026-12-02",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-02",
+  "items": [
+    {
+      "id": "auto-26bf7fe0b4f71e85",
+      "title": "ClimateSET"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: ClimateSET."
+}, 
   {
     "date": "2026-12-01",
     "type": "nova-oportunidade",

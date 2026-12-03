@@ -1,5 +1,12 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
+{
+  "id": "auto-26bf7fe0b4f71e85",
+  "name": "ClimateSET",
+  "kind": "mapeamento e cartografia",
+  "url": "https://forum.ecmwf.int/t/climateset-a-new-c3s-tool-for-climate-hazard-screening/15738",
+  "desc": "We are pleased to announce the launch of ClimateSET (Climate Hazard Screening and Exploring Tool): ClimateSET is a new open application developed by the Copernicus Climate Change Service (C3S) in cooperation with the … Source note: detailed usage limitations are not fully stated in the captured page; consult official documentation and license before use."
+}, 
   {
     "id": "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e",
     "name": "FaceSeek",
