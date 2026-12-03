@@ -3,7 +3,7 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "17 ferramentas incluídas do Kit e do Bellingcat",
+    "title": "21 ferramentas incluídas do Kit e do Bellingcat",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
@@ -21,7 +21,11 @@ window.RADAR_PARTS.changelog=[
       {"id": "bellingcat-flightaware", "title": "FlightAware"},
       {"id": "bellingcat-publicwww", "title": "PublicWWW"},
       {"id": "bellingcat-blender", "title": "Blender"},
-      {"id": "bellingcat-global-forest-watch", "title": "Global Forest Watch"}
+      {"id": "bellingcat-global-forest-watch", "title": "Global Forest Watch"},
+      {"id": "kit-airtable", "title": "Airtable"},
+      {"id": "kit-db-browser-sqlite", "title": "DB Browser for SQLite"},
+      {"id": "kit-deepnote", "title": "Deepnote"},
+      {"id": "kit-graph-commons", "title": "Graph Commons"}
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos e nos registros do Bellingcat; as fichas explicam função, limites de cobertura e condições de acesso."
   },
