@@ -11,7 +11,7 @@ const {resolveGoogleNewsLinkFromPage}=require('./google-news-link');
 const input=JSON.parse(fs.readFileSync('intake/candidate-triage.json','utf8'));
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
 const googleNewsResolveLimit=Math.max(0,Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT||6));
-let googleNewsResolvedThisRun=0;
+let googleNewsResolutionAttempts=0,googleNewsResolutionSuccesses=0,googleNewsResolutionFailures=0;
 function decode(value){return String(value||'').replace(/&(?:amp|and);/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&nbsp;/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();}
 function visibleText(html){return cleanText(String(html||'')).slice(0,1200);}
 function editorialText(html){
@@ -102,18 +102,20 @@ async function inspect(lead,options={}){
  // run-limited sample, then inspect the publisher page under the same evidence gate.
  if(googleNewsUrl&&!options.followed){
   let resolutionError=null;
-  if(googleNewsResolvedThisRun<googleNewsResolveLimit){
-   googleNewsResolvedThisRun++;
+  if(googleNewsResolutionAttempts<googleNewsResolveLimit){
+   googleNewsResolutionAttempts++;
    try{
     const primaryUrl=await resolveGoogleNewsLinkFromPage(lead.url,html,{signal:controller.signal});
     if(primaryUrl&&allowed(primaryUrl)&&primaryUrl!==lead.url){
+     googleNewsResolutionSuccesses++;
      const primary=await inspect({...lead,url:primaryUrl},{followed:true});
      const sourceEvidence=String(lead.sourceEvidence||'Google News RSS discovery only; publisher page remains unverified.')
       .replace('The exact article URL was not resolved; this is not verification.','Google News RSS metadata only; not verification.');
      return {...primary,discoveryUrl:lead.url,sourceResolution:{discoveryUrl:lead.url,primaryUrl,primaryFinalUrl:primary.finalUrl||primaryUrl,kind:'google-news-url-resolution'},sourceEvidence:sourceEvidence+' Resolved publisher page still requires independent evidence review.',providers:lead.providers};
     }
     resolutionError='Google News resolver returned no safe publisher URL';
-   }catch(e){resolutionError=String(e.message||e).slice(0,180)}
+    googleNewsResolutionFailures++;
+   }catch(e){resolutionError=String(e.message||e).slice(0,180);googleNewsResolutionFailures++}
   }else resolutionError='Per-run Google News resolution limit reached';
   lead={...lead,googleNewsResolutionError:resolutionError};
  }
@@ -164,5 +166,5 @@ async function inspect(lead,options={}){
  fs.writeFileSync('intake/lead-evidence.json',JSON.stringify(out,null,2)+'\n');
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);
  const resolutionHosts=resolutions.reduce((a,x)=>{try{const h=new URL(x.sourceResolution.primaryUrl).hostname;a[h]=(a[h]||0)+1}catch{}return a},{});
- console.log(JSON.stringify({inspected:results.length,htmlFetched,statusCounts,httpStatusCounts,degraded:out.degraded,inspectionStatus:health.status,successRate:health.successRate,officialResolutions:resolutions.length,resolutionHosts}));
+ console.log(JSON.stringify({inspected:results.length,htmlFetched,statusCounts,httpStatusCounts,degraded:out.degraded,inspectionStatus:health.status,successRate:health.successRate,officialResolutions:resolutions.length,resolutionHosts,googleNewsResolution:{attempted:googleNewsResolutionAttempts,resolved:googleNewsResolutionSuccesses,failed:googleNewsResolutionFailures,limit:googleNewsResolveLimit}}));
 })().catch(e=>{console.error(e);process.exitCode=1});
