@@ -12,7 +12,7 @@ function articleIdFromGoogleNewsUrl(value){
  try{
   const u=new URL(String(value||''));
   if(u.hostname!=='news.google.com')return null;
-  return u.pathname.match(/\\/(?:rss\\/)?(?:articles|read)\\/([\\w-]+)/)?.[1]||null;
+  return u.pathname.match(/\/(?:rss\/)?(?:articles|read)\/([\w-]+)/)?.[1]||null;
  }catch{return null}
 }
 function decodeParams(html){
@@ -30,14 +30,14 @@ function batchexecuteBody(articleId,{sg,ts}){
  return 'f.req='+encodeURIComponent(JSON.stringify([[['Fbv4je',inner,null,'generic']]]));
 }
 function parseBatchexecute(text){
- for(const line of String(text||'').split('\\n')){
+ for(const line of String(text||'').split('\n')){
   if(!line.startsWith('[['))continue;
   let rows;try{rows=JSON.parse(line)}catch{continue}
   for(const row of rows){
    if(row[1]!=='Fbv4je'||typeof row[2]!=='string')continue;
    try{
     const url=JSON.parse(row[2])?.[1];
-    if(typeof url==='string'&&/^https:\\/\\//i.test(url))return url;
+    if(typeof url==='string'&&/^https:\/\//i.test(url))return url;
    }catch{}
   }
  }
