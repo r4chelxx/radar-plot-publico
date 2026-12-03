@@ -6,6 +6,7 @@ const ID='CBMiiwFBVV95cUxOTzZaM2JEbHNuaEZ2SmZSU29EZlA2QmthTEdJNWVScVN3VmVvYl9NND
 test('extracts Google News ids and rejects non-Google URLs',()=>{
  assert.equal(articleIdFromGoogleNewsUrl('https://news.google.com/rss/articles/'+ID+'?oc=5'),ID);
  assert.equal(articleIdFromGoogleNewsUrl('https://example.org/rss/articles/'+ID),null);
+ assert.equal(articleIdFromGoogleNewsUrl('https://news.google.com/'),null);
 });
 test('parses the redirect signature and constructs the batchexecute request',()=>{
  const params=decodeParams('<div data-n-a-sg="signature" data-n-a-ts="1793082241"></div>');
