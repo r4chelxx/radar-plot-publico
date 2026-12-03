@@ -25,7 +25,10 @@ const funding=/\b(?:grants?|fellowships?|funding|fund|awards?|scholarships?|open
 const decode=s=>String(s||'')
  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
  // Preserve isolated letter tokens if they appear as pseudo-tags in the RSS title.
- .replace(/<([a-z])>(?=[a-z])/gi,(tag,letter)=>/[abipqsu]/i.test(letter)?' ':letter)
+ .replace(/<([a-z])>\s*/gi,(tag,letter,offset,source)=>{
+  const hasClosingTag=new RegExp('</'+letter+'\\s*>','i').test(source.slice(offset+tag.length));
+  return hasClosingTag?' ':letter;
+ })
  .replace(/<[^>]+>/g,' ')
  .replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'")
  .replace(/\s+/g,' ').trim();
