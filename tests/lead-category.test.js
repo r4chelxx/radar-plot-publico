@@ -17,3 +17,23 @@ test('classifies descriptive cards from a registered product catalogue as tools'
 test('does not infer tool category from a source name alone',()=>{
  assert.equal(classifyLead({title:'Fact Check Explorer, Search fact check results from the web',url:'https://tools.example/product'}),'uncategorized');
 });
+
+
+test('recognizes active journalism calls in French, Spanish and Portuguese',()=>{
+ for(const title of [
+  'Côte d’Ivoire : l’École de Journalisme lance un appel à candidatures 2027',
+  'Convocatoria abierta: becas para periodistas de investigación',
+  'Prêmio de jornalismo investigativo 2027'
+ ]){
+  assert.equal(classifyLead({title,url:'https://example.org/appel'}),'opportunities',title);
+ }
+});
+test('keeps award winner announcements outside the opportunity category across languages',()=>{
+ for(const title of [
+  'Les lauréats du prix de journalisme 2026',
+  'Ganadoras del premio de periodismo',
+  'Journalism award winners announced'
+ ]){
+  assert.equal(classifyLead({title,url:'https://example.org/awards'}),'uncategorized',title);
+ }
+});
