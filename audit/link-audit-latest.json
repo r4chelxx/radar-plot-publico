@@ -1,13 +1,12 @@
 {
-  "checkedAt": "2026-12-03T02:31:35.479Z",
+  "checkedAt": "2026-12-03T02:46:43.219Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "blocked": 92,
-    "ok": 1480,
-    "network": 55,
+    "blocked": 88,
+    "ok": 1495,
+    "network": 51,
     "server": 3,
-    "suspect": 1,
-    "persistentInconclusive": 133
+    "persistentInconclusive": 126
   },
   "diagnostics": {
     "persistentInconclusive": [
@@ -107,15 +106,6 @@
         "url": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/",
         "class": "blocked",
         "streak": 5,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "opportunity",
-        "id": "kw",
-        "url": "https://knightwallacefellowshipapplications.secure-platform.com/",
-        "class": "blocked",
-        "streak": 10,
         "networkCode": null,
         "status": 403
       },
@@ -253,15 +243,6 @@
         "streak": 22,
         "networkCode": "UND_ERR_CONNECT_TIMEOUT",
         "status": null
-      },
-      {
-        "type": "dataset",
-        "id": "guaraci-inss-cat",
-        "url": "https://dadosabertos.inss.gov.br/dataset/comunicacoes-de-acidente-de-trabalho-cat-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 10,
-        "networkCode": null,
-        "status": 403
       },
       {
         "type": "dataset",
@@ -544,15 +525,6 @@
       },
       {
         "type": "tool",
-        "id": "osint-vault-fotoforensics",
-        "url": "https://fotoforensics.com/",
-        "class": "blocked",
-        "streak": 10,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "tool",
         "id": "osint-vault-tineye",
         "url": "https://tineye.com/",
         "class": "blocked",
@@ -733,15 +705,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-concedidos",
-        "url": "https://dadosabertos.inss.gov.br/dataset/beneficios-concedidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 10,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-obitos-sp-ano-corrente",
         "url": "https://repositorio.seade.gov.br/dataset/obitos-estado-de-sp-ano-corrente",
         "class": "network",
@@ -850,15 +813,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-mantidos",
-        "url": "https://dadosabertos.inss.gov.br/dataset/beneficios-mantidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 10,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-nascidos-vivos-sp-serie",
         "url": "https://repositorio.seade.gov.br/dataset/nascidos-vivos-estado-de-sp-serie-historica",
         "class": "network",
@@ -921,29 +875,11 @@
         "status": 403
       },
       {
-        "type": "tool",
-        "id": "osint-vault-omerta",
-        "url": "https://theosintvault.io/omerta",
-        "class": "blocked",
-        "streak": 18,
-        "networkCode": null,
-        "status": 403
-      },
-      {
         "type": "dataset",
         "id": "ibge-setores-2022",
         "url": "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/26565-malhas-de-setores-censitarios-divisoes-intramunicipais.html",
         "class": "blocked",
         "streak": 22,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "dataset",
-        "id": "guaraci-inss-beneficios-indeferidos",
-        "url": "https://dadosabertos.inss.gov.br/dataset/beneficios-indeferidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 10,
         "networkCode": null,
         "status": 403
       },
@@ -1335,14 +1271,12 @@
         "type": "opportunity",
         "id": "kw",
         "urls": [
-          "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/",
-          "https://knightwallacefellowshipapplications.secure-platform.com/"
+          "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/"
         ],
         "classes": {
-          "blocked": 2
+          "blocked": 1
         },
         "statuses": [
-          403,
           403
         ]
       },
@@ -1530,19 +1464,6 @@
         },
         "statuses": [
           null
-        ]
-      },
-      {
-        "type": "dataset",
-        "id": "guaraci-inss-cat",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/comunicacoes-de-acidente-de-trabalho-cat-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
         ]
       },
       {
@@ -1952,19 +1873,6 @@
       },
       {
         "type": "tool",
-        "id": "osint-vault-fotoforensics",
-        "urls": [
-          "https://fotoforensics.com/"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "tool",
         "id": "osint-vault-tineye",
         "urls": [
           "https://tineye.com/"
@@ -2201,19 +2109,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-concedidos",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/beneficios-concedidos-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-obitos-sp-ano-corrente",
         "urls": [
           "https://repositorio.seade.gov.br/dataset/obitos-estado-de-sp-ano-corrente"
@@ -2344,19 +2239,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-mantidos",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/beneficios-mantidos-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-nascidos-vivos-sp-serie",
         "urls": [
           "https://repositorio.seade.gov.br/dataset/nascidos-vivos-estado-de-sp-serie-historica"
@@ -2447,36 +2329,10 @@
         ]
       },
       {
-        "type": "tool",
-        "id": "osint-vault-omerta",
-        "urls": [
-          "https://theosintvault.io/omerta"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
         "type": "dataset",
         "id": "ibge-setores-2022",
         "urls": [
           "https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/26565-malhas-de-setores-censitarios-divisoes-intramunicipais.html"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "dataset",
-        "id": "guaraci-inss-beneficios-indeferidos",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/beneficios-indeferidos-plano-de-dados-abertos-jun-2023-a-dez-2027"
         ],
         "classes": {
           "blocked": 1
@@ -2867,37 +2723,35 @@
       "opportunity": 192,
       "dataset": 1014,
       "source": 132,
-      "tool": 293
+      "tool": 299
     },
     "persistentByType": {
-      "opportunity": 27,
-      "dataset": 68,
+      "opportunity": 26,
+      "dataset": 64,
       "source": 12,
-      "tool": 26
+      "tool": 24
     },
     "byTypeAndClass": {
       "opportunity": {
         "blocked": 28,
-        "ok": 161,
-        "network": 3
-      },
-      "dataset": {
-        "ok": 939,
-        "blocked": 23,
-        "server": 2,
-        "network": 49,
-        "suspect": 1
-      },
-      "source": {
-        "ok": 119,
-        "blocked": 12,
+        "ok": 163,
         "network": 1
       },
+      "dataset": {
+        "ok": 943,
+        "blocked": 21,
+        "network": 49,
+        "server": 1
+      },
+      "source": {
+        "ok": 120,
+        "blocked": 12
+      },
       "tool": {
-        "ok": 261,
-        "blocked": 29,
-        "server": 1,
-        "network": 2
+        "ok": 269,
+        "blocked": 27,
+        "server": 2,
+        "network": 1
       }
     }
   },
@@ -3172,16 +3026,14 @@
           "field": "apply"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas/",
+      "class": "ok",
       "attempts": [
         "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -4409,15 +4261,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://www.al.mt.gov.br/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 6,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -4480,13 +4330,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://www.poder360.com.br/trainee-2027/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 10,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -5133,14 +4983,14 @@
           "field": "apply"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://knightwallacefellowshipapplications.secure-platform.com/",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://knightwallacefellowshipapplications.secure-platform.com/site",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 10,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -6525,14 +6375,13 @@
           "field": "docs"
         }
       ],
-      "status": 502,
+      "status": 200,
       "finalUrl": "https://find-and-update.company-information.service.gov.uk/",
-      "class": "server",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        502
+        200
       ],
-      "streak": 1,
+      "streak": 18,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -7844,16 +7693,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://geocuritiba.ippuc.org.br/mapacadastral/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 20,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8202,13 +8048,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://observatorio.fortaleza.ce.gov.br/observainfanciaviva/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "ECONNRESET",
       "attempts": [
-        200
+        "TypeError:fetch failed",
+        "TypeError:fetch failed"
       ],
-      "streak": 10,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9709,14 +9558,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/comunicacoes-de-acidente-de-trabalho-cat-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 10,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -9797,15 +9646,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 5,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9871,7 +9718,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -9935,14 +9782,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://tabnet.datasus.gov.br/cgi/sbucal/sb96.zip",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "AbortError:This operation was aborted",
-        200
+        "TypeError:fetch failed",
+        "TypeError:fetch failed"
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11434,13 +11283,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 10,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11520,12 +11369,14 @@
           "field": "url"
         }
       ],
-      "status": 404,
-      "finalUrl": "https://plataforma.alerta.mapbiomas.org/",
-      "class": "suspect",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        404,
-        404
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
       "streak": 1,
       "persistent": false,
@@ -11812,7 +11663,6 @@
       "finalUrl": "https://www.transparencia.ba.gov.br/Portal",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 14,
@@ -12027,7 +11877,6 @@
       "finalUrl": "https://www.ba.gov.br/saude/suvisa/vigilancia-epidemiologica",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 22,
@@ -12208,15 +12057,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://wiki.datasus.gov.br/sigtap/index.php/P%C3%A1gina_principal",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 3,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -12594,11 +12441,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://oneworldmedia.org.uk/awards/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 22,
       "persistent": false,
@@ -12858,11 +12705,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://rorypecktrust.org/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 22,
       "persistent": false,
@@ -12902,11 +12749,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://amadomundo.com/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 22,
       "persistent": false,
@@ -14273,11 +14120,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 502,
       "finalUrl": "https://crt.sh/?q=%25",
-      "class": "ok",
+      "class": "server",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        502,
+        502
       ],
       "streak": 1,
       "persistent": false,
@@ -14581,13 +14430,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://viewdns.info/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 10,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -15396,14 +15245,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://fotoforensics.com/",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 10,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -17470,6 +17319,36 @@
           "type": "tool",
           "id": "caixa-ferramentas-jornalismo-dados",
           "field": "url"
+        },
+        {
+          "type": "tool",
+          "id": "kit-glovis",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-pdftables",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-infranodus",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-dataplotly",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-carbondate",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-dedupelist",
+          "field": "discoveryUrl"
         }
       ],
       "status": 403,
@@ -18170,6 +18049,116 @@
       "previousClass": null
     },
     {
+      "type": "tool",
+      "id": "kit-glovis",
+      "field": "url",
+      "url": "https://glovis.usgs.gov/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-glovis",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://glovis.usgs.gov/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-pdftables",
+      "field": "url",
+      "url": "https://pdftables.com/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-pdftables",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://pdftables.com/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-infranodus",
+      "field": "url",
+      "url": "https://infranodus.com/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-infranodus",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://infranodus.com/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-carbondate",
+      "field": "url",
+      "url": "https://carbondate.cs.odu.edu/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-carbondate",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://carbondate.cs.odu.edu/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-dedupelist",
+      "field": "url",
+      "url": "https://dedupelist.com/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-dedupelist",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://dedupelist.com/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
       "type": "source",
       "id": "Repórteres sem Fronteiras — Fellowships e oportunidades",
       "field": "url",
@@ -18375,16 +18364,13 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/dados-abertos/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -20388,14 +20374,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/beneficios-concedidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 10,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -21256,14 +21242,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://plataforma.alerta.mapbiomas.org/api/docs/index.html",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
         "AbortError:This operation was aborted",
-        200
+        "TypeError:fetch failed"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -21618,11 +21606,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://oneworldmedia.org.uk/fellowship/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 22,
       "persistent": false,
@@ -22506,16 +22494,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 18,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -23469,14 +23454,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/beneficios-mantidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 10,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -24367,17 +24352,13 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/artigos/cartilha-violencia-de-genero/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -24677,14 +24658,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://theosintvault.io/omerta",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 18,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -25081,14 +25062,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/beneficios-indeferidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 10,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -25107,6 +25088,7 @@
       "finalUrl": "https://dados.mg.gov.br/dataset/acidentes-terrestres-transito",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 17,
@@ -26680,13 +26662,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://theosintvault.io/multi-search-launcher.html",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://theosintvault.io/multi-search-launcher",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -27260,13 +27242,13 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -27331,13 +27313,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://theosintvault.io/google-dork-generator",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -27787,13 +27769,13 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/machine-learning-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -28282,13 +28264,13 @@
           "field": "rules"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28837,13 +28819,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://theosintvault.io/investigation-notebook.html",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://theosintvault.io/investigation-notebook",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -29218,13 +29200,13 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -31344,7 +31326,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=plnObRPAfgd5hsiP",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=gjVqXBTUU-AR3OAQ",
       "class": "ok",
       "attempts": [
         200
@@ -34397,6 +34379,28 @@
       "previousClass": "ok"
     },
     {
+      "type": "tool",
+      "id": "kit-dataplotly",
+      "field": "url",
+      "url": "https://github.com/ghtmtt/DataPlotly",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-dataplotly",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://github.com/ghtmtt/DataPlotly",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
       "type": "dataset",
       "id": "auto-49725114db09f51d",
       "field": "url",
@@ -34629,13 +34633,14 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 429,
       "finalUrl": "https://www.gov.br/anatel/pt-br/dados/dados-abertos",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        "TypeError:fetch failed",
+        429
       ],
-      "streak": 9,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
