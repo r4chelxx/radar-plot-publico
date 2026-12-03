@@ -78,7 +78,7 @@ test('unresolved Google News leads get a bounded inspection reserve alongside ba
  const tools=Array.from({length:30},(_,i)=>lead('tool-'+i,{category:'tools'}));
  const result=selectBacklog(state([...wrapped,...direct,...datasets,...tools]),[],30,now);
  assert.equal(result.selected.length,30);
- assert.equal(result.selected.filter(x=>/news\\.google\\.com/i.test(x.url)).length,6);
+ assert.equal(result.selected.filter(x=>/news\.google\.com/i.test(x.url)).length,6);
  assert.equal(result.selected.filter(x=>x.category==='opportunities').length,10);
  assert.equal(result.selected.filter(x=>x.category==='datasets').length,10);
  assert.equal(result.selected.filter(x=>x.category==='tools').length,10);
