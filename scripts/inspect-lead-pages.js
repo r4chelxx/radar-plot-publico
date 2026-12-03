@@ -7,8 +7,11 @@ const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const {extractEvidence}=require('./editorial-page-evidence');
+const {resolveGoogleNewsLinkFromPage}=require('./google-news-link');
 const input=JSON.parse(fs.readFileSync('intake/candidate-triage.json','utf8'));
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
+const googleNewsResolveLimit=Math.max(0,Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT||6));
+let googleNewsResolvedThisRun=0;
 function decode(value){return String(value||'').replace(/&(?:amp|and);/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&nbsp;/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();}
 function visibleText(html){return cleanText(String(html||'')).slice(0,1200);}
 function editorialText(html){
@@ -78,7 +81,8 @@ async function inspect(lead,options={}){
  if(!allowed(lead.url))return {...lead,pageStatus:'blocked-url',editoriallyVerified:false};
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),9000);
  try{
-  const response=await fetch(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':'RadarPLOT-monitor/1.0','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8'}});
+  const googleNewsUrl=new URL(lead.url).hostname==='news.google.com';
+  const response=await fetch(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8'}});
   const contentType=response.headers.get('content-type')||'';
   if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
   const html=(await response.text()).slice(0,120000);
@@ -94,6 +98,28 @@ async function inspect(lead,options={}){
  const structuredFacts=structuredPageFacts(html);
  const facts={deadline:pageFacts.deadline||structuredFacts.deadline||null,eligibility:pageFacts.eligibility||structuredFacts.eligibility||null,eligibilityExplicit:Boolean(pageFacts.eligibility||structuredFacts.eligibility),organization:structuredFacts.organization||pageFacts.organization||metadata?.organization||null,status:pageFacts.status||structuredFacts.status||null};
  const structuredEvidence={...(metadata||{}),...structuredFacts,title:cleanTitle(metadata?.title||title,metadata?.organization||lead.source||''),description,...(facts.deadline?{deadline:facts.deadline}:{}),...(facts.eligibility?{eligibility:facts.eligibility,eligibilityExplicit:true}:{}),...(facts.organization?{organization:facts.organization}:{}),...(facts.status?{status:facts.status}:{})};
+ // Google News RSS links point to opaque wrappers. Resolve only a small,
+ // run-limited sample, then inspect the publisher page under the same evidence gate.
+ if(googleNewsUrl&&!options.followed){
+  let resolutionError=null;
+  if(googleNewsResolvedThisRun<googleNewsResolveLimit){
+   googleNewsResolvedThisRun++;
+   try{
+    const primaryUrl=await resolveGoogleNewsLinkFromPage(lead.url,html,{signal:controller.signal});
+    if(primaryUrl&&allowed(primaryUrl)&&primaryUrl!==lead.url){
+     const primary=await inspect({...lead,url:primaryUrl},{followed:true});
+     const sourceEvidence=String(lead.sourceEvidence||'Google News RSS discovery only; publisher page remains unverified.')
+      .replace('The exact article URL was not resolved; this is not verification.','Google News RSS metadata only; not verification.');
+     return {...primary,discoveryUrl:lead.url,sourceResolution:{discoveryUrl:lead.url,primaryUrl,primaryFinalUrl:primary.finalUrl||primaryUrl,kind:'google-news-url-resolution'},sourceEvidence:sourceEvidence+' Resolved publisher page still requires independent evidence review.',providers:lead.providers};
+    }
+    resolutionError='Google News resolver returned no safe publisher URL';
+   }catch(e){resolutionError=String(e.message||e).slice(0,180)}
+  }else resolutionError='Per-run Google News resolution limit reached';
+  lead={...lead,googleNewsResolutionError:resolutionError};
+ }
+ if(!title&&!description&&!String(pageEvidence.evidenceText||'').trim()&&!(pageEvidence.resourceLinks||[]).length&&!(pageEvidence.tabularData||[]).length&&!(pageEvidence.structuredData||[]).length){
+  return {...lead,pageStatus:'non-informative',httpStatus:response.status,contentType,finalUrl:response.url||lead.url,checkedAt:new Date().toISOString(),reason:'HTML response contained no extractable title, description, page text, structured data, or resource links',editoriallyVerified:false};
+ }
  // Aggregator/listing pages are discovery surfaces, not sufficient evidence by
  // themselves. Follow one clearly labelled external official/application link
  // once, then use the primary page's facts for the draft.
