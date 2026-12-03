@@ -6,6 +6,7 @@ const {cleanText,cleanTitle,cleanSummary}=require('./editorial-text');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
 const {hasDocumentedToolFunction,isEditorialPage}=require('./tool-publication-evidence');
+const {assertPublicationContent}=require('./public-content-policy');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
 if(!Array.isArray(source.approved))throw Error('Manifest requires approved[]');
@@ -107,6 +108,7 @@ for(const entry of source.approved){
   const navigationTool=/jump to content|main menu|navigation|create account|log in|personal tools|toggle the table|page discussion|read edit view history|contents move to sidebar|search search/i.test(String(record.desc));
   if(excludedToolPage||genericToolKind||nonToolTitle||navigationTool)throw Error('Tool evidence is insufficient or page is navigation, article, profile or event: '+record.id);
  }
+ assertPublicationContent(category,record);
  const old=D[category].find(x=>x.id===record.id);
  const canonical=canonicalUrl(record[rule.field]);
  const matchingId=existingUrls.get(canonical);

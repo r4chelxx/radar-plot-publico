@@ -4,7 +4,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027: Applications Now Open",
     "org": "The Berlin Senate Department",
-    "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. Please apply online starting November 15th, 2026 until December 15th, 2026. Reporters Without Borders (RSF) Germany will once again invite journalists from countries with…",
+    "summary": "Recebe em Berlim jornalistas com ao menos três anos de experiência que trabalham em países com restrições à liberdade de imprensa. A edição de 2027 aceita inscrições até 15 de dezembro de 2026 e exige possibilidade de retorno ao país de residência após o programa.",
     "type": "Fellowship",
     "scope": "WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes.",
     "themes": [
@@ -22,7 +22,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
     "title": "Rest & Resilience Fellowship 2027",
     "org": "The taz Panter Foundation",
-    "summary": "Journalists at risk from abroad can apply for the \"Rest & Resilience” program, starting November 11th. The fellowship has been held by the taz Panter Foundation annually since 2015.",
+    "summary": "Oferece seis meses em Berlim a jornalistas profissionais estrangeiros em situação de risco por causa do trabalho. Exige inglês funcional, passaporte válido e possibilidade de retorno ao país de origem; a edição cadastrada recebe inscrições até 6 de dezembro de 2026.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -35,25 +35,6 @@ window.RADAR_PARTS.opportunities=[
     "status": "aberta",
     "rules": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
     "apply": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
-  },
-  {
-    "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-    "title": "Journalism, Media & Communication Training - Poynter",
-    "org": "The Poynter Institute",
-    "summary": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
-    "type": "Training",
-    "themes": [
-      "Gênero",
-      "Jornalismo"
-    ],
-    "scope": "Participants learn to find diverse sources, understand systemic barriers and get replay… September 9, 2025 Kerwin Speight $ 0.00 Free The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… Online Covering Vulnerable Sources: A Mental Health Reporting Project Webinar The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… May 20, 2025 Kerwin Speight $ 0.00 Free How can journalists effectively report on social isolation and loneliness?",
-    "fit": 6,
-    "deadline": "2027-01-08",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-    "eligibility": "parcial",
-    "status": "aberta",
-    "rules": "https://www.poynter.org/shop/",
-    "apply": "https://www.poynter.org/shop/"
   },
   {
     "id": "auto-83e4332c60dac292",
@@ -77,7 +58,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-88af5c980681b9a5",
     "title": "IJ4EU Impact Award",
     "org": "IJ4EU",
-    "summary": "IJ4EU (Investigative Journalism for Europe) is a fund supporting cross-border investigative journalism in and around the European Union. We provide grants to teams of journalists or news organisations in Europe investigating topics of public interest. IJ4EU’s mission is to strengthen the watchdog role of investigative journalism in Europe. Its purpose is to foster and strengthen collaboration among European journalists and newsrooms by providing them with grant funding, mentoring, training, expert support and networking opportunities. It also seeks to raise the value of and incentivise quality investigative journalism and build trust in the Fourth Estate. Our core activity is providing grants to cross-border investigative journalism . To date, the IJ4EU fund has disbursed more than €4 million in grants to high-impact, cross-border projects. In 2024/25, IJ4EU will allocate an additional €",
+    "summary": "Premia investigações jornalísticas transfronteiriças realizadas por equipes com integrantes em pelo menos dois países participantes do Creative Europe. A candidatura deve ser enviada em inglês; a edição cadastrada encerrou as inscrições em 1º de dezembro de 2026.",
     "type": "Award",
     "themes": [
       "Meio ambiente",
@@ -92,26 +73,6 @@ window.RADAR_PARTS.opportunities=[
     "status": "encerrada",
     "rules": "https://investigativejournalismforeu.net/faq/",
     "apply": "https://investigativejournalismforeu.net/faq/"
-  },
-  {
-    "id": "auto-d245cd20c8cc5461",
-    "title": "Journalism and Media Opportunities | LinkedIn",
-    "org": "Journalism and Media Opportunities",
-    "summary": "Journalism and Media Opportunities | 257,088 followers on LinkedIn. Journalism and Media Opportunities | We are a community of young and upcoming, seasoned and experienced journalists and media professionals, dedicated to helping each other succeed in this exciting and constantly evolving field. Whether you're interested in broadcast journalism, public relations, print journalism, or any of the other areas listed above, we've got you covered. As a member of our community, you'll have access to a wide range of resources designed to help you grow and improve in your career.",
-    "type": "internship",
-    "themes": [
-      "Meio ambiente",
-      "Jornalismo investigativo",
-      "Jornalismo"
-    ],
-    "scope": "The awards are open to content published in any African language, by anyone based anywhere on the continent.",
-    "fit": 7,
-    "deadline": "2027-01-18",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-    "eligibility": "parcial",
-    "status": "aberta",
-    "rules": "https://ke.linkedin.com/company/journalism-and-media-opportunities?trk=similar-pages",
-    "apply": "https://ke.linkedin.com/company/journalism-and-media-opportunities?trk=similar-pages"
   },
   {
     "id": "auto-bb0102a309c11199",
@@ -135,7 +96,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-af617f7cd9e07ba7",
     "title": "RSF Berlin Fellowship Program",
     "org": "Reporters Without Borders",
-    "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for their annual fellowship program.",
+    "summary": "Recebe jornalistas de países com restrições à liberdade de imprensa para uma residência anual em Berlim. A página oficial detalha duração, apoio oferecido e critérios da edição vigente.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
@@ -155,7 +116,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",
     "org": "Pulitzer Center",
-    "summary": "The Pulitzer Center Rainforest Reporting Grant provides project-based funding support to journalists reporting on tropical rainforests.",
+    "summary": "Financia projetos de jornalistas profissionais sobre florestas tropicais, com apoio vinculado à produção da reportagem. Consulte a chamada oficial para valores, formatos aceitos e requisitos da rodada vigente.",
     "type": "Grant",
     "themes": [
       "Meio ambiente",
@@ -195,7 +156,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "4f8d53a2e6da3256e22435b61f80122508e27a9d28bcdfdc7f06d59bc794afad",
     "title": "Pulitzer Center Ocean and Fisheries Reporting Grants",
     "org": "Pulitzer Center",
-    "summary": "The Pulitzer Center is offering Ocean and Fisheries Reporting Grants to ambitious reporting proposals from freelance and staff journalists fwho wish to report on vital ocean and fisheries issues.",
+    "summary": "Financia propostas de jornalistas freelancers ou contratados sobre oceanos e pesca. A chamada oficial informa os temas prioritários, despesas cobertas e condições da rodada.",
     "type": "Grant",
     "themes": [
       "Meio ambiente",
@@ -234,7 +195,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "56c9f54211495a3c7d4e6a24422c89255fef3865246e9683380ac2a22bd3e35b",
     "title": "Spencer Fellowship for Education Reporting",
     "org": "Columbia Journalism School",
-    "summary": "The Spencer Fellowship for Education Reporting is open to journalists and educators who want to develop and publish an ambitious long-form journalism project that advances public understanding of education. Four fellows will be selected for this yearlong program based at Columbia Journalism School. The fellowship combines study and research with advising from faculty experts at Columbia, Teachers College and elsewhere. Applications for the 2027-28 academic year are due by 11:59 p.m. Officially, the first day of the fellowship is at the end of August, when the new Master of Arts class convenes for orientation for the academic year. There are residential and non-residential fellowship options. Each fellow is matched with a full-time faculty mentor from the Journalism School. In addition, each fellow selects an outside content advisor from any academic department outside the Journalism Scho",
+    "summary": "Seleciona quatro jornalistas ou educadores para desenvolver, ao longo de um ano, um projeto jornalístico extenso sobre educação na Columbia Journalism School. Há modalidades residencial e não residencial.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -252,14 +213,14 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-dd02e3a4796ccaa2",
     "title": "California Health Equity Fellowship",
     "org": "USC Center for Health Journalism",
-    "summary": "Breadcrumb Home California Health Equity Fellowship Deadline to apply December 16, 2026 APPLY NOW Upcoming fellowship dates Fellowship: March–July 2027 In-person training: Week of March 15, 2027 Description Image Journalists spending time together during our 2026 California Health Equity Fellowship Week in March in Los Angeles.",
+    "summary": "Fellowship para jornalistas que investiguem desigualdades de saúde na Califórnia. A edição de 2027 prevê atividades entre março e julho e uma semana presencial de treinamento em Los Angeles.",
     "type": "Oportunidade editorial",
     "themes": [
       "Oportunidade editorial"
     ],
     "scope": "Não especificado",
     "deadline": "2026-12-16",
-    "deadlineStatus": "prazo extraído de metadado estruturado da fonte oficial; horário e condições devem ser conferidos na página",
+    "deadlineStatus": "16/12/2026; horário-limite não informado na página cadastrada",
     "eligibility": "parcial",
     "fit": 5,
     "status": "aberta",
@@ -271,7 +232,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://centerforhealthjournalism.org/fellowships-grants/california-fellowship",
     "apply": "https://centerforhealthjournalism.org/fellowships-grants/california-fellowship",
     "verified": "2026-11-15",
-    "desc": "Breadcrumb Home California Health Equity Fellowship Deadline to apply December 16, 2026 APPLY NOW Upcoming fellowship dates Fellowship: March–July 2027 In-person training: Week of March 15, 2027 Description Image Journalists spending time together during our 2026 California Health Equity Fellowship Week in March in Los Angeles.",
+    "desc": "Fellowship para jornalistas que investiguem desigualdades de saúde na Califórnia. A edição de 2027 prevê atividades entre março e julho e uma semana presencial de treinamento em Los Angeles.",
     "discoveryUrl": "https://centerforhealthjournalism.org/fellowships-grants/california-fellowship",
     "verificationHistory": [
       {
@@ -326,7 +287,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
     "title": "Knight-Wallace Fellowship (International Applicants)",
     "org": "Wallace House Center for Journalists",
-    "summary": "The Knight-Wallace Journalism Fellowships offer an academic year of study, collaborative learning and access to the resources of the University of Michigan for selected journalists to pursue ambitious journalism projects.",
+    "summary": "Oferece a jornalistas selecionados um ano acadêmico de estudo, colaboração e acesso aos recursos da Universidade de Michigan para desenvolver um projeto jornalístico ambicioso.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -344,7 +305,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "0fa208338a4bcde2366d9b583e4b5146aa53ad03993c853df2a6945051acceb1",
     "title": "Fund for Investigative Journalism seed and regular grants",
     "org": "Fund for Investigative Journalism",
-    "summary": "The Fund for Investigative Journalism provides grants and other support for reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact.",
+    "summary": "Concede financiamento inicial ou regular e apoio editorial a jornalistas que produzam investigações independentes, apartidárias e de interesse público.",
     "type": "grant",
     "themes": [
       "Jornalismo investigativo",
@@ -363,7 +324,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "1ce3ee0308c17d4729e3aa3c772a192ca488dde6407eb88cb91b5941437c1f01",
     "title": "The Gordon N. Fisher / Journalists for Human Rights Fellowship",
     "org": "Journalists for Human Rights",
-    "summary": "The Gordon N. Fisher / JHR Journalism Fellowship runs in tandem with the William Southam Journalism Fellowships. It offers one journalist from Sub-Saharan Africa or the Middle East a year of academic study at the University of Toronto.",
+    "summary": "Oferece a um jornalista da África Subsaariana ou do Oriente Médio um ano de estudos acadêmicos na Universidade de Toronto, em conjunto com as William Southam Journalism Fellowships.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
@@ -399,7 +360,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "2de5afaa39131e7ff861db2ee421b0f89093fb184f5519095b2b4da940402015",
     "title": "Equality Fund Global Journalism Fellowship 2026–2027",
     "org": "Equality Fund",
-    "summary": "The Equality Fund has launched its inaugural Global Journalism Fellowship, developed in partnership with Canadian Journalists for Free Expression (CJFE) and African Women in Media (AWiM).",
+    "summary": "Programa global de fellowship criado pelo Equality Fund em parceria com CJFE e African Women in Media. A chamada oficial informa público elegível, apoio oferecido e atividades previstas.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
@@ -437,7 +398,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810",
     "title": "Call for Proposals: Journalism Partnerships - Pluralism (2027)",
     "org": "European Commission",
-    "summary": "This call supports intermediary organisations that set up and distribute funds to news media in sectors of particular relevance to democracy, such as local and regional media, community media, investigative journalism, and public interest news. Projects are expected to start towards the end of 2027 and last 24 months.",
+    "summary": "Apoia organizações intermediárias que financiem mídia local, regional ou comunitária, jornalismo investigativo e notícias de interesse público. Os projetos devem durar 24 meses e começar no fim de 2027.",
     "type": "Grant",
     "themes": [
       "Jornalismo investigativo",
@@ -475,7 +436,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "293d94984420e56753951babff751db9ec0bfa21266971a89b9fcceda1102ff3",
     "title": "Human-Scale AI: Call for Proposals",
     "org": "Mozilla Foundation",
-    "summary": "Human-Scale AI: Call for Proposals - GFMD Escopo: Human-Scale AI: Call for Proposals - GFMD « Back to all Fundings Human-Scale AI: Call for Proposals Organisation: Mozilla Foundation Status: Open Type: Grant Theme: Artificial Intelligence (AI) Funding Size: $300,000 USD (potential maximum of $500,000) Deadline: 20/11/2026 Eligibility: Teams able to receive funding from a U.S.-based organisation Target region: Global Application language: English Mozilla Foundation is seeking seven projects that put Human-Scale AI into practice: bespoke, fit-for-purpose technology designed at the scale of the problem it’s meant to solve.. Prazo informado: 2026-11-20. Consulte a página oficial para confirmar elegibilidade, documentos e instruções de inscrição.",
+    "summary": "A Mozilla Foundation seleciona sete projetos de inteligência artificial concebidos na escala do problema que pretendem resolver. A chamada informa financiamento de US$ 300 mil, com máximo potencial de US$ 500 mil, para equipes aptas a receber recursos de uma organização dos EUA.",
     "type": "Grant",
     "themes": [
       "Meio ambiente"
@@ -488,13 +449,13 @@ window.RADAR_PARTS.opportunities=[
     "status": "encerrada",
     "rules": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
     "apply": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
-    "desc": "Human-Scale AI: Call for Proposals - GFMD Escopo: Human-Scale AI: Call for Proposals - GFMD « Back to all Fundings Human-Scale AI: Call for Proposals Organisation: Mozilla Foundation Status: Open Type: Grant Theme: Artificial Intelligence (AI) Funding Size: $300,000 USD (potential maximum of $500,000) Deadline: 20/11/2026 Eligibility: Teams able to receive funding from a U.S.-based organisation Target region: Global Application language: English Mozilla Foundation is seeking seven projects that put Human-Scale AI into practice: bespoke, fit-for-purpose technology designed at the scale of the problem it’s meant to solve.. Prazo informado: 2026-11-20. Consulte a página oficial para confirmar elegibilidade, documentos e instruções de inscrição."
+    "desc": "A Mozilla Foundation seleciona sete projetos de inteligência artificial concebidos na escala do problema que pretendem resolver. A chamada informa financiamento de US$ 300 mil, com máximo potencial de US$ 500 mil, para equipes aptas a receber recursos de uma organização dos EUA."
   },
   {
     "id": "523a861d21eafb5ed7c23e495938271fdad067bc512470e5c737419607d68d02",
     "title": "2026 ArcGIS StoryMaps Competition",
     "org": "Esri",
-    "summary": "Enter the 2026 ArcGIS StoryMaps Competition. Get competition details and find inspiration for your story in our online gallery.",
+    "summary": "Competição de narrativas produzidas no ArcGIS StoryMaps. A página oficial reúne categorias, critérios, prazo, regras de envio e uma galeria de trabalhos de referência.",
     "type": "Competition",
     "themes": [
       "Meio ambiente"
@@ -4559,7 +4520,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "mcgraw-fall26",
-    "summary": "Fora do pipeline: exige cidadania/residência ou tributação nos EUA.",
+    "summary": "Programa restrito a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos. Consulte a chamada oficial para confirmar as condições de participação.",
     "title": "McGraw Fellowship for Business Journalism — Fall 2026",
     "org": "McGraw Center / CUNY",
     "type": "Grant",
@@ -4578,7 +4539,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.mcgrawcenter.org/the-harold-w-mcgraw-jr-business-journalism-fellowships/",
     "apply": "https://www.mcgrawcenter.org/the-harold-w-mcgraw-jr-business-journalism-fellowships/",
     "verified": "2026-10-01",
-    "desc": "Fora do pipeline: exige cidadania/residência ou tributação nos EUA."
+    "desc": "Programa restrito a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos. Consulte a chamada oficial para confirmar as condições de participação."
   },
   {
     "value": null,
@@ -5294,7 +5255,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "icfj-staiger27",
-    "summary": "Prêmio de jornalismo investigativo associado à rede OCCRP.",
+    "summary": "Prêmio de US$ 5 mil para reportagens investigativas produzidas por jornalistas afiliados à rede global da OCCRP. A edição cadastrada encerrou as inscrições em 15 de novembro de 2026.",
     "title": "Hans Staiger Investigative Reporting Award 2027",
     "org": "ICFJ + OCCRP",
     "type": "Grant",
@@ -5311,7 +5272,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.icfj.org/our-work/hans-staiger-investigative-reporting-award",
     "apply": "https://www.icfj.org/our-work/hans-staiger-investigative-reporting-award",
     "verified": "2026-10-02",
-    "desc": "Chamada 2027 exclusiva para jornalistas afiliados à rede global da OCCRP. O prêmio é de US$5 mil e recebe candidaturas até 15/11/2026, ; exige vínculo com a rede OCCRP."
+    "desc": "Prêmio de US$ 5 mil para reportagens investigativas produzidas por jornalistas afiliados à rede global da OCCRP. A edição cadastrada encerrou as inscrições em 15 de novembro de 2026."
   },
   {
     "value": null,

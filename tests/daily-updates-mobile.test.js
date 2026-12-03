@@ -35,5 +35,5 @@ test('mobile sticky header is opaque and scripts have a fresh cache version',()=
  const css=fs.readFileSync('styles.css','utf8'),index=fs.readFileSync('index.html','utf8');
  assert(css.includes('header{background:var(--bg)}'));
  assert(css.includes('header{display:grid;grid-template-columns:'));
- assert(index.includes('app.js?v=20261023-daily-mobile-2'));
+ assert(index.includes('app.js?v=20261202-conteudo-filtros'));
 });
