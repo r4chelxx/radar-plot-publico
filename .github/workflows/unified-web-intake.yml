@@ -121,6 +121,9 @@ jobs:
           node --check scripts/build-editorial-record-drafts.js
           node --check scripts/validate-editorial-record-drafts.js
           node --check scripts/editorial-page-evidence.js
+          node --check data/opportunities.js
+          node --check data/datasets.js
+          node --check data/tools.js
           node --check scripts/inspect-lead-pages.js
           node --check scripts/google-news-link.js
           node - <<'NODE'
