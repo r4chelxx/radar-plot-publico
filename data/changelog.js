@@ -1,23 +1,190 @@
+Warning: truncated output (original token count: 45555)
+Total output lines: 4814
+
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
-{
-  "date": "2026-12-02",
-  "type": "produto",
-  "title": "Filtros combináveis e revisão dos textos públicos",
-  "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
-},
-{
-  "date": "2026-12-02",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-02",
-  "items": [
-    {
-      "id": "auto-26bf7fe0b4f71e85",
-      "title": "ClimateSET"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: ClimateSET."
-}, 
+  {
+    "date": "2026-12-02",
+    "type": "produto",
+    "title": "Filtros combináveis e revisão dos textos públicos",
+    "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
+  },
+  {
+    "date": "2026-12-02",
+    "type": "ferramentas",
+    "title": "Ferramentas e recursos incluídos — 2026-12-02",
+    "items": [
+      {
+        "id": "auto-26bf7fe0b4f71e85",
+        "title": "ClimateSET"
+      },
+      {
+        "id": "bellingcat-4cat",
+        "title": "4CAT"
+      },
+      {
+        "id": "bellingcat-adsb-exchange",
+        "title": "ADS-B Exchange"
+      },
+      {
+        "id": "bellingcat-atlos",
+        "title": "Atlos"
+      },
+      {
+        "id": "bellingcat-deep-sea-mining-watch",
+        "title": "Deep-Sea Mining Watch"
+      },
+      {
+        "id": "bellingcat-f4map",
+        "title": "F4Map"
+      },
+      {
+        "id": "bellingcat-f5bot",
+        "title": "F5Bot"
+      },
+      {
+        "id": "bellingcat-geonames",
+        "title": "GeoNames"
+      },
+      {
+        "id": "bellingcat-gephi",
+        "title": "Gephi"
+      },
+      {
+        "id": "bellingcat-hunchly",
+        "title": "Hunchly"
+      },
+      {
+        "id": "bellingcat-mapchecking",
+        "title": "MapChecking"
+      },
+      {
+        "id": "bellingcat-osm-search",
+        "title": "Bellingcat OpenStreetMap Search"
+      },
+      {
+        "id": "bellingcat-shadow-finder",
+        "title": "Bellingcat Shadow Finder"
+      },
+      {
+        "id": "bellingcat-shadowmap",
+        "title": "ShadowMap"
+      },
+      {
+        "id": "bellingcat-skyfi",
+        "title": "SkyFi"
+      },
+      {
+        "id": "geohints",
+        "title": "GeoHints"
+      },
+      {
+        "id": "indicator-mobile-app-investigation-guide",
+        "title": "Indicator — 27 dicas para investigar aplicativos móveis"
+      },
+      {
+        "id": "indicator-usc-osint-tips",
+        "title": "Indicator — 28 ferramentas e dicas de OSINT"
+      },
+      {
+        "id": "kit-carbondate",
+        "title": "CarbonDate"
+      },
+      {
+        "id": "kit-ckan",
+        "title": "CKAN"
+      },
+      {
+        "id": "kit-cytoscape",
+        "title": "Cytoscape"
+      },
+      {
+        "id": "kit-dataplotly",
+        "title": "DataPlotly"
+      },
+      {
+        "id": "kit-dedupelist",
+        "title": "DeDupeList"
+      },
+      {
+        "id": "kit-glovis",
+        "title": "GloVis"
+      },
+      {
+        "id": "kit-infogram",
+        "title": "Infogram"
+      },
+      {
+        "id": "kit-infranodus",
+        "title": "InfraNodus"
+      },
+      {
+        "id": "kit-n8n",
+        "title": "n8n"
+      },
+      {
+        "id": "kit-neo4j",
+        "title": "Neo4j"
+      },
+      {
+        "id": "kit-opendronemap",
+        "title": "OpenDroneMap"
+      },
+      {
+        "id": "kit-orange",
+        "title": "Orange Data Mining"
+      },
+      {
+        "id": "kit-pdfplumber",
+        "title": "pdfplumber"
+      },
+      {
+        "id": "kit-pdftables",
+        "title": "PDFTables"
+      },
+      {
+        "id": "kit-visidata",
+        "title": "VisiData"
+      },
+      {
+        "id": "kit-voyant-tools",
+        "title": "Voyant Tools"
+      },
+      {
+        "id": "kit-google-earth-studio",
+        "title": "Google Earth Studio"
+      },
+      {
+        "id": "kit-metabase",
+        "title": "Metabase"
+      },
+      {
+        "id": "kit-colorbrewer",
+        "title": "ColorBrewer 2.0"
+      },
+      {
+        "id": "kit-jupyter",
+        "title": "Jupyter"
+      },
+      {
+        "id": "kit-qgis2threejs",
+        "title": "Qgis2threejs"
+      },
+      {
+        "id": "kit-kumu",
+        "title": "Kumu"
+      },
+      {
+        "id": "spot-osm-search",
+        "title": "Spot"
+      },
+      {
+        "id": "suncalc",
+        "title": "SunCalc"
+      }
+    ],
+    "detail": "41 novos registros conferidos a partir do Kit de Jornalismo de Dados, do Bellingcat e do Indicator. Cada ficha descreve a função, a fonte e as limitações verificáveis."
+  },
   {
     "date": "2026-12-01",
     "type": "nova-oportunidade",
@@ -1678,1422 +1845,7 @@ window.RADAR_PARTS.changelog=[
       {
         "id": "guaraci-ibge-pnadc-trimestre4",
         "title": "PNAD Contínua · 4º trimestre"
-      },
-      {
-        "id": "guaraci-prf-acidentes-ocorrencias",
-        "title": "Acidentes em rodovias federais · ocorrências"
-      },
-      {
-        "id": "guaraci-inca-rhc",
-        "title": "Registros Hospitalares de Câncer"
-      },
-      {
-        "id": "guaraci-mgdi-samu",
-        "title": "MGDI — SAMU 192 · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-upa",
-        "title": "MGDI — UPA 24h · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-raps",
-        "title": "MGDI — RAPS · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-emulti",
-        "title": "MGDI — eMulti · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-academia-saude",
-        "title": "MGDI — Academia da Saúde · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-saude-bucal",
-        "title": "MGDI — Saúde bucal · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-telessaude",
-        "title": "MGDI — Telessaúde · indicadores"
-      },
-      {
-        "id": "guaraci-educacao-saude-pet-saude",
-        "title": "PET-Saúde — Projetos e bolsas do Programa de Educação pelo Trabalho para a Saúde"
-      },
-      {
-        "id": "guaraci-educacao-saude-sig-residencia-medica",
-        "title": "Residência médica — Programas e bolsas de residência médica por instituição"
-      },
-      {
-        "id": "guaraci-educacao-saude-sig-residencia-area-profissional",
-        "title": "Residência em área profissional"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-acidentes-ofidicos",
-        "title": "Saúde indígena — SESAI · acidentes ofídicos"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-arboviroses",
-        "title": "Saúde indígena — SESAI · arboviroses"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-cobertura-vacinal",
-        "title": "Saúde indígena — SESAI · cobertura vacinal"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-covid19",
-        "title": "Saúde indígena — SESAI · Covid-19"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-demografico",
-        "title": "Saúde indígena — SESAI · cadastro demográfico"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-doencas-diarreicas-agudas",
-        "title": "Saúde indígena — SESAI · doenças diarreicas agudas"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-doencas-imunopreveniveis",
-        "title": "Saúde indígena — SESAI · doenças imunopreveníveis"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-doencas-respiratorias",
-        "title": "Saúde indígena — SESAI · doenças respiratórias"
-      },
-      {
-        "id": "guaraci-saude-indigena-sesai-doencas-zoonoticas",
-        "title": "Saúde indígena — SESAI · doenças zoonóticas"
-      },
-      {
-        "id": "guaraci-ibge-obitos-fetais-rc",
-        "title": "IBGE — Registro Civil: óbitos fetais"
-      },
-      {
-        "id": "guaraci-ibge-obitos-residencia-rc",
-        "title": "IBGE — Registro Civil: óbitos por residência"
-      },
-      {
-        "id": "guaraci-ibge-censo-obitos",
-        "title": "Censo: óbitos de moradores"
-      },
-      {
-        "id": "guaraci-ibge-censo-autismo",
-        "title": "Censo: diagnóstico de autismo"
-      },
-      {
-        "id": "guaraci-ibge-censo-dificuldade-funcional",
-        "title": "Censo: dificuldades funcionais"
-      },
-      {
-        "id": "guaraci-ibge-pnad-saude",
-        "title": "PNAD · suplemento de saúde"
-      },
-      {
-        "id": "guaraci-inpe-area-queimada-biomas",
-        "title": "Área queimada por bioma"
-      },
-      {
-        "id": "guaraci-inpe-sisam",
-        "title": "SISAM · qualidade do ar modelada"
-      },
-      {
-        "id": "guaraci-mgdi-cancer-colo-mama",
-        "title": "MGDI — Câncer de colo e mama · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-cirurgias-especialistas",
-        "title": "MGDI — Agora Tem Especialistas · cirurgias"
-      },
-      {
-        "id": "guaraci-mgdi-equidade",
-        "title": "MGDI — Equidade · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-residencias-saude",
-        "title": "MGDI — Pró-Residência · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-rnds",
-        "title": "MGDI — RNDS · indicadores"
-      },
-      {
-        "id": "guaraci-mgdi-saude-bucal-fluoretacao",
-        "title": "MGDI — Saúde bucal e fluoretação · indicadores"
-      },
-      {
-        "id": "guaraci-ibge-pam-lavouras",
-        "title": "IBGE — PAM · lavouras"
-      },
-      {
-        "id": "guaraci-ibge-ppm-rebanhos",
-        "title": "IBGE — PPM · rebanhos"
-      },
-      {
-        "id": "guaraci-ibge-ppm-aquicultura",
-        "title": "IBGE — PPM · aquicultura"
-      },
-      {
-        "id": "guaraci-ibge-ppm-producao-animal",
-        "title": "IBGE — PPM · produção de origem animal"
-      },
-      {
-        "id": "guaraci-ibge-pevs-extracao-vegetal",
-        "title": "IBGE — PEVS · extração vegetal"
-      },
-      {
-        "id": "guaraci-ibge-pevs-silvicultura",
-        "title": "IBGE — PEVS · silvicultura"
-      },
-      {
-        "id": "guaraci-ibge-censo-agro-2017-agrotoxicos",
-        "title": "Censo Agro 2017 · agrotóxicos"
-      },
-      {
-        "id": "guaraci-ibge-censo-agro-2017-estabelecimentos",
-        "title": "Censo Agro 2017 · estabelecimentos"
-      },
-      {
-        "id": "guaraci-ibge-censo-agro-2017-produtor",
-        "title": "Censo Agro 2017 · produtor"
-      },
-      {
-        "id": "guaraci-ibge-censo-rendimento",
-        "title": "Censo: rendimento do trabalho"
-      },
-      {
-        "id": "guaraci-ibge-censo-frequencia-escolar",
-        "title": "Censo: frequência escolar"
-      },
-      {
-        "id": "guaraci-ibge-censo-fecundidade",
-        "title": "Censo: filhos tidos nascidos vivos"
-      },
-      {
-        "id": "guaraci-anvisa-hemoprod",
-        "title": "ANVISA · Hemoprod"
-      },
-      {
-        "id": "guaraci-anvisa-nucleos-seguranca-paciente",
-        "title": "ANVISA · núcleos de segurança do paciente"
-      },
-      {
-        "id": "guaraci-anvisa-produtos-saude-registrados",
-        "title": "ANVISA · produtos para saúde registrados"
-      },
-      {
-        "id": "guaraci-anvisa-produtos-saude-modelos",
-        "title": "ANVISA · produtos para saúde, modelos"
-      },
-      {
-        "id": "guaraci-anvisa-produtos-irregulares",
-        "title": "ANVISA · produtos irregulares"
-      },
-      {
-        "id": "guaraci-ibama-rapp-emissoes-atmosfericas",
-        "title": "IBAMA · RAPP, emissões atmosféricas"
-      },
-      {
-        "id": "guaraci-ibama-rapp-efluentes-liquidos",
-        "title": "IBAMA · RAPP, efluentes líquidos"
-      },
-      {
-        "id": "guaraci-senappen-sisdepen",
-        "title": "SISDEPEN · sistema prisional"
-      },
-      {
-        "id": "guaraci-isp-rj-delegacias-mensal",
-        "title": "ISP-RJ · delegacias"
-      },
-      {
-        "id": "guaraci-isp-rj-municipios-mensal",
-        "title": "ISP-RJ · municípios"
-      },
-      {
-        "id": "guaraci-cgu-novo-bolsa-familia",
-        "title": "Novo Bolsa Família · pagamentos"
-      },
-      {
-        "id": "guaraci-cgu-bpc",
-        "title": "BPC · pagamentos"
-      },
-      {
-        "id": "guaraci-cgu-despesas-execucao",
-        "title": "Despesas executadas da União"
-      },
-      {
-        "id": "guaraci-cgu-transferencias",
-        "title": "Transferências de recursos da União"
-      },
-      {
-        "id": "guaraci-cgu-emendas-parlamentares",
-        "title": "Emendas parlamentares"
-      },
-      {
-        "id": "guaraci-ibge-munic",
-        "title": "MUNIC 2024 · perfil dos municípios"
-      },
-      {
-        "id": "guaraci-ibge-projecoes-populacao-2024",
-        "title": "IBGE — Projeções da população · revisão 2024"
-      },
-      {
-        "id": "guaraci-mapbiomas-cobertura-municipios",
-        "title": "MapBiomas · cobertura e uso da terra"
-      },
-      {
-        "id": "guaraci-mapbiomas-vegetacao-secundaria-municipios",
-        "title": "MapBiomas · vegetação secundária"
-      },
-      {
-        "id": "guaraci-mdhc-ligue180",
-        "title": "Ligue 180 — Atendimentos da Central de Atendimento à Mulher por semestre, de 2020 a 1S2024, com perfil de vítima e suspeito"
-      },
-      {
-        "id": "guaraci-mma-unidades-conservacao",
-        "title": "CNUC · unidades de conservação"
-      },
-      {
-        "id": "guaraci-mma-especies-ameacadas",
-        "title": "MMA · espécies ameaçadas"
-      },
-      {
-        "id": "guaraci-inss-cat",
-        "title": "INSS · comunicações de acidente de trabalho"
-      },
-      {
-        "id": "guaraci-inss-beneficios-concedidos",
-        "title": "INSS · benefícios concedidos"
-      },
-      {
-        "id": "guaraci-inss-beneficios-mantidos",
-        "title": "INSS · benefícios mantidos / INSS · benefícios cessados"
-      },
-      {
-        "id": "guaraci-inss-beneficios-indeferidos",
-        "title": "INSS · benefícios indeferidos"
-      },
-      {
-        "id": "guaraci-senatran-renaest",
-        "title": "RENAEST · acidentes de trânsito"
-      },
-      {
-        "id": "guaraci-bndes-operacoes-financiamento",
-        "title": "BNDES · operações de financiamento"
-      },
-      {
-        "id": "guaraci-bndes-desembolsos-mensais",
-        "title": "BNDES · desembolsos mensais"
-      },
-      {
-        "id": "guaraci-mapa-agrofit",
-        "title": "MAPA · AGROFIT, agrotóxicos registrados"
-      },
-      {
-        "id": "guaraci-mapa-sif",
-        "title": "MAPA · Serviço de Inspeção Federal"
-      },
-      {
-        "id": "guaraci-mapa-sipeagro",
-        "title": "MAPA · SIPEAGRO"
-      },
-      {
-        "id": "guaraci-recife-dengue",
-        "title": "Recife · dengue / Recife · chikungunya / Recife · zika"
-      },
-      {
-        "id": "guaraci-poa-gercon-consultas",
-        "title": "Porto Alegre · GERCON, consultas especializadas"
-      },
-      {
-        "id": "guaraci-mg-hanseniase",
-        "title": "Minas Gerais · hanseníase"
-      },
-      {
-        "id": "guaraci-mg-aids-hiv",
-        "title": "Minas Gerais · aids e HIV"
-      },
-      {
-        "id": "guaraci-mg-tuberculose",
-        "title": "Minas Gerais · tuberculose"
-      },
-      {
-        "id": "guaraci-mg-acidentes-transporte",
-        "title": "Minas Gerais · óbitos por acidentes de transporte"
-      },
-      {
-        "id": "guaraci-ibge-ipca-serie",
-        "title": "IPCA · série nacional"
-      },
-      {
-        "id": "guaraci-ibge-inpc-serie",
-        "title": "INPC · série nacional"
-      },
-      {
-        "id": "guaraci-ibge-ipca15-serie",
-        "title": "IPCA-15 · série nacional"
-      },
-      {
-        "id": "guaraci-ibge-munic-edicoes",
-        "title": "MUNIC · edições de 2018 a 2025"
-      },
-      {
-        "id": "guaraci-ibge-estadic",
-        "title": "ESTADIC · perfil dos estados"
-      },
-      {
-        "id": "guaraci-ibge-munic-saneamento",
-        "title": "MUNIC · suplementos de saneamento básico"
-      },
-      {
-        "id": "guaraci-seade-obitos-sp-serie",
-        "title": "SEADE · óbitos de SP, série histórica"
-      },
-      {
-        "id": "guaraci-seade-obitos-sp-ano-corrente",
-        "title": "SEADE · óbitos de SP, ano corrente"
-      },
-      {
-        "id": "guaraci-seade-nascidos-vivos-sp-serie",
-        "title": "SEADE · nascidos vivos de SP, série histórica"
-      },
-      {
-        "id": "guaraci-seade-nascidos-vivos-sp-ano-corrente",
-        "title": "SEADE · nascidos vivos de SP, ano corrente"
-      },
-      {
-        "id": "guaraci-seade-mortalidade-geral-sp",
-        "title": "SEADE · mortalidade geral de SP"
-      },
-      {
-        "id": "guaraci-seade-mortalidade-infantil-sp",
-        "title": "SEADE · mortalidade infantil de SP"
-      },
-      {
-        "id": "guaraci-seade-esperanca-vida-sp",
-        "title": "SEADE · esperança de vida de SP"
-      },
-      {
-        "id": "guaraci-seade-fecundidade-sp",
-        "title": "SEADE · fecundidade de SP"
-      },
-      {
-        "id": "guaraci-seade-saude-painel-sp",
-        "title": "SEADE · painel de saúde de SP"
-      },
-      {
-        "id": "guaraci-seade-ipvs-2022",
-        "title": "SEADE · IPVS 2022"
-      },
-      {
-        "id": "guaraci-seade-ipvs-2010",
-        "title": "SEADE · IPVS 2010"
-      },
-      {
-        "id": "guaraci-ses-go-mapa-leitos",
-        "title": "SES-GO · mapa de leitos"
-      },
-      {
-        "id": "guaraci-ses-go-dengue",
-        "title": "SES-GO · dengue"
-      },
-      {
-        "id": "guaraci-ses-go-zika-chikungunya",
-        "title": "SES-GO · zika e chikungunya"
-      },
-      {
-        "id": "guaraci-ses-go-arboviroses-internacao",
-        "title": "SES-GO · internações por arboviroses"
-      },
-      {
-        "id": "guaraci-ses-go-srag",
-        "title": "SES-GO · síndrome respiratória aguda grave"
-      },
-      {
-        "id": "guaraci-ses-go-sindrome-gripal",
-        "title": "SES-GO · síndrome gripal"
-      },
-      {
-        "id": "guaraci-ses-go-mortalidade",
-        "title": "SES-GO · mortalidade"
-      },
-      {
-        "id": "guaraci-ses-go-hiv-aids",
-        "title": "SES-GO · HIV e aids"
-      },
-      {
-        "id": "guaraci-ses-go-sifilis",
-        "title": "SES-GO · sífilis"
-      },
-      {
-        "id": "guaraci-ses-go-hepatites",
-        "title": "SES-GO · hepatites virais"
-      },
-      {
-        "id": "guaraci-ses-go-tuberculose",
-        "title": "SES-GO · tuberculose"
-      },
-      {
-        "id": "guaraci-ses-go-hanseniase",
-        "title": "SES-GO · hanseníase"
-      },
-      {
-        "id": "guaraci-ses-go-regulacao-indicadores",
-        "title": "SES-GO · indicadores da regulação"
-      },
-      {
-        "id": "guaraci-ses-go-oncologia",
-        "title": "SES-GO · oncologia"
-      },
-      {
-        "id": "guaraci-iarc-ci5-xii",
-        "title": "IARC · incidência de câncer em cinco continentes, vol. XII"
-      },
-      {
-        "id": "guaraci-sb-brasil-1996",
-        "title": "SB Brasil · levantamento de 1996"
-      },
-      {
-        "id": "guaraci-pnds-2006",
-        "title": "PNDS · Pesquisa Nacional de Demografia e Saúde 2006"
-      },
-      {
-        "id": "guaraci-covitel-2022",
-        "title": "Covitel · inquérito de 2022"
-      },
-      {
-        "id": "guaraci-covitel-2023",
-        "title": "Covitel · inquérito de 2023"
-      },
-      {
-        "id": "guaraci-cetic-tic-saude-estabelecimentos",
-        "title": "Cetic.br · TIC Saúde, estabelecimentos"
-      },
-      {
-        "id": "guaraci-cetic-tic-domicilios",
-        "title": "Cetic.br · TIC Domicílios"
-      },
-      {
-        "id": "govteca-catalogo-interesse-publico",
-        "title": "Govteca — catálogo de painéis, bases e serviços de interesse público",
-        "detail": "Catálogo independente de painéis, observatórios, bases e serviços públicos brasileiros, organizado por tema, território e origem institucional. Cada ficha encaminha ao mantenedor do recurso."
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Aforamento e Acervo do TJBA; Atlas do Desenvolvimento Humano no Brasil; Balneabilidade SC (IMA); BDQueimadas (INPE); CadSUAS - Consulta Externa; Cesta Básica Nacional (DIEESE); CicloMapa; Conecta PNE; Consulta de Estabelecimentos do CNES; Contas Públicas do Brasil; Cota Parlamentar: pesquisa de despesas (Câmara dos Deputados); Cotações da CEAGESP; DadosJusBr; DataViva; De Olho no Luz para Todos; Despesas por Fornecedor (TCE-SP); Estatísticas do Censo Escolar (Inep); Estatísticas do Simples Nacional e do MEI; Farol TCE/SC; Geo ONTL (Geoportal da Infra S.A.); GeoInfo Embrapa; GeoPB; HabitaSAMPA Mapa; Histórico da Operação (ONS); IEPS Data; Impostômetro; Índice Firjan de Gestão Fiscal (IFGF); InfoDengue; Infosiga SP; ISP Visualização; Mapa Cadastral de Curitiba (GeoCuritiba); Mapa da Desigualdade 2025 (São Paulo); Mapa das Parcerias (São Paulo Parcerias); Mapa de Acesso a Oportunidades (Ipea); Mapa de Empresas; Mapa de Obras do DER-MG; Mapa Nacional da Violência de Gênero; Mapas da (In)justiça; Mapeamento Nacional de Conflitos pela Terra e Moradia; Monitor de Secas do Brasil; Monitor Legislativo de Proposições (OLB); Municípios e Saneamento; Óbitos no Trânsito Brasileiro (ONSV); Obras Abertas; Observa Infância Viva (Fortaleza); ObservaDH - Observatório Nacional dos Direitos Humanos; ObservaMOB: Observatório de Mobilidade de Porto Alegre; Observatório Agro Catarinense; Observatório da Criança e do Adolescente; Observatório da Prevenção e da Erradicação do Trabalho Infantil (SmartLab); Observatório da Segurança Pública do Espírito Santo; Observatório da Transição Energética; Observatório de Dados de Energia do Piauí; Observatório Digital da Socioeducação (IASES-ES); Observatório do Cadastro Único; Observatório Socioassistencial de Ji-Paraná; Observatório Terras Quilombolas; Painéis do Programa Devolve ICMS (RS); Painel CNT de Acidentes Rodoviários; Painel de Controle (TCE-ES); Painel de Dados da Ouvidoria Nacional de Direitos Humanos; Painel de Dados da Regulação (SES-RS); Painel de Monitoramento do Plano Estadual de Educação (SEE-MG); Painel de Monitoramento do PNE (Inep); Painel Dinâmico da Fiscalização do Abastecimento; Painel Dinâmico de Preços de Combustíveis e Derivados do Petróleo; Painel do Obrasgov.br; Painel do Orçamento Federal; Painel do Zoneamento Agrícola de Risco Climático (Zarc); Painel Público do Cadastro Nacional de Pessoas Desaparecidas (CNPD); Painel Saneamento Brasil; Painel Transparência Obras Públicas (Belo Horizonte); Portal da Transparência do Recife; Portal dos Mananciais (Sabesp); Portal Hidrológico do Ceará; Primeira Infância em Dados; Radar Nacional da Transparência Pública; Ranking Siconfi; Rede de Atendimento em Direitos Humanos de São Paulo; Resultados (TSE); Sampa+Rural; SAPL da Câmara Municipal de Fortaleza; SAR: Sistema de Acompanhamento de Reservatórios (ANA); Seade Trabalho; SIOPE: Situação de cumprimento dos indicadores constitucionais; SmartLab: Observatório da Erradicação do Trabalho Escravo; SPLegis (Câmara Municipal de São Paulo); Terras Indígenas no Brasil; TomeConta; Mpox — Casos notificados de mpox; SRAG — bancos anuais; SRAG: banco histórico 2009-2012; SRAG: banco histórico 2013-2018; ESAVI — Eventos adversos pós-vacinação; Insumos estratégicos de vacinação; Febre amarela, epizootias; Estabelecimentos de saúde; Tipos de unidade de saúde; SISAGUA — Vigilância — parâmetros básicos; SISAGUA — Controle semestral; SISAGUA — Carros-pipa — população atendida; SISAGUA — Carros-pipa — procedência da água; SISAGUA — Controle mensal — demais parâmetros; SISAGUA — Controle mensal — infraestrutura operacional; SISAGUA — Controle mensal — plano de amostragem; SISAGUA — População abastecida; SISAGUA — Tratamento de água — cadastro; SISAGUA — Vigilância — cianobactérias e cianotoxinas; SISAGUA — Vigilância — demais parâmetros; ANVISA — VigiMed: notificações; ANVISA — VigiMed: medicamentos; ANVISA — VigiMed: reações; ANVISA — Tecnovigilância; ANVISA — Hemovigilância; ANVISA — Medicamentos registrados; ANVISA — CMED: preços de medicamentos; ANVISA — CMED: preços para compras públicas; Tuberculose na saúde indígena; ENANI-2019 — Inquérito nacional de alimentação e nutrição infantil, microdados com 26 bancos imputados; Saúde indígena — Atendimentos da SESAI; Saúde indígena — Recursos humanos da SESAI; Saúde indígena — Esgotamento sanitário em aldeias; Saúde indígena — Gerenciamento de resíduos sólidos; Saúde indígena — Fornecimento e qualidade da água; Saúde indígena — Habilitação e recebimento de incentivo; Saúde indígena — Vigilância alimentar e nutricional indígena; Saúde indígena — Acompanhamento gestacional (SIASI); Saúde indígena — Módulo de morbidades (SIASI); Saúde indígena — Saúde bucal — ficha 3; Saúde indígena — Saúde bucal — ficha 4; Saúde indígena — Saúde bucal — ficha 7; Saúde indígena — Covid-19 em povos indígenas; Atenção primária — PMMB, consolidado; Atenção primária — PMMB, relação nominal de ativos; Atenção primária — PMMB — série histórica; Atenção primária — PMMB, coparticipação; Atenção primária — PMMB Especialista, consolidado; Atenção primária — PMMB Especialista, relação nominal de ativos; Atenção primária — PMMB Especialista, série histórica; Atenção primária — Cadastro vinculado ao Previne Brasil; Atenção primária — Indicador de desempenho do Previne Brasil; Hospitais e leitos; Ocupação hospitalar — Covid-19; Unidades básicas de saúde; ApuraSUS — Apuração e gestão de custos do SUS; Contribuições em consultas públicas; Controle de demandas da CONITEC; Tecnologias e diretrizes; Sisvan · arquivos anuais; DAF — Estoque de medicamentos (BNAFAR/Hórus); Educação em saúde (PVC); IBGE — População estimada; IBGE — População por idade e sexo (Censo); IBGE — PIB dos municípios; IBGE — Nascidos vivos (registro civil); IBGE — Óbitos (registro civil); IBGE — Área territorial e densidade; IBGE — Casamentos (registro civil); IBGE — Divórcios (registro civil); IBGE — Saneamento: abastecimento de água (Censo); IBGE — Saneamento: esgotamento sanitário (Censo); IBGE — Saneamento: destino do lixo (Censo); POWER — Temperatura, radiação solar e vento; FIRMS — Focos de incêndio detectados por satélite; CETESB QUALAR — Índice horário de qualidade do ar por estação, últimas 48 horas (não é concentração) / CETESB · estações de monitoramento; MonitorAr — Concentração horária de poluentes e meteorologia das redes estaduais de qualidade do ar, desde 2022; Atenção primária — SIAPS · atendimento individual; Vigitel — Inquérito telefônico de fatores de risco para doenças crônicas nas capitais, microdados com peso, 2006 a 2024; Comercialização de agrotóxicos; Farmácia Popular · indicadores; Repasses fundo a fundo (FNS); PNS — Pesquisa Nacional de Saúde, microdados de 2013 e 2019; PeNSE — Pesquisa Nacional de Saúde do Escolar, microdados de 2012 a 2024; POF 2017-2018 — Pesquisa de Orçamentos Familiares, microdados com consumo alimentar e despesas; Censo: cor ou raça, sexo e idade; Censo: alfabetização; Censo: população indígena; Censo: população quilombola; Censo: adensamento domiciliar; Censo: material das paredes; Censo: pessoas com deficiência; PNAD Contínua · visita 1; PNAD Contínua · visita 5; PNAD Contínua · 1º trimestre; PNAD Contínua · 2º trimestre; PNAD Contínua · 3º trimestre; PNAD Contínua · 4º trimestre; Acidentes em rodovias federais · ocorrências; Registros Hospitalares de Câncer; MGDI — SAMU 192 · indicadores; MGDI — UPA 24h · indicadores; MGDI — RAPS · indicadores; MGDI — eMulti · indicadores; MGDI — Academia da Saúde · indicadores; MGDI — Saúde bucal · indicadores; MGDI — Telessaúde · indicadores; PET-Saúde — Projetos e bolsas do Programa de Educação pelo Trabalho para a Saúde; Residência médica — Programas e bolsas de residência médica por instituição; Residência em área profissional; Saúde indígena — SESAI · acidentes ofídicos; Saúde indígena — SESAI · arboviroses; Saúde indígena — SESAI · cobertura vacinal; Saúde indígena — SESAI · Covid-19; Saúde indígena — SESAI · cadastro demográfico; Saúde indígena — SESAI · doenças diarreicas agudas; Saúde indígena — SESAI · doenças imunopreveníveis; Saúde indígena — SESAI · doenças respiratórias; Saúde indígena — SESAI · doenças zoonóticas; IBGE — Registro Civil: óbitos fetais; IBGE — Registro Civil: óbitos por residência; Censo: óbitos de moradores; Censo: diagnóstico de autismo; Censo: dificuldades funcionais; PNAD · suplemento de saúde; Área queimada por bioma; SISAM · qualidade do ar modelada; MGDI — Câncer de colo e mama · indicadores; MGDI — Agora Tem Especialistas · cirurgias; MGDI — Equidade · indicadores; MGDI — Pró-Residência · indicadores; MGDI — RNDS · indicadores; MGDI — Saúde bucal e fluoretação · indicadores; IBGE — PAM · lavouras; IBGE — PPM · rebanhos; IBGE — PPM · aquicultura; IBGE — PPM · produção de origem animal; IBGE — PEVS · extração vegetal; IBGE — PEVS · silvicultura; Censo Agro 2017 · agrotóxicos; Censo Agro 2017 · estabelecimentos; Censo Agro 2017 · produtor; Censo: rendimento do trabalho; Censo: frequência escolar; Censo: filhos tidos nascidos vivos; ANVISA · Hemoprod; ANVISA · núcleos de segurança do paciente; ANVISA · produtos para saúde registrados; ANVISA · produtos para saúde, modelos; ANVISA · produtos irregulares; IBAMA · RAPP, emissões atmosféricas; IBAMA · RAPP, efluentes líquidos; SISDEPEN · sistema prisional; ISP-RJ · delegacias; ISP-RJ · municípios; Novo Bolsa Família · pagamentos; BPC · pagamentos; Despesas executadas da União; Transferências de recursos da União; Emendas parlamentares; MUNIC 2024 · perfil dos municípios; IBGE — Projeções da população · revisão 2024; MapBiomas · cobertura e uso da terra; MapBiomas · vegetação secundária; Ligue 180 — Atendimentos da Central de Atendimento à Mulher por semestre, de 2020 a 1S2024, com perfil de vítima e suspeito; CNUC · unidades de conservação; MMA · espécies ameaçadas; INSS · comunicações de acidente de trabalho; INSS · benefícios concedidos; INSS · benefícios mantidos / INSS · benefícios cessados; INSS · benefícios indeferidos; RENAEST · acidentes de trânsito; BNDES · operações de financiamento; BNDES · desembolsos mensais; MAPA · AGROFIT, agrotóxicos registrados; MAPA · Serviço de Inspeção Federal; MAPA · SIPEAGRO; Recife · dengue / Recife · chikungunya / Recife · zika; Porto Alegre · GERCON, consultas especializadas; Minas Gerais · hanseníase; Minas Gerais · aids e HIV; Minas Gerais · tuberculose; Minas Gerais · óbitos por acidentes de transporte; IPCA · série nacional; INPC · série nacional; IPCA-15 · série nacional; MUNIC · edições de 2018 a 2025; ESTADIC · perfil dos estados; MUNIC · suplementos de saneamento básico; SEADE · óbitos de SP, série histórica; SEADE · óbitos de SP, ano corrente; SEADE · nascidos vivos de SP, série histórica; SEADE · nascidos vivos de SP, ano corrente; SEADE · mortalidade geral de SP; SEADE · mortalidade infantil de SP; SEADE · esperança de vida de SP; SEADE · fecundidade de SP; SEADE · painel de saúde de SP; SEADE · IPVS 2022; SEADE · IPVS 2010; SES-GO · mapa de leitos; SES-GO · dengue; SES-GO · zika e chikungunya; SES-GO · internações por arboviroses; SES-GO · síndrome respiratória aguda grave; SES-GO · síndrome gripal; SES-GO · mortalidade; SES-GO · HIV e aids; SES-GO · sífilis; SES-GO · hepatites virais; SES-GO · tuberculose; SES-GO · hanseníase; SES-GO · indicadores da regulação; SES-GO · oncologia; IARC · incidência de câncer em cinco continentes, vol. XII; SB Brasil · levantamento de 1996; PNDS · Pesquisa Nacional de Demografia e Saúde 2006; Covitel · inquérito de 2022; Covitel · inquérito de 2023; Cetic.br · TIC Saúde, estabelecimentos; Cetic.br · TIC Domicílios; Govteca — catálogo de painéis, bases e serviços de interesse público."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "govteca-busca-lai",
-        "title": "Busca LAI"
-      },
-      {
-        "id": "govteca-e-cidadania-senado-federal",
-        "title": "e-Cidadania (Senado Federal)"
-      },
-      {
-        "id": "govteca-olho-vivo-sptrans",
-        "title": "Olho Vivo SPTrans"
-      },
-      {
-        "id": "govteca-participacao-assembleia-legislativa-de-minas-gerais",
-        "title": "Participação (Assembleia Legislativa de Minas Gerais)"
-      },
-      {
-        "id": "govteca-pesquisa-de-propostas-legislativas-camara-dos-deputados",
-        "title": "Pesquisa de Propostas Legislativas (Câmara dos Deputados)"
-      },
-      {
-        "id": "govteca-poa-transporte",
-        "title": "POA Transporte"
-      },
-      {
-        "id": "guaraci-orquestrador-dados-publicos",
-        "title": "Guaraci"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Busca LAI; e-Cidadania (Senado Federal); Olho Vivo SPTrans; Participação (Assembleia Legislativa de Minas Gerais); Pesquisa de Propostas Legislativas (Câmara dos Deputados); POA Transporte; Guaraci."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "fd84e850b51d43d439eea917135e10b90b79fedd62c5f808a56248c50fb77c50",
-        "title": "SA|AJP Investigative Journalism Grants (Southern Africa Accountability Journalism Project)"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SA|AJP Investigative Journalism Grants (Southern Africa Accountability Journalism Project)."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "be9e40b9672b7d79a68ce0c91d7c97b541c7e742d6681c8ed5f43e55e2401e5b",
-        "title": "Three.js"
-      },
-      {
-        "id": "c2ee2f71ce77c43a7a985d95d7cbaa66f179f6fdbc4424ac9f4d85441953b2a8",
-        "title": "Layer Cake"
-      },
-      {
-        "id": "d1d9f0e8c01b765eace5a461bb293de7d52b785ffc9cc6df2a3b0a40b3bde74f",
-        "title": "Selenium"
-      },
-      {
-        "id": "fb1f5945b6820ed90263a3164b11222cb5cbbd33823865ccd8e85e23468238a1",
-        "title": "MuckRock"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Three.js; Layer Cake; Selenium; MuckRock."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "b77b7b65d0138789940e5d01d95b6f6596c51d6330dde9858d501aa0b0cdfa24",
-        "title": "Resultados SINISA 2025"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Resultados SINISA 2025."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "c6759019fe5266bd71d3bafd3ed26a4886df16ed8d2af2cf05be2aab0fdbd3e4",
-        "title": "Buttondown"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Buttondown."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "56c9f54211495a3c7d4e6a24422c89255fef3865246e9683380ac2a22bd3e35b",
-        "title": "Spencer Fellowship for Education Reporting"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Spencer Fellowship for Education Reporting."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "auto-c1482ab524e0671e",
-        "title": "Tanzania - Demographic and Health Survey and Malaria Indicator Survey 2022"
-      },
-      {
-        "id": "auto-8729547975882e61",
-        "title": "Ethiopia - High Frequency Phone Survey 2020-2024"
-      },
-      {
-        "id": "auto-52f25ff193fed5e5",
-        "title": "World Bank Data Catalog"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Tanzania - Demographic and Health Survey and Malaria Indicator Survey 2022; Ethiopia - High Frequency Phone Survey 2020-2024; World Bank Data Catalog."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "auto-ce5d51ff262e14cd",
-        "title": "Beautiful Soup"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Beautiful Soup."
-  },
-  {
-    "date": "2026-11-16",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-16",
-    "items": [
-      {
-        "id": "68fedf64924894e13bb99abb21c12be64ecfb0387bc39c7acd2c64cd5949932f",
-        "title": "Figma: The collaborative canvas for design, code, and AI"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Figma: The collaborative canvas for design, code, and AI."
-  },
-  {
-    "date": "2026-11-15",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-11-15",
-    "items": [
-      {
-        "id": "auto-fff550a7465e8543",
-        "title": "Global Economic Monitor"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Global Economic Monitor."
-  },
-  {
-    "date": "2026-11-15",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-15",
-    "items": [
-      {
-        "id": "auto-393eaada993d30d1",
-        "title": "datasette-enrichments"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: datasette-enrichments."
-  },
-  {
-    "date": "2026-11-15",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-15",
-    "items": [
-      {
-        "id": "auto-dd02e3a4796ccaa2",
-        "title": "California Health Equity Fellowship"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: California Health Equity Fellowship."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "6530d95d514e0315a32b8d162d842176e19c0ef110d0dde9ac04122c78b6f56c",
-        "title": "Gênero e Número"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Gênero e Número."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "69113ed0b823c72b5e77e5a4dc488e18bb492814785734c71bb305b1b4ccade7",
-        "title": "Global Human Settlement - Datasets - European Commission"
-      },
-      {
-        "id": "deff0b3866c2aa499128f6ea642ccb9e9d57cb45189f04e3fc7f5d5fca596325",
-        "title": "Global Surface Water - Data Access"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Global Human Settlement - Datasets - European Commission; Global Surface Water - Data Access."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "733c36409f57a6d64b4eb49ac945a060082aa3ebc58f68ebc56d21824af048b3",
-        "title": "fedmatch"
-      },
-      {
-        "id": "87d587fb19392bb7866daeeb6b83219beda45f46b058d876c647f27e3e0253d4",
-        "title": "Python Record Linkage Toolkit"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: R; Python Record Linkage Toolkit."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "b45070e9d4dabfb55eb4edbe6a851ffcd200473f6429555a374f7c0ac7db3e88",
-        "title": "Knight-Wallace Fellowship at the University of Michigan – Grants for Journalists"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship at the University of Michigan &#8211; Grants for Journalists."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "483c5944a10521dde5f808f0c5a7f8905fcf5f0d7041f337d200f27096fecbc5",
-        "title": "The AI analytics platform"
-      },
-      {
-        "id": "78b7a11294f5e332bf8ed33d08a8d7151c67f4de4588753cb629a48375d6c337",
-        "title": "TabulaPDF"
-      },
-      {
-        "id": "bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7",
-        "title": "Data Analysis Expressions (DAX) Reference"
-      },
-      {
-        "id": "dcfa0487c540be0e50474bdc6332858180f97a84e0b91c826ac43f897db13474",
-        "title": "Cube"
-      },
-      {
-        "id": "6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621",
-        "title": "Maigret"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The AI analytics platform; GitHub; Data Analysis Expressions (DAX) Reference; Cube; GitHub."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
-        "title": "Knight-Wallace Fellowship (International Applicants)"
-      },
-      {
-        "id": "0fa208338a4bcde2366d9b583e4b5146aa53ad03993c853df2a6945051acceb1",
-        "title": "Fund for Investigative Journalism seed and regular grants"
-      },
-      {
-        "id": "1ce3ee0308c17d4729e3aa3c772a192ca488dde6407eb88cb91b5941437c1f01",
-        "title": "The Gordon N. Fisher / Journalists for Human Rights Fellowship"
-      },
-      {
-        "id": "25f3ecac9078807ca06cb298c039f7081cf070b5cc38669093b8dccb9283f94b",
-        "title": "International Nieman Fellowship"
-      },
-      {
-        "id": "2de5afaa39131e7ff861db2ee421b0f89093fb184f5519095b2b4da940402015",
-        "title": "Equality Fund Global Journalism Fellowship 2026–2027"
-      },
-      {
-        "id": "2f8dbafd33f988df9c4c2792e6eafc2e4e67f6786c175432f1171eadfa3dc793",
-        "title": "Call for Proposals - Cross-border Media Literacy (2027)"
-      },
-      {
-        "id": "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810",
-        "title": "Call for Proposals: Journalism Partnerships - Pluralism (2027)"
-      },
-      {
-        "id": "578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61",
-        "title": "Call for Proposals: Journalism Partnerships - Collaborations (2027)"
-      },
-      {
-        "id": "293d94984420e56753951babff751db9ec0bfa21266971a89b9fcceda1102ff3",
-        "title": "Human-Scale AI: Call for Proposals"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship (International Applicants) - GFMD; Fund for Investigative Journalism seed and regular grants - GFMD; The Gordon N. Fisher / Journalists for Human Rights Fellowship - GFMD; International Nieman Fellowship - GFMD; Equality Fund Global Journalism Fellowship 2026–2027 - GFMD; Call for Proposals - Cross-border Media Literacy (2027) - GFMD; Call for Proposals: Journalism Partnerships - Pluralism (2027) - GFMD; Call for Proposals: Journalism Partnerships - Collaborations (2027) - GFMD; Human-Scale AI: Call for Proposals - GFMD."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "9f08b5a99c6c9f62c7b1c97611500f5db6b140a14c8c8c4a5b34b00faaad2427",
-        "title": "Tableau"
-      },
-      {
-        "id": "a6943fe0aa51788e6f02a85895ba465cd40dfb9c7cc5462996acf7e81b148ff2",
-        "title": "Vega"
-      },
-      {
-        "id": "bf0f70ab6377c8041e340bdf48e30a2e326e89cb07d78998b89ba0c7ee5fb0be",
-        "title": "Sigma"
-      },
-      {
-        "id": "cbcf1207daf6bdd681a32b245a2509a15e85242808741c346412f447100b05fa",
-        "title": "Microsoft Power BI"
-      },
-      {
-        "id": "d2f8e4e03f7039542269c22b68eb5b54fa341006c9685b6af22fd3ae39598778",
-        "title": "Plotly para Python"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Tableau; Vega; Sigma; Microsoft Power BI; Plotly para Python."
-  },
-  {
-    "date": "2026-11-10",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-10",
-    "items": [
-      {
-        "id": "9074bd0330d7cf1e7b676cd5fa22eacf03a786e13009162ac6f99e121dca4cf6",
-        "title": "Quanteda"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Quanteda."
-  },
-  {
-    "date": "2026-11-09",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-09",
-    "items": [
-      {
-        "id": "523a861d21eafb5ed7c23e495938271fdad067bc512470e5c737419607d68d02",
-        "title": "2026 ArcGIS StoryMaps Competition"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: 2026 ArcGIS StoryMaps Competition."
-  },
-  {
-    "date": "2026-11-09",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-09",
-    "items": [
-      {
-        "id": "3a612d3b0026605c96abe95b17102fd7ec515303f91661745ecd97a722bed17a",
-        "title": "Welcome to Python.org"
-      },
-      {
-        "id": "5c1be986e488cd7da4221e6f239cdd4b9259d573f9151cf5b6d1b348b06b2dbe",
-        "title": "R: The R Project for Statistical Computing"
-      },
-      {
-        "id": "80b3a36bc32b874256e675493db452de9c5e04cb25b98648d340a315a67a3fbd",
-        "title": "Zebra BI | Actionable Reporting Made Easy"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Welcome to Python.org; R: The R Project for Statistical Computing; Zebra BI | Actionable Reporting Made Easy."
-  },
-  {
-    "date": "2026-11-09",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-09",
-    "items": [
-      {
-        "id": "8c69a7bafba7ddd1615d7cb77a6d643e3f283bf08d2bf8f6f74bb96e26642a66",
-        "title": "pandas - Python Data Analysis Library"
-      },
-      {
-        "id": "8ccdce543913e2af137941b13f03b4f34e9a544dfc8befeff78dafc28b85ebf5",
-        "title": "Power BI Theme Generator - Create Professional Themes in Seconds | Power UI | Power UI"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: pandas - Python Data Analysis Library; Power BI Theme Generator - Create Professional Themes in Seconds | Power UI | Power UI."
-  },
-  {
-    "date": "2026-11-06",
-    "type": "atualizacao-editorial",
-    "title": "Situação das modalidades RJI 2027 confirmada — 2026-11-06",
-    "items": [
-      {
-        "id": "rji27-individual",
-        "title": "RJI — Individual Fellowship 2027"
-      },
-      {
-        "id": "rji27-emerging",
-        "title": "RJI — Emerging Technology Fellowship 2027"
-      }
-    ],
-    "detail": "As duas modalidades foram conferidas na página oficial do RJI em 06/11/2026 e atualizadas de preparar para aberta. Prazo oficial: 08/01/2027. Atualização de situação; não representa novas chamadas."
-  },
-  {
-    "date": "2026-11-03",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-03",
-    "items": [
-      {
-        "id": "samgeo-geospatial-image-segmentation",
-        "title": "SamGeo — segmentação de imagens geoespaciais com IA"
-      },
-      {
-        "id": "hot-tasking-manager-humanitarian-mapping",
-        "title": "HOT Tasking Manager — mapeamento humanitário colaborativo"
-      }
-    ],
-    "detail": "Duas ferramentas aprovadas individualmente com fontes primárias e revisão editorial: SamGeo — segmentação de imagens geoespaciais com IA; HOT Tasking Manager — mapeamento humanitário colaborativo."
-  },
-  {
-    "date": "2026-11-02",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-11-02",
-    "items": [
-      {
-        "id": "d3js-interactive-data-visualization",
-        "title": "D3.js — visualização de dados interativa"
-      },
-      {
-        "id": "google-data-studio-dashboards",
-        "title": "Google Data Studio — dashboards e relatórios"
-      },
-      {
-        "id": "mapbox-interactive-maps",
-        "title": "Mapbox — mapas interativos e cartografia web"
-      }
-    ],
-    "detail": "Três ferramentas verificadas em documentação primária, com limites de programação, privacidade, licenciamento e cobrança identificados."
-  },
-  {
-    "date": "2026-11-02",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-02",
-    "items": [
-      {
-        "id": "ijp-german-northern-european-fellowship-2027",
-        "title": "IJP — German–Northern European Journalists' Fellowship 2027"
-      },
-      {
-        "id": "rji-student-innovation-fellowships-2027",
-        "title": "RJI — Student Innovation Fellowships 2027"
-      }
-    ],
-    "detail": "Duas chamadas confirmadas em fontes oficiais: IJP Nordeuropa até 15/11/2026 (restrita à Alemanha e países nórdicos/bálticos) e RJI Student Innovation até 08/11/2026 (bolsa individual restrita à Missouri School of Journalism; redações podem propor projetos)."
-  },
-  {
-    "date": "2026-11-01",
-    "type": "atualizacao-editorial",
-    "title": "Nove recursos verificados — 4 oportunidades, 3 ferramentas e 2 bases",
-    "items": [
-      {
-        "id": "ijp-german-latin-american-fellowship-2027",
-        "title": "IJP — German–Latin American Journalists' Fellowship 2027"
-      },
-      {
-        "id": "european-press-prize-2027",
-        "title": "European Press Prize 2027"
-      },
-      {
-        "id": "publix-tech-journalism-fellowship-2027",
-        "title": "Publix — Technology Journalism Fellowship 2027"
-      },
-      {
-        "id": "premio-amm-jornalismo-2027",
-        "title": "1º Prêmio AMM de Jornalismo"
-      },
-      {
-        "id": "deck-gl-geospatial-visualization",
-        "title": "deck.gl"
-      },
-      {
-        "id": "scikit-learn-python-machine-learning",
-        "title": "scikit-learn"
-      },
-      {
-        "id": "p5js-creative-coding",
-        "title": "p5.js"
-      },
-      {
-        "id": "gem-global-wind-power-tracker",
-        "title": "Global Wind Power Tracker"
-      },
-      {
-        "id": "wid-world-inequality-database",
-        "title": "World Inequality Database"
-      }
-    ],
-    "detail": "Fontes primárias e duplicidades conferidas; três chamadas encerradas e uma data prorrogada corrigidas no catálogo."
-  },
-  {
-    "date": "2026-10-31",
-    "type": "atualizacao-editorial",
-    "title": "Três recursos verificados — ONU, PondPilot e Happy Planet Index 2026",
-    "items": [
-      {
-        "id": "un-dpoa-mtr-journalism-fellowship-2027",
-        "title": "ONU — DPoA MTR Journalism Fellowship 2027"
-      },
-      {
-        "id": "pondpilot-duckdb-browser-sql",
-        "title": "PondPilot — exploração SQL de dados no navegador"
-      },
-      {
-        "id": "happy-planet-index-2026-global",
-        "title": "Happy Planet Index 2026 — bem-estar sustentável por país"
-      }
-    ],
-    "detail": "Fellowship restrita a nacionais de países menos desenvolvidos, ferramenta de SQL local e índice global de bem-estar; ressalvas de prazo, privacidade e licença nas fichas."
-  },
-  {
-    "date": "2026-10-31",
-    "type": "nova-oportunidade",
-    "title": "Duas chamadas europeias de apoio institucional ao jornalismo — 31/10/2026",
-    "items": [
-      {
-        "id": "eu-journalism-partnerships-pluralism-2027",
-        "title": "União Europeia — Journalism Partnerships: Pluralism 2027"
-      },
-      {
-        "id": "eu-media-freedom-rapid-response-2027",
-        "title": "União Europeia — Media Freedom Rapid Response Mechanism 2027"
-      }
-    ],
-    "detail": "Pluralismo e proteção de jornalistas: editais institucionais da Comissão Europeia com prazos, requisitos de consórcio, limites territoriais e cofinanciamento explicitados. Não são bolsas individuais."
-  },
-  {
-    "date": "2026-10-31",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-10-31 — opportunities",
-    "items": [
-      {
-        "id": "cfr-edward-r-murrow-press-fellowship-2027-28",
-        "title": "CFR — Edward R. Murrow Press Fellowship 2027–28"
-      },
-      {
-        "id": "mozilla-foundation-fellowships-2027-28",
-        "title": "Mozilla Foundation — Fellowships 2027–28"
-      }
-    ],
-    "detail": "Registros novos com fontes primárias, verificação de duplicidade e limitações editoriais documentadas: CFR — Edward R. Murrow Press Fellowship 2027–28; Mozilla Foundation — Fellowships 2027–28."
-  },
-  {
-    "date": "2026-10-31",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-31 — tools",
-    "items": [
-      {
-        "id": "osomenet-social-diffusion",
-        "title": "OSoMeNet — redes de difusão em mídias sociais"
-      },
-      {
-        "id": "reactable-r-interactive-tables",
-        "title": "reactable — tabelas interativas em R"
-      },
-      {
-        "id": "saucenao-reverse-image-search",
-        "title": "SauceNAO — busca reversa especializada de imagens"
-      }
-    ],
-    "detail": "Registros novos com fontes primárias, verificação de duplicidade e limitações editoriais documentadas: OSoMeNet — redes de difusão em mídias sociais; reactable — tabelas interativas em R; SauceNAO — busca reversa especializada de imagens."
-  },
-  {
-    "date": "2026-10-31",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-10-31 — datasets",
-    "items": [
-      {
-        "id": "global-forest-watch-open-data-portal",
-        "title": "Global Forest Watch — portal aberto de dados florestais"
-      },
-      {
-        "id": "tidytuesday-weekly-datasets",
-        "title": "TidyTuesday — acervo semanal de bases para análise"
-      },
-      {
-        "id": "propublica-data-store-historical-archive",
-        "title": "ProPublica Data Store — arquivo histórico 2013–2023"
-      },
-      {
-        "id": "nycdogs-licenses-bites-r",
-        "title": "nycdogs — licenças e ocorrências de mordidas em Nova York"
-      }
-    ],
-    "detail": "Registros novos com fontes primárias, verificação de duplicidade e limitações editoriais documentadas: Global Forest Watch — portal aberto de dados florestais; TidyTuesday — acervo semanal de bases para análise; ProPublica Data Store — arquivo histórico 2013–2023; nycdogs — licenças e ocorrências de mordidas em Nova York."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "dados",
-    "title": "Três bases verificadas: energia global e pesquisa acadêmica",
-    "items": [
-      {
-        "id": "gem-global-integrated-power-tracker",
-        "title": "Global Energy Monitor — Global Integrated Power Tracker"
-      },
-      {
-        "id": "gem-global-solar-power-tracker",
-        "title": "Global Energy Monitor — Global Solar Power Tracker"
-      },
-      {
-        "id": "openalex-scholarly-graph",
-        "title": "OpenAlex — catálogo aberto de pesquisa científica"
-      }
-    ],
-    "detail": "Global Integrated Power Tracker, Global Solar Power Tracker e OpenAlex, com fontes primárias, cadência, escopo, licenciamento e limitações documentados."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "ferramentas",
-    "title": "Chartist e RustGIS — ferramentas encontradas em newsletter",
-    "items": [
-      {
-        "id": "chartist-responsive-svg-charts",
-        "title": "Chartist — gráficos SVG responsivos em JavaScript"
-      },
-      {
-        "id": "rustgis-opengeos",
-        "title": "RustGIS — SIG livre para desktop e navegador"
-      }
-    ],
-    "detail": "Duas ferramentas extraídas de links rastreados na newsletter Quantum of Sollazzo #680 e verificadas em fontes primárias, com limites técnicos e de privacidade documentados."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "ferramentas",
-    "title": "Vega-Lite e Inkscape — ferramentas de visualização verificadas",
-    "items": [
-      {
-        "id": "vega-lite-visualization-grammar",
-        "title": "Vega-Lite — gramática declarativa de visualização"
-      },
-      {
-        "id": "inkscape-svg-editor",
-        "title": "Inkscape — editor vetorial SVG livre"
-      }
-    ],
-    "detail": "Ferramentas de código aberto verificadas em documentação primária, com limites de uso e exigências de validação jornalística registrados."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "nova-oportunidade",
-    "title": "Duas bolsas de reportagem IWMF — 30/10/2026",
-    "items": [
-      {
-        "id": "iwmf-fault-lines-reporting-fund",
-        "title": "IWMF — Fault Lines Reporting Fund"
-      },
-      {
-        "id": "iwmf-fund-indigenous-journalists-mmip",
-        "title": "IWMF — Fund for Indigenous Journalists (MMIP/WG2T)"
-      }
-    ],
-    "detail": "Fontes oficiais IWMF verificadas; ambas recebem candidaturas contínuas, têm elegibilidade restrita aos Estados Unidos e não possuem prazo final fixo informado."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-10-30",
-    "items": [
-      {
-        "id": "nyc-open-data-portal",
-        "title": "NYC Open Data — portal de dados públicos de Nova York"
-      },
-      {
-        "id": "un-system-data-commons",
-        "title": "UN System Data Commons — portal de dados do sistema ONU"
-      }
-    ],
-    "detail": "Dois portais de dados oficiais verificados, com escopo, atualização variável e limitações de comparabilidade documentados."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-30",
-    "items": [
-      {
-        "id": "google-earth-engine",
-        "title": "Google Earth Engine — análise geoespacial em nuvem"
-      },
-      {
-        "id": "folium-python-leaflet-maps",
-        "title": "Folium — mapas interativos em Python"
-      }
-    ],
-    "detail": "Ferramentas de geoprocessamento verificadas em documentação primária, com limitações de acesso, licenciamento e validação de dados descritas."
-  },
-  {
-    "date": "2026-10-30",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-10-30",
-    "items": [
-      {
-        "id": "massey-gordon-fisher-jhr-2027-28",
-        "title": "Gordon N. Fisher / JHR Journalism Fellowship 2027–28"
-      },
-      {
-        "id": "eu-journalism-partnerships-collaborations-2027",
-        "title": "União Europeia — Journalism Partnerships: Collaborations 2027"
-      }
-    ],
-    "detail": "Duas chamadas verificadas em fontes primárias em 30/10/2026, com prazo, elegibilidade restrita e ausência de duplicidade conferidos."
-  },
-  {
-    "date": "2026-10-29",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-29",
-    "items": [
-      {
-        "id": "crawlback-common-crawl",
-        "title": "Crawlback — busca em páginas arquivadas do Common Crawl"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Crawlback — busca em páginas arquivadas do Common Crawl."
-  },
-  {
-    "date": "2026-10-29",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-10-29",
-    "items": [
-      {
-        "id": "okbr-odi-cidades-2023",
-        "title": "OKBR — Índice de Dados Abertos para Cidades 2023"
-      },
-      {
-        "id": "okbr-monitor-inda-2023-2025",
-        "title": "Open Knowledge Brasil — Monitor da INDA 2023–2025"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: OKBR — Índice de Dados Abertos para Cidades 2023; Open Knowledge Brasil — Monitor da INDA 2023–2025."
-  },
-  {
-    "date": "2026-10-29",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-29",
-    "items": [
-      {
-        "id": "okbr-querido-diario-tecnologias-educacao",
-        "title": "Querido Diário — Tecnologias na Educação"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Querido Diário — Tecnologias na Educação."
-  },
-  {
-    "date": "2026-10-28",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-28",
-    "items": [
-      {
-        "id": "playwright-browser-automation",
-        "title": "Playwright — automação e testes de navegadores"
-      }
-    ],
-    "detail": "Registro aprovado com fonte oficial e revisão editorial: Playwright — automação e testes de navegadores."
-  },
-  {
-    "date": "2026-10-28",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-10-28",
-    "items": [
-      {
-        "id": "hiig-impact-ai-fellowship-2027",
-        "title": "HIIG — Impact AI Fellowship 2027"
-      }
-    ],
-    "detail": "Registro aprovado com fonte oficial e revisão editorial: HIIG — Impact AI Fellowship 2027."
-  },
-  {
-    "date": "2026-10-26",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-26",
-    "items": [
-      {
-        "id": "tableau-public",
-        "title": "Tableau Public"
-      },
-      {
-        "id": "canva-charts",
-        "title": "Canva — gráficos e visualização"
-      },
-      {
-        "id": "openlayers",
-        "title": "OpenLayers"
-      },
-      {
-        "id": "stac-specification",
-        "title": "STAC — SpatioTemporal Asset Catalog"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Tableau Public; Canva — gráficos e visualização; OpenLayers; STAC — SpatioTemporal Asset Catalog."
-  },
-  {
-    "date": "2026-10-25",
-    "type": "dados",
-    "title": "Publicação editorial verificada — 2026-10-25",
-    "items": [
-      {
-        "id": "global-fishing-watch-apis",
-        "title": "Global Fishing Watch — conjuntos e APIs marítimas"
-      },
-      {
-        "id": "us-census-data-portal",
-        "title": "U.S. Census Bureau — data.census.gov"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Global Fishing Watch — conjuntos e APIs marítimas; U.S. Census Bureau — data.census.gov."
-  },
-  {
-    "date": "2026-10-25",
-    "type": "ferramentas",
-    "title": "Publicação editorial verificada — 2026-10-25",
-    "items": [
-      {
-        "id": "camelot-pdf-tables",
-        "title": "Camelot — extração de tabelas de PDF"
-      },
-      {
-        "id": "observable-framework",
-        "title": "Observable Framework"
-      },
-      {
-        "id": "postgis",
-        "title": "PostGIS"
-      },
-      {
-        "id": "whitebox-geospatial-tools",
-        "title": "Whitebox — ferramentas geoespaciais"
-      },
-      {
-        "id": "tmap-r",
-        "title": "tmap — mapas temáticos em R"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Camelot — extração de tabelas de PDF; Observable Framework; PostGIS; Whitebox — ferramentas geoespaciais; tmap — mapas temáticos em R."
-  },
-  {
-    "date": "2026-10-24",
-    "type": "dados",
-    "title": "Quatro bases verificadas para finanças, educação, Pix e transparência municipal",
-    "items": [
-      {
-        "id": "cvm-crowdfunding-plataformas-cadastro",
-        "title": "CVM — cadastro de plataformas de crowdfunding"
-      },
-      {
-        "id": "fnde-dados-abertos-catalogo",
-        "title": "FNDE — catálogo de dados abertos"
-      },
-      {
-        "id": "bcb-estatisticas-pix",
-        "title": "Banco Central — Estatísticas do Pix"
-      },
-      {
-        "id": "ararenda-dados-abertos-api",
-        "title": "Ararendá — Dados Abertos e API de transparência"
-      }
-    ],
-    "detail": "Publicação editorial individualizada após verificação em fontes primárias: cadastro de plataformas de crowdfunding da CVM, catálogo de dados abertos do FNDE, estatísticas do Pix do Banco Central e portal/API de transparência de Ararendá."
-  },
-  {
-    "date": "2026-10-24",
-    "type": "fontes",
-    "title": "Duas novas fontes oficiais recorrentes de dados públicos",
-    "items": [
-      {
-        "id": "fonte-fnde-dados-abertos",
-        "title": "FNDE — Dados Abertos"
-      },
-      {
-        "id": "fonte-ararenda-dados-abertos",
-        "title": "Prefeitura de Ararendá — Dados Abertos"
-      }
-    ],
-    "detail": "O monitoramento passa a incluir o catálogo geral do FNDE e o portal/API municipal de Ararendá, com escopo, cadência e papel editorial registrados."
-  },
-  {
-    "date": "2026-10-24",
-    "type": "prazo",
-    "title": "Dois prazos de oportunidade encerrados em 23/10",
-    "items": [
-      {
-        "id": "fapesp-tt3-metadados-metafavela-2026",
-        "title": "FAPESP/UFABC — Bolsa TT-III em Metadados (MetaFavela)"
-      },
-      {
-        "id": "wcsj",
-        "title": "World Conference of Science Journalists 2027 — Travel Fellowship"
-      }
-    ],
-    "detail": "Os prazos confirmados terminaram em 23/10/2026; os registros da bolsa FAPESP/UFABC MetaFavela e da travel fellowship da WCSJ foram movidos de abertos para encerrados."
+   …15555 tokens truncated… abertos para encerrados."
   },
   {
     "date": "2026-10-23",
