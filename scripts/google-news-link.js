@@ -1,5 +1,7 @@
 'use strict';
 
+// The decoding protocol follows the MIT-licensed approach documented at
+// https://github.com/dariandanciu/google-news-url-decoder.
 // Google News RSS links are opaque. Resolve only within the per-run budget in
 // inspect-lead-pages.js. This endpoint is undocumented; failures stay unverified.
 const BATCHEXECUTE='https://news.google.com/_/DotsSplashUi/data/batchexecute';
