@@ -3588,6 +3588,65 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-chronotrains",
+    "name": "Chronotrains",
+    "kind": "mapeamento e planejamento de rotas ferroviárias",
+    "url": "https://www.chronotrains.com/",
+    "desc": "Mapa interativo que mostra destinos europeus alcançáveis de trem a partir de uma estação, conforme o tempo de viagem escolhido. Os tempos são estimativas calculadas com horários ferroviários e conexões; não substituem a consulta a operadores para horários e disponibilidade atualizados.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-deepfake-o-meter",
+    "name": "DeepFake-O-Meter",
+    "kind": "análise de autenticidade de mídia",
+    "url": "https://zinc.cse.buffalo.edu/ubmdfl/deep-o-meter/",
+    "desc": "Plataforma da University at Buffalo que reúne modelos de pesquisa para analisar imagens, vídeos e áudios em busca de sinais de geração ou manipulação por IA. Os resultados variam entre modelos e não confirmam, por si só, a origem ou autenticidade de um arquivo; o acesso exige cadastro gratuito.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-aqueduct-water-risk-atlas",
+    "name": "Aqueduct Water Risk Atlas",
+    "kind": "mapeamento de riscos hídricos",
+    "url": "https://www.wri.org/aqueduct/tools",
+    "desc": "Atlas do World Resources Institute para mapear e comparar riscos hídricos atuais e futuros em diferentes locais, com indicadores e metodologia documentados. Os resultados dependem dos dados e cenários disponíveis; consulte a metodologia e os arquivos de origem antes de interpretar as classificações.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-eia-global-environmental-crime-tracker",
+    "name": "EIA Global Environmental Crime Tracker",
+    "kind": "painel e mapa de crimes ambientais",
+    "url": "https://eia-international.org/global-environmental-crime-tracker/",
+    "desc": "Painel interativo da Environmental Investigation Agency com mapas e registros de apreensões, prisões e processos ligados ao tráfico de espécies, madeira e gases refrigerantes. A cobertura se apoia em fontes públicas e parceiros, abrange regiões e temas delimitados e não representa a totalidade dos crimes ambientais.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
   }
 ];
-
