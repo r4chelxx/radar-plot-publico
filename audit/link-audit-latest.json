@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-03T18:11:39.552Z",
+  "checkedAt": "2026-12-03T18:28:22.005Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "blocked": 95,
-    "ok": 1575,
-    "network": 49,
-    "server": 1,
+    "blocked": 96,
+    "ok": 1571,
+    "network": 53,
+    "server": 2,
     "broken": 3,
     "persistentInconclusive": 137
   },
@@ -535,6 +535,15 @@
       },
       {
         "type": "tool",
+        "id": "osint-vault-invid",
+        "url": "https://kit.jornalismodedados.org.br/",
+        "class": "blocked",
+        "streak": 29,
+        "networkCode": null,
+        "status": 403
+      },
+      {
+        "type": "tool",
         "id": "osint-vault-fotoforensics",
         "url": "https://fotoforensics.com/",
         "class": "blocked",
@@ -586,15 +595,6 @@
         "streak": 29,
         "networkCode": null,
         "status": 429
-      },
-      {
-        "type": "tool",
-        "id": "caixa-ferramentas-jornalismo-dados",
-        "url": "https://kit.jornalismodedados.org.br/",
-        "class": "blocked",
-        "streak": 29,
-        "networkCode": null,
-        "status": 403
       },
       {
         "type": "tool",
@@ -1975,6 +1975,19 @@
       },
       {
         "type": "tool",
+        "id": "osint-vault-invid",
+        "urls": [
+          "https://kit.jornalismodedados.org.br/"
+        ],
+        "classes": {
+          "blocked": 1
+        },
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "type": "tool",
         "id": "osint-vault-fotoforensics",
         "urls": [
           "https://fotoforensics.com/"
@@ -2051,19 +2064,6 @@
         },
         "statuses": [
           429
-        ]
-      },
-      {
-        "type": "tool",
-        "id": "caixa-ferramentas-jornalismo-dados",
-        "urls": [
-          "https://kit.jornalismodedados.org.br/"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
         ]
       },
       {
@@ -2955,7 +2955,7 @@
       "opportunity": 192,
       "dataset": 1014,
       "source": 132,
-      "tool": 385
+      "tool": 387
     },
     "persistentByType": {
       "opportunity": 27,
@@ -2966,24 +2966,25 @@
     "byTypeAndClass": {
       "opportunity": {
         "blocked": 28,
-        "ok": 163,
-        "network": 1
+        "ok": 161,
+        "network": 3
       },
       "dataset": {
-        "ok": 947,
+        "ok": 943,
         "blocked": 22,
-        "network": 44,
+        "network": 48,
         "server": 1
       },
       "source": {
         "ok": 118,
-        "blocked": 12,
-        "network": 2
+        "blocked": 13,
+        "network": 1
       },
       "tool": {
-        "ok": 347,
+        "ok": 349,
         "blocked": 33,
-        "network": 2,
+        "server": 1,
+        "network": 1,
         "broken": 3
       }
     }
@@ -3263,7 +3264,6 @@
       "finalUrl": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas/",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 7,
@@ -3775,13 +3775,15 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.sej.org/calendar/deadline-vital-impacts-environmental-photography-fellowships-and-mentorships",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -4494,13 +4496,15 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.al.mt.gov.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -6395,11 +6399,6 @@
         },
         {
           "type": "tool",
-          "id": "osint-vault-invid",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
           "id": "osint-vault-mapillary",
           "field": "discoveryUrl"
         },
@@ -7921,13 +7920,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://geocuritiba.ippuc.org.br/mapacadastral/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8632,13 +8634,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://devolveicms.rs.gov.br/paineis-e-dados",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 29,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8713,13 +8718,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://ti.saude.rs.gov.br/regulacao_transparencia/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 29,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11882,6 +11890,7 @@
       "finalUrl": "https://www.transparencia.ba.gov.br/Portal",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 21,
@@ -11900,13 +11909,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.ba.gov.br/ssp/publicacoes",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 29,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -12096,6 +12108,7 @@
       "finalUrl": "https://www.ba.gov.br/saude/suvisa/vigilancia-epidemiologica",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 29,
@@ -12188,6 +12201,7 @@
       "finalUrl": "https://salvador.ba.gov.br/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 29,
@@ -13352,7 +13366,7 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
         "TypeError:fetch failed",
         "TypeError:fetch failed"
@@ -14342,13 +14356,12 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 502,
+      "finalUrl": "https://crt.sh/?q=%25",
+      "class": "server",
       "attempts": [
         "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        502
       ],
       "streak": 1,
       "persistent": false,
@@ -15393,7 +15406,7 @@
       "type": "tool",
       "id": "osint-vault-invid",
       "field": "url",
-      "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
+      "url": "https://weverify.eu/verification-plugin/",
       "references": [
         {
           "type": "tool",
@@ -15402,14 +15415,226 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
+      "finalUrl": "https://weverify.eu/verification-plugin/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 18,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "osint-vault-invid",
+      "field": "discoveryUrl",
+      "url": "https://kit.jornalismodedados.org.br/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "osint-vault-invid",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "caixa-ferramentas-jornalismo-dados",
+          "field": "url"
+        },
+        {
+          "type": "tool",
+          "id": "kit-glovis",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-pdftables",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-infranodus",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-dataplotly",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-carbondate",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-dedupelist",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-infogram",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-neo4j",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-ckan",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-cytoscape",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-voyant-tools",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-orange",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-visidata",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-opendronemap",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-n8n",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-pdfplumber",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-google-earth-studio",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-metabase",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-colorbrewer",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-jupyter",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-qgis2threejs",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-kumu",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-apache-superset",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-flowmap-blue",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-timemapper",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-ushahidi",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-documentcloud",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-excalibur",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-airtable",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-db-browser-sqlite",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-deepnote",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-graph-commons",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-google-data-gif-maker",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-timeline-storyteller",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-datahub-cloud",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-csv-fingerprint",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "kit-geonetwork",
+          "field": "discoveryUrl"
+        }
+      ],
+      "status": 403,
+      "finalUrl": "https://kit.jornalismodedados.org.br/",
+      "class": "blocked",
+      "attempts": [
+        403
+      ],
+      "streak": 29,
+      "persistent": true,
+      "previousClass": "blocked"
     },
     {
       "type": "tool",
@@ -17550,203 +17775,6 @@
     },
     {
       "type": "tool",
-      "id": "caixa-ferramentas-jornalismo-dados",
-      "field": "url",
-      "url": "https://kit.jornalismodedados.org.br/",
-      "references": [
-        {
-          "type": "tool",
-          "id": "caixa-ferramentas-jornalismo-dados",
-          "field": "url"
-        },
-        {
-          "type": "tool",
-          "id": "kit-glovis",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-pdftables",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-infranodus",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-dataplotly",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-carbondate",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-dedupelist",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-infogram",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-neo4j",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-ckan",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-cytoscape",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-voyant-tools",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-orange",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-visidata",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-opendronemap",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-n8n",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-pdfplumber",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-google-earth-studio",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-metabase",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-colorbrewer",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-jupyter",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-qgis2threejs",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-kumu",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-apache-superset",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-flowmap-blue",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-timemapper",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-ushahidi",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-documentcloud",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-excalibur",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-airtable",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-db-browser-sqlite",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-deepnote",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-graph-commons",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-google-data-gif-maker",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-timeline-storyteller",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "tool",
-          "id": "kit-datahub-cloud",
-          "field": "discoveryUrl"
-        }
-      ],
-      "status": 403,
-      "finalUrl": "https://kit.jornalismodedados.org.br/",
-      "class": "blocked",
-      "attempts": [
-        403
-      ],
-      "streak": 29,
-      "persistent": true,
-      "previousClass": "blocked"
-    },
-    {
-      "type": "tool",
       "id": "traceon-re",
       "field": "url",
       "url": "https://traceon.re/",
@@ -18206,7 +18234,6 @@
       "finalUrl": "https://agendas.fiquemsabendo.com.br/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 9,
@@ -18625,6 +18652,7 @@
       "finalUrl": "https://voyant-tools.org/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 7,
@@ -18996,7 +19024,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcEQE6q-2c_eyIB_PH38ed3OboSCEyynLLqsFK-vR3UOzp9C6Lfbqo-NeNl_sBFM84uUCdEFa7XnThlKtDspjd-kII_dGdNBtzc4lOGKWytGUPKCpTiJlWwRuRrCBXwJ9RvEUhVGz84UpVkYGUqd7e-gF6-1eAYMD2zC9F2aZ6XWbrONBrTrep81YzS3P2suPSJdT8c-&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-499900605:1796320866802651",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcGjIcDAZ3_qY8G1ZAY0-xGPEQYleT5-Dx_deXLdoL1r2ImZVNx_md-zUXmREHjrmozjPTHjoUGyyjl2Gh0MS35oP_89FL5FM26AHgp_hB5v6VRuGf2eb04vg42D2qdS4cHk8IPyxbpCHwKwm-CnkCNmFpp0PbRG_b7QkUwrGt51H_xk3KiSnDWQkNqpvc-0pnQAnek4&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2063440311:1796321937682096",
       "class": "ok",
       "attempts": [
         200
@@ -19647,6 +19675,50 @@
       "previousClass": null
     },
     {
+      "type": "tool",
+      "id": "kit-csv-fingerprint",
+      "field": "url",
+      "url": "https://setosa.io/csv-fingerprint/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-csv-fingerprint",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://setosa.io/csv-fingerprint/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "kit-geonetwork",
+      "field": "url",
+      "url": "https://geonetwork-opensource.org/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "kit-geonetwork",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://geonetwork-opensource.org/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
       "type": "source",
       "id": "Repórteres sem Fronteiras — Fellowships e oportunidades",
       "field": "url",
@@ -20136,15 +20208,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://www.sej.org/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 10,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -21736,7 +21806,6 @@
       "finalUrl": "https://dados.mma.gov.br/dataset/unidadesdeconservacao",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 29,
@@ -31248,13 +31317,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://pulitzercenter.org/grantees",
-      "class": "ok",
+      "status": 403,
+      "finalUrl": "https://pulitzercenter.org/grants-fellowships",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -33124,7 +33193,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=cud9qD2gYQ5V9N9Q",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=2749mydbxTQ4aTGf",
       "class": "ok",
       "attempts": [
         200
