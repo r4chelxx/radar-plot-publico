@@ -5,28 +5,36 @@ window.RADAR_PARTS.tools=[
     "name": "ClimateSET",
     "kind": "mapeamento e cartografia",
     "url": "https://forum.ecmwf.int/t/climateset-a-new-c3s-tool-for-climate-hazard-screening/15738",
-    "desc": "Aplicação do Copernicus Climate Change Service para explorar e comparar riscos climáticos em diferentes lugares e cenários. Resultados dependem dos conjuntos e modelos disponíveis; consulte a documentação antes de usá-los como evidência."
+    "desc": "Aplicação do Copernicus Climate Change Service para explorar e comparar riscos climáticos em diferentes lugares e cenários. Resultados dependem dos conjuntos e modelos disponíveis; consulte a documentação antes de usá-los como evidência.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e",
     "name": "FaceSeek",
     "kind": "Pesquisa reversa de imagens",
     "url": "https://faceseek.cc/",
-    "desc": "Faz pesquisa reversa de rosto a partir de uma fotografia e retorna páginas candidatas encontradas no índice do serviço. Semelhança facial não comprova identidade; confirme cada resultado na fonte e considere privacidade, proporcionalidade e termos de uso."
+    "desc": "Faz pesquisa reversa de rosto a partir de uma fotografia e retorna páginas candidatas encontradas no índice do serviço. Semelhança facial não comprova identidade; confirme cada resultado na fonte e considere privacidade, proporcionalidade e termos de uso.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "auto-e277ea3c0af04e5d",
     "name": "Reverse Image Search",
     "kind": "Pesquisa reversa de imagens",
     "url": "https://decopy.ai/reverse-image/",
-    "desc": "Envia uma imagem a mecanismos como Google e Bing para localizar fontes, versões semelhantes, rostos ou lugares. A cobertura varia entre os buscadores e uma correspondência visual precisa ser confirmada no contexto original."
+    "desc": "Envia uma imagem a mecanismos como Google e Bing para localizar fontes, versões semelhantes, rostos ou lugares. A cobertura varia entre os buscadores e uma correspondência visual precisa ser confirmada no contexto original.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "1d3a4f475ff98df12cbe47c2a314ee3460ad77f8b3a5744ceb3cc4c8f8510584",
     "name": "Archivarix Retrace",
     "kind": "Pesquisa reversa de imagens",
     "url": "https://retrace.archivarix.net/",
-    "desc": "Faz pesquisa reversa de imagem e apresenta cópias anteriores, data de primeira ocorrência e localização indicada pela fonte, com links de referência. Datas e mapas dependem do índice do serviço e devem ser confirmados nas páginas originais."
+    "desc": "Faz pesquisa reversa de imagem e apresenta cópias anteriores, data de primeira ocorrência e localização indicada pela fonte, com links de referência. Datas e mapas dependem do índice do serviço e devem ser confirmados nas páginas originais.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-shademap",
@@ -35,7 +43,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://shademap.app/",
     "desc": "Simula a posição do sol e as sombras de edifícios, relevo e árvores por local, data e hora, útil para comparar sombras visíveis em imagens com um horário alegado. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-crt-sh",
@@ -44,7 +54,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://crt.sh/?q=%25",
     "desc": "Pesquisa certificados em registros de transparência para localizar subdomínios e certificados associados a um domínio. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-27",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "network"
   },
   {
     "id": "osint-vault-certificate-transparency-apis",
@@ -53,7 +65,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://transparencyreport.google.com/https/certificates",
     "desc": "Consulta relatórios de transparência de certificados do Google para investigar certificados e domínios relacionados. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-ripestat",
@@ -62,7 +76,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://stat.ripe.net/",
     "desc": "Apresenta estatísticas e análises sobre endereços IP, prefixos e sistemas autônomos (ASN). Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-hurricane-electric-bgp-toolkit",
@@ -71,7 +87,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://bgp.he.net/",
     "desc": "Consulta rotas BGP, caminhos entre sistemas autônomos e outras informações de infraestrutura de rede. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-wayback-machine",
@@ -80,7 +98,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://web.archive.org/",
     "desc": "Consulta versões arquivadas de páginas por URL e data. A ausência de captura não prova que a página nunca existiu, e arquivos podem estar incompletos.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-tor-archive",
@@ -89,7 +109,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://tor-archive.github.io/",
     "desc": "Mantém histórico pesquisável de nós da rede Tor, com IP, função do nó, geolocalização e sistema autônomo; a fonte declara atualização a cada três horas. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-shodan",
@@ -98,7 +120,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://shodan.io/",
     "desc": "Pesquisa dispositivos e serviços conectados à internet a partir de dados de varredura de portas e banners. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-builtwith",
@@ -107,7 +131,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://builtwith.com/",
     "desc": "Identifica tecnologias, serviços e bibliotecas detectadas em um site. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-leakix",
@@ -116,7 +142,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://leakix.net/",
     "desc": "Pesquisa serviços expostos, vazamentos e vulnerabilidades identificados em ativos conectados à internet. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-dnsdumpster",
@@ -125,7 +153,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://dnsdumpster.com/",
     "desc": "Mapeia registros DNS, hosts e subdomínios associados a um domínio. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-securitytrails",
@@ -134,7 +164,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://securitytrails.com/",
     "desc": "Consulta dados atuais e históricos de domínios, DNS e infraestrutura relacionada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-censys-search",
@@ -143,7 +175,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://search.censys.io/",
     "desc": "Pesquisa hosts, serviços expostos e certificados observados na internet. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-netlas",
@@ -152,7 +186,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://netlas.io/",
     "desc": "Pesquisa hosts, serviços e ativos expostos em varreduras da internet. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-domaintools-whois",
@@ -161,7 +197,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://whois.domaintools.com/",
     "desc": "Consulta dados WHOIS atuais e históricos, mudanças de hospedagem e relações entre domínios. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-viewdns",
@@ -170,7 +208,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://viewdns.info/",
     "desc": "Oferece consultas de DNS reverso, WHOIS reverso e histórico de DNS. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-ipinfo",
@@ -179,7 +219,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://ipinfo.io/",
     "desc": "Consulta geolocalização aproximada de IP, sistema autônomo e organização associada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-pulsedive",
@@ -188,7 +230,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://pulsedive.com/",
     "desc": "Pesquisa indicadores de ameaça associados a IPs, domínios e URLs e oferece acesso por API. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-onyphe",
@@ -197,7 +241,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.onyphe.com/",
     "desc": "Pesquisa dados de infraestrutura digital e indicadores voltados à defesa cibernética. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-fofa",
@@ -206,7 +252,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://fofa.info/",
     "desc": "Pesquisa ativos e serviços expostos na internet, com cobertura destacada de infraestrutura asiática e sintaxe de consulta avançada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-heyutils-dns-lookup",
@@ -215,7 +263,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://heyutils.com/tools/dns-lookup/",
     "desc": "Consulta registros DNS atuais pelos resolvedores Google ou Cloudflare, incluindo DNS reverso, TTL, horário da consulta e resposta em JSON. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-apify",
@@ -224,7 +274,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://apify.com/",
     "desc": "Plataforma de coleta e automação web com extratores prontos, agendamento, APIs e exportação estruturada; cada extrator tem fontes, permissões e preços próprios. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-domain-dossier",
@@ -233,7 +285,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://centralops.net/co/domaindossier",
     "desc": "Reúne consultas de domínio, DNS, WHOIS e rede para abrir novas linhas de investigação sobre infraestrutura. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-dnslytics",
@@ -242,7 +296,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://dnslytics.com/reverse-ip/",
     "desc": "Combina IP reverso, análise de DNS e busca de infraestrutura relacionada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-spyonweb",
@@ -251,7 +307,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://spyonweb.net/",
     "desc": "Relaciona sites por identificadores técnicos compartilhados, como códigos de analytics e publicidade, registros DNS e infraestrutura. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-visualping",
@@ -260,7 +318,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://visualping.io/",
     "desc": "Monitora mudanças em páginas selecionadas e envia alertas quando o conteúdo é alterado. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-pentest-tools-subdomain-finder",
@@ -269,7 +329,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://pentest-tools.com/information-gathering/find-subdomains-of-domain",
     "desc": "Localiza subdomínios associados a um domínio informado. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-virustotal",
@@ -278,7 +340,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.virustotal.com/",
     "desc": "Analisa arquivos, URLs, domínios, IPs e hashes com múltiplos mecanismos de segurança e fontes de reputação; submissões comuns não são confidenciais. Detecções são indicadores, não prova conclusiva. Envios padrão podem ser compartilhados no ecossistema de segurança; não enviar material sigiloso.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-usersearch-io",
@@ -287,7 +351,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://usersearch.io/",
     "desc": "Pesquisa um nome de usuário em múltiplas plataformas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-namechk",
@@ -296,7 +362,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://namechk.com/",
     "desc": "Verifica a disponibilidade de um nome de usuário em múltiplas plataformas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-instant-username-search",
@@ -305,7 +373,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://instantusername.com/",
     "desc": "Verifica rapidamente a presença ou disponibilidade de um nome de usuário em redes e serviços. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-sherlock-project",
@@ -314,7 +384,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/sherlock-project/sherlock",
     "desc": "Procura um nome de usuário em centenas de plataformas sociais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-namecheckup",
@@ -323,7 +395,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://namecheckup.com/",
     "desc": "Verifica disponibilidade de nomes de usuário e domínios em serviços conhecidos. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-blackbird",
@@ -332,7 +406,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/p1ngul1n0/blackbird",
     "desc": "Ferramenta de linha de comando que procura contas associadas a um nome de usuário em várias plataformas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-nexfil",
@@ -341,7 +417,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/thewhiteh4t/nexfil",
     "desc": "Localiza perfis e nomes de usuário em múltiplas plataformas para apoiar a comparação entre contas. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-socialscan",
@@ -350,7 +428,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/iojw/socialscan",
     "desc": "Verifica a disponibilidade de nomes de usuário e e-mails em redes sociais e serviços online. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-hunter-io",
@@ -359,7 +439,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://hunter.io/",
     "desc": "Localiza e verifica endereços de e-mail profissionais associados a uma empresa ou domínio e identifica padrões de nomenclatura. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-phoneinfoga",
@@ -368,7 +450,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://sundowndev.github.io/phoneinfoga/",
     "desc": "Reúne dados públicos e consultas auxiliares sobre um número de telefone. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-mxtoolbox",
@@ -377,7 +461,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://mxtoolbox.com/",
     "desc": "Executa diagnósticos de servidores de e-mail, com consultas de registros MX, SPF e DMARC, listas de bloqueio e validação de DNS. Os resultados descrevem a configuração observada e não comprovam autoria, controle ou atividade maliciosa.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-ignorant",
@@ -386,7 +472,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/megadose/ignorant",
     "desc": "Ferramenta de linha de comando que consulta um número de telefone em serviços como Instagram e Snapchat. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-inteltechniques-phone-tools",
@@ -395,7 +483,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://inteltechniques.com/tools",
     "desc": "Agrupa consultas web para pesquisar simultaneamente um número de telefone em diferentes serviços. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-numverify",
@@ -404,7 +494,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://numverify.com/",
     "desc": "Valida formato e existência provável de números de telefone e informa operadora, tipo de linha e localização aproximada. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-ghunt",
@@ -413,7 +505,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/mxrch/GHunt",
     "desc": "Investiga indícios públicos associados a uma conta Google a partir de um endereço Gmail. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-abuse-ch-malwarebazaar",
@@ -422,7 +516,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://bazaar.abuse.ch/",
     "desc": "Pesquisa amostras de malware por hash, assinatura e família e permite navegar entre indicadores relacionados. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-abuse-ch-urlhaus",
@@ -431,7 +527,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://urlhaus.abuse.ch/",
     "desc": "Pesquisa URLs maliciosas e infraestrutura usada para distribuir cargas maliciosas. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-misp-threat-sharing-project",
@@ -440,7 +538,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.misp-project.org/",
     "desc": "Plataforma aberta para organizar e compartilhar indicadores de comprometimento e inteligência de ameaças. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-hudson-rock-free-cybercrime",
@@ -449,7 +549,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.hudsonrock.com/free-tools",
     "desc": "Conjunto gratuito de consultas sobre credenciais comprometidas, infostealers e outros dados de cibercrime declarados pela fonte. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-abuseipdb",
@@ -458,7 +560,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.abuseipdb.com/",
     "desc": "Consulta relatos comunitários de abuso associados a endereços IP, como spam, tentativas de invasão e ataques de negação de serviço. Indicadores de ameaça, reputação e detecções agregadas exigem confirmação independente; não equivalem a atribuição ou prova conclusiva.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-urlscan-io",
@@ -467,7 +571,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://urlscan.io/",
     "desc": "Carrega e analisa uma URL para expor requisições, scripts, redirecionamentos, capturas e infraestrutura relacionada. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-greynoise",
@@ -476,7 +582,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://viz.greynoise.io/",
     "desc": "Ajuda a distinguir varreduras automáticas comuns na internet de atividade potencialmente direcionada a um ativo. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-have-i-been-pwned",
@@ -485,7 +593,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://haveibeenpwned.com/",
     "desc": "Verifica se um endereço de e-mail aparece em vazamentos de dados conhecidos pela plataforma. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-theharvester",
@@ -494,7 +604,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/laramies/theHarvester",
     "desc": "Ferramenta de linha de comando que coleta e-mails, subdomínios, hosts e endereços IP em fontes públicas. Os resultados precisam ser confirmados na origem.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-holehe",
@@ -503,7 +615,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/megadose/holehe",
     "desc": "Verifica se um endereço de e-mail parece estar cadastrado em diferentes serviços, sem revelar credenciais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-gitcolombo",
@@ -512,7 +626,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://gitcolombo.soxoj.com/",
     "desc": "Localiza endereços de e-mail presentes no histórico público de commits e repositórios do GitHub. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-grep-app",
@@ -521,7 +637,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://grep.app/",
     "desc": "Pesquisa texto em bilhões de linhas de código-fonte público de repositórios e projetos abertos. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-social-searcher",
@@ -530,7 +648,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.social-searcher.com/",
     "desc": "Pesquisa e monitora menções públicas em diferentes redes sociais, conforme a cobertura oferecida pela plataforma. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-igdatahub",
@@ -539,7 +659,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://igdatahub.com/",
     "desc": "Consulta métricas de contas públicas do Instagram, histórico de seguidores, engajamento, posts e hashtags, com exportação selecionada em CSV. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-invid",
@@ -548,7 +670,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.invid-project.eu/tools-and-services/invid-verification-plugin/",
     "desc": "Extensão de verificação de vídeo com extração de quadros-chave, pesquisa reversa e ferramentas para examinar a origem do conteúdo. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-mapillary",
@@ -557,7 +681,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.mapillary.com/",
     "desc": "Consulta imagens de rua enviadas à plataforma para comparação visual e geolocalização de cenas. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-telepathy",
@@ -566,7 +692,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/prose-intelligence-ltd/Telepathy-Community",
     "desc": "Coleta e analisa conteúdo publicamente acessível do Telegram por meio de um conjunto de ferramentas de investigação. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-who-posted-what",
@@ -575,7 +703,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://whopostedwhat.com/",
     "desc": "Pesquisa posts públicos do Facebook por palavra-chave e data para localizar atividade ligada a eventos, lugares ou temas. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-inteltechniques-linkedin-search",
@@ -584,7 +714,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://inteltechniques.com/tools/Linkedin",
     "desc": "Monta buscas direcionadas no LinkedIn por nome, empregador, cargo, escola e outras características profissionais. Resultados dependem do conteúdo público e da cobertura da plataforma; validar autoria, data, contexto e completude antes de publicar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-fotoforensics",
@@ -593,7 +725,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://fotoforensics.com/",
     "desc": "Analisa imagens por nível de erro de compressão e exibe metadados para destacar regiões que merecem inspeção. O arquivo é enviado ao serviço; não usar com material sigiloso ou que contenha dados pessoais sem avaliar retenção e termos. A análise de nível de erro é apenas um sinal e não comprova manipulação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-forensically-29a-ch",
@@ -602,7 +736,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://29a.ch/photo-forensics/",
     "desc": "Suite no navegador para examinar clonagem, nível de erro, ruído, níveis e metadados de fotografias. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-exif-tools",
@@ -611,7 +747,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://exif.tools/",
     "desc": "Exibe no navegador metadados EXIF e campos de arquivos de imagem, PDF e documentos, como GPS, câmera, autoria, horários e hashes. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-metadata2go",
@@ -620,7 +758,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.metadata2go.com/",
     "desc": "Exibe metadados de imagens, vídeos, áudios, documentos e livros digitais enviados ao serviço. Resultados forenses exigem confirmação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-jimpl",
@@ -629,7 +769,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://jimpl.com/",
     "desc": "Exibe e remove metadados EXIF de imagens, incluindo coordenadas quando registradas pelo aparelho. Resultados forenses exigem confirmação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-metadata-remover-ai",
@@ -638,7 +780,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://metadataremoverai.com/exif-viewer",
     "desc": "Exibe e remove metadados de imagens e vídeos no navegador, incluindo EXIF, GPS, IPTC, XMP, miniaturas e credenciais C2PA nos formatos suportados. O site declara processamento no navegador, mas essa afirmação não foi auditada no código. Metadados ausentes não provam manipulação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-tineye",
@@ -647,7 +791,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://tineye.com/",
     "desc": "Faz pesquisa reversa de imagens para localizar ocorrências, versões e publicações anteriores no índice da plataforma. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-ubikron",
@@ -656,7 +802,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://ubikron.com/",
     "desc": "Ambiente de investigação OSINT no navegador para capturar páginas, extrair entidades, anotar pistas e organizar achados em dossiês estruturados. Confirme cada informação na fonte original e avalie a exposição de dados sensíveis antes de registrar um caso.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-spiderfoot",
@@ -665,7 +813,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/smicallef/spiderfoot",
     "desc": "Automatiza reconhecimento OSINT e descoberta de superfície de ataque a partir de módulos e múltiplas fontes. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-maltego",
@@ -674,7 +824,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.maltego.com/",
     "desc": "Organiza entidades e relações em grafos para análise de vínculos e investigação visual. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-recon-ng",
@@ -683,7 +835,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/lanmaster53/recon-ng",
     "desc": "Framework modular de reconhecimento web para fluxos avançados de investigação OSINT. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-sentinel-hub",
@@ -692,7 +846,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.sentinel-hub.com/",
     "desc": "Permite consultar, comparar e processar imagens de satélite para monitoramento geoespacial. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-privacytools-io",
@@ -701,7 +857,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://privacytools.io/",
     "desc": "Diretório de softwares e serviços voltados a privacidade e segurança operacional. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-neat-labs",
@@ -710,7 +868,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://neatlabs.ai/",
     "desc": "Plataforma de pesquisa que estrutura coleta de informações e análise de entidades. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-refloow-geo-forensics",
@@ -719,7 +879,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/Refloow/Refloow-Geo-Forensics",
     "desc": "Ferramenta aberta de geolocalização forense que automatiza a organização de pistas em mapas. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-frametra",
@@ -728,7 +890,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://frametra.com/",
     "desc": "Extensão que examina estrutura, pressão de afirmações, sinais de evidência, integridade editorial e atribuição de fontes em artigos. Os padrões e escores apresentados são pistas para revisão humana; não provam autoria, intenção, falsidade ou uso de IA.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-reveye-reverse-image-search",
@@ -737,7 +901,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://github.com/steven2358/reveye",
     "desc": "Extensão que envia uma imagem, com um clique, a Google Lens, Bing, Yandex e TinEye para pesquisa reversa. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-singlefile",
@@ -746,7 +912,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.getsinglefile.com/",
     "desc": "Extensão que salva uma página completa, com imagens, estilos, fontes e quadros, em um único arquivo HTML para consulta offline. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-osint-framework",
@@ -755,7 +923,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://osintframework.com/",
     "desc": "Diretório em árvore que organiza ferramentas e fontes OSINT por categoria. Os resultados são pistas e devem ser confirmados com outras fontes antes da publicação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-clockedf12",
@@ -764,7 +934,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/clockedf12",
     "desc": "Executa inspeções orientadas de DevTools e apresenta dados de rede, APIs, JavaScript, página e navegador. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-omerta",
@@ -773,7 +945,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/omerta",
     "desc": "Pesquisa e correlaciona nomes, usuários, telefones, domínios, e-mails e outros identificadores digitais. Correspondências entre identificadores são pistas e não confirmam que contas pertencem à mesma pessoa. Respeitar privacidade, finalidade jornalística e termos das fontes.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-telltale",
@@ -782,7 +956,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/telltale",
     "desc": "Examina caracteres ocultos, letras semelhantes, repetições, conflitos cronológicos e alegações sem apoio em textos. Os padrões e escores apresentados são pistas para revisão humana; não provam autoria, intenção, falsidade ou uso de IA.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-multi-search-launcher",
@@ -791,7 +967,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/multi-search-launcher.html",
     "desc": "Distribui uma consulta de usuário, e-mail, domínio, IP ou telefone por múltiplas plataformas.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-google-dork-generator",
@@ -800,7 +978,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/google-dork-generator",
     "desc": "Monta consultas com operadores site, filetype, intitle, inurl, datas e lógica booleana.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "osint-vault-report-composer",
@@ -809,7 +989,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/report-composer.html",
     "desc": "Estrutura achados e exporta relatórios em PDF, DOCX e Markdown; o site declara processamento no navegador.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-bookmarklet-library",
@@ -818,7 +1000,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/osint-bookmarklet-library.html",
     "desc": "Coleção de bookmarklets para metadados, DNS, busca reversa de imagens, redes sociais e análise de fontes. Revisar código, origem e permissões antes de instalar ou executar no navegador; funções e política de dados podem mudar.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osint-vault-notes-organizer",
@@ -827,7 +1011,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://theosintvault.io/investigation-notebook.html",
     "desc": "Organiza notas em entidades, cronologias e fontes, identifica conflitos e permite exportação.",
     "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/"
+    "discoveryUrl": "https://theosintvault.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "manual-20261120-pesquisa-diario-oficial-uniao",
@@ -835,21 +1021,27 @@ window.RADAR_PARTS.tools=[
     "kind": "Busca documental oficial",
     "url": "https://www.in.gov.br/consulta",
     "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público; resultados, cobertura histórica, exportação e buscas complexas devem ser conferidos no próprio sistema.",
-    "lastChecked": "2026-11-20"
+    "lastChecked": "2026-11-20",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "server"
   },
   {
     "id": "auto-66644b564251d5a6",
     "name": "Fact Check Explorer",
     "kind": "ferramenta de verificação de fatos",
     "url": "https://toolbox.google.com/factcheck/explorer",
-    "desc": "Pesquisa checagens publicadas na web por tema, pessoa ou afirmação. A cobertura depende das organizações indexadas; abra a checagem original e confirme data, escopo e evidências antes de reutilizar a conclusão."
+    "desc": "Pesquisa checagens publicadas na web por tema, pessoa ou afirmação. A cobertura depende das organizações indexadas; abra a checagem original e confirme data, escopo e evidências antes de reutilizar a conclusão.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "auto-cf35ab1a6098d860",
     "name": "earthkit",
     "kind": "Bibliotecas para dados climáticos",
     "url": "https://earthkit.ecmwf.int/",
-    "desc": "Conjunto aberto de bibliotecas Python para acessar, transformar e visualizar dados de ciências da Terra por uma interface compatível com diferentes formatos. Confira a documentação de cada componente e sua licença."
+    "desc": "Conjunto aberto de bibliotecas Python para acessar, transformar e visualizar dados de ciências da Terra por uma interface compatível com diferentes formatos. Confira a documentação de cada componente e sua licença.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "govteca-busca-lai",
@@ -858,7 +1050,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://buscalai.cgu.gov.br",
     "desc": "Pesquisa pedidos de acesso à informação já respondidos pelo governo federal e decisões em recurso.",
     "discoveryUrl": "https://govteca.com.br/f/busca-lai",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "govteca-e-cidadania-senado-federal",
@@ -867,7 +1061,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www12.senado.leg.br/ecidadania",
     "desc": "Opinião sobre projetos em tramitação no Senado, propostas de ideias legislativas e perguntas em audiências ao vivo.",
     "discoveryUrl": "https://govteca.com.br/f/e-cidadania-senado-federal",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "govteca-olho-vivo-sptrans",
@@ -876,7 +1072,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://olhovivo.sptrans.com.br",
     "desc": "Posição dos ônibus em tempo real e previsão de chegada nos pontos da cidade de São Paulo.",
     "discoveryUrl": "https://govteca.com.br/f/olho-vivo-sptrans",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "govteca-participacao-assembleia-legislativa-de-minas-gerais",
@@ -885,7 +1083,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.almg.gov.br/participacao/inicial",
     "desc": "Opinião sobre projetos de lei mineiros, consultas públicas, enquetes e perguntas em reuniões interativas da ALMG.",
     "discoveryUrl": "https://govteca.com.br/f/participacao-assembleia-legislativa-de-minas-gerais",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "govteca-pesquisa-de-propostas-legislativas-camara-dos-deputados",
@@ -894,7 +1094,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada",
     "desc": "Busca de projetos de lei e outras proposições da Câmara dos Deputados, com tramitação, autoria e situação.",
     "discoveryUrl": "https://govteca.com.br/f/pesquisa-de-propostas-legislativas-camara-dos-deputados",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "govteca-poa-transporte",
@@ -903,7 +1105,9 @@ window.RADAR_PARTS.tools=[
     "url": "https://www.poatransporte.com.br",
     "desc": "Busca de linhas de ônibus e lotação de Porto Alegre por código, nome ou endereço, com traçado no mapa.",
     "discoveryUrl": "https://govteca.com.br/f/poa-transporte",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "guaraci-orquestrador-dados-publicos",
@@ -912,42 +1116,54 @@ window.RADAR_PARTS.tools=[
     "url": "https://sabiadatalake.com.br/guaraci/",
     "desc": "Ferramenta gratuita e de código aberto para buscar dados públicos brasileiros nas fontes produtoras e exportar CSV, Parquet ou SQLite, conforme a fonte. Interface web local e linha de comando; a instalação recomendada usa Git e Docker. Algumas integrações exigem credenciais próprias. Não é um acervo hospedado: o Sabiá Data Lake é apresentado como em construção. A disponibilidade de cada integração e a licença de cada base devem ser conferidas separadamente.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/",
-    "lastChecked": "2026-11-16"
+    "lastChecked": "2026-11-16",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "be9e40b9672b7d79a68ce0c91d7c97b541c7e742d6681c8ed5f43e55e2401e5b",
     "name": "Three.js",
     "kind": "Biblioteca JavaScript para visualização 3D",
     "url": "https://threejs.org/",
-    "desc": "Biblioteca JavaScript para criar e renderizar cenas, animações e visualizações tridimensionais no navegador com WebGL. Exige programação e testes de desempenho e acessibilidade."
+    "desc": "Biblioteca JavaScript para criar e renderizar cenas, animações e visualizações tridimensionais no navegador com WebGL. Exige programação e testes de desempenho e acessibilidade.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "c2ee2f71ce77c43a7a985d95d7cbaa66f179f6fdbc4424ac9f4d85441953b2a8",
     "name": "Layer Cake",
     "kind": "Framework de gráficos e visualização",
     "url": "https://layercake.graphics/",
-    "desc": "Framework para construir gráficos reutilizáveis com Svelte, separando preparação dos dados e componentes visuais. O uso exige projeto em Svelte e desenvolvimento em código."
+    "desc": "Framework para construir gráficos reutilizáveis com Svelte, separando preparação dos dados e componentes visuais. O uso exige projeto em Svelte e desenvolvimento em código.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "d1d9f0e8c01b765eace5a461bb293de7d52b785ffc9cc6df2a3b0a40b3bde74f",
     "name": "Selenium",
     "kind": "Automação de navegador",
     "url": "https://www.selenium.dev/",
-    "desc": "Automatiza navegadores Chrome, Firefox, Edge e Safari pelo padrão WebDriver, com bibliotecas para Java, Python, C#, Ruby, JavaScript e Kotlin. Scripts exigem manutenção quando páginas ou seletores mudam."
+    "desc": "Automatiza navegadores Chrome, Firefox, Edge e Safari pelo padrão WebDriver, com bibliotecas para Java, Python, C#, Ruby, JavaScript e Kotlin. Scripts exigem manutenção quando páginas ou seletores mudam.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "fb1f5945b6820ed90263a3164b11222cb5cbbd33823865ccd8e85e23468238a1",
     "name": "MuckRock",
     "kind": "Gestão de pedidos de acesso à informação",
     "url": "https://www.muckrock.com/?utm_source=substack&utm_medium=email",
-    "desc": "Plataforma colaborativa para registrar, enviar e acompanhar pedidos de acesso a informações públicas, especialmente nos Estados Unidos. Cobertura e recursos variam conforme a jurisdição."
+    "desc": "Plataforma colaborativa para registrar, enviar e acompanhar pedidos de acesso a informações públicas, especialmente nos Estados Unidos. Cobertura e recursos variam conforme a jurisdição.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "c6759019fe5266bd71d3bafd3ed26a4886df16ed8d2af2cf05be2aab0fdbd3e4",
     "name": "Buttondown",
     "kind": "Publicação de newsletters",
     "url": "https://buttondown.com/",
-    "desc": "Serviço para criar, publicar e administrar newsletters por e-mail. Planos, limites de envio e recursos devem ser conferidos na tabela de preços."
+    "desc": "Serviço para criar, publicar e administrar newsletters por e-mail. Planos, limites de envio e recursos devem ser conferidos na tabela de preços.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "auto-ce5d51ff262e14cd",
@@ -955,14 +1171,18 @@ window.RADAR_PARTS.tools=[
     "kind": "biblioteca de software",
     "url": "https://www.crummy.com/software/BeautifulSoup/",
     "desc": "Biblioteca Python para analisar HTML e XML, navegar na árvore do documento e extrair campos de páginas. A qualidade da extração depende da estrutura da página e do parser escolhido.",
-    "discoveryUrl": "https://www.crummy.com/software/BeautifulSoup"
+    "discoveryUrl": "https://www.crummy.com/software/BeautifulSoup",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "68fedf64924894e13bb99abb21c12be64ecfb0387bc39c7acd2c64cd5949932f",
     "name": "Figma",
     "kind": "Design e prototipação colaborativa",
     "url": "https://www.figma.com/",
-    "desc": "Plataforma colaborativa para criar interfaces, protótipos e sistemas de design no navegador. Recursos de equipe, armazenamento e inteligência artificial variam por plano."
+    "desc": "Plataforma colaborativa para criar interfaces, protótipos e sistemas de design no navegador. Recursos de equipe, armazenamento e inteligência artificial variam por plano.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "auto-393eaada993d30d1",
@@ -970,133 +1190,171 @@ window.RADAR_PARTS.tools=[
     "kind": "plugin de dados",
     "url": "https://datasette.io/plugins/datasette-enrichments",
     "desc": "Plugin do Datasette para enriquecer colunas com geocodificação, OCR, modelos ou respostas de URLs. Cada enriquecimento pode exigir serviços externos, credenciais e revisão dos resultados.",
-    "discoveryUrl": "https://datasette.io/plugins/datasette-enrichments"
+    "discoveryUrl": "https://datasette.io/plugins/datasette-enrichments",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "733c36409f57a6d64b4eb49ac945a060082aa3ebc58f68ebc56d21824af048b3",
     "name": "fedmatch",
     "kind": "record linkage e correspondência de dados",
     "url": "https://cran.r-project.org/package=fedmatch",
-    "desc": "Conjunto de ferramentas para vincular registros entre duas bases sem chave comum. A correspondência é probabilística e precisa de validação e medição de falsos positivos."
+    "desc": "Conjunto de ferramentas para vincular registros entre duas bases sem chave comum. A correspondência é probabilística e precisa de validação e medição de falsos positivos.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "87d587fb19392bb7866daeeb6b83219beda45f46b058d876c647f27e3e0253d4",
     "name": "Python Record Linkage Toolkit",
     "kind": "record linkage e correspondência de dados",
     "url": "https://recordlinkage.readthedocs.io/",
-    "desc": "Biblioteca Python para vinculação probabilística de registros, comparação de campos e classificação de pares. As correspondências precisam ser avaliadas com métricas e amostra manual."
+    "desc": "Biblioteca Python para vinculação probabilística de registros, comparação de campos e classificação de pares. As correspondências precisam ser avaliadas com métricas e amostra manual.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "483c5944a10521dde5f808f0c5a7f8905fcf5f0d7041f337d200f27096fecbc5",
     "name": "Omni",
     "kind": "Plataforma de análise de dados",
     "url": "https://omni.co/",
-    "desc": "Plataforma de análise que conecta fontes de dados, define uma camada semântica e oferece consultas e painéis. Integrações e recursos dependem do plano contratado."
+    "desc": "Plataforma de análise que conecta fontes de dados, define uma camada semântica e oferece consultas e painéis. Integrações e recursos dependem do plano contratado.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "78b7a11294f5e332bf8ed33d08a8d7151c67f4de4588753cb629a48375d6c337",
     "name": "TabulaPDF",
     "kind": "Extração de tabelas de PDF com R",
     "url": "https://github.com/ropensci/tabulapdf",
-    "desc": "Pacote R que usa o Tabula para extrair tabelas de arquivos PDF. Funciona melhor em PDFs com texto; documentos digitalizados podem exigir OCR e revisão manual."
+    "desc": "Pacote R que usa o Tabula para extrair tabelas de arquivos PDF. Funciona melhor em PDFs com texto; documentos digitalizados podem exigir OCR e revisão manual.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7",
     "name": "Data Analysis Expressions (DAX) Reference",
     "kind": "Referência de linguagem para análise de dados",
     "url": "https://learn.microsoft.com/en-us/dax",
-    "desc": "Referência da linguagem DAX, usada para criar medidas, colunas calculadas e outras expressões em produtos de análise da Microsoft. A documentação não executa nem valida as fórmulas do usuário."
+    "desc": "Referência da linguagem DAX, usada para criar medidas, colunas calculadas e outras expressões em produtos de análise da Microsoft. A documentação não executa nem valida as fórmulas do usuário.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "dcfa0487c540be0e50474bdc6332858180f97a84e0b91c826ac43f897db13474",
     "name": "Cube",
     "kind": "Plataforma de análise de dados",
     "url": "https://cube.dev/",
-    "desc": "Plataforma de análise baseada em camada semântica, com inteligência de negócios incorporada e consultas sobre armazéns de dados. Compatibilidade e recursos variam por integração e plano."
+    "desc": "Plataforma de análise baseada em camada semântica, com inteligência de negócios incorporada e consultas sobre armazéns de dados. Compatibilidade e recursos variam por integração e plano.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621",
     "name": "Maigret",
     "kind": "Pesquisa de nomes de usuário",
     "url": "https://github.com/soxoj/maigret",
-    "desc": "Ferramenta de linha de comando que procura perfis associados a um nome de usuário em milhares de sites. Correspondências por apelido não comprovam identidade e exigem validação."
+    "desc": "Ferramenta de linha de comando que procura perfis associados a um nome de usuário em milhares de sites. Correspondências por apelido não comprovam identidade e exigem validação.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "9f08b5a99c6c9f62c7b1c97611500f5db6b140a14c8c8c4a5b34b00faaad2427",
     "name": "Tableau",
     "kind": "plataforma de análise de dados",
     "url": "https://www.tableau.com/",
-    "desc": "Plataforma para conectar bases, criar visualizações interativas e publicar painéis. Fontes compatíveis, colaboração e atualização automática variam entre produtos e licenças."
+    "desc": "Plataforma para conectar bases, criar visualizações interativas e publicar painéis. Fontes compatíveis, colaboração e atualização automática variam entre produtos e licenças.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "a6943fe0aa51788e6f02a85895ba465cd40dfb9c7cc5462996acf7e81b148ff2",
     "name": "Vega",
     "kind": "visualização de dados",
     "url": "https://vega.github.io/",
-    "desc": "Gramática declarativa em JSON para criar visualizações interativas renderizadas em Canvas ou SVG. Exige definir dados, transformações, escalas e marcas no código da especificação."
+    "desc": "Gramática declarativa em JSON para criar visualizações interativas renderizadas em Canvas ou SVG. Exige definir dados, transformações, escalas e marcas no código da especificação.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "bf0f70ab6377c8041e340bdf48e30a2e326e89cb07d78998b89ba0c7ee5fb0be",
     "name": "Sigma",
     "kind": "Plataforma de análise de dados",
     "url": "https://www.sigmacomputing.com/",
-    "desc": "Plataforma de análise sobre armazéns em nuvem, com interface semelhante a planilha, aplicativos e agentes. Conectores, governança e recursos de escrita dependem da infraestrutura e do plano."
+    "desc": "Plataforma de análise sobre armazéns em nuvem, com interface semelhante a planilha, aplicativos e agentes. Conectores, governança e recursos de escrita dependem da infraestrutura e do plano.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "cbcf1207daf6bdd681a32b245a2509a15e85242808741c346412f447100b05fa",
     "name": "Microsoft Power BI",
     "kind": "plataforma de visualização e análise de dados",
     "url": "https://www.microsoft.com/en-us/power-platform/products/power-bi",
-    "desc": "Plataforma de inteligência de negócios para conectar dados, modelar métricas, criar visualizações e compartilhar relatórios. Publicação, capacidade e colaboração variam por licença."
+    "desc": "Plataforma de inteligência de negócios para conectar dados, modelar métricas, criar visualizações e compartilhar relatórios. Publicação, capacidade e colaboração variam por licença.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "d2f8e4e03f7039542269c22b68eb5b54fa341006c9685b6af22fd3ae39598778",
     "name": "Plotly para Python",
     "kind": "biblioteca Python de visualização de dados",
     "url": "https://plotly.com/python",
-    "desc": "Biblioteca Python para criar gráficos interativos, mapas e painéis renderizados no navegador. Publicações precisam de testes de acessibilidade, tamanho e compatibilidade."
+    "desc": "Biblioteca Python para criar gráficos interativos, mapas e painéis renderizados no navegador. Publicações precisam de testes de acessibilidade, tamanho e compatibilidade.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "9074bd0330d7cf1e7b676cd5fa22eacf03a786e13009162ac6f99e121dca4cf6",
     "name": "Quanteda",
     "kind": "pacote R",
     "url": "https://quanteda.io/",
-    "desc": "Pacote R para análise quantitativa de texto, com corpora, tokens, n-gramas, matrizes documento-termo, dicionários e modelos supervisionados ou não supervisionados. Resultados dependem das decisões de pré-processamento."
+    "desc": "Pacote R para análise quantitativa de texto, com corpora, tokens, n-gramas, matrizes documento-termo, dicionários e modelos supervisionados ou não supervisionados. Resultados dependem das decisões de pré-processamento.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "3a612d3b0026605c96abe95b17102fd7ec515303f91661745ecd97a722bed17a",
     "name": "Python",
     "kind": "linguagem de programação",
     "url": "https://www.python.org/",
-    "desc": "Linguagem de programação de código aberto usada para automatizar coleta, limpeza e análise de dados. O uso exige instalar ou acessar um ambiente de execução e, conforme a tarefa, bibliotecas adicionais."
+    "desc": "Linguagem de programação de código aberto usada para automatizar coleta, limpeza e análise de dados. O uso exige instalar ou acessar um ambiente de execução e, conforme a tarefa, bibliotecas adicionais.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "5c1be986e488cd7da4221e6f239cdd4b9259d573f9151cf5b6d1b348b06b2dbe",
     "name": "R",
     "kind": "computação estatística e análise de dados",
     "url": "https://www.r-project.org/",
-    "desc": "Linguagem e ambiente de código aberto para computação estatística e gráficos. Permite explorar dados e criar análises reproduzíveis. Fluxos especializados podem exigir pacotes adicionais e conhecimento de programação."
+    "desc": "Linguagem e ambiente de código aberto para computação estatística e gráficos. Permite explorar dados e criar análises reproduzíveis. Fluxos especializados podem exigir pacotes adicionais e conhecimento de programação.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "80b3a36bc32b874256e675493db452de9c5e04cb25b98648d340a315a67a3fbd",
     "name": "Zebra BI",
     "kind": "plataforma de análise de dados",
     "url": "https://zebrabi.com/",
-    "desc": "Extensão de visualização e relatórios para Power BI e Excel, com modelos voltados a indicadores e comparações. Recursos, exportação e colaboração dependem da licença."
+    "desc": "Extensão de visualização e relatórios para Power BI e Excel, com modelos voltados a indicadores e comparações. Recursos, exportação e colaboração dependem da licença.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "8c69a7bafba7ddd1615d7cb77a6d643e3f283bf08d2bf8f6f74bb96e26642a66",
     "name": "pandas",
     "kind": "Biblioteca Python para análise de dados",
     "url": "https://pandas.pydata.org/",
-    "desc": "Biblioteca Python para limpeza, transformação e análise de dados tabulares com estruturas como DataFrame e Series. Bases grandes podem exigir otimização de memória ou ferramentas distribuídas."
+    "desc": "Biblioteca Python para limpeza, transformação e análise de dados tabulares com estruturas como DataFrame e Series. Bases grandes podem exigir otimização de memória ou ferramentas distribuídas.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "8ccdce543913e2af137941b13f03b4f34e9a544dfc8befeff78dafc28b85ebf5",
     "name": "Power BI Theme Generator",
     "kind": "Design de temas para Power BI",
     "url": "https://www.powerui.com/",
-    "desc": "Editor visual de temas para Power BI com prévia em tempo real e controles de cores, tipografia e componentes. O tema gerado precisa ser testado no relatório e na versão do Power BI usada."
+    "desc": "Editor visual de temas para Power BI com prévia em tempo real e controles de cores, tipografia e componentes. O tema gerado precisa ser testado no relatório e na versão do Power BI usada.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "samgeo-geospatial-image-segmentation",
@@ -1104,7 +1362,9 @@ window.RADAR_PARTS.tools=[
     "kind": "biblioteca Python aberta para análise de imagens e sensoriamento remoto",
     "url": "https://samgeo.gishub.org/",
     "desc": "Biblioteca Python de código aberto (licença MIT) para segmentar imagens geoespaciais com modelos Segment Anything (SAM), trabalhar com GeoTIFF e exportar resultados como GeoJSON, GeoPackage ou Shapefile. Útil para investigar mudanças de uso do solo e analisar imagens de satélite; exige validação humana dos segmentos, ambiente Python e recursos computacionais adequados. Modelos de IA podem produzir falsos positivos e omissões.",
-    "discoveryUrl": "https://samgeo.gishub.org/"
+    "discoveryUrl": "https://samgeo.gishub.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "hot-tasking-manager-humanitarian-mapping",
@@ -1112,7 +1372,9 @@ window.RADAR_PARTS.tools=[
     "kind": "plataforma web aberta de coordenação e validação de mapeamento OpenStreetMap",
     "url": "https://tasks.hotosm.org/",
     "desc": "Plataforma da Humanitarian OpenStreetMap Team (HOT) para dividir regiões em tarefas de mapeamento colaborativo, acompanhar progresso e validar feições como edifícios e vias no OpenStreetMap. Útil para localizar lacunas cartográficas e apoiar investigações territoriais e de desastres; a cobertura e a qualidade dependem das contribuições e da revisão comunitária. Não substitui validação em campo nem comprova, por si só, condições atuais de uma área.",
-    "discoveryUrl": "https://hotosm.org/"
+    "discoveryUrl": "https://hotosm.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "d3js-interactive-data-visualization",
@@ -1120,7 +1382,9 @@ window.RADAR_PARTS.tools=[
     "kind": "biblioteca JavaScript para visualizações e narrativas interativas",
     "url": "https://d3js.org/",
     "desc": "Biblioteca JavaScript aberta (licença ISC) para construir gráficos, mapas e visualizações interativas sob medida, com escalas, eixos, projeções e animações. Exige programação e cuidados específicos de acessibilidade, desempenho e representação estatística; não fornece um editor visual pronto.",
-    "discoveryUrl": "https://d3js.org/"
+    "discoveryUrl": "https://d3js.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "google-data-studio-dashboards",
@@ -1128,7 +1392,9 @@ window.RADAR_PARTS.tools=[
     "kind": "painéis interativos, conectores e visualização sem programação",
     "url": "https://lookerstudio.google.com/",
     "desc": "Ferramenta web do Google para criar e compartilhar dashboards, gráficos e relatórios com conectores de dados e incorporação em páginas. Exige conta e configuração de permissões; custos, limites e disponibilidade dependem de conectores, serviços e modalidade utilizada. Conferir privacidade e atualização das fontes.",
-    "discoveryUrl": "https://developers.google.com/data-studio"
+    "discoveryUrl": "https://developers.google.com/data-studio",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "mapbox-interactive-maps",
@@ -1136,7 +1402,9 @@ window.RADAR_PARTS.tools=[
     "kind": "plataforma de mapas, estilos e APIs geoespaciais",
     "url": "https://www.mapbox.com/",
     "desc": "Plataforma de mapas interativos, geocodificação, estilos cartográficos e APIs para projetos digitais, incluindo narrativas geográficas. Requer conta e credenciais de acesso; possui franquias gratuitas e cobrança por uso conforme produto. Dados e mapas-base têm termos próprios, e precisão e acessibilidade devem ser verificadas.",
-    "discoveryUrl": "https://www.mapbox.com/pricing"
+    "discoveryUrl": "https://www.mapbox.com/pricing",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "deck-gl-geospatial-visualization",
@@ -1144,7 +1412,9 @@ window.RADAR_PARTS.tools=[
     "kind": "visualização geoespacial interativa com WebGL/WebGPU",
     "url": "https://deck.gl/",
     "desc": "Framework JavaScript para visualizações exploratórias de grandes conjuntos de dados, com camadas geográficas, GeoJSON, pontos, linhas e integração a mapas-base. Exige programação e avaliação de desempenho e acessibilidade; a licença de dados e dos mapas-base depende das fontes utilizadas.",
-    "discoveryUrl": "https://deck.gl/docs/api-reference/layers"
+    "discoveryUrl": "https://deck.gl/docs/api-reference/layers",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "scikit-learn-python-machine-learning",
@@ -1152,7 +1422,9 @@ window.RADAR_PARTS.tools=[
     "kind": "análise preditiva, classificação, regressão e agrupamento",
     "url": "https://scikit-learn.org/stable/",
     "desc": "Biblioteca aberta de aprendizado de máquina em Python, com classificação, regressão, clustering e avaliação de modelos, sob licença BSD. Útil para análise exploratória e investigação assistida por dados; resultados exigem validação estatística, revisão de vieses e documentação de hipóteses.",
-    "discoveryUrl": "https://scikit-learn.org/stable/"
+    "discoveryUrl": "https://scikit-learn.org/stable/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "p5js-creative-coding",
@@ -1160,7 +1432,9 @@ window.RADAR_PARTS.tools=[
     "kind": "gráficos generativos, animação e narrativas visuais web",
     "url": "https://p5js.org/",
     "desc": "Biblioteca JavaScript gratuita e aberta para criar desenhos, animações e experiências interativas no navegador, com editor web e documentação. Adequada a experimentações em jornalismo visual; requer programação e testes de acessibilidade e desempenho. Licença da biblioteca LGPL 2.1; exemplos e materiais têm condições próprias.",
-    "discoveryUrl": "https://p5js.org/about/"
+    "discoveryUrl": "https://p5js.org/about/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "pondpilot-duckdb-browser-sql",
@@ -1168,7 +1442,9 @@ window.RADAR_PARTS.tools=[
     "kind": "análise de dados tabulares, SQL e DuckDB-WASM",
     "url": "https://pondpilot.io/app/",
     "desc": "Aplicação gratuita e aberta para consultar arquivos CSV, Parquet, JSON, planilhas e bases DuckDB diretamente no navegador, com editor SQL, resultados tabulares e exportação. Processamento básico ocorre localmente via DuckDB-WASM; funções opcionais de IA usam chaves e provedores externos, exigindo avaliação de privacidade. No Safari, algumas funções de persistência de arquivos são limitadas; não substitui validação e limpeza dos dados.",
-    "discoveryUrl": "https://github.com/pondpilot/pondpilot"
+    "discoveryUrl": "https://github.com/pondpilot/pondpilot",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "osomenet-social-diffusion",
@@ -1176,7 +1452,9 @@ window.RADAR_PARTS.tools=[
     "kind": "análise de redes e circulação de informação pública",
     "url": "https://osome.iu.edu/tools/osomenet/",
     "desc": "Ferramenta acadêmica para visualizar redes de difusão e coocorrência de postagens em Bluesky, Mastodon, TikTok e arquivo histórico OSoMe, com linha do tempo e consultas por termos. A cobertura depende das APIs, permissões e limites de cada plataforma; TikTok pode exigir credenciais de pesquisa e os resultados não representam amostras completas. Conferir termos, representatividade e privacidade antes de usar em investigação.",
-    "discoveryUrl": "https://osome.iu.edu/tools/osomenet/about"
+    "discoveryUrl": "https://osome.iu.edu/tools/osomenet/about",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "reactable-r-interactive-tables",
@@ -1184,7 +1462,9 @@ window.RADAR_PARTS.tools=[
     "kind": "tabelas interativas, visualização e publicação de dados",
     "url": "https://glin.github.io/reactable/",
     "desc": "Pacote R de código aberto (MIT) para tabelas interativas com ordenação, filtros, paginação, agrupamento, estilos condicionais e renderização personalizada, utilizável em Shiny, Quarto e R Markdown. Exige R e preparação dos dados; grandes tabelas podem precisar de virtualização ou processamento no servidor. Revisar acessibilidade, anonimização e dados sensíveis antes de publicar.",
-    "discoveryUrl": "https://glin.github.io/reactable/reference/reactable.html"
+    "discoveryUrl": "https://glin.github.io/reactable/reference/reactable.html",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "saucenao-reverse-image-search",
@@ -1192,7 +1472,9 @@ window.RADAR_PARTS.tools=[
     "kind": "busca reversa e rastreamento de origem de imagens",
     "url": "https://saucenao.com/",
     "desc": "Mecanismo de busca reversa de imagens para localizar possíveis fontes e correspondências em índices especializados de ilustração, quadrinhos, plataformas de arte, filmes e outras coleções. Permite envio de imagem para consulta, mas não cobre toda a web nem comprova autenticidade ou autoria por si só. Evitar subir imagens sensíveis sem avaliar os termos de serviço, privacidade e direitos de terceiros.",
-    "discoveryUrl": "https://saucenao.com/about.html"
+    "discoveryUrl": "https://saucenao.com/about.html",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "chartist-responsive-svg-charts",
@@ -1200,7 +1482,9 @@ window.RADAR_PARTS.tools=[
     "kind": "gráficos responsivos e visualização web em SVG",
     "url": "https://chartist.dev/",
     "desc": "Biblioteca JavaScript de código aberto para gráficos responsivos renderizados em SVG e estilizados por CSS, com séries, barras, linhas e composição de gráficos. Pode ser integrada por módulo ES ou npm; útil para infográficos web leves e personalizáveis. Requer programação e validação de dados, escalas, contraste, acessibilidade e comportamento em dispositivos móveis. Recursos avançados de zoom e tooltips podem depender de plugins.",
-    "discoveryUrl": "https://buttondown.com/puntofisso/archive/680-quantum-of-sollazzo/"
+    "discoveryUrl": "https://buttondown.com/puntofisso/archive/680-quantum-of-sollazzo/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "rustgis-opengeos",
@@ -1208,7 +1492,9 @@ window.RADAR_PARTS.tools=[
     "kind": "sistema de informação geográfica e análise espacial",
     "url": "https://rustgis.app/",
     "desc": "Aplicativo GIS de código aberto escrito em Rust, disponível para desktop e navegador (WebAssembly), com importação de GeoJSON, CSV, GeoTIFF e projetos espaciais, além de ferramentas de análise e exportação. O processamento local não implica envio automático dos dados, mas mapas-base, plugins e recursos opcionais de IA podem acessar serviços externos. A compatibilidade depende do navegador (WebGPU/WebGL2) e da maturidade das funções; conferir projeções, resultados e privacidade antes de uso jornalístico.",
-    "discoveryUrl": "https://web.rustgis.app/"
+    "discoveryUrl": "https://web.rustgis.app/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "vega-lite-visualization-grammar",
@@ -1216,7 +1502,9 @@ window.RADAR_PARTS.tools=[
     "kind": "visualização interativa de dados e gráficos declarativos",
     "url": "https://vega.github.io/vega-lite/",
     "desc": "Biblioteca aberta para especificar gráficos e visualizações interativas em JSON, incluindo camadas, múltiplas visões, filtros, agregações e seleções. Compila especificações para Vega; útil para visualizações reproduzíveis de dados jornalísticos. Exige conhecimentos de estrutura de dados, JSON e integração web; não substitui auditoria estatística, acessibilidade nem verificação de fontes. Documentação e editor online no projeto oficial.",
-    "discoveryUrl": "https://vega.github.io/"
+    "discoveryUrl": "https://vega.github.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "inkscape-svg-editor",
@@ -1224,7 +1512,9 @@ window.RADAR_PARTS.tools=[
     "kind": "edição de gráficos vetoriais e acabamento de visualizações",
     "url": "https://inkscape.org/",
     "desc": "Editor de código aberto para trabalhar com SVG, caminhos, camadas, textos e ilustrações vetoriais; útil para finalizar gráficos jornalísticos exportados em SVG e criar diagramas. Disponível para Windows, macOS e Linux, sem assinatura. É um editor de desenho, não uma ferramenta de análise estatística; revisar acessibilidade, fontes, licença de elementos externos e integridade dos dados antes da publicação.",
-    "discoveryUrl": "https://inkscape.org/"
+    "discoveryUrl": "https://inkscape.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "google-earth-engine",
@@ -1232,7 +1522,9 @@ window.RADAR_PARTS.tools=[
     "kind": "sensoriamento remoto e análise geoespacial de imagens de satélite",
     "url": "https://earthengine.google.com/",
     "desc": "Plataforma para consultar imagens de satélite e conjuntos geoespaciais, processar séries temporais, detectar mudanças ambientais e construir análises em Python ou JavaScript. Inclui editor de código e catálogo de dados. Requer conta, projeto Google Cloud registrado e conhecimento técnico; uso gratuito depende de elegibilidade e verificação periódica de finalidade não comercial, com cotas de processamento. A cobertura e a resolução variam por coleção, e resultados de classificação exigem validação independente.",
-    "discoveryUrl": "https://earthengine.google.com/"
+    "discoveryUrl": "https://earthengine.google.com/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "folium-python-leaflet-maps",
@@ -1240,7 +1532,9 @@ window.RADAR_PARTS.tools=[
     "kind": "cartografia interativa e visualização geoespacial em Python",
     "url": "https://python-visualization.github.io/folium/latest/",
     "desc": "Biblioteca de código aberto que transforma dados tratados em Python em mapas interativos baseados em Leaflet, com marcadores, camadas, coropléticos e dados GeoJSON. Permite exportar mapas HTML e integrar resultados a notebooks. Requer programação e conferência de projeções, atribuição de mapas-base e licenças das fontes; mapas exportados podem depender de recursos externos para carregar tiles e scripts, e a interatividade não substitui verificação cartográfica nem acessibilidade.",
-    "discoveryUrl": "https://python-visualization.github.io/folium/"
+    "discoveryUrl": "https://python-visualization.github.io/folium/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "crawlback-common-crawl",
@@ -1251,7 +1545,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://crawlback.cc/"
+    "discoveryUrl": "https://crawlback.cc/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "okbr-querido-diario-tecnologias-educacao",
@@ -1262,7 +1558,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Open Knowledge Brasil"
     ],
-    "discoveryUrl": "https://ok.org.br/projetos/qd-tecnologias-educacao/"
+    "discoveryUrl": "https://ok.org.br/projetos/qd-tecnologias-educacao/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "playwright-browser-automation",
@@ -1273,7 +1571,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://playwright.dev/python"
+    "discoveryUrl": "https://playwright.dev/python",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "tableau-public",
@@ -1284,7 +1584,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://public.tableau.com/"
+    "discoveryUrl": "https://public.tableau.com/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "canva-charts",
@@ -1295,7 +1597,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://www.canva.com/"
+    "discoveryUrl": "https://www.canva.com/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "openlayers",
@@ -1306,7 +1610,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://openlayers.org/"
+    "discoveryUrl": "https://openlayers.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "stac-specification",
@@ -1317,7 +1623,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://stacspec.org/en"
+    "discoveryUrl": "https://stacspec.org/en",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "camelot-pdf-tables",
@@ -1328,7 +1636,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://camelot-py.readthedocs.io/"
+    "discoveryUrl": "https://camelot-py.readthedocs.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "observable-framework",
@@ -1339,7 +1649,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://observablehq.com/framework"
+    "discoveryUrl": "https://observablehq.com/framework",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "postgis",
@@ -1350,7 +1662,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://postgis.net/"
+    "discoveryUrl": "https://postgis.net/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "whitebox-geospatial-tools",
@@ -1361,7 +1675,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://www.whiteboxgeo.com/"
+    "discoveryUrl": "https://www.whiteboxgeo.com/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "tmap-r",
@@ -1372,7 +1688,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://r-tmap.github.io/tmap/"
+    "discoveryUrl": "https://r-tmap.github.io/tmap/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "flourish",
@@ -1380,7 +1698,9 @@ window.RADAR_PARTS.tools=[
     "kind": "gráficos, mapas e narrativas interativas sem programação",
     "url": "https://flourish.studio/",
     "desc": "Editor para criar e incorporar gráficos, mapas e narrativas interativas a partir de dados. O plano gratuito permite publicação pública com atribuição; recursos como exportação, colaboração e personalização variam por plano. Exige cadastro. Antes de publicar, revisar privacidade, permissões e exposição dos dados, além da qualidade estatística e acessibilidade da visualização.",
-    "discoveryUrl": "https://flourish.studio/"
+    "discoveryUrl": "https://flourish.studio/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "kepler-gl",
@@ -1388,7 +1708,9 @@ window.RADAR_PARTS.tools=[
     "kind": "exploração visual de dados geoespaciais",
     "url": "https://kepler.gl/",
     "desc": "Aplicação aberta para explorar dados geográficos em camadas, filtros e agregações, com importação de CSV e GeoJSON e integração em aplicações React. Segundo a documentação, os dados importados são processados no navegador. O desempenho depende do equipamento e do volume; conferir coordenadas em WGS84, tipos de campos e serviços externos usados no mapa antes de trabalhar com material sensível.",
-    "discoveryUrl": "https://kepler.gl/"
+    "discoveryUrl": "https://kepler.gl/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "leaflet",
@@ -1396,7 +1718,9 @@ window.RADAR_PARTS.tools=[
     "kind": "biblioteca JavaScript para mapas interativos",
     "url": "https://leafletjs.com/",
     "desc": "Biblioteca aberta para construir mapas interativos para web e celular, com camadas de tiles, WMS, marcadores e GeoJSON. Exige programação e uma fonte de dados ou mapas de fundo; a biblioteca não fornece, por si, hospedagem nem uma base cartográfica. Serviços de tiles têm regras, atribuição e limites próprios. Revisar acessibilidade, coordenadas e privacidade de dados e requisições externas.",
-    "discoveryUrl": "https://leafletjs.com/"
+    "discoveryUrl": "https://leafletjs.com/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "h3-geospatial-index",
@@ -1404,7 +1728,9 @@ window.RADAR_PARTS.tools=[
     "kind": "indexação e agregação geoespacial",
     "url": "https://h3geo.org/",
     "desc": "Biblioteca aberta para agrupar coordenadas em células e cruzar bases geográficas em diferentes resoluções. Possui implementações para linguagens como Python e JavaScript. Exige programação; a hierarquia oferece contenção lógica exata, mas contenção geométrica aproximada entre resoluções. Para limites territoriais exatos, complementar com verificações ponto-em-polígono.",
-    "discoveryUrl": "https://h3geo.org/docs/"
+    "discoveryUrl": "https://h3geo.org/docs/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "rawgraphs",
@@ -1412,7 +1738,9 @@ window.RADAR_PARTS.tools=[
     "kind": "visualização de dados e exportação vetorial",
     "url": "https://rawgraphs.io/",
     "desc": "Ferramenta aberta para transformar dados tabulares em visualizações exportáveis em SVG e refináveis em editores vetoriais. Segundo o projeto, os dados inseridos são processados no navegador; também pode ser executada localmente. Requer revisão da qualidade dos dados e das escolhas gráficas; não substitui limpeza, análise estatística ou avaliação de acessibilidade.",
-    "discoveryUrl": "https://rawgraphs.io/"
+    "discoveryUrl": "https://rawgraphs.io/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "rji-chalkbeat-source-auditing-tool",
@@ -1420,7 +1748,9 @@ window.RADAR_PARTS.tools=[
     "kind": "auditoria de diversidade de fontes jornalísticas",
     "url": "https://rjionline.org/source-auditing-tool/",
     "desc": "Ferramenta gratuita do Reynolds Journalism Institute e da Chalkbeat para registrar e analisar a diversidade de fontes ouvidas por uma redação. Permite personalizar perguntas, incluir fontes sem e-mail e evitar múltiplas solicitações. A configuração requer contato ou demonstração; o preenchimento é opcional e dados pessoais exigem consentimento, minimização e proteção.",
-    "discoveryUrl": "https://rjionline.org/source-auditing-tool"
+    "discoveryUrl": "https://rjionline.org/source-auditing-tool",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "quiteria-ia-feminista-azmina",
@@ -1428,7 +1758,9 @@ window.RADAR_PARTS.tools=[
     "kind": "monitoramento legislativo e análise de projetos de lei",
     "url": "https://www.elasnocongresso.com.br/ia-feminista",
     "desc": "Ferramenta do Elas no Congresso/AzMina que utiliza modelos BERTimbau para classificar projetos de lei federais em dez temas de gênero e estimar desfavorabilidade. Disponibiliza metodologia, dados, código e documentação de API. Classificações automatizadas exigem conferência humana; os resultados não substituem análise jurídica, contexto legislativo nem verificação das proposições originais.",
-    "discoveryUrl": "https://www.elasnocongresso.com.br/quiteria"
+    "discoveryUrl": "https://www.elasnocongresso.com.br/quiteria",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "arctic-shift-reddit-archive",
@@ -1436,7 +1768,9 @@ window.RADAR_PARTS.tools=[
     "kind": "pesquisa histórica de publicações e comentários do Reddit",
     "url": "https://arctic-shift.photon-reddit.com/search",
     "desc": "Pesquisa posts, comentários e comunidades do Reddit, com API para consultas, agregações e séries temporais. Útil para rastrear discussões e mudanças em comunidades públicas. A cobertura histórica é incompleta, a disponibilidade não é garantida e resultados devem ser confirmados com contexto, data e fonte original. Respeite privacidade e regras de uso dos dados.",
-    "discoveryUrl": "https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md"
+    "discoveryUrl": "https://github.com/ArthurHeitmann/arctic_shift/blob/master/api/README.md",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "web-archive-viewer",
@@ -1444,7 +1778,9 @@ window.RADAR_PARTS.tools=[
     "kind": "extensão de navegador para consultar arquivos históricos da web",
     "url": "https://webinternetarchive.com/",
     "desc": "Consulta URLs em oito arquivos públicos, incluindo Wayback Machine, Archive.today, Arquivo.pt e Common Crawl. Busca e abertura de capturas são gratuitas, sem cadastro; comparação avançada, exportações e pesquisa em lote podem exigir plano Pro. Uma captura não comprova, isoladamente, autenticidade ou integridade da página original; confirme datas, contexto e conteúdo.",
-    "discoveryUrl": "https://webinternetarchive.com/faq"
+    "discoveryUrl": "https://webinternetarchive.com/faq",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "dochush-pdf-redaction-checker",
@@ -1452,7 +1788,9 @@ window.RADAR_PARTS.tools=[
     "kind": "verificação local de riscos de vazamento em PDFs com tarjas",
     "url": "https://dochush.com/tools/pdf-redaction-checker/",
     "desc": "Verificador gratuito e de código aberto executado no navegador para identificar texto recuperável sob tarjas, camadas invisíveis, metadados, anexos e revisões anteriores em PDFs. Segundo o projeto, os arquivos não são enviados ao servidor. A análise tem cobertura limitada: não lê texto dentro de imagens por OCR nem garante ausência de vazamentos. Não confundir com o aplicativo comercial DocHush para redação de PDFs.",
-    "discoveryUrl": "https://github.com/dochush/pdf-redaction-checker"
+    "discoveryUrl": "https://github.com/dochush/pdf-redaction-checker",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "pangram-ai-detector",
@@ -1463,18 +1801,23 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "CJR"
     ],
-    "discoveryUrl": "https://www.cjr.org/laurels-and-darts/slippery-slop-wall-street-journal-opinion-artificial-intelligence-druckenmiller-gigot-bessent-florida-climate-change-textbook-removal-desantis-joliet-illinois-prison-fires-deaths-treatment-center.php"
+    "discoveryUrl": "https://www.cjr.org/laurels-and-darts/slippery-slop-wall-street-journal-opinion-artificial-intelligence-druckenmiller-gigot-bessent-florida-climate-change-textbook-removal-desantis-joliet-illinois-prison-fires-deaths-treatment-center.php",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "indicator-osint-navigator",
     "name": "Indicator — OSINT Navigator",
     "kind": "busca e recomendação de ferramentas de investigação em fontes abertas",
     "url": "https://navigator.indicator.media/",
-    "desc": "Catálogo pesquisável de ferramentas OSINT para encontrar recursos por tarefa investigativa. Reúne ferramentas de diretórios independentes e oferece recomendações contextualizadas; a busca pública é gratuita, enquanto limites e recursos avançados podem variar conforme a modalidade de acesso. O próprio serviço não executa as ferramentas nem verifica automaticamente os resultados de uma investigação. Confira documentação, disponibilidade, custos, privacidade e adequação jurídica antes de utilizar qualquer ferramenta recomendada.",
+    "desc": "Busca em uma base curada de mais de 7.500 ferramentas reunidas de nove diretórios OSINT. A versão gratuita permite dez consultas por dia; membros Indicator têm cota maior e acesso a API e MCP. As respostas combinam recomendações de IA e da comunidade. A opção local baixa um modelo de cerca de 2,5 GB e exige dispositivo compatível com WebGPU; cada ferramenta sugerida precisa ser conferida na fonte original.",
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/osint-navigator-is-now-publicly-available"
+    "discoveryUrl": "https://indicator.media/p/osint-navigator-is-now-publicly-available",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "normal-tools",
@@ -1485,7 +1828,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Quantum of Sollazzo"
     ],
-    "discoveryUrl": "https://buttondown.com/puntofisso/archive/674-quantum-of-sollazzo/"
+    "discoveryUrl": "https://buttondown.com/puntofisso/archive/674-quantum-of-sollazzo/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "bellingcat-wildfire-damage-guide",
@@ -1496,22 +1841,29 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://www.bellingcat.com/resources/how-tos/2026/06/30/burning-forests-tools-for-tracking-and-reporting-wildfire-damage/"
+    "discoveryUrl": "https://www.bellingcat.com/resources/how-tos/2026/06/30/burning-forests-tools-for-tracking-and-reporting-wildfire-damage/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "knight-lab-timelinejs",
     "name": "Knight Lab — TimelineJS",
     "kind": "linha do tempo interativa e narrativa visual",
     "url": "https://timeline.knightlab.com/",
-    "desc": "Ferramenta gratuita e de código aberto do Knight Lab para criar linhas do tempo multimídia incorporáveis. A versão clássica pode ser alimentada por um modelo de Google Sheets e aceita texto, imagens, áudio, vídeo e mapas; pessoas com experiência técnica também podem usar JSON e personalizar a biblioteca. Em 2026 o laboratório apresentou uma versão reimaginada, ainda descrita como nova geração. Para publicar pela planilha, os dados precisam ficar públicos na web: não use informações pessoais ou apurações sigilosas, restrinja a permissão de edição e teste o embed em celular e desktop antes de publicar."
+    "desc": "Ferramenta gratuita e de código aberto do Knight Lab para criar linhas do tempo multimídia incorporáveis. A versão clássica pode ser alimentada por um modelo de Google Sheets e aceita texto, imagens, áudio, vídeo e mapas; pessoas com experiência técnica também podem usar JSON e personalizar a biblioteca. Em 2026 o laboratório apresentou uma versão reimaginada, ainda descrita como nova geração. Para publicar pela planilha, os dados precisam ficar públicos na web: não use informações pessoais ou apurações sigilosas, restrinja a permissão de edição e teste o embed em celular e desktop antes de publicar.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "indicator-guides",
     "name": "Indicator Guides",
     "kind": "acervo de guias práticos de OSINT e investigação digital",
     "url": "https://indicator.media/guides",
-    "desc": "Coleção pesquisável de guias sobre OSINT, desinformação e investigação digital. Inclui procedimentos para cadeias de publicidade digital, transações em criptomoedas, monitoramento de páginas e palavras-chave, pesquisa no Reddit, busca reversa e outras técnicas. Parte do conteúdo exige assinatura paga; ferramentas citadas podem ter contas, limites ou custos próprios. Tratar os guias como metodologia, preservar evidências e confirmar identidades, vínculos e resultados nas fontes originais.",
-    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit"
+    "desc": "Índice de guias práticos sobre OSINT, desinformação e investigação digital. Os temas incluem publicidade digital, criptomoedas, monitoramento de páginas, redes sociais e outras técnicas. A página de recursos informa que guias completos e oficinas são benefícios de assinatura; confirme o acesso e os custos de cada ferramenta indicada.",
+    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "flowsint-osint-graph",
@@ -1519,7 +1871,9 @@ window.RADAR_PARTS.tools=[
     "kind": "investigação OSINT e análise visual de relações",
     "url": "https://www.flowsint.io/",
     "desc": "Plataforma de código aberto para estruturar investigações em grafos de entidades e relações. Oferece enriquecedores para domínios, IPs, ASN, e-mails, criptocarteiras, organizações, telefones, perfis sociais e sites, além de webhooks para fluxos próprios. A instalação requer Docker, Docker Compose, Make e Git; alguns serviços exigem chaves de API e podem ter custos ou limites externos. Resultados de enriquecimento são pistas e exigem verificação independente, atenção a homônimos, privacidade e contexto.",
-    "discoveryUrl": "https://www.flowsint.io/docs/getting-started/quickstart"
+    "discoveryUrl": "https://www.flowsint.io/docs/getting-started/quickstart",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "bellingcat-auto-archiver",
@@ -1530,7 +1884,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://www.bellingcat.com/resources/2025/08/13/the-open-source-tool-that-has-preserved-150000-pieces-of-online-evidence"
+    "discoveryUrl": "https://www.bellingcat.com/resources/2025/08/13/the-open-source-tool-that-has-preserved-150000-pieces-of-online-evidence",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "bellingcat-turnstone",
@@ -1541,7 +1897,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://www.bellingcat.com/resources/2026/03/05/turnstone-flight-tracking-tool/"
+    "discoveryUrl": "https://www.bellingcat.com/resources/2026/03/05/turnstone-flight-tracking-tool/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "abraji-cruzagrafos",
@@ -1552,7 +1910,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Abraji"
     ],
-    "discoveryUrl": "https://abraji.org.br/help-desk/manual-do-cruzagrafos"
+    "discoveryUrl": "https://abraji.org.br/help-desk/manual-do-cruzagrafos",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "who-heat-health-equity-assessment-toolkit",
@@ -1563,7 +1923,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "WHO — Health Inequality Monitor"
     ],
-    "discoveryUrl": "https://www.who.int/data/inequality-monitor/assessment_toolkit"
+    "discoveryUrl": "https://www.who.int/data/inequality-monitor/assessment_toolkit",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "gijn-investigative-impact",
@@ -1574,7 +1936,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "GIJN"
     ],
-    "discoveryUrl": "https://impact.gijn.org/"
+    "discoveryUrl": "https://impact.gijn.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "gijn-international-research-guide",
@@ -1585,7 +1949,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "GIJN"
     ],
-    "discoveryUrl": "https://mailchi.mp/gijn/behind-the-scenes-of-ocean-climate-exposs-finding-experts-documents-on-any-topic-reporting-in-exile"
+    "discoveryUrl": "https://mailchi.mp/gijn/behind-the-scenes-of-ocean-climate-exposs-finding-experts-documents-on-any-topic-reporting-in-exile",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "terrabrasilis-sala-situacao-municipal",
@@ -1596,7 +1962,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "INPE — BiomasBR / DesagregaBiomasBR"
     ],
-    "discoveryUrl": "https://data.inpe.br/biomasbr/sala-de-situacao-municipal-e-a-nova-ferramenta-do-terrabrasilis-para-apoiar-estados-e-municipios-no-controle-do-desmatamento-e-fogo/"
+    "discoveryUrl": "https://data.inpe.br/biomasbr/sala-de-situacao-municipal-e-a-nova-ferramenta-do-terrabrasilis-para-apoiar-estados-e-municipios-no-controle-do-desmatamento-e-fogo/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "escola-dados-ebook-analise-educacional",
@@ -1607,14 +1975,18 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Escola de Dados / OKBR"
     ],
-    "discoveryUrl": "https://escoladedados.org/wp-content/uploads/2022/01/Ebook-DadosEducacionais.pdf"
+    "discoveryUrl": "https://escoladedados.org/wp-content/uploads/2022/01/Ebook-DadosEducacionais.pdf",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "yt-dlp",
     "name": "yt-dlp",
     "kind": "coleta e preservação de áudio e vídeo online por linha de comando",
     "url": "https://github.com/yt-dlp/yt-dlp",
-    "desc": "Ferramenta livre de linha de comando para baixar vídeo, áudio, legendas e metadados de milhares de sites, útil na preservação de evidências audiovisuais públicas e na documentação de investigações. Os extratores podem quebrar quando as plataformas mudam e alguns recursos dependem de FFmpeg e de um runtime JavaScript; registre URL, data, hash e contexto da coleta, confira o conteúdo e respeite termos de uso, direitos autorais, privacidade e controles de acesso."
+    "desc": "Ferramenta livre de linha de comando para baixar vídeo, áudio, legendas e metadados de milhares de sites, útil na preservação de evidências audiovisuais públicas e na documentação de investigações. Os extratores podem quebrar quando as plataformas mudam e alguns recursos dependem de FFmpeg e de um runtime JavaScript; registre URL, data, hash e contexto da coleta, confira o conteúdo e respeite termos de uso, direitos autorais, privacidade e controles de acesso.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "gijn-icij-crypto-investigation-guide",
@@ -1625,15 +1997,23 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "GIJN"
     ],
-    "discoveryUrl": "https://gijn.org/resource/reporters-guide-to-investigating-cryptocurrency/"
+    "discoveryUrl": "https://gijn.org/resource/reporters-guide-to-investigating-cryptocurrency/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "caixa-ferramentas-jornalismo-dados",
     "name": "Caixa de Ferramentas do Jornalismo de Dados",
     "kind": "catálogo colaborativo de ferramentas para jornalismo de dados",
     "url": "https://kit.jornalismodedados.org.br/",
-    "desc": "Catálogo aberto da Escola de Dados / Open Knowledge Brasil com 226 recursos para visualização, extração, análise, cartografia, limpeza, redes, OSINT, inteligência artificial e bancos de dados. Permite filtrar por categoria, plataforma e código aberto; o conteúdo é licenciado em CC BY 4.0 e mantido de forma colaborativa no GitHub. É uma camada de descoberta: disponibilidade, segurança, preço, licença e qualidade de cada ferramenta indicada precisam ser conferidos no site original antes do uso.",
-    "discoveryUrl": "https://kit.jornalismodedados.org.br/"
+    "desc": "Diretório colaborativo da Escola de Dados / Open Knowledge Brasil para descobrir ferramentas usadas em jornalismo de dados. Organiza os itens por função e plataforma e informa se são de código aberto; a lista também recebe contribuições pelo GitHub. É um catálogo de descoberta: confira disponibilidade, preço, licença e condições de uso no site de cada ferramenta.",
+    "discoveredVia": [
+      "Escola de Dados / OKBR"
+    ],
+    "discoveryUrl": "https://github.com/escola-de-dados/toolkit_ddj",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "blocked"
   },
   {
     "id": "traceon-re",
@@ -1644,7 +2024,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/briefing-us-interferes-in-the-name-of-non-interference"
+    "discoveryUrl": "https://indicator.media/p/briefing-us-interferes-in-the-name-of-non-interference",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "opencheck-world",
@@ -1655,7 +2037,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/briefing-us-interferes-in-the-name-of-non-interference"
+    "discoveryUrl": "https://indicator.media/p/briefing-us-interferes-in-the-name-of-non-interference",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "genero-numero-do-dado-a-decisao",
@@ -1666,7 +2050,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Gênero e Número"
     ],
-    "discoveryUrl": "https://www.generonumero.media/artigos/cartilha-violencia-de-genero/"
+    "discoveryUrl": "https://www.generonumero.media/artigos/cartilha-violencia-de-genero/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "open-measures-public-app",
@@ -1677,7 +2063,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Open Measures"
     ],
-    "discoveryUrl": "https://docs.openmeasures.io/docs/guides/public-app"
+    "discoveryUrl": "https://docs.openmeasures.io/docs/guides/public-app",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "solutions-journalism-basic-toolkit",
@@ -1688,7 +2076,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Solutions Journalism Network"
     ],
-    "discoveryUrl": "https://www.solutionsjournalism.org/learning-lab/toolkits-guides/basic-toolkit"
+    "discoveryUrl": "https://www.solutionsjournalism.org/learning-lab/toolkits-guides/basic-toolkit",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "desagrega-biomas-br",
@@ -1699,7 +2089,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "INPE — BiomasBR / DesagregaBiomasBR"
     ],
-    "discoveryUrl": "https://www.fao.org/in-action/aim4forests/news-and-events/news/news-detail/brazil-and-fao-join-forces-to-chart-the-way-forward-for-the-monitoring-of-brazil-s-forests-and-launch-a-technical-solution-that-simplifies-access-to-geospatial-data/en"
+    "discoveryUrl": "https://www.fao.org/in-action/aim4forests/news-and-events/news/news-detail/brazil-and-fao-join-forces-to-chart-the-way-forward-for-the-monitoring-of-brazil-s-forests-and-launch-a-technical-solution-that-simplifies-access-to-geospatial-data/en",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "meaningfully-semantic-search",
@@ -1710,7 +2102,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "GIJN"
     ],
-    "discoveryUrl": "https://gijn.org/stories/toolbox-search-text-spreadsheet-track-website-changes/"
+    "discoveryUrl": "https://gijn.org/stories/toolbox-search-text-spreadsheet-track-website-changes/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "wikimedia-xtools",
@@ -1721,7 +2115,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Wikimedia XTools"
     ],
-    "discoveryUrl": "https://www.mediawiki.org/wiki/XTools/Page_History"
+    "discoveryUrl": "https://www.mediawiki.org/wiki/XTools/Page_History",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "infoamazonia-jeo-maps",
@@ -1732,7 +2128,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Observatório da Imprensa"
     ],
-    "discoveryUrl": "https://www.observatoriodaimprensa.com.br/codesinfo/infoamazonia-lanca-nova-versao-do-jeo-plugin-de-codigo-aberto-que-une-geojornalismo-e-ia/"
+    "discoveryUrl": "https://www.observatoriodaimprensa.com.br/codesinfo/infoamazonia-lanca-nova-versao-do-jeo-plugin-de-codigo-aberto-que-une-geojornalismo-e-ia/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "ocrmypdf",
@@ -1743,7 +2141,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "OCRmyPDF"
     ],
-    "discoveryUrl": "https://ocrmypdf.readthedocs.io/en/latest/introduction.html"
+    "discoveryUrl": "https://ocrmypdf.readthedocs.io/en/latest/introduction.html",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "llamaindex-liteparse",
@@ -1754,7 +2154,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Quantum of Sollazzo"
     ],
-    "discoveryUrl": "https://buttondown.com/puntofisso/archive/677-quantum-of-sollazzo/"
+    "discoveryUrl": "https://buttondown.com/puntofisso/archive/677-quantum-of-sollazzo/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "propublica-looper-skills",
@@ -1766,7 +2168,9 @@ window.RADAR_PARTS.tools=[
       "Open Journalism",
       "ProPublica Open Source"
     ],
-    "discoveryUrl": "https://openjournalism.news/2026/09/14/open-journalism-update-august-30-september-12-2026/"
+    "discoveryUrl": "https://openjournalism.news/2026/09/14/open-journalism-update-august-30-september-12-2026/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "backfield-local-angle",
@@ -1778,7 +2182,9 @@ window.RADAR_PARTS.tools=[
       "Open Journalism",
       "Local Angle"
     ],
-    "discoveryUrl": "https://openjournalism.news/2026/09/14/open-journalism-update-august-30-september-12-2026/"
+    "discoveryUrl": "https://openjournalism.news/2026/09/14/open-journalism-update-august-30-september-12-2026/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "occrp-id",
@@ -1789,7 +2195,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "OCCRP"
     ],
-    "discoveryUrl": "https://id.occrp.org/als.php"
+    "discoveryUrl": "https://id.occrp.org/als.php",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "opencorporates-api",
@@ -1800,7 +2208,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "OpenCorporates"
     ],
-    "discoveryUrl": "https://api.opencorporates.com/"
+    "discoveryUrl": "https://api.opencorporates.com/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "opensanctions-api",
@@ -1811,18 +2221,23 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "OpenSanctions"
     ],
-    "discoveryUrl": "https://www.opensanctions.org/docs/api/"
+    "discoveryUrl": "https://www.opensanctions.org/docs/api/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "bellingcat-online-investigations-toolkit",
     "name": "Bellingcat Online Investigations Toolkit",
     "kind": "catálogo colaborativo de ferramentas OSINT",
-    "url": "https://www.bellingcat.com/resources/2024/09/24/bellingcat-online-investigations-toolkit/",
-    "desc": "Catálogo mantido pela comunidade Bellingcat para localizar ferramentas de investigação aberta em mapas e satélites, redes sociais, transporte, arquivamento, empresas e outras categorias. As fichas registram custo, dificuldade, requisitos, limitações, considerações éticas e guias. É uma camada de descoberta: disponibilidade e resultados de cada ferramenta precisam ser verificados individualmente.",
+    "url": "https://bellingcat.gitbook.io/toolkit/",
+    "desc": "Catálogo mantido por colaboradores, equipe e comunidade Bellingcat para localizar recursos de investigação em mapas, imagens, redes sociais, transporte, empresas, arquivamento e outros temas. As fichas podem informar custo, requisitos, limitações, cuidados éticos e guias; a própria equipe diz que cada entrada é conferida antes da publicação. Verifique a ficha e a ferramenta original antes de usar.",
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://www.bellingcat.com/resources/2024/09/24/bellingcat-online-investigations-toolkit/"
+    "discoveryUrl": "https://www.bellingcat.com/resources/2024/09/24/bellingcat-online-investigations-toolkit/",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "monitor-diario",
@@ -1833,7 +2248,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Codesinfo"
     ],
-    "discoveryUrl": "https://codesinfo.com.br/solucoes/monitor-diario/"
+    "discoveryUrl": "https://codesinfo.com.br/solucoes/monitor-diario/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "jor-mcp",
@@ -1844,7 +2261,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Codesinfo"
     ],
-    "discoveryUrl": "https://codesinfo.com.br/solucoes/jor-mcp/"
+    "discoveryUrl": "https://codesinfo.com.br/solucoes/jor-mcp/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "jeo-infoamazonia",
@@ -1855,7 +2274,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Codesinfo"
     ],
-    "discoveryUrl": "https://codesinfo.com.br/solucoes/jeo/"
+    "discoveryUrl": "https://codesinfo.com.br/solucoes/jeo/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "mamute-politico",
@@ -1866,7 +2287,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Codesinfo"
     ],
-    "discoveryUrl": "https://codesinfo.com.br/solucoes/mamute-politico/"
+    "discoveryUrl": "https://codesinfo.com.br/solucoes/mamute-politico/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "quiteria-azmina",
@@ -1878,7 +2301,9 @@ window.RADAR_PARTS.tools=[
       "AzMina / Elas no Congresso",
       "Observatório da Imprensa"
     ],
-    "discoveryUrl": "https://azmina.com.br/reportagens/azmina-lanca-ia-feminista/"
+    "discoveryUrl": "https://azmina.com.br/reportagens/azmina-lanca-ia-feminista/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "world-bank-data360-api",
@@ -1889,7 +2314,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "World Bank Data360"
     ],
-    "discoveryUrl": "https://data360.worldbank.org/en/api"
+    "discoveryUrl": "https://data360.worldbank.org/en/api",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "tesseract-ocr",
@@ -1900,7 +2327,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Tesseract OCR"
     ],
-    "discoveryUrl": "https://tesseract-ocr.github.io/tessdoc/"
+    "discoveryUrl": "https://tesseract-ocr.github.io/tessdoc/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "mapshaper",
@@ -1911,7 +2340,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Mapshaper"
     ],
-    "discoveryUrl": "https://mapshaper.org/docs/"
+    "discoveryUrl": "https://mapshaper.org/docs/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "overpass-turbo",
@@ -1922,7 +2353,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Overpass Turbo"
     ],
-    "discoveryUrl": "https://wiki.openstreetmap.org/wiki/Overpass_turbo"
+    "discoveryUrl": "https://wiki.openstreetmap.org/wiki/Overpass_turbo",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "nominatim",
@@ -1933,7 +2366,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Nominatim"
     ],
-    "discoveryUrl": "https://operations.osmfoundation.org/policies/nominatim/"
+    "discoveryUrl": "https://operations.osmfoundation.org/policies/nominatim/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "indicator-lab",
@@ -1944,18 +2379,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/the-indicator-lab-is-live-investigations-with-ai"
-  },
-  {
-    "id": "osint-navigator",
-    "name": "OSINT Navigator",
-    "kind": "busca curada de ferramentas OSINT",
-    "url": "https://navigator.indicator.media/",
-    "desc": "Catálogo pesquisável de ferramentas OSINT, compilado de toolkits independentes e pensado para encontrar recursos por intenção de investigação. A recomendação deve ser tratada como triagem: confirmar cada ferramenta no site original, revisar riscos legais/éticos, termos de uso e adequação à pauta antes de aplicar.",
-    "discoveredVia": [
-      "Indicator"
-    ],
-    "discoveryUrl": "https://indicator.media/p/the-indicator-lab-is-live-investigations-with-ai"
+    "discoveryUrl": "https://indicator.media/p/the-indicator-lab-is-live-investigations-with-ai",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "duckdb",
@@ -1966,7 +2392,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "DuckDB"
     ],
-    "discoveryUrl": "https://duckdb.org/docs/current/guides/overview"
+    "discoveryUrl": "https://duckdb.org/docs/current/guides/overview",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "datasette",
@@ -1977,7 +2405,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Datasette"
     ],
-    "discoveryUrl": "https://docs.datasette.io/en/latest/"
+    "discoveryUrl": "https://docs.datasette.io/en/latest/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "openrefine",
@@ -1988,7 +2418,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "OpenRefine"
     ],
-    "discoveryUrl": "https://openrefine.org/privacy"
+    "discoveryUrl": "https://openrefine.org/privacy",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "tabula",
@@ -1999,7 +2431,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Tabula"
     ],
-    "discoveryUrl": "https://tabula.technology/"
+    "discoveryUrl": "https://tabula.technology/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "qgis",
@@ -2010,7 +2444,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "QGIS"
     ],
-    "discoveryUrl": "https://qgis.org/"
+    "discoveryUrl": "https://qgis.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "esri-wayback",
@@ -2021,7 +2457,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Esri Living Atlas"
     ],
-    "discoveryUrl": "https://doc.arcgis.com/en/imagery/workflows/tutorials/creating-an-image-visit-app.htm"
+    "discoveryUrl": "https://doc.arcgis.com/en/imagery/workflows/tutorials/creating-an-image-visit-app.htm",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "arbiter",
@@ -2029,7 +2467,9 @@ window.RADAR_PARTS.tools=[
     "kind": "monitoramento de narrativas e desinformação",
     "url": "https://arbiter.simppl.org/",
     "desc": "Permite definir um tema em linguagem natural e analisar publicações sociais em escala para agrupar narrativas, extrair alegações, sinalizar contas coordenadas, comparar plataformas e acompanhar tendências. Está em fase de testes com redações e depende de APIs, dumps acadêmicos e provedores externos; limites de volume, cobertura e acesso variam por plataforma, e os resultados automatizados exigem revisão humana.",
-    "discoveryUrl": "https://mailchi.mp/gijn/gijc27-website-launched-investigating-war-crimes-which-newsroom-personality-are-you?e=0695d2d4f8"
+    "discoveryUrl": "https://mailchi.mp/gijn/gijc27-website-launched-investigating-war-crimes-which-newsroom-personality-are-you?e=0695d2d4f8",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "detector-bbt",
@@ -2037,14 +2477,18 @@ window.RADAR_PARTS.tools=[
     "kind": "monitoramento legislativo e eleitoral",
     "url": "https://bancadadasbigtechs.org/",
     "desc": "Permite buscar e filtrar deputados e senadores por partido, UF, Casa, eleição e posição em pautas de regulação digital, abrindo os registros e suas fontes. A pontuação combina votos, autoria, relatoria, emendas e declarações públicas; a base é colaborativa e atualizada, votações simbólicas podem não ter registro nominal e toda classificação deve ser conferida nos documentos oficiais da Câmara e do Senado.",
-    "discoveryUrl": "https://newsletter.ctrlz.org.br/p/o-seu-candidato-e-da-bancada-das"
+    "discoveryUrl": "https://newsletter.ctrlz.org.br/p/o-seu-candidato-e-da-bancada-das",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "datawrapper",
     "name": "Datawrapper",
     "kind": "visualização",
     "url": "https://www.datawrapper.de/",
-    "desc": "Cria gráficos, mapas e tabelas responsivos para publicação na web, com edição visual e incorporação por código. Recursos de equipe e exportação variam por plano."
+    "desc": "Cria gráficos, mapas e tabelas responsivos para publicação na web, com edição visual e incorporação por código. Recursos de equipe e exportação variam por plano.",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "react-simple-maps",
@@ -2055,7 +2499,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Quantum of Sollazzo"
     ],
-    "discoveryUrl": "https://buttondown.com/puntofisso/archive/676-quantum-of-sollazzo/"
+    "discoveryUrl": "https://buttondown.com/puntofisso/archive/676-quantum-of-sollazzo/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "geowhisperer",
@@ -2066,7 +2512,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit"
+    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "digga",
@@ -2077,7 +2525,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit"
+    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "decryptads",
@@ -2088,7 +2538,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Indicator"
     ],
-    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit"
+    "discoveryUrl": "https://indicator.media/p/briefing-uk-s-new-anti-disinfo-unit",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "agenda-transparente",
@@ -2096,7 +2548,9 @@ window.RADAR_PARTS.tools=[
     "kind": "monitoramento de agendas públicas",
     "url": "https://agendas.fiquemsabendo.com.br/",
     "desc": "Pesquisa compromissos de autoridades por pessoa, órgão, período e palavra-chave e permite baixar resultados em CSV. A cobertura depende do que os governos publicam; uma reunião com várias autoridades pode gerar linhas repetidas, e nomes de órgãos ou empresas exigem padronização antes da análise.",
-    "discoveryUrl": "https://news.fiquemsabendo.com.br/p/el-nino-na-agenda-do-governo-federal"
+    "discoveryUrl": "https://news.fiquemsabendo.com.br/p/el-nino-na-agenda-do-governo-federal",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "google-pinpoint",
@@ -2107,7 +2561,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Google Journalist Studio"
     ],
-    "discoveryUrl": "https://support.google.com/pinpoint/answer/17007004?hl=pt-BR"
+    "discoveryUrl": "https://support.google.com/pinpoint/answer/17007004?hl=pt-BR",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "occrp-aleph-pro",
@@ -2118,7 +2574,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "OCCRP"
     ],
-    "discoveryUrl": "https://docs.aleph.occrp.org/"
+    "discoveryUrl": "https://docs.aleph.occrp.org/",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "gsap-greensock",
@@ -2129,7 +2587,9 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://github.com/greensock/GSAP"
+    "discoveryUrl": "https://github.com/greensock/GSAP",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   },
   {
     "id": "highcharter-r",
@@ -2140,6 +2600,102 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Data Visualization Society"
     ],
-    "discoveryUrl": "https://github.com/jbkunst/highcharter"
+    "discoveryUrl": "https://github.com/jbkunst/highcharter",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "bellingcat-osm-search",
+    "name": "Bellingcat OpenStreetMap Search",
+    "kind": "busca de elementos geográficos próximos",
+    "url": "https://osm-search.bellingcat.com/",
+    "desc": "Busca no OpenStreetMap lugares que reúnem elementos escolhidos, como escola, supermercado e calçada dentro de uma área. Ajuda a gerar candidatos para geolocalização e exporta resultados em CSV ou KML. Depende da cobertura e da qualidade das etiquetas do OpenStreetMap; consultas grandes podem demorar e a página exige uma conta Google.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/openstreetmap-search-tool",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "geohints",
+    "name": "GeoHints",
+    "kind": "referência visual para geolocalização",
+    "url": "https://geohints.com/",
+    "desc": "Reúne exemplos visuais de placas, caixas de correio, postes, faixas de rua, placas de veículos e outros detalhes de diferentes países para ajudar a formular hipóteses de localização de uma imagem. A cobertura varia muito entre países e alguns exemplos vêm do Google Street View; compare vários indícios e não trate uma semelhança isolada como confirmação.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/geohints",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "referenced"
+  },
+  {
+    "id": "bellingcat-shadow-finder",
+    "name": "Bellingcat Shadow Finder",
+    "kind": "geolocalização por sombras",
+    "url": "https://github.com/bellingcat/ShadowFinder",
+    "desc": "Ferramenta aberta que calcula regiões possíveis para uma imagem a partir da data, horário, comprimento da sombra e altura do objeto — ou do ângulo solar. É executada seguindo as instruções do repositório, com opção de Google Colab e conta gratuita no GitHub. Horário e medidas imprecisos ampliam a área candidata; use como teste de hipótese, não como prova de localização.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/shadow-finder",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "suncalc",
+    "name": "SunCalc",
+    "kind": "posição solar e sombras",
+    "url": "https://www.suncalc.org/",
+    "desc": "Mostra a posição e o percurso do Sol para um local e uma data, incluindo direção e comprimento aproximado das sombras. Pode ajudar a testar se a iluminação de uma imagem é compatível com o horário e lugar alegados. O cálculo não confirma a localização por si só; confira fuso horário, estação, relevo, orientação da imagem e outras evidências.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/suncalc",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "spot-osm-search",
+    "name": "Spot",
+    "kind": "busca geográfica em linguagem natural",
+    "url": "https://www.findthatspot.io/",
+    "desc": "Permite descrever em linguagem natural uma combinação de elementos e distâncias para localizar candidatos no OpenStreetMap, por exemplo uma farmácia perto de um ponto de ônibus em uma cidade. A busca depende dos objetos cadastrados no OpenStreetMap; a documentação informa que o suporte a idiomas além do inglês não foi amplamente testado. Confira cada resultado no mapa e em fontes independentes.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/spot",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "indicator-mobile-app-investigation-guide",
+    "name": "Indicator — 27 dicas para investigar aplicativos móveis",
+    "kind": "guia de investigação digital",
+    "url": "https://indicator.media/p/27-tips-for-investigating-mobile-apps",
+    "desc": "Guia sobre como consultar dados de lojas oficiais, identificar propriedade de aplicativos, analisar metadados, avaliações e sinais de alerta em apps Android e iOS. A prévia informa que não cobre análise de conexões de rede nem de código/SDK; o texto completo exige assinatura paga do Indicator.",
+    "discoveredVia": ["Indicator"],
+    "discoveryUrl": "https://indicator.media/resources",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "indicator-usc-osint-tips",
+    "name": "Indicator — 28 ferramentas e dicas de OSINT",
+    "kind": "guia de investigação digital",
+    "url": "https://indicator.media/p/28-osint-tips-and-tools-i-learned-at-usc-open-source-journalism-conference",
+    "desc": "Relato de conferência que reúne pistas sobre investigação de perfis no GitHub, imagens de satélite, radar que atravessa nuvens e buscas avançadas no Google. A prévia pública não revela a lista completa; o artigo integral está disponível para assinantes do Indicator.",
+    "discoveredVia": ["Indicator"],
+    "discoveryUrl": "https://indicator.media/resources",
+    "lastChecked": "2026-12-02",
+    "linkCheckedAt": "2026-12-02",
+    "linkCheckStatus": "ok"
   }
 ];
