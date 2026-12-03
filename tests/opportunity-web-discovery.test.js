@@ -65,3 +65,18 @@ test('retains publisher attribution when the RSS does not expose a direct articl
  assert.equal(lead.url,'https://news.google.com/rss/articles/example-id');
  assert.match(lead.sourceEvidence,/exact article URL was not resolved/);
 });
+
+
+test('preserves Google News single-letter title tokens in multilingual calls while stripping paired formatting tags',()=>{
+ const xml='<rss><channel>'+
+ '<item><title>Togo /UL : Appel à ca<n>didatures pou<r> une licence p<r>ofessionnelle e<n> journalisme - YOP L-FRII</title>'+
+ '<link>https://news.google.com/rss/articles/example-french-id</link></item>'+
+ '<item><title><b>Journalism</b> fellowship applications open</title>'+
+ '<link>https://news.google.com/rss/articles/example-bold-id</link></item>'+
+ '</channel></rss>';
+ const leads=extract(xml);
+ assert.equal(leads.length,2);
+ assert.equal(leads[0].title,'Togo /UL : Appel à candidatures pour une licence professionnelle en journalisme - YOP L-FRII');
+ assert.equal(leads[0].category,'opportunities');
+ assert.equal(leads[1].title,'Journalism fellowship applications open');
+});
