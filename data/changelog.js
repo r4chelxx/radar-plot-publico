@@ -1,6 +1,20 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
   {
+    "date": "2026-12-03",
+    "type": "ferramentas",
+    "title": "Seis ferramentas de investigação e monitoramento",
+    "items": [
+      {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
+      {"id": "bellingcat-gpsjam", "title": "GPSJam"},
+      {"id": "bellingcat-kartaview", "title": "KartaView"},
+      {"id": "bellingcat-hugin", "title": "Hugin"},
+      {"id": "bellingcat-distill", "title": "Distill.io"},
+      {"id": "bellingcat-google-flood-hub", "title": "Google Flood Hub"}
+    ],
+    "detail": "Seis ferramentas do Bellingcat verificadas em suas páginas oficiais; as fichas explicam acesso, função e limitações de uso."
+  },
+  {
     "date": "2026-12-02",
     "type": "produto",
     "title": "Filtros combináveis e revisão dos textos públicos",

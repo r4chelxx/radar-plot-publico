@@ -3239,5 +3239,83 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
+  },
+  {
+    "id": "bellingcat-zeeschuimer",
+    "name": "Zeeschuimer",
+    "kind": "captura de publicações de redes sociais no navegador",
+    "url": "https://github.com/digitalmethodsinitiative/zeeschuimer",
+    "desc": "Extensão Firefox de código aberto que registra publicações carregadas enquanto a pessoa navega em plataformas sociais e exporta os itens visíveis em CSV ou JSON para análise. A coleta representa o que foi carregado na sessão e o acesso disponível à conta; não é uma captura completa da plataforma. O projeto publicou versões 1.14.x em 2026.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/zeeschuimer",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-gpsjam",
+    "name": "GPSJam",
+    "kind": "mapa diário de possíveis interferências GNSS",
+    "url": "https://gpsjam.org/",
+    "desc": "Agrega por dia relatos de precisão de navegação enviados por aeronaves via ADS-B e os mostra em uma grade no mapa. Sinaliza áreas com possíveis interferências GNSS; não mede o sinal no solo, não identifica a causa e não comprova que um aparelho local sofreu interferência.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/gpsjam",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-kartaview",
+    "name": "KartaView",
+    "kind": "mapa colaborativo de imagens de rua geolocalizadas",
+    "url": "https://kartaview.org/map",
+    "desc": "Mapa colaborativo de imagens de rua e sequências de fotos enviadas por pessoas usuárias, com datas de captura e coordenadas disponíveis. A cobertura é desigual e a qualidade depende de quem contribuiu; a data da foto pode diferir da data de envio.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/kartaview",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-hugin",
+    "name": "Hugin",
+    "kind": "montagem e visualização de panoramas fotográficos",
+    "url": "https://hugin.sourceforge.io/",
+    "desc": "Programa gratuito e de código aberto para unir fotografias sobrepostas em panoramas e mosaicos, com correções de lente e exposição. A montagem pode gerar distorções ou ocultar diferenças entre quadros; mantenha os arquivos originais e não use o panorama como prova isolada.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/hugin",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-distill",
+    "name": "Distill.io",
+    "kind": "monitoramento de alterações em páginas e documentos",
+    "url": "https://distill.io/",
+    "desc": "Monitora páginas e documentos e registra alterações, com checagens locais pelo navegador ou aplicativo e checagens em nuvem. O plano gratuito limita o número de monitores e as checagens em nuvem; alertas não substituem a preservação da página nem o registro da fonte original.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/distill",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-google-flood-hub",
+    "name": "Google Flood Hub",
+    "kind": "mapa público de previsões e dados de enchentes",
+    "url": "https://sites.research.google/floods/",
+    "desc": "Mapa público de previsões de enchentes, tendências de nível da água e áreas potencialmente inundadas, atualizado diariamente e com previsões de até sete dias onde há cobertura. Os resultados vêm de modelos e não substituem alertas oficiais, observações locais ou confirmação de uma inundação.",
+    "discoveredVia": ["Bellingcat"],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/google-flood-hub",
+    "lastChecked": "2026-12-03",
+    "linkCheckedAt": "2026-12-03",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-03"
   }
 ];
