@@ -43,7 +43,7 @@ test('extracts relevant Portuguese, Spanish, French and German calls without bro
 
 test('keeps isolated letters and prefers a publisher article URL from RSS description',()=>{
  const xml='<rss><channel>'+
- '<item><title>Investigative &lt;r&gt;eporting grant applications open</title>'+
+ '<item><title>Investigative <r>eporting grant applications open</title>'+
  '<link>https://news.google.com/rss/articles/example-id</link>'+
  '<description>&lt;a href="https://newsroom.example.org/fellowship"&gt;Read the announcement&lt;/a&gt;</description>'+
  '<source url="https://newsroom.example.org">Example News</source></item>'+
