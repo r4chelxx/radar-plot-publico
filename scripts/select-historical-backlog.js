@@ -76,13 +76,14 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  };
  const googleNewsReserve=ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl)
   .sort((a,b)=>String(a.lastInspectedAt||a.firstSeen||'').localeCompare(String(b.lastInspectedAt||b.firstSeen||''))||String(a.id).localeCompare(String(b.id)))
-  .slice(0,Math.min(6,Math.floor(cap/3)));
+  .slice(0,Math.min(6,Math.max(1,Math.floor(cap/3))));
  const reserveIds=new Set(googleNewsReserve.map(x=>x.id));
  // Only the reserved wrappers consume the small resolver budget. The rest stay
  // in history and rotate on later runs without wasting HTML requests or slots.
  const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
- const selectedReady=balancedTake(eligibleReady,cap,googleNewsReserve);
+ const reservedFirst=cap===1||cap>=18?googleNewsReserve:[];
+ const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
  // Keep the inspection pipeline productive even while all remaining leads are
  // inside their recheck window: fill unused capacity with the oldest historical
