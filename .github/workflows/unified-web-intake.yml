@@ -3,6 +3,9 @@ on:
   pull_request:
     paths:
       - 'scripts/collect-web-leads.js'
+      - 'scripts/inspect-lead-pages.js'
+      - 'scripts/google-news-link.js'
+      - 'tests/google-news-link.test.js'
       - 'scripts/import-linkedin-public-posts.js'
       - 'tests/linkedin-public-import.test.js'
       - 'tests/linkedin-unified-e2e.test.js'
@@ -22,6 +25,9 @@ on:
       - 'tests/deployed-revision.test.js'
       - 'scripts/test-rls-owner-model.js'
       - '.github/workflows/public-health.yml'
+      - 'scripts/inspect-lead-pages.js'
+      - 'scripts/google-news-link.js'
+      - 'tests/google-news-link.test.js'
       - 'scripts/discover-gmail-newsletters.js'
       - 'scripts/require-gmail-health.js'
       - 'scripts/discover-linkedin-indexed.js'
@@ -115,6 +121,8 @@ jobs:
           node --check scripts/build-editorial-record-drafts.js
           node --check scripts/validate-editorial-record-drafts.js
           node --check scripts/editorial-page-evidence.js
+          node --check scripts/inspect-lead-pages.js
+          node --check scripts/google-news-link.js
           node - <<'NODE'
           const fs=require('node:fs');
           const yaml=fs.readFileSync('.github/workflows/unified-web-intake.yml','utf8');
@@ -132,6 +140,8 @@ jobs:
             }
           }
           NODE
+      - name: Test Google News publisher URL resolution
+        run: node --test tests/google-news-link.test.js
       - name: Test primary-source evidence extraction
         run: node tests/editorial-page-evidence.test.js
       - name: Test category-specific editorial evidence review
