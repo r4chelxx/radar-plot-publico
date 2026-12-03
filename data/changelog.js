@@ -3,7 +3,7 @@ window.RADAR_PARTS.changelog=[
   {
     "date": "2026-12-03",
     "type": "ferramentas",
-    "title": "Doze ferramentas do Kit e do Bellingcat",
+    "title": "17 ferramentas incluídas do Kit e do Bellingcat",
     "items": [
       {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
       {"id": "bellingcat-gpsjam", "title": "GPSJam"},
@@ -16,9 +16,14 @@ window.RADAR_PARTS.changelog=[
       {"id": "kit-timemapper", "title": "TimeMapper"},
       {"id": "kit-ushahidi", "title": "Ushahidi"},
       {"id": "kit-documentcloud", "title": "DocumentCloud"},
-      {"id": "kit-excalibur", "title": "Excalibur"}
+      {"id": "kit-excalibur", "title": "Excalibur"},
+      {"id": "bellingcat-flightradar24", "title": "Flightradar24"},
+      {"id": "bellingcat-flightaware", "title": "FlightAware"},
+      {"id": "bellingcat-publicwww", "title": "PublicWWW"},
+      {"id": "bellingcat-blender", "title": "Blender"},
+      {"id": "bellingcat-global-forest-watch", "title": "Global Forest Watch"}
     ],
-    "detail": "Doze ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas em páginas oficiais; as fichas explicam acesso, função e limitações de uso."
+    "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos e nos registros do Bellingcat; as fichas explicam função, limites de cobertura e condições de acesso."
   },
   {
     "date": "2026-12-02",
