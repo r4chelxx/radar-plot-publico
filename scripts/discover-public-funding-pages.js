@@ -7,7 +7,7 @@ const sources=[
  {name:'Grants for Journalists',url:'https://grantsforjournalists.com/all-grants/'},
  {name:'GFMD funding',url:'https://gfmd.info/fundings/',fallback:'https://gfmd.info/find-funding/',additionalFallback:'https://gfmd.info/type_fund/fellowship/'},
  {name:'Opportunity Desk',url:'https://opportunitydesk.org/latest-posts/',fallback:'https://opportunitydesk.org/category/fellowships/'},
- {name:'NewsFuel',url:'https://newsfuel.org/opportunities'},
+ {name:'NewsFuel',url:'https://newsfuel.org/opportunities',fallback:'https://newsfuel.org/opportunities?type=Grant'},
  {name:'Pulitzer Center',url:'https://pulitzercenter.org/opportunities/grants-fellowships'}
 ];
 function decode(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim()}
@@ -32,7 +32,7 @@ function extract(html,base,name){
    const isOpportunityDeskDetail=name==='Opportunity Desk'&&['opportunitydesk.org','www.opportunitydesk.org'].includes(host)&&/^\/20\d{2}\/\d{2}\/\d{2}\/[^/]+\/?$/.test(path);
    if(name==='Opportunity Desk'&&!isOpportunityDeskDetail)continue;
    if(name==='NewsFuel'&&!(['newsfuel.org','www.newsfuel.org'].includes(host)&&/^\/opportunit(?:y|ies)\/[^/]+\/?$/.test(path)))continue;
-   if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/[^/]+\/?$/.test(path))))continue;
+   if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/(?:opportunities-journalists\/)?[^/]+\/?$/.test(path))))continue;
    const isGfmdDetail=name==='GFMD funding'&&host==='gfmd.info'&&/^\/fundings\/[^/]+\/?$/.test(path);
    if(!isRelevant(title)&&!(isGfmdDetail&&title.length>=12)&&!(['NewsFuel','Pulitzer Center'].includes(name)&&title.length>=12))continue;
    if(/^(?:home|about(?: us)?|contact|sign in|log in|register|subscribe|privacy|terms|browse|view all|learn more|read more|next|previous)$/i.test(title))continue;
@@ -98,7 +98,7 @@ async function collect(fetcher=fetch,officialPrograms=[]){
     const u=new URL(item.url);
     return u.hostname==='gfmd.info'&&new RegExp('^/fundings/[^/]+/?$').test(u.pathname);
    });
-   if(source.fallback&&(source.name==='Opportunity Desk'?found.length===0:!hasGfmdDetail)){
+   if(source.fallback&&(source.name==='GFMD funding'?!hasGfmdDetail:found.length===0)){
     try{
      const alternate=await fetcher(source.fallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
      if(!alternate.ok)throw Error('HTTP '+alternate.status);
