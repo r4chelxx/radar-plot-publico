@@ -19,7 +19,7 @@ for(const item of queue.candidates){
  if(!url.startsWith('https://')){totals.excluded++;continue}
  const providers=(item.providers||[]).filter(x=>typeof x==='string').slice(0,10);
  const source=providers.join(' / ').slice(0,200)||'Public web discovery';
- const title=String(item.title).replace(/[\\r\\n]+/g,' ').trim().slice(0,220);
+ const title=String(item.title).replace(/[\r\n]+/g,' ').trim().slice(0,220);
  if(title.length<3){totals.excluded++;continue}
  const category=classifyLead({title,url});
  if(seen.has(id)){
