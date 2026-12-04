@@ -8,7 +8,7 @@ function clean(s){
   .replace(/&nbsp;/gi,' ').replace(/\s+/g,' ').trim().slice(0,180);
 }
 function extractLinks(html,baseUrl){
- const out=[];const seen=new Set();
+ const out=[];const seen=new Map();
  const pattern=/<a\b((?:"[^"]*"|'[^']*'|[^'">])*)>([\s\S]*?)<\/a\s*>/gi;
  for(const m of String(html||'').matchAll(pattern)){
   try{
@@ -18,7 +18,8 @@ function extractLinks(html,baseUrl){
    if(!/^https?:$/i.test(new URL(url).protocol))continue;
    const accessible=[...attrs.matchAll(/\b(?:aria-label|title)=["']([^"']+)["']/gi)].map(x=>clean(x[1])).join(' ');
    const label=clean(accessible+' '+m[2]),key=url.replace(/\/$/,'');
-   if(!seen.has(key)){seen.add(key);out.push({url,label,attrs})}
+   if(!seen.has(key)){seen.set(key,out.length);out.push({url,label,attrs})}
+   else if(label.length>out[seen.get(key)].label.length){out[seen.get(key)]={url,label,attrs}}
   }catch{}
  }
  return out;
