@@ -1,5 +1,7 @@
 const PROCESS_LANGUAGE = /\b(?:nesta (?:ficha|revis[aã]o|leitura)|ficha de descoberta|fonte de descoberta|revis[aã]o assistida|publicad[oa] manualmente|extra[ií]d[oa] de|respondeu http|source note|captured page|(?:n[aã]o )?(?:foi|foram) (?:testad|conferid|verificad|confirmad)|metadados? (?:confirmad|verificad)|fora do pipeline)\b/i;
 const NAVIGATION_NOISE = /\b(?:back to all|jump to content|main menu|navigation|create account|log in|contact us|all rights reserved|page discussion|read edit view history)\b/i;
+const DATASET_PAGE_NOISE = /(?:Seguidores\s+0|Não há descrição para essa organização|Social\s+Twitter\s+Facebook|Dados e recursos\s+Dicionário de Dados|Explorar\s+Mais informações\s+Ir para recurso|Skip to main content\s+Início\s+Organizações)/i;
+const GENERIC_DATASET_LIMITATION = /A página consultada não detalha todas as limitações, a atualização e a qualidade do recurso/i;
 const TAG_DUMP = /(?:^|\.\s)(?:[A-Z][A-Z0-9-]{2,}\s+){3,}[A-Z][A-Z0-9-]{2,}(?:\.|$)/;
 const ENGLISH = /\b(?:the|and|for|with|from|that|this|your|into|using|search|tool|data|free|online|website|information|allows|provides)\b/gi;
 const PORTUGUESE = /\b(?:o|a|os|as|de|do|da|em|para|com|que|por|uma|um|dados|ferramenta|permite|consulta|acesso|fonte|pode|oferece)\b/gi;
@@ -28,6 +30,8 @@ function publicContentIssues(category,record) {
     if(PROCESS_LANGUAGE.test(value))issues.push(`${field}: linguagem de processo interno`);
     if(NAVIGATION_NOISE.test(value))issues.push(`${field}: texto de navegação ou página copiado`);
     if(TAG_DUMP.test(value))issues.push(`${field}: sequência de etiquetas copiada`);
+    if(category==='datasets'&&DATASET_PAGE_NOISE.test(value))issues.push(`${field}: navegação do portal copiada`);
+    if(category==='datasets'&&field==='limitations'&&GENERIC_DATASET_LIMITATION.test(value))issues.push('limitations: aviso genérico sem limite documentado');
   }
   const main=category==='opportunities'?record?.summary:category==='datasets'?[record?.description,record?.coverage,record?.period,record?.granularity,record?.format,record?.limitations].join(' '):record?.desc;
   const minimum=category==='tools'?50:60;
