@@ -21,7 +21,7 @@ const queries=[
  {text:'journalism fellowship grant Australia',hl:'en-AU',gl:'AU',ceid:'AU:en'}
 ];
 const opportunity=/\b(?:journalis(?:m|t|ts|me|mus)|journalist(?:in|innen)?|report(?:er|ers|ing)|newsroom|media|jornalism[oa]|jornalista[s]?|reportagem|imprensa|periodismo|periodista[s]?|journalisme)\b/i;
-const funding=/\b(?:grants?|fellowships?|funding|fund|awards?|scholarships?|open call|applications?|bolsas?|editais?|financiamento|inscri[cç](?:[aã]o|[oõ]es)|chamada|becas?|convocatorias?|pr[eê]mios?|financiamiento|bourses?|bourse|financement|appel(?:s)? à candidatures|candidatures? ouvertes|stipendium|stipendien|journalismuspreis|förderung|foerderung|ausschreibung|bewerbungen|preis(?:e)?)\b/i;
+const funding=/\b(?:grants?|fellowships?|funding|fund|awards?|scholarships?|open call|applications?|bolsas?|edit(?:al|ais)|financiamento|inscri[cç](?:[aã]o|[oõ]es)|chamada|becas?|convocatorias?|pr[eê]mios?|financiamiento|bourses?|bourse|financement|appel(?:s)? à candidatures|candidatures? ouvertes|stipendium|stipendien|journalismuspreis|förderung|foerderung|ausschreibung|bewerbungen|preis(?:e)?)\b/i;
 const decode=s=>String(s||'')
  .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
  // Preserve isolated letter tokens and keep any following word boundary.
