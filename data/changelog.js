@@ -3,6 +3,26 @@ window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-04",
   "type": "ferramentas",
+  "title": "Três ferramentas de pesquisa digital incluídas",
+  "items": [
+    {
+      "id": "bellingcat-whatcms",
+      "title": "WhatCMS"
+    },
+    {
+      "id": "bellingcat-telemetrio",
+      "title": "Telemetrio"
+    },
+    {
+      "id": "bellingcat-bluesky-network-analyzer",
+      "title": "Bluesky Network Analyzer"
+    }
+  ],
+  "detail": "WhatCMS, Telemetrio e Bluesky Network Analyzer foram verificados nos serviços de origem, com escopo e limites descritos nas fichas."
+},
+{
+  "date": "2026-12-04",
+  "type": "ferramentas",
   "title": "Três ferramentas de imagem, mapas e evidências incluídas",
   "items": [
     {

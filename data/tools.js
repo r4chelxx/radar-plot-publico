@@ -3738,5 +3738,50 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-04",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-whatcms",
+    "name": "WhatCMS",
+    "kind": "identificação de tecnologias de sites",
+    "url": "https://whatcms.org/",
+    "desc": "Analisa sinais públicos de uma página para identificar o sistema de gestão de conteúdo, plataforma de comércio eletrônico e outras tecnologias usadas pelo site. A detecção é uma inferência técnica; confirme os sinais antes de atribuir uma tecnologia ao domínio.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-telemetrio",
+    "name": "Telemetrio",
+    "kind": "pesquisa de canais e publicações do Telegram",
+    "url": "https://telemetr.io/en",
+    "desc": "Pesquisa canais e publicações públicas do Telegram e apresenta métricas de audiência, menções e atividade. A cobertura e as métricas dependem dos canais indexados; recursos e limites de acesso variam conforme o plano.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-bluesky-network-analyzer",
+    "name": "Bluesky Network Analyzer",
+    "kind": "exploração de conexões no Bluesky",
+    "url": "https://bsky-follow-finder.theo.io/",
+    "desc": "A partir de um perfil do Bluesky, mostra contas seguidas por várias pessoas que esse perfil acompanha, mas que ele próprio ainda não segue. Serve para descobrir contas próximas de uma rede; uma conexão de seguimento não comprova vínculo pessoal ou coordenação.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
   }
 ];
