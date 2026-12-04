@@ -24,6 +24,7 @@ function extractLinks(html,baseUrl){
  return out;
 }
 function selectExpansionLinks(links,baseUrl,limit=3){
+ if(limit<=0)return [];
  const base=new URL(baseUrl),out=[],seen=new Set();
  for(const x of links){
   try{
