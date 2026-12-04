@@ -25,11 +25,13 @@ async function inspect(s) {
     const expansionLimit=Math.min(8,Math.max(0,Number(process.env.SOURCE_EXPANSION_LIMIT||5)));
     const expansionUrls=selectExpansionLinks(firstLinks,response.url,expansionLimit);
     const pages=[{url:response.url,body}];
+    let expansionFailures=0;
     for(const pageUrl of expansionUrls){
       try{
         const page=await fetch(pageUrl,{signal:AbortSignal.timeout(4000),headers:{'user-agent':'RadarPLOT-monitor/1.0'}});
         if(page.ok && /(?:text\/html|application\/xhtml\+xml)/i.test(page.headers.get('content-type')||''))pages.push({url:page.url||pageUrl,body:(await readSourceHtml(page))});
-      }catch{}
+        else expansionFailures++;
+      }catch{expansionFailures++}
     }
     const structuredMetadata=pages.flatMap(page=>extractStructuredMetadata(page.body,page.url));
     const sourcePageLead=response.ok?directSourcePageLead(s,title,response.url||s.url):null;
@@ -37,7 +39,7 @@ async function inspect(s) {
     const links=allLinks.map(x=>{try{return {...x,url:normalizeLink(x.url,response.url)}}catch{return null}}).filter(x=>x&&/^https?:/.test(x.url)&&x.label.length>=8);
     const toolCatalog=/tool|ferrament|product|produto/i.test(`${s.name||''} ${s.type||''}`);
     const leads=(response.ok?links:[]).filter(x=>relevant(x.label,x.url,{includeToolCards:toolCatalog,attrs:x.attrs})).slice(0,200).map(x=>({...x,structuredEvidence:metadataForLink(structuredMetadata,x.url)}));
-    return {name:s.name,type:s.type||'',url:s.url,leads,httpStatus:response.status,accessStatus:response.ok?'accessible':'http-error',extractionStatus:!response.ok?'http-error-page':title?'html-title-only':'no-title',editorialStatus:'unverified',title:title.replace(/\s+/g,' ').trim(),fingerprint:crypto.createHash('sha256').update(body).digest('hex').slice(0,16),checkedAt:new Date().toISOString(),reviewRequired:true};
+    return {name:s.name,type:s.type||'',url:s.url,leads,expansionAttempted:expansionUrls.length,expansionFailures,httpStatus:response.status,accessStatus:response.ok?'accessible':'http-error',extractionStatus:!response.ok?'http-error-page':title?'html-title-only':'no-title',editorialStatus:'unverified',title:title.replace(/\s+/g,' ').trim(),fingerprint:crypto.createHash('sha256').update(body).digest('hex').slice(0,16),checkedAt:new Date().toISOString(),reviewRequired:true};
   } catch(error) {
     return {name:s.name,url:s.url,accessStatus:'failed',extractionStatus:'not-attempted',editorialStatus:'unverified',error:String(error),networkCode:error.cause&&error.cause.code||null,checkedAt:new Date().toISOString(),reviewRequired:true};
   } finally {clearTimeout(timer);}
