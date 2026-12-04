@@ -1,13 +1,14 @@
 {
-  "checkedAt": "2026-12-04T04:31:46.188Z",
+  "checkedAt": "2026-12-04T04:46:53.469Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "ok": 1584,
-    "blocked": 98,
-    "network": 53,
+    "ok": 1587,
+    "blocked": 97,
+    "network": 49,
     "server": 2,
-    "broken": 4,
-    "persistentInconclusive": 140
+    "suspect": 1,
+    "broken": 3,
+    "persistentInconclusive": 138
   },
   "diagnostics": {
     "persistentInconclusive": [
@@ -1146,15 +1147,6 @@
         "status": null
       },
       {
-        "type": "opportunity",
-        "id": "pulitzer-ai-grant",
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
-        "class": "blocked",
-        "streak": 4,
-        "networkCode": null,
-        "status": 403
-      },
-      {
         "type": "source",
         "id": "GIJN Jobs Board",
         "url": "https://gijn.org/jobs",
@@ -1207,15 +1199,6 @@
         "streak": 32,
         "networkCode": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
         "status": null
-      },
-      {
-        "type": "opportunity",
-        "id": "persephone-2027",
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships",
-        "class": "blocked",
-        "streak": 5,
-        "networkCode": null,
-        "status": 403
       },
       {
         "type": "tool",
@@ -2835,19 +2818,6 @@
         ]
       },
       {
-        "type": "opportunity",
-        "id": "pulitzer-ai-grant",
-        "urls": [
-          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
         "type": "source",
         "id": "GIJN Jobs Board",
         "urls": [
@@ -2923,19 +2893,6 @@
         },
         "statuses": [
           null
-        ]
-      },
-      {
-        "type": "opportunity",
-        "id": "persephone-2027",
-        "urls": [
-          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
         ]
       },
       {
@@ -3018,40 +2975,40 @@
       }
     ],
     "byType": {
-      "opportunity": 194,
+      "opportunity": 192,
       "dataset": 1014,
       "source": 132,
       "tool": 401
     },
     "persistentByType": {
-      "opportunity": 29,
+      "opportunity": 27,
       "dataset": 68,
       "source": 12,
       "tool": 31
     },
     "byTypeAndClass": {
       "opportunity": {
-        "ok": 164,
-        "blocked": 29,
+        "ok": 163,
+        "blocked": 28,
         "network": 1
       },
       "dataset": {
-        "ok": 941,
+        "ok": 944,
         "blocked": 24,
-        "network": 48,
+        "network": 45,
         "server": 1
       },
       "source": {
-        "ok": 119,
-        "blocked": 12,
-        "network": 1
+        "ok": 120,
+        "blocked": 12
       },
       "tool": {
         "ok": 360,
         "blocked": 33,
         "server": 1,
-        "broken": 4,
-        "network": 3
+        "suspect": 1,
+        "network": 3,
+        "broken": 3
       }
     }
   },
@@ -3060,7 +3017,7 @@
       "type": "opportunity",
       "id": "auto-e47e7b91e10d58a9",
       "field": "rules",
-      "url": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/",
+      "url": "https://nieman.harvard.edu/fellowships/how-to-apply/",
       "references": [
         {
           "type": "opportunity",
@@ -3071,42 +3028,35 @@
           "type": "opportunity",
           "id": "auto-e47e7b91e10d58a9",
           "field": "apply"
-        }
-      ],
-      "status": 200,
-      "finalUrl": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/",
-      "class": "ok",
-      "attempts": [
-        200
-      ],
-      "streak": 2,
-      "persistent": false,
-      "previousClass": "ok"
-    },
-    {
-      "type": "opportunity",
-      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-      "field": "rules",
-      "url": "https://www.poynter.org/shop/",
-      "references": [
+        },
         {
           "type": "opportunity",
-          "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+          "id": "nieman-2027-28",
           "field": "rules"
         },
         {
           "type": "opportunity",
-          "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+          "id": "nieman-2027-28",
           "field": "apply"
+        },
+        {
+          "type": "opportunity",
+          "id": "nieman-2027-28",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "source",
+          "id": "Nieman Foundation",
+          "field": "url"
         }
       ],
       "status": 200,
-      "finalUrl": "https://www.poynter.org/shop/",
+      "finalUrl": "https://nieman.harvard.edu/fellowships/how-to-apply/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 2,
+      "streak": 32,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -3386,9 +3336,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 10,
       "persistent": false,
-      "previousClass": "network"
+      "previousClass": "ok"
     },
     {
       "type": "opportunity",
@@ -5112,43 +5062,6 @@
       ],
       "status": 200,
       "finalUrl": "https://www.derechosdigitales.org/pt/noticias/inscricoes-abertas-para-a-primeira-edicao-do-programa-jornalismo-para-os-direitos-digitais/",
-      "class": "ok",
-      "attempts": [
-        200
-      ],
-      "streak": 32,
-      "persistent": false,
-      "previousClass": "ok"
-    },
-    {
-      "type": "opportunity",
-      "id": "nieman-2027-28",
-      "field": "rules",
-      "url": "https://nieman.harvard.edu/fellowships/how-to-apply/",
-      "references": [
-        {
-          "type": "opportunity",
-          "id": "nieman-2027-28",
-          "field": "rules"
-        },
-        {
-          "type": "opportunity",
-          "id": "nieman-2027-28",
-          "field": "apply"
-        },
-        {
-          "type": "opportunity",
-          "id": "nieman-2027-28",
-          "field": "discoveryUrl"
-        },
-        {
-          "type": "source",
-          "id": "Nieman Foundation",
-          "field": "url"
-        }
-      ],
-      "status": 200,
-      "finalUrl": "https://nieman.harvard.edu/fellowships/how-to-apply/",
       "class": "ok",
       "attempts": [
         200
@@ -7301,13 +7214,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://balneabilidade.ima.sc.gov.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 32,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8397,9 +8313,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 7,
       "persistent": false,
-      "previousClass": "network"
+      "previousClass": "ok"
     },
     {
       "type": "dataset",
@@ -9074,6 +8990,7 @@
       "finalUrl": "https://www.hidro.ce.gov.br/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 32,
@@ -9157,9 +9074,9 @@
       "attempts": [
         200
       ],
-      "streak": 19,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": "network"
     },
     {
       "type": "dataset",
@@ -11706,16 +11623,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://plataforma.alerta.mapbiomas.org/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -12000,6 +11914,7 @@
       "finalUrl": "https://www.transparencia.ba.gov.br/Portal",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 24,
@@ -12284,7 +12199,6 @@
       "finalUrl": "https://sigeduc.educacao.ba.gov.br/sigeduc/public/transparencia/pages/consulta/relatorio_escolas/relEscolasEtapaModalidadeAnalitico.jsf",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 23,
@@ -12379,9 +12293,9 @@
       "attempts": [
         200
       ],
-      "streak": 9,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": "network"
     },
     {
       "type": "dataset",
@@ -12648,9 +12562,9 @@
       "attempts": [
         200
       ],
-      "streak": 32,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": "network"
     },
     {
       "type": "source",
@@ -14052,6 +13966,28 @@
     },
     {
       "type": "source",
+      "id": "Poynter",
+      "field": "url",
+      "url": "https://www.poynter.org/",
+      "references": [
+        {
+          "type": "source",
+          "id": "Poynter",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://www.poynter.org/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 32,
+      "persistent": false,
+      "previousClass": "ok"
+    },
+    {
+      "type": "source",
       "id": "Internews",
       "field": "url",
       "url": "https://internews.org/",
@@ -14440,7 +14376,7 @@
       "finalUrl": "https://crt.sh/?q=%25",
       "class": "server",
       "attempts": [
-        502,
+        "AbortError:This operation was aborted",
         502,
         502
       ],
@@ -16127,7 +16063,7 @@
       ],
       "status": 404,
       "finalUrl": "https://www.in.gov.br/consulta",
-      "class": "broken",
+      "class": "suspect",
       "attempts": [
         404,
         404,
@@ -16135,7 +16071,7 @@
       ],
       "streak": 1,
       "persistent": false,
-      "previousClass": "suspect"
+      "previousClass": "server"
     },
     {
       "type": "tool",
@@ -16845,13 +16781,15 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://hotosm.org/en/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 32,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -17081,9 +17019,9 @@
       "attempts": [
         200
       ],
-      "streak": 32,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": "server"
     },
     {
       "type": "tool",
@@ -19110,7 +19048,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcEG9LpDyVvOnooj1PZdLvacAbL4n6odkDl-C4zwdT5QkjFU0vf1f9wocRxZqqdw1ByrnsiVEJ8mwKK8oIol76gbdBwpp-pcamJL10U_HXJ88KkKSRYWJfRpDLkUaiCfsgxBqWzQxgR4amiI5N3XiEHQr99iyE8DHpzlPdhGuytNHosU6Ni732Ts7e9Kuv0mU8FsYB2U&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1072148602:1796358079988436",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcEq2oJkvI4Gm6L7VSofcw3PeQ04LsI8tz-PqT-taDHaNjfd3RlMLqZkH64IgJ80UUITZFZBmfxUYtsGygIfu0tKvNIwKNwmzVvZfl4papCc5yJyQ2MdcyTY8LYhQoMdUWgtByro4qCKgqQ2KW4bXRdg6Sjj_UYBu8P6Sn5Xa66bbsq5x2XK0PFeun4G4fgux4QGXzkE&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S134348963:1796359083082097",
       "class": "ok",
       "attempts": [
         200
@@ -19977,9 +19915,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
-      "previousClass": null
+      "previousClass": "ok"
     },
     {
       "type": "tool",
@@ -19999,9 +19937,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
-      "previousClass": null
+      "previousClass": "ok"
     },
     {
       "type": "tool",
@@ -20021,9 +19959,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
-      "previousClass": null
+      "previousClass": "ok"
     },
     {
       "type": "tool",
@@ -20043,9 +19981,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
-      "previousClass": null
+      "previousClass": "ok"
     },
     {
       "type": "tool",
@@ -20065,9 +20003,9 @@
       "attempts": [
         403
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
-      "previousClass": null
+      "previousClass": "blocked"
     },
     {
       "type": "tool",
@@ -20087,29 +20025,7 @@
       "attempts": [
         200
       ],
-      "streak": 1,
-      "persistent": false,
-      "previousClass": null
-    },
-    {
-      "type": "source",
-      "id": "Poynter",
-      "field": "url",
-      "url": "https://www.poynter.org/",
-      "references": [
-        {
-          "type": "source",
-          "id": "Poynter",
-          "field": "url"
-        }
-      ],
-      "status": 200,
-      "finalUrl": "https://www.poynter.org/",
-      "class": "ok",
-      "attempts": [
-        200
-      ],
-      "streak": 32,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -20609,9 +20525,9 @@
       "attempts": [
         200
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": "network"
     },
     {
       "type": "opportunity",
@@ -22903,15 +22819,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://www.who.int/data/inequality-monitor",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 32,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -23221,16 +23135,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://plataforma.alerta.mapbiomas.org/api/docs/index.html",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -23475,16 +23386,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://www.ba.gov.br/saude/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 32,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -23504,7 +23412,6 @@
       "finalUrl": "https://www.cbf.com.br/selecao-brasileira/noticias/selecao-feminina-principal/a/arthur-elias-apresenta-convocadas-para-amistosos-contra-eua-e-periodo-de-preparacao",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 32,
@@ -23527,7 +23434,6 @@
       "finalUrl": "https://www.cnj.jus.br/sistemas/srei-2/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 32,
@@ -23550,7 +23456,6 @@
       "finalUrl": "https://ararenda.ce.gov.br/api/v1/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 32,
@@ -26012,16 +25917,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://plataforma.alerta.mapbiomas.org/api/v2/graphql",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -26394,16 +26296,13 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/artigos/cartilha-violencia-de-genero/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 6,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28728,15 +28627,15 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://theosintvault.io/multi-search-launcher",
-      "class": "ok",
+      "status": 403,
+      "finalUrl": "https://theosintvault.io/multi-search-launcher.html",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
       "streak": 1,
       "persistent": false,
-      "previousClass": "blocked"
+      "previousClass": "ok"
     },
     {
       "type": "dataset",
@@ -29308,15 +29207,15 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 4,
-      "persistent": true,
-      "previousClass": "blocked"
+      "streak": 2,
+      "persistent": false,
+      "previousClass": "ok"
     },
     {
       "type": "source",
@@ -29857,13 +29756,13 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/machine-learning-reporting-grants",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -29923,13 +29822,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://theosintvault.io/report-composer.html",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://theosintvault.io/report-composer",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -30374,15 +30273,15 @@
           "field": "rules"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 5,
-      "persistent": true,
-      "previousClass": "blocked"
+      "streak": 2,
+      "persistent": false,
+      "previousClass": "ok"
     },
     {
       "type": "tool",
@@ -30456,9 +30355,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 3,
       "persistent": false,
-      "previousClass": "blocked"
+      "previousClass": "ok"
     },
     {
       "type": "dataset",
@@ -30887,13 +30786,13 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 9,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -30923,7 +30822,7 @@
       "type": "dataset",
       "id": "auto-d971394f88d46707",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRI/DADOS/dfin_cri_2021.csv",
+      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRI/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -30932,14 +30831,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRI/DADOS/dfin_cri_2021.csv",
+      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRI/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "tool",
@@ -30959,9 +30858,9 @@
       "attempts": [
         200
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": "blocked"
     },
     {
       "type": "dataset",
@@ -31356,13 +31255,13 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -31778,7 +31677,7 @@
       "type": "dataset",
       "id": "auto-dfd51aba7b86432f",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_OTS/META/meta_inf_mensal_ots.zip",
+      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_OTS/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -31787,14 +31686,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_OTS/META/meta_inf_mensal_ots.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_OTS/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -32469,7 +32368,7 @@
       "type": "dataset",
       "id": "auto-e3e9c4ce87628549",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/ADM_CART/CAD/META/meta_cad_adm_cart.zip",
+      "url": "https://dados.cvm.gov.br/dados/ADM_CART/CAD/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -32478,14 +32377,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/ADM_CART/CAD/META/meta_cad_adm_cart.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/ADM_CART/CAD/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -33098,7 +32997,7 @@
       "type": "dataset",
       "id": "auto-e7971ac46df9c109",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/META/meta_vlmo_cia_aberta.zip",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -33107,14 +33006,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/META/meta_vlmo_cia_aberta.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/VLMO/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -33583,7 +33482,7 @@
       "type": "dataset",
       "id": "auto-f35425bef92f7679",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/META/meta_processo_sancionador.zip",
+      "url": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -33592,14 +33491,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/META/meta_processo_sancionador.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/PROCESSO/SANCIONADOR/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -33641,7 +33540,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=icBqd6m73y9OgZoh",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=gFZlS4oqfnAvQT_4",
       "class": "ok",
       "attempts": [
         200
@@ -34450,7 +34349,7 @@
       "type": "dataset",
       "id": "auto-f612dfb08a219292",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/META/meta_dfp_cia_aberta_txt.zip",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -34459,14 +34358,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/META/meta_dfp_cia_aberta_txt.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/DFP/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -34876,7 +34775,7 @@
       "type": "dataset",
       "id": "auto-0cafceaec29768c1",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/META/meta_cgvn_cia_aberta.zip",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -34885,14 +34784,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/META/meta_cgvn_cia_aberta.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/CGVN/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -35307,7 +35206,7 @@
       "type": "dataset",
       "id": "auto-26be25265da6a03e",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRA/DADOS/dfin_cra_2021.csv",
+      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRA/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -35316,14 +35215,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRA/DADOS/dfin_cra_2021.csv",
+      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/DFIN_CRA/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -35716,7 +35615,7 @@
       "type": "dataset",
       "id": "auto-33bff49dbea03538",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2021.zip",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -35725,14 +35624,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/ipe_cia_aberta_2021.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/IPE/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -36118,7 +36017,7 @@
       "type": "dataset",
       "id": "auto-347f12fca921fdf1",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/ADM_FII/CAD/DADOS/cad_adm_fii.csv",
+      "url": "https://dados.cvm.gov.br/dados/ADM_FII/CAD/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -36127,14 +36026,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/ADM_FII/CAD/DADOS/cad_adm_fii.csv",
+      "finalUrl": "https://dados.cvm.gov.br/dados/ADM_FII/CAD/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -36505,7 +36404,7 @@
       "type": "dataset",
       "id": "auto-3aeb02bb3dc220df",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/ATO_DECLR/INTERMED/DADOS/ato_declr.csv",
+      "url": "https://dados.cvm.gov.br/dados/ATO_DECLR/INTERMED/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -36514,14 +36413,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/ATO_DECLR/INTERMED/DADOS/ato_declr.csv",
+      "finalUrl": "https://dados.cvm.gov.br/dados/ATO_DECLR/INTERMED/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -36902,7 +36801,7 @@
       "type": "dataset",
       "id": "auto-3f3a7881d3d4bcb6",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/META/meta_itr_cia_aberta_txt.zip",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -36911,14 +36810,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/META/meta_itr_cia_aberta_txt.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/DOC/ITR/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -37299,7 +37198,7 @@
       "type": "dataset",
       "id": "auto-49725114db09f51d",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/META/meta_inf_mensal_cra.zip",
+      "url": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -37308,14 +37207,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/META/meta_inf_mensal_cra.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/SECURIT/DOC/INF_MENSAL_CRA/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -37517,9 +37416,9 @@
       "attempts": [
         200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
-      "previousClass": null
+      "previousClass": "ok"
     },
     {
       "type": "dataset",
@@ -38023,7 +37922,7 @@
       "type": "dataset",
       "id": "auto-523383c4bc88a78a",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/AGENTE_FIDUC/CAD/META/meta_cad_agente_fiduc.zip",
+      "url": "https://dados.cvm.gov.br/dados/AGENTE_FIDUC/CAD/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -38032,14 +37931,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/AGENTE_FIDUC/CAD/META/meta_cad_agente_fiduc.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/AGENTE_FIDUC/CAD/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
@@ -38327,7 +38226,7 @@
       "type": "dataset",
       "id": "auto-6c973df3c7981d72",
       "field": "api",
-      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/META/meta_cia_aberta_recompra_acoes.zip",
+      "url": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/",
       "references": [
         {
           "type": "dataset",
@@ -38336,14 +38235,14 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/META/meta_cia_aberta_recompra_acoes.zip",
+      "finalUrl": "https://dados.cvm.gov.br/dados/CIA_ABERTA/EVENTOS/RECOMPRA_ACOES/DADOS/",
       "class": "ok",
       "attempts": [
         200
       ],
-      "streak": 25,
+      "streak": 1,
       "persistent": false,
-      "previousClass": "ok"
+      "previousClass": null
     },
     {
       "type": "dataset",
