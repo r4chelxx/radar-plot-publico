@@ -3,6 +3,12 @@ window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-04",
   "type": "produto",
+  "title": "Seis bases do Sisagua revisadas",
+  "detail": "Descrições e limites de seis conjuntos do Sisagua foram conferidos no portal oficial. A língua da fonte não bloqueia o item; a geração de rascunhos de ferramenta não preenche lacunas com texto genérico."
+},
+{
+  "date": "2026-12-04",
+  "type": "produto",
   "title": "Descrições de bases exibidas e publicação textual reforçada",
   "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente, em português e sem aviso genérico no lugar de limitações."
 },
