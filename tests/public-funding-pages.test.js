@@ -172,3 +172,14 @@ test('GFMD tries another fallback after the first fallback fails',async()=>{
   assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
  }
 });
+
+test('GFMD uses an official fallback after the primary request throws a network error',async()=>{
+ const result=await collect(async url=>{
+  if(url==='https://gfmd.info/fundings/')throw Error('connection timed out');
+  return {ok:true,status:200,url,text:async()=>url==='https://gfmd.info/find-funding/'?'<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship</a>':'<a href="/about/">About</a>'};
+ });
+ const health=result.health.find(x=>x.source==='GFMD funding');
+ assert.equal(health.fallbackStatus,'primary-network-error');
+ assert.match(health.primaryError,/timed out/);
+ assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
+});
