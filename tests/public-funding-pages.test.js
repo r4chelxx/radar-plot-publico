@@ -190,3 +190,15 @@ test('GFMD keeps the descriptive title when the same URL appears in embedded dat
  const lead=result.leads.find(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship');
  assert.equal(lead.title,'International Reporting Fellowship 2027');
 });
+
+test('recognizes current Pulitzer journalist grant detail routes',()=>{
+ const html='<a href="/grants-fellowships/opportunities-journalists/global-reporting-grants">Global Reporting Grant</a><a href="/grants-fellowships/opportunities-journalists">All Grants</a>';
+ const leads=extract(html,'https://pulitzercenter.org/opportunities/grants-fellowships','Pulitzer Center');
+ assert.deepEqual(leads.map(x=>x.url),['https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants']);
+});
+test('NewsFuel tries official filtered listing after an empty main listing',async()=>{
+ const result=await collect(async url=>({ok:true,status:200,url,text:async()=>url.includes('newsfuel.org/opportunities?type=Grant')?'<a href="/opportunity/reporting-fellowship/">Reporting Fellowship</a>':'<a href="/about">About us</a>'}));
+ const h=result.health.find(x=>x.source==='NewsFuel');
+ assert.equal(h.fallbackStatus,'found-candidates');
+ assert(result.leads.some(x=>x.url==='https://newsfuel.org/opportunity/reporting-fellowship'));
+});
