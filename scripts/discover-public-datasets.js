@@ -7,10 +7,10 @@ const {canonical}=require('./lead-identity');
 const sources=[
  {name:'World Bank Open Data',url:'https://api.worldbank.org/v2/indicator?format=json&per_page=25',parse:json=>{
    const rows=Array.isArray(json)?json[1]||[]:[];
-   return rows.map(x=>({url:'https://data.worldbank.org/indicator/'+encodeURIComponent(x.id),title:x.name||x.id,resourceLinks:[{url:'https://api.worldbank.org/v2/country/all/indicator/'+encodeURIComponent(x.id)+'?format=json&per_page=1000',label:'World Bank API'}],sourceEvidence:'Organization: World Bank. Dataset: official indicator API with annual country-level observations in JSON format; indicator code '+x.id+'. Coverage: country-level annual observations.'}));
+   return rows.filter(x=>x&&typeof x.id==='string'&&x.id.trim()).map(x=>({url:'https://data.worldbank.org/indicator/'+encodeURIComponent(x.id),title:x.name||x.id,resourceLinks:[{url:'https://api.worldbank.org/v2/country/all/indicator/'+encodeURIComponent(x.id)+'?format=json&per_page=1000',label:'World Bank API'}],sourceEvidence:'Organization: World Bank. Dataset: official indicator API with annual country-level observations in JSON format; indicator code '+x.id+'. Coverage: country-level annual observations.'}));
  }},
- {name:'GBIF Dataset Search',url:'https://api.gbif.org/v1/dataset/search?limit=25',parse:json=>(json.results||[]).map(x=>({url:x.homepage||('https://www.gbif.org/dataset/'+x.key),title:x.title||x.key})).filter(x=>x.url)},
- {name:'Data.gov Catalog API',url:'https://api.gsa.gov/technology/datagov/v4/search?q=data&per_page=25',requiresApiKey:'DATA_GOV_API_KEY',parse:json=>(json.results||[]).map(x=>({url:x.landingPage||('https://catalog.data.gov/dataset/'+x.slug),title:x.title||x.slug})).filter(x=>x.url)},
+ {name:'GBIF Dataset Search',url:'https://api.gbif.org/v1/dataset/search?limit=25',parse:json=>(json.results||[]).filter(x=>x&&typeof x.key==='string'&&x.key.trim()).map(x=>({url:'https://www.gbif.org/dataset/'+encodeURIComponent(x.key),title:x.title||x.key}))},
+ {name:'Data.gov Catalog API',url:'https://api.gsa.gov/technology/datagov/v4/search?q=data&per_page=25',requiresApiKey:'DATA_GOV_API_KEY',parse:json=>(json.results||[]).filter(x=>x&&(x.landingPage||x.slug)).map(x=>({url:x.landingPage||('https://catalog.data.gov/dataset/'+encodeURIComponent(x.slug)),title:x.title||x.slug}))},
  {name:'European Data Portal',url:'https://data.europa.eu/api/hub/search/search?limit=25&q=data&filters=dataset',parse:json=>{const result=json.result;const rows=Array.isArray(result)?result:(result?.results||result?.datasets||result?.items||json.results||json.datasets||[]);return rows.map(x=>({url:x.landingPage||x.uri||x.url||x.id,title:x.title||x.name})).filter(x=>x.url)}}
 ];
 
