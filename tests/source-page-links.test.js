@@ -68,3 +68,8 @@ test('does not follow pagination when the expansion limit is zero',()=>{
  const links=extractLinks('<a href="/grants?page=2">Next</a>','https://official.example/');
  assert.deepEqual(selectExpansionLinks(links,'https://official.example/',0),[]);
 });
+
+test('follows the next page labeled in Portuguese',()=>{
+ const links=extractLinks('<a href="/editais?page=2">Próxima página</a>','https://official.example/');
+ assert.deepEqual(selectExpansionLinks(links,'https://official.example/',2),['https://official.example/editais?page=2']);
+});
