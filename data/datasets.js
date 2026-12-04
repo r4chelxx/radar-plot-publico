@@ -4189,10 +4189,10 @@ window.RADAR_PARTS.datasets=[
     "geoUnit": "Recortes territoriais específicos do conjunto; consultar documentação",
     "api": null,
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-vigilancia-parametros-basicos",
-    "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
-    "lastChecked": "2026-11-16",
+    "limitations": "Abrange parâmetros básicos e amostras registradas na vigilância; não representa todas as análises possíveis nem cada ponto de consumo.",
+    "lastChecked": "2026-12-04",
     "url": "https://dadosabertos.saude.gov.br/dataset/sisagua-vigilancia-parametros-basicos",
-    "description": "Qualidade da água para consumo humano.",
+    "description": "Reúne análises rotineiras de baixa complexidade feitas pelo setor saúde sobre água para consumo humano, incluindo indicadores microbiológicos, cloro, turbidez, cor, fluoreto e pH.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-vigilancia-parametros-basicos"
   },
   {
@@ -4216,10 +4216,10 @@ window.RADAR_PARTS.datasets=[
     "geoUnit": "Recortes territoriais específicos do conjunto; consultar documentação",
     "api": null,
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-controle-semestral",
-    "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
-    "lastChecked": "2026-11-16",
+    "limitations": "A periodicidade das análises é superior à mensal; não a confunda com a data de atualização do portal. A cobertura depende dos sistemas e amostras informados.",
+    "lastChecked": "2026-12-04",
     "url": "https://dadosabertos.saude.gov.br/dataset/sisagua-controle-semestral",
-    "description": "Monitoramento semestral da água.",
+    "description": "Registra análises de maior complexidade da água para consumo humano informadas por responsáveis por sistemas e soluções alternativas coletivas, em frequência superior à mensal.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-controle-semestral"
   },
   {
@@ -4243,10 +4243,10 @@ window.RADAR_PARTS.datasets=[
     "geoUnit": "Recortes territoriais específicos do conjunto; consultar documentação",
     "api": null,
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-cadastro-carro-pipa-populacao",
-    "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
-    "lastChecked": "2026-11-16",
+    "limitations": "O cadastro não demonstra viagens realizadas, volume entregue nem regularidade do fornecimento.",
+    "lastChecked": "2026-12-04",
     "url": "https://dadosabertos.saude.gov.br/dataset/sisagua-cadastro-carro-pipa-populacao",
-    "description": "Abastecimento emergencial por carros-pipa.",
+    "description": "Traz dados cadastrais dos carros-pipa usados no abastecimento de água para consumo humano e da população informada como atendida por cada veículo.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-cadastro-carro-pipa-populacao"
   },
   {
@@ -4324,10 +4324,10 @@ window.RADAR_PARTS.datasets=[
     "geoUnit": "Recortes territoriais específicos do conjunto; consultar documentação",
     "api": null,
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-controle-mensal-infraestrutura-operacional",
-    "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
-    "lastChecked": "2026-11-16",
+    "limitations": "As informações são declaradas pelos prestadores e não substituem os resultados das análises de qualidade da água.",
+    "lastChecked": "2026-12-04",
     "url": "https://dadosabertos.saude.gov.br/dataset/sisagua-controle-mensal-infraestrutura-operacional",
-    "description": "Infraestrutura dos sistemas de abastecimento.",
+    "description": "Reúne informações mensais prestadas pelos responsáveis por sistemas e soluções de abastecimento sobre condições operacionais e infraestrutura.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-controle-mensal-infraestrutura-operacional"
   },
   {
@@ -4351,10 +4351,10 @@ window.RADAR_PARTS.datasets=[
     "geoUnit": "Recortes territoriais específicos do conjunto; consultar documentação",
     "api": null,
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-controle-mensal-plano-amostragem",
-    "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
-    "lastChecked": "2026-11-16",
+    "limitations": "O plano define análises previstas, não resultados obtidos; compare com os conjuntos de controle e vigilância para apurar a execução.",
+    "lastChecked": "2026-12-04",
     "url": "https://dadosabertos.saude.gov.br/dataset/sisagua-controle-mensal-plano-amostragem",
-    "description": "Planos de amostragem dos sistemas.",
+    "description": "Registra quantitativos mínimos de análises planejadas por forma de abastecimento, parâmetro de qualidade, ponto de monitoramento e frequência.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-controle-mensal-plano-amostragem"
   },
   {
@@ -4378,10 +4378,10 @@ window.RADAR_PARTS.datasets=[
     "geoUnit": "Recortes territoriais específicos do conjunto; consultar documentação",
     "api": null,
     "docs": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-populacao-abastecida",
-    "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
-    "lastChecked": "2026-11-16",
+    "limitations": "O cadastro informa população vinculada às formas de abastecimento; não mede continuidade do fornecimento nem qualidade da água.",
+    "lastChecked": "2026-12-04",
     "url": "https://dadosabertos.saude.gov.br/dataset/sisagua-populacao-abastecida",
-    "description": "População atendida por sistema.",
+    "description": "Reúne dados anuais das formas de abastecimento de água para consumo humano (SAA, SAC e SAI) e da população informada como atendida por cada uma delas.",
     "discoveryUrl": "https://sabiadatalake.com.br/guaraci/docs.html#src-sisagua-populacao-abastecida"
   },
   {
