@@ -3648,5 +3648,50 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
+  },
+  {
+    "id": "bellingcat-exiftool",
+    "name": "ExifTool",
+    "kind": "extração e análise de metadados",
+    "url": "https://exiftool.org/",
+    "desc": "Programa de linha de comando que lê, grava e edita metadados de imagens, vídeos, documentos e outros arquivos. Pode revelar campos como data, equipamento e localização quando presentes; metadados podem estar ausentes, alterados ou incorretos e precisam ser conferidos com outras evidências.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-tiktok-date-extract",
+    "name": "Bellingcat TikTok Date Extract",
+    "kind": "verificação de publicações em redes sociais",
+    "url": "https://bellingcat.github.io/tiktok-timestamp/",
+    "desc": "Recebe a URL de um vídeo do TikTok e extrai do identificador a data e hora associadas ao envio. O horário calculado ajuda a ordenar publicações, mas não demonstra quando o vídeo foi gravado nem comprova local ou autoria.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-quick-geolocation-search",
+    "name": "Quick Geolocation Search",
+    "kind": "comparação de mapas e geolocalização",
+    "url": "https://cybdetective.com/quickgeolocationsearch.html",
+    "desc": "Permite informar coordenadas ou selecionar um ponto no mapa uma vez e abrir a mesma área em serviços de mapas, satélite, histórico e transporte. É um atalho para comparar fontes; a cobertura e a precisão dependem de cada serviço aberto.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
   }
 ];
