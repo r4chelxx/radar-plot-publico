@@ -161,3 +161,14 @@ test('GFMD uses second official fallback if primary is blocked and first fallbac
  assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
  assert.equal(result.health.find(x=>x.source==='GFMD funding').primaryHttpStatus,403);
 });
+
+test('GFMD tries another fallback after the first fallback fails',async()=>{
+ for(const failsByThrow of [false,true]){
+  const result=await collect(async url=>{
+   if(url==='https://gfmd.info/find-funding/'&&failsByThrow)throw Error('network failure');
+   const blocked=url==='https://gfmd.info/fundings/'||url==='https://gfmd.info/find-funding/';
+   return {ok:!blocked,status:blocked?403:200,url,text:async()=>url.includes('/type_fund/fellowship/')?'<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship</a>':'<a href="/about/">About</a>'};
+  });
+  assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
+ }
+});
