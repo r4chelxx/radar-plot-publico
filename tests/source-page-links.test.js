@@ -86,3 +86,9 @@ test('article read-more links do not exhaust pagination slots',()=>{
  const links=extractLinks(html,'https://official.example/');
  assert.deepEqual(selectExpansionLinks(links,'https://official.example/',1),['https://official.example/page/2']);
 });
+
+test('decodes HTML-escaped query separators in source links',()=>{
+ const [link]=extractLinks('<a href="/page?category=grants&amp;page=2">Next</a>','https://official.example/');
+ assert.equal(link.url,'https://official.example/page?category=grants&page=2');
+ assert.deepEqual(selectExpansionLinks([link],'https://official.example/',1),[link.url]);
+});
