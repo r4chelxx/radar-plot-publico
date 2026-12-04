@@ -50,6 +50,7 @@ if(require.main===module)collect().then(result=>{
  fs.writeFileSync('intake/public-dataset-discovery.json',JSON.stringify({source:result.source,leads:result.leads},null,2)+'\n');
  fs.writeFileSync('intake/public-dataset-health.json',JSON.stringify({generatedAt:new Date().toISOString(),health:result.health},null,2)+'\n');
  console.log(JSON.stringify({candidates:result.leads.length,health:result.health}));
- if(result.health.every(x=>x.status==='error'))process.exitCode=1;
+ // A missing API key is not a successful source; fail when no catalog was usable.
+ if(!result.health.some(x=>x.status==='ok'))process.exitCode=1;
 }).catch(e=>{console.error(e);process.exitCode=1});
 module.exports={collect,sources,discoveryUrl};
