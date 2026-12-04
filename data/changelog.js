@@ -10,7 +10,7 @@ window.RADAR_PARTS.changelog=[
   "date": "2026-12-04",
   "type": "produto",
   "title": "Descrições de bases exibidas e publicação textual reforçada",
-  "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente, em português e sem aviso genérico no lugar de limitações."
+  "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente e sem aviso genérico no lugar de limitações. O idioma da fonte não restringe a publicação."
 },
 {
   "date": "2026-12-04",
@@ -75,18 +75,14 @@ window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-04",
   "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-04",
+  "title": "Chamada internacional Nieman-Berkman Klein revisada",
   "items": [
     {
       "id": "auto-e47e7b91e10d58a9",
-      "title": "Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation"
-    },
-    {
-      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-      "title": "Journalism, Media & Communication Training - Poynter"
+      "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation; Journalism, Media & Communication Training - Poynter."
+  "detail": "Candidatura internacional encerrada em 01/12/2026, conforme regras da Nieman Foundation."
 }, 
   {
     "date": "2026-12-03",
@@ -345,18 +341,6 @@ window.RADAR_PARTS.changelog=[
       }
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de."
-  },
-  {
-    "date": "2026-11-27",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-27",
-    "items": [
-      {
-        "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-        "title": "Journalism, Media & Communication Training - Poynter"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism, Media & Communication Training - Poynter."
   },
   {
     "date": "2026-11-27",
