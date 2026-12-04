@@ -1,5 +1,8 @@
 // Shared relevance policy for public RSS and homepage discovery.
-// A source can be accessible without providing relevant candidates.
-const relevant=/(?:grant|fellowship|scholarship|funding|call for|open call|job opening|tool|dataset|database|open data|bolsa|edital|financiamento|ferramenta|research)/i;
-function isRelevant(title){return typeof title==='string'&&title.trim().length>=12&&relevant.test(title)}
+// These are unverified leads; source and editorial checks still apply.
+const relevant=/\b(?:grants?|fellowships?|scholarships?|funding|call for|open calls?|job openings?|tools?|toolkits?|datasets?|databases?|open data|bolsas?|editais|edital|financiamento|ferramentas?|dados abertos|research|premios?|becas?|convocatorias?|subvenciones?|financiamiento|bourses?|subventions?|financement|appel(?:s)? a candidatures?|prix)\b/i;
+function isRelevant(title){
+ if(typeof title!=='string'||title.trim().length<12)return false;
+ return relevant.test(title.normalize('NFKD').replace(/[\u0300-\u036f]/g,''));
+}
 module.exports={isRelevant};
