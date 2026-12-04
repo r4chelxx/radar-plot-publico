@@ -63,3 +63,8 @@ test('recognizes specific Spanish opportunity labels but filters generic categor
   assert.equal(relevant(label,'https://fundaciongabo.org/es/convocatorias'),false,label);
  }
 });
+
+test('does not follow pagination when the expansion limit is zero',()=>{
+ const links=extractLinks('<a href="/grants?page=2">Next</a>','https://official.example/');
+ assert.deepEqual(selectExpansionLinks(links,'https://official.example/',0),[]);
+});
