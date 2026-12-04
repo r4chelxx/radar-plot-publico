@@ -1,14 +1,13 @@
 {
-  "checkedAt": "2026-12-04T03:58:43.353Z",
+  "checkedAt": "2026-12-04T04:15:29.972Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "ok": 1578,
-    "blocked": 97,
-    "network": 53,
-    "server": 2,
-    "suspect": 1,
+    "ok": 1584,
+    "blocked": 95,
+    "network": 55,
+    "server": 4,
     "broken": 3,
-    "persistentInconclusive": 139
+    "persistentInconclusive": 137
   },
   "diagnostics": {
     "persistentInconclusive": [
@@ -1138,15 +1137,6 @@
         "status": null
       },
       {
-        "type": "opportunity",
-        "id": "pulitzer-ai-grant",
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
-        "class": "blocked",
-        "streak": 3,
-        "networkCode": null,
-        "status": 403
-      },
-      {
         "type": "source",
         "id": "GIJN Jobs Board",
         "url": "https://gijn.org/jobs",
@@ -1199,15 +1189,6 @@
         "streak": 31,
         "networkCode": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
         "status": null
-      },
-      {
-        "type": "opportunity",
-        "id": "persephone-2027",
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships",
-        "class": "blocked",
-        "streak": 4,
-        "networkCode": null,
-        "status": 403
       },
       {
         "type": "tool",
@@ -2814,19 +2795,6 @@
         ]
       },
       {
-        "type": "opportunity",
-        "id": "pulitzer-ai-grant",
-        "urls": [
-          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
         "type": "source",
         "id": "GIJN Jobs Board",
         "urls": [
@@ -2902,19 +2870,6 @@
         },
         "statuses": [
           null
-        ]
-      },
-      {
-        "type": "opportunity",
-        "id": "persephone-2027",
-        "urls": [
-          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
         ]
       },
       {
@@ -3000,35 +2955,35 @@
       "opportunity": 194,
       "dataset": 1014,
       "source": 132,
-      "tool": 394
+      "tool": 401
     },
     "persistentByType": {
-      "opportunity": 29,
+      "opportunity": 27,
       "dataset": 67,
       "source": 12,
       "tool": 31
     },
     "byTypeAndClass": {
       "opportunity": {
-        "ok": 162,
-        "blocked": 29,
-        "network": 3
+        "ok": 165,
+        "blocked": 27,
+        "network": 2
       },
       "dataset": {
-        "ok": 942,
+        "ok": 940,
         "blocked": 23,
-        "network": 48,
+        "network": 50,
         "server": 1
       },
       "source": {
-        "ok": 120,
-        "blocked": 12
+        "ok": 119,
+        "blocked": 12,
+        "network": 1
       },
       "tool": {
-        "ok": 354,
+        "ok": 360,
         "blocked": 33,
-        "server": 1,
-        "suspect": 1,
+        "server": 3,
         "network": 2,
         "broken": 3
       }
@@ -3359,16 +3314,13 @@
           "field": "apply"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 9,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8375,16 +8327,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_SOCKET",
+      "status": 200,
+      "finalUrl": "https://observatorio.fortaleza.ce.gov.br/observainfanciaviva/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 6,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9138,13 +9087,15 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://ranking-municipios.tesouro.gov.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 18,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11064,6 +11015,7 @@
       "finalUrl": "https://mandates.un.org/secretariat",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 28,
@@ -12358,13 +12310,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://biobr.saude.ba.gov.br/static/obitomaterno.php",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 8,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -12627,13 +12582,15 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://ararenda.ce.gov.br/transparencia/dados-abertos/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 31,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14425,7 +14382,7 @@
       "finalUrl": "https://crt.sh/?q=%25",
       "class": "server",
       "attempts": [
-        "AbortError:This operation was aborted",
+        502,
         502
       ],
       "streak": 1,
@@ -16109,12 +16066,12 @@
           "field": "url"
         }
       ],
-      "status": 404,
+      "status": 502,
       "finalUrl": "https://www.in.gov.br/consulta",
-      "class": "suspect",
+      "class": "server",
       "attempts": [
-        404,
-        404
+        502,
+        502
       ],
       "streak": 1,
       "persistent": false,
@@ -17057,13 +17014,14 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 521,
       "finalUrl": "https://saucenao.com/",
-      "class": "ok",
+      "class": "server",
       "attempts": [
-        200
+        521,
+        521
       ],
-      "streak": 31,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -19092,7 +19050,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcFD88vBSe659MW96MLZ6R7x37EV3DnJhyQ6378rk45S-ipAM3uHkhjRJrMCs57Ya7dYhFHprM5MRny-FY-vCZpW8cg0BSh_AqMHIzST5-tD03_vGoS89_tXgNRKNSU9tJp-b9jyoxyvS1nPBE0WhvNVKGMT_rqZAqew11Yc0EmK1w9QJQamdMbrUY_u8oXo9Fo6IVp7&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1509350837:1796356119884036",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcHYjgYQOYctg0xROnPDSJp7iS3RuES5Xany5m1Br4IaArzv8uGkBP1cqKymjQ6WoX4e9RwKqmg_O5CXnI20TA7QXxGSB5-pQge1VlpA6_0lti_pU_TShcdIgGZTurQQa3QN7DVq5K0U8gSn82k9DlgqBhB5DM-1sVGD0tEGQsVx2t6Cn5E4VHWuT1rbA6pUXW6BS6GM&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2128444981:1796357128070566",
       "class": "ok",
       "attempts": [
         200
@@ -19942,6 +19900,138 @@
       "previousClass": null
     },
     {
+      "type": "tool",
+      "id": "bellingcat-imagej",
+      "field": "url",
+      "url": "https://imagej.net/software/imagej/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-imagej",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://imagej.net/software/imagej/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "bellingcat-openhistoricalmap",
+      "field": "url",
+      "url": "https://www.openhistoricalmap.org/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-openhistoricalmap",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://www.openhistoricalmap.org/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "bellingcat-uwazi",
+      "field": "url",
+      "url": "https://uwazi.io/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-uwazi",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://uwazi.io/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "bellingcat-whatcms",
+      "field": "url",
+      "url": "https://whatcms.org/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-whatcms",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://whatcms.org/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "bellingcat-telemetrio",
+      "field": "url",
+      "url": "https://telemetr.io/en",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-telemetrio",
+          "field": "url"
+        }
+      ],
+      "status": 403,
+      "finalUrl": "https://telemetr.io/en",
+      "class": "blocked",
+      "attempts": [
+        403
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "tool",
+      "id": "bellingcat-bluesky-network-analyzer",
+      "field": "url",
+      "url": "https://bsky-follow-finder.theo.io/",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-bluesky-network-analyzer",
+          "field": "url"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://bsky-follow-finder.theo.io/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
       "type": "source",
       "id": "Poynter",
       "field": "url",
@@ -20173,6 +20263,7 @@
       "finalUrl": "https://www.generonumero.media/dados-abertos/",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 9,
@@ -20453,13 +20544,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.sej.org/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28565,13 +28659,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://theosintvault.io/multi-search-launcher.html",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://theosintvault.io/multi-search-launcher",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -29145,14 +29239,14 @@
           "field": "apply"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/ai-reporting-grants",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 3,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -30211,14 +30305,14 @@
           "field": "rules"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/persephone-miel-fellowships",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 4,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -30287,13 +30381,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://theosintvault.io/osint-bookmarklet-library.html",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://theosintvault.io/osint-bookmarklet-library",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -30790,13 +30884,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://theosintvault.io/investigation-notebook",
-      "class": "ok",
+      "status": 403,
+      "finalUrl": "https://theosintvault.io/investigation-notebook.html",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 5,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -33477,7 +33571,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=eZENDAyQ.LTnKFvo",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=772o6eONvKXYcDbM",
       "class": "ok",
       "attempts": [
         200
@@ -37311,6 +37405,53 @@
       "previousClass": "ok"
     },
     {
+      "type": "tool",
+      "id": "bellingcat-imagej",
+      "field": "discoveryUrl",
+      "url": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+      "references": [
+        {
+          "type": "tool",
+          "id": "bellingcat-imagej",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "bellingcat-openhistoricalmap",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "bellingcat-uwazi",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "bellingcat-whatcms",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "bellingcat-telemetrio",
+          "field": "discoveryUrl"
+        },
+        {
+          "type": "tool",
+          "id": "bellingcat-bluesky-network-analyzer",
+          "field": "discoveryUrl"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
       "type": "dataset",
       "id": "auto-4ea36db8277d2c6b",
       "field": "url",
@@ -39440,7 +39581,6 @@
       "finalUrl": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 18,
