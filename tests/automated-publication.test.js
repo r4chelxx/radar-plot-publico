@@ -56,3 +56,10 @@ test('accepts explicit phone or PC access paths as access evidence',()=>{
  const result=buildAutomaticPublications({drafts:[mobile]},{approved:[]},now);
  assert.equal(result.summary.automaticallyApproved,1);
 });
+
+test('accepts verified XHTML pages and rejects unrelated content types',()=>{
+ const xhtml={...complete,source:{...complete.source,contentType:'application/xhtml+xml; charset=utf-8'}};
+ assert.equal(buildAutomaticPublications({drafts:[xhtml]},{approved:[]},now).summary.automaticallyApproved,1);
+ const json={...complete,source:{...complete.source,contentType:'application/json'}};
+ assert.equal(buildAutomaticPublications({drafts:[json]},{approved:[]},now).summary.automaticallyApproved,0);
+});
