@@ -3,6 +3,26 @@ window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-04",
   "type": "ferramentas",
+  "title": "Três ferramentas de imagem, mapas e evidências incluídas",
+  "items": [
+    {
+      "id": "bellingcat-imagej",
+      "title": "ImageJ"
+    },
+    {
+      "id": "bellingcat-openhistoricalmap",
+      "title": "OpenHistoricalMap"
+    },
+    {
+      "id": "bellingcat-uwazi",
+      "title": "Uwazi"
+    }
+  ],
+  "detail": "ImageJ, OpenHistoricalMap e Uwazi foram conferidos nas páginas oficiais e descritos com usos e limites verificáveis."
+},
+{
+  "date": "2026-12-04",
+  "type": "ferramentas",
   "title": "Três ferramentas de verificação e geolocalização incluídas",
   "items": [
     {
