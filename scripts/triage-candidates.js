@@ -19,12 +19,11 @@ for(const source of intake.results||[]){
 }
 const classes=report.results.reduce((acc,x)=>(acc[x.classification]=(acc[x.classification]||0)+1,acc),{});
 report.summary={checked:report.results.length,classes,verifiedNewItems:{opportunities:0,datasets:0,tools:0},verificationNote:'No structured opportunities, datasets or tools are extracted from homepages; zeros mean none verified, not none available.'};
-const leads=[];const seenLeads=new Set();
+const leads=[];const seenLeads=new Map();
 const sourceUrls=new Set((intake.results||[]).map(s=>String(s.url||'').replace(/\/$/,'')));
 for(const source of intake.results||[])for(const link of source.leads||[]){
  const url=String(link.url||'').replace(/\/$/,'');
- if(!url||seenLeads.has(url))continue;
- seenLeads.add(url);
+ if(!url)continue;
  const sameUrl=x=>[x.url,x.apply,x.discoveryUrl].some(value=>typeof value==='string'&&value.replace(/\/$/,'')===url);
  const exactMatches=known.filter(sameUrl);
  const matches=known.filter(x=>sameUrl(x)||(normalize(link.label)&&normalize(x.name)===normalize(link.label)));
@@ -44,7 +43,13 @@ for(const source of intake.results||[])for(const link of source.leads||[]){
  // A generic anchor may point to a specific opportunity. Keep it for page inspection,
  // while leaving directory and navigation links excluded from review.
  const detailLink=/^(?:read more|learn more|saiba mais)$/i.test(label.trim())&&category==='opportunities'&&target.pathname.split('/').filter(Boolean).length>=2&& !/^(?:opportunities|funding|grants|fellowships|editais|convocatorias)$/i.test(target.pathname.split('/').filter(Boolean).at(-1)||'');
- leads.push({source:source.name,title:label,url,category,classification:exactMatches.length?'catalog-match':homepage?'source-homepage-only':externalHomepage?'external-homepage-only':navigation||(generic&&!detailLink)?'generic-navigation':directory?'resource-directory':'needs-editorial-review',discoveryHints:{documentationReference:documentation,officialToolCard,historicalTitle:historical},possibleMatches:matches.slice(0,5),deadline:link.structuredEvidence?.deadline||null,eligibility:link.structuredEvidence?.eligibility||null,structuredEvidence:link.structuredEvidence||null,editoriallyVerified:false});
+ const candidate={source:source.name,title:label,url,category,classification:exactMatches.length?'catalog-match':homepage?'source-homepage-only':externalHomepage?'external-homepage-only':navigation||(generic&&!detailLink)?'generic-navigation':directory?'resource-directory':'needs-editorial-review',discoveryHints:{documentationReference:documentation,officialToolCard,historicalTitle:historical},possibleMatches:matches.slice(0,5),deadline:link.structuredEvidence?.deadline||null,eligibility:link.structuredEvidence?.eligibility||null,structuredEvidence:link.structuredEvidence||null,editoriallyVerified:false};
+ if(!seenLeads.has(url)){seenLeads.set(url,leads.length);leads.push(candidate)}
+ else{
+  const index=seenLeads.get(url),prior=leads[index];
+  const genericTitle=/^(?:read more|learn more|saiba mais|apply|application|tools|ferramentas)$/i;
+  if(prior.classification!=='catalog-match'&&candidate.classification==='needs-editorial-review'&&(prior.classification!=='needs-editorial-review'||(genericTitle.test(prior.title.trim())&&!genericTitle.test(candidate.title.trim()))))leads[index]=candidate;
+ }
 }
 report.leads=leads;
 report.summary.linkLeads=leads.length;
