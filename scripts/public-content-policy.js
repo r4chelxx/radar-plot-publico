@@ -43,7 +43,11 @@ function assertPublicContent(category,record) {
 }
 
 function assertPublicationContent(category,record) {
-  const blocking=publicContentIssues(category,record).filter(issue=>/processo interno|navegação|etiquetas copiada/.test(issue));
+  const blocking=publicContentIssues(category,record);
+  const main=category==='opportunities'?record?.summary:category==='datasets'?record?.description:record?.desc;
+  if(category==='datasets'&&String(main||'').trim().length<60)blocking.push('description: descrição editorial ausente ou curta');
+  if(englishDominant(main))blocking.push('descrição principal em inglês');
+  if(category==='tools'&&/A página do produto não detalha todos os limites de uso, preços, retenção ou licença/i.test(String(main||'')))blocking.push('desc: aviso genérico em vez de limite documentado');
   if(blocking.length)throw new Error(`Public content policy rejected ${record?.id||'record'}: ${blocking.join('; ')}`);
 }
 
