@@ -14,7 +14,7 @@ function extractLinks(html,baseUrl){
   try{
    const attrs=m[1],href=attrs.match(/\bhref\s*=\s*(["'])(.*?)\1/i)?.[2];
    if(!href)continue;
-   const url=new URL(href,baseUrl).toString();
+   const url=new URL(href.replace(/&amp;|&#38;|&#x26;/gi,'&'),baseUrl).toString();
    if(!/^https?:$/i.test(new URL(url).protocol))continue;
    const accessible=[...attrs.matchAll(/\b(?:aria-label|title)=["']([^"']+)["']/gi)].map(x=>clean(x[1])).join(' ');
    const label=clean(accessible+' '+m[2]),key=url.replace(/\/$/,'');
