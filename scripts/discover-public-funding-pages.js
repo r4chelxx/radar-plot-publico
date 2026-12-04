@@ -56,6 +56,7 @@ function extractGfmdEmbeddedPaths(html){
  }
  return leads;
 }
+function uniqueLeads(leads){const seen=new Set();return leads.filter(item=>{if(seen.has(item.url))return false;seen.add(item.url);return true})}
 function programSources(registry){
  return registry.filter(x=>/oportunidad/i.test(x.category||'')&&/^(?:programa (?:de )?(?:fellowship|bolsas?|financiamento)|pr[eê]mio|edital)/i.test(x.type||''));
 }
@@ -74,7 +75,7 @@ async function collect(fetcher=fetch,officialPrograms=[]){
       fallbackReachable=true;
       const alternateHtml=(await alternate.text()).slice(0,1200000);
       found=extract(alternateHtml,alternate.url||fallback,source.name);
-      if(source.name==='GFMD funding')found=[...new Map([...found,...extractGfmdEmbeddedPaths(alternateHtml)].map(x=>[x.url,x])).values()];
+      if(source.name==='GFMD funding')found=uniqueLeads([...found,...extractGfmdEmbeddedPaths(alternateHtml)]);
       if(found.length)break;
      }catch{}
     }
@@ -87,7 +88,7 @@ async function collect(fetcher=fetch,officialPrograms=[]){
    }
    const html=(await response.text()).slice(0,1200000);
    let found=source.individualProgram?[{url:canonical(response.url||source.url),title:source.name.replace(/\s*[-–—]\s*fonte oficial$/i,''),category:'opportunities',sourceName:source.name,editorialStatus:'unverified',verificationStatus:'official-program-source'}]:extract(html,response.url||source.url,source.name);
-   if(source.name==='GFMD funding')found=[...new Map([...found,...extractGfmdEmbeddedPaths(html)].map(x=>[x.url,x])).values()];
+   if(source.name==='GFMD funding')found=uniqueLeads([...found,...extractGfmdEmbeddedPaths(html)]);
    const staticAnchorCount=[...html.matchAll(/<a\b[^>]*\bhref\s*=/gi)].length;
    const primaryExtractionStatus=found.length?'candidate-links':staticAnchorCount?'no-relevant-static-links':'no-static-links';
    const followUp=found.length?null:staticAnchorCount?'review-link-structure-and-relevance':'review-javascript-rendering-or-official-feed';
@@ -104,7 +105,7 @@ async function collect(fetcher=fetch,officialPrograms=[]){
      const alternateHtml=(await alternate.text()).slice(0,1200000);
      const alternateLeads=extract(alternateHtml,alternate.url||source.fallback,source.name);
      if(source.name==='GFMD funding')alternateLeads.push(...extractGfmdEmbeddedPaths(alternateHtml));
-     found=[...new Map([...found,...alternateLeads].map(item=>[item.url,item])).values()];
+     found=uniqueLeads([...found,...alternateLeads]);
      fallbackStatus=alternateLeads.length?'found-candidates':'no-relevant-static-links';
     }catch(error){fallbackStatus='error: '+String(error.message||error).slice(0,100)}
    }
@@ -115,7 +116,7 @@ async function collect(fetcher=fetch,officialPrograms=[]){
       const extraHtml=(await extra.text()).slice(0,1200000);
       const additionalLeads=extract(extraHtml,extra.url||source.additionalFallback,source.name);
       additionalLeads.push(...extractGfmdEmbeddedPaths(extraHtml));
-      found=[...new Map([...found,...additionalLeads].map(item=>[item.url,item])).values()];
+      found=uniqueLeads([...found,...additionalLeads]);
       fallbackStatus=additionalLeads.length?'official-fellowship-taxonomy':'official-fellowship-taxonomy-empty';
      }
     }catch(error){fallbackStatus='official-fellowship-taxonomy-error: '+String(error.message||error).slice(0,80)}
