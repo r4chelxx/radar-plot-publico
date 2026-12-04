@@ -42,3 +42,12 @@ test('Data.gov API discovery reports missing key without blocking other public c
   assert(r.health.some(x=>x.source==='European Data Portal'&&x.status==='ok'));
  }finally{if(previousKey===undefined)delete process.env.DATA_GOV_API_KEY;else process.env.DATA_GOV_API_KEY=previousKey}
 });
+
+test('preserves distinct GBIF datasets sharing a publisher homepage and ignores rows without identifiers',async()=>{
+ const old=process.env.DATA_GOV_API_KEY;process.env.DATA_GOV_API_KEY='test-key';
+ try{
+  const result=await collect(async url=>({ok:true,json:async()=>String(url).includes('gbif')?{results:[{key:'one',title:'First',homepage:'https://publisher.example/'},{key:'two',title:'Second',homepage:'https://publisher.example/'},{title:'Missing key'}]}:String(url).includes('worldbank')?[{},[{name:'Missing id'}]]:{results:[{title:'Missing slug'}],result:[]}}));
+  assert.deepEqual(result.leads.filter(x=>x.sourceName==='GBIF Dataset Search').map(x=>x.url),['https://www.gbif.org/dataset/one','https://www.gbif.org/dataset/two']);
+  assert(!result.leads.some(x=>x.url.includes('/undefined')));
+ }finally{if(old===undefined)delete process.env.DATA_GOV_API_KEY;else process.env.DATA_GOV_API_KEY=old}
+});
