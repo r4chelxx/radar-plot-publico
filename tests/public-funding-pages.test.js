@@ -155,3 +155,9 @@ test('GFMD embedded funding detail paths are recovered without auto-approval',()
  assert(leads.some(x=>x.url==='https://gfmd.info/fundings/international-nieman-fellowship-2027'));
  assert(leads.every(x=>x.editorialStatus==='unverified'));
 });
+
+test('GFMD uses second official fallback if primary is blocked and first fallback is empty',async()=>{
+ const result=await collect(async url=>({ok:url!=='https://gfmd.info/fundings/',status:url==='https://gfmd.info/fundings/'?403:200,url,text:async()=>url.includes('/type_fund/fellowship/')?'<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship</a>':'<a href="/about/">About us</a>'}));
+ assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
+ assert.equal(result.health.find(x=>x.source==='GFMD funding').primaryHttpStatus,403);
+});
