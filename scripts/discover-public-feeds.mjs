@@ -46,10 +46,11 @@ for(const feed of feeds){
   let count=0;
   for(const [,kind,body] of blocks){
    const title=pick(body,'title');
-   const atom=body.match(/<link\b[^>]*href=["']([^"']+)["']/i);
-   const raw=kind.toLowerCase()==='entry'?(atom?.[1]||pick(body,'link')):pick(body,'link');
+   const atomLinks=[...body.matchAll(/<link\b([^>]*?)\/?\s*>/gi)].map(m=>({href:m[1].match(/\bhref\s*=\s*["']([^"']+)["']/i)?.[1],rel:m[1].match(/\brel\s*=\s*["']([^"']+)["']/i)?.[1]||'alternate'}));
+   const atom=atomLinks.find(x=>x.href&&x.rel.toLowerCase()==='alternate');
+   const raw=kind.toLowerCase()==='entry'?(atom?.href||pick(body,'link')):pick(body,'link');
    if(!raw||!isRelevant(title))continue;
-   try{leads.push({url:canonical(raw),title,category:'uncategorized',sourceName:feed.name});count++}catch{}
+   try{leads.push({url:canonical(new URL(raw,response.url||feed.url).toString()),title,category:'uncategorized',sourceName:feed.name});count++}catch{}
   }
   health.push({source:feed.name,status:'ok',items:count,coverageStatus:count?'partial':'no-relevant-items'});
  }catch(e){
