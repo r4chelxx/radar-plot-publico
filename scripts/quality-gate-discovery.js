@@ -6,7 +6,7 @@ const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const file of ['data/opportunities.js','data/datasets.js','data/tools.js'])vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file});
 const catalog=new Set();
 for(const [category,items,fields] of [
- ['opportunities',ctx.window.RADAR_PARTS.opportunities,['rules']],
+ ['opportunities',ctx.window.RADAR_PARTS.opportunities,['rules','apply']],
  ['datasets',ctx.window.RADAR_PARTS.datasets,['url','discoveryUrl']],
  ['tools',ctx.window.RADAR_PARTS.tools,['url','discoveryUrl']]
 ])for(const item of items)for(const field of fields)if(item[field])try{catalog.add(identity(item[field]).id)}catch{}
