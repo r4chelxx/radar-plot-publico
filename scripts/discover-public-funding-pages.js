@@ -33,6 +33,7 @@ function extract(html,base,name){
    if(name==='Opportunity Desk'&&!isOpportunityDeskDetail)continue;
    if(name==='NewsFuel'&&!(['newsfuel.org','www.newsfuel.org'].includes(host)&&/^\/opportunit(?:y|ies)\/[^/]+\/?$/.test(path)))continue;
    if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/(?:opportunities-journalists\/)?[^/]+\/?$/.test(path))))continue;
+   if(name==='Pulitzer Center'&&/^\/grants-fellowships\/opportunities-journalists\/?$/.test(path))continue;
    const isGfmdDetail=name==='GFMD funding'&&host==='gfmd.info'&&/^\/fundings\/[^/]+\/?$/.test(path);
    if(!isRelevant(title)&&!(isGfmdDetail&&title.length>=12)&&!(['NewsFuel','Pulitzer Center'].includes(name)&&title.length>=12))continue;
    if(/^(?:home|about(?: us)?|contact|sign in|log in|register|subscribe|privacy|terms|browse|view all|learn more|read more|next|previous)$/i.test(title))continue;
