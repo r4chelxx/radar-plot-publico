@@ -80,3 +80,9 @@ test('uses descriptive text when an image link appears before the same article l
  assert.equal(links[0].label,'International Journalism Fellowship 2027');
  assert.equal(relevant(links[0].label,links[0].url),true);
 });
+
+test('article read-more links do not exhaust pagination slots',()=>{
+ const html='<a href="/fellowship-2027">Read more</a><a href="/page/2" rel="next">2</a>';
+ const links=extractLinks(html,'https://official.example/');
+ assert.deepEqual(selectExpansionLinks(links,'https://official.example/',1),['https://official.example/page/2']);
+});
