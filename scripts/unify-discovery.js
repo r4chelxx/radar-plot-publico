@@ -23,6 +23,9 @@ for(const file of inputs){
    const incomingLinks=Array.isArray(item.resourceLinks)?item.resourceLinks.filter(x=>x&&typeof x.url==='string').slice(0,20):[];
    const incomingEvidence=String(item.sourceEvidence||'').slice(0,1200);
    const entry=merged.get(key.id)||{id:key.id,url:key.url,title,category,origins:[],classification:'needs-editorial-review',publicationReady:false,resourceLinks:[],sourceEvidence:'',verificationStatus:null};
+   // Replace navigation placeholders when another source provides a useful title for the same URL.
+   const genericTitle=/^(?:untitled candidate|dataset candidate|home|about|read more|learn more|view details|details|apply|more)$/i;
+   if(genericTitle.test(entry.title.trim())&&!genericTitle.test(title.trim())&&title.trim())entry.title=title;
    if(entry.category==='uncategorized'&&category!=='uncategorized')entry.category=category;
    for(const link of incomingLinks){if(!entry.resourceLinks.some(x=>x.url===link.url))entry.resourceLinks.push({url:link.url,label:String(link.label||'Official resource').slice(0,160)});}
    if(incomingEvidence&&!entry.sourceEvidence)entry.sourceEvidence=incomingEvidence;
