@@ -2,40 +2,24 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
   "id": "auto-e47e7b91e10d58a9",
-  "title": "Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation",
-  "org": "Global South Opportunities",
-  "summary": "Journalists, digital media professionals and news organisation leaders seeking to develop innovative solutions for the future of journalism can apply for the",
+  "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
+  "org": "Nieman Foundation for Journalism at Harvard",
+  "summary": "Bolsa de pesquisa e projeto em inovação jornalística na Universidade Harvard. A candidatura internacional da turma 2027–28 encerrou em 1º de dezembro de 2026; cidadãos dos EUA têm processo e prazo próprios.",
   "type": "Fellowship",
-  "scope": "The Nieman-Berkman Klein Fellowship is open to US and international applicants who meet the programme’s professional criteria. Eligible candidates should fall into one of the following broad categories: Working journalists. Professionals employed by news organisations in business, technology or leadership roles. Freelance journalists. Applicants should have a specific research question or project idea related to journalism’s digital transformation. The fellowship is not limited to US citizens.",
+  "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
   "themes": [
-    "Jornalismo"
+    "Jornalismo",
+    "Inovação"
   ],
   "fit": 6,
-  "deadline": "2027-01-31",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "deadline": "2026-12-01",
+  "deadlineStatus": "Inscrições internacionais encerradas em 01/12/2026. Candidatos dos EUA têm prazo em 31/01/2027.",
   "eligibility": "restrita",
-  "status": "aberta",
-  "rules": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/",
-  "apply": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/"
+  "status": "encerrada",
+  "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+  "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+  "verified": "2026-12-04"
 },
-{
-  "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-  "title": "Journalism, Media & Communication Training - Poynter",
-  "org": "The Poynter Institute",
-  "summary": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
-  "type": "Training",
-  "scope": "Participants learn to find diverse sources, understand systemic barriers and get replay… September 9, 2025 Kerwin Speight $ 0.00 Free The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… Online Covering Vulnerable Sources: A Mental Health Reporting Project Webinar The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… May 20, 2025 Kerwin Speight $ 0.00 Free How can journalists effectively report on social isolation and loneliness?",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 6,
-  "deadline": "2027-01-08",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.poynter.org/shop/",
-  "apply": "https://www.poynter.org/shop/"
-}, 
   {
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027: Applications Now Open",

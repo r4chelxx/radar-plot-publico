@@ -1,5 +1,23 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "auto-e47e7b91e10d58a9",
+  "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
+  "org": "Nieman Foundation for Journalism at Harvard",
+  "summary": "Bolsa de pesquisa e projeto em inovação jornalística na Universidade Harvard. A candidatura internacional da turma 2027–28 encerrou em 1º de dezembro de 2026; cidadãos dos EUA têm processo e prazo próprios.",
+  "type": "Fellowship",
+  "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
+  "themes": [
+    "Jornalismo",
+    "Inovação"
+  ],
+  "deadline": "2026-12-01",
+  "deadlineStatus": "Inscrições internacionais encerradas em 01/12/2026. Candidatos dos EUA têm prazo em 31/01/2027.",
+  "status": "encerrada",
+  "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+  "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+  "verified": "2026-12-04"
+},
   {
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",

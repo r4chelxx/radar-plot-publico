@@ -88,8 +88,9 @@ function dailyUpdatePanel(){
     if(seen.has(key))continue;
     seen.add(key);
     const record=catalogs[type].find(x=>x.id===id);
+    if(id&&!record)continue;
     items.push({id,title:item.title||record?.title||record?.name||entry.title,
-     detail:item.detail||record?.desc||record?.summary||record?.description||entry.detail||""});
+     detail:record?.summary||record?.description||record?.desc||item.detail||""});
    }
   }
   return{type,label,items};
