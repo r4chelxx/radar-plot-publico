@@ -63,8 +63,9 @@ async function collect(fetcher=fetch,officialPrograms=[]){
  const leads=[],health=[];
  for(const source of [...sources,...officialPrograms.map(x=>({...x,individualProgram:true}))]){
   try{
-   const response=await fetcher(source.url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
-   if(!response.ok){
+   let response,primaryError=null;
+   try{response=await fetcher(source.url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}})}catch(error){primaryError=error}
+   if(!response||!response.ok){
     let found=[],fallbackReachable=false;
     for(const fallback of [source.fallback,source.additionalFallback].filter(Boolean)){
      try{
@@ -79,10 +80,10 @@ async function collect(fetcher=fetch,officialPrograms=[]){
     }
     if(fallbackReachable){
      leads.push(...found);
-     health.push({source:source.name,status:'fallback',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus:'primary-http-'+response.status,primaryHttpStatus:response.status,extractionStatus:found.length?'candidate-links':'fallback-no-relevant-static-links',followUp:found.length?null:'review-official-fallback-content',needsReview:found.length===0});
+     health.push({source:source.name,status:'fallback',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus:response?'primary-http-'+response.status:'primary-network-error',primaryHttpStatus:response?.status||null,primaryError:primaryError?String(primaryError.message||primaryError).slice(0,160):null,extractionStatus:found.length?'candidate-links':'fallback-no-relevant-static-links',followUp:found.length?null:'review-official-fallback-content',needsReview:found.length===0});
      continue;
     }
-    throw Error('HTTP '+response.status);
+    throw primaryError||Error('HTTP '+response.status);
    }
    const html=(await response.text()).slice(0,1200000);
    let found=source.individualProgram?[{url:canonical(response.url||source.url),title:source.name.replace(/\s*[-–—]\s*fonte oficial$/i,''),category:'opportunities',sourceName:source.name,editorialStatus:'unverified',verificationStatus:'official-program-source'}]:extract(html,response.url||source.url,source.name);
