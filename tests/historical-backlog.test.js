@@ -152,3 +152,14 @@ test('reserved wrappers do not exceed the category quota when already full',()=>
  const result=selectBacklog(state([...wrapped,...direct,...datasets,...tools]),[],18,now);
  for(const category of ['opportunities','datasets','tools'])assert.equal(result.selected.filter(x=>x.category===category).length,6);
 });
+
+test('fresh classification revives a historical uncategorized lead without erasing its inspection state',()=>{
+ const historical=lead('recategorized',{title:'Read more',category:'uncategorized',lastInspectedAt:'2026-10-01T00:00:00Z',pageStatus:'fetch-failed'});
+ const fresh=lead('recategorized',{title:'International Journalism Fellowship',category:'opportunities'});
+ const result=selectBacklog(state([historical]),[fresh],10,now);
+ assert.equal(result.selected.length,1);
+ assert.equal(result.selected[0].category,'opportunities');
+ assert.equal(result.selected[0].title,'International Journalism Fellowship');
+ assert.equal(result.selected[0].lastInspectedAt,historical.lastInspectedAt);
+ assert.equal(result.selected[0].pageStatus,'fetch-failed');
+});
