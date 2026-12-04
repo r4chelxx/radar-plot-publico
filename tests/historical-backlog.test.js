@@ -143,3 +143,12 @@ test('Google News wrappers deferred by a per-run cap stay eligible for the next 
  assert.equal(selected.length,6);
  assert.equal(result.ready,12);
 });
+
+test('reserved wrappers do not exceed the category quota when already full',()=>{
+ const wrapped=Array.from({length:6},(_,i)=>lead('quota-rss-'+i,{url:'https://news.google.com/rss/articles/quota-'+i}));
+ const direct=Array.from({length:10},(_,i)=>lead('quota-direct-'+i));
+ const datasets=Array.from({length:10},(_,i)=>lead('quota-data-'+i,{category:'datasets'}));
+ const tools=Array.from({length:10},(_,i)=>lead('quota-tool-'+i,{category:'tools'}));
+ const result=selectBacklog(state([...wrapped,...direct,...datasets,...tools]),[],18,now);
+ for(const category of ['opportunities','datasets','tools'])assert.equal(result.selected.filter(x=>x.category===category).length,6);
+});
