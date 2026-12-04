@@ -30,7 +30,7 @@ function selectExpansionLinks(links,baseUrl,limit=3){
   try{
    const u=new URL(x.url);if(u.hostname!==base.hostname)continue;
    const text=(x.label+' '+x.attrs).toLowerCase();
-   const pagination=/\b(next|older|more|load more|ver mais|mais oportunidades|próxim|seguinte)\b/i.test(text);
+   const pagination=/\b(next|older|more|load more|ver mais|mais oportunidades|próxima|próximo|seguinte)\b/i.test(text);
    if(!pagination||seen.has(u.toString()))continue;
    seen.add(u.toString());out.push(u.toString());if(out.length>=limit)break;
   }catch{}
