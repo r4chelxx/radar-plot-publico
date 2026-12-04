@@ -2,6 +2,26 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-04",
+  "type": "ferramentas",
+  "title": "Três ferramentas de verificação e geolocalização incluídas",
+  "items": [
+    {
+      "id": "bellingcat-exiftool",
+      "title": "ExifTool"
+    },
+    {
+      "id": "bellingcat-tiktok-date-extract",
+      "title": "Bellingcat TikTok Date Extract"
+    },
+    {
+      "id": "bellingcat-quick-geolocation-search",
+      "title": "Quick Geolocation Search"
+    }
+  ],
+  "detail": "ExifTool, Bellingcat TikTok Date Extract e Quick Geolocation Search foram conferidos nas páginas de uso e descritos com limites concretos."
+},
+{
+  "date": "2026-12-04",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-04",
   "items": [
