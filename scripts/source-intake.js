@@ -28,7 +28,7 @@ async function inspect(s) {
     for(const pageUrl of expansionUrls){
       try{
         const page=await fetch(pageUrl,{signal:controller.signal,headers:{'user-agent':'RadarPLOT-monitor/1.0'}});
-        if(page.ok && /text\/(html|xhtml\+xml)/i.test(page.headers.get('content-type')||''))pages.push({url:page.url||pageUrl,body:(await readSourceHtml(page))});
+        if(page.ok && /(?:text\/html|application\/xhtml\+xml)/i.test(page.headers.get('content-type')||''))pages.push({url:page.url||pageUrl,body:(await readSourceHtml(page))});
       }catch{}
     }
     const structuredMetadata=pages.flatMap(page=>extractStructuredMetadata(page.body,page.url));
