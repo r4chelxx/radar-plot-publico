@@ -2,6 +2,8 @@ name: Unified public web intake
 on:
   pull_request:
     paths:
+      - 'scripts/public-content-policy.js'
+      - 'tests/public-content-policy.test.js'
       - 'scripts/collect-web-leads.js'
       - 'scripts/inspect-lead-pages.js'
       - 'scripts/google-news-link.js'
