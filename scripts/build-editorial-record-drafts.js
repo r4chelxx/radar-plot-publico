@@ -221,7 +221,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.api=distribution.contentUrl||distribution.url||resource?.url||null;
    if(result.checks.webAccess&&!record.api)record.format='HTML — tabela pública consultável na página oficial';
    record.docs=url;
-   record.limitations='A página consultada não detalha todas as limitações, a atualização e a qualidade do recurso; conferir documentação e licença antes do uso editorial.';
+   record.limitations=sentence(text,/(?:not updated|not covered|limited to|does not include|subject to|revisions?|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i);
    const checkedDate=new Date(audit.checkedAt||'');
    record.lastChecked=Number.isFinite(checkedDate.getTime())?todayBahia(checkedDate):null;
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
