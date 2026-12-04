@@ -41,7 +41,10 @@ for(const source of intake.results||[])for(const link of source.leads||[]){
  const documentation=/\b(?:documentation|development|opting in|about|pricing options|plan(?:o)? de dados abertos|registry|articleinfo)\b/i.test(label);
  const officialToolCard=/tool|ferrament|product|produto/i.test(String(source.type||''))&&/glue-card|card[_-]select|tool-card|product-card/i.test(String(link.attrs||''));
  const category=classifyLead({title:label,url,officialToolCard});
- leads.push({source:source.name,title:label,url,category,classification:exactMatches.length?'catalog-match':homepage?'source-homepage-only':externalHomepage?'external-homepage-only':navigation||generic?'generic-navigation':directory?'resource-directory':'needs-editorial-review',discoveryHints:{documentationReference:documentation,officialToolCard,historicalTitle:historical},possibleMatches:matches.slice(0,5),deadline:link.structuredEvidence?.deadline||null,eligibility:link.structuredEvidence?.eligibility||null,structuredEvidence:link.structuredEvidence||null,editoriallyVerified:false});
+ // A generic anchor may point to a specific opportunity. Keep it for page inspection,
+ // while leaving directory and navigation links excluded from review.
+ const detailLink=/^(?:read more|learn more|saiba mais)$/i.test(label.trim())&&category==='opportunities'&&target.pathname.split('/').filter(Boolean).length>=2&& !/^(?:opportunities|funding|grants|fellowships|editais|convocatorias)$/i.test(target.pathname.split('/').filter(Boolean).at(-1)||'');
+ leads.push({source:source.name,title:label,url,category,classification:exactMatches.length?'catalog-match':homepage?'source-homepage-only':externalHomepage?'external-homepage-only':navigation||(generic&&!detailLink)?'generic-navigation':directory?'resource-directory':'needs-editorial-review',discoveryHints:{documentationReference:documentation,officialToolCard,historicalTitle:historical},possibleMatches:matches.slice(0,5),deadline:link.structuredEvidence?.deadline||null,eligibility:link.structuredEvidence?.eligibility||null,structuredEvidence:link.structuredEvidence||null,editoriallyVerified:false});
 }
 report.leads=leads;
 report.summary.linkLeads=leads.length;
