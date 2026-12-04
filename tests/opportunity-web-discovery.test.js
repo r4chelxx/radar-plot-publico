@@ -80,3 +80,8 @@ test('preserves Google News single-letter title tokens in multilingual calls whi
  assert.equal(leads[0].category,'opportunities');
  assert.equal(leads[1].title,'Journalism fellowship applications open');
 });
+
+test('discovers Portuguese calls with plural and accented funding terms',()=>{
+ const xml='<rss><channel><item><title>Jornalismo: inscrições abertas para programa de formação</title><link>https://example.org/inscricoes</link></item><item><title>Jornalismo: editais para projetos investigativos</title><link>https://example.org/editais</link></item><item><title>Jornalismo: prêmios para reportagens independentes</title><link>https://example.org/premios</link></item><item><title>Jornalismo: edital para projetos de reportagem</title><link>https://example.org/edital</link></item></channel></rss>';
+ assert.equal(extract(xml).length,4);
+});
