@@ -63,3 +63,32 @@ test('recognizes specific Spanish opportunity labels but filters generic categor
   assert.equal(relevant(label,'https://fundaciongabo.org/es/convocatorias'),false,label);
  }
 });
+
+test('does not follow pagination when the expansion limit is zero',()=>{
+ const links=extractLinks('<a href="/grants?page=2">Next</a>','https://official.example/');
+ assert.deepEqual(selectExpansionLinks(links,'https://official.example/',0),[]);
+});
+
+test('follows the next page labeled in Portuguese',()=>{
+ const links=extractLinks('<a href="/editais?page=2">Próxima página</a>','https://official.example/');
+ assert.deepEqual(selectExpansionLinks(links,'https://official.example/',2),['https://official.example/editais?page=2']);
+});
+
+test('uses descriptive text when an image link appears before the same article link',()=>{
+ const links=extractLinks('<a href="/opportunity/2027"><img src="x.jpg"></a><a href="/opportunity/2027">International Journalism Fellowship 2027</a>','https://official.example/');
+ assert.equal(links.length,1);
+ assert.equal(links[0].label,'International Journalism Fellowship 2027');
+ assert.equal(relevant(links[0].label,links[0].url),true);
+});
+
+test('article read-more links do not exhaust pagination slots',()=>{
+ const html='<a href="/fellowship-2027">Read more</a><a href="/page/2" rel="next">2</a>';
+ const links=extractLinks(html,'https://official.example/');
+ assert.deepEqual(selectExpansionLinks(links,'https://official.example/',1),['https://official.example/page/2']);
+});
+
+test('decodes HTML-escaped query separators in source links',()=>{
+ const [link]=extractLinks('<a href="/page?category=grants&amp;page=2">Next</a>','https://official.example/');
+ assert.equal(link.url,'https://official.example/page?category=grants&page=2');
+ assert.deepEqual(selectExpansionLinks([link],'https://official.example/',1),[link.url]);
+});
