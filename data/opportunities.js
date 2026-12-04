@@ -1,5 +1,41 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "auto-e47e7b91e10d58a9",
+  "title": "Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation",
+  "org": "Global South Opportunities",
+  "summary": "Journalists, digital media professionals and news organisation leaders seeking to develop innovative solutions for the future of journalism can apply for the",
+  "type": "Fellowship",
+  "scope": "The Nieman-Berkman Klein Fellowship is open to US and international applicants who meet the programme’s professional criteria. Eligible candidates should fall into one of the following broad categories: Working journalists. Professionals employed by news organisations in business, technology or leadership roles. Freelance journalists. Applicants should have a specific research question or project idea related to journalism’s digital transformation. The fellowship is not limited to US citizens.",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-01-31",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "restrita",
+  "status": "aberta",
+  "rules": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/",
+  "apply": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/"
+},
+{
+  "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+  "title": "Journalism, Media & Communication Training - Poynter",
+  "org": "The Poynter Institute",
+  "summary": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
+  "type": "Training",
+  "scope": "Participants learn to find diverse sources, understand systemic barriers and get replay… September 9, 2025 Kerwin Speight $ 0.00 Free The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… Online Covering Vulnerable Sources: A Mental Health Reporting Project Webinar The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… May 20, 2025 Kerwin Speight $ 0.00 Free How can journalists effectively report on social isolation and loneliness?",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-01-08",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://www.poynter.org/shop/",
+  "apply": "https://www.poynter.org/shop/"
+}, 
   {
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027: Applications Now Open",
@@ -50,7 +86,7 @@ window.RADAR_PARTS.opportunities=[
     "deadline": "2026-12-02",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "eligibility": "parcial",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://jsk.stanford.edu/become-a-fellow/faq",
     "apply": "https://jsk.stanford.edu/become-a-fellow/faq"
   },
@@ -1831,7 +1867,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "confirmado",
     "eligibility": "parcial",
     "fit": 3,
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
     "apply": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
     "discoveredVia": [
@@ -2937,7 +2973,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "confirmado",
     "eligibility": "elegível",
     "fit": 8.5,
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://jsk.stanford.edu/become-a-fellow",
     "apply": "https://jsk.stanford.edu/become-a-fellow",
     "verified": "2026-10-19",
