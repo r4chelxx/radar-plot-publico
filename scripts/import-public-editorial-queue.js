@@ -21,7 +21,9 @@ for(const item of queue.candidates){
  const source=providers.join(' / ').slice(0,200)||'Public web discovery';
  const title=String(item.title).replace(/[\r\n]+/g,' ').trim().slice(0,220);
  if(title.length<3){totals.excluded++;continue}
- const category=classifyLead({title,url});
+ const detected=classifyLead({title,url});
+ // Preserve an existing queue category as a review hint when the title alone is inconclusive.
+ const category=detected==='uncategorized'&&['opportunities','datasets','tools'].includes(item.category)?item.category:detected;
  if(seen.has(id)){
   const existing=triage.leads.find(x=>{try{return identity(x.url).id===id}catch{return false}});
   if(existing&&existing.category==='uncategorized'&&category!=='uncategorized'&&!['published','duplicate','rejected','archived'].includes(existing.editorialStatus)){existing.category=category;existing.discoveryOrigin=existing.discoveryOrigin||'public-editorial-queue';totals.reclassified++;}
