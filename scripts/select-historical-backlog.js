@@ -65,6 +65,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const base=Math.floor(n/categories.length),remainder=n%categories.length;
   categories.forEach((category,index)=>{
    const quota=base+(index<remainder?1:0);
+   if(selected.filter(x=>x.category===category).length>=quota)return;
    for(const item of items){
     if(selected.length>=n||used.has(item.id)||item.category!==category)continue;
     selected.push(item);used.add(item.id);
