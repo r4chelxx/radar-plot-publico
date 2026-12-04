@@ -23,3 +23,15 @@ test('DVS public queue enters historical rotation without duplicates or editoria
   assert.equal(identity(output.leads[1].url).id,identity('https://example.org/tool').id);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('retains an existing tool category as an unverified review hint when title is only a product name',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-hint-'));
+ try{
+  const triage=path.join(dir,'triage.json'),queue=path.join(dir,'queue.json');
+  fs.writeFileSync(triage,JSON.stringify({leads:[]}));
+  fs.writeFileSync(queue,JSON.stringify({schemaVersion:1,candidates:[{url:'https://example.org/felt',title:'Felt',category:'tools',status:'pending'}]}));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/import-public-editorial-queue.js'),triage,queue]);
+  const [lead]=JSON.parse(fs.readFileSync(triage)).leads;
+  assert.equal(lead.category,'tools');assert.equal(lead.classification,'needs-editorial-review');assert.equal(lead.editoriallyVerified,false);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
