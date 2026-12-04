@@ -2,6 +2,12 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-04",
+  "type": "produto",
+  "title": "Descrições de bases exibidas e publicação textual reforçada",
+  "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente, em português e sem aviso genérico no lugar de limitações."
+},
+{
+  "date": "2026-12-04",
   "type": "ferramentas",
   "title": "Três ferramentas de pesquisa digital incluídas",
   "items": [
