@@ -73,3 +73,10 @@ test('follows the next page labeled in Portuguese',()=>{
  const links=extractLinks('<a href="/editais?page=2">Próxima página</a>','https://official.example/');
  assert.deepEqual(selectExpansionLinks(links,'https://official.example/',2),['https://official.example/editais?page=2']);
 });
+
+test('uses descriptive text when an image link appears before the same article link',()=>{
+ const links=extractLinks('<a href="/opportunity/2027"><img src="x.jpg"></a><a href="/opportunity/2027">International Journalism Fellowship 2027</a>','https://official.example/');
+ assert.equal(links.length,1);
+ assert.equal(links[0].label,'International Journalism Fellowship 2027');
+ assert.equal(relevant(links[0].label,links[0].url),true);
+});
