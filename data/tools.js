@@ -3693,5 +3693,50 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-04",
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-imagej",
+    "name": "ImageJ",
+    "kind": "processamento e análise de imagens",
+    "url": "https://imagej.net/software/imagej/",
+    "desc": "Programa gratuito para medir, processar e analisar imagens, originalmente voltado a imagens científicas. Permite trabalhar com seleções, escalas e medições; qualquer conclusão sobre tamanho ou distância depende de escala conhecida e da qualidade da imagem.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-openhistoricalmap",
+    "name": "OpenHistoricalMap",
+    "kind": "mapa histórico colaborativo",
+    "url": "https://www.openhistoricalmap.org/",
+    "desc": "Mapa colaborativo para explorar como lugares, limites e infraestruturas mudaram em diferentes períodos. Os dados podem ser consultados no mapa e reutilizados por download ou API; a cobertura e as datas dependem das contribuições documentadas para cada local.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "bellingcat-uwazi",
+    "name": "Uwazi",
+    "kind": "organização e publicação de documentos e evidências",
+    "url": "https://uwazi.io/",
+    "desc": "Plataforma aberta para reunir, classificar, relacionar e publicar documentos, casos e evidências, usada em trabalhos de direitos humanos. Pode ser instalada em servidor próprio ou contratada com hospedagem; a segurança e o acesso aos registros dependem da configuração da instância.",
+    "discoveredVia": [
+      "Bellingcat"
+    ],
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools",
+    "lastChecked": "2026-12-04",
+    "linkCheckedAt": "2026-12-04",
+    "linkCheckStatus": "ok",
+    "addedAt": "2026-12-04"
   }
 ];
