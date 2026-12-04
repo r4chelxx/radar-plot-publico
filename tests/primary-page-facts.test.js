@@ -52,3 +52,8 @@ test('does not guess the order of ambiguous numeric dates across countries',()=>
 test('parses an explicit Spanish deadline date',()=>{
  assert.equal(require('../scripts/primary-page-facts').isoDate('4 de diciembre de 2026'),'2026-12-04');
 });
+
+test('extracts a deadline labeled in Spanish from the primary page',()=>{
+ const facts=explicitPageFacts('<main><p>Fecha límite: 4 de diciembre de 2026.</p></main>',new Date('2026-12-02T12:00:00Z'));
+ assert.equal(facts.deadline,'2026-12-04');
+});
