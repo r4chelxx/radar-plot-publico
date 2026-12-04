@@ -51,3 +51,14 @@ test('preserves distinct GBIF datasets sharing a publisher homepage and ignores 
   assert(!result.leads.some(x=>x.url.includes('/undefined')));
  }finally{if(old===undefined)delete process.env.DATA_GOV_API_KEY;else process.env.DATA_GOV_API_KEY=old}
 });
+
+test('dataset API pages rotate deterministically across days without changing page size',()=>{
+ const {sources,discoveryUrl}=require('../scripts/discover-public-datasets');
+ const first=new Date('2026-12-04T12:00:00Z'),next=new Date('2026-12-05T12:00:00Z');
+ for(const name of ['World Bank Open Data','GBIF Dataset Search']){
+  const source=sources.find(x=>x.name===name),a=new URL(discoveryUrl(source,first)),b=new URL(discoveryUrl(source,next));
+  assert.notEqual(a.toString(),b.toString());
+  assert.equal(discoveryUrl(source,first),discoveryUrl(source,first));
+  assert.equal(a.searchParams.get(name==='GBIF Dataset Search'?'limit':'per_page'),'25');
+ }
+});
