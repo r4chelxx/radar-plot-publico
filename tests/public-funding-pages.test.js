@@ -183,3 +183,10 @@ test('GFMD uses an official fallback after the primary request throws a network 
  assert.match(health.primaryError,/timed out/);
  assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
 });
+
+test('GFMD keeps the descriptive title when the same URL appears in embedded data',async()=>{
+ const html='<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship 2027</a><script>{"url":"https://gfmd.info/fundings/international-reporting-fellowship/"}</script>';
+ const result=await collect(async url=>({ok:true,status:200,url,text:async()=>url==='https://gfmd.info/fundings/'?html:'<a href="/about">About</a>'}));
+ const lead=result.leads.find(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship');
+ assert.equal(lead.title,'International Reporting Fellowship 2027');
+});
