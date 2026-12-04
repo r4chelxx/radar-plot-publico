@@ -1,5 +1,21 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
+{
+  "date": "2026-12-04",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-04",
+  "items": [
+    {
+      "id": "auto-e47e7b91e10d58a9",
+      "title": "Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation"
+    },
+    {
+      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+      "title": "Journalism, Media & Communication Training - Poynter"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation; Journalism, Media & Communication Training - Poynter."
+}, 
   {
     "date": "2026-12-03",
     "type": "ferramentas",
