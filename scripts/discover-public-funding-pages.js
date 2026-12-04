@@ -69,7 +69,15 @@ async function collect(fetcher=fetch,officialPrograms=[]){
      try{
       const alternate=await fetcher(source.fallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
       if(alternate.ok){
-       const found=extract((await alternate.text()).slice(0,1200000),alternate.url||source.fallback,source.name);
+       const alternateHtml=(await alternate.text()).slice(0,1200000);
+       let found=extract(alternateHtml,alternate.url||source.fallback,source.name);
+       if(source.name==='GFMD funding')found=[...new Map([...found,...extractGfmdEmbeddedPaths(alternateHtml)].map(x=>[x.url,x])).values()];
+       if(!found.length&&source.additionalFallback){
+        try{
+         const extra=await fetcher(source.additionalFallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
+         if(extra.ok){const html=(await extra.text()).slice(0,1200000);found=[...new Map([...extract(html,extra.url||source.additionalFallback,source.name),...extractGfmdEmbeddedPaths(html)].map(x=>[x.url,x])).values()];}
+        }catch{}
+       }
        leads.push(...found);
        health.push({source:source.name,status:'fallback',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus:'primary-http-'+response.status,primaryHttpStatus:response.status,extractionStatus:found.length?'candidate-links':'fallback-no-relevant-static-links',followUp:found.length?null:'review-official-fallback-content',needsReview:found.length===0});
        continue;
