@@ -15,7 +15,7 @@ test('attributes CVM CKAN dataset pages to the agency and removes the portal suf
       finalUrl: url,
       pageTitle: 'Administradores de FII: Informação Cadastral - Portal Dados Abertos CVM',
       pageDescription: 'Dados cadastrais de Administradores de Fundos de Investimento Imobiliário.',
-      evidenceText: 'CVM — Portal Dados Abertos. Dados cadastrais de Administradores de Fundos de Investimento Imobiliário. Dados e recursos CSV. Periodicidade de atualização diária.',
+      evidenceText: 'CVM — Portal Dados Abertos. Dados cadastrais de Administradores de Fundos de Investimento Imobiliário. Dados e recursos CSV. Periodicidade de atualização diária. A base não inclui os registros de administradores sem cadastro ativo.',
       checkedAt: '2026-11-27T19:25:38.018Z',
       httpStatus: 200,
       contentType: 'text/html; charset=utf-8',
