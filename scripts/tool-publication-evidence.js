@@ -20,6 +20,11 @@ function isEditorialPage(record, proof = {}) {
 
   const evidence = String(proof?.evidence || '');
   const title = String(record?.name || record?.title || '').trim();
+  // A guide or book may mention software but is itself an editorial resource.
+  // Require an explicit identity cue, rather than banning product names containing 'report'.
+  if (/\b(?:e-?book|handbook|livro|guide|guia metodol[oó]gico)\b/i.test(title) ||
+      /["']@type["']\s*:\s*["']Book["']/i.test(evidence)) return true;
+  if (/\b(?:e-?book|livro|guia metodol[oó]gico)\b/i.test(String(record?.kind || ''))) return true;
   if (articleStructuredData.test(evidence) || editorialStoryData.test(evidence) ||
       editorialReportHeadline.test(title + ' ' + evidence)) return true;
 
@@ -34,3 +39,4 @@ function hasDocumentedToolFunction(value) {
 }
 
 module.exports = { hasDocumentedToolFunction, isEditorialPage };
+
