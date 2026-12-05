@@ -5,14 +5,18 @@ window.RADAR_PARTS.tools=[
   "name": "TouchDesigner",
   "kind": "visualização de dados",
   "url": "https://derivative.ca/",
-  "desc": "TouchDesigner é uma plataforma de programação visual para criar conteúdos interativos e gráficos em tempo real."
+  "desc": "TouchDesigner é uma plataforma de programação visual para criar conteúdos interativos e gráficos em tempo real.",
+  "linkCheckedAt": "2026-12-05",
+  "linkCheckStatus": "ok"
 },
 {
   "id": "auto-53f6a5ac478d71b1",
   "name": "Datylon",
   "kind": "visualização de dados",
   "url": "https://www.datylon.com/",
-  "desc": "Datylon reúne ferramentas para criar gráficos e modelos de relatórios, atualizar visualizações com novos dados e automatizar sua produção."
+  "desc": "Datylon reúne ferramentas para criar gráficos e modelos de relatórios, atualizar visualizações com novos dados e automatizar sua produção.",
+  "linkCheckedAt": "2026-12-05",
+  "linkCheckStatus": "ok"
 }, 
   {
     "id": "auto-26bf7fe0b4f71e85",
@@ -1955,19 +1959,6 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok"
   },
   {
-    "id": "gijn-international-research-guide",
-    "name": "GIJN — International Research Guide",
-    "kind": "guia metodológico de pesquisa internacional, documentos ocultos e OSINT",
-    "url": "https://gijn.org/resource/henk-van-ess-international-research-guide-online",
-    "desc": "Guia gratuito de Henk van Ess, publicado pela GIJN em 14/10/2026, para encontrar especialistas e documentos difíceis em temas internacionais. Combina descoberta horizontal de fontes com buscas verticais por domínio nacional e governamental, operadores de arquivo, pesquisa multilíngue, recuperação de links mortos no Wayback Machine e alertas. Também mostra como usar IA para triagem documental mantendo conferência no original e tradução oficial; resultados de busca, arquivo e modelos podem estar incompletos ou enquadrar evidências de modo exagerado, por isso cada afirmação precisa ser validada na fonte primária.",
-    "discoveredVia": [
-      "GIJN"
-    ],
-    "discoveryUrl": "https://mailchi.mp/gijn/behind-the-scenes-of-ocean-climate-exposs-finding-experts-documents-on-any-topic-reporting-in-exile",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "blocked"
-  },
-  {
     "id": "terrabrasilis-sala-situacao-municipal",
     "name": "TerraBrasilis — Sala de Situação Municipal",
     "kind": "painel territorial de desmatamento, degradação, mineração e fogo",
@@ -1977,19 +1968,6 @@ window.RADAR_PARTS.tools=[
       "INPE — BiomasBR / DesagregaBiomasBR"
     ],
     "discoveryUrl": "https://data.inpe.br/biomasbr/sala-de-situacao-municipal-e-a-nova-ferramenta-do-terrabrasilis-para-apoiar-estados-e-municipios-no-controle-do-desmatamento-e-fogo/",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
-  },
-  {
-    "id": "escola-dados-ebook-analise-educacional",
-    "name": "Escola de Dados — Análise de Dados Educacionais (e-book)",
-    "kind": "guia gratuito de análise de dados e políticas educacionais",
-    "url": "https://escoladedados.org/wp-content/uploads/2022/01/Ebook-DadosEducacionais.pdf",
-    "desc": "E-book Análise de dados educacionais: Aplicando evidências na gestão pública, da Escola de Dados com parceiros, lançado em 2022. Introduz obtenção, leitura, interpretação e aplicação de indicadores educacionais no planejamento e avaliação de políticas. Útil como referência de formação para a pauta de desigualdade entre escolas; verificar ano, metodologia e atualidade das bases citadas. É material metodológico, não uma base atualizada nem edital.",
-    "discoveredVia": [
-      "Escola de Dados / OKBR"
-    ],
-    "discoveryUrl": "https://escoladedados.org/wp-content/uploads/2022/01/Ebook-DadosEducacionais.pdf",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
@@ -3799,3 +3777,4 @@ window.RADAR_PARTS.tools=[
     "addedAt": "2026-12-04"
   }
 ];
+
