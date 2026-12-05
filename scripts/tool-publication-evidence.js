@@ -38,5 +38,13 @@ function hasDocumentedToolFunction(value) {
   return /(?:feature|function|capabilit|funcional|permite|provides|supports|\bAPIs?\b|data formats|documentation|documenta|generator|generates?|writes?|creates?|builds?|theme editor|reverse image search|search by image|satellite imagery|interactive map|programming language|statistical computing|statistical analysis|data analytics|business intelligence|query language|file,? track and share public records requests|browser automation tool|graphics framework|javascript 3d library)/i.test(String(value || ''));
 }
 
-module.exports = { hasDocumentedToolFunction, isEditorialPage };
+function hasGenericToolIdentity(record) {
+  const title=String(record?.name||'').trim(), description=String(record?.desc||'');
+  // Generic marketing descriptions and company profiles do not identify a product.
+  const generic=/^(?:data visualization (?:and|&) report automation software|data visualization software|report automation software|software for data visualization|ferramenta de visualiza[cç][aã]o de dados)$/i.test(title);
+  const company=/\b(?:is a software company that (?:offers|provides)|[eé] uma empresa de software que (?:oferece|fornece))\b/i.test(description);
+  return generic||company;
+}
+
+module.exports = { hasDocumentedToolFunction, isEditorialPage, hasGenericToolIdentity };
 

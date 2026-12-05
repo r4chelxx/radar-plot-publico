@@ -25,5 +25,9 @@ test('filters only manifest entries rejected by the production publication gate'
   assert.equal(result.remaining,0);
   assert.equal(result.rejected[0].id,'legacy-invalid');
   assert.deepEqual(JSON.parse(fs.readFileSync(file,'utf8')).approved,[]);
+  const retained=JSON.parse(fs.readFileSync(file+'.review-needed.json','utf8'));
+  assert.equal(retained.records[0].entry.record.id,'legacy-invalid');
+  assert.ok(retained.records[0].reason);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+

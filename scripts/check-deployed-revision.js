@@ -2,7 +2,7 @@
 // Compare actual deployed assets with the current main checkout; no credentials or private data.
 const fs=require('node:fs');
 const crypto=require('node:crypto');
-const files=['index.html','app.js','styles.css','data/opportunities.js','data/datasets.js','data/tools.js','data/changelog.js','data/sources.js','data.js'];
+const files=['index.html','app.js','styles.css','data/public-opportunities.js','data/datasets.js','data/tools.js','data/changelog.js','data/sources.js','data.js'];
 const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function checkRevision({base=process.env.RADAR_PUBLIC_URL||'https://r4chelxx.github.io/radar-plot-publico/',read=path=>fs.readFileSync(path),request=fetch,assets=files,retries=Number(process.env.RADAR_DEPLOY_RETRIES||12),delayMs=Number(process.env.RADAR_DEPLOY_DELAY_MS||10000)}={}){
@@ -28,3 +28,4 @@ async function checkRevision({base=process.env.RADAR_PUBLIC_URL||'https://r4chel
 }
 module.exports={checkRevision};
 if(require.main===module)checkRevision().then(x=>console.log(JSON.stringify(x))).catch(e=>{console.error(e.message);process.exitCode=1});
+

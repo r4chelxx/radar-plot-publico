@@ -5,7 +5,7 @@ const fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto');
 const {cleanText,cleanTitle,cleanSummary}=require('./editorial-text');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
-const {hasDocumentedToolFunction,isEditorialPage}=require('./tool-publication-evidence');
+const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const {assertPublicationContent}=require('./public-content-policy');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
@@ -100,6 +100,7 @@ for(const entry of source.approved){
  if(category==='tools'){
   if(!record.kind||!record.desc||record.desc.length<70)throw Error('Tool requires kind and substantive description with limitations: '+record.id);
   if(isEditorialPage(record,proof))throw Error('Tool evidence identifies a news story or report, not a software product: '+record.id);
+  if(hasGenericToolIdentity(record))throw Error('Tool record describes a generic function or company, not a named product: '+record.id);
   if(genericToolListingEvidence(record,proof))throw Error('Tool evidence identifies a directory or index page, not a software product: '+record.id);
   const jlabPublicationPage=(()=>{try{const u=new URL(record.url),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}})();
   const socialPlatformPage=/^https?:\/\/(?:www\.)?(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)(?:\/|$)/i.test(String(record.url));
@@ -110,6 +111,7 @@ for(const entry of source.approved){
   if(excludedToolPage||genericToolKind||nonToolTitle||navigationTool)throw Error('Tool evidence is insufficient or page is navigation, article, profile or event: '+record.id);
  }
  const old=D[category].find(x=>x.id===record.id);
+ if(!old&&entry.translation?.status==='needs_review')throw Error('Translation needs editorial review: '+record.id);
  if(!old)assertPublicationContent(category,record);
  const canonical=canonicalUrl(record[rule.field]);
  const matchingId=existingUrls.get(canonical);

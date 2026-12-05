@@ -10,6 +10,8 @@ on:
       - 'tests/daily-publication-target.test.js'
       - 'scripts/publish-approved.js'
       - 'scripts/build-automated-publications.js'
+      - 'scripts/translate-editorial-drafts.js'
+      - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
       - 'tests/merge-source-approvals.test.js'
       - 'scripts/tool-publication-evidence.js'
@@ -27,6 +29,8 @@ on:
     paths:
       - 'intake/approved-publications.json'
       - 'scripts/build-automated-publications.js'
+      - 'scripts/translate-editorial-drafts.js'
+      - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
       - 'tests/merge-source-approvals.test.js'
       - 'scripts/publish-approved.js'
@@ -76,7 +80,7 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js
+          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js
           node scripts/test-editorial-pipeline.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
@@ -85,6 +89,9 @@ jobs:
       - name: Test cumulative daily publication target
         run: node --test tests/daily-publication-target.test.js
       - name: Prepare combined approved manifest from fresh evidence drafts
+        env:
+          RADAR_TRANSLATION_URL: ${{ vars.RADAR_TRANSLATION_URL }}
+          RADAR_TRANSLATION_API_KEY: ${{ secrets.RADAR_TRANSLATION_API_KEY }}
         shell: bash
         run: |
           set -euo pipefail
@@ -104,6 +111,8 @@ jobs:
             node scripts/merge-source-approvals.js /tmp/radar-combined-approved.json "$source_approvals" /tmp/radar-source-combined-approved.json
             mv /tmp/radar-source-combined-approved.json /tmp/radar-combined-approved.json
           fi
+          node scripts/translate-editorial-drafts.js /tmp/radar-combined-approved.json > /tmp/radar-translation-summary.json
+          cat /tmp/radar-translation-summary.json
           node - <<'NODE'
           const fs=require('fs');
           const manifest=JSON.parse(fs.readFileSync('/tmp/radar-combined-approved.json','utf8'));
@@ -113,6 +122,14 @@ jobs:
           NODE
       - name: Remove approvals rejected by the independent publication gate
         run: node scripts/filter-rejected-approvals.js /tmp/radar-combined-approved.json
+      - name: Preserve records awaiting editorial review
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-publication-review-needed-${{ github.run_id }}
+          path: /tmp/radar-combined-approved.json.review-needed.json
+          if-no-files-found: ignore
+          retention-days: 30
       - name: Dry-run combined approved manifest without publishing
         env:
           RADAR_APPROVED_MANIFEST: /tmp/radar-combined-approved.json
