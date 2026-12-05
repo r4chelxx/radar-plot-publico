@@ -6,6 +6,18 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-05",
   "items": [
     {
+      "id": "auto-f69a2b7213eec40e",
+      "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls."
+}, 
+{
+  "date": "2026-12-05",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-05",
+  "items": [
+    {
       "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
       "title": "Journalism, Media & Communication Training - Poynter"
     }

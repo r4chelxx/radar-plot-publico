@@ -1,6 +1,26 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "auto-f69a2b7213eec40e",
+  "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls",
+  "org": "Global South Opportunities",
+  "summary": "The Pulitzer Center is accepting applications for its Gender Equality Grant, a funding opportunity supporting investigative, data-driven journalism focused on",
+  "type": "Grant",
+  "scope": "The opportunity is open to journalists worldwide, including: Freelance journalists Staff reporters Independent newsrooms Collaborative newsroom partnerships Cross-border investigative reporting teams The Pulitzer Center strongly encourages applications from journalists and media organizations representing diverse social, racial, ethnic, economic, and underrepresented communities. International applicants",
+  "themes": [
+    "Jornalismo investigativo",
+    "Gênero",
+    "Jornalismo"
+  ],
+  "fit": 7,
+  "deadline": "2026-12-15",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/",
+  "apply": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/"
+}, 
+{
   "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
   "title": "Journalism, Media & Communication Training - Poynter",
   "org": "The Poynter Institute",
