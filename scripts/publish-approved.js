@@ -18,7 +18,7 @@ const spec={
 const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const name of [...Object.keys(spec).map(x=>spec[x].path),'data/changelog.js'])vm.runInContext(fs.readFileSync(name,'utf8'),ctx,{filename:name});
 if(fs.existsSync('data/sources.js'))vm.runInContext(fs.readFileSync('data/sources.js','utf8'),ctx,{filename:'data/sources.js'});
-const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[];
+const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],refreshedOpportunityIds=new Set();
 const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const today=[dateParts.year,dateParts.month,dateParts.day].join('-');
 const safeUrl=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!!u.hostname}catch{return false}};
@@ -109,8 +109,8 @@ for(const entry of source.approved){
   const navigationTool=/jump to content|main menu|navigation|create account|log in|personal tools|toggle the table|page discussion|read edit view history|contents move to sidebar|search search/i.test(String(record.desc));
   if(excludedToolPage||genericToolKind||nonToolTitle||navigationTool)throw Error('Tool evidence is insufficient or page is navigation, article, profile or event: '+record.id);
  }
- assertPublicationContent(category,record);
  const old=D[category].find(x=>x.id===record.id);
+ if(!old)assertPublicationContent(category,record);
  const canonical=canonicalUrl(record[rule.field]);
  const matchingId=existingUrls.get(canonical);
  if(matchingId&&matchingId!==record.id)throw Error('Official URL already published under '+matchingId+': '+record.id);
@@ -120,7 +120,8 @@ for(const entry of source.approved){
   // Refresh only source-derived eligibility fields, with fresh hashed evidence
   // on the identical source URL. This is a correction, never a new publication.
   if(category==='opportunities'&&machinePolicy&&Date.now()-Date.parse(proof.checkedAt)<=86400000&&record.scope===eligibilityScope(proof.evidence)&&['elegível','parcial','inelegível','restrita'].includes(record.eligibility)&&(old.scope!==record.scope||old.eligibility!==record.eligibility)){
-   old.scope=record.scope;old.eligibility=record.eligibility;
+   assertPublicationContent(category,record);
+   old.scope=record.scope;old.eligibility=record.eligibility;refreshedOpportunityIds.add(old.id);
    fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
   }
   continue;
@@ -192,7 +193,7 @@ const pacificToday=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angele
 const expired=new Set(D.opportunities.filter(record=>record.status==='aberta'&&
  /^\d{4}-\d{2}-\d{2}$/.test(record.deadline)&&
  record.deadline<(/23h59 do Pacífico/i.test(record.deadlineStatus)?pacificToday:today)).map(record=>record.id));
-const archived=expired.size;
+const archived=expired.size, archivedIds=new Set(expired);
 if(archived){
  const file=spec.opportunities.path;
  const updated=fs.readFileSync(file,'utf8').replace(/^([ \t]*)\{[ \t]*\r?\n[\s\S]*?^\1\}(?=,|\s*\])/gm,block=>{
@@ -215,6 +216,29 @@ function prepend(path,variable,records){
  content=content.slice(0,pos)+'\n'+records.map(x=>JSON.stringify(x,null,2)).join(',\n')+', '+content.slice(pos);
  fs.writeFileSync(path,content);
 }
+// Public pages load a separate sanitized catalog. Keep its existing selection,
+// update those entries, and include only newly approved records; do not expose
+// profile scores, personal decisions or private notes from the internal catalog.
+const publicOpportunitiesPath='data/public-opportunities.js';
+if(fs.existsSync(publicOpportunitiesPath)){
+ const publicContext={window:{RADAR_PARTS:{}}};vm.createContext(publicContext);
+ vm.runInContext(fs.readFileSync(publicOpportunitiesPath,'utf8'),publicContext,{filename:publicOpportunitiesPath});
+ const existing=publicContext.window.RADAR_PARTS.opportunities;
+ if(!Array.isArray(existing))throw Error('Invalid public opportunity catalog');
+ const fields=['id','title','org','summary','desc','type','themes','scope','deadline','deadlineStatus','deadlineSource','status','rules','apply','url','value','funder','region','restrictions','duration','modality','opens','documents','verified'];
+ const sanitize=record=>Object.fromEntries(fields.filter(key=>Object.prototype.hasOwnProperty.call(record,key)).map(key=>[key,record[key]]));
+ const current=new Map(D.opportunities.map(x=>[x.id,x]));
+ const kept=existing.filter(x=>!duplicateAliases.has(x.id)).map(x=>{
+  const next={...x};
+  if(refreshedOpportunityIds.has(x.id)&&current.has(x.id))next.scope=current.get(x.id).scope;
+  if(archivedIds.has(x.id))next.status='encerrada';
+  return next;
+ });
+ const ids=new Set(kept.map(x=>x.id));
+ const additions=insertions.opportunities.filter(x=>!ids.has(x.id)).map(sanitize);
+ if(additions.length||JSON.stringify(existing)!==JSON.stringify(kept))
+  fs.writeFileSync(publicOpportunitiesPath,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify([...additions,...kept],null,2)+';\n');
+}
 for(const [category,records] of Object.entries(insertions))prepend(spec[category].path,category,records);
 const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===rule.type)})).filter(x=>x.items.length).map(({rule,items})=>({
  date:today,type:rule.type,title:'Publicação editorial verificada — '+today,
@@ -223,3 +247,4 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
 }));
 prepend('data/changelog.js','changelog',updates);
 console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+
