@@ -4,7 +4,7 @@ window.RADAR_PARTS.opportunities=[
   "id": "auto-e47e7b91e10d58a9",
   "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
   "org": "Nieman Foundation for Journalism at Harvard",
-  "summary": "Bolsa de pesquisa e projeto em inovação jornalística na Universidade Harvard. A candidatura internacional da turma 2027–28 encerrou em 1º de dezembro de 2026; cidadãos dos EUA têm processo e prazo próprios.",
+  "summary": "Inscrições internacionais encerradas em 1º de dezembro de 2026. Bolsa de pesquisa e projeto em inovação jornalística em Harvard; candidatos dos EUA seguem outro prazo.",
   "type": "Fellowship",
   "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
   "themes": [
