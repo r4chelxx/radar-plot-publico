@@ -5,7 +5,7 @@ const vm=require('node:vm');
 const source=fs.readFileSync('scripts/merge-editorial-queue.js','utf8');
 const fn=source.match(/function inferCategory\(title\)\{[\s\S]*?\n\}/);
 assert.ok(fn,'inference function must exist');
-const context=vm.createContext({});
+const context=vm.createContext({classifyLead:require('../scripts/lead-category').classifyLead});
 vm.runInContext(fn[0]+';this.inferCategory=inferCategory;',context);
 for(const [title,expected] of [
  ['United Nations DPoA MTR Journalism Fellowship 2027','opportunities'],
