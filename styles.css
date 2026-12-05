@@ -108,4 +108,7 @@ html{scroll-padding-top:90px}
  .row{grid-template-columns:minmax(0,1fr)}
  .row>div{min-width:0;overflow-wrap:anywhere}
 }
-\n/* Keep the main homepage action readable inside the exports group. */\n.exports .btn.primary{background:var(--ink);color:var(--bg)}\n.exports .btn.primary:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}\n
+
+/* Keep the main homepage action readable inside the exports group. */
+.exports .btn.primary{background:var(--ink);color:var(--bg)}
+.exports .btn.primary:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
