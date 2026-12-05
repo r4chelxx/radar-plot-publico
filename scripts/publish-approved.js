@@ -121,7 +121,12 @@ for(const entry of source.approved){
   if(old[rule.field]!==record[rule.field])throw Error('Existing record requires explicit update workflow: '+record.id);
   // Refresh only source-derived eligibility fields, with fresh hashed evidence
   // on the identical source URL. This is a correction, never a new publication.
-  if(category==='opportunities'&&machinePolicy&&Date.now()-Date.parse(proof.checkedAt)<=86400000&&record.scope===eligibilityScope(proof.evidence)&&['elegível','parcial','inelegível','restrita'].includes(record.eligibility)&&(old.scope!==record.scope||old.eligibility!==record.eligibility)){
+  const evidenceScope=eligibilityScope(proof.evidence);
+  const scopeDigest=value=>crypto.createHash('sha256').update(String(value||'')).digest('hex');
+  const translatedScope=entry.translation?.status==='translated'&&entry.translation?.target==='pt'
+   &&evidenceScope&&entry.translation.sourceHashes?.scope===scopeDigest(evidenceScope)
+   &&entry.translation.outputHashes?.scope===scopeDigest(record.scope);
+  if(category==='opportunities'&&machinePolicy&&Date.now()-Date.parse(proof.checkedAt)<=86400000&&(record.scope===evidenceScope||translatedScope)&&['elegível','parcial','inelegível','restrita'].includes(record.eligibility)&&(old.scope!==record.scope||old.eligibility!==record.eligibility)){
    assertPublicationContent(category,record);
    old.scope=record.scope;old.eligibility=record.eligibility;refreshedOpportunityIds.add(old.id);
    fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');

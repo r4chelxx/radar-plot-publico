@@ -24,3 +24,19 @@ test('already Portuguese text stays unchanged even when service rewrites it',asy
  const request=async()=>({ok:true,json:async()=>({detectedLanguage:{language:'pt'},translatedText:'Uma versão modificada do texto em português.'})});
  const result=await translateDrafts(draft,{endpoint:'https://translation.example/',request});assert.equal(result.summary.unchanged,1);assert.equal(result.drafts.drafts[0].recordDraft.desc,draft.drafts[0].recordDraft.desc);
 });
+test('English source evidence can produce a Portuguese publication through the complete gate',async()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process'),crypto=require('node:crypto'),vm=require('node:vm');
+ const now=new Date().toISOString(),evidence='This software provides data analysis functions. Install instructions and open source license details are documented on the official product page.';
+ const record={id:'test-product',name:'Example Product',kind:'análise de dados',url:'https://example.org/product',desc:'This software provides documented data analysis functions and is available for installation with an open source license.'};
+ const manifest={approved:[{category:'tools',record,review:{decision:'approved',reviewedBy:'Radar evidence gate v1',reviewPolicyVersion:'radar-evidence-v1',checkedAt:now,reviewedAt:now.slice(0,10),officialUrl:record.url,evidence,evidenceHash:crypto.createHash('sha256').update(evidence).digest('hex'),sourceStatus:200,contentType:'text/html',evidenceChecks:{productSignal:true,function:true,access:true}}}]};
+ const request=async()=>({ok:true,json:async()=>({detectedLanguage:{language:'en'},translatedText:'A ferramenta oferece funções de análise de dados e pode ser instalada sob uma licença de código aberto.'})});
+ const translated=await translateDrafts(manifest,{endpoint:'https://translation.example/',request});
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-translated-publish-'));
+ try{
+  fs.mkdirSync(root+'/data');fs.mkdirSync(root+'/intake');for(const type of ['tools','datasets','opportunities','changelog'])fs.writeFileSync(root+'/data/'+type+'.js','window.RADAR_PARTS.'+type+'=[];');
+  fs.writeFileSync(root+'/intake/approved-publications.json',JSON.stringify(translated.drafts));
+  const result=JSON.parse(cp.execFileSync(process.execPath,[path.resolve('scripts/publish-approved.js')],{cwd:root,encoding:'utf8'}));assert.equal(result.published,1,JSON.stringify(result.rejected));
+  const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);vm.runInContext(fs.readFileSync(root+'/data/tools.js','utf8'),ctx);
+  assert.match(ctx.window.RADAR_PARTS.tools[0].desc,/A ferramenta oferece/);assert.equal(translated.drafts.approved[0].review.evidence,evidence);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});

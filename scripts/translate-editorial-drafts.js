@@ -2,7 +2,8 @@
 'use strict';
 // Translate public prose only. Source evidence, names, links and machine checks
 // remain untouched. Failed translations leave the original draft intact.
-const fs=require('node:fs');
+const fs=require('node:fs'),crypto=require('node:crypto');
+const digest=value=>crypto.createHash('sha256').update(String(value)).digest('hex');
 const prose={opportunities:['summary','desc','scope','deadlineStatus'],datasets:['description','coverage','limitations'],tools:['desc']};
 const protectedTokens=value=>[...String(value).matchAll(/https?:\/\/[^\s]+|\b\d+(?:[.,:/-]\d+)*\b/g)].map(m=>m[0]).sort();
 async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000}={}){
@@ -14,7 +15,7 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
  const items=Array.isArray(drafts.drafts)?drafts.drafts:Array.isArray(drafts.approved)?drafts.approved:[];
  for(const draft of items){
   if(draft.record && draft.review?.reviewPolicyVersion!=='radar-evidence-v1')continue;
-  const original=draft.recordDraft||draft.record||{}, proposed={...original};let changed=false;
+  const original=draft.recordDraft||draft.record||{}, proposed={...original},sourceHashes={},outputHashes={};let changed=false;
   try{
    for(const field of prose[draft.category]||[]){
     const value=original[field];if(typeof value!=='string'||value.trim().length<35)continue;
@@ -26,10 +27,10 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
     if(/^pt(?:-|$)/.test(detected))continue;
     if(detected&&!/^pt(?:-|$)/.test(detected)&&translation.trim()===value.trim())throw Error('foreign text returned unchanged');
     if(JSON.stringify(protectedTokens(value))!==JSON.stringify(protectedTokens(translation)))throw Error('numbers or URLs changed');
-    proposed[field]=translation;changed ||= translation!==value;
+    proposed[field]=translation;sourceHashes[field]=digest(value);outputHashes[field]=digest(translation);changed ||= translation!==value;
    }
    if(draft.recordDraft)draft.recordDraft=proposed;else draft.record=proposed;
-   draft.translation={status:changed?'translated':'unchanged',target:'pt',provider:'configured LibreTranslate-compatible endpoint'};
+   draft.translation={status:changed?'translated':'unchanged',target:'pt',provider:'configured LibreTranslate-compatible endpoint',sourceHashes,outputHashes};
    summary[changed?'translated':'unchanged']++;
   }catch(error){
    draft.translation={status:'needs_review',target:'pt',reason:String(error.message||error).slice(0,160)};
