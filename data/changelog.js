@@ -3929,10 +3929,6 @@ window.RADAR_PARTS.changelog=[
     "title": "Pesquisa internacional e monitoramento ambiental municipal",
     "items": [
       {
-        "id": "gijn-international-research-guide",
-        "title": "GIJN — International Research Guide"
-      },
-      {
         "id": "terrabrasilis-sala-situacao-municipal",
         "title": "TerraBrasilis — Sala de Situação Municipal"
       }
@@ -3968,10 +3964,6 @@ window.RADAR_PARTS.changelog=[
     "type": "ferramentas",
     "title": "Recuperado guia de análise de dados educacionais",
     "items": [
-      {
-        "id": "escola-dados-ebook-analise-educacional",
-        "title": "Escola de Dados — Análise de Dados Educacionais"
-      }
     ],
     "detail": "Inclusão editorial recuperada do PR #96, pendente desde 11/10. E-book metodológico publicado em 2022, não é base de dados atualizada nem oportunidade de inscrição. URL oficial registrada; acesso automatizado ao PDF pode ser bloqueado pelo servidor."
   },
@@ -4952,3 +4944,4 @@ window.RADAR_PARTS.changelog=[
     "detail": "GeoWhisperer, digga e DecryptAds foram adicionadas após descoberta na newsletter Indicator e verificação nas páginas oficiais, com limites de uso descritos."
   }
 ];
+
