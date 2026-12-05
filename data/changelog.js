@@ -2,35 +2,19 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-05",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-05",
-  "items": [
-    {
-      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-      "title": "Journalism, Media & Communication Training - Poynter"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism, Media & Communication Training - Poynter."
-},
-{
-  "date": "2026-12-05",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-05",
   "items": [
     {
-      "id": "auto-57f153e70b70f988",
-      "title": "Spatial Data Science"
-    },
-    {
       "id": "auto-200093c156771796",
-      "title": "Derivative"
+      "title": "TouchDesigner"
     },
     {
       "id": "auto-53f6a5ac478d71b1",
-      "title": "Data Visualization & Report Automation Software"
+      "title": "Datylon"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Spatial Data Science; Derivative; Data Visualization & Report Automation Software."
+  "detail": "Ferramentas TouchDesigner e Datylon: nomes e descrições revisados."
 }, 
 {
   "date": "2026-12-04",
@@ -3945,10 +3929,6 @@ window.RADAR_PARTS.changelog=[
     "title": "Pesquisa internacional e monitoramento ambiental municipal",
     "items": [
       {
-        "id": "gijn-international-research-guide",
-        "title": "GIJN — International Research Guide"
-      },
-      {
         "id": "terrabrasilis-sala-situacao-municipal",
         "title": "TerraBrasilis — Sala de Situação Municipal"
       }
@@ -3984,10 +3964,6 @@ window.RADAR_PARTS.changelog=[
     "type": "ferramentas",
     "title": "Recuperado guia de análise de dados educacionais",
     "items": [
-      {
-        "id": "escola-dados-ebook-analise-educacional",
-        "title": "Escola de Dados — Análise de Dados Educacionais"
-      }
     ],
     "detail": "Inclusão editorial recuperada do PR #96, pendente desde 11/10. E-book metodológico publicado em 2022, não é base de dados atualizada nem oportunidade de inscrição. URL oficial registrada; acesso automatizado ao PDF pode ser bloqueado pelo servidor."
   },
@@ -4036,10 +4012,6 @@ window.RADAR_PARTS.changelog=[
     "type": "ferramentas",
     "title": "Guia GIJN/ICIJ de investigação com criptomoedas",
     "items": [
-      {
-        "id": "gijn-icij-crypto-investigation-guide",
-        "title": "GIJN / ICIJ — Guia para investigar criptomoedas"
-      }
     ],
     "detail": "Guia metodológico oficial, com técnicas de rastreamento de carteiras, APIs, verificação de atribuições e análise de fluxos financeiros. Pista verificada a partir de newsletter GIJN de julho."
   },
@@ -4968,3 +4940,4 @@ window.RADAR_PARTS.changelog=[
     "detail": "GeoWhisperer, digga e DecryptAds foram adicionadas após descoberta na newsletter Indicator e verificação nas páginas oficiais, com limites de uso descritos."
   }
 ];
+

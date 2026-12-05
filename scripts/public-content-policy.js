@@ -48,6 +48,19 @@ function assertPublicContent(category,record) {
 
 function assertPublicationContent(category,record) {
   const blocking=publicContentIssues(category,record);
+  // Fonte estrangeira é permitida; somente texto público comprovadamente em outro idioma
+  // deve aguardar tradução/revisão, sem perder o candidato ou sua evidência.
+  const publicProse=category==='opportunities'?['summary','desc','scope','deadlineStatus']:category==='datasets'?['description','coverage','limitations']:['desc'];
+  const foreignWords=/\b(?:the|and|for|with|from|this|your|these|provides|allows|design|update|through|software|reports|charts|les|des|une|pour|avec|dans|est|sont|vous|los|las|una|para|con|este|esta|puede|ofrece)\b/gi;
+  const portugueseWords=/\b(?:o|a|os|as|de|do|da|em|para|com|que|por|uma|um|dados|ferramenta|permite|consulta|acesso|fonte|pode|oferece|criar|relatórios|gráficos|plataforma)\b/gi;
+  for(const field of publicProse) {
+    const value=record?.[field];
+    if(typeof value!=='string'||value.trim().length<35)continue;
+    const foreign=(value.match(foreignWords)||[]).length,pt=(value.match(portugueseWords)||[]).length;
+    if(englishDominant(value)||(foreign>=3&&foreign>pt*1.5))
+      blocking.push(`${field}: texto em outro idioma requer tradução editorial para português`);
+  }
+
   const main=category==='opportunities'?record?.summary:category==='datasets'?record?.description:record?.desc;
   if(category==='datasets'&&!String(main||'').trim())blocking.push('description: descrição editorial ausente');
   if(category==='tools'&&/A página do produto não detalha todos os limites de uso, preços, retenção ou licença/i.test(String(main||'')))blocking.push('desc: aviso genérico em vez de limite documentado');

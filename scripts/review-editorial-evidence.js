@@ -18,7 +18,7 @@ function editorialReportPage(c,title=''){
  if(/[?؟]\s*$/.test(String(a.pageTitle||title).trim())||/\/wiki\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))||/\/(?:analysis|nerds)\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))||/\bin this piece\b/i.test(text))return true;
  const types=(a.structuredData||[]).flatMap(x=>Array.isArray(x['@type'])?x['@type']:[x['@type']]).map(x=>String(x||''));
  const editorialTypes=types.length>0&&types.every(x=>/^(?:NewsArticle|Article|BlogPosting)$/i.test(x));
- return types.some(x=>/^(?:Report|ScholarlyArticle)$/i.test(x))||editorialTypes
+ return types.some(x=>/^(?:Book|Report|ScholarlyArticle)$/i.test(x))||editorialTypes
   ||/\b(?:news|research) report\s+20\d{2}\b/i.test(text)
   ||/\/reports?\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))
   ||/\/digital-news-report\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''));
@@ -43,7 +43,7 @@ function toolIdentity(c,title,docs){
  if(newsStoryPage(c)||editorialReportPage(c,title)||genericToolListing(c,title))return false;
  // A product mentioned inside a book, author profile or directory does not
  // change the identity of the inspected page.
- if(/\b(?:book|handbook|specialist|portfolio|profile|directory)\b|^(?:tools|resources)(?: and toolkits)?$/i.test(title))return false;
+ if(/\b(?:book|e-book|livro|handbook|guia metodol[oó]gico|specialist|portfolio|profile|directory)\b|^(?:tools|resources)(?: and toolkits)?$/i.test(title))return false;
  if(/\b(?:for (?:plugin|extension) (?:authors|developers)|plugin authoring|writing (?:custom )?plugins)\b/i.test(title))return false;
  if(/^(?:writing|creating)\s+(?:plugins?|extensions?|an? embedding model)\b/i.test(title))return false;
  const structured=docs.some(x=>/softwareapplication|softwareproduct/.test(flat(x['@type']).toLowerCase()));
@@ -215,3 +215,4 @@ console.log(JSON.stringify({reviewed:records.length,counts,categoryCounts,public
 }
 if(require.main===module)main();
 module.exports={reviewCandidate:review};
+

@@ -2,6 +2,28 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
 const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
 const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
+// Simulates a reviewed Portuguese rendering while preserving the English proof.
+function portugueseManifest(manifest){
+ const crypto=require('node:crypto'),digest=x=>crypto.createHash('sha256').update(String(x)).digest('hex');
+ for(const entry of manifest.approved){
+  const record=entry.record;
+  if(entry.category==='opportunities'){
+   const sourceScope=record.scope;
+   record.summary='A iniciativa apoia projetos jornalísticos de interesse público e oferece acompanhamento editorial para as pessoas selecionadas.';
+   record.scope='Jornalistas de todo o mundo podem se candidatar com uma proposta de reportagem detalhada.';
+   record.deadlineStatus=record.deadline?'Prazo confirmado na fonte oficial.':'Inscrições em fluxo contínuo, conforme a fonte oficial.';
+   entry.translation={status:'translated',target:'pt',sourceHashes:{scope:digest(sourceScope)},outputHashes:{scope:digest(record.scope)}};
+  }else if(entry.category==='datasets'){
+   record.description='A base apresenta indicadores anuais sobre serviços públicos, organizados por município e disponíveis para consulta em tabela.';
+   record.coverage='Dados sobre serviços públicos com cobertura municipal e indicadores anuais.';
+   record.limitations='Os dados não incluem serviços operados por entidades privadas e seus respectivos registros.';
+  }else if(entry.category==='tools'){
+   record.desc='A ferramenta permite enviar, acompanhar e compartilhar pedidos de acesso a informações públicas por meio de uma plataforma digital.';
+  }
+ }
+ return manifest;
+}
+
 test('dataset verification dates use Bahia calendar days across UTC midnight',()=>{
  const make=checkedAt=>buildDrafts({candidates:[{id:'zone',url:'https://official.example/data',audit:{pageTitle:'Public dataset',checkedAt,evidenceText:'Dataset covering global observations in CSV format.',structuredData:[]}}]},{records:[{id:'zone',category:'datasets',decision:'evidence_complete_for_record_draft',publicationReady:false,checks:{}}]}).drafts[0].recordDraft.lastChecked;
  assert.equal(make('2026-11-17T02:30:00Z'),'2026-11-16');
@@ -44,6 +66,7 @@ test('catalog-compatible rolling calls and HTML datasets traverse review, drafti
   const refreshing=buildAutomaticPublications(drafts,{approved:[]},new Date(),[rolling.recordDraft]);assert.equal(refreshing.summary.automaticallyApproved,3);
   const forged=structuredClone(html);forged.evidence.tabularData=[];assert.equal(buildAutomaticPublications({drafts:[forged]},{approved:[]}).summary.automaticallyApproved,0);
   fs.mkdirSync(root+'/data');fs.mkdirSync(root+'/intake');for(const key of ['opportunities','datasets','tools','changelog'])fs.writeFileSync(root+'/data/'+key+'.js','window.RADAR_PARTS.'+key+'=[];');
+  portugueseManifest(result.manifest);
   fs.writeFileSync(root+'/intake/approved-publications.json',JSON.stringify(result.manifest));
   const output=JSON.parse(cp.execFileSync(process.execPath,[path.resolve('scripts/publish-approved.js')],{cwd:root,encoding:'utf8'}));assert.deepEqual(output.byCategory,{opportunities:2,datasets:1,tools:0});
   const vm=require('node:vm'),ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);vm.runInContext(fs.readFileSync(root+'/data/opportunities.js','utf8'),ctx);
@@ -52,7 +75,7 @@ test('catalog-compatible rolling calls and HTML datasets traverse review, drafti
   fs.writeFileSync(root+'/data/tools.js','window.RADAR_PARTS.tools='+JSON.stringify([{id:'r-package',name:'R',url:'https://cran.r-project.org/package=fedmatch',kind:'pacote R',desc:'Record linkage package for R.'},{id:'r-language',name:'R',url:'https://www.r-project.org/',kind:'linguagem',desc:'Statistical computing.'}])+';');
   const second=JSON.parse(cp.execFileSync(process.execPath,[path.resolve('scripts/publish-approved.js')],{cwd:root,encoding:'utf8'}));assert.equal(second.published,0);
   assert.doesNotMatch(fs.readFileSync(root+'/data/opportunities.js','utf8'),/Bad legacy scope/);
-  assert.match(fs.readFileSync(root+'/data/opportunities.js','utf8'),/open to journalists worldwide with a detailed reporting proposal/);
+  assert.match(fs.readFileSync(root+'/data/opportunities.js','utf8'),/Jornalistas de todo o mundo podem se candidatar/);
   assert.match(fs.readFileSync(root+'/data/tools.js','utf8'),/"name": "fedmatch"/);
   assert.match(fs.readFileSync(root+'/data/tools.js','utf8'),/"name": "R"/);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
@@ -65,7 +88,7 @@ test('public-records request functions pass the publisher without inheriting a n
   const q={candidates:[{id:'records-tool',url:'https://records.example/',audit:{pageTitle:'Records software',pageDescription:text,evidenceText:text,checkedAt:at,httpStatus:200,contentType:'text/html',structuredData:[]}}]};
   const r={records:[{id:'records-tool',category:'tools',decision:'evidence_complete_for_record_draft',publicationReady:false,checks:{productSignal:true,function:true,access:true}}]};
   const drafts=buildDrafts(q,r),record=drafts.drafts[0].recordDraft;assert.equal(record.kind,'Gestão de pedidos de acesso à informação');
-  fs.writeFileSync(root+'/intake/approved-publications.json',JSON.stringify(buildAutomaticPublications(drafts,{approved:[]}).manifest));
+  fs.writeFileSync(root+'/intake/approved-publications.json',JSON.stringify(portugueseManifest(buildAutomaticPublications(drafts,{approved:[]}).manifest)));
   const out=JSON.parse(cp.execFileSync(process.execPath,[path.resolve('scripts/publish-approved.js')],{cwd:root,encoding:'utf8'}));assert.equal(out.published,1);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
@@ -165,7 +188,7 @@ test('complete opportunity evidence creates a machine approval that the publishe
  try{
   fs.mkdirSync(path.join(tmp,'data'));
   for(const category of ['opportunities','datasets','tools','changelog'])fs.writeFileSync(path.join(tmp,'data',category+'.js'),'window.RADAR_PARTS.'+category+'=[];');
-  const manifest=path.join(tmp,'approved.json');fs.writeFileSync(manifest,JSON.stringify(built.manifest));
+  const manifest=path.join(tmp,'approved.json');fs.writeFileSync(manifest,JSON.stringify(portugueseManifest(built.manifest)));
   cp.execFileSync(process.execPath,[path.resolve('scripts/publish-approved.js'),manifest],{cwd:tmp,encoding:'utf8'});
   const vm=require('node:vm'),ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
   vm.runInContext(fs.readFileSync(path.join(tmp,'data/opportunities.js'),'utf8'),ctx);
@@ -226,3 +249,4 @@ test('does not create tool drafts from report or directory pages even when label
  const out=buildDrafts(queue,review);
  assert.equal(out.drafts.length,0);
 });
+

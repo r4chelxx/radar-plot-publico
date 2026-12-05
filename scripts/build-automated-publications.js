@@ -3,6 +3,7 @@
 // Convert only fresh, category-complete evidence drafts into machine-verified approvals.
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
+const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const sourceFields={
  opportunities:'rules',datasets:'url',tools:'url'
 };
@@ -57,7 +58,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
    const description=String(record.desc||'');
    const types=(draft.evidence?.structuredData||[]).flatMap(x=>[].concat(x['@type']||[]));
    const editorialType=types.length>0&&types.every(x=>/^(?:Blog|BlogPosting|NewsArticle|Article|PodcastSeries|PodcastEpisode)$/i.test(x));
-   const nonProduct=/\b(?:podcast|newsletter|article|course|training|conference|event|community|series|blog|publication)\b/i.test(identityText)
+   const nonProduct=hasGenericToolIdentity(record) || isEditorialPage(record,{evidence:excerpt}) || types.some(x=>/^Book$/i.test(String(x))) || /\b(?:podcast|newsletter|article|course|training|conference|event|community|series|blog|publication)\b/i.test(identityText)
     ||/\b(?:is a blog|blog dedicated to|listen to .{0,180} on spotify)\b/i.test(description)||editorialType
     ||/podcasts?\.apple\.com|open\.spotify\.com\/(?:show|episode)\/|substack\.com|buttondown\.(?:email|com)\/[^/]+\/archive\/|\/news\/|\/blog\/|\/events?/i.test(String(record.url||''));
    if(nonProduct||socialPostUrl(source.url)||socialPostUrl(record.url)||jlabPublicationPage(source.url)||jlabPublicationPage(record.url)||/creativework|series|podcast|newsletter/i.test(String(record.kind||''))){skipped.failedEvidenceChecks++;continue;}
@@ -91,3 +92,4 @@ if(require.main===module){
  console.log(JSON.stringify(result.summary));
 }
 module.exports={buildAutomaticPublications};
+
