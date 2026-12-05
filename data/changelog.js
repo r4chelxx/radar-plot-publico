@@ -1,6 +1,38 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-05",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-05",
+  "items": [
+    {
+      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
+      "title": "Journalism, Media & Communication Training - Poynter"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism, Media & Communication Training - Poynter."
+},
+{
+  "date": "2026-12-05",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-05",
+  "items": [
+    {
+      "id": "auto-57f153e70b70f988",
+      "title": "Spatial Data Science"
+    },
+    {
+      "id": "auto-200093c156771796",
+      "title": "Derivative"
+    },
+    {
+      "id": "auto-53f6a5ac478d71b1",
+      "title": "Data Visualization & Report Automation Software"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Spatial Data Science; Derivative; Data Visualization & Report Automation Software."
+}, 
+{
   "date": "2026-12-04",
   "type": "produto",
   "title": "Seis bases do Sisagua revisadas",

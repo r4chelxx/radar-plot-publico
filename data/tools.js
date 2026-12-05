@@ -1,5 +1,26 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
+{
+  "id": "auto-57f153e70b70f988",
+  "name": "Spatial Data Science",
+  "kind": "mapeamento e cartografia",
+  "url": "https://r-spatial.org/book/",
+  "desc": "Spatial Data Science Code With Applications in R Authors Affiliations Edzer Pebesma Universität Münster Roger Bivand Norwegian School of Economics Published January 22, 2025 Preface Data science is concerned with finding answers to questions on the basis of available data, and communicating that effort. Besides showing the results, this communication involves sharing the data used, but also exposing the path that led to the answers in a comprehensive and reproducible way. It also acknowledges the fact that available data may not be sufficient to answer questions, and that any answers are conditional on the data collection or sampling protocols employed. This book introduces and explains the concepts underlying spatial data: points, lines, polygons, rasters, coverages, geometry attributes, data cubes, reference systems, as well as higher-level concepts including how attributes relate to geometries and how this affects analysis. The relationship of attributes to geometries is known as support, and changing support also changes the characteristics of attributes. Some data generation processes are continuous in space, and may be observed everywhere. Others are discrete, observed in tes"
+},
+{
+  "id": "auto-200093c156771796",
+  "name": "Derivative",
+  "kind": "mapeamento e cartografia",
+  "url": "https://derivative.ca/",
+  "desc": "Derivative is a software company that offers TouchDesigner, a visual development platform."
+},
+{
+  "id": "auto-53f6a5ac478d71b1",
+  "name": "Data Visualization & Report Automation Software",
+  "kind": "visualização de dados",
+  "url": "https://www.datylon.com/",
+  "desc": "Design pixel-perfect charts and reusable reports, update them with new data, or automate production through Excel, no-code workflows and APIs."
+}, 
   {
     "id": "auto-26bf7fe0b4f71e85",
     "name": "ClimateSET",
