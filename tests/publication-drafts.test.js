@@ -30,7 +30,7 @@ test('catalog-compatible rolling calls and HTML datasets traverse review, drafti
   const call='Organization: Example Foundation. This reporting grant funds original investigative journalism by experienced reporters working on public-interest projects worldwide. Applications are accepted year-round with no deadline. Eligibility: open to journalists worldwide with a detailed reporting proposal.';
   const item=(id,category,title,text,extra={})=>({id,url:'https://official.example/'+id,category,status:'pending',audit:{pageTitle:title,pageDescription:text,evidenceText:text,httpStatus:200,contentType:'text/html',checkedAt:at,structuredData:[],...extra}});
   const table=extractEvidence('<table><tr><th>Country</th><th>Value</th></tr><tr><td>A</td><td>12</td></tr><tr><td>B</td><td>23</td></tr></table>','https://official.example/table');
-  const q={candidates:[item('rolling','opportunities','Investigative journalism grant',call),item('unknown-date','opportunities','Investigative journalism grant',call.replace('Applications are accepted year-round with no deadline.','Applications are open; deadline to be announced.')),item('closed','opportunities','Investigative journalism grant',call+' Applications are closed.'),item('html-data','datasets','Global public services dataset','Organization: Statistics Institute. This dataset covers global public service indicators for 2025, presented as a public table that users may consult online. Detailed methodology and coverage are provided.',{tabularData:table.tabularData}),item('mentorship','uncategorized','Journalism mentorship programme','Organization: Example Foundation. This journalism mentorship supports experienced reporters with expert editorial guidance and professional development. Applications close 2099-12-31. Eligibility: open to journalists worldwide.') ]};
+  const q={candidates:[item('rolling','opportunities','Investigative journalism grant',call),item('unknown-date','opportunities','Investigative journalism grant',call.replace('Applications are accepted year-round with no deadline.','Applications are open; deadline to be announced.')),item('closed','opportunities','Investigative journalism grant',call+' Applications are closed.'),item('html-data','datasets','Global public services dataset','Organization: Statistics Institute. This dataset covers global public service indicators for 2025, presented as a public table that users may consult online. Detailed methodology and coverage are provided. The data does not include privately operated services or their associated records.',{tabularData:table.tabularData}),item('mentorship','uncategorized','Journalism mentorship programme','Organization: Example Foundation. This journalism mentorship supports experienced reporters with expert editorial guidance and professional development. Applications close 2099-12-31. Eligibility: open to journalists worldwide.') ]};
   fs.writeFileSync(root+'/queue.json',JSON.stringify(q));
   cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),root+'/queue.json',root+'/review.json']);
   const review=JSON.parse(fs.readFileSync(root+'/review.json'));
@@ -112,7 +112,7 @@ test('builds traceable drafts only from evidence-complete primary-source reviews
  assert.equal(pandas.recordDraft.kind,'Python Data Analysis Library');
  assert.equal(pandas.recordDraft.name,'pandas');
  assert.match(pandas.recordDraft.desc,/data analysis and manipulation tool/);
- assert.match(pandas.recordDraft.desc,/não detalha todos os limites de uso.*antes de adotar a ferramenta/);
+ assert.doesNotMatch(pandas.recordDraft.desc,/não detalha todos os limites de uso/);
  assert(!pandas.missingFields.includes('kind'));assert(!pandas.missingFields.includes('desc'));
  const grant=out.drafts.find(x=>x.category==='opportunities');
  assert.equal(grant.recordDraft.deadline,'2099-12-31');
@@ -125,7 +125,7 @@ test('builds traceable drafts only from evidence-complete primary-source reviews
  const dataset=out.drafts.find(x=>x.category==='datasets');
  assert.equal(dataset.recordDraft.api,'https://example.org/download.csv');
  assert.equal(dataset.recordDraft.format,'text/csv');
- assert.match(dataset.recordDraft.limitations,/não detalha todas as limitações/);
+ assert.equal(dataset.recordDraft.limitations,null);assert(dataset.missingFields.includes('limitations'));
  const tool=out.drafts.find(x=>x.category==='tools');
  assert.equal(tool.recordDraft.kind,'Mapping');
  assert.match(tool.recordDraft.desc,/Software lets journalists create interactive maps/);
