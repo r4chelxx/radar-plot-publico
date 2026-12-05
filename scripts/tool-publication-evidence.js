@@ -12,6 +12,9 @@ function isEditorialPage(record, proof = {}) {
   const url = String(record?.url || record?.rules || '');
   try {
     const parsed = new URL(url);
+    const path = decodeURIComponent(parsed.pathname);
+    const bookEvidence = [record?.name, record?.desc, proof?.evidence].join(' ');
+    if (/\/(?:book|books)\/?$/i.test(path) && /\b(?:this book|book introduces|preface|chapters|table of contents)\b/i.test(bookEvidence)) return true;
     if (editorialPath.test(decodeURIComponent(parsed.pathname)) || editorialReportRoute.test(decodeURIComponent(parsed.pathname))) return true;
   } catch {}
 
