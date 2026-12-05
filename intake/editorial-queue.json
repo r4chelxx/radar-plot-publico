@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T13:56:28.436Z",
+  "updatedAt": "2026-12-05T13:59:40.165Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -2689,7 +2689,7 @@
       },
       "firstSeen": "2026-10-23T17:21:05.512Z",
       "lastSeen": "2026-12-05T13:56:28.058Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "high"
     },
     {
@@ -3487,7 +3487,7 @@
       },
       "firstSeen": "2026-10-23T17:21:05.512Z",
       "lastSeen": "2026-12-05T13:56:28.058Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
