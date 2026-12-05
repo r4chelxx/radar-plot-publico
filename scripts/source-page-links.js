@@ -8,28 +8,31 @@ function clean(s){
   .replace(/&nbsp;/gi,' ').replace(/\s+/g,' ').trim().slice(0,180);
 }
 function extractLinks(html,baseUrl){
- const out=[];const seen=new Set();
+ const out=[];const seen=new Map();
  const pattern=/<a\b((?:"[^"]*"|'[^']*'|[^'">])*)>([\s\S]*?)<\/a\s*>/gi;
  for(const m of String(html||'').matchAll(pattern)){
   try{
    const attrs=m[1],href=attrs.match(/\bhref\s*=\s*(["'])(.*?)\1/i)?.[2];
    if(!href)continue;
-   const url=new URL(href,baseUrl).toString();
+   const url=new URL(href.replace(/&amp;|&#38;|&#x26;/gi,'&'),baseUrl).toString();
    if(!/^https?:$/i.test(new URL(url).protocol))continue;
    const accessible=[...attrs.matchAll(/\b(?:aria-label|title)=["']([^"']+)["']/gi)].map(x=>clean(x[1])).join(' ');
    const label=clean(accessible+' '+m[2]),key=url.replace(/\/$/,'');
-   if(!seen.has(key)){seen.add(key);out.push({url,label,attrs})}
+   if(!seen.has(key)){seen.set(key,out.length);out.push({url,label,attrs})}
+   else if(label.length>out[seen.get(key)].label.length){out[seen.get(key)]={url,label,attrs}}
   }catch{}
  }
  return out;
 }
 function selectExpansionLinks(links,baseUrl,limit=3){
+ if(limit<=0)return [];
  const base=new URL(baseUrl),out=[],seen=new Set();
  for(const x of links){
   try{
    const u=new URL(x.url);if(u.hostname!==base.hostname)continue;
-   const text=(x.label+' '+x.attrs).toLowerCase();
-   const pagination=/\b(next|older|more|load more|ver mais|mais oportunidades|próxim|seguinte)\b/i.test(text);
+   const label=String(x.label||'').trim().toLowerCase();
+   const relNext=/\brel\s*=\s*['\"][^'\"]*\bnext\b[^'\"]*['\"]/i.test(String(x.attrs||''));
+   const pagination=relNext||/^(?:next(?: page)?|older(?: posts| entries)?|load more|ver mais|mais oportunidades|próxima(?: página)?|próximo(?: página)?|seguinte)(?:\s*[»›→>])?$/i.test(label);
    if(!pagination||seen.has(u.toString()))continue;
    seen.add(u.toString());out.push(u.toString());if(out.length>=limit)break;
   }catch{}

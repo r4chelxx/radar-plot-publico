@@ -24,3 +24,16 @@ test('public LinkedIn lead enters unified queue once alongside matching web lead
   assert.equal(data.candidates[0].providers.length,2);
  }finally{fs.rmSync(temp,{recursive:true,force:true})}
 });
+
+test('later descriptive title replaces a generic duplicate title',()=>{
+ const root=path.resolve(__dirname,'..'),temp=fs.mkdtempSync(path.join(os.tmpdir(),'radar-titles-'));
+ try{
+  const url='https://example.org/fellowship';
+  fs.writeFileSync(path.join(temp,'web.json'),JSON.stringify({source:'web',leads:[{url,title:'Learn more'},{url,title:'International Journalism Fellowship 2027'}]}));
+  const result=spawnSync(process.execPath,[path.join(root,'scripts/unify-discovery.js'),path.join(temp,'web.json')],{cwd:temp,encoding:'utf8'});
+  assert.equal(result.status,0,result.stderr);
+  const data=JSON.parse(fs.readFileSync(path.join(temp,'intake/unified-discovery.json'),'utf8'));
+  assert.equal(data.candidates.length,1);
+  assert.equal(data.candidates[0].title,'International Journalism Fellowship 2027');
+ }finally{fs.rmSync(temp,{recursive:true,force:true})}
+});

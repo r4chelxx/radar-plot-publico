@@ -41,3 +41,19 @@ test('an expired call deadline overrides unrelated open rolling text elsewhere o
  assert.equal(facts.deadline,'2026-05-21');
  assert.equal(facts.status,'encerrada');
 });
+
+test('does not guess the order of ambiguous numeric dates across countries',()=>{
+ const {isoDate}=require('../scripts/primary-page-facts');
+ assert.equal(isoDate('12/01/2026'),null);
+ assert.equal(isoDate('31/12/2026'),'2026-12-31');
+ assert.equal(isoDate('12/31/2026'),'2026-12-31');
+ assert.equal(isoDate('2026-12-01'),'2026-12-01');
+});
+test('parses an explicit Spanish deadline date',()=>{
+ assert.equal(require('../scripts/primary-page-facts').isoDate('4 de diciembre de 2026'),'2026-12-04');
+});
+
+test('extracts a deadline labeled in Spanish from the primary page',()=>{
+ const facts=explicitPageFacts('<main><p>Fecha límite: 4 de diciembre de 2026.</p></main>',new Date('2026-12-02T12:00:00Z'));
+ assert.equal(facts.deadline,'2026-12-04');
+});

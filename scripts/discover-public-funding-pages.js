@@ -7,7 +7,7 @@ const sources=[
  {name:'Grants for Journalists',url:'https://grantsforjournalists.com/all-grants/'},
  {name:'GFMD funding',url:'https://gfmd.info/fundings/',fallback:'https://gfmd.info/find-funding/',additionalFallback:'https://gfmd.info/type_fund/fellowship/'},
  {name:'Opportunity Desk',url:'https://opportunitydesk.org/latest-posts/',fallback:'https://opportunitydesk.org/category/fellowships/'},
- {name:'NewsFuel',url:'https://newsfuel.org/opportunities'},
+ {name:'NewsFuel',url:'https://newsfuel.org/opportunities',fallback:'https://newsfuel.org/opportunities?type=Grant'},
  {name:'Pulitzer Center',url:'https://pulitzercenter.org/opportunities/grants-fellowships'}
 ];
 function decode(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim()}
@@ -32,7 +32,8 @@ function extract(html,base,name){
    const isOpportunityDeskDetail=name==='Opportunity Desk'&&['opportunitydesk.org','www.opportunitydesk.org'].includes(host)&&/^\/20\d{2}\/\d{2}\/\d{2}\/[^/]+\/?$/.test(path);
    if(name==='Opportunity Desk'&&!isOpportunityDeskDetail)continue;
    if(name==='NewsFuel'&&!(['newsfuel.org','www.newsfuel.org'].includes(host)&&/^\/opportunit(?:y|ies)\/[^/]+\/?$/.test(path)))continue;
-   if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/[^/]+\/?$/.test(path))))continue;
+   if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/(?:opportunities-journalists\/)?[^/]+\/?$/.test(path))))continue;
+   if(name==='Pulitzer Center'&&/^\/grants-fellowships\/opportunities-journalists\/?$/.test(path))continue;
    const isGfmdDetail=name==='GFMD funding'&&host==='gfmd.info'&&/^\/fundings\/[^/]+\/?$/.test(path);
    if(!isRelevant(title)&&!(isGfmdDetail&&title.length>=12)&&!(['NewsFuel','Pulitzer Center'].includes(name)&&title.length>=12))continue;
    if(/^(?:home|about(?: us)?|contact|sign in|log in|register|subscribe|privacy|terms|browse|view all|learn more|read more|next|previous)$/i.test(title))continue;
@@ -56,6 +57,7 @@ function extractGfmdEmbeddedPaths(html){
  }
  return leads;
 }
+function uniqueLeads(leads){const seen=new Set();return leads.filter(item=>{if(seen.has(item.url))return false;seen.add(item.url);return true})}
 function programSources(registry){
  return registry.filter(x=>/oportunidad/i.test(x.category||'')&&/^(?:programa (?:de )?(?:fellowship|bolsas?|financiamento)|pr[eê]mio|edital)/i.test(x.type||''));
 }
@@ -63,24 +65,31 @@ async function collect(fetcher=fetch,officialPrograms=[]){
  const leads=[],health=[];
  for(const source of [...sources,...officialPrograms.map(x=>({...x,individualProgram:true}))]){
   try{
-   const response=await fetcher(source.url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
-   if(!response.ok){
-    if(source.fallback){
+   let response,primaryError=null;
+   try{response=await fetcher(source.url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}})}catch(error){primaryError=error}
+   if(!response||!response.ok){
+    let found=[],fallbackReachable=false;
+    for(const fallback of [source.fallback,source.additionalFallback].filter(Boolean)){
      try{
-      const alternate=await fetcher(source.fallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
-      if(alternate.ok){
-       const found=extract((await alternate.text()).slice(0,1200000),alternate.url||source.fallback,source.name);
-       leads.push(...found);
-       health.push({source:source.name,status:'fallback',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus:'primary-http-'+response.status,primaryHttpStatus:response.status,extractionStatus:found.length?'candidate-links':'fallback-no-relevant-static-links',followUp:found.length?null:'review-official-fallback-content',needsReview:found.length===0});
-       continue;
-      }
+      const alternate=await fetcher(fallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
+      if(!alternate.ok)continue;
+      fallbackReachable=true;
+      const alternateHtml=(await alternate.text()).slice(0,1200000);
+      found=extract(alternateHtml,alternate.url||fallback,source.name);
+      if(source.name==='GFMD funding')found=uniqueLeads([...found,...extractGfmdEmbeddedPaths(alternateHtml)]);
+      if(found.length)break;
      }catch{}
     }
-    throw Error('HTTP '+response.status);
+    if(fallbackReachable){
+     leads.push(...found);
+     health.push({source:source.name,status:'fallback',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus:response?'primary-http-'+response.status:'primary-network-error',primaryHttpStatus:response?.status||null,primaryError:primaryError?String(primaryError.message||primaryError).slice(0,160):null,extractionStatus:found.length?'candidate-links':'fallback-no-relevant-static-links',followUp:found.length?null:'review-official-fallback-content',needsReview:found.length===0});
+     continue;
+    }
+    throw primaryError||Error('HTTP '+response.status);
    }
    const html=(await response.text()).slice(0,1200000);
    let found=source.individualProgram?[{url:canonical(response.url||source.url),title:source.name.replace(/\s*[-–—]\s*fonte oficial$/i,''),category:'opportunities',sourceName:source.name,editorialStatus:'unverified',verificationStatus:'official-program-source'}]:extract(html,response.url||source.url,source.name);
-   if(source.name==='GFMD funding')found=[...new Map([...found,...extractGfmdEmbeddedPaths(html)].map(x=>[x.url,x])).values()];
+   if(source.name==='GFMD funding')found=uniqueLeads([...found,...extractGfmdEmbeddedPaths(html)]);
    const staticAnchorCount=[...html.matchAll(/<a\b[^>]*\bhref\s*=/gi)].length;
    const primaryExtractionStatus=found.length?'candidate-links':staticAnchorCount?'no-relevant-static-links':'no-static-links';
    const followUp=found.length?null:staticAnchorCount?'review-link-structure-and-relevance':'review-javascript-rendering-or-official-feed';
@@ -90,14 +99,14 @@ async function collect(fetcher=fetch,officialPrograms=[]){
     const u=new URL(item.url);
     return u.hostname==='gfmd.info'&&new RegExp('^/fundings/[^/]+/?$').test(u.pathname);
    });
-   if(source.fallback&&(source.name==='Opportunity Desk'?found.length===0:!hasGfmdDetail)){
+   if(source.fallback&&(source.name==='GFMD funding'?!hasGfmdDetail:found.length===0)){
     try{
      const alternate=await fetcher(source.fallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
      if(!alternate.ok)throw Error('HTTP '+alternate.status);
      const alternateHtml=(await alternate.text()).slice(0,1200000);
      const alternateLeads=extract(alternateHtml,alternate.url||source.fallback,source.name);
      if(source.name==='GFMD funding')alternateLeads.push(...extractGfmdEmbeddedPaths(alternateHtml));
-     found=[...new Map([...found,...alternateLeads].map(item=>[item.url,item])).values()];
+     found=uniqueLeads([...found,...alternateLeads]);
      fallbackStatus=alternateLeads.length?'found-candidates':'no-relevant-static-links';
     }catch(error){fallbackStatus='error: '+String(error.message||error).slice(0,100)}
    }
@@ -108,7 +117,7 @@ async function collect(fetcher=fetch,officialPrograms=[]){
       const extraHtml=(await extra.text()).slice(0,1200000);
       const additionalLeads=extract(extraHtml,extra.url||source.additionalFallback,source.name);
       additionalLeads.push(...extractGfmdEmbeddedPaths(extraHtml));
-      found=[...new Map([...found,...additionalLeads].map(item=>[item.url,item])).values()];
+      found=uniqueLeads([...found,...additionalLeads]);
       fallbackStatus=additionalLeads.length?'official-fellowship-taxonomy':'official-fellowship-taxonomy-empty';
      }
     }catch(error){fallbackStatus='official-fellowship-taxonomy-error: '+String(error.message||error).slice(0,80)}

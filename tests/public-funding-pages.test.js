@@ -35,7 +35,8 @@ test('GFMD fallback is attempted when archive has no relevant static links',asyn
   requested.push(url);
   return {ok:true,status:200,url,text:async()=>url.endsWith('/find-funding/')?'<a href="/fundings/international-nieman-2027/">International Nieman Programme 2027</a>':'<a href="/about/">About us</a>'};
  });
- assert.equal(requested.length,7);
+ assert(requested.includes('https://gfmd.info/find-funding/'));
+ assert(!requested.includes('https://gfmd.info/type_fund/fellowship/'));
  assert.equal(result.leads.length,1);
  assert.equal(result.health[1].fallbackStatus,'found-candidates');
 });
@@ -53,7 +54,8 @@ test('GFMD fallback runs when archive has only generic relevant links',async()=>
   requested.push(url);
   return {ok:true,status:200,url,text:async()=>url.endsWith('/find-funding/')?'<a href="/fundings/specific-reporting-2027/">Specific Reporting Programme 2027</a>':'<a href="/about/">Journalism funding information and resources</a>'};
  });
- assert.equal(requested.length,7);
+ assert(requested.includes('https://gfmd.info/find-funding/'));
+ assert(!requested.includes('https://gfmd.info/type_fund/fellowship/'));
  assert.equal(result.leads.filter(x=>x.url==='https://gfmd.info/fundings/specific-reporting-2027').length,1);
  assert.equal(result.health[1].fallbackStatus,'found-candidates');
 });
@@ -154,4 +156,51 @@ test('GFMD embedded funding detail paths are recovered without auto-approval',()
  assert.equal(leads.length,2);
  assert(leads.some(x=>x.url==='https://gfmd.info/fundings/international-nieman-fellowship-2027'));
  assert(leads.every(x=>x.editorialStatus==='unverified'));
+});
+
+test('GFMD uses second official fallback if primary is blocked and first fallback is empty',async()=>{
+ const result=await collect(async url=>({ok:url!=='https://gfmd.info/fundings/',status:url==='https://gfmd.info/fundings/'?403:200,url,text:async()=>url.includes('/type_fund/fellowship/')?'<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship</a>':'<a href="/about/">About us</a>'}));
+ assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
+ assert.equal(result.health.find(x=>x.source==='GFMD funding').primaryHttpStatus,403);
+});
+
+test('GFMD tries another fallback after the first fallback fails',async()=>{
+ for(const failsByThrow of [false,true]){
+  const result=await collect(async url=>{
+   if(url==='https://gfmd.info/find-funding/'&&failsByThrow)throw Error('network failure');
+   const blocked=url==='https://gfmd.info/fundings/'||url==='https://gfmd.info/find-funding/';
+   return {ok:!blocked,status:blocked?403:200,url,text:async()=>url.includes('/type_fund/fellowship/')?'<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship</a>':'<a href="/about/">About</a>'};
+  });
+  assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
+ }
+});
+
+test('GFMD uses an official fallback after the primary request throws a network error',async()=>{
+ const result=await collect(async url=>{
+  if(url==='https://gfmd.info/fundings/')throw Error('connection timed out');
+  return {ok:true,status:200,url,text:async()=>url==='https://gfmd.info/find-funding/'?'<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship</a>':'<a href="/about/">About</a>'};
+ });
+ const health=result.health.find(x=>x.source==='GFMD funding');
+ assert.equal(health.fallbackStatus,'primary-network-error');
+ assert.match(health.primaryError,/timed out/);
+ assert(result.leads.some(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship'));
+});
+
+test('GFMD keeps the descriptive title when the same URL appears in embedded data',async()=>{
+ const html='<a href="/fundings/international-reporting-fellowship/">International Reporting Fellowship 2027</a><script>{"url":"https://gfmd.info/fundings/international-reporting-fellowship/"}</script>';
+ const result=await collect(async url=>({ok:true,status:200,url,text:async()=>url==='https://gfmd.info/fundings/'?html:'<a href="/about">About</a>'}));
+ const lead=result.leads.find(x=>x.url==='https://gfmd.info/fundings/international-reporting-fellowship');
+ assert.equal(lead.title,'International Reporting Fellowship 2027');
+});
+
+test('recognizes current Pulitzer journalist grant detail routes',()=>{
+ const html='<a href="/grants-fellowships/opportunities-journalists/global-reporting-grants">Global Reporting Grant</a><a href="/grants-fellowships/opportunities-journalists">All Grants</a>';
+ const leads=extract(html,'https://pulitzercenter.org/opportunities/grants-fellowships','Pulitzer Center');
+ assert.deepEqual(leads.map(x=>x.url),['https://pulitzercenter.org/grants-fellowships/opportunities-journalists/global-reporting-grants']);
+});
+test('NewsFuel tries official filtered listing after an empty main listing',async()=>{
+ const result=await collect(async url=>({ok:true,status:200,url,text:async()=>url.includes('newsfuel.org/opportunities?type=Grant')?'<a href="/opportunity/reporting-fellowship/">Reporting Fellowship</a>':'<a href="/about">About us</a>'}));
+ const h=result.health.find(x=>x.source==='NewsFuel');
+ assert.equal(h.fallbackStatus,'found-candidates');
+ assert(result.leads.some(x=>x.url==='https://newsfuel.org/opportunity/reporting-fellowship'));
 });

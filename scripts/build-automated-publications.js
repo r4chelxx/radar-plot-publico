@@ -38,7 +38,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if(draft.status!=='draft_only'||draft.publicationReady!==false||draft.reviewDecision!=='evidence_complete_for_record_draft'){skipped.notDraft++;continue}
   const category=draft.category,record=draft.recordDraft||{},checks=draft.evidence?.checks||{},source=draft.source||{},excerpt=String(draft.evidence?.sourceExcerpt||'');
   if(!requiredFields[category]||!sourceFields[category]){skipped.failedEvidenceChecks++;continue}
-  if(!safeUrl(source.url)||source.httpStatus!==200||!/^text\/html\b/i.test(source.contentType||'')||excerpt.length<25){skipped.failedEvidenceChecks++;continue}
+  if(!safeUrl(source.url)||source.httpStatus!==200||!/^(?:text\/html|application\/xhtml\+xml)(?:\s*;|$)/i.test(source.contentType||'')||excerpt.length<25){skipped.failedEvidenceChecks++;continue}
   const checked=Date.parse(source.checkedAt||''),age=now.getTime()-checked;
   if(!Number.isFinite(checked)||age<0||age>24*60*60*1000){skipped.staleSource++;continue}
   const rolling=category==='opportunities'&&checks.rolling===true&&rollingApplicationEvidence(excerpt)&&!record.deadline;

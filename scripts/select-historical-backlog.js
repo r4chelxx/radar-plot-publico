@@ -25,6 +25,13 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const historical=previous?.leads?.[id];
   if(historical&&(TERMINAL.has(historical.editorialStatus)||historical.editorialStatus==='archived'))continue;
   if(!seen.has(id))seen.set(id,{...lead,id,origin:'new'});
+  else{
+   const prior=seen.get(id);
+   const category=(!prior.category||prior.category==='uncategorized')&&['opportunities','datasets','tools'].includes(lead.category)?lead.category:prior.category;
+   const generic=/^(?:untitled candidate|dataset candidate|read more|learn more|saiba mais|apply)$/i;
+   const title=generic.test(String(prior.title||'').trim())&&lead.title&&!generic.test(String(lead.title).trim())?lead.title:prior.title;
+   seen.set(id,{...prior,category,title});
+  }
  }
  const indirect=x=>/^https:\/\/news\.google\.com\/rss\/articles\//i.test(x.url||'')?1:0;
  const categoryRank=x=>({opportunities:0,datasets:1,tools:2,uncategorized:3}[x.category]??4);
@@ -65,6 +72,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const base=Math.floor(n/categories.length),remainder=n%categories.length;
   categories.forEach((category,index)=>{
    const quota=base+(index<remainder?1:0);
+   if(selected.filter(x=>x.category===category).length>=quota)return;
    for(const item of items){
     if(selected.length>=n||used.has(item.id)||item.category!==category)continue;
     selected.push(item);used.add(item.id);
