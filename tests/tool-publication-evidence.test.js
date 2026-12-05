@@ -41,3 +41,13 @@ test('a direct software product and documentation page remains eligible for revi
     { evidence: 'The application provides filters, exports CSV, and documents its API.' }
   ), false);
 });
+
+
+
+test('books and guides are not promoted as software even when they discuss tools', () => {
+  assert.equal(isEditorialPage({name:'Análise de dados educacionais (e-book)',kind:'guia',url:'https://example.org/ebook.pdf'},{}),true);
+  assert.equal(isEditorialPage({name:'International Research Guide',url:'https://example.org/resource/research'},{}),true);
+  assert.equal(isEditorialPage({name:'Spatial Data Science',url:'https://example.org/book/'},{evidence:'This book introduces spatial data.'}),true);
+  assert.equal(isEditorialPage({name:'Untitled',url:'https://example.org/work'},{evidence:'{"@type":"Book"}'}),true);
+  assert.equal(isEditorialPage({name:'Report Composer',url:'https://example.org/report-composer'},{}),false);
+});

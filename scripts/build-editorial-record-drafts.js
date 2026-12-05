@@ -133,7 +133,7 @@ function editorialReportPage(audit,title,url){
  const types=(audit.structuredData||[]).flatMap(x=>Array.isArray(x['@type'])?x['@type']:[x['@type']]).map(x=>String(x||''));
  const text=[title,audit.pageTitle||'',audit.pageDescription||'',url].join(' ');
  const editorialTypes=types.length>0&&types.every(x=>/^(?:NewsArticle|Article|BlogPosting)$/i.test(x));
- return types.some(x=>/^(?:Report|ScholarlyArticle)$/i.test(x))||editorialTypes
+ return types.some(x=>/^(?:Book|Report|ScholarlyArticle)$/i.test(x))||editorialTypes
   ||/\b(?:news|research) report\s+20\d{2}\b/i.test(text)
   ||/\/reports?\/20\d{2}\//i.test(url);
 }
@@ -267,3 +267,4 @@ if(require.main===module){
  console.log(JSON.stringify(result.summary));
 }
 module.exports={buildDrafts,normalizeToolName,eligibilityScope};
+

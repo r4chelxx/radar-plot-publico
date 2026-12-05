@@ -10,22 +10,23 @@ test('daily update cards show each verified record description, not a repeated b
  const D=loadParts();
  const context={D,fmt:x=>x,escHTML:x=>String(x),encodeURIComponent};
  vm.createContext(context);
- vm.runInContext(app.slice(from,to),context);
+ vm.runInContext(app.slice(app.indexOf('function shortDesc('),app.indexOf('function orow('))+app.slice(from,to),context);
  const html=vm.runInContext('dailyUpdatePanel()',context);
  const eligible=D.changelog.filter(x=>['nova-oportunidade','dados','ferramentas'].includes(x.type));
  const latest=eligible.map(x=>x.date).sort().at(-1);
  const day=eligible.filter(x=>x.date===latest);
  const unique=new Set(day.flatMap(x=>x.items||[]).map(x=>x.id));
- assert(html.includes(unique.size+(unique.size===1?' novo registro':' novos registros')));
+ assert(html.includes(unique.size+(unique.size===1?' inclusão':' inclusões')));
  const catalogs={'nova-oportunidade':D.opportunities,dados:D.datasets,ferramentas:D.tools};
  const hrefs={'nova-oportunidade':'#oportunidade/',dados:'#base/',ferramentas:'#ferramentas/'};
  for(const entry of day){
   for(const item of entry.items||[]){
    const record=catalogs[entry.type].find(x=>x.id===item.id);
    assert(record,'missing '+entry.type+' record '+item.id);
-   const detail=item.detail||record.desc||record.summary||record.description||entry.detail||'';
+   const detail=record.summary||record.description||record.desc||item.detail||'';
    assert(detail,'missing individual description '+item.id);
-   assert(html.includes(detail),'individual description missing '+item.id);
+   const short=vm.runInContext('shortDesc',context)({summary:detail});
+   assert(html.includes(short),'individual description missing '+item.id);
    assert(html.includes(hrefs[entry.type]+item.id),'deep link missing '+item.id);
   }
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
@@ -51,3 +52,4 @@ test('mobile sticky header is opaque and scripts have a fresh cache version',()=
  assert(index.includes('data/tools.js?v='+appVersion),'catalog and app assets should share a cache version');
  assert(index.includes('data/changelog.js?v='+appVersion),'homepage updates and catalog assets should share a cache version');
 });
+

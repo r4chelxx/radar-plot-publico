@@ -76,7 +76,7 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js
+          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js
           node scripts/test-editorial-pipeline.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
@@ -126,7 +126,7 @@ jobs:
         id: changes
         shell: bash
         run: |
-          if git diff --quiet -- data/opportunities.js data/datasets.js data/tools.js data/changelog.js; then
+          if git diff --quiet -- data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js data/changelog.js; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -139,10 +139,11 @@ jobs:
           node - <<'NODE'
           const fs=require('fs');
           let html=fs.readFileSync('index.html','utf8');
-          for(const part of ['opportunities','datasets','tools','changelog']){
+          for(const part of ['public-opportunities','datasets','sources','tools','changelog']){
             const rx=new RegExp('data/'+part+'[.]js[?]v=[^" ]+','g');
             html=html.replace(rx,'data/'+part+'.js?v=editorial-'+process.env.RUN_ID);
           }
+          html=html.replace(/(?:data|app)\.js\?v=[^" ]+/g,match=>match.replace(/\?v=.*/, '?v=editorial-'+process.env.RUN_ID));
           fs.writeFileSync('index.html',html);
           NODE
       - name: Validate editorial data
@@ -205,7 +206,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
-          git add data/opportunities.js data/datasets.js data/tools.js data/changelog.js intake/approved-publications.json index.html
+          git add data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js data/changelog.js intake/approved-publications.json index.html
           git commit -m "Editorial: publish verified records"
           git push origin "$branch"
           if pr_url=$(gh pr create --base main --head "$branch" --title "Radar editorial: approved publications ${{ github.run_id }}" --body "Only entries accepted by the combined approval manifest or status updates for existing expired opportunities. Validation, static UI, web-intake regression, Playwright browser tests and link audit passed in this publishing workflow. No unverified leads are promoted."); then
@@ -305,3 +306,4 @@ jobs:
               echo "- Resultado editorial: ZERO publicações novas nesta rodada. Não equivale a cumprimento da meta diária; investigar a fila de aprovação."
             fi
           } >> "$GITHUB_STEP_SUMMARY"
+
