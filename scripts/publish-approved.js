@@ -81,6 +81,7 @@ for(const entry of source.approved){
  if(proof.decision!=='approved'||!proof.reviewedBy||(automatedReview&&!machineValid)||(machinePolicy&&!machineValid)||boilerplateEvidence||!/^\d{4}-\d{2}-\d{2}$/.test(proof.reviewedAt||'')||!safeUrl(proof.officialUrl)||!proof.evidence||String(proof.evidence).length<25)throw Error('Missing item-level editorial verification: '+record.id);
  if(!record[rule.title]||!safeUrl(record[rule.field]))throw Error('Missing public record fields: '+record.id);
  if(new URL(proof.officialUrl).hostname!==new URL(record[rule.field]).hostname)throw Error('Official source does not match record: '+record.id);
+ if(category==='opportunities'&&(()=>{const u=new URL(record.rules);return /(^|\.)poynter\.org$/i.test(u.hostname)&&/^\/shop\/?$/i.test(u.pathname)})())throw Error('Opportunity source is a training directory, not an individual call: '+record.id);
  if(category==='opportunities'&&genericOpportunityTitle.test(String(record.title||'').trim()))throw Error('Opportunity requires a specific named program, not a generic application page: '+record.id);
  if(category==='opportunities'&&record.org&&!safeOrganization(record.org))throw Error('Opportunity organization field is not a valid organization name: '+record.id);
  if(category==='opportunities'&&(!record.deadlineStatus||!record.eligibility||!record.status))throw Error('Opportunity requires deadline status, eligibility and status: '+record.id);
