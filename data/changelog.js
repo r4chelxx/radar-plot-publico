@@ -4012,10 +4012,6 @@ window.RADAR_PARTS.changelog=[
     "type": "ferramentas",
     "title": "Guia GIJN/ICIJ de investigação com criptomoedas",
     "items": [
-      {
-        "id": "gijn-icij-crypto-investigation-guide",
-        "title": "GIJN / ICIJ — Guia para investigar criptomoedas"
-      }
     ],
     "detail": "Guia metodológico oficial, com técnicas de rastreamento de carteiras, APIs, verificação de atribuições e análise de fluxos financeiros. Pista verificada a partir de newsletter GIJN de julho."
   },
