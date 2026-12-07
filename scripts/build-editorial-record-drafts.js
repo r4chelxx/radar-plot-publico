@@ -186,7 +186,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.deadline=result.checks.deadline||null;
    record.deadlineStatus=record.deadline?'Prazo confirmado na fonte consultada; conferir horário e fuso no edital.':result.checks.rolling?'Fluxo contínuo confirmado na chamada; sem data final anunciada.':null;
    record.eligibility=record.scope?(/must (?:also )?be US citizens?|green card holders|\b(?:limited|restricted) to\b|\bonly\b|\bselect\b.{0,100}\bcountries\b/i.test(record.scope)?'restrita':'parcial'):null;
-   record.status=(record.deadline&&record.deadline>=todayBahia()||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
+   record.status=(record.deadline&&record.deadline>=todayBahia(new Date(generatedAt))||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
    record.rules=url;record.apply=url;
   }else if(result.category==='datasets'){
    const data=structured(audit,/dataset/i),formats=[data.encodingFormat,data.distribution?.encodingFormat].flat().filter(Boolean);

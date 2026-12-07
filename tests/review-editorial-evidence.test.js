@@ -56,7 +56,7 @@ try{
  item('academic-library-noise','tools',{pageTitle:'Academic Library',evidenceText:'Library catalog and research resources.',structuredData:[]})
  ]};
  fs.writeFileSync(queue,JSON.stringify(q));
- cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),queue,out],{encoding:'utf8'});
+ cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),queue,out,'2026-11-30T12:00:00Z'],{encoding:'utf8'});
  const result=JSON.parse(fs.readFileSync(out));
  assert.equal(result.records.find(x=>x.id==='grant').decision,'evidence_complete_for_record_draft');
  const taz=result.records.find(x=>x.id==='taz-rest-resilience');
@@ -114,7 +114,7 @@ try{
  candidates.push({id:'expired-call-rolling-footer',url:'https://awards.journalists.org/previous-award-categories',category:'opportunities',title:'Rules and Eligibility',status:'pending',audit:{pageTitle:'Rules and Eligibility',pageDescription:'The 2026 Online Journalism Awards are open to newsrooms and digital publishers. Submissions close on Thursday, May 21, 2026 at 11:59 p.m. EDT.',evidenceText:'The Online Journalism Awards are open to newsrooms of all types. Submissions close on Thursday, May 21, 2026 at 11:59 p.m. EDT. The Podcasting, Seriously Awards Fund supports independent audio professionals. The Fund accepts reimbursement applications on a rolling basis year-round.',httpStatus:200,contentType:'text/html; charset=utf-8',checkedAt:'2026-12-02T09:05:21.691Z'}});
  const queue=path.join(contentRoot,'queue.json'),out=path.join(contentRoot,'out.json');
  fs.writeFileSync(queue,JSON.stringify({candidates}));
- cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),queue,out]);
+ cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),queue,out,'2026-11-30T12:00:00Z']);
  const records=JSON.parse(fs.readFileSync(out,'utf8')).records;
  assert.equal(records.length,7);
  assert.ok(records.slice(0,3).every(x=>x.decision==='evidence_complete_for_record_draft'));
@@ -129,3 +129,4 @@ try{
  assert.equal(expiredCall.checks.rolling,false);
  console.log('Documentation and dated journalism calls accepted; articles and conferences rejected');
 }finally{fs.rmSync(contentRoot,{recursive:true,force:true})}
+

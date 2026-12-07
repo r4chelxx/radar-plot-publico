@@ -6,7 +6,7 @@ const fs=require('node:fs');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
-const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):v&&typeof v==='object'?Object.values(v).map(flat).join(' '):String(v||'');
 const genericOpportunityTitle=/^(?:how to apply|about(?: the fellowship)?|application(?: faq)?|faq|frequently asked questions|apply now)$/i;
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
@@ -130,7 +130,8 @@ function deadlineDates(text,confirmedCall=false){
   return text.split(/(?<=[.!?])\s+/).some(sentence=>forms.some(form=>sentence.includes(form))&&cues.test(sentence)&&(confirmedCall&&/^(?:the\s+)?(?:deadline|closing date|prazo(?: final)?)\s*(?::|is\b|[-–—])/i.test(sentence.trim())||/(apply|application|grant|fellowship|scholarship|submit|submission|entry|entries|inscri[cç][oõ]|candidatura|bolsa|edital)/i.test(sentence)));
  });
 }
-function review(c){
+function review(c,asOf=new Date()){
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(asOf);
  const a=c.audit||{}, docs=a.structuredData||[], raw=[a.pageDescription||'',a.evidenceText||'',flat(docs)].filter(Boolean).join(' ').replace(/\s+/g,' ').trim();
  const months={jan:'january',feb:'february',mar:'march',apr:'april',jun:'june',jul:'july',aug:'august',sep:'september',sept:'september',oct:'october',nov:'november',dec:'december'};
  const text=raw.toLowerCase().replace(/\b([ap])\.m\./g,'$1m').replace(/\b(jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\.?\s+(?=\d)/g,(_,m)=>months[m]+' '),title=String(a.pageTitle||c.title||'').toLowerCase();
@@ -206,7 +207,9 @@ function review(c){
 }
 function main(){
 const q=JSON.parse(fs.readFileSync(queuePath,'utf8'));
-const records=(q.candidates||[]).filter(c=>c.status==='pending'&&c.audit).map(review);
+const asOf=process.argv[4]?new Date(process.argv[4]):new Date();
+if(Number.isNaN(asOf.valueOf()))throw Error('Invalid review reference date');
+const records=(q.candidates||[]).filter(c=>c.status==='pending'&&c.audit).map(c=>review(c,asOf));
 const counts={};for(const x of records)counts[x.decision]=(counts[x.decision]||0)+1;
 const categoryCounts={};for(const x of records)categoryCounts[x.category]=(categoryCounts[x.category]||0)+1;
 const out={generatedAt:new Date().toISOString(),policy:'Evidence-based category triage. Missing license is recorded as unknown when not found; complete means draft eligibility only, never approval or publication.',counts,categoryCounts,records};
