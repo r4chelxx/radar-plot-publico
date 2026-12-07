@@ -19,7 +19,7 @@ jobs:
           node-version: '22'
       - name: Start local LibreTranslate
         run: |
-          docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt libretranslate/libretranslate:latest
+          docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt,de,it libretranslate/libretranslate@sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401
           ready=false
           for attempt in $(seq 1 120); do
             if curl -fsS http://127.0.0.1:5000/languages > /tmp/radar-translation-languages.json; then ready=true; break; fi

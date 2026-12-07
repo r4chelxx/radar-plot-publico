@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "decisions": [
+    {
+      "id": "auto-57f153e70b70f988",
+      "category": "tools",
+      "url": "https://r-spatial.org/book/",
+      "decision": "removed-from-approval",
+      "reason": "A fonte é um livro sobre ciência de dados espaciais, não uma ferramenta de software.",
+      "reviewedAt": "2026-12-07"
+    }
+  ]
+}

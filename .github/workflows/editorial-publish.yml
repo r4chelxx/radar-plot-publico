@@ -88,9 +88,20 @@ jobs:
         run: node --test tests/automated-publication.test.js
       - name: Test cumulative daily publication target
         run: node --test tests/daily-publication-target.test.js
+      - name: Start local translation service when no provider is configured
+        if: github.event_name != 'pull_request' && vars.RADAR_TRANSLATION_URL == ''
+        timeout-minutes: 12
+        run: |
+          docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt,de,it libretranslate/libretranslate@sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401
+          ready=false
+          for attempt in $(seq 1 120); do
+            if curl -fsS http://127.0.0.1:5000/languages > /tmp/radar-translation-languages.json; then ready=true; break; fi
+            sleep 5
+          done
+          if [ "$ready" != true ]; then docker logs --tail 100 radar-translation; exit 1; fi
       - name: Prepare combined approved manifest from fresh evidence drafts
         env:
-          RADAR_TRANSLATION_URL: ${{ vars.RADAR_TRANSLATION_URL }}
+          RADAR_TRANSLATION_URL: ${{ vars.RADAR_TRANSLATION_URL || 'http://127.0.0.1:5000' }}
           RADAR_TRANSLATION_API_KEY: ${{ secrets.RADAR_TRANSLATION_API_KEY }}
         shell: bash
         run: |

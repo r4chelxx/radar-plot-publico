@@ -40,3 +40,7 @@ test('English source evidence can produce a Portuguese publication through the c
   assert.match(ctx.window.RADAR_PARTS.tools[0].desc,/A ferramenta oferece/);assert.equal(translated.drafts.approved[0].review.evidence,evidence);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+test('low confidence detection does not rewrite or publish a possibly unsupported language',async()=>{
+ const request=async()=>({ok:true,json:async()=>({detectedLanguage:{language:'en',confidence:35},translatedText:'Uma tradução não confiável que não deve ser publicada.'})});
+ const r=await translateDrafts(input,{endpoint:'https://translation.example/',request});assert.equal(r.summary.failed,1);assert.deepEqual(r.drafts.drafts[0].recordDraft,input.drafts[0].recordDraft);assert.match(r.summary.failures[0].reason,/confidence/);
+});

@@ -24,6 +24,7 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
     const json=await res.json(),translation=json.translatedText,detected=String(json.detectedLanguage?.language||'').toLowerCase();
     if(typeof translation!=='string'||!translation.trim())throw Error('empty translation');
     if(!detected)throw Error('source language not detected');
+    if(Number.isFinite(json.detectedLanguage?.confidence)&&json.detectedLanguage.confidence<70)throw Error('source language detection confidence too low');
     if(/^pt(?:-|$)/.test(detected))continue;
     if(detected&&!/^pt(?:-|$)/.test(detected)&&translation.trim()===value.trim())throw Error('foreign text returned unchanged');
     if(JSON.stringify(protectedTokens(value))!==JSON.stringify(protectedTokens(translation)))throw Error('numbers or URLs changed');
