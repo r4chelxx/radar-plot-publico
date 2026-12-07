@@ -11,6 +11,8 @@ on:
       - 'scripts/publish-approved.js'
       - 'scripts/build-automated-publications.js'
       - 'scripts/translate-editorial-drafts.js'
+      - 'scripts/summarize-review-needed.js'
+      - 'tests/summarize-review-needed.test.js'
       - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
       - 'tests/merge-source-approvals.test.js'
@@ -30,6 +32,8 @@ on:
       - 'intake/approved-publications.json'
       - 'scripts/build-automated-publications.js'
       - 'scripts/translate-editorial-drafts.js'
+      - 'scripts/summarize-review-needed.js'
+      - 'tests/summarize-review-needed.test.js'
       - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
       - 'tests/merge-source-approvals.test.js'
@@ -80,7 +84,7 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js
+          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js
           node scripts/test-editorial-pipeline.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
@@ -133,12 +137,15 @@ jobs:
           NODE
       - name: Remove approvals rejected by the independent publication gate
         run: node scripts/filter-rejected-approvals.js /tmp/radar-combined-approved.json
-      - name: Preserve records awaiting editorial review
+      - name: Prepare privacy-safe pending review summary
+        if: always() && github.event_name != 'pull_request'
+        run: node scripts/summarize-review-needed.js /tmp/radar-combined-approved.json.review-needed.json /tmp/radar-review-summary.json
+      - name: Upload pending review counts
         if: always() && github.event_name != 'pull_request'
         uses: actions/upload-artifact@v4
         with:
-          name: radar-publication-review-needed-${{ github.run_id }}
-          path: /tmp/radar-combined-approved.json.review-needed.json
+          name: radar-publication-review-summary-${{ github.run_id }}
+          path: /tmp/radar-review-summary.json
           if-no-files-found: ignore
           retention-days: 30
       - name: Dry-run combined approved manifest without publishing
