@@ -1,25 +1,45 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
-{
-  "id": "auto-e47e7b91e10d58a9",
-  "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
-  "org": "Nieman Foundation for Journalism at Harvard",
-  "summary": "Inscrições internacionais encerradas em 1º de dezembro de 2026. Bolsa de pesquisa e projeto em inovação jornalística em Harvard; candidatos dos EUA seguem outro prazo.",
-  "type": "Fellowship",
-  "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
-  "themes": [
-    "Jornalismo",
-    "Inovação"
-  ],
-  "fit": 6,
-  "deadline": "2026-12-01",
-  "deadlineStatus": "Inscrições internacionais encerradas em 01/12/2026. Candidatos dos EUA têm prazo em 31/01/2027.",
-  "eligibility": "restrita",
-  "status": "encerrada",
-  "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
-  "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
-  "verified": "2026-12-04"
-},
+  {
+    "id": "auto-f69a2b7213eec40e",
+    "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls",
+    "org": "Global South Opportunities",
+    "summary": "The Pulitzer Center is accepting applications for its Gender Equality Grant, a funding opportunity supporting investigative, data-driven journalism focused on",
+    "type": "Grant",
+    "scope": "The opportunity is open to journalists worldwide, including: Freelance journalists Staff reporters Independent newsrooms Collaborative newsroom partnerships Cross-border investigative reporting teams The Pulitzer Center strongly encourages applications from journalists and media organizations representing diverse social, racial, ethnic, economic, and underrepresented communities. International applicants",
+    "themes": [
+      "Jornalismo investigativo",
+      "Gênero",
+      "Jornalismo"
+    ],
+    "fit": 7,
+    "deadline": "2026-12-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/",
+    "apply": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/"
+  },
+  {
+    "id": "auto-e47e7b91e10d58a9",
+    "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
+    "org": "Nieman Foundation for Journalism at Harvard",
+    "summary": "Inscrições internacionais encerradas em 1º de dezembro de 2026. Bolsa de pesquisa e projeto em inovação jornalística em Harvard; candidatos dos EUA seguem outro prazo.",
+    "type": "Fellowship",
+    "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
+    "themes": [
+      "Jornalismo",
+      "Inovação"
+    ],
+    "fit": 6,
+    "deadline": "2026-12-01",
+    "deadlineStatus": "Inscrições internacionais encerradas em 01/12/2026. Candidatos dos EUA têm prazo em 31/01/2027.",
+    "eligibility": "restrita",
+    "status": "encerrada",
+    "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+    "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+    "verified": "2026-12-04"
+  },
   {
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027: Applications Now Open",

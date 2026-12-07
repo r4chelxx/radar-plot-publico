@@ -1,142 +1,250 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
-{
-  "date": "2026-12-05",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-05",
-  "items": [
-    {
-      "id": "auto-200093c156771796",
-      "title": "TouchDesigner"
-    },
-    {
-      "id": "auto-53f6a5ac478d71b1",
-      "title": "Datylon"
-    }
-  ],
-  "detail": "Ferramentas TouchDesigner e Datylon: nomes e descrições revisados."
-}, 
-{
-  "date": "2026-12-04",
-  "type": "produto",
-  "title": "Seis bases do Sisagua revisadas",
-  "detail": "Descrições e limites de seis conjuntos do Sisagua foram conferidos no portal oficial. A língua da fonte não bloqueia o item; a geração de rascunhos de ferramenta não preenche lacunas com texto genérico."
-},
-{
-  "date": "2026-12-04",
-  "type": "produto",
-  "title": "Descrições de bases exibidas e publicação textual reforçada",
-  "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente e sem aviso genérico no lugar de limitações. O idioma da fonte não restringe a publicação."
-},
-{
-  "date": "2026-12-04",
-  "type": "ferramentas",
-  "title": "Três ferramentas de pesquisa digital incluídas",
-  "items": [
-    {
-      "id": "bellingcat-whatcms",
-      "title": "WhatCMS"
-    },
-    {
-      "id": "bellingcat-telemetrio",
-      "title": "Telemetrio"
-    },
-    {
-      "id": "bellingcat-bluesky-network-analyzer",
-      "title": "Bluesky Network Analyzer"
-    }
-  ],
-  "detail": "WhatCMS, Telemetrio e Bluesky Network Analyzer foram verificados nos serviços de origem, com escopo e limites descritos nas fichas."
-},
-{
-  "date": "2026-12-04",
-  "type": "ferramentas",
-  "title": "Três ferramentas de imagem, mapas e evidências incluídas",
-  "items": [
-    {
-      "id": "bellingcat-imagej",
-      "title": "ImageJ"
-    },
-    {
-      "id": "bellingcat-openhistoricalmap",
-      "title": "OpenHistoricalMap"
-    },
-    {
-      "id": "bellingcat-uwazi",
-      "title": "Uwazi"
-    }
-  ],
-  "detail": "ImageJ, OpenHistoricalMap e Uwazi foram conferidos nas páginas oficiais e descritos com usos e limites verificáveis."
-},
-{
-  "date": "2026-12-04",
-  "type": "ferramentas",
-  "title": "Três ferramentas de verificação e geolocalização incluídas",
-  "items": [
-    {
-      "id": "bellingcat-exiftool",
-      "title": "ExifTool"
-    },
-    {
-      "id": "bellingcat-tiktok-date-extract",
-      "title": "Bellingcat TikTok Date Extract"
-    },
-    {
-      "id": "bellingcat-quick-geolocation-search",
-      "title": "Quick Geolocation Search"
-    }
-  ],
-  "detail": "ExifTool, Bellingcat TikTok Date Extract e Quick Geolocation Search foram conferidos nas páginas de uso e descritos com limites concretos."
-},
-{
-  "date": "2026-12-04",
-  "type": "nova-oportunidade",
-  "title": "Chamada internacional Nieman-Berkman Klein revisada",
-  "items": [
-    {
-      "id": "auto-e47e7b91e10d58a9",
-      "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional"
-    }
-  ],
-  "detail": "Candidatura internacional encerrada em 01/12/2026, conforme regras da Nieman Foundation."
-}, 
+  {
+    "date": "2026-12-05",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-05",
+    "items": [
+      {
+        "id": "auto-f69a2b7213eec40e",
+        "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls."
+  },
+  {
+    "date": "2026-12-05",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-05",
+    "items": [
+      {
+        "id": "auto-200093c156771796",
+        "title": "TouchDesigner"
+      },
+      {
+        "id": "auto-53f6a5ac478d71b1",
+        "title": "Datylon"
+      }
+    ],
+    "detail": "Ferramentas TouchDesigner e Datylon: nomes e descrições revisados."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "produto",
+    "title": "Seis bases do Sisagua revisadas",
+    "detail": "Descrições e limites de seis conjuntos do Sisagua foram conferidos no portal oficial. A língua da fonte não bloqueia o item; a geração de rascunhos de ferramenta não preenche lacunas com texto genérico."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "produto",
+    "title": "Descrições de bases exibidas e publicação textual reforçada",
+    "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente e sem aviso genérico no lugar de limitações. O idioma da fonte não restringe a publicação."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "ferramentas",
+    "title": "Três ferramentas de pesquisa digital incluídas",
+    "items": [
+      {
+        "id": "bellingcat-whatcms",
+        "title": "WhatCMS"
+      },
+      {
+        "id": "bellingcat-telemetrio",
+        "title": "Telemetrio"
+      },
+      {
+        "id": "bellingcat-bluesky-network-analyzer",
+        "title": "Bluesky Network Analyzer"
+      }
+    ],
+    "detail": "WhatCMS, Telemetrio e Bluesky Network Analyzer foram verificados nos serviços de origem, com escopo e limites descritos nas fichas."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "ferramentas",
+    "title": "Três ferramentas de imagem, mapas e evidências incluídas",
+    "items": [
+      {
+        "id": "bellingcat-imagej",
+        "title": "ImageJ"
+      },
+      {
+        "id": "bellingcat-openhistoricalmap",
+        "title": "OpenHistoricalMap"
+      },
+      {
+        "id": "bellingcat-uwazi",
+        "title": "Uwazi"
+      }
+    ],
+    "detail": "ImageJ, OpenHistoricalMap e Uwazi foram conferidos nas páginas oficiais e descritos com usos e limites verificáveis."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "ferramentas",
+    "title": "Três ferramentas de verificação e geolocalização incluídas",
+    "items": [
+      {
+        "id": "bellingcat-exiftool",
+        "title": "ExifTool"
+      },
+      {
+        "id": "bellingcat-tiktok-date-extract",
+        "title": "Bellingcat TikTok Date Extract"
+      },
+      {
+        "id": "bellingcat-quick-geolocation-search",
+        "title": "Quick Geolocation Search"
+      }
+    ],
+    "detail": "ExifTool, Bellingcat TikTok Date Extract e Quick Geolocation Search foram conferidos nas páginas de uso e descritos com limites concretos."
+  },
+  {
+    "date": "2026-12-04",
+    "type": "nova-oportunidade",
+    "title": "Chamada internacional Nieman-Berkman Klein revisada",
+    "items": [
+      {
+        "id": "auto-e47e7b91e10d58a9",
+        "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional"
+      }
+    ],
+    "detail": "Candidatura internacional encerrada em 01/12/2026, conforme regras da Nieman Foundation."
+  },
   {
     "date": "2026-12-03",
     "type": "ferramentas",
     "title": "32 ferramentas incluídas; Copernicus Browser atualizado",
     "items": [
-      {"id": "bellingcat-zeeschuimer", "title": "Zeeschuimer"},
-      {"id": "bellingcat-gpsjam", "title": "GPSJam"},
-      {"id": "bellingcat-kartaview", "title": "KartaView"},
-      {"id": "bellingcat-hugin", "title": "Hugin"},
-      {"id": "bellingcat-distill", "title": "Distill.io"},
-      {"id": "bellingcat-google-flood-hub", "title": "Google Flood Hub"},
-      {"id": "kit-apache-superset", "title": "Apache Superset"},
-      {"id": "kit-flowmap-blue", "title": "FlowmapBlue"},
-      {"id": "kit-timemapper", "title": "TimeMapper"},
-      {"id": "kit-ushahidi", "title": "Ushahidi"},
-      {"id": "kit-documentcloud", "title": "DocumentCloud"},
-      {"id": "kit-excalibur", "title": "Excalibur"},
-      {"id": "bellingcat-flightradar24", "title": "Flightradar24"},
-      {"id": "bellingcat-flightaware", "title": "FlightAware"},
-      {"id": "bellingcat-publicwww", "title": "PublicWWW"},
-      {"id": "bellingcat-blender", "title": "Blender"},
-      {"id": "bellingcat-global-forest-watch", "title": "Global Forest Watch"},
-      {"id": "kit-airtable", "title": "Airtable"},
-      {"id": "kit-db-browser-sqlite", "title": "DB Browser for SQLite"},
-      {"id": "kit-deepnote", "title": "Deepnote"},
-      {"id": "kit-graph-commons", "title": "Graph Commons"},
-      {"id": "bellingcat-google-lens", "title": "Google Lens"},
-      {"id": "bellingcat-meta-content-library", "title": "Meta Content Library"},
-      {"id": "kit-google-data-gif-maker", "title": "Google Data GIF Maker"},
-      {"id": "kit-timeline-storyteller", "title": "Timeline Storyteller"},
-      {"id": "kit-datahub-cloud", "title": "DataHub Cloud"},
-      {"id": "kit-csv-fingerprint", "title": "CSV Fingerprint"},
-      {"id": "kit-geonetwork", "title": "GeoNetwork opensource"},
-      {"id": "bellingcat-chronotrains", "title": "Chronotrains"},
-      {"id": "bellingcat-deepfake-o-meter", "title": "DeepFake-O-Meter"},
-      {"id": "bellingcat-aqueduct-water-risk-atlas", "title": "Aqueduct Water Risk Atlas"},
-      {"id": "bellingcat-eia-global-environmental-crime-tracker", "title": "EIA Global Environmental Crime Tracker"}
+      {
+        "id": "bellingcat-zeeschuimer",
+        "title": "Zeeschuimer"
+      },
+      {
+        "id": "bellingcat-gpsjam",
+        "title": "GPSJam"
+      },
+      {
+        "id": "bellingcat-kartaview",
+        "title": "KartaView"
+      },
+      {
+        "id": "bellingcat-hugin",
+        "title": "Hugin"
+      },
+      {
+        "id": "bellingcat-distill",
+        "title": "Distill.io"
+      },
+      {
+        "id": "bellingcat-google-flood-hub",
+        "title": "Google Flood Hub"
+      },
+      {
+        "id": "kit-apache-superset",
+        "title": "Apache Superset"
+      },
+      {
+        "id": "kit-flowmap-blue",
+        "title": "FlowmapBlue"
+      },
+      {
+        "id": "kit-timemapper",
+        "title": "TimeMapper"
+      },
+      {
+        "id": "kit-ushahidi",
+        "title": "Ushahidi"
+      },
+      {
+        "id": "kit-documentcloud",
+        "title": "DocumentCloud"
+      },
+      {
+        "id": "kit-excalibur",
+        "title": "Excalibur"
+      },
+      {
+        "id": "bellingcat-flightradar24",
+        "title": "Flightradar24"
+      },
+      {
+        "id": "bellingcat-flightaware",
+        "title": "FlightAware"
+      },
+      {
+        "id": "bellingcat-publicwww",
+        "title": "PublicWWW"
+      },
+      {
+        "id": "bellingcat-blender",
+        "title": "Blender"
+      },
+      {
+        "id": "bellingcat-global-forest-watch",
+        "title": "Global Forest Watch"
+      },
+      {
+        "id": "kit-airtable",
+        "title": "Airtable"
+      },
+      {
+        "id": "kit-db-browser-sqlite",
+        "title": "DB Browser for SQLite"
+      },
+      {
+        "id": "kit-deepnote",
+        "title": "Deepnote"
+      },
+      {
+        "id": "kit-graph-commons",
+        "title": "Graph Commons"
+      },
+      {
+        "id": "bellingcat-google-lens",
+        "title": "Google Lens"
+      },
+      {
+        "id": "bellingcat-meta-content-library",
+        "title": "Meta Content Library"
+      },
+      {
+        "id": "kit-google-data-gif-maker",
+        "title": "Google Data GIF Maker"
+      },
+      {
+        "id": "kit-timeline-storyteller",
+        "title": "Timeline Storyteller"
+      },
+      {
+        "id": "kit-datahub-cloud",
+        "title": "DataHub Cloud"
+      },
+      {
+        "id": "kit-csv-fingerprint",
+        "title": "CSV Fingerprint"
+      },
+      {
+        "id": "kit-geonetwork",
+        "title": "GeoNetwork opensource"
+      },
+      {
+        "id": "bellingcat-chronotrains",
+        "title": "Chronotrains"
+      },
+      {
+        "id": "bellingcat-deepfake-o-meter",
+        "title": "DeepFake-O-Meter"
+      },
+      {
+        "id": "bellingcat-aqueduct-water-risk-atlas",
+        "title": "Aqueduct Water Risk Atlas"
+      },
+      {
+        "id": "bellingcat-eia-global-environmental-crime-tracker",
+        "title": "EIA Global Environmental Crime Tracker"
+      }
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos. A ficha InVID-WeVerify foi atualizada para apontar ao plugin mantido atualmente; a do Copernicus Browser reflete a sucessão do EO Browser."
   },
@@ -3960,14 +4068,6 @@ window.RADAR_PARTS.changelog=[
     "detail": "A fonte oficial manteve o fechamento em 14/10/2026 às 23h59 GMT; o registro foi movido de aberto para encerrado."
   },
   {
-    "date": "2026-10-14",
-    "type": "ferramentas",
-    "title": "Recuperado guia de análise de dados educacionais",
-    "items": [
-    ],
-    "detail": "Inclusão editorial recuperada do PR #96, pendente desde 11/10. E-book metodológico publicado em 2022, não é base de dados atualizada nem oportunidade de inscrição. URL oficial registrada; acesso automatizado ao PDF pode ser bloqueado pelo servidor."
-  },
-  {
     "date": "2026-10-12",
     "type": "dados",
     "title": "Telegram antivacina no Brasil e desertos de notícias na América Latina",
@@ -4006,14 +4106,6 @@ window.RADAR_PARTS.changelog=[
       }
     ],
     "detail": "O repositório institucional da Unicamp passa a ser acompanhado mensalmente para descoberta de dados, códigos e materiais de reprodutibilidade."
-  },
-  {
-    "date": "2026-10-11",
-    "type": "ferramentas",
-    "title": "Guia GIJN/ICIJ de investigação com criptomoedas",
-    "items": [
-    ],
-    "detail": "Guia metodológico oficial, com técnicas de rastreamento de carteiras, APIs, verificação de atribuições e análise de fluxos financeiros. Pista verificada a partir de newsletter GIJN de julho."
   },
   {
     "date": "2026-10-11",
@@ -4940,4 +5032,3 @@ window.RADAR_PARTS.changelog=[
     "detail": "GeoWhisperer, digga e DecryptAds foram adicionadas após descoberta na newsletter Indicator e verificação nas páginas oficiais, com limites de uso descritos."
   }
 ];
-
