@@ -57,7 +57,7 @@ test('catalog-compatible rolling calls and HTML datasets traverse review, drafti
   cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),root+'/queue.json',root+'/review.json']);
   const review=JSON.parse(fs.readFileSync(root+'/review.json'));
   assert.equal(review.records.find(x=>x.id==='unknown-date').decision,'pending_more_evidence');assert.equal(review.records.find(x=>x.id==='closed').decision,'pending_more_evidence');
-  const drafts=buildDrafts(q,review);assert.equal(drafts.drafts.length,3);
+  const drafts=buildDrafts(q,review);assert.equal(drafts.drafts.length,3,JSON.stringify({drafts:drafts.drafts.map(x=>x.id),eligible:review.records.filter(x=>x.decision==='evidence_complete_for_record_draft').map(x=>({id:x.id,category:x.category}))}));
   const rolling=drafts.drafts.find(x=>x.id==='rolling');assert.equal(rolling.recordDraft.deadline,null);assert(!rolling.missingFields.includes('deadline'));
   const html=drafts.drafts.find(x=>x.id==='html-data');assert.equal(html.recordDraft.api,null);assert.match(html.recordDraft.format,/HTML/);assert.deepEqual(html.missingFields,[]);
   const result=buildAutomaticPublications(drafts,{approved:[]});assert.equal(result.summary.automaticallyApproved,3);
