@@ -143,7 +143,7 @@ function review(c,asOf=new Date()){
  const ld=docs.map(x=>({type:flat(x['@type']).toLowerCase(),data:x}));
  const category=socialPostUrl(c.url)?'uncategorized':genericOpportunityTitle.test(title.trim())?'opportunities':inferCategory(c,text,title),checks={},missing=[];
  const datasetIndex=/^(?:data sources|data dictionary|our bulk data distributions)$/i.test(title.trim())||(()=>{try{const p=new URL(c.url||'').pathname.toLowerCase();return p==='/datasets/sources'||p==='/datasets/sources/'||p==='/reference'||p==='/reference/'}catch{return false}})();
- const hardStatus=(a.httpStatus===200&&/text\/html|application\/json/i.test(a.contentType||''))
+ const hardStatus=(a.httpStatus===200&&/^(?:text\/html|application\/xhtml\+xml|application\/json)(?:\s*;|$)/i.test(a.contentType||''))
   ||(c.verificationStatus==='official-web-search'&&String(c.sourceEvidence||'').length>=120&&Array.isArray(c.resourceLinks)&&c.resourceLinks.length>0);
  if(!hardStatus)missing.push('página primária acessível com conteúdo compatível');
  if(category==='opportunities'){

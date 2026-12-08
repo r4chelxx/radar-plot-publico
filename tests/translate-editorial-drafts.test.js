@@ -73,3 +73,25 @@ test('editing a translated field invalidates its cached proof and triggers trans
  await translateDrafts(first.drafts,{endpoint:'https://translation.example/',request});
  assert.equal(calls,2);
 });
+
+test('an XHTML software page traverses review, drafting, approval and the final publisher',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
+ const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
+ const now=new Date(),at=now.toISOString();
+ const candidate={id:'xhtml-product',category:'tools',url:'https://example.org/product',audit:{httpStatus:200,contentType:'application/xhtml+xml; charset=utf-8',checkedAt:at,pageTitle:'AtlasMap',pageDescription:'A ferramenta permite criar mapas interativos e realizar análise de dados em uma plataforma disponível online.',evidenceText:'AtlasMap is a mapping software for data analysis. Available on your phone or PC. A ferramenta permite criar mapas interativos e realizar análise de dados.',structuredData:[{'@type':'SoftwareApplication',name:'AtlasMap',applicationCategory:'Análise de dados',description:'A ferramenta permite criar mapas interativos e realizar análise de dados em uma plataforma disponível online.'}]}};
+ const review=reviewCandidate(candidate,now);
+ assert.equal(review.decision,'evidence_complete_for_record_draft');
+ const drafts=buildDrafts({candidates:[candidate]},{records:[review]},at);
+ const result=buildAutomaticPublications(drafts,{approved:[]},now);
+ assert.equal(result.summary.automaticallyApproved,1);
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-xhtml-flow-'));
+ try{
+  fs.mkdirSync(root+'/data');fs.mkdirSync(root+'/intake');
+  for(const part of ['tools','datasets','opportunities','changelog'])fs.writeFileSync(root+'/data/'+part+'.js','window.RADAR_PARTS.'+part+'=[];');
+  fs.writeFileSync(root+'/intake/approved-publications.json',JSON.stringify(result.manifest));
+  const published=JSON.parse(cp.execFileSync(process.execPath,[path.resolve('scripts/publish-approved.js')],{cwd:root,encoding:'utf8'}));
+  assert.equal(published.published,1,JSON.stringify(published.rejected));
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});

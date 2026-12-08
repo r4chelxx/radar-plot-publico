@@ -72,7 +72,7 @@ for(const entry of source.approved){
   const checkedAt=Date.parse(proof.checkedAt||''),age=Date.now()-checkedAt;
   const digest=crypto.createHash('sha256').update(String(proof.evidence||'')).digest('hex');
   machineValid=proof.reviewedBy==='Radar evidence gate v1'&&proof.reviewPolicyVersion==='radar-evidence-v1'
-   &&proof.decision==='approved'&&proof.sourceStatus===200&&/^text\/html\b/i.test(proof.contentType||'')
+   &&proof.decision==='approved'&&proof.sourceStatus===200&&/^(?:text\/html|application\/xhtml\+xml)(?:\s*;|$)/i.test(proof.contentType||'')
    &&Number.isFinite(checkedAt)&&age>=0&&(age<=24*60*60*1000||Boolean(historicalRecord))
    &&proof.reviewedAt===String(proof.checkedAt).slice(0,10)
    &&digest===proof.evidenceHash&&requiredChecks.length>0
@@ -153,7 +153,7 @@ for(const entry of source.approved){
  if(category==='tools'){
   const proofText=String(proof.evidence||'');
   if(!hasDocumentedToolFunction(proofText))throw Error('Tool evidence must describe a confirmed product function: '+record.id);
-  if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso)/i.test(proofText))throw Error('Tool evidence must record access, license or availability terms and limitations: '+record.id);
+  if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(proofText))throw Error('Tool evidence must record access, license or availability terms and limitations: '+record.id);
  }
  insertions[category].push(record);
  log.push({type:rule.type,id:record.id,title:record[rule.title],date:today,detail:proof.evidence});

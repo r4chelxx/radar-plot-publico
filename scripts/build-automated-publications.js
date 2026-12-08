@@ -64,7 +64,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
     ||/podcasts?\.apple\.com|open\.spotify\.com\/(?:show|episode)\/|substack\.com|buttondown\.(?:email|com)\/[^/]+\/archive\/|\/news\/|\/blog\/|\/events?/i.test(String(record.url||''));
    if(nonProduct||socialPostUrl(source.url)||socialPostUrl(record.url)||jlabPublicationPage(source.url)||jlabPublicationPage(record.url)||/creativework|series|podcast|newsletter/i.test(String(record.kind||''))){skipped.failedEvidenceChecks++;continue;}
    // Match the publisher's final gate: product wording alone cannot prove access or terms.
-   if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso|on your phone|mobile|\\bpc\\b)/i.test(excerpt)){skipped.failedEvidenceChecks++;continue;}
+   if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(excerpt)){skipped.failedEvidenceChecks++;continue;}
    if(!safeUrl(record.url)||String(record.desc).length<70){skipped.failedEvidenceChecks++;continue}
   }
   const sourceField=sourceFields[category],recordUrl=record[sourceField];
