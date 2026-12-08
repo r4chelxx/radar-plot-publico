@@ -4,6 +4,7 @@
 // it never grants publication approval.
 const fs=require('node:fs');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
+const {hasGenericToolIdentity}=require('./tool-publication-evidence');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
 
@@ -39,6 +40,8 @@ const excludedPath=/\/(?:blog|news|press|articles?|posts?|podcasts?|pitch|proces
 const excludedToolUrl=/(?:creativeapplications\.net(?:\/|$)|propublica\.org\/data(?:\/|$)|poynter\.org\/(?:shop|mediawise\/programs)(?:\/|$)|mailchimp\.com\/signup(?:\/|$)|indicator\.media(?:\/|$)|soxoj\.com\/?$|(?:www\.)?dw\.com\/|(?:www\.)?wired\.com\/story\/|(?:www\.)?reuters\.com\/|(?:www\.)?bbc\.com\/|(?:www\.)?theguardian\.com\/|(?:www\.)?apnews\.com\/|mediawiki\.org\/wiki\/(?:Moderator_Tools|Toolserver:)|wikidata\.org\/wiki\/(?:Special:NewItem|Wikidata:Tools\/))/i;
 const excludedToolContent=/\b(?:community of creative practitioners|critical making|published \d{2,}[,\d]* articles|membership plans?|research advisory|consulting services|course|training program|newsroom archive)\b/i;
 function toolIdentity(c,title,docs){
+ const audit=c.audit||{},profileText=[c.title||'',audit.pageTitle||'',audit.pageDescription||'',audit.evidenceText||'',flat(docs)].join(' ');
+ if(hasGenericToolIdentity({name:title,desc:profileText,url:audit.finalUrl||c.url},{evidence:profileText}))return false;
  if(jlabPublicationPage(c.url))return false;
  if(newsStoryPage(c)||editorialReportPage(c,title)||genericToolListing(c,title))return false;
  // A product mentioned inside a book, author profile or directory does not
