@@ -102,8 +102,12 @@ jobs:
           RADAR_DEPLOY_RETRIES: '8'
           RADAR_DEPLOY_DELAY_MS: '5000'
         run: |
-          cp intake/approved-publications.json /tmp/radar-pr-approved-publications.json
           git fetch origin main --depth=1
+          if ! git diff --quiet origin/main...HEAD -- data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js intake/approved-publications.json intake/publication-aliases.json; then
+            echo "Catalog or approval state changes are validated by PR checks and the live-site workflow after merge; the current deployment predates this proposed change."
+            exit 0
+          fi
+          cp intake/approved-publications.json /tmp/radar-pr-approved-publications.json
           git checkout --detach FETCH_HEAD
           RADAR_APPROVED_MANIFEST=/tmp/radar-pr-approved-publications.json node scripts/verify-published-records.js
       - name: Record health result
