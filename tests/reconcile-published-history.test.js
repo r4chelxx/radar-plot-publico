@@ -25,3 +25,14 @@ test('already published records receive an observation proof without a fake edit
  assert.equal(out.history.leads.x.editorialEvidence,null);
  assert.equal(out.summary.proofRefreshed,1);
 });
+
+
+test('shared documentation and API roots do not prove dataset publication',()=>{
+ const leads={dataset:{url:'https://example.org/dataset',editorialStatus:'unverified'},docs:{url:'https://example.org/docs',editorialStatus:'unverified'},api:{url:'https://example.org/api',editorialStatus:'unverified'}};
+ const catalogs={datasets:[{id:'d1',url:leads.dataset.url,docs:leads.docs.url,api:leads.api.url}]};
+ const result=reconcileHistory({leads},catalogs);
+ assert.equal(result.summary.markedPublished,1);
+ assert.equal(result.history.leads.dataset.editorialStatus,'published');
+ assert.equal(result.history.leads.docs.editorialStatus,'unverified');
+ assert.equal(result.history.leads.api.editorialStatus,'unverified');
+});

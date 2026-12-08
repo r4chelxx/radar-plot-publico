@@ -54,3 +54,22 @@ test('does not translate stale published approvals but still processes fresh evi
  const r=await translateDrafts({approved},{endpoint:'https://translation.example/',request,now,publishedIds:new Set(['tools:old','tools:fresh'])});
  assert.equal(r.summary.skippedPublished,1);assert.equal(calls,2);assert.equal(r.drafts.approved[0].record.desc,approved[0].record.desc);assert.equal(r.summary.translated,2);
 });
+
+test('short public fields are translated and a second pass preserves translation proof',async()=>{
+ const source={drafts:[{id:'short',category:'opportunities',recordDraft:{scope:'Journalists worldwide'}}]};
+ let calls=0;
+ const request=async()=>{calls++;return {ok:true,json:async()=>({detectedLanguage:{language:'en'},translatedText:'Jornalistas de todo o mundo'})}};
+ const first=await translateDrafts(source,{endpoint:'https://translation.example/',request});
+ assert.equal(first.drafts.drafts[0].recordDraft.scope,'Jornalistas de todo o mundo');
+ const second=await translateDrafts(first.drafts,{endpoint:'https://translation.example/',request});
+ assert.deepEqual(second.drafts.drafts[0].translation,first.drafts.drafts[0].translation);
+ assert.equal(calls,1);
+});
+test('editing a translated field invalidates its cached proof and triggers translation again',async()=>{
+ let calls=0;
+ const request=async()=>{calls++;return {ok:true,json:async()=>({detectedLanguage:{language:'en'},translatedText:'Jornalistas de todo o mundo'})}};
+ const first=await translateDrafts({drafts:[{category:'opportunities',recordDraft:{scope:'Journalists worldwide'}}]},{endpoint:'https://translation.example/',request});
+ first.drafts.drafts[0].recordDraft.scope='Reporters worldwide';
+ await translateDrafts(first.drafts,{endpoint:'https://translation.example/',request});
+ assert.equal(calls,2);
+});

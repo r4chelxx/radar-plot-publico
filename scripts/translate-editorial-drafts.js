@@ -22,7 +22,9 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
   const original=draft.recordDraft||draft.record||{}, proposed={...original},sourceHashes={},outputHashes={};let changed=false;
   try{
    for(const field of prose[draft.category]||[]){
-    const value=original[field];if(typeof value!=='string'||value.trim().length<35)continue;
+    const value=original[field];if(typeof value!=='string'||!value.trim())continue;
+    const prior=draft.translation;
+    if(prior?.status==='translated'&&prior.target==='pt'&&prior.outputHashes?.[field]===digest(value)&&prior.sourceHashes?.[field]){sourceHashes[field]=prior.sourceHashes[field];outputHashes[field]=prior.outputHashes[field];continue;}
     const res=await request(target,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:value,source:'auto',target:'pt',format:'text',...(apiKey?{api_key:apiKey}:{})}),signal:AbortSignal.timeout(timeout)});
     if(!res.ok)throw Error('translation HTTP '+res.status);
     const json=await res.json(),translation=json.translatedText,detected=String(json.detectedLanguage?.language||'').toLowerCase();
@@ -35,7 +37,7 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
     proposed[field]=translation;sourceHashes[field]=digest(value);outputHashes[field]=digest(translation);changed ||= translation!==value;
    }
    if(draft.recordDraft)draft.recordDraft=proposed;else draft.record=proposed;
-   draft.translation={status:changed?'translated':'unchanged',target:'pt',provider:'configured LibreTranslate-compatible endpoint',sourceHashes,outputHashes};
+   draft.translation={status:changed||Object.keys(outputHashes).length?'translated':'unchanged',target:'pt',provider:'configured LibreTranslate-compatible endpoint',sourceHashes,outputHashes};
    summary[changed?'translated':'unchanged']++;
   }catch(error){
    draft.translation={status:'needs_review',target:'pt',reason:String(error.message||error).slice(0,160)};
