@@ -242,7 +242,10 @@ if(fs.existsSync(publicOpportunitiesPath)){
   return next;
  });
  const ids=new Set(kept.map(x=>x.id));
- const additions=insertions.opportunities.filter(x=>!ids.has(x.id)).map(sanitize);
+ // Repair missing public entries that passed verification in this run, including
+ // previously published records. Do not count restoration as a new finding.
+ const approvedExisting=source.approved.filter(x=>x.category==='opportunities'&&approvedIds.has(x.record?.id)&&current.has(x.record.id)).map(x=>({...x.record,status:current.get(x.record.id).status})).filter(record=>{try{assertPublicationContent('opportunities',record);return true;}catch{return false;}});
+ const additions=[...insertions.opportunities,...approvedExisting].filter(x=>{if(ids.has(x.id))return false;ids.add(x.id);return true;}).map(sanitize);
  if(additions.length||JSON.stringify(existing)!==JSON.stringify(kept))
   fs.writeFileSync(publicOpportunitiesPath,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify([...additions,...kept],null,2)+';\n');
 }

@@ -48,7 +48,7 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
 }
 function publishedCatalogIds(){
  const vm=require('node:vm'),context={window:{RADAR_PARTS:{}}},ids=new Set();vm.createContext(context);
- for(const category of ['opportunities','datasets','tools']){const path='data/'+category+'.js';if(!fs.existsSync(path))continue;
+ for(const category of ['opportunities','datasets','tools']){const path=category==='opportunities'&&fs.existsSync('data/public-opportunities.js')?'data/public-opportunities.js':'data/'+category+'.js';if(!fs.existsSync(path))continue;
   vm.runInContext(fs.readFileSync(path,'utf8'),context,{filename:path});
   for(const record of context.window.RADAR_PARTS[category]||[])if(record.id)ids.add(category+':'+record.id);
  }

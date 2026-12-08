@@ -13,5 +13,12 @@ test('newly approved opportunities reach the public catalog without private fiel
   const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);vm.runInContext(fs.readFileSync(root+'/data/public-opportunities.js','utf8'),ctx);
   const published=ctx.window.RADAR_PARTS.opportunities;assert.equal(published.length,1);assert.equal(published[0].id,record.id);assert.equal(published[0].summary,record.summary);assert.equal(published[0].fit,undefined);assert.equal(published[0].eligibility,undefined);assert.equal(published[0].privateNote,undefined);
   assert.equal(run().published,0);
+  fs.writeFileSync(root+'/data/public-opportunities.js','window.RADAR_PARTS.opportunities=[];');
+  assert.equal(run().published,0);
+  const restored={window:{RADAR_PARTS:{}}};vm.createContext(restored);vm.runInContext(fs.readFileSync(root+'/data/public-opportunities.js','utf8'),restored);
+  assert.equal(restored.window.RADAR_PARTS.opportunities.length,1);
+  assert.equal(restored.window.RADAR_PARTS.opportunities[0].id,record.id);
+  assert.equal(restored.window.RADAR_PARTS.opportunities[0].fit,undefined);
+  assert.equal(restored.window.RADAR_PARTS.opportunities[0].privateNote,undefined);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
