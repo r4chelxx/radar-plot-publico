@@ -224,7 +224,15 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.api=distribution.contentUrl||distribution.url||resource?.url||null;
    if(result.checks.webAccess&&!record.api)record.format='HTML — tabela pública consultável na página oficial';
    record.docs=url;
-   record.limitations=[...new Set(text.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600)||null;
+   const limitationEvidence=[...new Set(text.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600);
+   // A documented gap in the captured primary page is useful to readers, but
+   // must not be phrased as a claim that the underlying dataset has no limits.
+   const limitationGap='No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.';
+   record.limitations=limitationEvidence||(
+    audit.httpStatus===200&&/^text\/html\b/i.test(audit.contentType||'')&&result.checks.datasetSignal&&result.checks.directResource&&result.checks.coverage
+     ?limitationGap
+     :null
+   );
    const checkedDate=new Date(audit.checkedAt||'');
    record.lastChecked=Number.isFinite(checkedDate.getTime())?todayBahia(checkedDate):null;
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
