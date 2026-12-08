@@ -195,6 +195,7 @@ jobs:
             intake/historical-editorial-batch.md
             intake/lead-history-delta.json
             intake/lead-history-next.json
+            intake/publication-history-reconciliation.json
             intake/approved-publications-next.json
             intake/auto-editorial-decisions.json
             intake/historical-decisions-merged.json

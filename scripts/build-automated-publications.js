@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 // Convert only fresh, category-complete evidence drafts into machine-verified approvals.
-const fs=require('node:fs'),crypto=require('node:crypto');
+const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),path=require('node:path');
 const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
@@ -24,13 +24,27 @@ const complete=value=>value!=null&&value!==''&&(!Array.isArray(value)||value.len
 const safeOrganization=value=>{const name=String(value||'').trim();return name.length>0&&name.length<=120&&/^[A-ZÀ-Þ]/u.test(name)&&!/^(?:that|which|who|this|these|those)\b/i.test(name)&&!/(?:will assume|must assume|can apply|should apply|is open to|are open to)\b/i.test(name)};
 function jlabPublicationPage(value){try{const u=new URL(value),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}}
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
+function readPublishedOpportunityCatalogs(dir='data'){
+ const records=[],ids=new Set(),urls=new Set();
+ for(const file of ['opportunities.js','public-opportunities.js']){
+  const filePath=path.join(dir,file);if(!fs.existsSync(filePath))continue;
+  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
+  vm.runInContext(fs.readFileSync(filePath,'utf8'),context,{filename:filePath});
+  for(const record of context.window.RADAR_PARTS.opportunities||[]){
+   const url=canonical(record.rules||record.apply||record.url);
+   if(record.id&&ids.has(record.id)||url&&urls.has(url))continue;
+   records.push(record);if(record.id)ids.add(record.id);if(url)urls.add(url);
+  }
+ }
+ return records;
+}
 function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),publishedOpportunities=[]){
  const localDay=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(now);
  const automaticEnabled=process.env.RADAR_ENABLE_AUTOMATIC_PUBLICATION!=='false';
  const manualItems=Array.isArray(manual.approved)?manual.approved:[];
  if(!automaticEnabled)return {manifest:{schemaVersion:1,policy:'Manual approvals only while automatic publication is under reconstruction.',approved:manualItems},summary:{manualApproved:manualItems.length,automaticallyApproved:0,byCategory:{opportunities:0,datasets:0,tools:0},skipped:{automaticPublicationDisabled:true}}};
- const knownIds=new Set(manualItems.map(x=>x.record?.id).filter(Boolean));
- const knownUrls=new Set(manualItems.map(x=>canonical(x.record?.url||x.record?.rules)).filter(Boolean));
+ const knownIds=new Set([...manualItems.map(x=>x.record?.id),...publishedOpportunities.map(x=>x.id)].filter(Boolean));
+ const knownUrls=new Set([...manualItems.map(x=>canonical(x.record?.url||x.record?.rules)),...publishedOpportunities.map(x=>canonical(x.url||x.rules))].filter(Boolean));
  const retained=[];
  const retain=(draft,reason)=>{const record=draft.recordDraft||{},source=draft.source||{};if(knownIds.has(record.id)||knownUrls.has(canonical(record.url||record.rules)))return;retained.push({reason,retainedAt:now.toISOString(),entry:{category:draft.category,record,source,review:{officialUrl:source.url,checkedAt:source.checkedAt,evidence:draft.evidence?.sourceExcerpt||'',evidenceChecks:draft.evidence?.checks||{}}}});};
  const approved=[],skipped={notDraft:0,staleSource:0,missingFields:0,failedEvidenceChecks:0,duplicate:0};
@@ -88,12 +102,11 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
 if(require.main===module){
  const [draftPath,manualPath,outPath]=process.argv.slice(2);
  if(!draftPath||!manualPath||!outPath)throw Error('Usage: build-automated-publications.js DRAFTS MANUAL_MANIFEST OUTPUT');
- let published=[];
- if(fs.existsSync('data/opportunities.js')){const vm=require('node:vm'),ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);vm.runInContext(fs.readFileSync('data/opportunities.js','utf8'),ctx);published=ctx.window.RADAR_PARTS.opportunities||[];}
+ const published=readPublishedOpportunityCatalogs();
  const result=buildAutomaticPublications(JSON.parse(fs.readFileSync(draftPath,'utf8')),JSON.parse(fs.readFileSync(manualPath,'utf8')),new Date(),published);
  fs.writeFileSync(outPath,JSON.stringify(result.manifest,null,2)+'\n');
  fs.writeFileSync(outPath+'.review-needed.json',JSON.stringify(result.reviewNeeded||{schemaVersion:1,records:[]},null,2)+'\n');
  console.log(JSON.stringify(result.summary));
 }
-module.exports={buildAutomaticPublications};
+module.exports={buildAutomaticPublications,readPublishedOpportunityCatalogs};
 
