@@ -37,7 +37,8 @@ function reconcileHistory(history,catalogs,observedAt=new Date().toISOString()){
 }
 function readCatalogs(dir='data'){
  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
- for(const file of ['opportunities.js','datasets.js','tools.js'])vm.runInContext(fs.readFileSync(require('node:path').join(dir,file),'utf8'),context);
+ const opportunityFile=fs.existsSync(require('node:path').join(dir,'public-opportunities.js'))?'public-opportunities.js':'opportunities.js';
+ for(const file of [opportunityFile,'datasets.js','tools.js'])vm.runInContext(fs.readFileSync(require('node:path').join(dir,file),'utf8'),context);
  return context.window.RADAR_PARTS;
 }
 if(require.main===module){
