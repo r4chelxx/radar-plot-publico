@@ -26,3 +26,12 @@ test('daily workflow reloads the confirmed remote queue rather than the main che
  assert.match(step,/git show FETCH_HEAD:intake\/editorial-queue\.json/);
  assert.doesNotMatch(step,/node scripts\/load-persisted-editorial-queue\.js intake\/editorial-queue\.json/);
 });
+
+
+test('daily persistence copies every local dependency of its temporary review scripts',()=>{
+ const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');
+ const step=yaml.split('      - name: Persist candidates on radar-state branch')[1]?.split('      - name: Reload current persisted editorial queue')[0]||'';
+ for(const script of ['lead-identity','lead-category','editorial-page-evidence','html-scripts','editorial-text','structured-lead-metadata','tool-publication-evidence']){
+  assert.match(step,new RegExp('cp scripts/'+script+'\\.js /tmp/'+script+'\\.js'));
+ }
+});
