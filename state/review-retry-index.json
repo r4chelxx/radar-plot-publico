@@ -23,9 +23,18 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-08T19:58:27.398Z",
+      "lastSeen": "2026-12-08T20:22:06.555Z",
       "kinds": [
         "evidence"
+      ]
+    },
+    {
+      "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+      "category": "tools",
+      "firstSeen": "2026-12-08T20:22:06.555Z",
+      "lastSeen": "2026-12-08T20:22:06.555Z",
+      "kinds": [
+        "translation"
       ]
     }
   ]
