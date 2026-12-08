@@ -179,10 +179,11 @@ function review(c,asOf=new Date()){
   const d=ld.find(x=>/dataset/.test(x.type))?.data;
   if(/\/indicator\//i.test(c.url||'')&&/^(?:world bank open data|open data|data catalog)$/i.test(title)&&!d?.name)missing.push('nome específico do indicador ausente na página inspecionada');
   const distribution=d?.distribution;
+  const distributions=[].concat(distribution||[]).filter(x=>x&&typeof x==='object');
   checks.datasetSignal=!!d||/(dataset|data catalog|open data|dados abertos|base de dados|microdata|microdados|data portal)/i.test(title+' '+text);
   const fileFormat=/\.(?:csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
   const linkedResource=(a.resourceLinks||[]).some(x=>{const u=String(x.url||'');return fileFormat.test(u)||((/\/(?:api|download|dataset|datasets|data)(?:\/|$)/i.test(u)||/^https:\/\/api\./i.test(u))&&/download|dataset|data|api/i.test(String(x.label||'')));});
-  checks.directResource=!!(distribution&&/https?:\/\//i.test(flat(distribution)))||linkedResource;
+  checks.directResource=distributions.some(x=>/^https?:\/\//i.test(String(x.contentUrl||x.url||'')))||linkedResource;
   checks.webAccess=(a.tabularData||[]).some(x=>x.rows>=3&&x.columns>=2)&&!excludedPath.test(new URL(c.url).pathname);
   checks.directResource=checks.directResource||checks.webAccess;
   checks.format=!!(distribution&&/(csv|json|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt|api)/i.test(flat(distribution)))||/\b(csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/i.test(text)||(a.resourceLinks||[]).some(x=>fileFormat.test(String(x.url||'')));

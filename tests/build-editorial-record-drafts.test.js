@@ -124,3 +124,18 @@ test('tool descriptions do not repeat a limitation already present in the source
  const result=buildDrafts({candidates:[candidate]},review,'2026-12-08T12:00:00Z');
  assert.equal(result.drafts[0].recordDraft.desc,description);
 });
+
+test('multiple Dataset distributions carry download formats and named geography through drafting',()=>{
+ const at='2026-12-08T12:00:00Z';
+ const c={id:'multi',category:'datasets',url:'https://example.org/data',audit:{pageTitle:'Global municipal data',httpStatus:200,contentType:'text/html',checkedAt:at,evidenceText:'A dataset covering global municipal observations for 2025. The dataset does not include private services.',structuredData:[{'@type':'Dataset',name:'Global municipal data',description:'Annual municipal observations covering global public services.',publisher:{name:'Statistics Institute'},temporalCoverage:'2025',spatialCoverage:{'@type':'Place',name:'Brazil'},distribution:[{'@type':'DataDownload',contentUrl:'https://example.org/data.csv',encodingFormat:'text/csv'}]}]}};
+ const review=reviewCandidate(c,new Date(at));
+ assert.equal(review.checks.directResource,true);
+ const draft=buildDrafts({candidates:[c]},{records:[review]},at).drafts[0];
+ assert.ok(draft);
+ assert.equal(draft.recordDraft.api,'https://example.org/data.csv');
+ assert.equal(draft.recordDraft.format,'text/csv');
+ assert.equal(draft.recordDraft.geoUnit,'Brazil');
+ assert.equal(draft.missingFields.includes('api'),false);
+ assert.equal(draft.missingFields.includes('format'),false);
+ assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,1);
+});
