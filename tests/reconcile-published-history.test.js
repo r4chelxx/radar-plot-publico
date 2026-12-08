@@ -25,8 +25,6 @@ test('already published records receive an observation proof without a fake edit
  assert.equal(out.history.leads.x.editorialEvidence,null);
  assert.equal(out.summary.proofRefreshed,1);
 });
-
-
 test('shared documentation and API roots do not prove dataset publication',()=>{
  const leads={dataset:{url:'https://example.org/dataset',editorialStatus:'unverified'},docs:{url:'https://example.org/docs',editorialStatus:'unverified'},api:{url:'https://example.org/api',editorialStatus:'unverified'}};
  const catalogs={datasets:[{id:'d1',url:leads.dataset.url,docs:leads.docs.url,api:leads.api.url}]};
@@ -36,7 +34,6 @@ test('shared documentation and API roots do not prove dataset publication',()=>{
  assert.equal(result.history.leads.docs.editorialStatus,'unverified');
  assert.equal(result.history.leads.api.editorialStatus,'unverified');
 });
-
 test('readCatalogs uses the public opportunity catalog that the site serves',()=>{
  const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-live-catalog-'));
@@ -46,6 +43,6 @@ test('readCatalogs uses the public opportunity catalog that the site serves',()=
   fs.writeFileSync(path.join(dir,'datasets.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.datasets=[];');
   fs.writeFileSync(path.join(dir,'tools.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.tools=[];');
   const catalogs=require('../scripts/reconcile-published-history').readCatalogs(dir);
-  assert.deepEqual(catalogs.opportunities.map(x=>x.id),['visible']);
+  assert.deepEqual([...catalogs.opportunities.map(x=>x.id)],['visible']);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
