@@ -6,7 +6,7 @@ const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const file of files)vm.runInContext(fs.readFileSync(path.join(process.cwd(),file),"utf8"),ctx,{filename:file});
 const D=ctx.window.RADAR_PARTS;
 const {collectCatalogLinks}=require("./collect-catalog-links");
-const {interleaveByHost,classify,withHistory,shouldRetry}=require("./link-audit-policy");
+const {mapByHost,interleaveByHost,classify,withHistory,shouldRetry}=require("./link-audit-policy");
 const unique=interleaveByHost(collectCatalogLinks(D)),results=[];
 let previous={results:[]};
 try{previous=JSON.parse(fs.readFileSync("audit/link-audit-latest.json","utf8"))}catch{}
@@ -25,6 +25,8 @@ async function request(url,variant=0){
    const checked=validateArcgisPayload(payload);
    return{status:r.status,finalUrl:r.url,error:checked.valid?null:checked.reason,serviceError:!checked.valid,serviceMessage:checked.message};
   }
+  // Headers are sufficient outside ArcGIS; release unused bodies and sockets.
+  if(r.body)await r.body.cancel();
   return{status:r.status,finalUrl:r.url,error:null};
  }catch(e){return{status:null,finalUrl:null,error:e.name+":"+e.message,networkCode:e.cause?.code||null}}
  finally{clearTimeout(timer)}
@@ -46,7 +48,7 @@ async function check(x){
 }
 async function main(){
  const concurrency=12;
- for(let i=0;i<unique.length;i+=concurrency)results.push(...await Promise.all(unique.slice(i,i+concurrency).map(check)));
+ results.push(...await mapByHost(unique,check,concurrency));
  const counts={};for(const r of results)counts[r.class]=(counts[r.class]||0)+1;
  const persistentInconclusive=results.filter(x=>x.persistent);
  counts.persistentInconclusive=persistentInconclusive.length;
@@ -72,3 +74,4 @@ async function main(){
  if(results.some(x=>x.class==="broken"))process.exitCode=1;
 }
 main();
+
