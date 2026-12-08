@@ -15,6 +15,7 @@ test('generic page chrome and directory labels do not establish software functio
 test('generic software metadata, API mentions and documentation links do not prove a function',()=>{
   assert.equal(hasDocumentedToolFunction('A productivity application with API access and documentation. Features and capabilities are listed.'),false);
   assert.equal(hasDocumentedToolFunction('An interactive geospatial analysis and data visualization platform.'),true);
+  assert.equal(hasDocumentedToolFunction('The product lets users query public datasets and inspect source links.'),true);
 });
 
 test('function evidence supports Portuguese, Spanish and French descriptions',()=>{
