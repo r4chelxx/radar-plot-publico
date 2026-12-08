@@ -97,14 +97,16 @@ function inferCategory(c,text,title){
  return 'uncategorized';
 }
 function dateCandidates(text){
- const out=[],months={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
- for(const m of text.matchAll(/\b(20\d{2})[-/](0?[1-9]|1[0-2])[-/](0?[1-9]|[12]\d|3[01])\b/g))out.push(m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0'));
- for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])[./-](0?[1-9]|1[0-2])[./-](20\d{2})\b/g))out.push(m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0'));
- for(const m of text.matchAll(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(0?[1-9]|[12]\d|3[01])(?:st|nd|rd|th)?,?\s+(20\d{2})\b/gi))out.push(m[3]+'-'+String(months[m[1].toLowerCase()]).padStart(2,'0')+'-'+m[2].padStart(2,'0'));
- for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})\b/gi))out.push(m[3]+'-'+String(months[m[2].toLowerCase()]).padStart(2,'0')+'-'+m[1].padStart(2,'0'));
- const ptMonths={janeiro:1,fevereiro:2,março:3,marco:3,abril:4,maio:5,junho:6,julho:7,agosto:8,setembro:9,outubro:10,novembro:11,dezembro:12};
- for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])\s+de\s+(janeiro|fevereiro|março|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\s+de\s+(20\d{2})\b/gi))out.push(m[3]+'-'+String(ptMonths[m[2].toLowerCase()]).padStart(2,'0')+'-'+m[1].padStart(2,'0'));
- return [...new Set(out)].filter(d=>{const x=new Date(d+'T00:00:00Z');return !Number.isNaN(x.valueOf())&&x.toISOString().slice(0,10)===d});
+ const out=[];
+ // Normalize accents only for matching; these dates are never used as translated copy.
+ text=String(text||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const months={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12,janeiro:1,fevereiro:2,marco:3,abril:4,maio:5,junho:6,julho:7,agosto:8,setembro:9,outubro:10,novembro:11,dezembro:12,enero:1,febrero:2,marzo:3,mayo:5,junio:6,julio:7,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12,janvier:1,fevrier:2,mars:3,avril:4,mai:5,juin:6,juillet:7,aout:8,septembre:9,octobre:10,novembre:11,decembre:12};
+ const add=(year,month,day)=>{const d=year+'-'+String(month).padStart(2,'0')+'-'+String(day).padStart(2,'0');const x=new Date(d+'T00:00:00Z');if(!Number.isNaN(x.valueOf())&&x.toISOString().slice(0,10)===d)out.push(d)};
+ for(const m of text.matchAll(/\b(20\d{2})[-/](0?[1-9]|1[0-2])[-/](0?[1-9]|[12]\d|3[01])\b/g))add(m[1],m[2],m[3]);
+ for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])[./-](0?[1-9]|1[0-2])[./-](20\d{2})\b/g))add(m[3],m[2],m[1]);
+ for(const m of text.matchAll(/\b([a-z]+)\s+(0?[1-9]|[12]\d|3[01])(?:st|nd|rd|th)?,?\s+(20\d{2})\b/g))if(months[m[1]])add(m[3],months[m[1]],m[2]);
+ for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])(?:er)?\s+(?:de\s+)?([a-z]+)(?:\s+de)?\s+(20\d{2})\b/g))if(months[m[2]])add(m[3],months[m[2]],m[1]);
+ return [...new Set(out)];
 }
 function actionableOpportunity(title,text){
  const noun=/\b(grants?|fellowships?|funding|scholarships?|journalism awards?|awards?|prizes?|contests?|competitions?|bolsas?|editais|edital|financiamento|premia[cç][aã]o|pr[eê]mios?|concursos?|mentorship|mentoria|journalism training|reporting workshop|journalism internship|journalism residency|pitches|pitch|convocatorias?|becas?|subvenciones?|premios?|bourses?|subventions?|concours|prix)\b/i;
@@ -114,21 +116,24 @@ function actionableOpportunity(title,text){
  return (noun.test(title||'')&&(action.test(text||'')||pitchAction.test(text||'')))||sentences.some(s=>noun.test(s)&&(action.test(s)||pitchAction.test(s)));
 }
 function structuredDeadline(docs){
- const fields=['applicationDeadline','closingDate','validThrough','deadline','endDate'];
+ // Event end dates and general validity dates do not prove an application deadline.
+ const fields=['applicationDeadline','closingDate','deadline'];
  for(const item of docs||[])for(const field of fields){
-  const value=item?.[field];
-  const values=Array.isArray(value)?value:[value];
-  for(const candidate of values){const match=String(candidate||'').match(/\b20\d{2}[-/]\d{1,2}[-/]\d{1,2}\b/);if(match)return match[0].replaceAll('/','-');}
+  const values=Array.isArray(item?.[field])?item[field]:[item?.[field]];
+  for(const value of values){const match=String(value||'').match(/\b20\d{2}[-/]\d{1,2}[-/]\d{1,2}\b/);if(match){const parsed=dateCandidates(match[0]);if(parsed.length)return parsed[0];}}
  }
  return null;
 }
 function deadlineDates(text,confirmedCall=false){
- const cues=/(?:deadline|prazo(?: final)?\s*:|closing date|enter by|entries?[^.!?]{0,70}(?:close|due|deadline)|submissions?[^.!?]{0,70}(?:close|due|deadline)|applications?[^.!?]{0,70}(?:clos(?:e|es|ed)|until|by)|application period[^.!?]{0,70}(?:ends?|closes?)|apply by|submit by|prazo[^.!?]{0,70}(?:até|final)|inscri[cç][oõ]es?[^.!?]{0,70}até)/i;
- return dateCandidates(text).filter(date=>{
-  const months=['january','february','march','april','may','june','july','august','september','october','november','december'],ptMonths=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],month=months[Number(date.slice(5,7))-1],ptMonth=ptMonths[Number(date.slice(5,7))-1],day=String(Number(date.slice(8))),year=date.slice(0,4);
-  const forms=[date,date.replaceAll('-','/'),date.slice(8)+'/'+date.slice(5,7)+'/'+date.slice(0,4),String(Number(date.slice(8)))+'/'+String(Number(date.slice(5,7)))+'/'+date.slice(0,4),month+' '+day+', '+year,day+' '+month+' '+year,day+' de '+ptMonth+' de '+year];
-  return text.split(/(?<=[.!?])\s+/).some(sentence=>forms.some(form=>sentence.includes(form))&&cues.test(sentence)&&(confirmedCall&&/^(?:the\s+)?(?:deadline|closing date|prazo(?: final)?)\s*(?::|is\b|[-–—])/i.test(sentence.trim())||/(apply|application|grant|fellowship|scholarship|submit|submission|entry|entries|inscri[cç][oõ]|candidatura|bolsa|edital)/i.test(sentence)));
- });
+ const cues=/(?:deadline|prazo(?: final)?\s*:|closing date|enter by|entries?[^.!?]{0,70}(?:close|due|deadline)|submissions?[^.!?]{0,70}(?:close|due|deadline)|applications?[^.!?]{0,70}(?:clos(?:e|es|ed)|until|by)|application period[^.!?]{0,70}(?:ends?|closes?)|apply by|submit by|prazo[^.!?]{0,70}(?:até|final)|inscri[cç][oõ]es?[^.!?]{0,70}até|fecha l[ií]mite|plazo (?:de (?:inscripci[oó]n|postulaci[oó]n)|final)|(?:postulaciones|inscripciones)[^.!?]{0,70}(?:hasta|cierran)|date limite (?:de (?:candidature|d['’]inscription)|pour (?:postuler|candidater))|candidatures?[^.!?]{0,70}(?:jusqu['’]au|cl[oô]tur))/i;
+ const callTerms=/(apply|application|grant|fellowship|scholarship|submit|submission|entry|entries|inscri[cç][oõ]|candidatura|bolsa|edital|postulaci[oó]n|postulaciones|inscripci[oó]n|inscripciones|convocatoria|candidature|candidater|postuler)/i;
+ const dates=[];
+ for(const sentence of text.split(/(?<=[.!?])\s+/)){
+  if(!cues.test(sentence))continue;
+  const standalone=confirmedCall&&/^(?:the\s+)?(?:deadline|closing date|prazo(?: final)?)\s*(?::|is\b|[-–—])/i.test(sentence.trim());
+  if(standalone||callTerms.test(sentence))dates.push(...dateCandidates(sentence));
+ }
+ return [...new Set(dates)];
 }
 function review(c,asOf=new Date()){
  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(asOf);
@@ -162,7 +167,7 @@ function review(c,asOf=new Date()){
   const extractedEligibility=a.structuredEvidence?.eligibilityExplicit===true&&String(a.structuredEvidence.eligibility||'').trim().length>=20;
   const applicantCanApply=/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}\b(?:can|may)\s+(?:apply|enter|participate|submit)\b|\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}\b(?:podem|poderão)\s+(?:se candidatar|se inscrever|participar|enviar)\b/i.test(text);
   checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|pueden postular|pueden participar|abiert[oa] a|ouvert(?:e)? aux|peuvent candidater)\b/i.test(text)||applicantCanApply||extractedEligibility;
-  if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas/i.test(text))missing.push('chamada explicitamente encerrada');
+  if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas|(?:postulaciones|inscripciones)\s+cerradas|candidatures?\s+(?:closes?|ferm[eé]es?)/i.test(text))missing.push('chamada explicitamente encerrada');
   if(!checks.callSignal)missing.push('chamada de financiamento/bolsa identificável');
   // A separate rolling program in a page footer cannot reopen a call whose
   // only explicit submission deadline has already passed.

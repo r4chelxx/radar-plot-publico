@@ -62,8 +62,8 @@ try{
  const taz=result.records.find(x=>x.id==='taz-rest-resilience');
  assert.equal(taz.decision,'evidence_complete_for_record_draft');
  assert.equal(taz.checks.eligibility,true);
- assert.equal(result.records.find(x=>x.id==='structured-deadline').decision,'evidence_complete_for_record_draft');
- assert.equal(result.records.find(x=>x.id==='structured-deadline').checks.deadline,'2099-12-31');
+ assert.equal(result.records.find(x=>x.id==='structured-deadline').decision,'pending_more_evidence');
+ assert.equal(result.records.find(x=>x.id==='structured-deadline').checks.deadline,null);
  assert.equal(result.records.find(x=>x.id==='primary-page-deadline').decision,'evidence_complete_for_record_draft');
  assert.equal(result.records.find(x=>x.id==='primary-page-deadline').checks.deadline,'2027-01-03');
  assert.equal(result.records.find(x=>x.id==='fake-grant').decision,'pending_more_evidence');
