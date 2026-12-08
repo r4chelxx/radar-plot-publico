@@ -7,7 +7,7 @@ function summarize(input){
  const counts={};
  for(const row of input.records||[]){
   const category=['opportunities','datasets','tools'].includes(row.entry?.category)?row.entry.category:'other';
-  const reason=/translat|tradu[çc]/i.test(String(row.reason||''))?'translation':/explicit editorial rejection/i.test(String(row.reason||''))?'editorial_rejection':'other_review';
+  const reason=/translat|tradu[çc]/i.test(String(row.reason||''))?'translation':/explicit editorial rejection/i.test(String(row.reason||''))?'editorial_rejection':/stale draft evidence/i.test(String(row.reason||''))?'stale_source':/incomplete draft fields/i.test(String(row.reason||''))?'missing_fields':/invalid draft organization/i.test(String(row.reason||''))?'organization_evidence':'other_review';
   const key=category+':'+reason;counts[key]=(counts[key]||0)+1;
  }
  return {schemaVersion:1,total:Object.values(counts).reduce((a,b)=>a+b,0),counts};

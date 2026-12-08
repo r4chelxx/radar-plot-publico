@@ -146,9 +146,10 @@ async function inspect(lead,options={}){
  const retryPath='intake/review-retry-index.json';
  const retryIndex=fs.existsSync(retryPath)?require('./review-retry-index').validate(JSON.parse(fs.readFileSync(retryPath,'utf8'))):{items:[]};
  const retryIds=new Set(retryIndex.items.map(x=>x.id));
+ const retryCategories=new Map(retryIndex.items.map(x=>[x.id,x.category]));
  const matchedRetryIds=new Set(Object.keys(previous?.leads||{}).filter(id=>retryIds.has(id)));
  for(const item of input.leads||[]){try{const id=require('./lead-identity').identity(item.url).id;if(retryIds.has(id))matchedRetryIds.add(id)}catch{}}
- const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{rotate:true,retryIds});
+ const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{rotate:true,retryIds,retryCategories});
  const selected=backlog.selected;
  const selectionFallback=false;
  const results=[];

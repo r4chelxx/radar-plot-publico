@@ -49,7 +49,11 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   if(x.category==='datasets'&&(/^(?:skip to main content|related changes|what links here|dados abertos|datasets?\s*\(\d[\d,.]*\)|research group|in[ií]cio|home|data sources|data dictionary|our bulk data distributions)$/i.test(title)||/mediawiki\.org\/wiki\/Special:/i.test(url)||/opensanctions\.org\/datasets\/sources\/?|opensanctions\.org\/reference\/?/i.test(url)||/#content$/i.test(url)))return true;
   return false;
  }
- const actionable=all.filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
+ const retryCategories=options.retryCategories instanceof Map?options.retryCategories:new Map();
+ const actionable=all.map(x=>{
+  const category=retryCategories.get(x.id);
+  return (!x.category||x.category==='uncategorized')&&['opportunities','datasets','tools'].includes(category)?{...x,category}:x;
+ }).filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
 // First visit every historical lead; retries and recurring checks follow afterwards.
  const inspectedAnchor=x=>{
   if(!isArchivedOpportunity(x))return x.lastInspectedAt;
@@ -96,7 +100,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  // in history and rotate on later runs without wasting HTML requests or slots.
  const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
- const translationRetry=eligibleReady.filter(retryDue).slice(0,Math.min(30,Math.floor(cap/4)));
+ const translationRetry=eligibleReady.filter(retryDue).slice(0,Math.min(30,Math.max(1,Math.floor(cap/4))));
  const reservedFirst=cap>=18?[...new Map([...translationRetry,...googleNewsReserve].map(item=>[item.id,item])).values()].slice(0,cap):translationRetry;
  const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
