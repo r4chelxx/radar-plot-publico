@@ -9,3 +9,7 @@ test('accepts accented and multilingual calls without matching unrelated word fr
  for(const title of ['Prêmio de jornalismo investigativo','Convocatoria para periodistas','Beca de periodismo de datos','Appel à candidatures pour journalistes','Bourse de journalisme international','A reporting toolkit for journalists'])assert.equal(isRelevant(title),true,title);
  assert.equal(isRelevant('A landmark ruling on the toolshed industry'),false);
 });
+
+test('accepts prize, award and competition announcements from monitored feeds',()=>{
+ for(const title of ['Journalism Award 2027','Investigative Reporting Prize','Data Journalism Competition'])assert.equal(isRelevant(title),true,title);
+});

@@ -7,12 +7,8 @@ const {canonical}=identityModule;
 import relevance from './public-feed-relevance.js';
 const {isRelevant}=relevance;
 // Removed Journalism.co.uk endpoint after repeatable HTTP 404; retain source in catalog for manual review.
-const feeds=[
- {name:'GIJN',url:'https://gijn.org/feed/',fallback:'https://gijn.org/'},
- {name:'Data Is Plural',url:'https://www.data-is-plural.com/feed.xml'},
- {name:'Nieman Lab',url:'https://www.niemanlab.org/feed/'},
- {name:'The Fix Media',url:'https://thefix.media/feed/',fallback:'https://thefix.media/'}
-];
+import feedSources from './public-feed-sources.js';
+const feeds=feedSources.feeds;
 const decode=s=>String(s||'').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").trim();
 const pick=(xml,tag)=>{const m=xml.match(new RegExp('<(?:[\\w-]+:)?'+tag+'(?:\\s[^>]*)?>([\\s\\S]*?)<\\/(?:[\\w-]+:)?'+tag+'>','i'));return m?decode(m[1]):''};
 // Official publisher homepage fallback only when RSS is blocked or missing.
