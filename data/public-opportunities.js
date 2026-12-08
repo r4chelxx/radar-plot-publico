@@ -1,24 +1,5 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
-window.RADAR_PARTS.opportunities=[
-  {
-    "id": "auto-af617f7cd9e07ba7",
-    "title": "RSF Berlin Fellowship Program",
-    "org": "Reporters Without Borders",
-    "summary": "Repórteres Sem Fronteiras (RSF) A Alemanha vai mais uma vez convidar jornalistas de países com restrição de liberdade de imprensa e informação para Berlim para seu programa anual de bolsas.",
-    "type": "Fellowship",
-    "themes": [
-      "Meio ambiente",
-      "Jornalismo investigativo",
-      "Jornalismo"
-    ],
-    "scope": "Jornalistas que operam em áreas perigosas",
-    "deadline": "2026-12-15",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-    "status": "aberta",
-    "rules": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
-    "apply": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/"
-  },
-  {
+window.RADAR_PARTS.opportunities=[  {
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027: Applications Now Open",
     "org": "Reporters Without Borders (RSF) Germany",
