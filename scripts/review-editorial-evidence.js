@@ -80,7 +80,7 @@ function inferCategory(c,text,title){
  if(documentation&&toolIdentity(c,title,c.audit?.structuredData||[])&&toolFunction(text,c.audit?.structuredData||[]))return 'tools';
  if(excluded.test(surface)||excludedPath.test(pathname))return 'uncategorized';
  const supplied=['opportunities','tools','datasets'].includes(c.category)?c.category:null;
- if(supplied==='tools')return (!excludedToolUrl.test(url)&&!excludedToolContent.test(text)&&toolIdentity(c,title,c.audit?.structuredData||[]))?'tools':'uncategorized';
+ if(supplied==='tools')return (!excludedToolUrl.test(url)&&!excludedToolContent.test(title)&&toolIdentity(c,title,c.audit?.structuredData||[]))?'tools':'uncategorized';
  if(supplied==='opportunities'&&c.verificationStatus==='official-web-search')return 'opportunities';
  if(supplied)return supplied;
  const opportunity=actionableOpportunity(title,text);
@@ -93,7 +93,7 @@ function inferCategory(c,text,title){
  if(dataset&&dataAccess&&!datasetNoise)return 'datasets';
  const tool=toolIdentity(c,title,c.audit?.structuredData||[]);
  const productFunction=toolFunction(text,c.audit?.structuredData||[]);
- if(tool&&productFunction&&!excludedToolUrl.test(url)&&!excludedToolContent.test(text)&&!excludedPath.test(new URL(url||'https://invalid.local').pathname))return 'tools';
+ if(tool&&productFunction&&!excludedToolUrl.test(url)&&!excludedToolContent.test(title)&&!excludedPath.test(new URL(url||'https://invalid.local').pathname))return 'tools';
  return 'uncategorized';
 }
 function dateCandidates(text){

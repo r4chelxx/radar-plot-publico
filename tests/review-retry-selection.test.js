@@ -34,3 +34,8 @@ test('rotation does not reinspect a retry candidate before its daily interval',(
  const lead={url,id,title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review',pageStatus:'html-fetched',lastInspectedAt:'2026-12-08T09:00:00Z'};
  assert.equal(selectBacklog({leads:{[id]:lead}},[],30,now,{rotate:true,retryIds:new Set([id])}).selected.length,0);
 });
+test('a malformed inspection timestamp does not strand a candidate indefinitely',()=>{
+ const now=new Date('2026-12-08T12:00:00Z'),url='https://example.org/invalid-timestamp',id=identity(url).id;
+ const lead={url,id,title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review',pageStatus:'html-fetched',lastInspectedAt:'invalid'};
+ assert.equal(selectBacklog({leads:{[id]:lead}},[],30,now,{retryIds:new Set([id])}).selected.length,1);
+});
