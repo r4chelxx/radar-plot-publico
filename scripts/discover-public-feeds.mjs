@@ -6,6 +6,8 @@ import identityModule from './lead-identity.js';
 const {canonical}=identityModule;
 import relevance from './public-feed-relevance.js';
 const {isRelevant}=relevance;
+import htmlModule from './public-feed-html.js';
+const {extractHtmlLeads}=htmlModule;
 // Removed Journalism.co.uk endpoint after repeatable HTTP 404; retain source in catalog for manual review.
 import feedSources from './public-feed-sources.js';
 const feeds=feedSources.feeds;
@@ -15,22 +17,8 @@ const pick=(xml,tag)=>{const m=xml.match(new RegExp('<(?:[\\w-]+:)?'+tag+'(?:\\s
 async function homepageFallback(feed){
  const r=await fetch(feed.fallback,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'text/html'}});
  if(!r.ok)throw Error('Homepage HTTP '+r.status);
- const html=(await r.text()).slice(0,1000000),found=[];
- const host=new URL(feed.fallback).hostname.replace(/^www\./,'');
- for(const m of html.matchAll(/<a\b([^>]*?)>([\s\S]*?)<\/a>/gi)){
-  const href=m[1].match(/\bhref\s*=\s*["']([^"']+)["']/i)?.[1];
-  if(!href)continue;
-  const title=decode(m[2]).replace(/\s+/g,' ').slice(0,220);
-  if(!isRelevant(title))continue;
-  try{
-   const u=new URL(href,feed.fallback);
-   if(u.hostname.replace(/^www\./,'')!==host)continue;
-   const url=canonical(u.toString());
-   if(!found.some(x=>x.url===url))found.push({url,title,category:'uncategorized',sourceName:feed.name});
-  }catch{}
-  if(found.length>=40)break;
- }
- return found;
+ const html=(await r.text()).slice(0,1000000);
+ return extractHtmlLeads({html,baseUrl:feed.fallback,sourceName:feed.name});
 }
 const leads=[],health=[];
 for(const feed of feeds){
@@ -38,6 +26,12 @@ for(const feed of feeds){
   const response=await fetch(feed.url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'application/rss+xml,application/atom+xml,application/xml,text/xml'}});
   if(!response.ok)throw Error('HTTP '+response.status);
   const xml=(await response.text()).slice(0,1000000);
+  if(feed.mode==='official-html-directory'){
+   const found=extractHtmlLeads({html:xml,baseUrl:response.url||feed.url,sourceName:feed.name});
+   leads.push(...found);
+   health.push({source:feed.name,status:'ok',mode:'official-html-directory',items:found.length,coverageStatus:found.length?'partial':'no-relevant-items'});
+   continue;
+  }
   const blocks=[...xml.matchAll(/<(item|entry)(?:\s[^>]*)?>([\s\S]*?)<\/\1>/gi)].slice(0,40);
   let count=0;
   for(const [,kind,body] of blocks){
