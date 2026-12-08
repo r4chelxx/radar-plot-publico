@@ -97,7 +97,7 @@ test('preserves an explicitly attributed lowercase brand in the Taz fellowship o
   const checkedAt='2026-11-30T18:21:15.117Z';
   const text='The Rest & Resilience Fellowship 2027. Journalists at risk from abroad can apply for the program. The fellowship has been held by the taz Panter Foundation annually since 2015. The call for applications is now open for 2027. Application deadline: December 6, 2026, at 11:59 p.m. (CET). The newsroom describes a collaborative environment for its staff.';
   const candidate={id,category:'opportunities',status:'pending',title:'Rest & Resilience Fellowship 2027',url,audit:{finalUrl:url,httpStatus:200,contentType:'text/html; charset=utf-8',checkedAt,pageTitle:'Call for Applications — The Rest & Resilience Fellowship 2027 | taz.de',pageDescription:text,evidenceText:text,structuredData:[],structuredEvidence:{title:'Call for Applications — The Rest & Resilience Fellowship 2027',description:text,organization:'the taz Panter Foundation',deadline:'2026-12-06',eligibility:'Journalists at risk from abroad can apply for the program.',eligibilityExplicit:true,status:'aberta',sourceType:'Offer'},resourceLinks:[],tabularData:[]}};
-  const review=reviewCandidate(candidate);
+  const review=reviewCandidate(candidate,new Date(checkedAt));
   assert.equal(review.decision,'evidence_complete_for_record_draft');
   const draft=buildDrafts({candidates:[candidate]},{records:[review]},checkedAt);
   assert.equal(draft.drafts[0].recordDraft.org,'The taz Panter Foundation');
@@ -105,4 +105,58 @@ test('preserves an explicitly attributed lowercase brand in the Taz fellowship o
   assert.deepEqual(draft.drafts[0].missingFields,[]);
   const publication=buildAutomaticPublications(draft,{approved:[]},new Date(checkedAt));
   assert.equal(publication.summary.automaticallyApproved,1);
+});
+
+
+test('preserves multilingual applicant scope and nationality restrictions in drafts',()=>{
+ const {eligibilityScope}=require('../scripts/build-editorial-record-drafts');
+ for(const text of ['Periodistas pueden postular de cualquier medio. Deben ser de nacionalidad colombiana.','Les journalistes peuvent candidater. Ils doivent être de nationalité française.']){
+  const scope=eligibilityScope(text);
+  assert.ok(scope,text);
+  assert.match(scope,/nacionalidad|nationalité/);
+ }
+});
+
+test('tool descriptions do not repeat a limitation already present in the source description',()=>{
+ const description='A tool for data analysis and interactive maps. Requires an account.';
+ const candidate={id:'tool-dedup',url:'https://example.org/tool',audit:{pageTitle:'Map software',pageDescription:description,evidenceText:description,httpStatus:200,contentType:'text/html',checkedAt:'2026-12-08T12:00:00Z',structuredData:[]}};
+ const review={records:[{id:candidate.id,category:'tools',decision:'evidence_complete_for_record_draft',publicationReady:false,checks:{productSignal:true,function:true,access:true}}]};
+ const result=buildDrafts({candidates:[candidate]},review,'2026-12-08T12:00:00Z');
+ assert.equal(result.drafts[0].recordDraft.desc,description);
+});
+
+test('multiple Dataset distributions carry download formats and named geography through drafting',()=>{
+ const at='2026-12-08T12:00:00Z';
+ const c={id:'multi',category:'datasets',url:'https://example.org/data',audit:{pageTitle:'Global municipal data',httpStatus:200,contentType:'text/html',checkedAt:at,evidenceText:'A dataset covering global municipal observations for 2025. The dataset does not include private services.',structuredData:[{'@type':'Dataset',name:'Global municipal data',description:'Annual municipal observations covering global public services.',publisher:{name:'Statistics Institute'},temporalCoverage:'2025',spatialCoverage:{'@type':'Place',name:'Brazil'},distribution:[{'@type':'DataDownload',contentUrl:'https://example.org/data.csv',encodingFormat:'text/csv'}]}]}};
+ const review=reviewCandidate(c,new Date(at));
+ assert.equal(review.checks.directResource,true);
+ const draft=buildDrafts({candidates:[c]},{records:[review]},at).drafts[0];
+ assert.ok(draft);
+ assert.equal(draft.recordDraft.api,'https://example.org/data.csv');
+ assert.equal(draft.recordDraft.format,'text/csv');
+ assert.equal(draft.recordDraft.geoUnit,'Brazil');
+ assert.equal(draft.missingFields.includes('api'),false);
+ assert.equal(draft.missingFields.includes('format'),false);
+ assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,1);
+});
+
+test('SoilGrids keeps documented uncertainty, paused API and raster resolution through approval',()=>{
+ const at='2026-12-07T01:19:41.972Z';
+ const text='SoilGrids provides global soil maps. The outputs of SoilGrids are global soil property maps at six standard depth intervals at a spatial resolution of 250 meters. Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. Unfortunately, we are currently experiencing issues with the REST API for SoilGrids, and have decided to temporarily pause the service. It is still under active development (beta stage). WebDAV: download the complete global maps in VRT format. Last updated on 2025-12-18.';
+ const c={id:'soilgrids',category:'datasets',url:'https://docs.isric.org/globaldata/soilgrids/index.html',audit:{httpStatus:200,contentType:'text/html',checkedAt:at,pageTitle:'SoilGrids global dataset',pageDescription:'Global soil property maps at 250 meters with uncertainty estimates.',evidenceText:text,structuredData:[],resourceLinks:[{url:'https://files.isric.org/soilgrids/latest/data/',label:'Official SoilGrids data files'}]}};
+ const r=reviewCandidate(c,new Date(at)),drafts=buildDrafts({candidates:[c]},{records:[r]},at),d=drafts.drafts[0];
+ assert.deepEqual(d.missingFields,[]);
+ assert.equal(d.recordDraft.org,'ISRIC');
+ assert.match(d.recordDraft.limitations,/temporarily pause/);
+ assert.match(d.recordDraft.limitations,/prediction interval/);
+ assert.match(d.recordDraft.granularity,/250 meters/);
+ assert.doesNotMatch(d.recordDraft.frequency,/2025-12-18/);
+ assert.equal(buildAutomaticPublications(drafts,{approved:[]},new Date(at)).summary.automaticallyApproved,1);
+ // The historical snapshot cannot be promoted later without a new source check.
+ assert.equal(buildAutomaticPublications(drafts,{approved:[]},new Date('2026-12-08T12:00:00Z')).summary.automaticallyApproved,0);
+});
+test('a Poynter directory mixing several calls does not become a complete opportunity',()=>{
+ const r=reviewCandidate({id:'shop',url:'https://poynter.org/shop',audit:{httpStatus:200,contentType:'text/html',pageTitle:'Journalism, Media & Communication Training',evidenceText:'Journalism awards and training. Applications are open to journalists. Apply by January 8, 2099. Eligibility: open to journalists.',finalUrl:'https://www.poynter.org/shop/'}});
+ assert.equal(r.category,'uncategorized');
+ assert.equal(r.decision,'pending_more_evidence');
 });

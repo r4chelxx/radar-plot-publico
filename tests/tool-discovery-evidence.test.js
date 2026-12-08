@@ -42,3 +42,12 @@ test('specific functions qualify a real tool, while a sign-in page alone does no
  const published=buildAutomaticPublications(drafts,{approved:[]},now);
  assert.equal(published.summary.automaticallyApproved,1);
 });
+
+test('a genuine software product is not rejected merely because its page mentions training or membership',()=>{
+ for(const category of ['tools','uncategorized']){
+  const url='https://example.org/products/chartmaker';
+  const audit={pageTitle:'ChartMaker',pageDescription:'ChartMaker is a software tool to create interactive charts and maps.',evidenceText:'ChartMaker is a software tool to create interactive charts and maps. Download the application for free. Optional training courses and membership plans are available.',httpStatus:200,contentType:'text/html',checkedAt:new Date().toISOString(),structuredData:[{'@type':'SoftwareApplication',name:'ChartMaker',description:'Creates interactive charts and maps.',offers:{price:'0'}}]};
+  const reviewed=reviewCandidate({id:'chartmaker',url,category,status:'pending',audit});
+  assert.equal(reviewed.category,'tools',JSON.stringify(reviewed));assert.equal(reviewed.decision,'evidence_complete_for_record_draft',JSON.stringify(reviewed));
+ }
+});

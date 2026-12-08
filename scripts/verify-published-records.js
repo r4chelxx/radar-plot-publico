@@ -23,7 +23,7 @@ const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
  for(let i=1;i<=retries;i++){
   missing=[];
   for(const category of new Set(expected.map(x=>x.category))){
-   const response=await fetch(new URL('data/'+category+'.js?audit='+Date.now(),base),{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(15000)});
+   const response=await fetch(new URL('data/'+(category==='opportunities'?'public-opportunities':category)+'.js?audit='+Date.now(),base),{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(15000)});
    if(!response.ok)throw Error('Public '+category+' returned HTTP '+response.status);
    const body=await response.text();
    const has=id=>body.includes('"id": "'+id+'"')||body.includes('"id":"'+id+'"');
@@ -39,3 +39,4 @@ const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
  }
  throw Error('Deployed site is missing approved records after '+retries+' checks: '+missing.join(', '));
 })().catch(e=>{console.error(e.message);process.exitCode=1});
+

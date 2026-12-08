@@ -10,6 +10,15 @@ on:
       - 'tests/daily-publication-target.test.js'
       - 'scripts/publish-approved.js'
       - 'scripts/build-automated-publications.js'
+      - 'scripts/translate-editorial-drafts.js'
+      - 'scripts/summarize-review-needed.js'
+      - 'scripts/review-retry-index.js'
+      - 'scripts/persist-review-retries.sh'
+      - 'tests/review-retry-index.test.js'
+      - 'tests/review-retry-selection.test.js'
+      - 'tests/review-retry-persistence.test.js'
+      - 'tests/summarize-review-needed.test.js'
+      - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
       - 'tests/merge-source-approvals.test.js'
       - 'scripts/tool-publication-evidence.js'
@@ -27,6 +36,15 @@ on:
     paths:
       - 'intake/approved-publications.json'
       - 'scripts/build-automated-publications.js'
+      - 'scripts/translate-editorial-drafts.js'
+      - 'scripts/summarize-review-needed.js'
+      - 'scripts/review-retry-index.js'
+      - 'scripts/persist-review-retries.sh'
+      - 'tests/review-retry-index.test.js'
+      - 'tests/review-retry-selection.test.js'
+      - 'tests/review-retry-persistence.test.js'
+      - 'tests/summarize-review-needed.test.js'
+      - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
       - 'tests/merge-source-approvals.test.js'
       - 'scripts/publish-approved.js'
@@ -76,7 +94,9 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js
+          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
+          bash -n scripts/persist-review-retries.sh
+          bash -n scripts/persist-encrypted-review-queue.sh
           node scripts/test-editorial-pipeline.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
@@ -84,7 +104,21 @@ jobs:
         run: node --test tests/automated-publication.test.js
       - name: Test cumulative daily publication target
         run: node --test tests/daily-publication-target.test.js
+      - name: Start local translation service when no provider is configured
+        if: github.event_name != 'pull_request' && vars.RADAR_TRANSLATION_URL == ''
+        timeout-minutes: 12
+        run: |
+          docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt,de,it libretranslate/libretranslate@sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401
+          ready=false
+          for attempt in $(seq 1 120); do
+            if curl -fsS http://127.0.0.1:5000/languages > /tmp/radar-translation-languages.json; then ready=true; break; fi
+            sleep 5
+          done
+          if [ "$ready" != true ]; then docker logs --tail 100 radar-translation; exit 1; fi
       - name: Prepare combined approved manifest from fresh evidence drafts
+        env:
+          RADAR_TRANSLATION_URL: ${{ vars.RADAR_TRANSLATION_URL || 'http://127.0.0.1:5000' }}
+          RADAR_TRANSLATION_API_KEY: ${{ secrets.RADAR_TRANSLATION_API_KEY }}
         shell: bash
         run: |
           set -euo pipefail
@@ -104,6 +138,8 @@ jobs:
             node scripts/merge-source-approvals.js /tmp/radar-combined-approved.json "$source_approvals" /tmp/radar-source-combined-approved.json
             mv /tmp/radar-source-combined-approved.json /tmp/radar-combined-approved.json
           fi
+          node scripts/translate-editorial-drafts.js /tmp/radar-combined-approved.json > /tmp/radar-translation-summary.json
+          cat /tmp/radar-translation-summary.json
           node - <<'NODE'
           const fs=require('fs');
           const manifest=JSON.parse(fs.readFileSync('/tmp/radar-combined-approved.json','utf8'));
@@ -113,6 +149,28 @@ jobs:
           NODE
       - name: Remove approvals rejected by the independent publication gate
         run: node scripts/filter-rejected-approvals.js /tmp/radar-combined-approved.json
+      - name: Persist encrypted review records when configured
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RADAR_REVIEW_QUEUE_KEY: ${{ secrets.RADAR_REVIEW_QUEUE_KEY }}
+        run: bash scripts/persist-encrypted-review-queue.sh /tmp/radar-combined-approved.json.review-needed.json
+      - name: Persist privacy-safe review retry pointers
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/persist-review-retries.sh /tmp/radar-combined-approved.json.review-needed.json
+      - name: Prepare privacy-safe pending review summary
+        if: always() && github.event_name != 'pull_request'
+        run: node scripts/summarize-review-needed.js /tmp/radar-combined-approved.json.review-needed.json /tmp/radar-review-summary.json
+      - name: Upload pending review counts
+        if: always() && github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: radar-publication-review-summary-${{ github.run_id }}
+          path: /tmp/radar-review-summary.json
+          if-no-files-found: ignore
+          retention-days: 30
       - name: Dry-run combined approved manifest without publishing
         env:
           RADAR_APPROVED_MANIFEST: /tmp/radar-combined-approved.json
@@ -126,7 +184,7 @@ jobs:
         id: changes
         shell: bash
         run: |
-          if git diff --quiet -- data/opportunities.js data/datasets.js data/tools.js data/changelog.js; then
+          if git diff --quiet -- data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js data/changelog.js; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -139,10 +197,11 @@ jobs:
           node - <<'NODE'
           const fs=require('fs');
           let html=fs.readFileSync('index.html','utf8');
-          for(const part of ['opportunities','datasets','tools','changelog']){
+          for(const part of ['public-opportunities','datasets','sources','tools','changelog']){
             const rx=new RegExp('data/'+part+'[.]js[?]v=[^" ]+','g');
             html=html.replace(rx,'data/'+part+'.js?v=editorial-'+process.env.RUN_ID);
           }
+          html=html.replace(/(?:data|app)\.js\?v=[^" ]+/g,match=>match.replace(/\?v=.*/, '?v=editorial-'+process.env.RUN_ID));
           fs.writeFileSync('index.html',html);
           NODE
       - name: Validate editorial data
@@ -205,7 +264,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
-          git add data/opportunities.js data/datasets.js data/tools.js data/changelog.js intake/approved-publications.json index.html
+          git add data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js data/changelog.js intake/approved-publications.json index.html
           git commit -m "Editorial: publish verified records"
           git push origin "$branch"
           if pr_url=$(gh pr create --base main --head "$branch" --title "Radar editorial: approved publications ${{ github.run_id }}" --body "Only entries accepted by the combined approval manifest or status updates for existing expired opportunities. Validation, static UI, web-intake regression, Playwright browser tests and link audit passed in this publishing workflow. No unverified leads are promoted."); then
@@ -305,3 +364,4 @@ jobs:
               echo "- Resultado editorial: ZERO publicações novas nesta rodada. Não equivale a cumprimento da meta diária; investigar a fila de aprovação."
             fi
           } >> "$GITHUB_STEP_SUMMARY"
+

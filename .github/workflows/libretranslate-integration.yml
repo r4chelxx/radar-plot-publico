@@ -1,0 +1,35 @@
+name: LibreTranslate real integration test
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/libretranslate-integration.yml'
+      - 'scripts/translate-editorial-drafts.js'
+      - 'tests/live-translation-service.js'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  translation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Start local LibreTranslate
+        run: |
+          docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt,de,it libretranslate/libretranslate@sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401
+          ready=false
+          for attempt in $(seq 1 120); do
+            if curl -fsS http://127.0.0.1:5000/languages > /tmp/radar-translation-languages.json; then ready=true; break; fi
+            sleep 5
+          done
+          if [ "$ready" != true ]; then docker logs --tail 100 radar-translation; exit 1; fi
+      - name: Test English, Spanish and Portuguese
+        env:
+          RADAR_TRANSLATION_URL: http://127.0.0.1:5000
+        run: node tests/live-translation-service.js
+      - name: Show service logs on failure
+        if: failure()
+        run: docker logs --tail 100 radar-translation || true

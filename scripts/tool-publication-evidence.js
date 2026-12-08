@@ -12,11 +12,19 @@ function isEditorialPage(record, proof = {}) {
   const url = String(record?.url || record?.rules || '');
   try {
     const parsed = new URL(url);
+    const path = decodeURIComponent(parsed.pathname);
+    const bookEvidence = [record?.name, record?.desc, proof?.evidence].join(' ');
+    if (/\/(?:book|books)\/?$/i.test(path) && /\b(?:this book|book introduces|preface|chapters|table of contents)\b/i.test(bookEvidence)) return true;
     if (editorialPath.test(decodeURIComponent(parsed.pathname)) || editorialReportRoute.test(decodeURIComponent(parsed.pathname))) return true;
   } catch {}
 
   const evidence = String(proof?.evidence || '');
   const title = String(record?.name || record?.title || '').trim();
+  // A guide or book may mention software but is itself an editorial resource.
+  // Require an explicit identity cue, rather than banning product names containing 'report'.
+  if (/\b(?:e-?book|handbook|livro|guide|guia metodol[oó]gico)\b/i.test(title) ||
+      /["']@type["']\s*:\s*["']Book["']/i.test(evidence)) return true;
+  if (/\b(?:e-?book|livro|guia metodol[oó]gico)\b/i.test(String(record?.kind || ''))) return true;
   if (articleStructuredData.test(evidence) || editorialStoryData.test(evidence) ||
       editorialReportHeadline.test(title + ' ' + evidence)) return true;
 
@@ -30,4 +38,13 @@ function hasDocumentedToolFunction(value) {
   return /(?:feature|function|capabilit|funcional|permite|provides|supports|\bAPIs?\b|data formats|documentation|documenta|generator|generates?|writes?|creates?|builds?|theme editor|reverse image search|search by image|satellite imagery|interactive map|programming language|statistical computing|statistical analysis|data analytics|business intelligence|query language|file,? track and share public records requests|browser automation tool|graphics framework|javascript 3d library)/i.test(String(value || ''));
 }
 
-module.exports = { hasDocumentedToolFunction, isEditorialPage };
+function hasGenericToolIdentity(record) {
+  const title=String(record?.name||'').trim(), description=String(record?.desc||'');
+  // Generic marketing descriptions and company profiles do not identify a product.
+  const generic=/^(?:data visualization (?:and|&) report automation software|data visualization software|report automation software|software for data visualization|ferramenta de visualiza[cç][aã]o de dados)$/i.test(title);
+  const company=/\b(?:is a software company that (?:offers|provides)|[eé] uma empresa de software que (?:oferece|fornece))\b/i.test(description);
+  return generic||company;
+}
+
+module.exports = { hasDocumentedToolFunction, isEditorialPage, hasGenericToolIdentity };
+

@@ -24,7 +24,7 @@ function filterRejected(manifestPath,baseDir=process.cwd()){
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-filter-approvals-'));
  try{
   fs.mkdirSync(path.join(root,'data'));fs.mkdirSync(path.join(root,'intake'));
-  for(const part of ['opportunities','datasets','sources','tools','changelog']){
+  for(const part of ['opportunities','public-opportunities','datasets','sources','tools','changelog']){
    const source=path.join(baseDir,'data',part+'.js');
    if(fs.existsSync(source))fs.copyFileSync(source,path.join(root,'data',part+'.js'));
   }
@@ -34,16 +34,30 @@ function filterRejected(manifestPath,baseDir=process.cwd()){
   const output=cp.execFileSync(process.execPath,[publisher],{cwd:root,encoding:'utf8'});
   const dryRun=JSON.parse(output),keys=new Set((dryRun.rejected||[]).map(x=>(x.category||'')+':'+(x.id||'')));
   const before=manifest.approved.length;
+  const original=manifest.approved.slice();
   manifest.approved=manifest.approved.filter(x=>!keys.has((x.category||'')+':'+(x.record?.id||'')));
   const decisionsPath=path.join(baseDir,'intake/historical-decisions.json');
   const decisions=fs.existsSync(decisionsPath)?JSON.parse(fs.readFileSync(decisionsPath,'utf8')).decisions||[]:[];
   const editorial=removeExplicitEditorialRejections(manifest.approved,decisions);
   manifest.approved=editorial.approved;
-  fs.writeFileSync(absolute,JSON.stringify(manifest,null,2)+'\n');
   const result={removed:before-manifest.approved.length,remaining:manifest.approved.length,rejected:[...(dryRun.rejected||[]),...editorial.removed.map(x=>({category:x.category,id:x.record?.id,reason:'explicit editorial rejection by canonical URL'}))]};
+  // Persist the full rejected record and proof before replacing the manifest.
+  // A filtered item is not lost simply because text needs translation or review.
+  if(result.removed){
+   const reasons=new Map(result.rejected.map(x=>[(x.category||'')+':'+(x.id||''),x.reason]));
+   const kept=new Set(manifest.approved.map(x=>(x.category||'')+':'+(x.record?.id||'')));
+   const reviewPath=absolute+'.review-needed.json';
+   const previous=fs.existsSync(reviewPath)?JSON.parse(fs.readFileSync(reviewPath,'utf8')):{records:[]};
+   const records=Array.isArray(previous.records)?previous.records:[];
+   for(const entry of original){const key=(entry.category||'')+':'+(entry.record?.id||'');if(kept.has(key))continue;
+    records.push({reason:reasons.get(key)||'needs editorial review',retainedAt:new Date().toISOString(),entry});}
+   const temp=reviewPath+'.tmp';fs.writeFileSync(temp,JSON.stringify({schemaVersion:1,records},null,2)+'\n');fs.renameSync(temp,reviewPath);
+  }
+  fs.writeFileSync(absolute,JSON.stringify(manifest,null,2)+'\n');
   console.log(JSON.stringify(result));
   return result;
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 }
 if(require.main===module)filterRejected(process.argv[2]||'intake/approved-publications-next.json');
 module.exports={filterRejected,removeExplicitEditorialRejections};
+

@@ -49,14 +49,24 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   if(x.category==='datasets'&&(/^(?:skip to main content|related changes|what links here|dados abertos|datasets?\s*\(\d[\d,.]*\)|research group|in[ií]cio|home|data sources|data dictionary|our bulk data distributions)$/i.test(title)||/mediawiki\.org\/wiki\/Special:/i.test(url)||/opensanctions\.org\/datasets\/sources\/?|opensanctions\.org\/reference\/?/i.test(url)||/#content$/i.test(url)))return true;
   return false;
  }
- const actionable=all.filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
+ const retryCategories=options.retryCategories instanceof Map?options.retryCategories:new Map();
+ const actionable=all.map(x=>{
+  const category=retryCategories.get(x.id);
+  return (!x.category||x.category==='uncategorized')&&['opportunities','datasets','tools'].includes(category)?{...x,category}:x;
+ }).filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
 // First visit every historical lead; retries and recurring checks follow afterwards.
  const inspectedAnchor=x=>{
   if(!isArchivedOpportunity(x))return x.lastInspectedAt;
   const timestamps=[x.reviewedAt,x.lastInspectedAt].map(v=>Date.parse(v||'')).filter(Number.isFinite);
   return timestamps.length?new Date(Math.max(...timestamps)).toISOString():null;
  };
- const ready=actionable.filter(x=>{const at=inspectedAnchor(x);return !at||(Number.isFinite(Date.parse(at))&&nowMs-Date.parse(at)>=recheckDays(x)*86400000)});
+ const retryIds=options.retryIds instanceof Set?options.retryIds:new Set();
+ const retryDue=x=>{
+  if(!retryIds.has(x.id)||isArchivedOpportunity(x))return false;
+  const delay=['http-error','fetch-failed'].includes(x.pageStatus)?recheckDays(x):1;
+  return !x.lastInspectedAt||!Number.isFinite(Date.parse(x.lastInspectedAt))||nowMs-Date.parse(x.lastInspectedAt)>=delay*86400000;
+ };
+ const ready=actionable.filter(x=>{const at=inspectedAnchor(x);return retryDue(x)||!at||!Number.isFinite(Date.parse(at))||nowMs-Date.parse(at)>=recheckDays(x)*86400000});
  ready.sort((a,b)=>Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   accessibilityRank(a)-accessibilityRank(b)||
@@ -90,14 +100,15 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  // in history and rotate on later runs without wasting HTML requests or slots.
  const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
- const reservedFirst=cap>=18?googleNewsReserve:[];
+ const translationRetry=eligibleReady.filter(retryDue).slice(0,Math.min(30,Math.max(1,Math.floor(cap/4))));
+ const reservedFirst=cap>=18?[...new Map([...translationRetry,...googleNewsReserve].map(item=>[item.id,item])).values()].slice(0,cap):translationRetry;
  const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
  // Keep the inspection pipeline productive even while all remaining leads are
  // inside their recheck window: fill unused capacity with the oldest historical
  // candidates. This is evidence refresh only; it never bypasses approval gates.
  const selectedIds=new Set(selectedReady.map(x=>x.id));
- const rotation=actionable.filter(x=>!selectedIds.has(x.id)&&!excludedUnresolvedIds.has(x.id)).sort((a,b)=>
+ const rotation=actionable.filter(x=>!selectedIds.has(x.id)&&!excludedUnresolvedIds.has(x.id)&&(!retryIds.has(x.id)||retryDue(x))&&(!['http-error','fetch-failed'].includes(x.pageStatus)&&!isArchivedOpportunity(x)||ready.includes(x))).sort((a,b)=>
   Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   Number(Boolean(a.lastInspectedAt))-Number(Boolean(b.lastInspectedAt))||
@@ -108,3 +119,4 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  return {selected,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:Math.max(0,selected.length-selectedReady.length)};
 }
 module.exports={selectBacklog,recheckDays};
+

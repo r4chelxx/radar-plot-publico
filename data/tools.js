@@ -1,25 +1,22 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
-  "id": "auto-57f153e70b70f988",
-  "name": "Spatial Data Science",
-  "kind": "mapeamento e cartografia",
-  "url": "https://r-spatial.org/book/",
-  "desc": "Spatial Data Science Code With Applications in R Authors Affiliations Edzer Pebesma Universität Münster Roger Bivand Norwegian School of Economics Published January 22, 2025 Preface Data science is concerned with finding answers to questions on the basis of available data, and communicating that effort. Besides showing the results, this communication involves sharing the data used, but also exposing the path that led to the answers in a comprehensive and reproducible way. It also acknowledges the fact that available data may not be sufficient to answer questions, and that any answers are conditional on the data collection or sampling protocols employed. This book introduces and explains the concepts underlying spatial data: points, lines, polygons, rasters, coverages, geometry attributes, data cubes, reference systems, as well as higher-level concepts including how attributes relate to geometries and how this affects analysis. The relationship of attributes to geometries is known as support, and changing support also changes the characteristics of attributes. Some data generation processes are continuous in space, and may be observed everywhere. Others are discrete, observed in tes"
-},
-{
   "id": "auto-200093c156771796",
-  "name": "Derivative",
-  "kind": "mapeamento e cartografia",
+  "name": "TouchDesigner",
+  "kind": "visualização de dados",
   "url": "https://derivative.ca/",
-  "desc": "Derivative is a software company that offers TouchDesigner, a visual development platform."
+  "desc": "TouchDesigner é uma plataforma de programação visual para criar conteúdos interativos e gráficos em tempo real.",
+  "linkCheckedAt": "2026-12-05",
+  "linkCheckStatus": "ok"
 },
 {
   "id": "auto-53f6a5ac478d71b1",
-  "name": "Data Visualization & Report Automation Software",
+  "name": "Datylon",
   "kind": "visualização de dados",
   "url": "https://www.datylon.com/",
-  "desc": "Design pixel-perfect charts and reusable reports, update them with new data, or automate production through Excel, no-code workflows and APIs."
+  "desc": "Datylon reúne ferramentas para criar gráficos e modelos de relatórios, atualizar visualizações com novos dados e automatizar sua produção.",
+  "linkCheckedAt": "2026-12-05",
+  "linkCheckStatus": "ok"
 }, 
   {
     "id": "auto-26bf7fe0b4f71e85",
@@ -1040,8 +1037,8 @@ window.RADAR_PARTS.tools=[
     "id": "manual-20261120-pesquisa-diario-oficial-uniao",
     "name": "Pesquisa no Diário Oficial da União",
     "kind": "Busca documental oficial",
-    "url": "https://www.in.gov.br/consulta",
-    "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público; resultados, cobertura histórica, exportação e buscas complexas devem ser conferidos no próprio sistema.",
+    "url": "https://www.in.gov.br/inicio",
+    "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público. A Imprensa Nacional informa instabilidade na pesquisa e apresenta alternativas de consulta em seu portal; confira a disponibilidade antes de pesquisar.",
     "lastChecked": "2026-11-20",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "server"
@@ -1892,7 +1889,7 @@ window.RADAR_PARTS.tools=[
     "kind": "investigação OSINT e análise visual de relações",
     "url": "https://www.flowsint.io/",
     "desc": "Plataforma de código aberto para estruturar investigações em grafos de entidades e relações. Oferece enriquecedores para domínios, IPs, ASN, e-mails, criptocarteiras, organizações, telefones, perfis sociais e sites, além de webhooks para fluxos próprios. A instalação requer Docker, Docker Compose, Make e Git; alguns serviços exigem chaves de API e podem ter custos ou limites externos. Resultados de enriquecimento são pistas e exigem verificação independente, atenção a homônimos, privacidade e contexto.",
-    "discoveryUrl": "https://www.flowsint.io/docs/getting-started/quickstart",
+    "discoveryUrl": "https://github.com/reconurge/flowsint/blob/main/docs/getting-started/quickstart.mdx",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
@@ -1962,19 +1959,6 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok"
   },
   {
-    "id": "gijn-international-research-guide",
-    "name": "GIJN — International Research Guide",
-    "kind": "guia metodológico de pesquisa internacional, documentos ocultos e OSINT",
-    "url": "https://gijn.org/resource/henk-van-ess-international-research-guide-online",
-    "desc": "Guia gratuito de Henk van Ess, publicado pela GIJN em 14/10/2026, para encontrar especialistas e documentos difíceis em temas internacionais. Combina descoberta horizontal de fontes com buscas verticais por domínio nacional e governamental, operadores de arquivo, pesquisa multilíngue, recuperação de links mortos no Wayback Machine e alertas. Também mostra como usar IA para triagem documental mantendo conferência no original e tradução oficial; resultados de busca, arquivo e modelos podem estar incompletos ou enquadrar evidências de modo exagerado, por isso cada afirmação precisa ser validada na fonte primária.",
-    "discoveredVia": [
-      "GIJN"
-    ],
-    "discoveryUrl": "https://mailchi.mp/gijn/behind-the-scenes-of-ocean-climate-exposs-finding-experts-documents-on-any-topic-reporting-in-exile",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "blocked"
-  },
-  {
     "id": "terrabrasilis-sala-situacao-municipal",
     "name": "TerraBrasilis — Sala de Situação Municipal",
     "kind": "painel territorial de desmatamento, degradação, mineração e fogo",
@@ -1988,19 +1972,6 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok"
   },
   {
-    "id": "escola-dados-ebook-analise-educacional",
-    "name": "Escola de Dados — Análise de Dados Educacionais (e-book)",
-    "kind": "guia gratuito de análise de dados e políticas educacionais",
-    "url": "https://escoladedados.org/wp-content/uploads/2022/01/Ebook-DadosEducacionais.pdf",
-    "desc": "E-book Análise de dados educacionais: Aplicando evidências na gestão pública, da Escola de Dados com parceiros, lançado em 2022. Introduz obtenção, leitura, interpretação e aplicação de indicadores educacionais no planejamento e avaliação de políticas. Útil como referência de formação para a pauta de desigualdade entre escolas; verificar ano, metodologia e atualidade das bases citadas. É material metodológico, não uma base atualizada nem edital.",
-    "discoveredVia": [
-      "Escola de Dados / OKBR"
-    ],
-    "discoveryUrl": "https://escoladedados.org/wp-content/uploads/2022/01/Ebook-DadosEducacionais.pdf",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
-  },
-  {
     "id": "yt-dlp",
     "name": "yt-dlp",
     "kind": "coleta e preservação de áudio e vídeo online por linha de comando",
@@ -2008,19 +1979,6 @@ window.RADAR_PARTS.tools=[
     "desc": "Ferramenta livre de linha de comando para baixar vídeo, áudio, legendas e metadados de milhares de sites, útil na preservação de evidências audiovisuais públicas e na documentação de investigações. Os extratores podem quebrar quando as plataformas mudam e alguns recursos dependem de FFmpeg e de um runtime JavaScript; registre URL, data, hash e contexto da coleta, confira o conteúdo e respeite termos de uso, direitos autorais, privacidade e controles de acesso.",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
-  },
-  {
-    "id": "gijn-icij-crypto-investigation-guide",
-    "name": "GIJN / ICIJ — Guia para investigar criptomoedas",
-    "kind": "guia metodológico de investigação financeira e análise de blockchain",
-    "url": "https://gijn.org/resource/reporters-guide-to-investigating-cryptocurrency/",
-    "desc": "Guia gratuito de investigação jornalística sobre transações em criptoativos, identificação e verificação de carteiras, rastreamento de fluxos, uso de exploradores e APIs, checagem com especialistas e cuidados para evitar atribuições incorretas e dupla contagem. Produzido em colaboração com o ICIJ a partir de experiências da investigação Coin Laundry. Recurso metodológico, não um conjunto de dados original nem uma oportunidade de financiamento.",
-    "discoveredVia": [
-      "GIJN"
-    ],
-    "discoveryUrl": "https://gijn.org/resource/reporters-guide-to-investigating-cryptocurrency/",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "blocked"
   },
   {
     "id": "caixa-ferramentas-jornalismo-dados",
@@ -2994,7 +2952,7 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/adsb-exchange",
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/categories/transport",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
@@ -3054,7 +3012,7 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/f5bot",
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/categories/social-media/other-platforms",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
@@ -3069,7 +3027,7 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/geonames",
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/categories/geolocation",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
@@ -3806,3 +3764,4 @@ window.RADAR_PARTS.tools=[
     "addedAt": "2026-12-04"
   }
 ];
+

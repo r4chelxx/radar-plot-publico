@@ -44,7 +44,7 @@ function explicitOrganization(text){
 }
 function eligibilityScope(text){
  const normalized=String(text||'').replace(/\bU\.S\./g,'US');
- const labeled=normalized.match(/\b(?:eligibility(?: criteria)?|elegibilidade)\s*:\s*(.{10,1000}?)(?=\s+(?:target region|application language|type of funding|region|how to apply|thematics|requirements)\s*:|[.!?](?:\s|$)|$)/i);
+ const labeled=normalized.match(/\b(?:eligibility(?: criteria)?|elegibilidade|elegibilidad|admissibilit[eé])\s*:\s*(.{10,1000}?)(?=\s+(?:target region|application language|type of funding|region|how to apply|thematics|requirements)\s*:|[.!?](?:\s|$)|$)/i);
  if(labeled)return clean(labeled[1]);
  const heading=normalized.match(/\bwho (?:is )?(?:eligible to apply|may apply|can apply)\??\s*([\s\S]{10,2400}?)(?=\s+(?:(?:what|when|where|how|do|does|is|are)\b[^?]{0,160}\?|\b(?:what are the benefits|benefits|how to apply|application process|program dates|deadline|apply now)\b)|$)/i);
  if(heading){
@@ -55,8 +55,9 @@ function eligibilityScope(text){
  const scope=sentence(normalized,/applicants?[^.!?]{0,180}(?:globally|worldwide|world-wide)[^.!?]*(?:may enter|can apply|eligible)/i)
   ||sentence(normalized,/(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}(?:can|may|are eligible|qualify)\b/i)
   ||sentence(normalized,/(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}(?:podem|poderão|são elegíveis|estão habilitados)\b/i)
-  ||sentence(normalized,/(eligible|eligibility|who (?:can|may) (?:apply|enter|participate)|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar)/i);
- const restrictions=normalized.split(/(?<=[.!?])\s+/).filter(x=>/citizens?|green card|permanent residen|eligible countries|must (?:be|reside)|nacionalidade/i.test(x));
+  ||sentence(normalized,/(?:periodistas?|journalistes?)[^.!?]{0,240}(?:pueden|podr[aá]n|peuvent|ouvert)\b/i)
+  ||sentence(normalized,/(eligible|eligibility|who (?:can|may) (?:apply|enter|participate)|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|abiert[oa] a|ouvert(?:e)? aux)/i);
+ const restrictions=normalized.split(/(?<=[.!?])\s+/).filter(x=>/citizens?|green card|permanent residen|eligible countries|must (?:be|reside)|nacionalidade|nacionalidad|nationalit[eé]|residir|r[eé]sider|deben ser|doivent [eê]tre/i.test(x));
  return scope?[...new Set([scope,...restrictions])].join(' ').slice(0,1200):null;
 }
 function editorialFit(title,text){
@@ -133,7 +134,7 @@ function editorialReportPage(audit,title,url){
  const types=(audit.structuredData||[]).flatMap(x=>Array.isArray(x['@type'])?x['@type']:[x['@type']]).map(x=>String(x||''));
  const text=[title,audit.pageTitle||'',audit.pageDescription||'',url].join(' ');
  const editorialTypes=types.length>0&&types.every(x=>/^(?:NewsArticle|Article|BlogPosting)$/i.test(x));
- return types.some(x=>/^(?:Report|ScholarlyArticle)$/i.test(x))||editorialTypes
+ return types.some(x=>/^(?:Book|Report|ScholarlyArticle)$/i.test(x))||editorialTypes
   ||/\b(?:news|research) report\s+20\d{2}\b/i.test(text)
   ||/\/reports?\/20\d{2}\//i.test(url);
 }
@@ -147,6 +148,7 @@ function knownOrganizationForUrl(url){
   const host=new URL(url).hostname.toLowerCase().replace(/^www\./,'');
   if(host==='opensanctions.org'||host.endsWith('.opensanctions.org'))return 'OpenSanctions';
   // CKAN pages on the CVM's official open-data host identify the agency in the portal brand, not in JSON-LD publisher metadata.
+  if(host==='isric.org'||host.endsWith('.isric.org'))return 'ISRIC';
   if(host==='dados.cvm.gov.br')return 'Comissão de Valores Mobiliários (CVM)';
  }catch{}
  return null;
@@ -186,10 +188,11 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.deadline=result.checks.deadline||null;
    record.deadlineStatus=record.deadline?'Prazo confirmado na fonte consultada; conferir horário e fuso no edital.':result.checks.rolling?'Fluxo contínuo confirmado na chamada; sem data final anunciada.':null;
    record.eligibility=record.scope?(/must (?:also )?be US citizens?|green card holders|\b(?:limited|restricted) to\b|\bonly\b|\bselect\b.{0,100}\bcountries\b/i.test(record.scope)?'restrita':'parcial'):null;
-   record.status=(record.deadline&&record.deadline>=todayBahia()||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
+   record.status=(record.deadline&&record.deadline>=todayBahia(new Date(generatedAt))||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
    record.rules=url;record.apply=url;
   }else if(result.category==='datasets'){
-   const data=structured(audit,/dataset/i),formats=[data.encodingFormat,data.distribution?.encodingFormat].flat().filter(Boolean);
+   const data=structured(audit,/dataset/i),distributions=[].concat(data.distribution||[]).filter(x=>x&&typeof x==='object'),formats=[data.encodingFormat,...distributions.map(x=>x.encodingFormat)].flat().filter(Boolean);
+   const spatial=[].concat(data.spatialCoverage||[]).map(x=>typeof x==='string'?x:x?.name||x?.description||'').filter(Boolean).join('; ');
    record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=org||explicitOrganization(text)||verifiedMetadataOrganization||knownOrganizationForUrl(url);
    // An institutional suffix is attributable only when structured organization
    // identity points to this official site's own section, not a discovery feed.
@@ -208,20 +211,20 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.coverage=sentence(text,/(?:\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i)||clean(audit.pageDescription)||null;
    const geography=[pageTitle,audit.pageDescription,JSON.stringify(data.spatialCoverage||''),record.coverage].filter(Boolean).join(' ');
    if(!/\b(global|worldwide)\b/i.test(geography))record.territoryTier=/\b(?:munic[ií]pio de Salvador|Salvador[, ]+(?:Bahia|\(?BA\)?))\b/i.test(geography)?'Salvador':/\bBahia\b/i.test(geography)?'Bahia':/\b(?:Brasil|Brazil)\b/i.test(geography)?'Brasil':'Outros';
-   record.frequency=sentence(text,/(?:update frequency|updated|monthly|annual|quarterly|atualiza[cç][aã]o|mensal|anual|trimestral)/i)||unknown;
+   record.frequency=sentence(text,/(?:update frequency|updated (?:daily|weekly|monthly|annually|quarterly)|monthly|annual|quarterly|atualiza[cç][aã]o (?:di[aá]ria|semanal|mensal|anual)|mensal|anual|trimestral)/i)||unknown;
    const fileFormat=/\.(csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
    const linkedFormats=[...new Set((audit.resourceLinks||[]).map(x=>String(x.url||'').match(fileFormat)?.[1]?.toUpperCase()).filter(Boolean))];
    const textFormats=[...new Set((text.match(/\b(?:csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/gi)||[]).map(x=>x.toUpperCase()))];
    record.format=clean(formats.join(', '))||linkedFormats.join(', ')||textFormats.join(', ')||(/\bapi\b/i.test(text)?'API':null);
    record.period=clean(data.temporalCoverage)||sentence(text,/\b20\d{2}\b.{0,30}\b20\d{2}\b/i)||unknown;
-   record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro)/i)||unknown;
-   record.geoUnit=clean(data.spatialCoverage)||sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i)||unknown;
+   record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
+   record.geoUnit=clean(spatial)||sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i)||unknown;
    const resources=(audit.resourceLinks||[]).filter(x=>/^https:\/\//i.test(x.url||''));
-   const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=data.distribution||{};
+   const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=distributions.find(x=>/^https:\/\//i.test(x.contentUrl||x.url||''))||{};
    record.api=distribution.contentUrl||distribution.url||resource?.url||null;
    if(result.checks.webAccess&&!record.api)record.format='HTML — tabela pública consultável na página oficial';
    record.docs=url;
-   record.limitations=sentence(text,/(?:not updated|not covered|limited to|does not include|subject to|revisions?|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i);
+   record.limitations=[...new Set(text.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600)||null;
    const checkedDate=new Date(audit.checkedAt||'');
    record.lastChecked=Number.isFinite(checkedDate.getTime())?todayBahia(checkedDate):null;
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
@@ -234,7 +237,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
      || (/record\s*linkage|matching two|un-linked data|linkage toolkit/i.test(text)?'record linkage e correspondência de dados':'software para análise de dados');
    record.url=url;
    const limitation=sentence(text,/\b(?:limitations?|restrictions?|rate limit|free tier|subscription|requires? an? account|limitações|restrições|requer cadastro)\b/i);
-   record.desc=sourceDescription?[sourceDescription,limitation].filter(Boolean).join(' ').slice(0,1600):null;
+   record.desc=sourceDescription?[sourceDescription,limitation&&!sourceDescription.includes(limitation)?limitation:null].filter(Boolean).join(' ').slice(0,1600):null;
   }
   const missingFields=(categoryFields[result.category]||[]).filter(field=>{
    if(field==='deadline'&&result.category==='opportunities'&&result.checks.rolling)return false;
@@ -267,3 +270,4 @@ if(require.main===module){
  console.log(JSON.stringify(result.summary));
 }
 module.exports={buildDrafts,normalizeToolName,eligibilityScope};
+

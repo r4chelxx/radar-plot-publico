@@ -6,7 +6,7 @@ const fs=require('node:fs');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
-const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):v&&typeof v==='object'?Object.values(v).map(flat).join(' '):String(v||'');
 const genericOpportunityTitle=/^(?:how to apply|about(?: the fellowship)?|application(?: faq)?|faq|frequently asked questions|apply now)$/i;
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
@@ -18,7 +18,7 @@ function editorialReportPage(c,title=''){
  if(/[?؟]\s*$/.test(String(a.pageTitle||title).trim())||/\/wiki\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))||/\/(?:analysis|nerds)\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))||/\bin this piece\b/i.test(text))return true;
  const types=(a.structuredData||[]).flatMap(x=>Array.isArray(x['@type'])?x['@type']:[x['@type']]).map(x=>String(x||''));
  const editorialTypes=types.length>0&&types.every(x=>/^(?:NewsArticle|Article|BlogPosting)$/i.test(x));
- return types.some(x=>/^(?:Report|ScholarlyArticle)$/i.test(x))||editorialTypes
+ return types.some(x=>/^(?:Book|Report|ScholarlyArticle)$/i.test(x))||editorialTypes
   ||/\b(?:news|research) report\s+20\d{2}\b/i.test(text)
   ||/\/reports?\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''))
   ||/\/digital-news-report\/20\d{2}\//i.test(String(c.url||'')+' '+String(a.finalUrl||''));
@@ -43,7 +43,7 @@ function toolIdentity(c,title,docs){
  if(newsStoryPage(c)||editorialReportPage(c,title)||genericToolListing(c,title))return false;
  // A product mentioned inside a book, author profile or directory does not
  // change the identity of the inspected page.
- if(/\b(?:book|handbook|specialist|portfolio|profile|directory)\b|^(?:tools|resources)(?: and toolkits)?$/i.test(title))return false;
+ if(/\b(?:book|e-book|livro|handbook|guia metodol[oó]gico|specialist|portfolio|profile|directory)\b|^(?:tools|resources)(?: and toolkits)?$/i.test(title))return false;
  if(/\b(?:for (?:plugin|extension) (?:authors|developers)|plugin authoring|writing (?:custom )?plugins)\b/i.test(title))return false;
  if(/^(?:writing|creating)\s+(?:plugins?|extensions?|an? embedding model)\b/i.test(title))return false;
  const structured=docs.some(x=>/softwareapplication|softwareproduct/.test(flat(x['@type']).toLowerCase()));
@@ -72,15 +72,17 @@ function toolFunction(text,docs){
 function inferCategory(c,text,title){
  const url=String(c.url||'').toLowerCase();
  const pathname=new URL(url||'https://invalid.local').pathname;
+ // A directory may repeat deadlines and eligibility from several distinct calls.
+ if([c.url,c.audit?.finalUrl].some(value=>{try{const u=new URL(value);return /(^|\.)poynter\.org$/i.test(u.hostname)&&/^\/shop\/?$/i.test(u.pathname)}catch{return false}}))return 'uncategorized';
  const surface=/^(?:how to apply|about(?: the fellowship)?|application)$/i.test(title)?String(c.audit?.pageDescription||c.title||title):title||String(c.title||'');
- const journalisticCall=actionableOpportunity(surface,text)&&/journalis|jornalismo|reporting|reporters|newsrooms|photojournal|documentary|storymaps|geospatial story|data visuali|visual storytelling/i.test(surface+' '+String(c.audit?.pageDescription||''));
+ const journalisticCall=actionableOpportunity(surface,text)&&/journalis|jornalismo|periodis|reporting|reporters|newsrooms|photojournal|documentary|storymaps|geospatial story|data visuali|visual storytelling/i.test(surface+' '+String(c.audit?.pageDescription||''));
  if(journalisticCall&&!/newsletter|podcast|directory|portfolio/i.test(surface))return 'opportunities';
  // Product documentation is a valid source only when identity AND function are evidenced.
  const documentation=/\/(?:docs|documentation|learn)(?:\/|$)/i.test(pathname)||/^(?:docs|developer)\./i.test(new URL(url).hostname);
  if(documentation&&toolIdentity(c,title,c.audit?.structuredData||[])&&toolFunction(text,c.audit?.structuredData||[]))return 'tools';
  if(excluded.test(surface)||excludedPath.test(pathname))return 'uncategorized';
  const supplied=['opportunities','tools','datasets'].includes(c.category)?c.category:null;
- if(supplied==='tools')return (!excludedToolUrl.test(url)&&!excludedToolContent.test(text)&&toolIdentity(c,title,c.audit?.structuredData||[]))?'tools':'uncategorized';
+ if(supplied==='tools')return (!excludedToolUrl.test(url)&&!excludedToolContent.test(title)&&toolIdentity(c,title,c.audit?.structuredData||[]))?'tools':'uncategorized';
  if(supplied==='opportunities'&&c.verificationStatus==='official-web-search')return 'opportunities';
  if(supplied)return supplied;
  const opportunity=actionableOpportunity(title,text);
@@ -93,58 +95,64 @@ function inferCategory(c,text,title){
  if(dataset&&dataAccess&&!datasetNoise)return 'datasets';
  const tool=toolIdentity(c,title,c.audit?.structuredData||[]);
  const productFunction=toolFunction(text,c.audit?.structuredData||[]);
- if(tool&&productFunction&&!excludedToolUrl.test(url)&&!excludedToolContent.test(text)&&!excludedPath.test(new URL(url||'https://invalid.local').pathname))return 'tools';
+ if(tool&&productFunction&&!excludedToolUrl.test(url)&&!excludedToolContent.test(title)&&!excludedPath.test(new URL(url||'https://invalid.local').pathname))return 'tools';
  return 'uncategorized';
 }
 function dateCandidates(text){
- const out=[],months={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12};
- for(const m of text.matchAll(/\b(20\d{2})[-/](0?[1-9]|1[0-2])[-/](0?[1-9]|[12]\d|3[01])\b/g))out.push(m[1]+'-'+m[2].padStart(2,'0')+'-'+m[3].padStart(2,'0'));
- for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])[./-](0?[1-9]|1[0-2])[./-](20\d{2})\b/g))out.push(m[3]+'-'+m[2].padStart(2,'0')+'-'+m[1].padStart(2,'0'));
- for(const m of text.matchAll(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(0?[1-9]|[12]\d|3[01])(?:st|nd|rd|th)?,?\s+(20\d{2})\b/gi))out.push(m[3]+'-'+String(months[m[1].toLowerCase()]).padStart(2,'0')+'-'+m[2].padStart(2,'0'));
- for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])\s+(January|February|March|April|May|June|July|August|September|October|November|December)\s+(20\d{2})\b/gi))out.push(m[3]+'-'+String(months[m[2].toLowerCase()]).padStart(2,'0')+'-'+m[1].padStart(2,'0'));
- const ptMonths={janeiro:1,fevereiro:2,março:3,marco:3,abril:4,maio:5,junho:6,julho:7,agosto:8,setembro:9,outubro:10,novembro:11,dezembro:12};
- for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])\s+de\s+(janeiro|fevereiro|março|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)\s+de\s+(20\d{2})\b/gi))out.push(m[3]+'-'+String(ptMonths[m[2].toLowerCase()]).padStart(2,'0')+'-'+m[1].padStart(2,'0'));
- return [...new Set(out)].filter(d=>{const x=new Date(d+'T00:00:00Z');return !Number.isNaN(x.valueOf())&&x.toISOString().slice(0,10)===d});
+ const out=[];
+ // Normalize accents only for matching; these dates are never used as translated copy.
+ text=String(text||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const months={january:1,february:2,march:3,april:4,may:5,june:6,july:7,august:8,september:9,october:10,november:11,december:12,janeiro:1,fevereiro:2,marco:3,abril:4,maio:5,junho:6,julho:7,agosto:8,setembro:9,outubro:10,novembro:11,dezembro:12,enero:1,febrero:2,marzo:3,mayo:5,junio:6,julio:7,septiembre:9,setiembre:9,octubre:10,noviembre:11,diciembre:12,janvier:1,fevrier:2,mars:3,avril:4,mai:5,juin:6,juillet:7,aout:8,septembre:9,octobre:10,novembre:11,decembre:12};
+ const add=(year,month,day)=>{const d=year+'-'+String(month).padStart(2,'0')+'-'+String(day).padStart(2,'0');const x=new Date(d+'T00:00:00Z');if(!Number.isNaN(x.valueOf())&&x.toISOString().slice(0,10)===d)out.push(d)};
+ for(const m of text.matchAll(/\b(20\d{2})[-/](0?[1-9]|1[0-2])[-/](0?[1-9]|[12]\d|3[01])\b/g))add(m[1],m[2],m[3]);
+ for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])[./-](0?[1-9]|1[0-2])[./-](20\d{2})\b/g))add(m[3],m[2],m[1]);
+ for(const m of text.matchAll(/\b([a-z]+)\s+(0?[1-9]|[12]\d|3[01])(?:st|nd|rd|th)?,?\s+(20\d{2})\b/g))if(months[m[1]])add(m[3],months[m[1]],m[2]);
+ for(const m of text.matchAll(/\b(0?[1-9]|[12]\d|3[01])(?:er)?\s+(?:de\s+)?([a-z]+)(?:\s+de)?\s+(20\d{2})\b/g))if(months[m[2]])add(m[3],months[m[2]],m[1]);
+ return [...new Set(out)];
 }
 function actionableOpportunity(title,text){
- const noun=/\b(grants?|fellowships?|funding|scholarships?|journalism awards?|awards?|prizes?|contests?|competitions?|bolsas?|editais|edital|financiamento|premia[cç][aã]o|pr[eê]mios?|concursos?|mentorship|mentoria|journalism training|reporting workshop|journalism internship|journalism residency|pitches|pitch)\b/i;
- const action=/\b(applications?\b[^.!?]{0,100}\b(?:open|accepted|closing|close|closes|closed|deadline)|call for (?:applications?|entries?|submissions?|proposals?)|apply(?:ing)?(?: now| today| by)?|enter(?: now| by)?|submit (?:an? )?(?:application|proposal|entry|entries|story)|entries? (?:are )?(?:open|accepted|closing|close|closes|closed)|submissions? (?:are )?(?:open|accepted|closing|close|closes|closed)|inscri[cç][oõ]es? abertas|candidaturas? abertas|candidatar-se até|submiss[oõ]es? abertas)\b/i;
+ const noun=/\b(grants?|fellowships?|funding|scholarships?|journalism awards?|awards?|prizes?|contests?|competitions?|bolsas?|editais|edital|financiamento|premia[cç][aã]o|pr[eê]mios?|concursos?|mentorship|mentoria|journalism training|reporting workshop|journalism internship|journalism residency|pitches|pitch|convocatorias?|becas?|subvenciones?|premios?|bourses?|subventions?|concours|prix)\b/i;
+ const action=/\b(applications?\b[^.!?]{0,100}\b(?:open|accepted|closing|close|closes|closed|deadline)|call for (?:applications?|entries?|submissions?|proposals?)|apply(?:ing)?(?: now| today| by)?|enter(?: now| by)?|submit (?:an? )?(?:application|proposal|entry|entries|story)|entries? (?:are )?(?:open|accepted|closing|close|closes|closed)|submissions? (?:are )?(?:open|accepted|closing|close|closes|closed)|inscri[cç][oõ]es? abertas|candidaturas? abertas|candidatar-se até|submiss[oõ]es? abertas|convocatoria abierta|(?:postulaciones|inscripciones) abiertas|appel (?:à|a) candidatures|candidatures? ouvertes?)\b/i;
  const sentences=String(text||'').split(/(?<=[.!?])\s+/);
  const pitchAction=/\b(?:accept(?:s|ing)? (?:freelance )?pitches|pitch us|send (?:us )?(?:your )?pitch|pitches (?:are )?(?:open|accepted))\b/i;
  return (noun.test(title||'')&&(action.test(text||'')||pitchAction.test(text||'')))||sentences.some(s=>noun.test(s)&&(action.test(s)||pitchAction.test(s)));
 }
 function structuredDeadline(docs){
- const fields=['applicationDeadline','closingDate','validThrough','deadline','endDate'];
+ // Event end dates and general validity dates do not prove an application deadline.
+ const fields=['applicationDeadline','closingDate','deadline'];
  for(const item of docs||[])for(const field of fields){
-  const value=item?.[field];
-  const values=Array.isArray(value)?value:[value];
-  for(const candidate of values){const match=String(candidate||'').match(/\b20\d{2}[-/]\d{1,2}[-/]\d{1,2}\b/);if(match)return match[0].replaceAll('/','-');}
+  const values=Array.isArray(item?.[field])?item[field]:[item?.[field]];
+  for(const value of values){const match=String(value||'').match(/\b20\d{2}[-/]\d{1,2}[-/]\d{1,2}\b/);if(match){const parsed=dateCandidates(match[0]);if(parsed.length)return parsed[0];}}
  }
  return null;
 }
 function deadlineDates(text,confirmedCall=false){
- const cues=/(?:deadline|prazo(?: final)?\s*:|closing date|enter by|entries?[^.!?]{0,70}(?:close|due|deadline)|submissions?[^.!?]{0,70}(?:close|due|deadline)|applications?[^.!?]{0,70}(?:clos(?:e|es|ed)|until|by)|application period[^.!?]{0,70}(?:ends?|closes?)|apply by|submit by|prazo[^.!?]{0,70}(?:até|final)|inscri[cç][oõ]es?[^.!?]{0,70}até)/i;
- return dateCandidates(text).filter(date=>{
-  const months=['january','february','march','april','may','june','july','august','september','october','november','december'],ptMonths=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],month=months[Number(date.slice(5,7))-1],ptMonth=ptMonths[Number(date.slice(5,7))-1],day=String(Number(date.slice(8))),year=date.slice(0,4);
-  const forms=[date,date.replaceAll('-','/'),date.slice(8)+'/'+date.slice(5,7)+'/'+date.slice(0,4),String(Number(date.slice(8)))+'/'+String(Number(date.slice(5,7)))+'/'+date.slice(0,4),month+' '+day+', '+year,day+' '+month+' '+year,day+' de '+ptMonth+' de '+year];
-  return text.split(/(?<=[.!?])\s+/).some(sentence=>forms.some(form=>sentence.includes(form))&&cues.test(sentence)&&(confirmedCall&&/^(?:the\s+)?(?:deadline|closing date|prazo(?: final)?)\s*(?::|is\b|[-–—])/i.test(sentence.trim())||/(apply|application|grant|fellowship|scholarship|submit|submission|entry|entries|inscri[cç][oõ]|candidatura|bolsa|edital)/i.test(sentence)));
- });
+ const cues=/(?:deadline|prazo(?: final)?\s*:|closing date|enter by|entries?[^.!?]{0,70}(?:close|due|deadline)|submissions?[^.!?]{0,70}(?:close|due|deadline)|applications?[^.!?]{0,70}(?:clos(?:e|es|ed)|until|by)|application period[^.!?]{0,70}(?:ends?|closes?)|apply by|submit by|prazo[^.!?]{0,70}(?:até|final)|inscri[cç][oõ]es?[^.!?]{0,70}até|fecha l[ií]mite|plazo (?:de (?:inscripci[oó]n|postulaci[oó]n)|final)|(?:postulaciones|inscripciones)[^.!?]{0,70}(?:hasta|cierran)|date limite (?:de (?:candidature|d['’]inscription)|pour (?:postuler|candidater))|candidatures?[^.!?]{0,70}(?:jusqu['’]au|cl[oô]tur))/i;
+ const callTerms=/(apply|application|grant|fellowship|scholarship|submit|submission|entry|entries|inscri[cç][oõ]|candidatura|bolsa|edital|postulaci[oó]n|postulaciones|inscripci[oó]n|inscripciones|convocatoria|candidature|candidater|postuler)/i;
+ const dates=[];
+ for(const sentence of text.split(/(?<=[.!?])\s+/)){
+  if(!cues.test(sentence))continue;
+  const standalone=confirmedCall&&/^(?:the\s+)?(?:deadline|closing date|prazo(?: final)?)\s*(?::|is\b|[-–—])/i.test(sentence.trim());
+  if(standalone||callTerms.test(sentence))dates.push(...dateCandidates(sentence));
+ }
+ return [...new Set(dates)];
 }
-function review(c){
+function review(c,asOf=new Date()){
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(asOf);
  const a=c.audit||{}, docs=a.structuredData||[], raw=[a.pageDescription||'',a.evidenceText||'',flat(docs)].filter(Boolean).join(' ').replace(/\s+/g,' ').trim();
  const months={jan:'january',feb:'february',mar:'march',apr:'april',jun:'june',jul:'july',aug:'august',sep:'september',sept:'september',oct:'october',nov:'november',dec:'december'};
  const text=raw.toLowerCase().replace(/\b([ap])\.m\./g,'$1m').replace(/\b(jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\.?\s+(?=\d)/g,(_,m)=>months[m]+' '),title=String(a.pageTitle||c.title||'').toLowerCase();
  const ld=docs.map(x=>({type:flat(x['@type']).toLowerCase(),data:x}));
  const category=socialPostUrl(c.url)?'uncategorized':genericOpportunityTitle.test(title.trim())?'opportunities':inferCategory(c,text,title),checks={},missing=[];
  const datasetIndex=/^(?:data sources|data dictionary|our bulk data distributions)$/i.test(title.trim())||(()=>{try{const p=new URL(c.url||'').pathname.toLowerCase();return p==='/datasets/sources'||p==='/datasets/sources/'||p==='/reference'||p==='/reference/'}catch{return false}})();
- const hardStatus=(a.httpStatus===200&&/text\/html|application\/json/i.test(a.contentType||''))
+ const hardStatus=(a.httpStatus===200&&/^(?:text\/html|application\/xhtml\+xml|application\/json)(?:\s*;|$)/i.test(a.contentType||''))
   ||(c.verificationStatus==='official-web-search'&&String(c.sourceEvidence||'').length>=120&&Array.isArray(c.resourceLinks)&&c.resourceLinks.length>0);
  if(!hardStatus)missing.push('página primária acessível com conteúdo compatível');
  if(category==='opportunities'){
   const genericPage=genericOpportunityTitle.test(title.trim());
   const namedCall=raw.match(/\b(?:[A-Z][\w.’'&-]*\s+){1,8}(?:Fellowships?|Grants?|Awards?|Competitions?)\b(?:\s+for(?:\s+[A-Z][\w.’'&-]*){1,5})?/u)?.[0]||null;
   const callTitle=namedCall|| (genericPage?String(a.pageDescription||c.title||title):title);
-  const editorialScope=/\b(?:journalis\w*|jornalismo|jornalistas?|reporting|reporters?|newsrooms?|photojournal\w*|documentary|storymaps|geospatial story|data visuali\w*|visual storytelling)\b/i.test(title+' '+String(a.pageDescription||'')+' '+String(a.evidenceText||''));
+  const editorialScope=/\b(?:journalis\w*|jornalismo|jornalistas?|periodis\w*|reporting|reporters?|newsrooms?|photojournal\w*|documentary|storymaps|geospatial story|data visuali\w*|visual storytelling)\b/i.test(title+' '+String(a.pageDescription||'')+' '+String(a.evidenceText||''));
   if(!editorialScope)missing.push('escopo jornalístico ausente no título e descrição da chamada');
   const verifiedOpportunityEvidence=c.verificationStatus==='official-web-search' &&
    /\b(grant|fellowship|funding|scholarship|journalism award|award|prize|contest|competition|bolsa|edital|financiamento|premia[cç][aã]o|pr[eê]mio|concurso)\b/i.test(text) &&
@@ -160,8 +168,8 @@ function review(c){
   if(expiredExplicitDeadline)missing.push('prazo explícito da chamada já passou');
   const extractedEligibility=a.structuredEvidence?.eligibilityExplicit===true&&String(a.structuredEvidence.eligibility||'').trim().length>=20;
   const applicantCanApply=/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}\b(?:can|may)\s+(?:apply|enter|participate|submit)\b|\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}\b(?:podem|poderão)\s+(?:se candidatar|se inscrever|participar|enviar)\b/i.test(text);
-  checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar)\b/i.test(text)||applicantCanApply||extractedEligibility;
-  if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas/i.test(text))missing.push('chamada explicitamente encerrada');
+  checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|pueden postular|pueden participar|abiert[oa] a|ouvert(?:e)? aux|peuvent candidater)\b/i.test(text)||applicantCanApply||extractedEligibility;
+  if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas|(?:postulaciones|inscripciones)\s+cerradas|candidatures?\s+(?:closes?|ferm[eé]es?)/i.test(text))missing.push('chamada explicitamente encerrada');
   if(!checks.callSignal)missing.push('chamada de financiamento/bolsa identificável');
   // A separate rolling program in a page footer cannot reopen a call whose
   // only explicit submission deadline has already passed.
@@ -173,10 +181,11 @@ function review(c){
   const d=ld.find(x=>/dataset/.test(x.type))?.data;
   if(/\/indicator\//i.test(c.url||'')&&/^(?:world bank open data|open data|data catalog)$/i.test(title)&&!d?.name)missing.push('nome específico do indicador ausente na página inspecionada');
   const distribution=d?.distribution;
+  const distributions=[].concat(distribution||[]).filter(x=>x&&typeof x==='object');
   checks.datasetSignal=!!d||/(dataset|data catalog|open data|dados abertos|base de dados|microdata|microdados|data portal)/i.test(title+' '+text);
   const fileFormat=/\.(?:csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
   const linkedResource=(a.resourceLinks||[]).some(x=>{const u=String(x.url||'');return fileFormat.test(u)||((/\/(?:api|download|dataset|datasets|data)(?:\/|$)/i.test(u)||/^https:\/\/api\./i.test(u))&&/download|dataset|data|api/i.test(String(x.label||'')));});
-  checks.directResource=!!(distribution&&/https?:\/\//i.test(flat(distribution)))||linkedResource;
+  checks.directResource=distributions.some(x=>/^https?:\/\//i.test(String(x.contentUrl||x.url||'')))||linkedResource;
   checks.webAccess=(a.tabularData||[]).some(x=>x.rows>=3&&x.columns>=2)&&!excludedPath.test(new URL(c.url).pathname);
   checks.directResource=checks.directResource||checks.webAccess;
   checks.format=!!(distribution&&/(csv|json|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt|api)/i.test(flat(distribution)))||/\b(csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/i.test(text)||(a.resourceLinks||[]).some(x=>fileFormat.test(String(x.url||'')));
@@ -206,7 +215,9 @@ function review(c){
 }
 function main(){
 const q=JSON.parse(fs.readFileSync(queuePath,'utf8'));
-const records=(q.candidates||[]).filter(c=>c.status==='pending'&&c.audit).map(review);
+const asOf=process.argv[4]?new Date(process.argv[4]):new Date();
+if(Number.isNaN(asOf.valueOf()))throw Error('Invalid review reference date');
+const records=(q.candidates||[]).filter(c=>c.status==='pending'&&c.audit).map(c=>review(c,asOf));
 const counts={};for(const x of records)counts[x.decision]=(counts[x.decision]||0)+1;
 const categoryCounts={};for(const x of records)categoryCounts[x.category]=(categoryCounts[x.category]||0)+1;
 const out={generatedAt:new Date().toISOString(),policy:'Evidence-based category triage. Missing license is recorded as unknown when not found; complete means draft eligibility only, never approval or publication.',counts,categoryCounts,records};
@@ -215,3 +226,4 @@ console.log(JSON.stringify({reviewed:records.length,counts,categoryCounts,public
 }
 if(require.main===module)main();
 module.exports={reviewCandidate:review};
+

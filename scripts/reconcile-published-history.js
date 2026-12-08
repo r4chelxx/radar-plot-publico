@@ -5,7 +5,7 @@
 const fs=require('node:fs');
 const vm=require('node:vm');
 const {identity}=require('./lead-identity');
-const catalogKeys={opportunities:['rules','apply'],datasets:['url','api','docs'],tools:['url']};
+const catalogKeys={opportunities:['rules','apply'],datasets:['url'],tools:['url']};
 const protectedDecisions=new Set(['rejected','duplicate','archived']);
 function reconcileHistory(history,catalogs,observedAt=new Date().toISOString()){
  const leads={...(history.leads||{})};
@@ -50,3 +50,4 @@ if(require.main===module){
  console.log(JSON.stringify(result.summary));
 }
 module.exports={reconcileHistory,readCatalogs};
+

@@ -37,3 +37,9 @@ test('keeps award winner announcements outside the opportunity category across l
   assert.equal(classifyLead({title,url:'https://example.org/awards'}),'uncategorized',title);
  }
 });
+
+
+test('previous winners and unrelated permissions do not hide an open grant',()=>{
+ assert.equal(classifyLead({title:'Investigative journalism grant 2027',url:'https://example.org/grants',evidenceText:'Applications are open. Previous winners and finalists are listed below. The license grants access to the website.'}),'opportunities');
+ assert.equal(classifyLead({title:'Website privacy policy',evidenceText:'This license grants access to the service.'}),'uncategorized');
+});

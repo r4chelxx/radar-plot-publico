@@ -1,0 +1,58 @@
+name: Update published opportunity deadlines
+on:
+  schedule:
+    - cron: '15 4 * * *'
+    - cron: '15 12 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/daily-deadline-status.yml'
+      - 'scripts/update-deadline-statuses.js'
+      - 'tests/update-deadline-statuses.test.js'
+permissions:
+  contents: write
+concurrency:
+  group: radar-deadline-status
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test date and timezone behavior
+        run: node --test tests/update-deadline-statuses.test.js
+      - name: Close expired published opportunities
+        run: node scripts/update-deadline-statuses.js data/opportunities.js data/public-opportunities.js
+      - name: Refresh cache when statuses change
+        shell: bash
+        run: |
+          if ! git diff --quiet -- data/opportunities.js data/public-opportunities.js; then
+            node - <<'NODE'
+          const fs=require('fs');
+          let html=fs.readFileSync('index.html','utf8');
+          html=html.replace(/((?:data\/[^"?]+\.js|data\.js|app\.js)\?v=)[^" ]+/g,(_,prefix)=>prefix+'deadlines-'+process.env.GITHUB_RUN_ID);
+          fs.writeFileSync('index.html',html);
+          NODE
+          fi
+      - name: Validate catalogs and public boundary
+        run: |
+          node scripts/validate-data.js
+          node scripts/validate-public-catalog.js
+      - name: Publish daily status correction
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- data/opportunities.js data/public-opportunities.js index.html; then
+            echo 'No deadline status changed.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/opportunities.js data/public-opportunities.js index.html
+          git commit -m 'Atualiza prazos encerrados do Radar'
+          git push origin HEAD:main

@@ -2,7 +2,9 @@
 'use strict';
 // Convert only fresh, category-complete evidence drafts into machine-verified approvals.
 const fs=require('node:fs'),crypto=require('node:crypto');
+const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
+const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const sourceFields={
  opportunities:'rules',datasets:'url',tools:'url'
 };
@@ -29,6 +31,8 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
  if(!automaticEnabled)return {manifest:{schemaVersion:1,policy:'Manual approvals only while automatic publication is under reconstruction.',approved:manualItems},summary:{manualApproved:manualItems.length,automaticallyApproved:0,byCategory:{opportunities:0,datasets:0,tools:0},skipped:{automaticPublicationDisabled:true}}};
  const knownIds=new Set(manualItems.map(x=>x.record?.id).filter(Boolean));
  const knownUrls=new Set(manualItems.map(x=>canonical(x.record?.url||x.record?.rules)).filter(Boolean));
+ const retained=[];
+ const retain=(draft,reason)=>{const record=draft.recordDraft||{},source=draft.source||{};if(knownIds.has(record.id)||knownUrls.has(canonical(record.url||record.rules)))return;retained.push({reason,retainedAt:now.toISOString(),entry:{category:draft.category,record,source,review:{officialUrl:source.url,checkedAt:source.checkedAt,evidence:draft.evidence?.sourceExcerpt||'',evidenceChecks:draft.evidence?.checks||{}}}});};
  const approved=[],skipped={notDraft:0,staleSource:0,missingFields:0,failedEvidenceChecks:0,duplicate:0};
  const programmeKey=record=>!record.deadline&&record.status==='aberta'&&String(record.title||'').length>=12&&record.org
   ?[record.title,record.org].map(value=>String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()).join('|'):null;
@@ -40,14 +44,14 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if(!requiredFields[category]||!sourceFields[category]){skipped.failedEvidenceChecks++;continue}
   if(!safeUrl(source.url)||source.httpStatus!==200||!/^(?:text\/html|application\/xhtml\+xml)(?:\s*;|$)/i.test(source.contentType||'')||excerpt.length<25){skipped.failedEvidenceChecks++;continue}
   const checked=Date.parse(source.checkedAt||''),age=now.getTime()-checked;
-  if(!Number.isFinite(checked)||age<0||age>24*60*60*1000){skipped.staleSource++;continue}
+  if(!Number.isFinite(checked)||age<0||age>24*60*60*1000){skipped.staleSource++;retain(draft,'stale draft evidence; source requires reinspection');continue}
   const rolling=category==='opportunities'&&checks.rolling===true&&rollingApplicationEvidence(excerpt)&&!record.deadline;
   const webAccess=category==='datasets'&&checks.webAccess===true&&/^HTML\b/i.test(record.format||'')&&draft.evidence?.tabularData?.some(x=>x.rows>=3&&x.columns>=2);
-  if((draft.missingFields||[]).length||requiredFields[category].some(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess))){skipped.missingFields++;continue}
-  if(['opportunities','datasets'].includes(category)&&!safeOrganization(record.org)){skipped.invalidOrganization=(skipped.invalidOrganization||0)+1;continue}
+  if((draft.missingFields||[]).length||requiredFields[category].some(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess))){skipped.missingFields++;retain(draft,'incomplete draft fields: '+requiredFields[category].filter(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess)).join(', '));continue}
+  if(['opportunities','datasets'].includes(category)&&!safeOrganization(record.org)){skipped.invalidOrganization=(skipped.invalidOrganization||0)+1;retain(draft,'invalid draft organization; attribution requires source review');continue}
   if(!requiredChecks[category].every(key=>checks[key]===true)){skipped.failedEvidenceChecks++;continue}
   if(category==='opportunities'){
-   if((!rolling&&(!/^\d{4}-\d{2}-\d{2}$/.test(record.deadline)||record.deadline<localDay))||!safeUrl(record.rules)||!record.eligibility){skipped.failedEvidenceChecks++;continue}
+   if(record.status!=='aberta'||(!rolling&&(!validDate(record.deadline)||record.deadline<localDay))||!safeUrl(record.rules)||!record.eligibility){skipped.failedEvidenceChecks++;continue}
   }else if(category==='datasets'){
    const datasetText=String(record.name||'')+' '+String(record.coverage||'')+' '+String(record.description||'')+' '+String(record.url||'');
    const datasetNoise=/(?:podcast|youtube|ranking|rankings|top ai companies|newsletter|blog|article|press release)/i.test(datasetText);
@@ -57,12 +61,12 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
    const description=String(record.desc||'');
    const types=(draft.evidence?.structuredData||[]).flatMap(x=>[].concat(x['@type']||[]));
    const editorialType=types.length>0&&types.every(x=>/^(?:Blog|BlogPosting|NewsArticle|Article|PodcastSeries|PodcastEpisode)$/i.test(x));
-   const nonProduct=/\b(?:podcast|newsletter|article|course|training|conference|event|community|series|blog|publication)\b/i.test(identityText)
+   const nonProduct=hasGenericToolIdentity(record) || isEditorialPage(record,{evidence:excerpt}) || types.some(x=>/^Book$/i.test(String(x))) || /\b(?:podcast|newsletter|article|course|training|conference|event|community|series|blog|publication)\b/i.test(identityText)
     ||/\b(?:is a blog|blog dedicated to|listen to .{0,180} on spotify)\b/i.test(description)||editorialType
     ||/podcasts?\.apple\.com|open\.spotify\.com\/(?:show|episode)\/|substack\.com|buttondown\.(?:email|com)\/[^/]+\/archive\/|\/news\/|\/blog\/|\/events?/i.test(String(record.url||''));
    if(nonProduct||socialPostUrl(source.url)||socialPostUrl(record.url)||jlabPublicationPage(source.url)||jlabPublicationPage(record.url)||/creativework|series|podcast|newsletter/i.test(String(record.kind||''))){skipped.failedEvidenceChecks++;continue;}
    // Match the publisher's final gate: product wording alone cannot prove access or terms.
-   if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso|on your phone|mobile|\\bpc\\b)/i.test(excerpt)){skipped.failedEvidenceChecks++;continue;}
+   if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(excerpt)){skipped.failedEvidenceChecks++;continue;}
    if(!safeUrl(record.url)||String(record.desc).length<70){skipped.failedEvidenceChecks++;continue}
   }
   const sourceField=sourceFields[category],recordUrl=record[sourceField];
@@ -79,7 +83,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
    sourceStatus:source.httpStatus,contentType:source.contentType,evidenceChecks:checks
   }});
  }
- return {manifest:{schemaVersion:1,policy:'Human approvals plus deterministic evidence-gate v1 approvals. Each automated approval is source-linked and independently validated by the publisher.',approved:[...manualItems,...approved]},summary:{manualApproved:manualItems.length,automaticallyApproved:approved.length,byCategory:Object.fromEntries(['opportunities','datasets','tools'].map(category=>[category,approved.filter(x=>x.category===category).length])),skipped}};
+ return {reviewNeeded:{schemaVersion:1,records:retained},manifest:{schemaVersion:1,policy:'Human approvals plus deterministic evidence-gate v1 approvals. Each automated approval is source-linked and independently validated by the publisher.',approved:[...manualItems,...approved]},summary:{manualApproved:manualItems.length,automaticallyApproved:approved.length,byCategory:Object.fromEntries(['opportunities','datasets','tools'].map(category=>[category,approved.filter(x=>x.category===category).length])),skipped}};
 }
 if(require.main===module){
  const [draftPath,manualPath,outPath]=process.argv.slice(2);
@@ -88,6 +92,8 @@ if(require.main===module){
  if(fs.existsSync('data/opportunities.js')){const vm=require('node:vm'),ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);vm.runInContext(fs.readFileSync('data/opportunities.js','utf8'),ctx);published=ctx.window.RADAR_PARTS.opportunities||[];}
  const result=buildAutomaticPublications(JSON.parse(fs.readFileSync(draftPath,'utf8')),JSON.parse(fs.readFileSync(manualPath,'utf8')),new Date(),published);
  fs.writeFileSync(outPath,JSON.stringify(result.manifest,null,2)+'\n');
+ fs.writeFileSync(outPath+'.review-needed.json',JSON.stringify(result.reviewNeeded||{schemaVersion:1,records:[]},null,2)+'\n');
  console.log(JSON.stringify(result.summary));
 }
 module.exports={buildAutomaticPublications};
+

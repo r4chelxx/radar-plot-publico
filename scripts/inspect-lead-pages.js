@@ -143,9 +143,15 @@ async function inspect(lead,options={}){
  const previous=fs.existsSync('intake/lead-history-previous.json')?JSON.parse(fs.readFileSync('intake/lead-history-previous.json','utf8')):null;
  const capacity=previous?auditCapacity(previous.leads):{limit,pressure:null,policy:'no-history'};
  const effectiveLimit=Math.min(600,Math.max(limit,capacity.limit));
- const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{rotate:true});
- const selected=backlog.selected.length?backlog.selected:backlog.total?selectBacklog(previous,input.leads||[],effectiveLimit,new Date('2999-01-01T00:00:00Z'),{rotate:true}).selected:[];
- const selectionFallback=backlog.selected.length===0&&backlog.total>0;
+ const retryPath='intake/review-retry-index.json';
+ const retryIndex=fs.existsSync(retryPath)?require('./review-retry-index').validate(JSON.parse(fs.readFileSync(retryPath,'utf8'))):{items:[]};
+ const retryIds=new Set(retryIndex.items.map(x=>x.id));
+ const retryCategories=new Map(retryIndex.items.map(x=>[x.id,x.category]));
+ const matchedRetryIds=new Set(Object.keys(previous?.leads||{}).filter(id=>retryIds.has(id)));
+ for(const item of input.leads||[]){try{const id=require('./lead-identity').identity(item.url).id;if(retryIds.has(id))matchedRetryIds.add(id)}catch{}}
+ const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{rotate:true,retryIds,retryCategories});
+ const selected=backlog.selected;
+ const selectionFallback=false;
  const results=[];
  const concurrency=Math.min(12,Math.max(1,Number(process.env.LEAD_INSPECTION_CONCURRENCY||12)));
  let cursor=0;
@@ -162,9 +168,11 @@ async function inspect(lead,options={}){
  const httpStatusCounts=results.reduce((a,x)=>(x.httpStatus&&(a[x.httpStatus]=(a[x.httpStatus]||0)+1),a),{});
  const health=inspectionHealth(statusCounts,results.length);
  const htmlFetched=health.htmlFetched;
- const out={statusCounts,httpStatusCounts,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.total,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,ready:backlog.ready,waiting:backlog.waiting,fallbackUsed:selectionFallback,priorities:selected.reduce((a,x)=>(a[x.origin]=(a[x.origin]||0)+1,a),{})},results};
+ const out={statusCounts,httpStatusCounts,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.total,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,ready:backlog.ready,waiting:backlog.waiting,fallbackUsed:selectionFallback,noDueItems:backlog.ready===0&&selected.length===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>(a[x.origin]=(a[x.origin]||0)+1,a),{})},results};
  fs.writeFileSync('intake/lead-evidence.json',JSON.stringify(out,null,2)+'\n');
+ if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`### Fila de retomada\n- Índices: ${retryIds.size}\n- Encontrados no histórico ou na fila: ${matchedRetryIds.size}\n- Sem correspondência: ${retryIds.size-matchedRetryIds.size}\n- Selecionados para nova inspeção: ${out.selection.retrySelected}\n`);
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);
  const resolutionHosts=resolutions.reduce((a,x)=>{try{const h=new URL(x.sourceResolution.primaryUrl).hostname;a[h]=(a[h]||0)+1}catch{}return a},{});
  console.log(JSON.stringify({inspected:results.length,htmlFetched,statusCounts,httpStatusCounts,degraded:out.degraded,inspectionStatus:health.status,successRate:health.successRate,officialResolutions:resolutions.length,resolutionHosts,googleNewsResolution:{attempted:googleNewsResolutionAttempts,resolved:googleNewsResolutionSuccesses,failed:googleNewsResolutionFailures,limit:googleNewsResolveLimit}}));
 })().catch(e=>{console.error(e);process.exitCode=1});
+

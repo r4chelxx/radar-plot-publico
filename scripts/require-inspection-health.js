@@ -5,7 +5,7 @@ function assertInspectionCoverage(report){
  const inspected=Number(report?.inspected)||0;
  const candidates=Number(report?.eligibleCandidates)||0;
  const status=String(report?.inspectionHealth?.status||'unknown');
- if(candidates>0&&inspected===0)throw Error('Inspection coverage unavailable: '+candidates+' candidates were ready but none were inspected.');
+ if(candidates>0&&inspected===0&&report?.selection?.noDueItems!==true)throw Error('Inspection coverage unavailable: '+candidates+' candidates were ready but none were inspected.');
  return {status,inspected,candidates,htmlFetched:Number(report?.inspectionHealth?.htmlFetched)||0};
 }
 if(require.main===module){
@@ -13,3 +13,4 @@ if(require.main===module){
  console.log(JSON.stringify(assertInspectionCoverage(report)));
 }
 module.exports={assertInspectionCoverage};
+

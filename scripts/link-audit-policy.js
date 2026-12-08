@@ -40,8 +40,32 @@ function withHistory(result,old){
  return {...result,streak,persistent,previousClass:old?.class||null};
 }
 
+const CERTIFICATE_ERRORS=new Set(['CERT_HAS_EXPIRED','UNABLE_TO_VERIFY_LEAF_SIGNATURE','DEPTH_ZERO_SELF_SIGNED_CERT','SELF_SIGNED_CERT_IN_CHAIN','ERR_TLS_CERT_ALTNAME_INVALID','UNABLE_TO_GET_ISSUER_CERT_LOCALLY']);
 function shouldRetry(response){
+ if(CERTIFICATE_ERRORS.has(response.networkCode))return false;
  return Boolean(response.status===null||response.status>=500||response.status===429||response.status===404||response.status===410||response.serviceError);
 }
 
-module.exports={INCONCLUSIVE,hostname,interleaveByHost,classify,withHistory,shouldRetry};
+// Bound global concurrency while allowing only one active URL per host.
+async function mapByHost(items,worker,concurrency=12){
+ if(!Number.isInteger(concurrency)||concurrency<1)throw Error('Invalid concurrency');
+ const pending=items.map((item,index)=>({item,index})),active=new Set(),results=new Array(items.length);
+ let running=0,failed=false;
+ return new Promise((resolve,reject)=>{
+  function pump(){
+   if(failed)return;
+   if(!pending.length&&!running){resolve(results);return;}
+   while(running<concurrency){
+    const index=pending.findIndex(x=>!active.has(hostname(x.item.url)));
+    if(index<0)break;
+    const {item,index:position}=pending.splice(index,1)[0],host=hostname(item.url);
+    active.add(host);running++;
+    Promise.resolve().then(()=>worker(item)).then(value=>{results[position]=value;},error=>{failed=true;reject(error);}).finally(()=>{active.delete(host);running--;pump();});
+   }
+  }
+  pump();
+ });
+}
+
+module.exports={mapByHost,INCONCLUSIVE,hostname,interleaveByHost,classify,withHistory,shouldRetry};
+
