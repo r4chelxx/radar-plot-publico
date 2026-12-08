@@ -1,5 +1,17 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
+{
+  "date": "2026-12-08",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-08",
+  "items": [
+    {
+      "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+      "title": "spaCy · Industrial-strength Natural Language Processing in Python"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: spaCy · Industrial-strength Natural Language Processing in Python."
+}, 
   {
     "date": "2026-12-05",
     "type": "nova-oportunidade",

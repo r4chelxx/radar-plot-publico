@@ -1,23 +1,109 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
-{
-  "id": "auto-e47e7b91e10d58a9",
-  "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
-  "org": "Nieman Foundation for Journalism at Harvard",
-  "summary": "Inscrições internacionais encerradas em 1º de dezembro de 2026. Bolsa de pesquisa e projeto em inovação jornalística em Harvard; candidatos dos EUA seguem outro prazo.",
-  "type": "Fellowship",
-  "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
-  "themes": [
-    "Jornalismo",
-    "Inovação"
-  ],
-  "deadline": "2026-12-01",
-  "deadlineStatus": "Inscrições internacionais encerradas em 01/12/2026. Candidatos dos EUA têm prazo em 31/01/2027.",
-  "status": "encerrada",
-  "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
-  "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
-  "verified": "2026-12-04"
-},
+  {
+    "id": "auto-af617f7cd9e07ba7",
+    "title": "RSF Berlin Fellowship Program",
+    "org": "Reporters Without Borders",
+    "summary": "Repórteres Sem Fronteiras (RSF) A Alemanha vai mais uma vez convidar jornalistas de países com restrição de liberdade de imprensa e informação para Berlim para seu programa anual de bolsas.",
+    "type": "Fellowship",
+    "themes": [
+      "Meio ambiente",
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "Jornalistas que operam em áreas perigosas",
+    "deadline": "2026-12-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
+    "apply": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/"
+  },
+  {
+    "id": "auto-bb0102a309c11199",
+    "title": "National Press Club Scholarship Opportunities - Journalism Institute",
+    "org": "National Press Club Journalism Institute",
+    "summary": "2027 Os pedidos de bolsas do National Press Club estão abertos até 15 de março. Oportunidades para o ensino médio, faculdade, e estudantes de pós-graduação jornalistas.",
+    "type": "Scholarship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "Veja abaixo os detalhes e os requisitos de elegibilidade. Para ser elegível, os candidatos devem: ser um ensino médio sênior no processo de inscrição para admissão em uma faculdade ou universidade credenciada nos EUA têm uma média de 3.0 pontos de série ou plano superior para prosseguir uma carreira em jornalismo Os estudantes não precisam ser um cidadão dos EUA para se candidatar a esta bolsa de estudos. Os estudantes não precisam ser cidadãos dos EUA para se candidatar a esta bolsa de estudos. para acontecer durante o semestre eles receberiam a bolsa Forneça uma carta ou e-mail de aceitação mostrando que eles garantiram um estágio de jornalismo no local em Washington, D.C., para ocorrer durante o semestre eles receberiam a bolsa (isso não é necessário no momento da aplicação) Plano para prosseguir uma carreira em jornalismo Os estudantes não precisam ser um cidadão dos EUA para se candidatar, mas devem frequentar uma faculdade ou universidade credenciada nos EUA para esta bolsa de estudos. Para ser elegível, os candidatos devem: ser um estudante universitário júnior ou sênior em ascensão demonstrado plano de experiência de escrita esportiva para prosseguir uma carreira em escrita esportiva Os estudantes não precisam ser um cidadão dos EUA para se candidatar, mas devem participar de uma faculdade ou universidade acreditada nos EUA para esta bolsa de estudos. Para ser elegível,",
+    "deadline": "2027-03-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
+    "apply": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/"
+  },
+  {
+    "id": "auto-83e4332c60dac292",
+    "title": "John S. Knight Journalism Fellowships",
+    "org": "John S. Knight Journalism Fellowships",
+    "summary": "Estás a pensar candidatar-te às Bolsas JSK? Nosso FAQ atualizado responde as perguntas que os candidatos mais perguntar: salário, mensalidade, seguro de saúde, família, checklist de aplicação... está tudo lá.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "Os jornalistas americanos e internacionais, aqueles que trabalham em operações ou papéis de estratégia em organizações de notícias e aqueles que trabalham com organizações que apoiam ou colaboram diretamente com jornalistas (por vezes descritos como organizações de apoio ao jornalismo). Não importa se você está fazendo o trabalho como um empregado ou como um contratante independente. Mas se você é um contratante independente ou freelancer, a maioria de seu trabalho precisa estar dentro do setor de jornalismo. (Isso significa, no mínimo, mais de 50 por cento do seu trabalho profissional.) Você precisa ter pelo menos cinco anos de experiência profissional. Enquanto o trabalho estudantil e os estágios são valiosos, eles não contam para a exigência de cinco anos. Um diploma universitário ou experiência dentro de uma redação tradicional não é necessário.",
+    "deadline": "2026-12-02",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "encerrada",
+    "rules": "https://jsk.stanford.edu/become-a-fellow/faq",
+    "apply": "https://jsk.stanford.edu/become-a-fellow/faq"
+  },
+  {
+    "id": "auto-88af5c980681b9a5",
+    "title": "IJ4EU Impact Award",
+    "org": "IJ4EU",
+    "summary": "O IJ4EU (Investigative Journalism for Europe) é um fundo de apoio ao jornalismo de investigação transfronteiras na União Europeia e em toda a sua União Europeia. Fornecemos subvenções a equipas de jornalistas ou organizações de notícias na Europa que investigam temas de interesse público. A missão do IJ4EU é reforçar o papel de vigilante do jornalismo investigativo na Europa. O seu objectivo é promover e reforçar a colaboração entre jornalistas e jornalistas europeus, proporcionando-lhes financiamento, orientação, formação, apoio especializado e oportunidades de rede. Procura também aumentar o valor e incentivar o jornalismo investigativo de qualidade e construir confiança no Quarto Estado. A nossa actividade principal consiste em conceder subsídios ao jornalismo investigativo transfronteiras . Até à data, o fundo da UE IJ4 desembolsou mais de 4 milhões de euros em subvenções a projectos",
+    "type": "Award",
+    "themes": [
+      "Meio ambiente",
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "Em 2020, o IJ4EU lançou um prémio monetário para o jornalismo de investigação transfronteiras na Europa, aberto a todos os jornalistas e não apenas aos que receberam uma subvenção do IJ4EU. Todos os pedidos devem ser enviados em inglês através da nossa plataforma Good Grants segura. Todas as candidaturas devem ser apresentadas através da plataforma Good Grants . Os países elegíveis incluem os 27 Estados-Membros da UE e os seguintes países terceiros: Albânia, Bósnia e Herzegovina, Geórgia, Islândia, Liechtenstein, Montenegro, Macedónia do Norte, Noruega, Sérvia e Ucrânia. A elegibilidade baseia-se na residência (onde vive e trabalha) e não na nacionalidade (cidadania). Os membros da equipe com sede em países de qualquer lugar do mundo são bem-vindos a participar, mas devem fazer parte de equipes que cumpram os critérios geográficos fundamentais descritos acima. Por outras palavras, devem fazer parte de equipas com membros com sede em, pelo menos, dois países participantes da Europa Criativa na Europa. Além disso, aplicam-se as seguintes condições aos jornalistas que participam de locais fora dos países “níveis” acima enumerados: A sua participação não deverá constituir uma parte substancial do inquérito; O seu envolvimento deve ser necessário e relevante para a investigação",
+    "deadline": "2026-12-01",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "encerrada",
+    "rules": "https://investigativejournalismforeu.net/faq/",
+    "apply": "https://investigativejournalismforeu.net/faq/"
+  },
+  {
+    "id": "auto-f69a2b7213eec40e",
+    "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls",
+    "org": "Global South Opportunities",
+    "summary": "O Centro Pulitzer está aceitando candidaturas para o seu Subsídio de Igualdade de Gênero, uma oportunidade de financiamento que apoia o jornalismo investigativo e orientado a dados focado em",
+    "type": "Grant",
+    "themes": [
+      "Jornalismo investigativo",
+      "Gênero",
+      "Jornalismo"
+    ],
+    "scope": "A oportunidade está aberta a jornalistas em todo o mundo, incluindo: Jornalistas freelance Repórteres de staff Salas de notícias independentes Parcerias de redação colaborativas Equipes de relatórios investigativos transfronteiriças O Centro Pulitzer incentiva fortemente as aplicações de jornalistas e organizações de mídia que representam diversas comunidades sociais, raciais, étnicas, econômicas e sub-representadas. Candidatos internacionais",
+    "deadline": "2026-12-15",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/",
+    "apply": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/"
+  },
+  {
+    "id": "auto-e47e7b91e10d58a9",
+    "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
+    "org": "Nieman Foundation for Journalism at Harvard",
+    "summary": "Inscrições internacionais encerradas em 1º de dezembro de 2026. Bolsa de pesquisa e projeto em inovação jornalística em Harvard; candidatos dos EUA seguem outro prazo.",
+    "type": "Fellowship",
+    "scope": "Para jornalistas não cidadãos dos EUA, inclusive freelancers, com pelo menos cinco anos de experiência integral em mídia. A proposta deve tratar de inovação no jornalismo. A candidatura internacional de 2027–28 está encerrada.",
+    "themes": [
+      "Jornalismo",
+      "Inovação"
+    ],
+    "deadline": "2026-12-01",
+    "deadlineStatus": "Inscrições internacionais encerradas em 01/12/2026. Candidatos dos EUA têm prazo em 31/01/2027.",
+    "status": "encerrada",
+    "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+    "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
+    "verified": "2026-12-04"
+  },
   {
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",
