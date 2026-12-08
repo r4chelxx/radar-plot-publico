@@ -106,8 +106,9 @@ jobs:
         run: node --test tests/approval-flow.test.js tests/reconcile-published-history.test.js tests/inspection-health.test.js tests/require-inspection-health.test.js tests/auto-audit-candidates.test.js tests/apply-editorial-decisions.test.js tests/audit-capacity.test.js tests/backlog-health.test.js tests/historical-backlog.test.js tests/historical-editorial-batch.test.js tests/lead-history.test.js tests/source-catalog.test.js tests/editorial-review.test.js tests/editorial-priority.test.js tests/inspection-order.test.js tests/lead-privacy.test.js tests/normalize-lead-link.test.js
       - name: Test public queue integration
         run: |
-          node --test tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js
+          node --test tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
           bash -n scripts/persist-review-retries.sh
+          bash -n scripts/persist-encrypted-review-queue.sh
       - name: Inspect monitored source websites
         run: node scripts/source-intake.js
       - name: Diagnose official alternative URLs (non-mutating)
@@ -226,6 +227,7 @@ jobs:
       - name: Promote explicit audited approvals to the public manifest
         env:
           GH_TOKEN: ${{ github.token }}
+          RADAR_REVIEW_QUEUE_KEY: ${{ secrets.RADAR_REVIEW_QUEUE_KEY }}
         run: |
           set -euo pipefail
           if [ ! -f intake/approved-publications-next.json ]; then
@@ -234,6 +236,7 @@ jobs:
           fi
           node -e "const fs=require('fs');const m=JSON.parse(fs.readFileSync('intake/approved-publications-next.json'));if(!Array.isArray(m.approved))throw Error('Generated approval manifest is invalid');for(const x of m.approved){if(x.review?.decision!=='approved'||!x.review?.officialUrl||!x.review?.evidence||!x.record?.id)throw Error('Generated approval lacks explicit evidence: '+(x.record?.id||'?'));}"
           node scripts/filter-rejected-approvals.js intake/approved-publications-next.json
+          bash scripts/persist-encrypted-review-queue.sh intake/approved-publications-next.json.review-needed.json
           bash scripts/persist-review-retries.sh intake/approved-publications-next.json.review-needed.json
           RADAR_APPROVED_MANIFEST=intake/approved-publications-next.json node scripts/validate-approved-manifest.js
           for attempt in 1 2 3; do

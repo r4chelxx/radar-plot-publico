@@ -94,8 +94,9 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js
+          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
           bash -n scripts/persist-review-retries.sh
+          bash -n scripts/persist-encrypted-review-queue.sh
           node scripts/test-editorial-pipeline.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
@@ -148,6 +149,12 @@ jobs:
           NODE
       - name: Remove approvals rejected by the independent publication gate
         run: node scripts/filter-rejected-approvals.js /tmp/radar-combined-approved.json
+      - name: Persist encrypted review records when configured
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RADAR_REVIEW_QUEUE_KEY: ${{ secrets.RADAR_REVIEW_QUEUE_KEY }}
+        run: bash scripts/persist-encrypted-review-queue.sh /tmp/radar-combined-approved.json.review-needed.json
       - name: Persist privacy-safe review retry pointers
         if: github.event_name != 'pull_request'
         env:
