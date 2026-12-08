@@ -95,3 +95,15 @@ test('an XHTML software page traverses review, drafting, approval and the final 
   assert.equal(published.published,1,JSON.stringify(published.rejected));
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('translation skip list reflects public opportunities rather than hidden internal records',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-public-translation-'));
+ try{
+  fs.mkdirSync(root+'/data');
+  fs.writeFileSync(root+'/data/opportunities.js','window.RADAR_PARTS.opportunities=[{id:"internal-only"},{id:"visible"}];');
+  fs.writeFileSync(root+'/data/public-opportunities.js','window.RADAR_PARTS.opportunities=[{id:"visible"}];');
+  const script='const {publishedCatalogIds}=require('+JSON.stringify(path.resolve('scripts/translate-editorial-drafts.js'))+');console.log(JSON.stringify([...publishedCatalogIds()]));';
+  assert.deepEqual(JSON.parse(cp.execFileSync(process.execPath,['-e',script],{cwd:root,encoding:'utf8'})),['opportunities:visible']);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
