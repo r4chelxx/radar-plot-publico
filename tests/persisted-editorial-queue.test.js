@@ -35,3 +35,10 @@ test('daily persistence copies every local dependency of its temporary review sc
   assert.match(step,new RegExp('cp scripts/'+script+'\\.js /tmp/'+script+'\\.js'));
  }
 });
+
+
+test('workflow configuration changes do not start a live intake on push',()=>{
+ const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');
+ const push=yaml.split('\\n  push:\\n')[1]?.split('\\n  schedule:\\n')[0]||'';
+ assert.doesNotMatch(push,/\\.github\\/workflows\\/unified-web-intake\\.yml/);
+});
