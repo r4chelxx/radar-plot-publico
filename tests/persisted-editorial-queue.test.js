@@ -39,8 +39,8 @@ test('daily persistence copies every local dependency of its temporary review sc
 
 test('workflow configuration changes do not start a live intake on push',()=>{
  const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');
- const start=yaml.indexOf('\\n  push:\\n');
- const end=yaml.indexOf('\\n  schedule:\\n',start);
+ const start=yaml.indexOf('\n  push:\n');
+ const end=yaml.indexOf('\n  schedule:\n',start);
  const push=start>=0&&end>start?yaml.slice(start,end):'';
  assert.ok(push);
  assert.equal(push.includes('.github/workflows/unified-web-intake.yml'),false);
