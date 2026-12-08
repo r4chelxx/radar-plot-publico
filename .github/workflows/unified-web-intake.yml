@@ -370,6 +370,7 @@ jobs:
           cp scripts/editorial-text.js /tmp/editorial-text.js
           cp scripts/structured-lead-metadata.js /tmp/structured-lead-metadata.js
           cp scripts/review-editorial-evidence.js /tmp/review-editorial-evidence.js
+          cp scripts/tool-publication-evidence.js /tmp/tool-publication-evidence.js
           cp scripts/build-editorial-record-drafts.js /tmp/build-editorial-record-drafts.js
           cp scripts/validate-editorial-record-drafts.js /tmp/validate-editorial-record-drafts.js
           cp intake/historical-decisions.json /tmp/radar-historical-decisions.json
