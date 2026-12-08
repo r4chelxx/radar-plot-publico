@@ -57,7 +57,11 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   return timestamps.length?new Date(Math.max(...timestamps)).toISOString():null;
  };
  const retryIds=options.retryIds instanceof Set?options.retryIds:new Set();
- const retryDue=x=>retryIds.has(x.id)&&(!x.lastInspectedAt||(Number.isFinite(Date.parse(x.lastInspectedAt))&&nowMs-Date.parse(x.lastInspectedAt)>=86400000));
+ const retryDue=x=>{
+  if(!retryIds.has(x.id)||isArchivedOpportunity(x))return false;
+  const delay=['http-error','fetch-failed'].includes(x.pageStatus)?recheckDays(x):1;
+  return !x.lastInspectedAt||(Number.isFinite(Date.parse(x.lastInspectedAt))&&nowMs-Date.parse(x.lastInspectedAt)>=delay*86400000);
+ };
  const ready=actionable.filter(x=>{const at=inspectedAnchor(x);return retryDue(x)||!at||(Number.isFinite(Date.parse(at))&&nowMs-Date.parse(at)>=recheckDays(x)*86400000)});
  ready.sort((a,b)=>Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||

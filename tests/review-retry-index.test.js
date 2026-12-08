@@ -13,3 +13,17 @@ test('keeps existing pending hashes and does not retry explicit editorial reject
  assert.deepEqual(collect(rejected,{schemaVersion:1,items:[item]}).index.items,[item]);
  assert.throws(()=>validate({schemaVersion:1,items:[{...item,url:'https://secret.example'}]}),/Unsafe/);
 });
+test('indexes recoverable evidence gaps without retrying unsuitable or expired records',()=>{
+ const rows={records:[
+  {reason:'Missing item-level editorial verification: a',entry:{category:'opportunities',record:{rules:'https://example.org/a'}}},
+  {reason:'Tool evidence must record access, license or availability terms and limitations: b',entry:{category:'tools',record:{url:'https://example.org/b'}}},
+  {reason:'Tool evidence identifies a news story or report, not a software product: c',entry:{category:'tools',record:{url:'https://example.org/c'}}},
+  {reason:'Opportunity deadline has passed: d',entry:{category:'opportunities',record:{rules:'https://example.org/d'}}}
+ ]};
+ const result=collect(rows);assert.equal(result.index.items.length,2);assert(result.index.items.every(x=>x.kinds.includes('evidence')));validate(result.index);
+});
+test('previous indexes without a retry kind remain valid and are upgraded on recurrence',()=>{
+ const url='https://example.org/a',id=identity(url).id,old={schemaVersion:1,items:[{id,category:'tools',firstSeen:'2026-12-01',lastSeen:'2026-12-01'}]};
+ validate(old);const updated=collect({records:[{reason:'tradução necessária',entry:{category:'tools',record:{url}}}]},old);
+ assert.deepEqual(updated.index.items[0].kinds,['translation']);assert.equal(updated.index.items[0].firstSeen,'2026-12-01');
+});
