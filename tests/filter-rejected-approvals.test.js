@@ -31,3 +31,12 @@ test('filters only manifest entries rejected by the production publication gate'
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 
+
+test('failed translations leave the publishable manifest and remain available for editorial review',()=>{
+ const {removeNeedsReviewTranslations}=require('../scripts/filter-rejected-approvals');
+ const failed={category:'opportunities',record:{id:'rsf-berlin'},translation:{status:'needs_review',field:'scope',reason:'numbers or URLs changed'}};
+ const ready={category:'tools',record:{id:'real-tool'},translation:{status:'translated'}};
+ const result=removeNeedsReviewTranslations([failed,ready]);
+ assert.deepEqual(result.approved,[ready]);
+ assert.deepEqual(result.removed,[failed]);
+});
