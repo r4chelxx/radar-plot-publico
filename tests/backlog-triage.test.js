@@ -153,3 +153,20 @@ test('persisted queue audit resolution supplies direct URL for human review',()=
  assert.equal(r.inspectedReview.length,1);
  assert.equal(q.candidates[0].status,'pending');
 });
+
+
+test('multilingual funding and application calls enter human review suggestions',()=>{
+ for(const title of ['Becas para periodistas de investigación','Convocatoria de subvenciones para reportajes','Bourses de journalisme environnemental','Appel à candidatures pour journalistes','Edital de bolsas para jornalismo de dados']){
+  const result=suggest({title,url:'https://example.org/call'});
+  assert.equal(result.category,'opportunities',title);
+  assert.equal(result.confidence,'heuristic-review-required',title);
+ }
+});
+
+test('localized award-only titles remain manual review',()=>{
+ for(const title of ['Premio de periodismo 2027','Prix de journalisme','Concours de visualisation de données']){
+  const result=suggest({title,url:'https://example.org/awards'});
+  assert.equal(result.category,null,title);
+  assert.equal(result.confidence,'manual-review-event-or-award',title);
+ }
+});
