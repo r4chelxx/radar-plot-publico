@@ -1,13 +1,6 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
-  "id": "auto-55da13e99fa90435",
-  "name": "Indigenous Maps",
-  "kind": "mapeamento e cartografia",
-  "url": "https://www.indigenousmaps.com/",
-  "desc": "Decolonizar o mapa. Indigite o mapa. COLECTIVA DE MASSA INDÍGENA Construção de capacidades lideradas por indígenas. Fornecer aos povos, nações e organizações indígenas as ferramentas e treinamento para mapear suas terras, compartilhar suas histórias e descolonizar o lugar e o espaço. A nossa história é uma obra importante? Nós remarcamos Somos agora conhecidos como o Coletivo de Mapeamento Indígena. A Oficina de Mapeamento Indígena é apenas uma parte do nosso Coletivo Global de Mapeamento Indígena. Nosso objetivo sempre foi dar aos povos indígenas acesso às ferramentas e tecnologia de que precisam para mapear suas terras, compartilhar suas histórias e apoiar seus direitos e interesses. Mapeamento é uma habilidade construída ao longo do tempo e conexão com outros. Com o lançamento do nosso Coletivo de Mapeamento Indígena virtual em 2020, podemos oferecer mais oportunidades do que nunca para cartógrafos indígenas de todos os níveis de habilidade, 365 dias por ano. INDIGNIZE O MAPA “Os mapas são uma ferramenta poderosa para transmitir a navegação e poder ver o seu lugar na terra. Historicamente, os povos indígenas foram excluídos do mapa; estamos mudando isso.” – Steve DeRoy Fundador Indígena Mapeando Construindo CAPACIDADE COMUNITÁRIA"
-}, 
-{
   "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
   "name": "spaCy · Industrial-strength Natural Language Processing in Python",
   "kind": "strength Natural Language Processing in Python",

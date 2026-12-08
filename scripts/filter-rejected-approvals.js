@@ -3,6 +3,11 @@
 const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
 const {canonical}=require('./lead-identity');
 
+function removeNeedsReviewTranslations(approved){
+ const kept=[],removed=[];
+ for(const item of approved||[])(item?.translation?.status==='needs_review'?removed:kept).push(item);
+ return {approved:kept,removed};
+}
 function removeExplicitEditorialRejections(approved,decisions){
  const rejected=new Set();
  for(const decision of decisions||[]){
@@ -33,14 +38,14 @@ function filterRejected(manifestPath,baseDir=process.cwd()){
   const publisher=path.join(baseDir,'scripts/publish-approved.js');
   const output=cp.execFileSync(process.execPath,[publisher],{cwd:root,encoding:'utf8'});
   const dryRun=JSON.parse(output),keys=new Set((dryRun.rejected||[]).map(x=>(x.category||'')+':'+(x.id||'')));
-  const before=manifest.approved.length;
-  const original=manifest.approved.slice();
-  manifest.approved=manifest.approved.filter(x=>!keys.has((x.category||'')+':'+(x.record?.id||'')));
+  const original=manifest.approved.slice(),before=original.length;
+  const translation=removeNeedsReviewTranslations(original);
+  manifest.approved=translation.approved.filter(x=>!keys.has((x.category||'')+':'+(x.record?.id||'')));
   const decisionsPath=path.join(baseDir,'intake/historical-decisions.json');
   const decisions=fs.existsSync(decisionsPath)?JSON.parse(fs.readFileSync(decisionsPath,'utf8')).decisions||[]:[];
   const editorial=removeExplicitEditorialRejections(manifest.approved,decisions);
   manifest.approved=editorial.approved;
-  const result={removed:before-manifest.approved.length,remaining:manifest.approved.length,rejected:[...(dryRun.rejected||[]),...editorial.removed.map(x=>({category:x.category,id:x.record?.id,reason:'explicit editorial rejection by canonical URL'}))]};
+  const result={removed:before-manifest.approved.length,remaining:manifest.approved.length,rejected:[...(dryRun.rejected||[]),...translation.removed.map(x=>({category:x.category,id:x.record?.id||x.recordDraft?.id||x.id,reason:'translation requires editorial review'+(x.translation?.field?' for '+x.translation.field:'')+': '+(x.translation?.reason||'not stated')})),...editorial.removed.map(x=>({category:x.category,id:x.record?.id,reason:'explicit editorial rejection by canonical URL'}))]};
   // Persist the full rejected record and proof before replacing the manifest.
   // A filtered item is not lost simply because text needs translation or review.
   if(result.removed){
@@ -59,5 +64,5 @@ function filterRejected(manifestPath,baseDir=process.cwd()){
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 }
 if(require.main===module)filterRejected(process.argv[2]||'intake/approved-publications-next.json');
-module.exports={filterRejected,removeExplicitEditorialRejections};
+module.exports={filterRejected,removeExplicitEditorialRejections,removeNeedsReviewTranslations};
 

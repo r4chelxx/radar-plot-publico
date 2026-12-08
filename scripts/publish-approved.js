@@ -100,7 +100,7 @@ for(const entry of source.approved){
  if(category==='tools'){
   if(!record.kind||!record.desc||record.desc.length<70)throw Error('Tool requires kind and substantive description with limitations: '+record.id);
   if(isEditorialPage(record,proof))throw Error('Tool evidence identifies a news story or report, not a software product: '+record.id);
-  if(hasGenericToolIdentity(record))throw Error('Tool record describes a generic function or company, not a named product: '+record.id);
+  if(hasGenericToolIdentity(record,proof))throw Error('Tool evidence describes an organization or generic function, not a named software product: '+record.id);
   if(genericToolListingEvidence(record,proof))throw Error('Tool evidence identifies a directory or index page, not a software product: '+record.id);
   const jlabPublicationPage=(()=>{try{const u=new URL(record.url),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}})();
   const socialPlatformPage=/^https?:\/\/(?:www\.)?(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)(?:\/|$)/i.test(String(record.url));

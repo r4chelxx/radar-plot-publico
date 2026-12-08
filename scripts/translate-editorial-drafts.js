@@ -5,7 +5,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const digest=value=>crypto.createHash('sha256').update(String(value)).digest('hex');
 const prose={opportunities:['summary','desc','scope','deadlineStatus'],datasets:['description','coverage','limitations'],tools:['desc']};
-const protectedTokens=value=>[...String(value).matchAll(/https?:\/\/[^\s]+|\b\d+(?:[.,:/-]\d+)*\b/g)].map(m=>m[0]).sort();
+const protectedTokens=value=>[...String(value).matchAll(/https?:\/\/[^\s]+|\b\d+(?:[.,:/-]\d+)*(?:st|nd|rd|th)?\b/gi)].map(m=>/^https?:/i.test(m[0])?'url:'+m[0]:'number:'+m[0].replace(/(?:st|nd|rd|th)$/i,'')).sort();
 async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000,publishedIds=new Set(),now=new Date()}={}){
  const drafts=structuredClone(input),summary={translated:0,unchanged:0,failed:0,unconfigured:!endpoint,skippedPublished:0,failures:[]};
  if(!endpoint)return {drafts,summary};
@@ -19,9 +19,10 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
   const checkedAt=Date.parse(draft.review?.checkedAt||draft.source?.checkedAt||'');
   const fresh=Number.isFinite(checkedAt)&&now.valueOf()-checkedAt>=0&&now.valueOf()-checkedAt<=86400000;
   if(publishedIds.has(identity)&&!fresh){summary.skippedPublished++;continue;}
-  const original=draft.recordDraft||draft.record||{}, proposed={...original},sourceHashes={},outputHashes={};let changed=false;
+  const original=draft.recordDraft||draft.record||{}, proposed={...original},sourceHashes={},outputHashes={};let changed=false,activeField='';
   try{
    for(const field of prose[draft.category]||[]){
+    activeField=field;
     const value=original[field];if(typeof value!=='string'||!value.trim())continue;
     const prior=draft.translation;
     if(prior?.status==='translated'&&prior.target==='pt'&&prior.outputHashes?.[field]===digest(value)&&prior.sourceHashes?.[field]){sourceHashes[field]=prior.sourceHashes[field];outputHashes[field]=prior.outputHashes[field];continue;}
@@ -40,8 +41,8 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
    draft.translation={status:changed||Object.keys(outputHashes).length?'translated':'unchanged',target:'pt',provider:'configured LibreTranslate-compatible endpoint',sourceHashes,outputHashes};
    summary[changed?'translated':'unchanged']++;
   }catch(error){
-   draft.translation={status:'needs_review',target:'pt',reason:String(error.message||error).slice(0,160)};
-   summary.failed++;summary.failures.push({id:draft.id,reason:draft.translation.reason});
+   draft.translation={status:'needs_review',target:'pt',field:activeField,reason:String(error.message||error).slice(0,160)};
+   summary.failed++;summary.failures.push({id:draft.record?.id||draft.recordDraft?.id||draft.id,category:draft.category,field:activeField,reason:draft.translation.reason});
   }
  }
  return {drafts,summary};

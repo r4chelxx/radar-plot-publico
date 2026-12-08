@@ -2,7 +2,7 @@
 
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { hasDocumentedToolFunction, isEditorialPage } = require('../scripts/tool-publication-evidence');
+const { hasDocumentedToolFunction, isEditorialPage, hasGenericToolIdentity } = require('../scripts/tool-publication-evidence');
 
 test('official software documentation describing APIs and data workflows counts as product function evidence', () => {
   assert.equal(hasDocumentedToolFunction('High-level APIs offer a shallow learning curve. Interoperable data formats support processing and analysis.'), true);
@@ -59,4 +59,10 @@ test('generic marketing titles and company profiles do not identify the product'
  assert.equal(hasGenericToolIdentity({name:'Derivative',desc:'Derivative is a software company that offers TouchDesigner, a visual development platform.'}),true);
  assert.equal(hasGenericToolIdentity({name:'Datylon',desc:'Software para criar gráficos e relatórios.'}),false);
  assert.equal(hasGenericToolIdentity({name:'Report Composer',desc:'Ferramenta para produzir relatórios.'}),false);
+});
+
+test('a mapping collective and its training programme are not published as software',()=>{
+ const record={name:'Indigenous Maps',desc:'A collective offering mapping workshops and training for Indigenous mappers.'};
+ const proof={evidence:'We have rebranded. We are now known as the Indigenous Mapping Collective. The Indigenous Mapping Workshop is only one part of our global collective. We provide training and connect members.'};
+ assert.equal(hasGenericToolIdentity(record,proof),true);
 });

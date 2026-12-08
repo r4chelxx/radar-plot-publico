@@ -107,3 +107,18 @@ test('translation skip list reflects public opportunities rather than hidden int
   assert.deepEqual(JSON.parse(cp.execFileSync(process.execPath,['-e',script],{cwd:root,encoding:'utf8'})),['opportunities:visible']);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('translates ordinal deadlines without treating English suffixes as changed numbers',async()=>{
+ const manifest={approved:[{category:'opportunities',record:{id:'rsf-berlin',summary:'Apply online from November 15th, 2026 until December 15th, 2026.'}}]};
+ const request=async(_url,opts)=>({ok:true,json:async()=>({detectedLanguage:{language:'en'},translatedText:'As inscrições vão de 15 de novembro de 2026 a 15 de dezembro de 2026.'})});
+ const result=await translateDrafts(manifest,{endpoint:'https://translation.example/',request});
+ assert.equal(result.summary.failed,0);
+ assert.equal(result.drafts.approved[0].record.summary,'As inscrições vão de 15 de novembro de 2026 a 15 de dezembro de 2026.');
+});
+
+test('translation failures identify the record and prose field for review',async()=>{
+ const manifest={approved:[{category:'opportunities',record:{id:'rsf-berlin',summary:'Apply by 2027.'}}]};
+ const request=async()=>({ok:true,json:async()=>({detectedLanguage:{language:'en'},translatedText:'Inscrições até 2028.'})});
+ const result=await translateDrafts(manifest,{endpoint:'https://translation.example/',request});
+ assert.deepEqual(result.summary.failures[0],{id:'rsf-berlin',category:'opportunities',field:'summary',reason:'numbers or URLs changed'});
+});
