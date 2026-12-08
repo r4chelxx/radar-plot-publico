@@ -73,7 +73,7 @@ function inferCategory(c,text,title){
  const url=String(c.url||'').toLowerCase();
  const pathname=new URL(url||'https://invalid.local').pathname;
  const surface=/^(?:how to apply|about(?: the fellowship)?|application)$/i.test(title)?String(c.audit?.pageDescription||c.title||title):title||String(c.title||'');
- const journalisticCall=actionableOpportunity(surface,text)&&/journalis|jornalismo|reporting|reporters|newsrooms|photojournal|documentary|storymaps|geospatial story|data visuali|visual storytelling/i.test(surface+' '+String(c.audit?.pageDescription||''));
+ const journalisticCall=actionableOpportunity(surface,text)&&/journalis|jornalismo|periodis|reporting|reporters|newsrooms|photojournal|documentary|storymaps|geospatial story|data visuali|visual storytelling/i.test(surface+' '+String(c.audit?.pageDescription||''));
  if(journalisticCall&&!/newsletter|podcast|directory|portfolio/i.test(surface))return 'opportunities';
  // Product documentation is a valid source only when identity AND function are evidenced.
  const documentation=/\/(?:docs|documentation|learn)(?:\/|$)/i.test(pathname)||/^(?:docs|developer)\./i.test(new URL(url).hostname);
@@ -107,8 +107,8 @@ function dateCandidates(text){
  return [...new Set(out)].filter(d=>{const x=new Date(d+'T00:00:00Z');return !Number.isNaN(x.valueOf())&&x.toISOString().slice(0,10)===d});
 }
 function actionableOpportunity(title,text){
- const noun=/\b(grants?|fellowships?|funding|scholarships?|journalism awards?|awards?|prizes?|contests?|competitions?|bolsas?|editais|edital|financiamento|premia[cç][aã]o|pr[eê]mios?|concursos?|mentorship|mentoria|journalism training|reporting workshop|journalism internship|journalism residency|pitches|pitch)\b/i;
- const action=/\b(applications?\b[^.!?]{0,100}\b(?:open|accepted|closing|close|closes|closed|deadline)|call for (?:applications?|entries?|submissions?|proposals?)|apply(?:ing)?(?: now| today| by)?|enter(?: now| by)?|submit (?:an? )?(?:application|proposal|entry|entries|story)|entries? (?:are )?(?:open|accepted|closing|close|closes|closed)|submissions? (?:are )?(?:open|accepted|closing|close|closes|closed)|inscri[cç][oõ]es? abertas|candidaturas? abertas|candidatar-se até|submiss[oõ]es? abertas)\b/i;
+ const noun=/\b(grants?|fellowships?|funding|scholarships?|journalism awards?|awards?|prizes?|contests?|competitions?|bolsas?|editais|edital|financiamento|premia[cç][aã]o|pr[eê]mios?|concursos?|mentorship|mentoria|journalism training|reporting workshop|journalism internship|journalism residency|pitches|pitch|convocatorias?|becas?|subvenciones?|premios?|bourses?|subventions?|concours|prix)\b/i;
+ const action=/\b(applications?\b[^.!?]{0,100}\b(?:open|accepted|closing|close|closes|closed|deadline)|call for (?:applications?|entries?|submissions?|proposals?)|apply(?:ing)?(?: now| today| by)?|enter(?: now| by)?|submit (?:an? )?(?:application|proposal|entry|entries|story)|entries? (?:are )?(?:open|accepted|closing|close|closes|closed)|submissions? (?:are )?(?:open|accepted|closing|close|closes|closed)|inscri[cç][oõ]es? abertas|candidaturas? abertas|candidatar-se até|submiss[oõ]es? abertas|convocatoria abierta|(?:postulaciones|inscripciones) abiertas|appel (?:à|a) candidatures|candidatures? ouvertes?)\b/i;
  const sentences=String(text||'').split(/(?<=[.!?])\s+/);
  const pitchAction=/\b(?:accept(?:s|ing)? (?:freelance )?pitches|pitch us|send (?:us )?(?:your )?pitch|pitches (?:are )?(?:open|accepted))\b/i;
  return (noun.test(title||'')&&(action.test(text||'')||pitchAction.test(text||'')))||sentences.some(s=>noun.test(s)&&(action.test(s)||pitchAction.test(s)));
@@ -145,7 +145,7 @@ function review(c,asOf=new Date()){
   const genericPage=genericOpportunityTitle.test(title.trim());
   const namedCall=raw.match(/\b(?:[A-Z][\w.’'&-]*\s+){1,8}(?:Fellowships?|Grants?|Awards?|Competitions?)\b(?:\s+for(?:\s+[A-Z][\w.’'&-]*){1,5})?/u)?.[0]||null;
   const callTitle=namedCall|| (genericPage?String(a.pageDescription||c.title||title):title);
-  const editorialScope=/\b(?:journalis\w*|jornalismo|jornalistas?|reporting|reporters?|newsrooms?|photojournal\w*|documentary|storymaps|geospatial story|data visuali\w*|visual storytelling)\b/i.test(title+' '+String(a.pageDescription||'')+' '+String(a.evidenceText||''));
+  const editorialScope=/\b(?:journalis\w*|jornalismo|jornalistas?|periodis\w*|reporting|reporters?|newsrooms?|photojournal\w*|documentary|storymaps|geospatial story|data visuali\w*|visual storytelling)\b/i.test(title+' '+String(a.pageDescription||'')+' '+String(a.evidenceText||''));
   if(!editorialScope)missing.push('escopo jornalístico ausente no título e descrição da chamada');
   const verifiedOpportunityEvidence=c.verificationStatus==='official-web-search' &&
    /\b(grant|fellowship|funding|scholarship|journalism award|award|prize|contest|competition|bolsa|edital|financiamento|premia[cç][aã]o|pr[eê]mio|concurso)\b/i.test(text) &&
@@ -161,7 +161,7 @@ function review(c,asOf=new Date()){
   if(expiredExplicitDeadline)missing.push('prazo explícito da chamada já passou');
   const extractedEligibility=a.structuredEvidence?.eligibilityExplicit===true&&String(a.structuredEvidence.eligibility||'').trim().length>=20;
   const applicantCanApply=/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}\b(?:can|may)\s+(?:apply|enter|participate|submit)\b|\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}\b(?:podem|poderão)\s+(?:se candidatar|se inscrever|participar|enviar)\b/i.test(text);
-  checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar)\b/i.test(text)||applicantCanApply||extractedEligibility;
+  checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|pueden postular|pueden participar|abiert[oa] a|ouvert(?:e)? aux|peuvent candidater)\b/i.test(text)||applicantCanApply||extractedEligibility;
   if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas/i.test(text))missing.push('chamada explicitamente encerrada');
   if(!checks.callSignal)missing.push('chamada de financiamento/bolsa identificável');
   // A separate rolling program in a page footer cannot reopen a call whose
