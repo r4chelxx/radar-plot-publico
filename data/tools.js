@@ -1,6 +1,13 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+  "name": "spaCy · Industrial-strength Natural Language Processing in Python",
+  "kind": "strength Natural Language Processing in Python",
+  "url": "https://spacy.io/",
+  "desc": "spaCy é uma biblioteca gratuita de código aberto para processamento de linguagem natural em Python. Possui NER, marcação POS, análise de dependência, vetores de palavras e muito mais."
+}, 
+{
   "id": "auto-200093c156771796",
   "name": "TouchDesigner",
   "kind": "visualização de dados",
