@@ -1,6 +1,13 @@
 'use strict';
 function officialOpportunityTarget(html,baseUrl){
- const source=String(html||'');
+ // Site-wide navigation often links to a generic eligibility FAQ. Such links
+ // can outrank the call's own application page and send evidence gathering to
+ // a page unrelated to this specific opportunity. Ignore common chrome before
+ // evaluating labelled links; the target is still inspected under the same
+ // downstream evidence gates.
+ const source=String(html||'')
+  .replace(/<(?:script|style|noscript|header|nav|footer|aside)\b[^>]*>[\s\S]*?<\/(?:script|style|noscript|header|nav|footer|aside)\s*>/gi,' ')
+  .replace(/<[^>]+\brole\s*=\s*["'](?:navigation|menu)["'][^>]*>[\s\S]*?<\/[^>]+>/gi,' ');
  let base;try{base=new URL(baseUrl)}catch{return null}
  const social=/^(?:instagram|facebook|linkedin|tiktok|x|twitter|youtube|youtu|threads|reddit|pinterest|t\.me)(?:\.|$)/i;
  const evidenceLabel=/(?:application\s+faq|frequently\s+asked\s+questions|\bfaq\b|eligibility(?:\s+criteria)?|who\s+(?:may|can)\s+apply|who\s+is\s+eligible|application\s+period|deadline|requirements|guidelines)/i;
