@@ -73,8 +73,8 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "eligibility": "parcial",
     "status": "encerrada",
-    "rules": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
-    "apply": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
+    "rules": "https://network.panterstiftung.de/opportunities-en/",
+    "apply": "https://network.panterstiftung.de/opportunities-en/"
   },
   {
     "id": "auto-83e4332c60dac292",
