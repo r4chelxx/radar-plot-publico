@@ -5,10 +5,12 @@
 const fs=require('node:fs');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {hasGenericToolIdentity}=require('./tool-publication-evidence');
+const {explicitOrganization,knownOrganizationForUrl,publisherName}=require('./build-editorial-record-drafts');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
 
 const flat=v=>Array.isArray(v)?v.map(flat).join(' '):v&&typeof v==='object'?Object.values(v).map(flat).join(' '):String(v||'');
+const cleanDatasetValue=v=>flat(v).replace(/\s+/g,' ').trim();
 const genericOpportunityTitle=/^(?:how to apply|about(?: the fellowship)?|application(?: faq)?|faq|frequently asked questions|apply now)$/i;
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
 function jlabPublicationPage(value){try{const u=new URL(value),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}}
@@ -186,17 +188,26 @@ function review(c,asOf=new Date()){
   const distribution=d?.distribution;
   const distributions=[].concat(distribution||[]).filter(x=>x&&typeof x==='object');
   checks.datasetSignal=!!d||/(dataset|data catalog|open data|dados abertos|base de dados|microdata|microdados|data portal)/i.test(title+' '+text);
+  const organizationText=[a.pageDescription||'',a.evidenceText||''].join(' ');
+  checks.organization=!!(cleanDatasetValue(a.structuredEvidence?.organization)||publisherName(d||{})||explicitOrganization(organizationText)||knownOrganizationForUrl(a.finalUrl||c.url));
   const fileFormat=/\.(?:csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
   const linkedResource=(a.resourceLinks||[]).some(x=>{const u=String(x.url||'');return fileFormat.test(u)||((/\/(?:api|download|dataset|datasets|data)(?:\/|$)/i.test(u)||/^https:\/\/api\./i.test(u))&&/download|dataset|data|api/i.test(String(x.label||'')));});
   checks.directResource=distributions.some(x=>/^https?:\/\//i.test(String(x.contentUrl||x.url||'')))||linkedResource;
   checks.webAccess=(a.tabularData||[]).some(x=>x.rows>=3&&x.columns>=2)&&!excludedPath.test(new URL(c.url).pathname);
   checks.directResource=checks.directResource||checks.webAccess;
   checks.format=!!(distribution&&/(csv|json|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt|api)/i.test(flat(distribution)))||/\b(csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/i.test(text)||(a.resourceLinks||[]).some(x=>fileFormat.test(String(x.url||'')));
-  checks.coverage=!!(d?.temporalCoverage||d?.spatialCoverage)||/(\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i.test(text);
+  const temporalMetadata=[d?.temporalCoverage,d?.temporalResolution].some(value=>cleanDatasetValue(value));
+  const spatialMetadata=[d?.spatialCoverage,d?.spatialResolution].some(value=>cleanDatasetValue(value));
+  const temporalText=/\b(?:from|between|cover(?:s|ing)?|data for|records? for|observations? for|indicators? for|period|annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria|cobre|abrange|dados de)\b[^.!?]{0,120}\b(?:19|20)\d{2}\b/i.test(text)
+   ||/\b(?:19|20)\d{2}\s*[-–—/]\s*(?:19|20)\d{2}\b/i.test(text)
+   ||/\b(?:annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria)\b[^.!?]{0,60}\b(?:data|observations?|records?|indicators?|statistics|dados|registros|indicadores)\b/i.test(text);
+  const spatialText=/\b(?:municipal|citywide|countywide|statewide|national|country(?:-level)?|global|worldwide|in (?:Brazil|Brasil|Bahia|Salvador)|munic[ií]pio|municipal|estadual|nacional|mundial|global|em (?:Brasil|Bahia|Salvador)|cobre|abrange)\b/i.test(text);
+  checks.coverage=temporalMetadata||spatialMetadata||temporalText||spatialText;
   checks.format=checks.format||checks.webAccess;
   checks.license=!!(d?.license)||/(license|licen[çc]a|cc by|cc0|public domain|terms of use)/i.test(text);
   checks.licenseStatus=checks.license?'stated':'not stated in captured source';
   if(!checks.datasetSignal)missing.push('evidência de conjunto ou catálogo de dados');
+  if(!checks.organization)missing.push('organização responsável identificável na fonte');
   if(!checks.directResource)missing.push('download, API ou acesso direto ao recurso');
   if(!checks.format)missing.push('formato identificável');
   if(!checks.coverage)missing.push('cobertura temporal/geográfica');
