@@ -11,3 +11,9 @@ test('translation retries are inspected after one day without bypassing editoria
  assert.equal(selectBacklog({leads:{[id]:{...lead,editorialStatus:'rejected'}}},[],20,now,opts).selected.length,0);
  assert.equal(selectBacklog({leads:{[id]:{...lead,lastInspectedAt:'2026-12-08T09:00:00Z'}}},[],20,now,opts).selected.length,0);
 });
+test('an unresolved news link selected for two reserves is inspected once',()=>{
+ const now=new Date('2026-12-08T12:00:00Z'),url='https://news.google.com/rss/articles/example123',id=identity(url).id;
+ const lead={url,id,title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review',lastInspectedAt:'2026-12-07T10:00:00Z'};
+ const result=selectBacklog({leads:{[id]:lead}},[],30,now,{retryIds:new Set([id])});
+ assert.equal(result.selected.filter(x=>x.id===id).length,1);
+});
