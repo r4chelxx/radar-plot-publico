@@ -39,7 +39,8 @@ test('daily persistence copies every local dependency of its temporary review sc
 
 test('unified intake runs on schedule or manual dispatch, not on code push',()=>{
  const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');
- assert.equal(yaml.includes('\\n  push:\\n'),false);
- assert.equal(yaml.includes('\\n  workflow_dispatch:\\n'),true);
- assert.equal(yaml.includes('\\n  schedule:\\n'),true);
+ const nl=String.fromCharCode(10);
+ assert.equal(yaml.includes(nl+'  push:'+nl),false);
+ assert.equal(yaml.includes(nl+'  workflow_dispatch:'+nl),true);
+ assert.equal(yaml.includes(nl+'  schedule:'+nl),true);
 });
