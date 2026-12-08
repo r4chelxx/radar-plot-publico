@@ -12,6 +12,17 @@ test('generic page chrome and directory labels do not establish software functio
   assert.equal(hasDocumentedToolFunction('Reporting Tools. Read more. Download a PDF.'), false);
 });
 
+test('generic software metadata, API mentions and documentation links do not prove a function',()=>{
+  assert.equal(hasDocumentedToolFunction('A productivity application with API access and documentation. Features and capabilities are listed.'),false);
+  assert.equal(hasDocumentedToolFunction('An interactive geospatial analysis and data visualization platform.'),true);
+});
+
+test('function evidence supports Portuguese, Spanish and French descriptions',()=>{
+  assert.equal(hasDocumentedToolFunction('Ferramenta de visualização de dados que permite criar mapas interativos.'),true);
+  assert.equal(hasDocumentedToolFunction('Herramienta para analizar datos y crear mapas interactivos.'),true);
+  assert.equal(hasDocumentedToolFunction('Outil de cartographie et de visualisation de données.'),true);
+});
+
 test('a press release page cannot pass as a software product', () => {
   const record = {
     name: 'Warren, Balint, Colleagues Demand Answers from McDonald’s on Whether AI Pricing Tools Are Raising Prices and Facilitating Collusion',
