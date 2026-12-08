@@ -110,3 +110,12 @@ test('CLI persists pre-approval retention alongside the manifest for the existin
   assert.match(retained.records[0].reason,/incomplete draft fields/);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('published opportunity IDs and URLs prevent duplicate automatic approvals when absent from the approval manifest',()=>{
+ const url='https://example.org/existing-call',published=[{id:'existing-call',rules:url}];
+ const at=now.toISOString();
+ const draft={category:'opportunities',status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',source:{url,httpStatus:200,contentType:'text/html',checkedAt:at},missingFields:[],evidence:{sourceExcerpt:'Applications are open for this journalism fellowship. Eligibility and deadline details are on the official page.',checks:{callSignal:true,eligibility:true}},recordDraft:{id:'existing-call',title:'Journalism Fellowship',org:'Foundation',summary:'Support for journalism.',type:'Fellowship',scope:'Journalists worldwide.',deadline:'2027-02-01',deadlineStatus:'Confirmed on official call.',eligibility:'parcial',status:'aberta',rules:url}};
+ const result=buildAutomaticPublications({drafts:[draft]},{approved:[]},now,published);
+ assert.equal(result.summary.automaticallyApproved,0);
+ assert.equal(result.summary.skipped.duplicate,1);
+});
