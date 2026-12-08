@@ -74,3 +74,39 @@ test('calendar-invalid deadlines and closed records cannot receive automatic app
  draft.recordDraft.status='encerrada';
  assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,0);
 });
+
+test('drafts retained before approval enter privacy-safe evidence retry processing',()=>{
+ const {collect,validate}=require('../scripts/review-retry-index');
+ const missing={...complete,recordDraft:{...complete.recordDraft,id:'missing',desc:null},missingFields:['desc']};
+ const stale={...complete,recordDraft:{...complete.recordDraft,id:'stale',url:'https://example.org/stale'},source:{...complete.source,url:'https://example.org/stale',checkedAt:new Date(now.valueOf()-2*86400000).toISOString()}};
+ const result=buildAutomaticPublications({drafts:[missing,stale]},{approved:[]},now);
+ assert.equal(result.summary.automaticallyApproved,0);
+ assert.equal(result.reviewNeeded.records.length,2);
+ assert.match(result.reviewNeeded.records[0].reason,/incomplete draft fields.*desc/);
+ assert.match(result.reviewNeeded.records[1].reason,/stale draft evidence/);
+ const retry=collect(result.reviewNeeded);
+ assert.equal(retry.index.items.length,2);
+ assert.ok(retry.index.items.every(x=>x.kinds.includes('evidence')));
+ validate(retry.index);
+ assert.doesNotMatch(JSON.stringify(retry.index),/example.org|Official product/);
+});
+test('existing manual approvals do not create redundant retry pointers for stale drafts',()=>{
+ const stale={...complete,source:{...complete.source,checkedAt:new Date(now.valueOf()-2*86400000).toISOString()}};
+ const result=buildAutomaticPublications({drafts:[stale]},{approved:[{category:'tools',record:complete.recordDraft}]},now);
+ assert.equal(result.reviewNeeded.records.length,0);
+});
+
+test('CLI persists pre-approval retention alongside the manifest for the existing retry workflow',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-draft-retry-'));
+ try{
+  const draft={...complete,source:{...complete.source,checkedAt:new Date().toISOString()},recordDraft:{...complete.recordDraft,desc:null},missingFields:['desc']};
+  fs.writeFileSync(root+'/drafts.json',JSON.stringify({drafts:[draft]}));
+  fs.writeFileSync(root+'/manual.json',JSON.stringify({approved:[]}));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/build-automated-publications.js'),'drafts.json','manual.json','approved.json'],{cwd:root});
+  assert.equal(JSON.parse(fs.readFileSync(root+'/approved.json')).approved.length,0);
+  const retained=JSON.parse(fs.readFileSync(root+'/approved.json.review-needed.json'));
+  assert.equal(retained.records.length,1);
+  assert.match(retained.records[0].reason,/incomplete draft fields/);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});

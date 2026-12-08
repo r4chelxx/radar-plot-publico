@@ -9,7 +9,7 @@ function retryKind(reason){
  const text=String(reason||'');
  if(/explicit editorial rejection|not a software product|not a named product|directory or index|already published|deadline has passed|not an individual call/i.test(text))return null;
  if(/translat|tradu[çc]/i.test(text))return 'translation';
- if(/missing item-level editorial verification|must describe a confirmed product function|must record access, license or availability|requires official access documentation|deadline state is not evidenced by the primary source/i.test(text))return 'evidence';
+ if(/incomplete draft fields|stale draft evidence|invalid draft organization|missing item-level editorial verification|must describe a confirmed product function|must record access, license or availability|requires official access documentation|deadline state is not evidenced by the primary source/i.test(text))return 'evidence';
  return null;
 }
 
