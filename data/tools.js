@@ -5,7 +5,9 @@ window.RADAR_PARTS.tools=[
   "name": "spaCy · Industrial-strength Natural Language Processing in Python",
   "kind": "strength Natural Language Processing in Python",
   "url": "https://spacy.io/",
-  "desc": "spaCy é uma biblioteca gratuita de código aberto para processamento de linguagem natural em Python. Possui NER, marcação POS, análise de dependência, vetores de palavras e muito mais."
+  "desc": "spaCy é uma biblioteca gratuita de código aberto para processamento de linguagem natural em Python. Possui NER, marcação POS, análise de dependência, vetores de palavras e muito mais.",
+    "linkCheckedAt": "2026-12-08",
+    "linkCheckStatus": "ok"
 }, 
 {
   "id": "auto-200093c156771796",
