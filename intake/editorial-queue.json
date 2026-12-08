@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T19:24:33.531Z",
+  "updatedAt": "2026-12-08T19:26:05.014Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -90864,7 +90864,7 @@
       "id": "a327bd74ae3387abd6ca82e62878f3f8a4c4013f7f81ab5cea5184ee05d15312",
       "title": "AI isn’t just a tool. It’s a team sport.",
       "url": "https://www.niemanlab.org/2026/12/ai-isnt-just-a-tool-its-a-team-sport",
-      "category": "uncategorized",
+      "category": "tools",
       "providers": [
         "Nieman Lab"
       ],
@@ -91430,38 +91430,6 @@
       "lastSeen": "2026-12-08T19:24:33.213Z",
       "status": "pending",
       "reviewPriority": "normal"
-    },
-    {
-      "id": "4ef161176ab79706a725c5b6a0d9cda0aaf7bdb3f374e7fb15dcf0d6ac160434",
-      "title": "The Mona Megalli Fellowship: Inviting Mid-career Journalists from the Middle East Region - fundsforNGOs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOGgzZ3FSeU8yTkVJQWdVWXVRUUhzMjZsd2R0NnlSTDdyVDB4T1RvZlB4dXBnNm9IV0ljNHZ4NjRleVJCQmEyaldhbFJnRDUwQlpoM0pkRkpZNThOcUxZTjl4UktCbzZCX0tvUjhHWGNhXzdGU3N3aVNBM3lGa1RFRFZSa0dpLWFGTGl0bk4yR2E5cmkxTlllRzZUOTQzLVNSeU1ORUU2bGhRSmc3RWRTNU5FdnBQRW_SAbwBQVVfeXFMUDVhX2xUY0c0M0E1dVUzYXUxTV9EZ2Y5VURkUktQOXRwcDdRb1RxaG05Y25ZWEJEZUV4Ri1rRGs3VmdxNE1faWZsQ3hmM1ktVHpkdTkxMlBpcEdUclM4NHhSeTg5NW9BTGc4SHRhS3BwVTh1UmJCWmhOOW1NTEZpVGZiLTkyd2tBNEg5MnAtb1NoZWRFZHF5TXBYRndySzRaVmtLRWROVlBMWlU4eHJzR1VJOUt1blFnU1BvbWs",
-      "category": "opportunities",
-      "providers": [
-        "Targeted public web search — fundsforNGOs"
-      ],
-      "resourceLinks": [],
-      "sourceEvidence": "Google News RSS discovery only; publisher-listed source: fundsforNGOs (https://www2.fundsforngos.org). The exact article URL was not resolved; this is not verification.",
-      "verificationStatus": null,
-      "firstSeen": "2026-12-08T19:24:33.213Z",
-      "lastSeen": "2026-12-08T19:24:33.213Z",
-      "status": "pending",
-      "reviewPriority": "high"
-    },
-    {
-      "id": "841063fff366ea451246477a27b729e7aa7cf0ef7751c5e32a89b4819f91282d",
-      "title": "AJMI opens applications for Aljazeera Fellowship Program 2026 - Al Jazeera Media Institute",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOVN3ZnlkTEFKakdQMDJHdzA4Zk1Id29xNG9xQmlPeXhUZ0NkZFdIdXZjRTlSTnZmSnBpT1dVYXB5dGpCWk93Y2h1blVqVFcxUm5vZ2RPVDA2WklGWjJ5MF9EcmVWTVhnczlVc1V2S2hxOThpUzkwcTF2bkFmdzJyMTZyTmdTS1d2UFNoUkJMU2tyR0cwYUFYUExiSGZEQQ",
-      "category": "opportunities",
-      "providers": [
-        "Targeted public web search — Al Jazeera Media Institute"
-      ],
-      "resourceLinks": [],
-      "sourceEvidence": "Google News RSS discovery only; publisher-listed source: Al Jazeera Media Institute (https://institute.aljazeera.net). The exact article URL was not resolved; this is not verification.",
-      "verificationStatus": null,
-      "firstSeen": "2026-12-08T19:24:33.213Z",
-      "lastSeen": "2026-12-08T19:24:33.213Z",
-      "status": "pending",
-      "reviewPriority": "high"
     }
   ]
 }
