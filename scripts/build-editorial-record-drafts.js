@@ -33,7 +33,7 @@ function explicitOrganization(text){
   if(/^(?:That|Which|Who|This|These|Those)\b/i.test(candidate)||/\b(?:will assume|must assume|can apply|should apply|is open to|are open to)\b/i.test(candidate))return null;
   return candidate;
  };
- const labeled=source.match(/(?:organisation|organization|organizer|organiser|funder|provider)\s*:\s*([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply)\s*:|[.!?]|$)/i);
+ const labeled=source.match(/(?:organisation|organization|organiza(?:tion|ção)|organización|entidad|institution|instituição|institución|organisme|organismo|organizer|organiser|funder|provider)(?:\s+(?:respons[aá]vel|responsable|responsible))?\s*:\s*([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply)\s*:|[.!?]|$)/i);
  if(labeled?.[1]){const value=safe(labeled[1]);if(value)return value;}
  const unlabeled=source.match(/(?:organisation|organization|organizer|organiser|funder|provider)\s+([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply|focus area|subject area|award size|career stage|editor'?s note|apply here|location|funding type)\b|[.!?]|$)/i);
  if(unlabeled?.[1]){const value=safe(unlabeled[1]);if(value)return value;}
@@ -277,5 +277,5 @@ if(require.main===module){
  fs.writeFileSync(outPath,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result.summary));
 }
-module.exports={buildDrafts,normalizeToolName,eligibilityScope};
+module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitOrganization,knownOrganizationForUrl,publisherName};
 
