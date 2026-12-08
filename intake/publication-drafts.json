@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:25:04.493Z",
-  "sourceQueueUpdatedAt": "2026-12-08T19:24:33.531Z",
+  "generatedAt": "2026-12-08T22:28:37.820Z",
+  "sourceQueueUpdatedAt": "2026-12-08T22:28:30.724Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 2,
-    "drafts": 2,
+    "eligibleForDrafting": 0,
+    "drafts": 0,
     "byCategory": {
       "opportunities": 0,
-      "datasets": 1,
-      "tools": 1
+      "datasets": 0,
+      "tools": 0
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -23,124 +23,5 @@
       "tools": {}
     }
   },
-  "drafts": [
-    {
-      "schemaVersion": 1,
-      "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://spacy.io/",
-        "discoveryProviders": [
-          "Data Visualization Society"
-        ],
-        "pageTitle": "spaCy · Industrial-strength Natural Language Processing in Python",
-        "checkedAt": "2026-12-08T19:24:33.531Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "spaCy · Industrial-strength Natural Language Processing in Python Get things done spaCy is designed to help you do real work — to build real products, or gather real insights. The library respects your time, and tries to avoid wasting it. It's easy to install, and its API is simple and productive. Blazing fast spaCy excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. If your application needs to process entire web dumps, spaCy is the library you want to be using. Awesome ecosystem Since its release in 2015, spaCy has become an industry standard with a huge ecosystem. Choose from a variety of plugins, integrate with your machine learning stack and build custom components and workflows. Edit the code & try spaCy spaCy v 3.7 · Python 3 · via Binder run Features Support for 75 + languages 84 trained pipelines for 25 languages Multi-task learning with pretrained transformers like BERT Pretrained word vectors State-of-the-art speed Production-ready training system Linguistically-motivated tokenization Components for named entity recognition, part-of-speech tagging, dependency parsing, sentence segmentation, text classification , lemmatization, morphological analysis, entity linking and more Easily extensible with custom components and attributes Support for custom models in PyTorch , TensorFlow and other frameworks Built in visualizers for syntax and NER Easy model packaging , deployment and workflow management Robust, rigorously evaluated accuracy NEW Large Language Models: Integrating LLMs into structured NLP pipelines The spacy-llm package integrates Large Language Models (LLMs) into spaCy, featuring a modular system for fast prototyping and prompting , and turning unstructured responses into robust outputs for various NLP tasks, no training data required. Learn more From the makers of spaCy Prodigy: Radically efficient machine teaching Prodigy is an annotation tool so efficient that data scientists can do the annotation themselves, enabling a new level of rapid iteration. Whether you're working on entity recognition, intent detection or image classification, Prodigy can help you train and evaluate your models faster. Try it out Reproducible training for custom pipelines spaCy v3.0 introduces a comprehensive and extensible system for configuring your training runs . Your configuration file will describe every detail of your training run, with no hidden defaults, making it easy to rerun your experiments and track changes. You can use the quickstart widget or the init config command to get started, or clone a project template for an end-to-end workflow. Get started Language Afrikaans Albanian Amharic Ancient Greek Arabic Armenian Azerbaijani Basque Bengali Bulgarian Catalan Chinese Croatian Czech Danish Dutch English Estonian Faroese Finnish French German Greek Gujarati Hebrew Hindi Hungarian Icelandic Indonesian Irish Italian Japanese Kannada Korean Kyrgyz Latin Latvian Ligurian Lithuanian Lower Sorbian Luganda Luxembourgish Macedonian Malay Malayalam Marathi Multi-language Nepali Norwegian Bokmål Norwegian Nynorsk Persian Polish Portuguese Romanian Russian Sanskrit Serbian Setswana Sinhala Slovak Slovenian Spanish Swedish Tagalog Tamil Tatar Telugu Thai Tigrinya Turkish Ukrainian Upper Sorbian Urdu Vietnamese Yoruba Components tagger morphologizer trainable_lemmatizer parser ner spancat textcat Hardware CPU GPU (transformer) Optimize for efficiency accuracy # This is an auto-generated partial config. To use it with 'spacy train' # you can run spacy init fill-config to auto-fill all default settings: # python -m spacy init fill-config ./base_config.cfg ./config.cfg [ paths ] train = null dev = null vectors = null [ system ] gpu_allocator = null [ nlp ] lang = \" en \" pipeline = [] batch_size = 1000 [ components ] [ corpora ] [ corpora.train ] @readers = \" spacy.Corpus.v1 \" path = ${paths.train} max_length = 0 [ corpora.dev ] @readers = \" spacy.Corpus.v1 \" path = ${paths.dev} max_length = 0 [ training ] dev_corpus = \" corpora.dev \" train_corpus = \" corpora.train \" [ training.optimizer ] @optimizers = \" Adam.v1 \" [ training.batcher ] @batchers = \" spacy.batch_by_words.v1 \" discard_oversize = false tolerance = 0.2 [ training.batcher.size ] @schedules = \" compounding.v1 \" start = 100 stop = 1000 compound = 1.001 [ initialize ] vectors = ${paths.vectors} 🪐 Get started : pipelines/tagger_parser_ud The easiest way to get started is to clone a project template and run it – for example, this template for training a part-of-speech tagger and dependency parser on a Universal Dependencies treebank. $ python -m spacy project clone pipelines/tagger_parser_ud End-to-end workflows from prototype to production spaCy's new project system gives you a smooth path from prototype to production. It lets you keep track of all those data transformation , preprocessing and training steps , so you can make sure your project is always ready to hand over for automation. It features source asset download, command execution, checksum verification, and caching with a variety of backends and integrations. Try it out Get a custom spaCy pipeline, tailor-made for your NLP problem by spaCy's core developers. Streamlined. Nobody knows spaCy better than we do. Send us your pipeline requirements and we'll be ready to start producing your solution in no time at all. Production ready. spaCy pipelines are robust and easy to deploy. You'll get a complete spaCy project folder which is ready to spacy project run . Predictable. You'll know exactly what you're going to get and what it's going to cost. We quote fees up-front, let you try before you buy, and don't charge for over-runs at our end — all the risk is on us. Maintainable. spaCy is an industry standard, and we'll deliver your pipeline with full code, data, tests and documentation, so your team can retrain, update and extend the solution as your requirements change. Learn more In this free and interactive online course you’ll learn how to use spaCy to build advanced natural language understanding systems, using both rule-based and machine learning approaches. It includes 55 exercises featuring videos, slide decks, multiple-choice questions and interactive coding practice in the browser. Start the course Benchmarks spaCy v3.0 introduces transformer-based pipelines that bring spaCy's accuracy right up to the current state-of-the-art . You can also use a CPU-optimized pipeline, which is less accurate but much cheaper to run. More results Pipeline Parser Tagger NER en_core_web_trf (spaCy v3) 95.1 97.8 89.8 en_core_web_lg (spaCy v3) 92.0 97.4 85.5 en_core_web_lg (spaCy v2) 91.9 97.2 85.5 Full pipeline accuracy on the OntoNotes 5.0 corpus (reported on the development set). Named Entity Recognition System OntoNotes CoNLL ‘03 spaCy RoBERTa (2020) 89.8 91.6 Stanza (StanfordNLP) 1 88.8 92.1 Flair 2 89.7 93.1 Named entity recognition accuracy on the OntoNotes 5.0 and CoNLL-2003 corpora. See NLP-progress for more results. Project template: benchmarks/ner_conll03 . 1. Qi et al. (2020) . 2. Akbik et al. (2018) .",
-        "structuredData": [],
-        "tabularData": [
-          {
-            "rows": 4,
-            "columns": 4
-          },
-          {
-            "rows": 4,
-            "columns": 3
-          }
-        ],
-        "resourceLinks": [
-          {
-            "url": "https://spacy.io/api",
-            "label": "API"
-          },
-          {
-            "url": "https://spacy.io/api/cli#init-config",
-            "label": "init config"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
-        "name": "spaCy · Industrial-strength Natural Language Processing in Python",
-        "kind": "strength Natural Language Processing in Python",
-        "url": "https://spacy.io/",
-        "desc": "spaCy is a free open-source library for Natural Language Processing in Python. It features NER, POS tagging, dependency parsing, word vectors and more."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "eb931fc6568e11d46e8828b2d31c6221419ab8c7e65d9f5062cf36113269cf78",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://docs.isric.org/globaldata/soilgrids/index.html",
-        "discoveryProviders": [],
-        "pageTitle": "SoilGrids - global gridded soil information – SoilGrids Documentation",
-        "checkedAt": "2026-12-08T19:22:35.876Z",
-        "httpStatus": 200,
-        "contentType": "text/html"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": true,
-          "licenseStatus": "stated"
-        },
-        "sourceExcerpt": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses. Please help us by filling this survey: https://forms.office.com/r/Hmi1GCG7pn SoilGrids TM (hereafter SoilGrids) is a system for global digital soil mapping that uses state-of-the-art machine learning methods to map the spatial distribution of soil properties across the globe. SoilGrids prediction models are fitted using over 230 000 soil profile observations from the WoSIS database and a series of environmental covariates. Covariates were selected from a pool of over 400 environmental layers from Earth observation derived products and other environmental information including climate, land cover and terrain morphology. The outputs of SoilGrids are global soil property maps at six standard depth intervals (according to the GlobalSoilMap IUSS working group and its specifications) at a spatial resolution of 250 meters. Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. The additional uncertainty layer displayed at soilgrids.org is the ratio between the inter-quantile range and the median. The SoilGrids maps are publicly available under the CC-BY 4.0 License . Maps of the following soil properties are available: pH, soil organic carbon content, bulk density, coarse fragments content, sand content, silt content, clay content, cation exchange capacity (CEC), total nitrogen as well as soil organic carbon density and soil organic carbon stock. For additional information please visit the SoilGrids FAQ page. Main Improvements SoilGrids has evolved considerably since the previous release ( 2017 ), both in the methodologies employed as in the computation infrastructure and the data inputs. The following improvements can be highlighted: Wider selection of soil observations: more profile observations, increased quality assessment and improved and consistent standardisation across the different point datasets. Quantification of prediction uncertainty at pixel level with the 90% prediction interval using Quantile Random Forest. Improved model calibration and cross-validation procedure to better take into account the uneven spatial distribution of data points across the world. Improved covariates selection and model parameter tuning. Texture fractions modelled and mapped not independently from each other, but as compositional data with the sum of the fractions constrained to 100%. Data Access REST API Announcement Unfortunately, we are currently experiencing issues with the REST API for SoilGrids, and have decided to temporarily pause the service. We are working on a solution. However, at this time, we cannot provide an estimated timeline for when the service will be restored. Please note that our API is a complementary service we provide to access SoilGrids. It is still under active development (beta stage). Occasional issues and downtimes may occur. We want to emphasise that it does not come with a guarantee of uptime or other types of support. Please remain informed about its status, especially if you are planning to build a production system based on it. There are alternative, more stable ways to access SoilGrids that, in this case, may better suit your needs. More information on alternative ways to access SoilGrids can be found below. We will update as soon as the service is restored. WMS : access for visualisation and data overview. Instructions for using WMS with commonly used GIS software can be found here WCS : best way to obtain a subset of a map and use SoilGrids as input to other modelling pipelines. Examples on how to access WCS with python and R are provided here . WebDAV : download the complete global map(s) in VRT format. Examples can be found here . SoilGrids predictions are been made available on Google Earth Engine as community contributed datasets. Please see here for more details. The data can be browsed at the new website: soilgrids.org Acknowledgements SoilGrids was funded from ISRIC’s core funding, with additional support from the EU-H2020 CIRCASA project. A wide range of agencies and experts have provided data for the WoSIS/SoilGrids effort; we gratefully thank them for their contributions. Further reading SoilGrids.org — soil webmapping site FAQ SoilGrids FAQ WoSIS Last updated on 2025-12-18 Official ISRIC SoilGrids documentation. Dataset: global modeled soil-property maps at 250 m resolution and six standard depth intervals. Format: raster data and programmatic access. Coverage: global. License: CC BY 4.0; predictions and model uncertainty must be checked before editorial use.",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://files.isric.org/soilgrids/latest/data/",
-            "label": "Official SoilGrids data files"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "eb931fc6568e11d46e8828b2d31c6221419ab8c7e65d9f5062cf36113269cf78",
-        "name": "SoilGrids - global gridded soil information – SoilGrids Documentation",
-        "org": "ISRIC",
-        "territoryTier": "Outros",
-        "kind": "system",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "VRT",
-        "period": "Não informado pela fonte oficial",
-        "granularity": "The outputs of SoilGrids are global soil property maps at six standard depth intervals (according to the GlobalSoilMap IUSS working group and its specifications) at a spatial resolution of 250 meters.",
-        "geoUnit": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses.",
-        "api": "https://files.isric.org/soilgrids/latest/data/",
-        "docs": "https://docs.isric.org/globaldata/soilgrids/index.html",
-        "limitations": "Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. Quantification of prediction uncertainty at pixel level with the 90% prediction interval using Quantile Random Forest. Data Access REST API Announcement Unfortunately, we are currently experiencing issues with the REST API for SoilGrids, and have decided to temporarily pause the service. It is still under active development (beta stage). We want to emphasise that it does not come with a guarantee of uptime or other types of support.",
-        "lastChecked": "2026-12-08",
-        "url": "https://docs.isric.org/globaldata/soilgrids/index.html",
-        "description": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    }
-  ]
+  "drafts": []
 }
