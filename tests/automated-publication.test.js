@@ -63,3 +63,14 @@ test('accepts verified XHTML pages and rejects unrelated content types',()=>{
  const json={...complete,source:{...complete.source,contentType:'application/json'}};
  assert.equal(buildAutomaticPublications({drafts:[json]},{approved:[]},now).summary.automaticallyApproved,0);
 });
+
+
+test('calendar-invalid deadlines and closed records cannot receive automatic approval',()=>{
+ const at='2026-12-08T12:00:00Z',url='https://official.example/call';
+ const draft={category:'opportunities',status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',source:{url,httpStatus:200,contentType:'text/html',checkedAt:at},missingFields:[],evidence:{sourceExcerpt:'Applications for this journalism grant are open to journalists. Eligibility is documented.',checks:{callSignal:true,eligibility:true}},recordDraft:{id:'call',title:'Journalism grant',org:'Foundation',summary:'Reporting support.',type:'Grant',scope:'Journalists worldwide',deadline:'2027-02-30',deadlineStatus:'Confirmed',eligibility:'parcial',status:'aberta',rules:url}};
+ assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,0);
+ draft.recordDraft.deadline='2027-03-01';
+ assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,1);
+ draft.recordDraft.status='encerrada';
+ assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,0);
+});

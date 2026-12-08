@@ -44,7 +44,7 @@ function explicitOrganization(text){
 }
 function eligibilityScope(text){
  const normalized=String(text||'').replace(/\bU\.S\./g,'US');
- const labeled=normalized.match(/\b(?:eligibility(?: criteria)?|elegibilidade)\s*:\s*(.{10,1000}?)(?=\s+(?:target region|application language|type of funding|region|how to apply|thematics|requirements)\s*:|[.!?](?:\s|$)|$)/i);
+ const labeled=normalized.match(/\b(?:eligibility(?: criteria)?|elegibilidade|elegibilidad|admissibilit[eé])\s*:\s*(.{10,1000}?)(?=\s+(?:target region|application language|type of funding|region|how to apply|thematics|requirements)\s*:|[.!?](?:\s|$)|$)/i);
  if(labeled)return clean(labeled[1]);
  const heading=normalized.match(/\bwho (?:is )?(?:eligible to apply|may apply|can apply)\??\s*([\s\S]{10,2400}?)(?=\s+(?:(?:what|when|where|how|do|does|is|are)\b[^?]{0,160}\?|\b(?:what are the benefits|benefits|how to apply|application process|program dates|deadline|apply now)\b)|$)/i);
  if(heading){
@@ -55,8 +55,9 @@ function eligibilityScope(text){
  const scope=sentence(normalized,/applicants?[^.!?]{0,180}(?:globally|worldwide|world-wide)[^.!?]*(?:may enter|can apply|eligible)/i)
   ||sentence(normalized,/(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}(?:can|may|are eligible|qualify)\b/i)
   ||sentence(normalized,/(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}(?:podem|poderão|são elegíveis|estão habilitados)\b/i)
-  ||sentence(normalized,/(eligible|eligibility|who (?:can|may) (?:apply|enter|participate)|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar)/i);
- const restrictions=normalized.split(/(?<=[.!?])\s+/).filter(x=>/citizens?|green card|permanent residen|eligible countries|must (?:be|reside)|nacionalidade/i.test(x));
+  ||sentence(normalized,/(?:periodistas?|journalistes?)[^.!?]{0,240}(?:pueden|podr[aá]n|peuvent|ouvert)\b/i)
+  ||sentence(normalized,/(eligible|eligibility|who (?:can|may) (?:apply|enter|participate)|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|abiert[oa] a|ouvert(?:e)? aux)/i);
+ const restrictions=normalized.split(/(?<=[.!?])\s+/).filter(x=>/citizens?|green card|permanent residen|eligible countries|must (?:be|reside)|nacionalidade|nacionalidad|nationalit[eé]|residir|r[eé]sider|deben ser|doivent [eê]tre/i.test(x));
  return scope?[...new Set([scope,...restrictions])].join(' ').slice(0,1200):null;
 }
 function editorialFit(title,text){
@@ -234,7 +235,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
      || (/record\s*linkage|matching two|un-linked data|linkage toolkit/i.test(text)?'record linkage e correspondência de dados':'software para análise de dados');
    record.url=url;
    const limitation=sentence(text,/\b(?:limitations?|restrictions?|rate limit|free tier|subscription|requires? an? account|limitações|restrições|requer cadastro)\b/i);
-   record.desc=sourceDescription?[sourceDescription,limitation].filter(Boolean).join(' ').slice(0,1600):null;
+   record.desc=sourceDescription?[sourceDescription,limitation&&!sourceDescription.includes(limitation)?limitation:null].filter(Boolean).join(' ').slice(0,1600):null;
   }
   const missingFields=(categoryFields[result.category]||[]).filter(field=>{
    if(field==='deadline'&&result.category==='opportunities'&&result.checks.rolling)return false;

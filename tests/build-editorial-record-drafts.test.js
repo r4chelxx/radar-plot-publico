@@ -107,3 +107,20 @@ test('preserves an explicitly attributed lowercase brand in the Taz fellowship o
   assert.equal(publication.summary.automaticallyApproved,1);
 });
 
+
+test('preserves multilingual applicant scope and nationality restrictions in drafts',()=>{
+ const {eligibilityScope}=require('../scripts/build-editorial-record-drafts');
+ for(const text of ['Periodistas pueden postular de cualquier medio. Deben ser de nacionalidad colombiana.','Les journalistes peuvent candidater. Ils doivent être de nationalité française.']){
+  const scope=eligibilityScope(text);
+  assert.ok(scope,text);
+  assert.match(scope,/nacionalidad|nationalité/);
+ }
+});
+
+test('tool descriptions do not repeat a limitation already present in the source description',()=>{
+ const description='A tool for data analysis and interactive maps. Requires an account.';
+ const candidate={id:'tool-dedup',url:'https://example.org/tool',audit:{pageTitle:'Map software',pageDescription:description,evidenceText:description,httpStatus:200,contentType:'text/html',checkedAt:'2026-12-08T12:00:00Z',structuredData:[]}};
+ const review={records:[{id:candidate.id,category:'tools',decision:'evidence_complete_for_record_draft',publicationReady:false,checks:{productSignal:true,function:true,access:true}}]};
+ const result=buildDrafts({candidates:[candidate]},review,'2026-12-08T12:00:00Z');
+ assert.equal(result.drafts[0].recordDraft.desc,description);
+});

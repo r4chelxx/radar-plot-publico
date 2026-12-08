@@ -2,6 +2,7 @@
 'use strict';
 // Convert only fresh, category-complete evidence drafts into machine-verified approvals.
 const fs=require('node:fs'),crypto=require('node:crypto');
+const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const sourceFields={
@@ -48,7 +49,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if(['opportunities','datasets'].includes(category)&&!safeOrganization(record.org)){skipped.invalidOrganization=(skipped.invalidOrganization||0)+1;continue}
   if(!requiredChecks[category].every(key=>checks[key]===true)){skipped.failedEvidenceChecks++;continue}
   if(category==='opportunities'){
-   if((!rolling&&(!/^\d{4}-\d{2}-\d{2}$/.test(record.deadline)||record.deadline<localDay))||!safeUrl(record.rules)||!record.eligibility){skipped.failedEvidenceChecks++;continue}
+   if(record.status!=='aberta'||(!rolling&&(!validDate(record.deadline)||record.deadline<localDay))||!safeUrl(record.rules)||!record.eligibility){skipped.failedEvidenceChecks++;continue}
   }else if(category==='datasets'){
    const datasetText=String(record.name||'')+' '+String(record.coverage||'')+' '+String(record.description||'')+' '+String(record.url||'');
    const datasetNoise=/(?:podcast|youtube|ranking|rankings|top ai companies|newsletter|blog|article|press release)/i.test(datasetText);
