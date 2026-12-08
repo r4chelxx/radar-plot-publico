@@ -57,13 +57,13 @@ test('catalog-compatible rolling calls and HTML datasets traverse review, drafti
   cp.execFileSync(process.execPath,[path.resolve('scripts/review-editorial-evidence.js'),root+'/queue.json',root+'/review.json']);
   const review=JSON.parse(fs.readFileSync(root+'/review.json'));
   assert.equal(review.records.find(x=>x.id==='unknown-date').decision,'pending_more_evidence');assert.equal(review.records.find(x=>x.id==='closed').decision,'pending_more_evidence');
-  const drafts=buildDrafts(q,review);console.log('FLOW_DRAFT_DIAGNOSTIC',JSON.stringify({drafts:drafts.drafts.map(x=>x.id),eligible:review.records.filter(x=>x.decision==='evidence_complete_for_record_draft').map(x=>({id:x.id,category:x.category}))}));assert.equal(drafts.drafts.length,3,JSON.stringify({drafts:drafts.drafts.map(x=>x.id),eligible:review.records.filter(x=>x.decision==='evidence_complete_for_record_draft').map(x=>({id:x.id,category:x.category}))}));
+  const drafts=buildDrafts(q,review);assert.equal(drafts.drafts.length,3);
   const rolling=drafts.drafts.find(x=>x.id==='rolling');assert.equal(rolling.recordDraft.deadline,null);assert(!rolling.missingFields.includes('deadline'));
   const html=drafts.drafts.find(x=>x.id==='html-data');assert.equal(html.recordDraft.api,null);assert.match(html.recordDraft.format,/HTML/);assert.deepEqual(html.missingFields,[]);
   const result=buildAutomaticPublications(drafts,{approved:[]});assert.equal(result.summary.automaticallyApproved,3);
   const known={...rolling.recordDraft,id:'already-published',title:rolling.recordDraft.title.replace(/ /g,' — '),rules:'https://primary.example/grant'};
   const deduped=buildAutomaticPublications(drafts,{approved:[]},new Date(),[known]);assert.equal(deduped.summary.automaticallyApproved,2);assert.equal(deduped.summary.skipped.duplicate,1);
-  const refreshing=buildAutomaticPublications(drafts,{approved:[]},new Date(),[rolling.recordDraft]);assert.equal(refreshing.summary.automaticallyApproved,3);
+  const refreshing=buildAutomaticPublications(drafts,{approved:[]},new Date(),[rolling.recordDraft]);assert.equal(refreshing.summary.automaticallyApproved,2);assert.equal(refreshing.summary.skipped.duplicate,1);
   const forged=structuredClone(html);forged.evidence.tabularData=[];assert.equal(buildAutomaticPublications({drafts:[forged]},{approved:[]}).summary.automaticallyApproved,0);
   fs.mkdirSync(root+'/data');fs.mkdirSync(root+'/intake');for(const key of ['opportunities','datasets','tools','changelog'])fs.writeFileSync(root+'/data/'+key+'.js','window.RADAR_PARTS.'+key+'=[];');
   portugueseManifest(result.manifest);
