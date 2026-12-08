@@ -29,3 +29,8 @@ test('rotation does not bypass cooldown for a recent 404',()=>{
  const lead={url,id,title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review',pageStatus:'http-error',httpStatus:404,lastInspectedAt:'2026-12-07T12:00:00Z'};
  assert.equal(selectBacklog({leads:{[id]:lead}},[],30,now,{rotate:true,retryIds:new Set([id])}).selected.length,0);
 });
+test('rotation does not reinspect a retry candidate before its daily interval',()=>{
+ const now=new Date('2026-12-08T12:00:00Z'),url='https://example.org/short-interval',id=identity(url).id;
+ const lead={url,id,title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review',pageStatus:'html-fetched',lastInspectedAt:'2026-12-08T09:00:00Z'};
+ assert.equal(selectBacklog({leads:{[id]:lead}},[],30,now,{rotate:true,retryIds:new Set([id])}).selected.length,0);
+});

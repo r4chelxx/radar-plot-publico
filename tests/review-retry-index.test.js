@@ -27,3 +27,7 @@ test('previous indexes without a retry kind remain valid and are upgraded on rec
  validate(old);const updated=collect({records:[{reason:'tradução necessária',entry:{category:'tools',record:{url}}}]},old);
  assert.deepEqual(updated.index.items[0].kinds,['translation']);assert.equal(updated.index.items[0].firstSeen,'2026-12-01');
 });
+test('retains a hashed pointer when the application link is the only source available',()=>{
+ const url='https://example.org/apply',result=collect({records:[{reason:'translation required',entry:{category:'opportunities',record:{apply:url}}}]});
+ assert.equal(result.index.items[0].id,identity(url).id);assert.doesNotMatch(JSON.stringify(result.index),/example\.org/);
+});

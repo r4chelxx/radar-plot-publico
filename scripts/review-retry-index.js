@@ -21,7 +21,7 @@ function collect(retained,previous={schemaVersion:1,items:[]},now=new Date()){
   const entry=row.entry||{},r=entry.record||{},category=entry.category;
   if(!categories.has(category)){unmatched++;continue;}
   let found=false;
-  for(const value of [r.discoveryUrl,r.url,r.rules,entry.review?.officialUrl]){
+  for(const value of [r.discoveryUrl,r.url,r.rules,r.apply,entry.officialUrl,entry.review?.officialUrl]){
    if(!value)continue;
    try{const {id}=identity(value),old=items.get(id);items.set(id,{id,category,firstSeen:old?.firstSeen||now.toISOString(),lastSeen:now.toISOString(),kinds:[...new Set([...(old?.kinds||[]),kind])].sort()});found=true}catch{}
   }
