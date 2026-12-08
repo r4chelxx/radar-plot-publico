@@ -43,16 +43,16 @@ window.RADAR_PARTS.opportunities=[
   {
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027: Applications Now Open",
-    "org": "The Berlin Senate Department",
-    "summary": "Recebe em Berlim jornalistas com ao menos três anos de experiência que trabalham em países com restrições à liberdade de imprensa. A edição de 2027 aceita inscrições até 15 de dezembro de 2026 e exige possibilidade de retorno ao país de residência após o programa.",
+    "org": "Reporters Without Borders (RSF) Germany",
+    "summary": "Programa de seis meses em Berlim, de maio a outubro de 2027, para jornalistas de países com restrições à liberdade de imprensa e informação, com foco em segurança digital. Inclui treinamento, moradia, auxílio mensal, seguro, transporte local e apoio psicossocial. Inscrições até 15 de dezembro de 2026, às 12h CET.",
     "type": "Fellowship",
-    "scope": "WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes.",
+    "scope": "Jornalistas em atividade, freelancers ou funcionários, com pelo menos três anos de experiência, que atuem em veículos independentes e estejam sob risco significativo por causa do trabalho. É necessário falar inglês com fluência e demonstrar que poderá retornar ao país ou região de residência após o programa, inclusive para fins de visto.",
     "themes": [
       "Jornalismo"
     ],
     "fit": 5,
     "deadline": "2026-12-15",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "deadlineStatus": "Prazo confirmado na fonte oficial: 15 de dezembro de 2026, às 12h CET.",
     "eligibility": "parcial",
     "status": "aberta",
     "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
