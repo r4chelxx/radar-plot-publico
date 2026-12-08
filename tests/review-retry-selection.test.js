@@ -24,3 +24,8 @@ test('retry pointers respect longer cooldowns after HTTP errors and do not reviv
  assert.equal(selectBacklog({leads:{[id]:lead}},[],20,now,opts).selected.length,0);
  assert.equal(selectBacklog({leads:{[id]:{...lead,editorialStatus:'archived',archiveKind:'closed-opportunity'}}},[],20,now,opts).selected.length,0);
 });
+test('rotation does not bypass cooldown for a recent 404',()=>{
+ const now=new Date('2026-12-08T12:00:00Z'),url='https://example.org/missing',id=identity(url).id;
+ const lead={url,id,title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review',pageStatus:'http-error',httpStatus:404,lastInspectedAt:'2026-12-07T12:00:00Z'};
+ assert.equal(selectBacklog({leads:{[id]:lead}},[],30,now,{rotate:true,retryIds:new Set([id])}).selected.length,0);
+});

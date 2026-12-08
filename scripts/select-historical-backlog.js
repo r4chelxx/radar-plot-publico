@@ -104,7 +104,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  // inside their recheck window: fill unused capacity with the oldest historical
  // candidates. This is evidence refresh only; it never bypasses approval gates.
  const selectedIds=new Set(selectedReady.map(x=>x.id));
- const rotation=actionable.filter(x=>!selectedIds.has(x.id)&&!excludedUnresolvedIds.has(x.id)).sort((a,b)=>
+ const rotation=actionable.filter(x=>!selectedIds.has(x.id)&&!excludedUnresolvedIds.has(x.id)&&(!['http-error','fetch-failed'].includes(x.pageStatus)&&!isArchivedOpportunity(x)||ready.includes(x))).sort((a,b)=>
   Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   Number(Boolean(a.lastInspectedAt))-Number(Boolean(b.lastInspectedAt))||
