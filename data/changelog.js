@@ -6,6 +6,18 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-08",
   "items": [
     {
+      "id": "auto-55da13e99fa90435",
+      "title": "Indigenous Maps"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Indigenous Maps."
+}, 
+{
+  "date": "2026-12-08",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-08",
+  "items": [
+    {
       "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
       "title": "spaCy · Industrial-strength Natural Language Processing in Python"
     }
