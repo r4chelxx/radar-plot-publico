@@ -72,6 +72,8 @@ function toolFunction(text,docs){
 function inferCategory(c,text,title){
  const url=String(c.url||'').toLowerCase();
  const pathname=new URL(url||'https://invalid.local').pathname;
+ // A directory may repeat deadlines and eligibility from several distinct calls.
+ if([c.url,c.audit?.finalUrl].some(value=>{try{const u=new URL(value);return /(^|\.)poynter\.org$/i.test(u.hostname)&&/^\/shop\/?$/i.test(u.pathname)}catch{return false}}))return 'uncategorized';
  const surface=/^(?:how to apply|about(?: the fellowship)?|application)$/i.test(title)?String(c.audit?.pageDescription||c.title||title):title||String(c.title||'');
  const journalisticCall=actionableOpportunity(surface,text)&&/journalis|jornalismo|periodis|reporting|reporters|newsrooms|photojournal|documentary|storymaps|geospatial story|data visuali|visual storytelling/i.test(surface+' '+String(c.audit?.pageDescription||''));
  if(journalisticCall&&!/newsletter|podcast|directory|portfolio/i.test(surface))return 'opportunities';

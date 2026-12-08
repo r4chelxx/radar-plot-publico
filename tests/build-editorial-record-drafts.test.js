@@ -139,3 +139,24 @@ test('multiple Dataset distributions carry download formats and named geography 
  assert.equal(draft.missingFields.includes('format'),false);
  assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,1);
 });
+
+test('SoilGrids keeps documented uncertainty, paused API and raster resolution through approval',()=>{
+ const at='2026-12-07T01:19:41.972Z';
+ const text='SoilGrids provides global soil maps. The outputs of SoilGrids are global soil property maps at six standard depth intervals at a spatial resolution of 250 meters. Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. Unfortunately, we are currently experiencing issues with the REST API for SoilGrids, and have decided to temporarily pause the service. It is still under active development (beta stage). WebDAV: download the complete global maps in VRT format. Last updated on 2025-12-18.';
+ const c={id:'soilgrids',category:'datasets',url:'https://docs.isric.org/globaldata/soilgrids/index.html',audit:{httpStatus:200,contentType:'text/html',checkedAt:at,pageTitle:'SoilGrids global dataset',pageDescription:'Global soil property maps at 250 meters with uncertainty estimates.',evidenceText:text,structuredData:[],resourceLinks:[{url:'https://files.isric.org/soilgrids/latest/data/',label:'Official SoilGrids data files'}]}};
+ const r=reviewCandidate(c,new Date(at)),drafts=buildDrafts({candidates:[c]},{records:[r]},at),d=drafts.drafts[0];
+ assert.deepEqual(d.missingFields,[]);
+ assert.equal(d.recordDraft.org,'ISRIC');
+ assert.match(d.recordDraft.limitations,/temporarily pause/);
+ assert.match(d.recordDraft.limitations,/prediction interval/);
+ assert.match(d.recordDraft.granularity,/250 meters/);
+ assert.doesNotMatch(d.recordDraft.frequency,/2025-12-18/);
+ assert.equal(buildAutomaticPublications(drafts,{approved:[]},new Date(at)).summary.automaticallyApproved,1);
+ // The historical snapshot cannot be promoted later without a new source check.
+ assert.equal(buildAutomaticPublications(drafts,{approved:[]},new Date('2026-12-08T12:00:00Z')).summary.automaticallyApproved,0);
+});
+test('a Poynter directory mixing several calls does not become a complete opportunity',()=>{
+ const r=reviewCandidate({id:'shop',url:'https://poynter.org/shop',audit:{httpStatus:200,contentType:'text/html',pageTitle:'Journalism, Media & Communication Training',evidenceText:'Journalism awards and training. Applications are open to journalists. Apply by January 8, 2099. Eligibility: open to journalists.',finalUrl:'https://www.poynter.org/shop/'}});
+ assert.equal(r.category,'uncategorized');
+ assert.equal(r.decision,'pending_more_evidence');
+});

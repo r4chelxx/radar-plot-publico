@@ -148,6 +148,7 @@ function knownOrganizationForUrl(url){
   const host=new URL(url).hostname.toLowerCase().replace(/^www\./,'');
   if(host==='opensanctions.org'||host.endsWith('.opensanctions.org'))return 'OpenSanctions';
   // CKAN pages on the CVM's official open-data host identify the agency in the portal brand, not in JSON-LD publisher metadata.
+  if(host==='isric.org'||host.endsWith('.isric.org'))return 'ISRIC';
   if(host==='dados.cvm.gov.br')return 'Comissão de Valores Mobiliários (CVM)';
  }catch{}
  return null;
@@ -210,20 +211,20 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.coverage=sentence(text,/(?:\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i)||clean(audit.pageDescription)||null;
    const geography=[pageTitle,audit.pageDescription,JSON.stringify(data.spatialCoverage||''),record.coverage].filter(Boolean).join(' ');
    if(!/\b(global|worldwide)\b/i.test(geography))record.territoryTier=/\b(?:munic[ií]pio de Salvador|Salvador[, ]+(?:Bahia|\(?BA\)?))\b/i.test(geography)?'Salvador':/\bBahia\b/i.test(geography)?'Bahia':/\b(?:Brasil|Brazil)\b/i.test(geography)?'Brasil':'Outros';
-   record.frequency=sentence(text,/(?:update frequency|updated|monthly|annual|quarterly|atualiza[cç][aã]o|mensal|anual|trimestral)/i)||unknown;
+   record.frequency=sentence(text,/(?:update frequency|updated (?:daily|weekly|monthly|annually|quarterly)|monthly|annual|quarterly|atualiza[cç][aã]o (?:di[aá]ria|semanal|mensal|anual)|mensal|anual|trimestral)/i)||unknown;
    const fileFormat=/\.(csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
    const linkedFormats=[...new Set((audit.resourceLinks||[]).map(x=>String(x.url||'').match(fileFormat)?.[1]?.toUpperCase()).filter(Boolean))];
    const textFormats=[...new Set((text.match(/\b(?:csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/gi)||[]).map(x=>x.toUpperCase()))];
    record.format=clean(formats.join(', '))||linkedFormats.join(', ')||textFormats.join(', ')||(/\bapi\b/i.test(text)?'API':null);
    record.period=clean(data.temporalCoverage)||sentence(text,/\b20\d{2}\b.{0,30}\b20\d{2}\b/i)||unknown;
-   record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro)/i)||unknown;
+   record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
    record.geoUnit=clean(spatial)||sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i)||unknown;
    const resources=(audit.resourceLinks||[]).filter(x=>/^https:\/\//i.test(x.url||''));
    const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=distributions.find(x=>/^https:\/\//i.test(x.contentUrl||x.url||''))||{};
    record.api=distribution.contentUrl||distribution.url||resource?.url||null;
    if(result.checks.webAccess&&!record.api)record.format='HTML — tabela pública consultável na página oficial';
    record.docs=url;
-   record.limitations=sentence(text,/(?:not updated|not covered|limited to|does not include|subject to|revisions?|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i);
+   record.limitations=[...new Set(text.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600)||null;
    const checkedDate=new Date(audit.checkedAt||'');
    record.lastChecked=Number.isFinite(checkedDate.getTime())?todayBahia(checkedDate):null;
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
