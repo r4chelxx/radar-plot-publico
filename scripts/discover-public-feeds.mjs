@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Daily public web discovery from explicitly approved RSS/Atom feeds.
+// Daily public discovery from approved feeds and official HTML directories.
 // Candidate-only: never claims a call is open or editorially verified.
 import fs from 'node:fs';
 import identityModule from './lead-identity.js';
