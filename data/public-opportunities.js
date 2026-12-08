@@ -150,7 +150,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Eligibility: journalists or communicators resident in Brazil, women cis/trans/travestis, trans men, transmasculine and non-binary people, with proven experience covering reproductive justice; individual or duo projects; active MEI or ME required for invoicing.",
     "deadline": "2026-11-27",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas",
     "apply": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas",
     "desc": "A Gênero e Número oferece bolsas de R$ 5 mil para jornalistas e comunicadoras produzirem reportagens aprofundadas sobre aborto e direitos reprodutivos no Brasil. A chamada informa acompanhamento editorial e exige conferência do edital, cronograma, elegibilidade e documentação antes da inscrição."
@@ -168,7 +168,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Location All Locations (Open to Anyone) Funding Type Fellowship Organization University of Michigan Focus Area Subject Area Professional Development Award Size $85,000, plus $5,000 relocation Career Stage mid-career Editor's Note Deadline for international applicants is December 1, 2026.",
     "deadline": "2026-12-01",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
     "apply": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
     "desc": "Fellowship da Universidade de Michigan para jornalistas em meio de carreira, com apoio informado de US$ 85 mil e US$ 5 mil para mudança. O prazo cadastrado para candidaturas internacionais foi 1º de dezembro de 2026."
@@ -185,7 +185,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Knight-Wallace Fellowship (International Applicants) - GFMD « Back to all Fundings Knight-Wallace Fellowship (International Applicants) Organisation: Wallace House Center for Journalists Status: Open Type: Fellowship Theme: Media support Deadline: 01/12/2026 Eligibility: International (non-U.S.",
     "deadline": "2026-12-01",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants",
     "apply": "https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants"
   },
@@ -218,7 +218,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Fisher / Journalists for Human Rights Fellowship Organisation: Journalists for Human Rights Status: Open Type: Fellowship Theme: Media support Funding Size: $4,900 per month Deadline: 01/12/2026 Eligibility: One journalist from Sub-Saharan Africa or the Middle East Target Region: Sub-Saharan Africa and the Middle East Application Language: English The Gordon N.",
     "deadline": "2026-12-01",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://gfmd.info/fundings/the-gordon-n-fisher-journalists-for-human-rights-fellowship",
     "apply": "https://gfmd.info/fundings/the-gordon-n-fisher-journalists-for-human-rights-fellowship"
   },
@@ -234,7 +234,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "International Nieman Fellowship - GFMD « Back to all Fundings International Nieman Fellowship Organisation: Nieman Foundation Status: Open Type: Fellowship Theme: Media support Funding Size: N/A Deadline: 01/12/2026 Eligibility: Non-US citizen journalists Target Region: International (non-U.S.",
     "deadline": "2026-12-01",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://gfmd.info/fundings/international-nieman-fellowship",
     "apply": "https://gfmd.info/fundings/international-nieman-fellowship"
   },
@@ -318,7 +318,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Human-Scale AI: Call for Proposals - GFMD « Back to all Fundings Human-Scale AI: Call for Proposals Organisation: Mozilla Foundation Status: Open Type: Grant Theme: Artificial Intelligence (AI) Funding Size: $300,000 USD (potential maximum of $500,000) Deadline: 20/11/2026 Eligibility: Teams able to receive funding from a U.S.-based organisation Target region: Global Application language: English Mozilla Foundation is seeking seven projects that put Human-Scale AI into practice: bespoke, fit-for-purpose technology designed at the scale of the problem it’s meant to solve.",
     "deadline": "2026-11-20",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
     "apply": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
     "desc": "A Mozilla Foundation seleciona sete projetos de inteligência artificial concebidos na escala do problema que pretendem resolver. A chamada informa financiamento de US$ 300 mil, com máximo potencial de US$ 500 mil, para equipes aptas a receber recursos de uma organização dos EUA."
@@ -1626,7 +1626,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Internacional",
     "deadline": "2026-12-02",
     "deadlineStatus": "confirmado",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
     "apply": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
     "discoveredVia": [

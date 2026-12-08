@@ -1037,8 +1037,8 @@ window.RADAR_PARTS.tools=[
     "id": "manual-20261120-pesquisa-diario-oficial-uniao",
     "name": "Pesquisa no Diário Oficial da União",
     "kind": "Busca documental oficial",
-    "url": "https://www.in.gov.br/consulta",
-    "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público; resultados, cobertura histórica, exportação e buscas complexas devem ser conferidos no próprio sistema.",
+    "url": "https://www.in.gov.br/inicio",
+    "desc": "Ferramenta da Imprensa Nacional que permite pesquisar publicações no Diário Oficial da União, com campos de busca e filtros de período e edição. Acesso web público. A Imprensa Nacional informa instabilidade na pesquisa e apresenta alternativas de consulta em seu portal; confira a disponibilidade antes de pesquisar.",
     "lastChecked": "2026-11-20",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "server"
@@ -1889,7 +1889,7 @@ window.RADAR_PARTS.tools=[
     "kind": "investigação OSINT e análise visual de relações",
     "url": "https://www.flowsint.io/",
     "desc": "Plataforma de código aberto para estruturar investigações em grafos de entidades e relações. Oferece enriquecedores para domínios, IPs, ASN, e-mails, criptocarteiras, organizações, telefones, perfis sociais e sites, além de webhooks para fluxos próprios. A instalação requer Docker, Docker Compose, Make e Git; alguns serviços exigem chaves de API e podem ter custos ou limites externos. Resultados de enriquecimento são pistas e exigem verificação independente, atenção a homônimos, privacidade e contexto.",
-    "discoveryUrl": "https://www.flowsint.io/docs/getting-started/quickstart",
+    "discoveryUrl": "https://github.com/reconurge/flowsint/blob/main/docs/getting-started/quickstart.mdx",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
@@ -2952,7 +2952,7 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/adsb-exchange",
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/categories/transport",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
@@ -3012,7 +3012,7 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/f5bot",
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/categories/social-media/other-platforms",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",
@@ -3027,7 +3027,7 @@ window.RADAR_PARTS.tools=[
     "discoveredVia": [
       "Bellingcat"
     ],
-    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/geonames",
+    "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/categories/geolocation",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok",

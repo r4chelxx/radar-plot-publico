@@ -72,7 +72,7 @@ window.RADAR_PARTS.opportunities=[
     "deadline": "2026-12-06",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "eligibility": "parcial",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/",
     "apply": "https://taz.de/taz-panterstiftung/rest-resilience-fellowship/!v=2c0b2d3c-7081-46a5-9256-f9fb6ebf81f2/"
   },
