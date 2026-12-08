@@ -10,12 +10,15 @@ function suggest(item){
  // In news headlines, "grant" may be a verb (grant permissions), not funding.
  if(/\bgrants?\s+(?:broad|permission|permissions|access|rights|authority|power|powers)\b/.test(title)&&! /\b(fellowship|funding|scholarship|reporting.fund|journalism.prize)\b/.test(text))return {category:null,confidence:'manual-review-nonfunding-grant'};
  const patterns=[
-  ['opportunities',/\b(grant|grants|fellowship|scholarship|funding|reporting.fund|journalism.prize|journalism.award)\b|\/fundings?\//],
-  ['tools',/\b(tool|software|visualization|mapping|chart|editor|scraping|python|javascript|gis)\b|mapbox\.com|figma\.com/],
-  ['datasets',/\b(dataset|datasets|open.data|data.portal|statistics|data.catalog)\b/]
+  ['opportunities',/\\b(grants?|fellowships?|scholarships?|stipends?|funding|reporting.fund|journalism.prize|journalism.award|bolsas?|editais?|financiamento|becas?|convocatorias?|subvenciones?|financiaci[oó]n|financiamiento|ayudas?|bourses?|subventions?|financements?|prix|concours)\\b|\\bcall for (?:applications?|proposals?|entries|nominations?)\\b|\\bappels? [àa] candidatures?\\b|\\/fundings?\\//],
+  ['tools',/\\b(tool|software|visualization|mapping|chart|editor|scraping|python|javascript|gis)\\b|mapbox\\.com|figma\\.com/],
+  ['datasets',/\\b(dataset|datasets|open.data|data.portal|statistics|data.catalog)\\b/]
  ];
- // An award or competition is not necessarily a journalism funding opportunity.
- if(/\b(award|awards|competition|contest|conference)\b/.test(text)&&! /\b(grant|fellowship|funding|scholarship)\b/.test(text))return {category:null,confidence:'manual-review-event-or-award'};
+ // Localized awards and competitions stay suggestions for human review unless
+ // the title also has a clear funding signal. This does not change queue state.
+ const event=/\\b(awards?|prizes?|competition|contest|conference|premios?|pr[eê]mios?|prix|concours|concursos?)\\b/.test(text);
+ const funding=/\\b(grants?|fellowships?|scholarships?|stipends?|funding|bolsas?|editais?|financiamento|becas?|subvenciones?|financiaci[oó]n|financiamiento|bourses?|subventions?|financements?)\\b/.test(text);
+ if(event&&!funding)return {category:null,confidence:'manual-review-event-or-award'};
  const matches=patterns.filter(([,p])=>p.test(text)).map(([c])=>c);
  return matches.length===1?{category:matches[0],confidence:'heuristic-review-required'}:{category:null,confidence:matches.length?'ambiguous':'insufficient-evidence'};
 }
