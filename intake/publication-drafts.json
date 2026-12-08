@@ -1,110 +1,88 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T01:19:56.074Z",
-  "sourceQueueUpdatedAt": "2026-12-07T01:19:41.972Z",
+  "generatedAt": "2026-12-08T19:23:07.898Z",
+  "sourceQueueUpdatedAt": "2026-12-08T19:22:35.876Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 2,
-    "drafts": 2,
+    "eligibleForDrafting": 3,
+    "drafts": 3,
     "byCategory": {
       "opportunities": 1,
       "datasets": 1,
-      "tools": 0
+      "tools": 1
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 0,
-      "datasets": 1,
+      "opportunities": 1,
+      "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
-      "opportunities": {},
-      "datasets": {
-        "org": 1,
-        "limitations": 1
+      "opportunities": {
+        "org": 1
       },
+      "datasets": {},
       "tools": {}
     }
   },
   "drafts": [
     {
       "schemaVersion": 1,
-      "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-      "category": "opportunities",
+      "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+      "category": "tools",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://www.poynter.org/shop/",
+        "url": "https://spacy.io/",
         "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
+          "Data Visualization Society"
         ],
-        "pageTitle": "Journalism, Media & Communication Training - Poynter",
-        "checkedAt": "2026-12-06T19:17:55.050Z",
+        "pageTitle": "spaCy · Industrial-strength Natural Language Processing in Python",
+        "checkedAt": "2026-12-07T01:19:30.636Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
       "evidence": {
         "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-08",
-          "eligibility": true,
-          "rolling": false
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
         },
-        "sourceExcerpt": "Journalism, Media & Communication Training - Poynter Journalism, Media & Communication Training - Poynter DONATE What do you want to search? Submit Sign In | Membership News Training Ethics Fact-Checking Media Literacy AI Events Future of Public Media Newmark Ethics Center IFCN MediaWise PolitiFact Donate About Us Press Freedom Watch The Poynter 50 Podcasts Artificial Intelligence Business & Work Reporting & Editing Fact-Checking Ethics & Trust Local News Journalism, Media & Communication Training Poynter Membership Categories Consulting & Coaching For ACES Members For Local News Funders All Categories Broadcast & Visual Journalism Business & Work Ethics Fact-Checking & Media Literacy Leadership Reporting & Editing Writing Poynter ACES Introductory Certificate in Editing Poynter ACES Intermediate Certificate in Editing Poynter ACES Advanced Certificate in Editing Workshops and Coaching Tools for Funders Ethics Ethics Training Ethics Articles AI Ethics Public Editor Project Get Ethics Advice Fact-Checking Articles IFCN IFCN Grants International Fact-Checking Day Teen Creator Network PolitiFact MediaWise Media Literacy Resources AI Literacy Ambassadors Teen Creator Network Research & News International en Español MediaWise Training All Events The 2026 Poynter Journalism Prizes Featured Sale Certificate Transform your editing from transactional to transformational with program lead Tom Huang and industry veterans Maria Carrillo, Tony Elkins and Kathleen McGrory. Learn to line edit under pressure, coach inexperienced… Online Edit to Elevate: Essentials for New Editors (January 2027) Transform your editing from transactional to transformational with program lead Tom Huang and industry veterans Maria Carrillo, Tony Elkins and Kathleen McGrory. Learn to line edit under pressure, coach inexperienced… January 13, 2027 – February 10, 2027 Tom Huang Maria Carrillo $ 650.00 Original price was: $650.00. $ 499.00 Current price is: $499.00. Sale Certificate Learn how to create vertical video for journalism and social media. This beginner-friendly, on-demand course teaches journalists to script, film, edit and publish videos for TikTok, Instagram Reels, YouTube Shorts… Online Vertical Video Basics for Journalists Learn how to create vertical video for journalism and social media. This beginner-friendly, on-demand course teaches journalists to script, film, edit and publish videos for TikTok, Instagram Reels, YouTube Shorts… Start Anytime Josie Hollingsworth $ 99.00 Original price was: $99.00. $ 75.00 Current price is: $75.00. Sale Apply by Jan 8, 2027 Apply by Jan. 8 for a six-week virtual leadership training program for professionals who manage critical initiatives, processes and platforms with no direct reports. This interactive course teaches influence strategies,… Online Lead with Influence (February 2027) Apply by Jan. 8 for a six-week virtual leadership training program for professionals who manage critical initiatives, processes and platforms with no direct reports. This interactive course teaches influence strategies,… February 2, 2027 – March 9, 2027 Kerwin Speight Kristen Hare $ 599.00 Original price was: $599.00. $ 499.00 Current price is: $499.00. Apply by Dec 7, 2026 Apply by Dec. 7, 2026, for a five-day, in-person program designed for new managers ready to build the practical skills and confidence to lead people and teams effectively. Through hands-on… St. Petersburg, Fla. Essential Skills for New Managers (March 2027) Apply by Dec. 7, 2026, for a five-day, in-person program designed for new managers ready to build the practical skills and confidence to lead people and teams effectively. Through hands-on… March 8, 2027 – March 12, 2027 Tony Elkins $ 1,550.00 Sale Certificate Distinguish yourself with the industry’s premiere editing certificate, where you’ll learn powerful techniques to help you and your organization achieve greater communications clarity; how to embrace accuracy and verification; ways… Poynter ACES Introductory Certificate in Editing Distinguish yourself with the industry’s premiere editing certificate, where you’ll learn powerful techniques to help you and your organization achieve greater communications clarity; how to embrace accuracy and verification; ways… Start Anytime $ 300.00 Original price was: $300.00. $ 150.00 Current price is: $150.00. Learn how to investigate claims, evaluate sources and verify what you see online using techniques from Poynter and the International Fact-Checking Network. This self-directed, three-hour course gives you a practical… Online Fact-Checking for Everyone Learn how to investigate claims, evaluate sources and verify what you see online using techniques from Poynter and the International Fact-Checking Network. This self-directed, three-hour course gives you a practical… Start Anytime Angie Drobnic Holan $ 49.00 Certificate Master AI in media — learn tools, ethics and strategy, and earn a Poynter certificate online. You’ll gain the skills to spot AI risks like bias, misinformation and hallucinations before… Online AI for Journalists and Content Creators: From Understanding to Application Master AI in media — learn tools, ethics and strategy, and earn a Poynter certificate online. You’ll gain the skills to spot AI risks like bias, misinformation and hallucinations before… Start Anytime Alex Mahadevan $ 95.00 Free Poynter's Mental Health Reporting Project equips journalists with specialized tools to cover sensitive topics ethically across all beats. Through five expert-led sessions, journalists learn accountable approaches to trauma, suicide, addiction, and mental… Online The Mental Health Reporting Project Poynter's Mental Health Reporting Project equips journalists with specialized tools to cover sensitive topics ethically across all beats. Through five expert-led sessions, journalists learn accountable approaches to trauma, suicide, addiction, and mental… Start Anytime Kerwin Speight $ 0.00 More from Poynter Hear directly from the winners of the 2026 Global Fact-Checking Awards as they unpack the investigations behind their award-winning work. How the 2026 Global Fact-Checking Award winners did it Hear directly from the winners of the 2026 Global Fact-Checking Awards as they unpack the investigations behind their award-winning work. September 30, 2026 Enock Nyariki $ 30.00 Free Learn how to report on the hidden impact of incarceration on children, parents, guardians, and communities. Attend three free webinars and become eligible to apply for reporting grants worth up… Online Reporting on Families Impacted by Incarceration (2026) Learn how to report on the hidden impact of incarceration on children, parents, guardians, and communities. Attend three free webinars and become eligible to apply for reporting grants worth up… August 4, 2026 – October 6, 2026 Fernanda Camarena $ 0.00 Free Understand how local news can enhance and expand your strategy as a funder. This course will give you the context and tools you need to make effective investments in your… Online Ethically Funding Local News: A Practical Course Understand how local news can enhance and expand your strategy as a funder. This course will give you the context and tools you need to make effective investments in your… Start Anytime Megan Griffith-Greene $ 0.00 Free Strengthen your 2026 midterm coverage with practical tools for reporting on candidates, misinformation, voting and the issues shaping local communities. Online Beat Academy: Midterm Prep Webinar (July 2026) Strengthen your 2026 midterm coverage with practical tools for reporting on candidates, misinformation, voting and the issues shaping local communities. July 15, 2026 Jon Greenberg $ 0.00 Free Explore new Pew-Knight Initiative research on how Americans view press freedom, the challenges facing a free press and what can be done to protect it. Online Beat Academy: Freedom of the Press in a Divided America Explore new Pew-Knight Initiative research on how Americans view press freedom, the challenges facing a free press and what can be done to protect it. September 22, 2026 Jon Greenberg $ 0.00 Free Prepare your reporting for the 2030 Census with expert guidance on policy changes, methodology and local story opportunities. Online Beat Academy: Reporting the 2030 Census Prepare your reporting for the 2030 Census with expert guidance on policy changes, methodology and local story opportunities. August 26, 2026 Jon Greenberg $ 0.00 Free Learn how to cover ICE enforcement and its impact on children and families with expert guidance and practical reporting strategies in this free Beat Academy webinar. Online Beat Academy: ICE Impact on Children and Families (2026) Learn how to cover ICE enforcement and its impact on children and families with expert guidance and practical reporting strategies in this free Beat Academy webinar. April 28, 2026 Jon Greenberg Zain Lakhani $ 0.00 Free Get ahead of the next flood story with Poynter’s Beat Academy. In this free, 75-minute webinar, Poynter faculty and journalists experienced in data-driven flood coverage will show local, state and… Online Beat Academy: Covering the Rising Risk of Flooding Get ahead of the next flood story with Poynter’s Beat Academy. In this free, 75-minute webinar, Poynter faculty and journalists experienced in data-driven flood coverage will show local, state and… October 8, 2026 Jon Greenberg $ 0.00 Apply by Feb 8, 2027 Apply by Feb. 8, 2027, for a five-day, in-person leadership academy for experienced women and nonbinary managers ready to grow their influence and lead more strategically. Through hands-on training, coaching… St. Petersburg, Fla. Leadership Academy for Women (2027) Apply by Feb. 8, 2027, for a five-day, in-person leadership academy for experienced women and nonbinary managers ready to grow their influence and lead more strategically. Through hands-on training, coaching… May 3, 2027 – May 7, 2027 Fernanda Camarena $ 1,350.00 Apply by Jan 18, 2027 Apply by Jan. 18, 2027, for a five-day, in-person leadership academy for experienced and senior managers ready to strengthen their skills and lead more strategically. Through hands-on training, coaching and… St. Petersburg, Fla. Poynter Leadership Academy (2027) Apply by Jan. 18, 2027, for a five-day, in-person leadership academy for experienced and senior managers ready to strengthen their skills and lead more strategically. Through hands-on training, coaching and… April 12, 2027 – April 16, 2027 Tony Elkins $ 1,350.00 Apply by Aug 16, 2027 Apply by Aug. 16, 2027, for a five-day, in-person program designed for new managers ready to build the practical skills and confidence to lead people and teams effectively. Through hands-on… St. Petersburg, Fla. Essential Skills for New Managers (November 2027) Apply by Aug. 16, 2027, for a five-day, in-person program designed for new managers ready to build the practical skills and confidence to lead people and teams effectively. Through hands-on… November 8, 2027 – November 12, 2027 Tony Elkins $ 1,550.00 Sale Apply by Jul 9, 2027 Apply by July 9 for a six-week virtual leadership training program for professionals who manage critical initiatives, processes and platforms with no direct reports. This interactive course teaches influence strategies,… Online Lead with Influence (September 2027) Apply by July 9 for a six-week virtual leadership training program for professionals who manage critical initiatives, processes and platforms with no direct reports. This interactive course teaches influence strategies,… September 1, 2027 – October 6, 2027 Kerwin Speight Kristen Hare $ 599.00 Original price was: $599.00. $ 499.00 Current price is: $499.00. Free Learn how to report on the effects of immigration on mental health with greater context, accuracy and care. This free webinar explores trauma-informed interviewing, ethical storytelling and practical reporting strategies. Online Covering Immigration with Care: A Mental Health Reporting Project Webinar Learn how to report on the effects of immigration on mental health with greater context, accuracy and care. This free webinar explores trauma-informed interviewing, ethical storytelling and practical reporting strategies. October 21, 2026 Kerwin Speight $ 0.00 Free Master trauma-informed reporting to cover mental health with accuracy, empathy and impact. This is the fifth webinar in our series, which has consistently exceeded expectations in post-event surveys, and will… Online Trauma-informed Reporting: A Mental Health Reporting Project Webinar Master trauma-informed reporting to cover mental health with accuracy, empathy and impact. This is the fifth webinar in our series, which has consistently exceeded expectations in post-event surveys, and will… June 9, 2026 Kerwin Speight Lisa Armstrong $ 0.00 Free This free one-hour webinar broadcast on Sept. 9, teaches journalists of all beats how to cover mental health equity. Participants learn to find diverse sources, understand systemic barriers and get replay… Online Covering Mental Health Equity: A Mental Health Reporting Project Webinar This free one-hour webinar broadcast on Sept. 9, teaches journalists of all beats how to cover mental health equity. Participants learn to find diverse sources, understand systemic barriers and get replay… September 9, 2025 Kerwin Speight $ 0.00 Free The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… Online Covering Vulnerable Sources: A Mental Health Reporting Project Webinar The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… May 20, 2025 Kerwin Speight $ 0.00 Free How can journalists effectively report on social isolation and loneliness? This free, one-hour webinar on Feb. 10 at 1 p.m. Eastern explores the drivers of America’s loneliness epidemic and how… Online Covering the Loneliness Epidemic: A Mental Health Reporting Project Webinar How can journalists effectively report on social isolation and loneliness? This free, one-hour webinar on Feb. 10 at 1 p.m. Eastern explores the drivers of America’s loneliness epidemic and how… February 10, 2026 Kerwin Speight $ 0.00 Sale Now newly updated for 2026 to include all the original content plus a brand-new primer with the most up-to-date policy changes, this in-depth online course is designed to help journalists,… Online Understanding U.S. Immigration from the Border to the Heartland Now newly updated for 2026 to include all the original content plus a brand-new primer with the most up-to-date policy changes, this in-depth online course is designed to help journalists,… Start Anytime Zita Arocha Jon Greenberg $ 50.00 Original price was: $50.00. $ 0.00 Current price is: $0.00. Free Build a stronger child welfare reporting beat with free expert-led training, practical tools and newsroom-tested strategies. Online Covering Child Welfare: A Journalist’s Guide to Impactful Reporting (September 2026) Build a stronger child welfare reporting beat with free expert-led training, practical tools and newsroom-tested strategies. September 3, 2026 – November 12, 2026 Fernanda Camarena $ 0.00 Free Go beyond police reports and breaking-news narratives. Learn to cover so-called “teen takeovers” with context, accuracy and care in this free webinar. Online Covering “Teen Takeovers” Go beyond police reports and breaking-news narratives. Learn to cover so-called “teen takeovers” with context, accuracy and care in this free webinar. August 18, 2026 Fernanda Camarena $ 0.00 Free About half of Americans say news isn’t relevant to their lives, according to the Pew-Knight Initiative. In this recorded Beat Academy webinar, a leading expert from the Pew Research Center… Online Beat Academy: Facing a Tough News Audience About half of Americans say news isn’t relevant to their lives, according to the Pew-Knight Initiative. In this recorded Beat Academy webinar, a leading expert from the Pew Research Center… March 12, 2026 Jon Greenberg Kirsten Eddy $ 0.00 Sale Certificate Building on the skills in the introductory and intermediate certificates, the Poynter ACES Advanced Certificate in Editing is a seven-part certification program that engages participants in the most advanced facets… Online Poynter ACES Advanced Certificate in Editing Building on the skills in the introductory and intermediate certificates, the Poynter ACES Advanced Certificate in Editing is a seven-part certification program that engages participants in the most advanced facets… Start Anytime $ 750.00 Original price was: $750.00. $ 650.00 Current price is: $650.00. Sale Certificate The ACES Intermediate Certificate in Editing is a rigorous seven-part certificate program. Newly revised and updated for 2023, this program draws together knowledge from some of the nation’s leading editors,… Online Poynter ACES Intermediate Certificate in Editing The ACES Intermediate Certificate in Editing is a rigorous seven-part certificate program. Newly revised and updated for 2023, this program draws together knowledge from some of the nation’s leading editors,… Start Anytime Alan Henry $ 350.00 Original price was: $350.00. $ 250.00 Current price is: $250.00. Sale Certificate Distinguish yourself with the industry’s premiere editing certificate from Poynter and ACES: The Society for Editing, revamped in 2023. By enrolling in our editing certification program, you’ll learn powerful techniques… Online Poynter ACES Introductory Certificate in Editing Distinguish yourself with the industry’s premiere editing certificate from Poynter and ACES: The Society for Editing, revamped in 2023. By enrolling in our editing certification program, you’ll learn powerful techniques… Start Anytime Merrill Perlman $ 300.00 Original price was: $300.00. $ 150.00 Current price is: $150.00. All Categories Broadcast & Visual Journalism Business & Work Ethics Fact-Checking & Media Literacy For Educators Leadership Reporting & Editing Writing Consulting & Coaching Training 5 or More People? Check out our Custom Training. GET CONSULTING & COACHING Thank you to the John S. and James L. Knight Foundation for their support of Poynter’s online learning platform since its founding in 2005. The nonprofit Poynter Institute is a leading instructor of journalists and journalism around the world. We appreciate the Knight Foundation’s commitment to our mission and their investment in the technology that powers Poynter’s online journalism education platform. If you’d like to support this work, visit poynter.org/support .",
-        "structuredData": [
+        "sourceExcerpt": "spaCy · Industrial-strength Natural Language Processing in Python Get things done spaCy is designed to help you do real work — to build real products, or gather real insights. The library respects your time, and tries to avoid wasting it. It's easy to install, and its API is simple and productive. Blazing fast spaCy excels at large-scale information extraction tasks. It's written from the ground up in carefully memory-managed Cython. If your application needs to process entire web dumps, spaCy is the library you want to be using. Awesome ecosystem Since its release in 2015, spaCy has become an industry standard with a huge ecosystem. Choose from a variety of plugins, integrate with your machine learning stack and build custom components and workflows. Edit the code & try spaCy spaCy v 3.7 · Python 3 · via Binder run Features Support for 75 + languages 84 trained pipelines for 25 languages Multi-task learning with pretrained transformers like BERT Pretrained word vectors State-of-the-art speed Production-ready training system Linguistically-motivated tokenization Components for named entity recognition, part-of-speech tagging, dependency parsing, sentence segmentation, text classification , lemmatization, morphological analysis, entity linking and more Easily extensible with custom components and attributes Support for custom models in PyTorch , TensorFlow and other frameworks Built in visualizers for syntax and NER Easy model packaging , deployment and workflow management Robust, rigorously evaluated accuracy NEW Large Language Models: Integrating LLMs into structured NLP pipelines The spacy-llm package integrates Large Language Models (LLMs) into spaCy, featuring a modular system for fast prototyping and prompting , and turning unstructured responses into robust outputs for various NLP tasks, no training data required. Learn more From the makers of spaCy Prodigy: Radically efficient machine teaching Prodigy is an annotation tool so efficient that data scientists can do the annotation themselves, enabling a new level of rapid iteration. Whether you're working on entity recognition, intent detection or image classification, Prodigy can help you train and evaluate your models faster. Try it out Reproducible training for custom pipelines spaCy v3.0 introduces a comprehensive and extensible system for configuring your training runs . Your configuration file will describe every detail of your training run, with no hidden defaults, making it easy to rerun your experiments and track changes. You can use the quickstart widget or the init config command to get started, or clone a project template for an end-to-end workflow. Get started Language Afrikaans Albanian Amharic Ancient Greek Arabic Armenian Azerbaijani Basque Bengali Bulgarian Catalan Chinese Croatian Czech Danish Dutch English Estonian Faroese Finnish French German Greek Gujarati Hebrew Hindi Hungarian Icelandic Indonesian Irish Italian Japanese Kannada Korean Kyrgyz Latin Latvian Ligurian Lithuanian Lower Sorbian Luganda Luxembourgish Macedonian Malay Malayalam Marathi Multi-language Nepali Norwegian Bokmål Norwegian Nynorsk Persian Polish Portuguese Romanian Russian Sanskrit Serbian Setswana Sinhala Slovak Slovenian Spanish Swedish Tagalog Tamil Tatar Telugu Thai Tigrinya Turkish Ukrainian Upper Sorbian Urdu Vietnamese Yoruba Components tagger morphologizer trainable_lemmatizer parser ner spancat textcat Hardware CPU GPU (transformer) Optimize for efficiency accuracy # This is an auto-generated partial config. To use it with 'spacy train' # you can run spacy init fill-config to auto-fill all default settings: # python -m spacy init fill-config ./base_config.cfg ./config.cfg [ paths ] train = null dev = null vectors = null [ system ] gpu_allocator = null [ nlp ] lang = \" en \" pipeline = [] batch_size = 1000 [ components ] [ corpora ] [ corpora.train ] @readers = \" spacy.Corpus.v1 \" path = ${paths.train} max_length = 0 [ corpora.dev ] @readers = \" spacy.Corpus.v1 \" path = ${paths.dev} max_length = 0 [ training ] dev_corpus = \" corpora.dev \" train_corpus = \" corpora.train \" [ training.optimizer ] @optimizers = \" Adam.v1 \" [ training.batcher ] @batchers = \" spacy.batch_by_words.v1 \" discard_oversize = false tolerance = 0.2 [ training.batcher.size ] @schedules = \" compounding.v1 \" start = 100 stop = 1000 compound = 1.001 [ initialize ] vectors = ${paths.vectors} 🪐 Get started : pipelines/tagger_parser_ud The easiest way to get started is to clone a project template and run it – for example, this template for training a part-of-speech tagger and dependency parser on a Universal Dependencies treebank. $ python -m spacy project clone pipelines/tagger_parser_ud End-to-end workflows from prototype to production spaCy's new project system gives you a smooth path from prototype to production. It lets you keep track of all those data transformation , preprocessing and training steps , so you can make sure your project is always ready to hand over for automation. It features source asset download, command execution, checksum verification, and caching with a variety of backends and integrations. Try it out Get a custom spaCy pipeline, tailor-made for your NLP problem by spaCy's core developers. Streamlined. Nobody knows spaCy better than we do. Send us your pipeline requirements and we'll be ready to start producing your solution in no time at all. Production ready. spaCy pipelines are robust and easy to deploy. You'll get a complete spaCy project folder which is ready to spacy project run . Predictable. You'll know exactly what you're going to get and what it's going to cost. We quote fees up-front, let you try before you buy, and don't charge for over-runs at our end — all the risk is on us. Maintainable. spaCy is an industry standard, and we'll deliver your pipeline with full code, data, tests and documentation, so your team can retrain, update and extend the solution as your requirements change. Learn more In this free and interactive online course you’ll learn how to use spaCy to build advanced natural language understanding systems, using both rule-based and machine learning approaches. It includes 55 exercises featuring videos, slide decks, multiple-choice questions and interactive coding practice in the browser. Start the course Benchmarks spaCy v3.0 introduces transformer-based pipelines that bring spaCy's accuracy right up to the current state-of-the-art . You can also use a CPU-optimized pipeline, which is less accurate but much cheaper to run. More results Pipeline Parser Tagger NER en_core_web_trf (spaCy v3) 95.1 97.8 89.8 en_core_web_lg (spaCy v3) 92.0 97.4 85.5 en_core_web_lg (spaCy v2) 91.9 97.2 85.5 Full pipeline accuracy on the OntoNotes 5.0 corpus (reported on the development set). Named Entity Recognition System OntoNotes CoNLL ‘03 spaCy RoBERTa (2020) 89.8 91.6 Stanza (StanfordNLP) 1 88.8 92.1 Flair 2 89.7 93.1 Named entity recognition accuracy on the OntoNotes 5.0 and CoNLL-2003 corpora. See NLP-progress for more results. Project template: benchmarks/ner_conll03 . 1. Qi et al. (2020) . 2. Akbik et al. (2018) .",
+        "structuredData": [],
+        "tabularData": [
           {
-            "@type": "WebPage",
-            "name": "Journalism, Media & Communication Training - Poynter",
-            "description": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
-            "url": "https://www.poynter.org/shop/",
-            "datePublished": "2018-08-21T19:51:42+00:00",
-            "dateModified": "2026-11-03T21:18:40+00:00"
+            "rows": 4,
+            "columns": 4
           },
           {
-            "@type": "ImageObject",
-            "url": "https://www.poynter.org/wp-content/uploads/2025/06/edit-to-elevate.jpg",
-            "contentUrl": "https://www.poynter.org/wp-content/uploads/2025/06/edit-to-elevate.jpg"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Poynter",
-            "description": "A global leader in journalism. Strengthening democracy.",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Organization",
-            "name": "The Poynter Institute",
-            "url": "https://www.poynter.org/"
+            "rows": 4,
+            "columns": 3
           }
         ],
-        "tabularData": [],
         "resourceLinks": [
           {
-            "url": "https://www.poynter.org/shop/reporting-editing/midterm-prep-webinar-july-2026/",
-            "label": "Free Strengthen your 2026 midterm coverage with practical tools for reporting on candidates, misinformation, voting and the issues shaping local communities. Online Beat Academy: Midterm Prep Webinar "
+            "url": "https://spacy.io/api",
+            "label": "API"
+          },
+          {
+            "url": "https://spacy.io/api/cli#init-config",
+            "label": "init config"
+          },
+          {
+            "url": "https://spacy.io/api",
+            "label": "API Reference"
           }
         ]
       },
       "recordDraft": {
-        "id": "56a89bfed46fc000c940f78d52bd0328c3230a7bee95ecd109e75160defb5f9c",
-        "title": "Journalism, Media & Communication Training - Poynter",
-        "org": "The Poynter Institute",
-        "summary": "Want to sharpen your reporting skills, become a better newsroom leader or keep up with the latest changes in journalism? Poynter offers online journalism courses, live workshops and professional development programs to help you grow at every career stage.",
-        "type": "Training",
-        "scope": "Participants learn to find diverse sources, understand systemic barriers and get replay… September 9, 2025 Kerwin Speight $ 0.00 Free The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… Online Covering Vulnerable Sources: A Mental Health Reporting Project Webinar The Mental Health Reporting Project: Reporting on Vulnerable Sources is a comprehensive webinar that equips journalists, editors, producers, and students with the tools to identify and approach vulnerable sources, master… May 20, 2025 Kerwin Speight $ 0.00 Free How can journalists effectively report on social isolation and loneliness?",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-01-08",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://www.poynter.org/shop/",
-        "apply": "https://www.poynter.org/shop/"
+        "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+        "name": "spaCy · Industrial-strength Natural Language Processing in Python",
+        "kind": "strength Natural Language Processing in Python",
+        "url": "https://spacy.io/",
+        "desc": "spaCy is a free open-source library for Natural Language Processing in Python. It features NER, POS tagging, dependency parsing, word vectors and more."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -120,7 +98,7 @@
         "url": "https://docs.isric.org/globaldata/soilgrids/index.html",
         "discoveryProviders": [],
         "pageTitle": "SoilGrids - global gridded soil information – SoilGrids Documentation",
-        "checkedAt": "2026-12-07T01:19:41.972Z",
+        "checkedAt": "2026-12-08T19:22:35.876Z",
         "httpStatus": 200,
         "contentType": "text/html"
       },
@@ -147,28 +125,77 @@
       "recordDraft": {
         "id": "eb931fc6568e11d46e8828b2d31c6221419ab8c7e65d9f5062cf36113269cf78",
         "name": "SoilGrids - global gridded soil information – SoilGrids Documentation",
-        "org": null,
+        "org": "ISRIC",
         "territoryTier": "Outros",
         "kind": "system",
         "themes": [
           "Dados abertos"
         ],
         "coverage": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses.",
-        "frequency": "Further reading SoilGrids.org — soil webmapping site FAQ SoilGrids FAQ WoSIS Last updated on 2025-12-18 Official ISRIC SoilGrids documentation.",
+        "frequency": "Não informado pela fonte oficial",
         "format": "VRT",
         "period": "Não informado pela fonte oficial",
-        "granularity": "Não informado pela fonte oficial",
+        "granularity": "The outputs of SoilGrids are global soil property maps at six standard depth intervals (according to the GlobalSoilMap IUSS working group and its specifications) at a spatial resolution of 250 meters.",
         "geoUnit": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses.",
         "api": "https://files.isric.org/soilgrids/latest/data/",
         "docs": "https://docs.isric.org/globaldata/soilgrids/index.html",
-        "limitations": null,
-        "lastChecked": "2026-12-06",
+        "limitations": "Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. Quantification of prediction uncertainty at pixel level with the 90% prediction interval using Quantile Random Forest. Data Access REST API Announcement Unfortunately, we are currently experiencing issues with the REST API for SoilGrids, and have decided to temporarily pause the service. It is still under active development (beta stage). We want to emphasise that it does not come with a guarantee of uptime or other types of support.",
+        "lastChecked": "2026-12-08",
         "url": "https://docs.isric.org/globaldata/soilgrids/index.html",
         "description": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses."
       },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ab7d0cc353dbb340267eee15f2ab4844aaaf46380f797baf26f4f738f7ec9d16",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
+        "discoveryProviders": [
+          "Opportunity Desk"
+        ],
+        "pageTitle": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists",
+        "checkedAt": "2026-12-03T00:18:52.032Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2026-12-15",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. Please apply online starting November 15th, 2026 until December 15th, 2026. Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time off from their daily obligations and recover from their difficult working conditions, whilst learning new skills to better protect themselves by taking part in comprehensive safety trainings program on digital security. THE FELLOWSHIP PROGRAM The 2027 RSF Fellowship Program runs from May until October and encompasses: A comprehensive, hands-on training program in digital security, including individual risk assessments and mentoring in risk mitigation strategies. Workshops on safety and resilience-building for journalists covering sensitive issues. Peer-to-peer exchange with colleagues from different regions and professional backgrounds. Insights into the activities of Reporters Without Borders, a human rights organisation active around the world. Networking opportunities with German media professionals and newsrooms. Opportunities to meet with relevant stakeholders in German civil society and policy fields. Holistic support for individual psychosocial needs. We expect fellows to be available for all program activities. Please plan to spend up to approximately 20 to 25 hours per week on training, workshops and activities. Although there will be breaks in the programme that can be individually used for travel or work purposes, it will not be possible to keep to a full-time editorial schedule while taking part in the fellowship. The fellowship aims to empower journalists to promote digital self-defence among their colleagues and networks of media professionals. After completing the fellowship, participants are expected to conduct at least one workshop or training session in their country of residence. WHAT RSF GERMANY PROPOSES In addition to the program outlined above, RSF will cover: Visa and travel expenses Assistance with all visa-related matters A furnished studio apartment in Berlin for the duration of the fellowship A monthly stipend Travel and health insurance Public transportation costs within Germany Travel to networking events and/or journalism conferences A co-working space in a Berlin media hub Touristic and social activities PERIOD OF STAY IN BERLIN The Fellowship runs from May to October 2027. The exact travel dates to and from Berlin will be coordinated with the selected participants. RSF will assist with obtaining the necessary visa. However, being selected for the program does not automatically guarantee a positive or timely visa outcome. WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. This includes both full-time staff and freelancers working in any type of medium. We actively promote diversity and encourage applicants from a range of backgrounds to apply. Expectations include: Fellows are expected to openly discuss their experiences and challenges as working journalists with a group of peers from diverse backgrounds. They should also share the knowledge they acquire during the programme with their colleagues back home. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). The program will be conducted entirely in English, so fluency in speaking, reading and writing English is required in order to participate fully. Please be aware that: The RSF Fellowship is open to applicants from any country who are at significant risk due to their journalistic work. However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes. RSF can only support journalists working in independent media; those working in government or politically affiliated media workers will not be considered. Applicants working as investigative journalists on topics related to human rights, such as climate change, corruption, labour rights or migration, will be given positive consideration in the selection process. To apply, candidates will be asked to address the following: Their experiences of threats or persecution, and how these relate directly to their journalistic activity. Concrete ideas demonstrating how the fellowship will positively impact their current work situation. They should also describe the type of digital threats they encounter and explain how digital security training would impact their personal safety, as well as that of their colleagues and sources. THE TRAINING PROGRAM FOR DIGITAL SELF-DEFENSE A main goal of the program will be to improve the participants’ digital security. Fellows should demonstrate a strong interest in developing an in-depth understanding of digital safety for journalists. However, a high level of existing proficiency in digital security is not required.The application is open to anyone who is familiar with using computers and smartphones. Topics covered in the workshops include: Operational security, including risk assessments and security planning Online identity management for investigative journalists, including the technical background and practical use of anonymization tools Secure online communication concepts, technology and tools, including secure online conferencing for interviews Password and account security and data protection for social media and other online accounts used for media work Device security for the computers and mobile phones of journalists at risk Website security for media websites under attack Secure online and offline data storage including encryption for media files Open Source Intelligence (OSINT) Concepts against digital violence, including online gender-based violence, doxxing, impersonation and trolling Safe use of AI for media professionals, including the protection of sensitive data and the use of AI assistants as tools for developing security concepts HOW TO APPLY If you match the eligibility criteria outlined above, you can apply for the RSF Fellowship Program until December 15th, 2026. Please register and fill out the online application form and upload the required documents here .Please be prepared to submit the following: A completed online application form A scan of your passport CV Contact information for two professional references The deadline for applications is Tuesday, December 15th, 2026 at 12:00 PM (CET). PARTNERS & COOPERATIONS The RSF BERLIN FELLOWSHIP PROGRAM is funded by the Berlin Senate Department for Economic Affairs, Energy and Public Enterprises , as well as the generous support of Reporters without Borders Germany’s members and donors. Latest Posts What to do when your device is seized Online content takedowns in India: dealing with legal pressure and self-censorship Online content takedowns: 10 practical recommendations for journalists The Propaganda Monitor Toolkit: resources for journalists How the Kremlin uses disinformation to push its narrative Navigating Interrogations in China (Part 2): 20 Practical Rules for Journalists Interrogated in China Navigating Interrogations in China (Part 1): Key insights about the interrogation system RSF Berlin Fellowship 2027: Applications Now Open",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "ab7d0cc353dbb340267eee15f2ab4844aaaf46380f797baf26f4f738f7ec9d16",
+        "title": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists",
+        "org": null,
+        "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. Please apply online starting November 15th, 2026 until December 15th, 2026. Reporters Without Borders (RSF) Germany will once again invite journalists from countries with&hellip;",
+        "type": "Fellowship",
+        "scope": "WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes.",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 5,
+        "deadline": "2026-12-15",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
+        "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
+      },
       "missingFields": [
-        "org",
-        "limitations"
+        "org"
       ],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
