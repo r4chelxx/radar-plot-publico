@@ -36,3 +36,16 @@ test('shared documentation and API roots do not prove dataset publication',()=>{
  assert.equal(result.history.leads.docs.editorialStatus,'unverified');
  assert.equal(result.history.leads.api.editorialStatus,'unverified');
 });
+
+test('readCatalogs uses the public opportunity catalog that the site serves',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-live-catalog-'));
+ try{
+  fs.writeFileSync(path.join(dir,'opportunities.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.opportunities=[{"id":"legacy-only","rules":"https://example.org/legacy"}];');
+  fs.writeFileSync(path.join(dir,'public-opportunities.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.opportunities=[{"id":"visible","rules":"https://example.org/live"}];');
+  fs.writeFileSync(path.join(dir,'datasets.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.datasets=[];');
+  fs.writeFileSync(path.join(dir,'tools.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.tools=[];');
+  const catalogs=require('../scripts/reconcile-published-history').readCatalogs(dir);
+  assert.deepEqual(catalogs.opportunities.map(x=>x.id),['visible']);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
