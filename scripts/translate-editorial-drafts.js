@@ -6,8 +6,8 @@ const fs=require('node:fs'),crypto=require('node:crypto');
 const digest=value=>crypto.createHash('sha256').update(String(value)).digest('hex');
 const prose={opportunities:['summary','desc','scope','deadlineStatus'],datasets:['description','coverage','limitations'],tools:['desc']};
 const protectedTokens=value=>[...String(value).matchAll(/https?:\/\/[^\s]+|\b\d+(?:[.,:/-]\d+)*\b/g)].map(m=>m[0]).sort();
-async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000}={}){
- const drafts=structuredClone(input),summary={translated:0,unchanged:0,failed:0,unconfigured:!endpoint,failures:[]};
+async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000,publishedIds=new Set(),now=new Date()}={}){
+ const drafts=structuredClone(input),summary={translated:0,unchanged:0,failed:0,unconfigured:!endpoint,skippedPublished:0,failures:[]};
  if(!endpoint)return {drafts,summary};
  const base=new URL(endpoint);
  if(base.protocol!=='https:' && !(base.protocol==='http:'&&['localhost','127.0.0.1','::1','[::1]'].includes(base.hostname)))throw Error('Translation endpoint must use HTTPS or local HTTP');
@@ -15,6 +15,10 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
  const items=Array.isArray(drafts.drafts)?drafts.drafts:Array.isArray(drafts.approved)?drafts.approved:[];
  for(const draft of items){
   if(draft.record && draft.review?.reviewPolicyVersion!=='radar-evidence-v1')continue;
+  const identity=String(draft.category||'')+':'+String(draft.record?.id||draft.recordDraft?.id||draft.id||'');
+  const checkedAt=Date.parse(draft.review?.checkedAt||draft.source?.checkedAt||'');
+  const fresh=Number.isFinite(checkedAt)&&now.valueOf()-checkedAt>=0&&now.valueOf()-checkedAt<=86400000;
+  if(publishedIds.has(identity)&&!fresh){summary.skippedPublished++;continue;}
   const original=draft.recordDraft||draft.record||{}, proposed={...original},sourceHashes={},outputHashes={};let changed=false;
   try{
    for(const field of prose[draft.category]||[]){
@@ -40,10 +44,18 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
  }
  return {drafts,summary};
 }
+function publishedCatalogIds(){
+ const vm=require('node:vm'),context={window:{RADAR_PARTS:{}}},ids=new Set();vm.createContext(context);
+ for(const category of ['opportunities','datasets','tools']){const path='data/'+category+'.js';if(!fs.existsSync(path))continue;
+  vm.runInContext(fs.readFileSync(path,'utf8'),context,{filename:path});
+  for(const record of context.window.RADAR_PARTS[category]||[])if(record.id)ids.add(category+':'+record.id);
+ }
+ return ids;
+}
 if(require.main===module){
  const file=process.argv[2];if(!file)throw Error('Usage: translate-editorial-drafts.js DRAFTS');
- translateDrafts(JSON.parse(fs.readFileSync(file,'utf8')),{endpoint:process.env.RADAR_TRANSLATION_URL,apiKey:process.env.RADAR_TRANSLATION_API_KEY||''})
+ translateDrafts(JSON.parse(fs.readFileSync(file,'utf8')),{endpoint:process.env.RADAR_TRANSLATION_URL,apiKey:process.env.RADAR_TRANSLATION_API_KEY||'',publishedIds:publishedCatalogIds()})
   .then(({drafts,summary})=>{fs.writeFileSync(file,JSON.stringify(drafts,null,2)+'\n');console.log(JSON.stringify(summary));})
   .catch(err=>{console.error(err.message);process.exitCode=1});
 }
-module.exports={translateDrafts,protectedTokens};
+module.exports={translateDrafts,protectedTokens,publishedCatalogIds};

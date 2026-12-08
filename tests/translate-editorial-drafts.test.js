@@ -44,3 +44,13 @@ test('low confidence detection does not rewrite or publish a possibly unsupporte
  const request=async()=>({ok:true,json:async()=>({detectedLanguage:{language:'en',confidence:35},translatedText:'Uma tradução não confiável que não deve ser publicada.'})});
  const r=await translateDrafts(input,{endpoint:'https://translation.example/',request});assert.equal(r.summary.failed,1);assert.deepEqual(r.drafts.drafts[0].recordDraft,input.drafts[0].recordDraft);assert.match(r.summary.failures[0].reason,/confidence/);
 });
+test('does not translate stale published approvals but still processes fresh evidence and new entries',async()=>{
+ const now=new Date('2026-12-08T12:00:00Z'),approved=[
+  {category:'tools',record:{id:'old',desc:'This old software provides documented data analysis and can be downloaded online.'},review:{reviewPolicyVersion:'radar-evidence-v1',checkedAt:'2026-12-01T12:00:00Z'}},
+  {category:'tools',record:{id:'fresh',desc:'This new software provides documented data analysis and can be downloaded online.'},review:{reviewPolicyVersion:'radar-evidence-v1',checkedAt:now.toISOString()}},
+  {category:'tools',record:{id:'new',desc:'This software provides documented data analysis and can be downloaded online.'},review:{reviewPolicyVersion:'radar-evidence-v1',checkedAt:now.toISOString()}}
+ ];
+ let calls=0;const request=async()=>{calls++;return {ok:true,json:async()=>({detectedLanguage:{language:'en',confidence:90},translatedText:'Esta ferramenta oferece análise de dados e pode ser baixada pela internet.'})}};
+ const r=await translateDrafts({approved},{endpoint:'https://translation.example/',request,now,publishedIds:new Set(['tools:old','tools:fresh'])});
+ assert.equal(r.summary.skippedPublished,1);assert.equal(calls,2);assert.equal(r.drafts.approved[0].record.desc,approved[0].record.desc);assert.equal(r.summary.translated,2);
+});

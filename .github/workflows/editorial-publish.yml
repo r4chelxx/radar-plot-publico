@@ -12,6 +12,11 @@ on:
       - 'scripts/build-automated-publications.js'
       - 'scripts/translate-editorial-drafts.js'
       - 'scripts/summarize-review-needed.js'
+      - 'scripts/review-retry-index.js'
+      - 'scripts/persist-review-retries.sh'
+      - 'tests/review-retry-index.test.js'
+      - 'tests/review-retry-selection.test.js'
+      - 'tests/review-retry-persistence.test.js'
       - 'tests/summarize-review-needed.test.js'
       - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
@@ -33,6 +38,11 @@ on:
       - 'scripts/build-automated-publications.js'
       - 'scripts/translate-editorial-drafts.js'
       - 'scripts/summarize-review-needed.js'
+      - 'scripts/review-retry-index.js'
+      - 'scripts/persist-review-retries.sh'
+      - 'tests/review-retry-index.test.js'
+      - 'tests/review-retry-selection.test.js'
+      - 'tests/review-retry-persistence.test.js'
       - 'tests/summarize-review-needed.test.js'
       - 'tests/translate-editorial-drafts.test.js'
       - 'scripts/merge-source-approvals.js'
@@ -84,7 +94,8 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js
+          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js
+          bash -n scripts/persist-review-retries.sh
           node scripts/test-editorial-pipeline.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
@@ -137,6 +148,11 @@ jobs:
           NODE
       - name: Remove approvals rejected by the independent publication gate
         run: node scripts/filter-rejected-approvals.js /tmp/radar-combined-approved.json
+      - name: Persist privacy-safe review retry pointers
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/persist-review-retries.sh /tmp/radar-combined-approved.json.review-needed.json
       - name: Prepare privacy-safe pending review summary
         if: always() && github.event_name != 'pull_request'
         run: node scripts/summarize-review-needed.js /tmp/radar-combined-approved.json.review-needed.json /tmp/radar-review-summary.json

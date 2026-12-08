@@ -64,6 +64,11 @@ on:
       - 'tests/run-summary.test.js'
       - 'tests/lead-history.test.js'
       - 'scripts/select-historical-backlog.js'
+      - 'scripts/review-retry-index.js'
+      - 'scripts/persist-review-retries.sh'
+      - 'tests/review-retry-index.test.js'
+      - 'tests/review-retry-selection.test.js'
+      - 'tests/review-retry-persistence.test.js'
       - 'scripts/apply-editorial-decisions.js'
       - 'scripts/validate-approved-manifest.js'
       - 'tests/apply-editorial-decisions.test.js'
@@ -100,7 +105,9 @@ jobs:
       - name: Test persistent lead history
         run: node --test tests/approval-flow.test.js tests/reconcile-published-history.test.js tests/inspection-health.test.js tests/require-inspection-health.test.js tests/auto-audit-candidates.test.js tests/apply-editorial-decisions.test.js tests/audit-capacity.test.js tests/backlog-health.test.js tests/historical-backlog.test.js tests/historical-editorial-batch.test.js tests/lead-history.test.js tests/source-catalog.test.js tests/editorial-review.test.js tests/editorial-priority.test.js tests/inspection-order.test.js tests/lead-privacy.test.js tests/normalize-lead-link.test.js
       - name: Test public queue integration
-        run: node --test tests/lead-category.test.js tests/import-public-editorial-queue.test.js
+        run: |
+          node --test tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js
+          bash -n scripts/persist-review-retries.sh
       - name: Inspect monitored source websites
         run: node scripts/source-intake.js
       - name: Diagnose official alternative URLs (non-mutating)
@@ -123,6 +130,14 @@ jobs:
           node -e "const q=require('./intake/editorial-queue-public.json');if(q.schemaVersion!==1||!Array.isArray(q.candidates))process.exit(1)"
           echo "Restored persisted editorial queue from radar-state."
 
+      - name: Restore privacy-safe review retry pointers
+        run: |
+          if git cat-file -e FETCH_HEAD:state/review-retry-index.json 2>/dev/null; then
+            git show FETCH_HEAD:state/review-retry-index.json > intake/review-retry-index.json
+          else
+            printf '{"schemaVersion":1,"items":[]}' > intake/review-retry-index.json
+          fi
+          node -e "const fs=require('fs');require('./scripts/review-retry-index').validate(JSON.parse(fs.readFileSync('intake/review-retry-index.json','utf8')))"
       - name: Merge DVS and public web candidates into daily historical backlog
         run: node scripts/import-public-editorial-queue.js
       - name: Inspect historical backlog in rotating batches
@@ -219,6 +234,7 @@ jobs:
           fi
           node -e "const fs=require('fs');const m=JSON.parse(fs.readFileSync('intake/approved-publications-next.json'));if(!Array.isArray(m.approved))throw Error('Generated approval manifest is invalid');for(const x of m.approved){if(x.review?.decision!=='approved'||!x.review?.officialUrl||!x.review?.evidence||!x.record?.id)throw Error('Generated approval lacks explicit evidence: '+(x.record?.id||'?'));}"
           node scripts/filter-rejected-approvals.js intake/approved-publications-next.json
+          bash scripts/persist-review-retries.sh intake/approved-publications-next.json.review-needed.json
           RADAR_APPROVED_MANIFEST=intake/approved-publications-next.json node scripts/validate-approved-manifest.js
           for attempt in 1 2 3; do
             gh api "repos/${GITHUB_REPOSITORY}/contents/intake/approved-publications.json?ref=main" > intake/approved-manifest-response.json
@@ -363,3 +379,4 @@ jobs:
           else
             gh issue create --title "$title" --body "$report"
           fi
+

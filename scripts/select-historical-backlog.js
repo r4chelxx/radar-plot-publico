@@ -56,7 +56,9 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const timestamps=[x.reviewedAt,x.lastInspectedAt].map(v=>Date.parse(v||'')).filter(Number.isFinite);
   return timestamps.length?new Date(Math.max(...timestamps)).toISOString():null;
  };
- const ready=actionable.filter(x=>{const at=inspectedAnchor(x);return !at||(Number.isFinite(Date.parse(at))&&nowMs-Date.parse(at)>=recheckDays(x)*86400000)});
+ const retryIds=options.retryIds instanceof Set?options.retryIds:new Set();
+ const retryDue=x=>retryIds.has(x.id)&&(!x.lastInspectedAt||(Number.isFinite(Date.parse(x.lastInspectedAt))&&nowMs-Date.parse(x.lastInspectedAt)>=86400000));
+ const ready=actionable.filter(x=>{const at=inspectedAnchor(x);return retryDue(x)||!at||(Number.isFinite(Date.parse(at))&&nowMs-Date.parse(at)>=recheckDays(x)*86400000)});
  ready.sort((a,b)=>Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   accessibilityRank(a)-accessibilityRank(b)||
@@ -90,7 +92,8 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  // in history and rotate on later runs without wasting HTML requests or slots.
  const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
- const reservedFirst=cap>=18?googleNewsReserve:[];
+ const translationRetry=eligibleReady.filter(retryDue).slice(0,Math.min(30,Math.floor(cap/4)));
+ const reservedFirst=cap>=18?[...translationRetry,...googleNewsReserve].slice(0,cap):translationRetry;
  const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
  if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
  // Keep the inspection pipeline productive even while all remaining leads are
@@ -108,3 +111,4 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  return {selected,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:Math.max(0,selected.length-selectedReady.length)};
 }
 module.exports={selectBacklog,recheckDays};
+
