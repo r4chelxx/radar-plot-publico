@@ -55,3 +55,21 @@ test('reapplying a decision already present in the approved manifest is idempote
   assert.equal(manifest.approved.length,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+
+test('source-resolved automatic decisions update the original historical lead ID',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-resolved-approval-'));
+ try{
+  fs.mkdirSync(path.join(dir,'scripts'));fs.mkdirSync(path.join(dir,'data'));fs.mkdirSync(path.join(dir,'intake'));
+  for(const file of ['scripts/apply-editorial-decisions.js','scripts/lead-identity.js'])fs.copyFileSync(file,path.join(dir,file));
+  for(const file of ['data/opportunities.js','data/datasets.js','data/tools.js'])fs.copyFileSync(file,path.join(dir,file));
+  const discoveryUrl='https://news.google.com/rss/articles/resolved-wrapper',officialUrl='https://www.globalsouthopportunities.com/2026/05/16/fund-28/',historicalId=identity(discoveryUrl).id;
+  fs.writeFileSync(path.join(dir,'intake/lead-history-next.json'),JSON.stringify({schemaVersion:1,leads:{[historicalId]:{id:historicalId,url:discoveryUrl,sourceResolution:{discoveryUrl,primaryUrl:officialUrl}}}}));
+  fs.writeFileSync(path.join(dir,'intake/approved-publications.json'),JSON.stringify({policy:'test',approved:[]}));
+  const record={id:'resolved-grant',title:'Resolved Grant',org:'Official',summary:'A complete opportunity description for journalists.',rules:officialUrl,deadline:'2026-12-15',eligibility:'elegível',status:'aberta'};
+  fs.writeFileSync(path.join(dir,'intake/historical-decisions.json'),JSON.stringify({decisions:[{url:officialUrl,historicalId,status:'approved',category:'opportunities',officialUrl,reviewedBy:'Test reviewer',reviewedAt:'2026-12-08',reason:'Fonte oficial conferida e registro editorial completo com dados confirmados na página primária.',record}]}));
+  cp.execFileSync(process.execPath,['scripts/apply-editorial-decisions.js'],{cwd:dir,stdio:'pipe'});
+  const history=JSON.parse(fs.readFileSync(path.join(dir,'intake/lead-history-next.json'))),manifest=JSON.parse(fs.readFileSync(path.join(dir,'intake/approved-publications-next.json')));
+  assert.equal(history.leads[historicalId].editorialStatus,'approved');assert.equal(manifest.approved.length,1);assert.equal(manifest.approved[0].record.id,'resolved-grant');
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
