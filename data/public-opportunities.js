@@ -1,6 +1,22 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "auto-16657c34a2c8492d",
+    "title": "RSF Berlin Fellowship 2027: Applications Now Open",
+    "org": "Reporters Without Borders (RSF) Germany",
+    "summary": "Programa de seis meses em Berlim, de maio a outubro de 2027, para jornalistas de países com restrições à liberdade de imprensa e informação, com foco em segurança digital. Inclui treinamento, moradia, auxílio mensal, seguro, transporte local e apoio psicossocial. Inscrições até 15 de dezembro de 2026, às 12h CET.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "Jornalistas em atividade, freelancers ou funcionários, com pelo menos três anos de experiência, que atuem em veículos independentes e estejam sob risco significativo por causa do trabalho. É necessário falar inglês com fluência e demonstrar que poderá retornar ao país ou região de residência após o programa, inclusive para fins de visto.",
+    "deadline": "2026-12-15",
+    "deadlineStatus": "Prazo confirmado na fonte oficial: 15 de dezembro de 2026, às 12h CET.",
+    "status": "aberta",
+    "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
+    "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
+  },
+  {
     "id": "auto-af617f7cd9e07ba7",
     "title": "RSF Berlin Fellowship Program",
     "org": "Reporters Without Borders",
