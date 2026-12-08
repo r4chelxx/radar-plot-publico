@@ -4,7 +4,7 @@
 // it never grants publication approval.
 const fs=require('node:fs');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
-const {hasGenericToolIdentity}=require('./tool-publication-evidence');
+const {hasDocumentedToolFunction,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const {explicitOrganization,knownOrganizationForUrl,publisherName}=require('./build-editorial-record-drafts');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
@@ -67,12 +67,7 @@ function toolIdentity(c,title,docs){
  return structured||cranPackage||(!excluded.test(surface)&&/(software|tool|platform|application|library|framework|plugin|extension|programming language|statistical computing|ferramenta|plataforma|aplicativo|biblioteca|reverse image search|search by image|satellite imagery explorer)/i.test(surface));
 }
 function toolFunction(text,docs){
- if(/\b(?:reverse image search|search by image|find (?:similar )?(?:images|photos)|satellite imagery explorer)\b/i.test(text))return true;
- if(/explore,?\s*search,?\s*and\s+analy[sz]e.{0,120}\bsatellite imagery\b/i.test(text))return true;
- if(/\b(?:screen.scraping HTML|HTML parsing|parsing HTML|parse tree)\b/i.test(text))return true;
- if(/\b(?:browser automation tool|automates browsers|(?:headless )?graphics framework|javascript 3d library|create responsive graphics)\b/i.test(text))return true;
- const structured=docs.some(x=>{const type=flat(x['@type']).toLowerCase();return /softwareapplication|softwareproduct/.test(type)&&(x.featureList||x.applicationCategory||x.description)});
- return structured||/(data visualization|visuali[sz]a(?:tion|ção) de dados|create (?:interactive )?(?:maps|charts|dashboards)|build (?:interactive )?(?:maps|charts|dashboards)|mapping software|programming language|statistical computing|statistical analysis|data analytics|business intelligence|query language|geospatial analysis|spatial analysis|web scraping|scrape (?:websites|data)|data cleaning|data processing|data analysis|data matching|record linkage|text analysis|network analysis|design tool|design platform|collaborative design|prototype|vector graphics|illustration|visual development|interactive (?:maps|charts|dashboards)|dashboard|pdf(?: processing| extraction)?|machine learning|open source library|package for R|mapeamento interativo|análise geoespacial|visualização de dados|raspagem de dados|permite criar (?:mapas|gráficos|painéis)|lets users create|enables users to create|helps (?:you|users) (?:design|analy[sz]e|visuali[sz]e|create)|biblioteca (?:JavaScript|Python|R)|plataforma de análise)/i.test(text);
+ return hasDocumentedToolFunction([text,flat(docs)].filter(Boolean).join(' '));
 }
 function inferCategory(c,text,title){
  const url=String(c.url||'').toLowerCase();
@@ -215,7 +210,7 @@ function review(c,asOf=new Date()){
  }else if(category==='tools'){
   const d=ld.find(x=>/softwareapplication|softwareproduct|software/.test(x.type))?.data;
   checks.productSignal=!!d||toolIdentity(c,title,docs);
-  checks.function=!!(d?.applicationCategory||d?.featureList||d?.description)||toolFunction(text,docs);
+  checks.function=toolFunction(text,docs);
   const signInEndpoint=(()=>{try{return /\/(?:sign-?in|log-?in)(?:\/|$)/i.test(new URL(c.url||'https://invalid.local').pathname)}catch{return false}})();
   // A login route proves only that authentication exists, not that this is the product's access path or terms.
   checks.access=!signInEndpoint&&(!!(d?.offers||d?.operatingSystem)||/(free|open source|pricing|subscription|account|download|install|web app|browser|online|cloud|desktop|api|documentation|docs|github|cran|npm|python|trial|commercial|gratuito|licença|conta|preço|instala|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(text));
