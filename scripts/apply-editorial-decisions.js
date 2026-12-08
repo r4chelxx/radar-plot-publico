@@ -18,7 +18,7 @@ for(const kind of ['opportunities','datasets','tools'])for(const rec of ctx.wind
 const seen=new Set(),counts={};
 for(const d of decisions.decisions){
  if(!allowed.has(d.status)||!d.url||!d.reviewedBy||!/^\d{4}-\d{2}-\d{2}$/.test(d.reviewedAt||'')||!d.reason||d.reason.length<25)throw Error('Incomplete editorial decision: '+(d.url||'?'));
- const id=identity(d.url).id;
+ const id=d.historicalId?String(d.historicalId):identity(d.url).id;
  if(seen.has(id))throw Error('Duplicate editorial decision: '+d.url);
  seen.add(id);
  const lead=input.leads[id];
