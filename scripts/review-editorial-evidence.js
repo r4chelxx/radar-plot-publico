@@ -183,7 +183,8 @@ function review(c,asOf=new Date()){
   if(!checks.eligibility)missing.push('elegibilidade expressa na fonte');
  }else if(category==='datasets'){
   if(datasetIndex)missing.push('página de índice ou dicionário, não um recurso de dados');
-  const d=ld.find(x=>/dataset/.test(x.type))?.data;
+  const d=ld.find(x=>/dataset/.test(x.type))?.data
+   ||(/dataset/i.test(flat(a.structuredEvidence?.['@type']||''))?a.structuredEvidence:null);
   if(/\/indicator\//i.test(c.url||'')&&/^(?:world bank open data|open data|data catalog)$/i.test(title)&&!d?.name)missing.push('nome específico do indicador ausente na página inspecionada');
   const distribution=d?.distribution;
   const distributions=[].concat(distribution||[]).filter(x=>x&&typeof x==='object');
