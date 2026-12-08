@@ -7,7 +7,7 @@ try{
  fs.mkdirSync(path.join(root,'data'));fs.mkdirSync(path.join(root,'intake'));
  for(const category of ['opportunities','datasets','tools','changelog'])fs.writeFileSync(path.join(root,'data',category+'.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.'+category+'=[\n];\n');
  const candidate={id:'example-verified-tool',name:'Verified Example',kind:'research',url:'https://example.org/tool',desc:'A ferramenta auxilia pesquisas de dados por meio de consultas documentadas. Os resultados devem ser conferidos nas fontes originais antes da publicação.'};
- const manifest={approved:[{category:'tools',record:candidate,review:{decision:'approved',reviewedBy:'editorial-reviewer',reviewedAt:'2026-10-23',officialUrl:'https://example.org/tool',evidence:'Official product documentation reviewed and scope, access and limitations recorded.'}}]};
+ const manifest={approved:[{category:'tools',record:candidate,review:{decision:'approved',reviewedBy:'editorial-reviewer',reviewedAt:'2026-10-23',officialUrl:'https://example.org/tool',evidence:'Official product documentation confirms that users can query public datasets and inspect source links. Access, scope and limitations were recorded.'}}]};
  const input=path.join(root,'intake','approved-publications.json');
  fs.writeFileSync(input,JSON.stringify(manifest));
  const first=JSON.parse(run('publish-approved.js',input));assert.equal(first.published,1);
