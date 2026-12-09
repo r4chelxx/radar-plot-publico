@@ -7,10 +7,10 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
-      "title": "International aid disbursed to total education, UNICEF to Djibouti (USD million)"
+      "title": "Ajuda do UNICEF à educação — série 5.1.4_GHA.TOTA.AID.UNICEF"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education, UNICEF to Djibouti (USD million)."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação — série 5.1.4_GHA.TOTA.AID.UNICEF."
 }, 
 {
   "date": "2026-12-09",
