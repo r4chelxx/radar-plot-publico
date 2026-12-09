@@ -80,7 +80,7 @@ test('Gmail keeps hidden HTML button destinations and replays older parser check
   const first=await gmail.collect(fetcher,env);assert.equal(first.health[0].status,'ok');assert.equal(first.leads.length,2);assert.equal(reads,1);
   assert(first.leads.some(x=>x.url==='https://official.example/fellowship'));
   assert(!JSON.stringify(first).includes('<p>'));
-  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,5);
+  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,6);
   await gmail.collect(fetcher,env);assert.equal(reads,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
@@ -96,6 +96,21 @@ test('Gmail finds data and funding links behind generic buttons without promotin
   ['https://example.org/resource-2','Oportunidades de bolsas para jornalismo']
  ]);
  assert(leads.every(x=>x.editorialStatus==='unverified'));
+});
+
+test('Gmail prefers direct destinations and meaningful titles over newsletter tracking and page assets',()=>{
+ const body=[
+  '** European Cross-Border Grants (https://example.org/calls/2027)',
+  '[Investigative data visualization tool](https://example.org/project)',
+  '<head><link href="https://fonts.googleapis.com/css?family=News"></head>',
+  '<a href="https://us.list-manage.com/track/click?id=10">European Cross-Border Grants</a>',
+  '<a href="https://link.mail.beehiiv.com/ss/c/id">Investigative tools</a>',
+  '<h2>Jornalismo de dados e ferramentas</h2><a href="https://substack.com/redirect/example">Cancelar inscrição</a>'
+ ].join('\n');
+ assert.deepEqual(gmail.extract({subject:'Boletim',body}).map(x=>[x.title,x.url]),[
+  ['Investigative data visualization tool','https://example.org/project'],
+  ['European Cross-Border Grants','https://example.org/calls/2027']
+ ]);
 });
 
 test('Indexed LinkedIn extraction rejects unrelated URLs',()=>{const xml='<item><title>Journalism grant fellowship</title><link>https://www.linkedin.com/posts/example-grant</link></item><item><title>Journalism grant</title><link>https://example.org/grant</link></item>';const r=linkedin.extract(xml);assert.equal(r.length,1);assert.equal(r[0].category,'opportunities')});
@@ -281,7 +296,7 @@ test('Gmail unwraps opportunity links in Substack emails and names the item from
   assert.equal(r.leads[0].url,'https://www.faspe-ethics.org/how-to-apply');
   assert.match(r.leads[0].title,/FASPE abre inscri/);
   assert.equal(r.leads[0].editorialStatus,'unverified');
-  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,5);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,6);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 
