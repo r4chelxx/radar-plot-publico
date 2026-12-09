@@ -222,3 +222,21 @@ test('Pulitzer recovers a linked standalone grant on an official alternate direc
  assert.deepEqual(result.leads.filter(x=>x.sourceName==='Pulitzer Center').map(x=>x.url),
  ['https://pulitzercenter.org/transparency-governance-reporting-grants']);
 });
+
+test('Pulitzer uses inspected program endpoints when both directories fail',async()=>{
+ const result=await collect(async url=>{
+  const direct=url.endsWith('/data-journalism-grants');
+  const redirected=url.endsWith('/global-reporting-grants');
+  const blocked=url.includes('pulitzercenter.org')&&!direct&&!redirected;
+  return {ok:!blocked,status:blocked?403:200,url:redirected?'https://pulitzercenter.org/':url,
+   headers:new Headers({'content-type':'text/html'}),text:async()=>'<a href="/about">About us</a>'};
+ });
+ const leads=result.leads.filter(x=>x.sourceName==='Pulitzer Center');
+ assert.equal(leads.length,1);
+ assert.equal(leads[0].verificationStatus,'official-program-source');
+ assert.equal(leads[0].editorialStatus,'unverified');
+ const health=result.health.find(x=>x.source==='Pulitzer Center');
+ assert.equal(health.status,'fallback');
+ assert.equal(health.coverageStatus,'partial');
+ assert.equal(health.primaryHttpStatus,403);
+});
