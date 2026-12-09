@@ -44,3 +44,21 @@ test('unified intake runs on schedule or manual dispatch, not on code push',()=>
  assert.equal(yaml.includes(nl+'  workflow_dispatch:'+nl),true);
  assert.equal(yaml.includes(nl+'  schedule:'+nl),true);
 });
+
+test('the workflow passes newly discovered public leads to the actual inspection selector',()=>{
+ const vm=require('node:vm');
+ const {selectBacklog}=require('../scripts/select-historical-backlog');
+ const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');
+ const step=yaml.split('      - name: Inspect rotating editorial backlog')[1].split('      - name: Prepare editorial review sample')[0];
+ const js=step.split("node - <<'NODE'\n")[1].split('\n          NODE')[0];
+ const lead={url:'https://example.org/call',title:'Journalism Fellowship',category:'opportunities',classification:'needs-editorial-review'};
+ let triage;
+ vm.runInNewContext(js,{require:()=>({
+  readFileSync:()=>JSON.stringify({review:[lead,{...lead,classification:'catalog-match'}]}),
+  writeFileSync:(_,body)=>{triage=JSON.parse(body);}
+ }),console:{log(){}}});
+ const {selected}=selectBacklog(null,triage.leads,40);
+ assert.equal(selected.length,1);
+ assert.equal(selected[0].url,lead.url);
+ assert.equal(selected[0].origin,'new');
+});
