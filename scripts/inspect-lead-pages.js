@@ -7,8 +7,8 @@ const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const {extractEvidence}=require('./editorial-page-evidence');
+const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
-const input=JSON.parse(fs.readFileSync('intake/candidate-triage.json','utf8'));
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
 const googleNewsResolveLimit=Math.max(0,Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT||6));
 let googleNewsResolutionAttempts=0,googleNewsResolutionSuccesses=0,googleNewsResolutionFailures=0;
@@ -82,7 +82,8 @@ async function inspect(lead,options={}){
  const googleNewsUrl=Boolean(articleIdFromGoogleNewsUrl(lead.url));
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),googleNewsUrl?22000:9000);
  try{
-  const response=await fetch(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
+  const fetcher=options.fetcher||fetch;
+  const response=await fetcher(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
   const contentType=response.headers.get('content-type')||'';
   if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
   const html=(await response.text()).slice(0,120000);
@@ -91,13 +92,15 @@ async function inspect(lead,options={}){
   const metadata=metadataForLink(structuredMetadata,response.url||lead.url,lead.category)||metadataForLink(structuredMetadata,lead.url,lead.category)||null;
   const rawTitle=((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)||[])[1]||'');
  const metadataTitle=metadata?.title||rawTitle;
- const title=cleanTitle(metadataTitle,metadata?.organization||lead.source||'');
+ const indicatorCode=lead.category==='datasets'?worldBankIndicatorCode(response.url||lead.url):null;
+ const indicator=await enrichWorldBankIndicator(indicatorCode,decode(metadataTitle),pageEvidence,fetcher,controller.signal);
+ const title=indicator?.title||cleanTitle(metadataTitle,metadata?.organization||lead.source||'');
  const metaDescription=((html.match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']{1,1200})/i)||[])[1]||'').trim();
- const description=cleanText(metadata?.description||metaDescription||editorialText(html),1200);
+ const description=cleanText(indicator?.description||metadata?.description||metaDescription||editorialText(html),1200);
  const pageFacts=explicitPageFacts(html);
  const structuredFacts=structuredPageFacts(html);
  const facts={deadline:pageFacts.deadline||structuredFacts.deadline||null,eligibility:pageFacts.eligibility||structuredFacts.eligibility||null,eligibilityExplicit:Boolean(pageFacts.eligibility||structuredFacts.eligibility),organization:structuredFacts.organization||pageFacts.organization||metadata?.organization||null,status:pageFacts.status||structuredFacts.status||null};
- const structuredEvidence={...(metadata||{}),...structuredFacts,title:cleanTitle(metadata?.title||title,metadata?.organization||lead.source||''),description,...(facts.deadline?{deadline:facts.deadline}:{}),...(facts.eligibility?{eligibility:facts.eligibility,eligibilityExplicit:true}:{}),...(facts.organization?{organization:facts.organization}:{}),...(facts.status?{status:facts.status}:{})};
+ const structuredEvidence={...(metadata||{}),...structuredFacts,title:indicator?.title||cleanTitle(metadata?.title||title,metadata?.organization||lead.source||''),description,...(facts.deadline?{deadline:facts.deadline}:{}),...(facts.eligibility?{eligibility:facts.eligibility,eligibilityExplicit:true}:{}),...(facts.organization?{organization:facts.organization}:{}),...(facts.status?{status:facts.status}:{})};
  // Google News RSS links point to opaque wrappers. Resolve only a small,
  // run-limited sample, then inspect the publisher page under the same evidence gate.
  if(googleNewsUrl&&!options.followed){
@@ -108,7 +111,7 @@ async function inspect(lead,options={}){
     const primaryUrl=await resolveGoogleNewsLinkFromPage(lead.url,html,{signal:controller.signal});
     if(primaryUrl&&allowed(primaryUrl)&&primaryUrl!==lead.url){
      googleNewsResolutionSuccesses++;
-     const primary=await inspect({...lead,url:primaryUrl},{followed:true});
+     const primary=await inspect({...lead,url:primaryUrl},{...options,followed:true});
      const sourceEvidence=String(lead.sourceEvidence||'Google News RSS discovery only; publisher page remains unverified.')
       .replace('The exact article URL was not resolved; this is not verification.','Google News RSS metadata only; not verification.');
      return {...primary,discoveryUrl:lead.url,sourceResolution:{discoveryUrl:lead.url,primaryUrl,primaryFinalUrl:primary.finalUrl||primaryUrl,kind:'google-news-url-resolution'},sourceEvidence:sourceEvidence+' Resolved publisher page still requires independent evidence review.',providers:lead.providers};
@@ -125,10 +128,10 @@ async function inspect(lead,options={}){
  // Aggregator/listing pages are discovery surfaces, not sufficient evidence by
  // themselves. Follow one clearly labelled external official/application link
  // once, then use the primary page's facts for the draft.
- if(['opportunities','datasets','tools'].includes(lead.category)&&!options.followed){
+ if(['opportunities','datasets','tools'].includes(lead.category)&&!options.followed&&!indicatorCode){
   const primaryUrl=lead.category==='opportunities' ? officialOpportunityTarget(html,response.url||lead.url) : primaryResourceTarget(html,response.url||lead.url,lead.category);
   if(primaryUrl){
-   const primary=await inspect({...lead,url:primaryUrl},{followed:true});
+   const primary=await inspect({...lead,url:primaryUrl},{...options,followed:true});
    if(primary.pageStatus==='html-fetched'){
     return {...primary,discoveryUrl:lead.url,sourceResolution:{discoveryUrl:lead.url,primaryUrl,primaryFinalUrl:primary.finalUrl||primaryUrl,kind:lead.category},sourceEvidence:lead.sourceEvidence||'',providers:lead.providers};
    }
@@ -139,7 +142,8 @@ async function inspect(lead,options={}){
  }catch(e){return {...lead,pageStatus:'fetch-failed',error:String(e).slice(0,200),editoriallyVerified:false}}
  finally{clearTimeout(timer)}
 }
-(async()=>{
+async function main(){
+ const input=JSON.parse(fs.readFileSync('intake/candidate-triage.json','utf8'));
  const previous=fs.existsSync('intake/lead-history-previous.json')?JSON.parse(fs.readFileSync('intake/lead-history-previous.json','utf8')):null;
  const capacity=previous?auditCapacity(previous.leads):{limit,pressure:null,policy:'no-history'};
  const effectiveLimit=Math.min(limit,capacity.limit);
@@ -173,5 +177,8 @@ async function inspect(lead,options={}){
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);
  const resolutionHosts=resolutions.reduce((a,x)=>{try{const h=new URL(x.sourceResolution.primaryUrl).hostname;a[h]=(a[h]||0)+1}catch{}return a},{});
  console.log(JSON.stringify({inspected:results.length,htmlFetched,statusCounts,httpStatusCounts,degraded:out.degraded,inspectionStatus:health.status,successRate:health.successRate,officialResolutions:resolutions.length,resolutionHosts,googleNewsResolution:{attempted:googleNewsResolutionAttempts,resolved:googleNewsResolutionSuccesses,failed:googleNewsResolutionFailures,limit:googleNewsResolveLimit}}));
-})().catch(e=>{console.error(e);process.exitCode=1});
+}
+
+if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
+module.exports={inspect};
 

@@ -6,6 +6,8 @@ on:
       - 'tests/public-content-policy.test.js'
       - 'scripts/collect-web-leads.js'
       - 'scripts/inspect-lead-pages.js'
+      - 'scripts/world-bank-indicator-evidence.js'
+      - 'tests/primary-call-record.test.js'
       - 'scripts/google-news-link.js'
       - 'tests/google-news-link.test.js'
       - 'scripts/import-linkedin-public-posts.js'
@@ -338,6 +340,7 @@ jobs:
           cp scripts/google-news-link.js /tmp/google-news-link.js
           cp scripts/editorial-page-evidence.js /tmp/editorial-page-evidence.js
           cp scripts/primary-page-facts.js /tmp/primary-page-facts.js
+          cp scripts/world-bank-indicator-evidence.js /tmp/world-bank-indicator-evidence.js
           cp scripts/html-scripts.js /tmp/html-scripts.js
           cp scripts/editorial-text.js /tmp/editorial-text.js
           cp scripts/structured-lead-metadata.js /tmp/structured-lead-metadata.js
