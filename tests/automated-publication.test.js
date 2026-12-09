@@ -119,3 +119,20 @@ test('published opportunity IDs and URLs prevent duplicate automatic approvals w
  assert.equal(result.summary.automaticallyApproved,0);
  assert.equal(result.summary.skipped.duplicate,1);
 });
+
+test('a repository description may mention a reporting series without changing its software category',()=>{
+ const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
+ const url='https://github.com/documentedny-com/tiktok-content-reupload-tracker';
+ const title='GitHub - documentedny-com/tiktok-content-reupload-tracker: Tools used in a reporting series';
+ const description='Tools to track re-uploaded TikTok content, used in an investigative reporting series.';
+ const candidate={id:'repository',url,audit:{checkedAt,httpStatus:200,contentType:'text/html',finalUrl:url,pageTitle:title,pageDescription:description,
+  evidenceText:'The repository contains a video re-upload analysis pipeline. Requirements: Python 3.10. Setup: pip install -r requirements.txt. MIT License.'}};
+ const review={id:candidate.id,category:'tools',decision:'evidence_complete_for_record_draft',publicationReady:false,checks:{productSignal:true,function:true,access:true}};
+ const drafts=buildDrafts({candidates:[candidate]},{records:[review]},checkedAt);
+ assert.equal(drafts.drafts[0].recordDraft.kind,'Código em Python');
+ assert.equal(buildAutomaticPublications(drafts,{approved:[]},now).summary.automaticallyApproved,1);
+ const unsupported={...complete,evidence:{...complete.evidence,sourceExcerpt:'This data analysis tool generates interactive charts from government statistics.'}};
+ const rejected=buildAutomaticPublications({drafts:[unsupported]},{approved:[]},now);
+ assert.equal(rejected.summary.evidenceFailures['tool-access-evidence'],1);
+ assert.equal(rejected.reviewNeeded.records[0].reason,'tool-access-evidence');
+});

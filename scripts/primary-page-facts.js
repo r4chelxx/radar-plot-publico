@@ -79,7 +79,7 @@ function explicitPageFacts(html,now=new Date()){
   ||text.match(/\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.]{0,240}\b(?:podem|poderão|são elegíveis|estão habilitados)\b[^.]{0,120}/i);
  const eligibilityMatch=text.match(/(?:eligib(?:ility|le)|who\s+(?:can|may)\s+apply|who\s+is\s+eligible\s+to\s+apply|eligible\s+applicants?|elegibilidade|quem\s+pod(?:e|em)\s+(?:se\s+inscrever|participar)|open\s+to|available\s+to)([^.]{0,320})/i);
  const eligibilityAnswer=text.match(/\bquem\s+pod(?:e|em)\s+(?:se\s+inscrever|participar)\s*\?\s*([^.?!]{20,250})/i)?.[1];
- const restrictedAudience=text.match(/\b(?:categoria|bolsa|pr[eê]mio|edital)\b[^.!?]{0,75}\b(?:é|será)\s+exclusiv[oa]\s+para\s+([^.?!]{20,250})/i)?.[1];
+ const restrictedAudience=text.match(/\b(?:categoria|bolsa|pr[eê]mio|edital)\b[^.!?]{0,75}\s(?:é|será)\s+exclusiv[oa]\s+para\s+([^.?!]{20,250})/i)?.[1];
  const eligibility=restrictedAudience||eligibilityContext||eligibilityAnswer|| (eligibilityMatch&&/\b(?:for|open to|available to|eligible|eligibility|who|jornalistas?|repórteres?|redações?|pesquisadores?)\b/i.test(eligibilityMatch[0])?eligibilityMatch[0]:null);
  const organizationMatch=text.match(/\b(?:organized|organised|administered|hosted|offered|provided|published|produced|maintained|managed|funded|run|held)\s+by\s+((?:the\s+)?[\p{L}][\p{L}\d&.'’\-]*(?:\s+[\p{L}][\p{L}\d&.'’\-]*){1,6}?)(?=\s+(?:annually|since|for|in|on|to|which|that)\b|[,.!?]|$)/iu);
  const organizationCandidate=organizationMatch?.[1]?.trim().replace(/[.,!?;:]+$/,'')||null;

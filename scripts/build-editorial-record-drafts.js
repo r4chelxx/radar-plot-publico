@@ -275,10 +275,12 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
   }else{
    const data=structured(audit,/softwareapplication|softwareproduct|software/i);
-   const titleKind=pageTitle.split(/[-—–]/).slice(1).join(' ').trim()||null;
+   const repositoryTitle=/^github\s*[-–—]\s+[^/]+\/[^:]+:/i.test(pageTitle);
+   const titleKind=repositoryTitle?null:pageTitle.split(/\s+[-—–]\s+/).slice(1).join(' ').trim()||null;
    const sourceDescription=clean(data.description)||clean(audit.pageDescription)||(/javascript 3d library/i.test(pageTitle)?pageTitle:sentence(text,/\b(?:tool|software|application|library|platform|programming language|statistical computing|data analytics)\b/i));
    record.name=normalizeToolName(clean(data.name)||pageTitle,text,url);
-   record.kind=toolKind(text,data.applicationCategory,titleKind)
+   const repositoryKind=repositoryTitle&&/\bpython\s+\d/i.test(rawText)&&/\bpip install\b/i.test(rawText)?'Código em Python':null;
+   record.kind=toolKind(text,data.applicationCategory,titleKind)||repositoryKind
      || (/record\s*linkage|matching two|un-linked data|linkage toolkit/i.test(text)?'record linkage e correspondência de dados':'software para análise de dados');
    record.url=url;
    const checkedDate=new Date(audit.checkedAt||'');
