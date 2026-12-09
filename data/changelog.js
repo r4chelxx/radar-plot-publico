@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-08",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-08",
+  "items": [
+    {
+      "id": "auto-379648694a727739",
+      "title": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations."
+}, 
+{
+  "date": "2026-12-08",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-08",
   "items": [

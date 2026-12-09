@@ -1,5 +1,27 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
+{
+  "id": "auto-379648694a727739",
+  "name": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations",
+  "org": "ECMWF",
+  "territoryTier": "Outros",
+  "kind": "catalog",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Todos os dados da estação são obtidos diretamente dos Serviços Nacionais Europeus de Meteorologia e Hidrologia (NMHSs) ou de outras instituições detentoras de dados.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "NetCDF, NetCDF",
+  "period": "1950-01-01T00:00:00+00:00Z",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "All station data are sourced directly from the European National Meteorological and Hydrological Services (NMHSs) or other data holding institutions.",
+  "api": "https://cds.climate.copernicus.eu/api/retrieve/v1/processes/insitu-gridded-observations-europe",
+  "docs": "https://cds.climate.copernicus.eu/datasets/insitu-gridded-observations-europe?tab=overview",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-08",
+  "url": "https://cds.climate.copernicus.eu/datasets/insitu-gridded-observations-europe?tab=overview",
+  "description": "O E-OBS é um conjunto de dados observacionais de terra em grelha diária sobre a Europa, derivado de observações de estações in situ. As séries cronológicas combinadas da rede de estações do projecto European Climate Assessment & Dataset (ECA&D) constituem a base para os campos em grelha. Todos os dados da estação são obtidos diretamente dos Serviços Nacionais Europeus de Meteorologia e Hidrologia (NMHSs) ou de outras instituições detentoras de dados. Para um número considerável de países, o número de estações utilizadas é a rede nacional completa e, portanto, muito mais densa do que a rede de estações que é rotineiramente compartilhada entre NM"
+}, 
   {
     "id": "auto-83480c8cdaeeb15d",
     "name": "FII: Documentos: Informe Anual Estruturado",
