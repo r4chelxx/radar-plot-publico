@@ -271,3 +271,9 @@ test('a documented dataset can use a structured download without a file suffix',
  assert.equal(draft.recordDraft.format,format);
  assert.equal(draft.publicationReady,false);
 });
+
+test('normalizes known product names without using marketing copy or interface labels',()=>{
+ const {normalizeToolName}=require('../scripts/build-editorial-record-drafts');
+ assert.equal(normalizeToolName('Online investigation tool','','https://dnslytics.com/'),'DNSlytics');
+ assert.equal(normalizeToolName('Channel Search','','https://mattw.io/youtube-geofind/'),'MW Geofind — Channel Search');
+});

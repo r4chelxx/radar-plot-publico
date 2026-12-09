@@ -78,3 +78,9 @@ test('a mapping collective and its training programme are not published as softw
  const proof={evidence:'We have rebranded. We are now known as the Indigenous Mapping Collective. The Indigenous Mapping Workshop is only one part of our global collective. We provide training and connect members.'};
  assert.equal(hasGenericToolIdentity(record,proof),true);
 });
+
+test('the Onibaku article about four tools is not the identity of a single product',()=>{
+ const page={name:'How the UK public data tools work',url:'https://apps.onibaku.co.uk/uk-public-data/how-it-works/'};
+ assert.equal(hasGenericToolIdentity(page),true);
+ assert.equal(hasGenericToolIdentity({...page,url:'https://apify.com/onibaku/uk-food-hygiene-ratings'}),false);
+});

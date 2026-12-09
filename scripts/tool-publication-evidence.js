@@ -42,6 +42,11 @@ function hasDocumentedToolFunction(value) {
 function hasGenericToolIdentity(record, proof={}) {
   const title=String(record?.name||'').trim(), description=String(record?.desc||'');
   const context=[title,description,String(proof?.evidence||'')].join(' ');
+  // This article documents four distinct products. It has no product of its own.
+  try {
+    const url=new URL(record?.url);
+    if(url.hostname==='apps.onibaku.co.uk'&&/^\/uk-public-data\/how-it-works\/?$/i.test(url.pathname))return true;
+  } catch {}
   // Generic marketing descriptions and company profiles do not identify a product.
   const generic=/^(?:data visualization (?:and|&) report automation software|data visualization software|report automation software|software for data visualization|ferramenta de visualiza[cç][aã]o de dados)$/i.test(title);
   const company=/\b(?:is a software company that (?:offers|provides)|[eé] uma empresa de software que (?:oferece|fornece))\b/i.test(description);
