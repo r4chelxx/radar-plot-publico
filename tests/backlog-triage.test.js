@@ -170,3 +170,17 @@ test('localized award-only titles remain manual review',()=>{
   assert.equal(result.confidence,'manual-review-event-or-award',title);
  }
 });
+
+test('recovered publisher associations appear in the review report without counting wrapper HTML as publisher evidence',()=>{
+ const url='https://news.google.com/read/abc',publisher='https://publisher.example/grant';
+ const candidate={id:'link',url,title:'Journalism Grant',category:'opportunities',reviewPriority:'high',status:'pending',
+  audit:{httpStatus:200,contentType:'text/html',finalUrl:url}};
+ const reportData=report({candidates:[candidate]},{leads:{link:{sourceResolution:{discoveryUrl:url,primaryUrl:publisher}}}});
+ assert.equal(reportData.resolvedIndirect,1);
+ assert.equal(reportData.dailyReview[0].reviewUrl,publisher);
+ assert.equal(reportData.inspectedReview.length,0);
+});
+test('oldest pending leads lead the review list when priority and evidence are equal',()=>{
+ const items=['2026-12-01','2026-10-01'].map((firstSeen,i)=>({id:String(i),title:i?'Z grant':'A grant',firstSeen,url:'https://example.org/'+i,category:'opportunities',reviewPriority:'high',status:'pending'}));
+ assert.equal(report({candidates:items}).dailyReview[0].firstSeen,'2026-10-01');
+});
