@@ -142,7 +142,7 @@ async function inspect(lead,options={}){
 (async()=>{
  const previous=fs.existsSync('intake/lead-history-previous.json')?JSON.parse(fs.readFileSync('intake/lead-history-previous.json','utf8')):null;
  const capacity=previous?auditCapacity(previous.leads):{limit,pressure:null,policy:'no-history'};
- const effectiveLimit=Math.min(600,Math.max(limit,capacity.limit));
+ const effectiveLimit=Math.min(limit,capacity.limit);
  const retryPath='intake/review-retry-index.json';
  const retryIndex=fs.existsSync(retryPath)?require('./review-retry-index').validate(JSON.parse(fs.readFileSync(retryPath,'utf8'))):{items:[]};
  const retryIds=new Set(retryIndex.items.map(x=>x.id));
