@@ -135,4 +135,6 @@ test('a repository description may mention a reporting series without changing i
  const rejected=buildAutomaticPublications({drafts:[unsupported]},{approved:[]},now);
  assert.equal(rejected.summary.evidenceFailures['tool-access-evidence'],1);
  assert.equal(rejected.reviewNeeded.records[0].reason,'tool-access-evidence');
+ const {collect}=require('../scripts/review-retry-index');
+ assert.equal(collect(rejected.reviewNeeded).matched,1);
 });
