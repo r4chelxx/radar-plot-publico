@@ -168,6 +168,54 @@ test('Gmail retries transient per-user rate limits with exponential backoff',asy
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 
+test('Gmail quota errors preserve extracted leads and resume at the failed message',async()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),crypto=require('node:crypto');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-partial-'));
+ const cursor=path.join(dir,'cursor.json');
+ const env={RADAR_GMAIL_CLIENT_ID:'x',RADAR_GMAIL_CLIENT_SECRET:'y',RADAR_GMAIL_REFRESH_TOKEN:'z',RADAR_GMAIL_CURSOR_FILE:cursor,RADAR_GMAIL_RETRY_BASE_MS:'0'};
+ const reads=[];
+ let throttled=true,failFirst=false;
+ const fetcher=async url=>{
+  const address=new URL(url);
+  const ok=data=>({ok:true,json:async()=>data});
+  if(address.hostname==='oauth2.googleapis.com')return ok({access_token:'test'});
+  if(address.pathname.endsWith('/labels'))return ok({labels:[{id:'L',name:'Radar PLOT.'}]});
+  if(address.pathname.endsWith('/messages'))return ok({messages:[{id:'first'},{id:'second'}]});
+  const id=address.pathname.split('/').pop();
+  reads.push(id);
+  if(throttled&&(failFirst||id==='second'))return {
+   ok:false,status:403,headers:new Headers({'Retry-After':'120'}),
+   json:async()=>({error:{errors:[{reason:'rateLimitExceeded'}]}})
+  };
+  return ok({payload:{headers:[{name:'Subject',value:'Journalism grant'}]},snippet:'Journalism grant application https://example.org/'+id+'-grant'});
+ };
+ try{
+  failFirst=true;
+  const none=await gmail.collect(fetcher,env);
+  assert.equal(none.health[0].status,'error');
+  assert.equal(none.health[0].failureClass,'gmail-api-rate-limit');
+  assert.equal(none.health[0].operation,'read-message');
+  assert.equal(fs.existsSync(cursor),false);
+  assert.deepEqual(reads.splice(0),['first']);
+
+  failFirst=false;
+  const partial=await gmail.collect(fetcher,env);
+  assert.deepEqual(reads.splice(0),['first','second']);
+  assert.deepEqual(partial.leads.map(lead=>lead.url),['https://example.org/first-grant']);
+  assert.equal(partial.health[0].status,'ok');
+  assert.equal(partial.health[0].coverageStatus,'partial');
+  const saved=JSON.parse(fs.readFileSync(cursor));
+  assert.equal(saved.complete,false);
+  assert.deepEqual(saved.processedIdHashes,[crypto.createHash('sha256').update('first').digest('hex')]);
+
+  throttled=false;
+  const resumed=await gmail.collect(fetcher,env);
+  assert.deepEqual(reads,['second']);
+  assert.deepEqual(resumed.leads.map(lead=>lead.url),['https://example.org/second-grant']);
+  assert.equal(resumed.health[0].coverageStatus,'complete');
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
+
 test('Gmail resets a legacy exhausted checkpoint instead of reusing its stale page token',async()=>{
  const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-legacy-')),cursor=path.join(dir,'cursor.json');

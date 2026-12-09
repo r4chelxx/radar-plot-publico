@@ -74,6 +74,7 @@ function extract(message){
   seen.add(url);return true;
  }).map(item=>({url:canonical(item.raw),...(isSubstackRedirect(item.raw)?{redirectUrl:new URL(item.raw).toString()}:{}),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:'uncategorized',sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
 }
+const isGmailRateLimit=(status,reason)=>status===429||(status===403&&/^(?:rateLimitExceeded|userRateLimitExceeded)$/i.test(reason));
 const credentialKeys=['RADAR_GMAIL_CLIENT_ID','RADAR_GMAIL_CLIENT_SECRET','RADAR_GMAIL_REFRESH_TOKEN'];
 async function refreshAccessToken(fetcher,id,secret,refresh){
   const tokenResponse=await fetcher('https://oauth2.googleapis.com/token',{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},signal:AbortSignal.timeout(12000),body:new URLSearchParams({client_id:id,client_secret:secret,refresh_token:refresh,grant_type:'refresh_token'})});
@@ -111,20 +112,26 @@ async function collect(fetcher=fetch,env=process.env){
   const token=await refreshAccessToken(fetcher,id,secret,refresh);
   const retryBaseMs=Math.min(5000,Math.max(0,Number(env.RADAR_GMAIL_RETRY_BASE_MS||1000)));
   const api=async path=>{
+   const operation=path==='labels'?'list-labels':path.startsWith('messages?')?'list-messages':'read-message';
    for(let attempt=0;attempt<5;attempt++){
-    const r=await fetcher('https://gmail.googleapis.com/gmail/v1/users/me/'+path,{headers:{authorization:'Bearer '+token}});
+    let retryDeferred=false;
+    const r=await fetcher('https://gmail.googleapis.com/gmail/v1/users/me/'+path,{signal:AbortSignal.timeout(12000),headers:{authorization:'Bearer '+token}});
     if(r.ok)return r.json();
     const payload=await r.json().catch(()=>({}));
     const raw=payload.error?.errors?.[0]?.reason||payload.error?.status||payload.error?.message||'unknown';
     const reason=String(raw).replace(/[^a-z0-9_-]/gi,'').slice(0,60)||'unknown';
-    const retryable=r.status===429||r.status>=500||(r.status===403&&/rateLimitExceeded|userRateLimitExceeded|backendError/i.test(reason));
+    const retryable=isGmailRateLimit(r.status,reason)||r.status>=500||(r.status===403&&/^backendError$/i.test(reason));
     if(retryable&&attempt<4){
-     const header=Number(r.headers?.get?.('retry-after'));
-     const delay=Number.isFinite(header)&&header>0?Math.min(30000,header*1000):Math.min(30000,retryBaseMs*2**attempt);
-     if(delay>0)await new Promise(resolve=>setTimeout(resolve,delay));
-     continue;
+     const retryAfter=r.headers?.get?.('retry-after');
+     const serverDelay=retryAfter==null?NaN:/^\d+$/.test(retryAfter)?Number(retryAfter)*1000:Date.parse(retryAfter)-Date.now();
+     const delay=Math.max(Math.min(30000,retryBaseMs*2**attempt),Number.isFinite(serverDelay)?serverDelay:0);
+     if(delay<=30000){
+      if(delay>0)await new Promise(resolve=>setTimeout(resolve,delay));
+      continue;
+     }
+     retryDeferred=true;
     }
-    const failure=Error('Gmail API HTTP '+r.status+' '+reason);failure.gmailApiStatus=r.status;failure.gmailApiReason=reason;throw failure;
+    const failure=Error('Gmail API HTTP '+r.status+' '+reason);failure.gmailApiStatus=r.status;failure.gmailApiReason=reason;failure.gmailOperation=operation;failure.retryDeferred=retryDeferred;throw failure;
    }
   };
   // Label listing can itself hit Gmail's per-user quota. Fall back to Gmail's
@@ -136,12 +143,12 @@ async function collect(fetcher=fetch,env=process.env){
    found=(labels.labels||[]).find(x=>x.name===label);
    if(!found)throw Error('Gmail label not found');
   }catch(e){
-   if(e.gmailApiStatus===403&&/rateLimitExceeded|userRateLimitExceeded/i.test(e.gmailApiReason||'')){
+   if(e.gmailApiStatus===403&&isGmailRateLimit(e.gmailApiStatus,e.gmailApiReason)&&!e.retryDeferred){
     labelQuery='label:"'+label.replace(/\\/g,'\\\\').replace(/"/g,'\\"')+'"';
    }else throw e;
   }
   // Page through the label rather than silently truncating to the last seven days.
-  // Keep each run bounded; the cursor is saved only when the batch succeeds.
+  // A checkpoint only advances with candidates returned to the workflow.
   const cursorFile=env.RADAR_GMAIL_CURSOR_FILE||'intake/gmail-backfill-cursor.json';
   let cursor={pageToken:'',processed:0};
   try{cursor=JSON.parse(fs.readFileSync(cursorFile,'utf8'))}catch{}
@@ -158,40 +165,60 @@ async function collect(fetcher=fetch,env=process.env){
   const resetCheckpoint=Boolean(legacyExhausted||labelChanged||parserChanged);
   if(parserChanged||labelChanged)cursor={...cursor,pageToken:'',processedIdHashes:[],extractionVersion,labelName:label};
   const leads=[],seen=new Set(),processedIds=new Set(cursor.processedIdHashes||[]);let scanned=0,skippedAlready=0,pages=0,nextToken=(cursor.complete||resetCheckpoint)?'':(cursor.pageToken||'');
-  for(let page=0;page<maxPages;page++){
-   const params=new URLSearchParams({maxResults:String(pageSize)});
-   if(found)params.set('labelIds',found.id);else params.set('q',labelQuery);
-   if(nextToken)params.set('pageToken',nextToken);
-   const list=await api('messages?'+params);
-   pages++;
-   for(const m of list.messages||[]){
-   const messageHash=crypto.createHash('sha256').update(m.id).digest('hex');
-   if(processedIds.has(messageHash)){skippedAlready++;continue;}
-   const item=await api('messages/'+encodeURIComponent(m.id)+'?format=full');
-   processedIds.add(messageHash);scanned++;
-   saveCursor(nextToken,[...processedIds],false);
-   const subject=(item.payload?.headers||[]).find(x=>x.name.toLowerCase()==='subject')?.value||'';
-   const parts=[];const walk=p=>{if(p?.body?.data){try{parts.push(Buffer.from(p.body.data,'base64url').toString('utf8').slice(0,100000))}catch{}}for(const child of p?.parts||[])walk(child)};walk(item.payload);
-   // Keep href attributes until extract() has read the anchors. Email bodies
-   // remain in memory only; the public output contains sanitized lead URLs.
-   const body=parts.join(' ');
-   if(!allowed.test(subject+' '+(item.snippet||'')+' '+body))continue;
-   for(const candidate of extract({subject,snippet:item.snippet,body})){
-    let lead=candidate;
-    if(candidate.redirectUrl){
-     let destination=null;
-     try{destination=await resolveSubstackRedirect(candidate.redirectUrl,fetcher)}catch{}
-     lead={...candidate,url:destination||candidate.url};delete lead.redirectUrl;
+  let quotaFailure=null;
+  try{
+   for(let page=0;page<maxPages;page++){
+    const params=new URLSearchParams({maxResults:String(pageSize)});
+    if(found)params.set('labelIds',found.id);else params.set('q',labelQuery);
+    if(nextToken)params.set('pageToken',nextToken);
+    const list=await api('messages?'+params);
+    pages++;
+    for(const m of list.messages||[]){
+     const messageHash=crypto.createHash('sha256').update(m.id).digest('hex');
+     if(processedIds.has(messageHash)){skippedAlready++;continue;}
+     const item=await api('messages/'+encodeURIComponent(m.id)+'?format=full');
+     const subject=(item.payload?.headers||[]).find(x=>x.name.toLowerCase()==='subject')?.value||'';
+     const parts=[];
+     const walk=part=>{
+      if(part?.body?.data){try{parts.push(Buffer.from(part.body.data,'base64url').toString('utf8').slice(0,100000))}catch{}}
+      for(const child of part?.parts||[])walk(child);
+     };
+     walk(item.payload);
+     // Keep HTML anchors until extraction. Only sanitized URLs leave the collector.
+     const body=parts.join(' ');
+     if(allowed.test(subject+' '+(item.snippet||'')+' '+body)){
+      for(const candidate of extract({subject,snippet:item.snippet,body})){
+       let lead=candidate;
+       if(candidate.redirectUrl){
+        let destination=null;
+        try{destination=await resolveSubstackRedirect(candidate.redirectUrl,fetcher)}catch{}
+        lead={...candidate,url:destination||candidate.url};
+        delete lead.redirectUrl;
+       }
+       if(!seen.has(lead.url)){seen.add(lead.url);leads.push(lead)}
+      }
+     }
+     processedIds.add(messageHash);
+     scanned++;
     }
-    if(!seen.has(lead.url)){seen.add(lead.url);leads.push(lead)}
+    nextToken=list.nextPageToken||'';
+    if(!nextToken)break;
    }
-   }
-   nextToken=list.nextPageToken||'';
-   if(!nextToken)break;
+  }catch(error){
+   if(!scanned||!isGmailRateLimit(error.gmailApiStatus,error.gmailApiReason))throw error;
+   quotaFailure=error;
   }
-  saveCursor(nextToken,[...processedIds],!nextToken);
-  return {source:'gmail',leads,health:[{source:'Gmail Radar PLOT',status:'ok',items:leads.length,scanned,skippedAlready,checkpointIds:processedIds.size,pages,coverageStatus:nextToken?'partial':'complete',checkpoint:cursorFile,cursorReset:resetCheckpoint?'stale-or-legacy-checkpoint':null}]};
- }catch(e){const reason=String(e.message||e).replace(/[\r\n]/g,' ').slice(0,140);const diagnostics=e.oauthCode==='invalid_client'?{errorCode:'invalid_client',failureClass:'oauth-client-configuration',recommendedAction:'Reauthorize or replace the OAuth client ID/secret pair in the public repository.'}:e.oauthCode==='invalid_grant'?{errorCode:'invalid_grant',failureClass:'oauth-refresh-token',recommendedAction:'Generate a new refresh token for the same OAuth client and update the public repository secret.'}:e.gmailApiStatus===403&&e.gmailApiReason==='accessNotConfigured'?{errorCode:e.gmailApiReason,failureClass:'gmail-api-disabled',recommendedAction:'Enable Gmail API in the Google Cloud project that owns this OAuth client, then retry.'}:e.gmailApiStatus===403&&/insufficientPermissions|insufficient.*scope/i.test(e.gmailApiReason||'')?{errorCode:e.gmailApiReason,failureClass:'gmail-oauth-scope',recommendedAction:'Authorize the OAuth client with https://www.googleapis.com/auth/gmail.readonly and replace the refresh token.'}:e.gmailApiStatus===403?{errorCode:e.gmailApiReason,failureClass:'gmail-api-permission',recommendedAction:'Check Gmail API access, OAuth consent scopes, and whether the connected account permits read-only Gmail access.'}:{};return {source:'gmail',leads:[],health:[{...health,status:'error',reason,...diagnostics}]}}
+  const complete=!quotaFailure&&!nextToken;
+  saveCursor(nextToken,[...processedIds],complete);
+  return {source:'gmail',leads,health:[{
+   ...health,status:'ok',items:leads.length,scanned,skippedAlready,checkpointIds:processedIds.size,pages,
+   coverageStatus:complete?'complete':'partial',checkpoint:cursorFile,cursorReset:resetCheckpoint?'stale-or-legacy-checkpoint':null,
+   ...(quotaFailure?{
+    reason:quotaFailure.message,errorCode:quotaFailure.gmailApiReason,failureClass:'gmail-api-rate-limit',operation:quotaFailure.gmailOperation,
+    recommendedAction:'Resume from the saved cursor when Gmail API quota is available.'
+   }:{})
+  }]};
+ }catch(e){const reason=String(e.message||e).replace(/[\r\n]/g,' ').slice(0,140);const diagnostics=e.oauthCode==='invalid_client'?{errorCode:'invalid_client',failureClass:'oauth-client-configuration',recommendedAction:'Reauthorize or replace the OAuth client ID/secret pair in the public repository.'}:e.oauthCode==='invalid_grant'?{errorCode:'invalid_grant',failureClass:'oauth-refresh-token',recommendedAction:'Generate a new refresh token for the same OAuth client and update the public repository secret.'}:isGmailRateLimit(e.gmailApiStatus,e.gmailApiReason)?{errorCode:e.gmailApiReason,failureClass:'gmail-api-rate-limit',operation:e.gmailOperation,recommendedAction:'Check Gmail API quotas for the OAuth project and retry when quota is available.'}:e.gmailApiStatus===403&&e.gmailApiReason==='accessNotConfigured'?{errorCode:e.gmailApiReason,failureClass:'gmail-api-disabled',recommendedAction:'Enable Gmail API in the Google Cloud project that owns this OAuth client, then retry.'}:e.gmailApiStatus===403&&/insufficientPermissions|insufficient.*scope/i.test(e.gmailApiReason||'')?{errorCode:e.gmailApiReason,failureClass:'gmail-oauth-scope',recommendedAction:'Authorize the OAuth client with https://www.googleapis.com/auth/gmail.readonly and replace the refresh token.'}:e.gmailApiStatus===403?{errorCode:e.gmailApiReason,failureClass:'gmail-api-permission',recommendedAction:'Check Gmail API access, OAuth consent scopes, and whether the connected account permits read-only Gmail access.'}:{};return {source:'gmail',leads:[],health:[{...health,status:'error',reason,...diagnostics}]}}
 }
 if(require.main===module)collect().then(r=>{fs.mkdirSync('intake',{recursive:true});fs.writeFileSync('intake/gmail-discovery.json',JSON.stringify({source:r.source,leads:r.leads},null,2)+'\n');fs.writeFileSync('intake/gmail-health.json',JSON.stringify({health:r.health},null,2)+'\n');console.log(JSON.stringify({gmailCandidates:r.leads.length,health:r.health}));});
 module.exports={collect,probeGmail,extract,isSubstackRedirect,resolveSubstackRedirect};
