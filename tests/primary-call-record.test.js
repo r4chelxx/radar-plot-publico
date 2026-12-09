@@ -61,3 +61,28 @@ test('the audit defers Google News wrappers until a publisher was inspected',()=
  assert.equal(auditTarget({url:publisher}),publisher);
  assert.equal(auditTarget({url,audit:{httpStatus:403},sourceResolution:{discoveryUrl:url,primaryUrl:publisher}}),publisher);
 });
+
+test('queue audit extracts explicit primary-page facts without mixing in discovery text or links',async()=>{
+ const {inspect}=require('../scripts/audit-editorial-queue');
+ const url='https://official.example/call';
+ const html='<title>Climate Reporting Fellowship</title><main><p>Journalists worldwide can apply for this fellowship. Applications close January 31, 2099.</p></main>';
+ const result=await inspect({url,category:'opportunities',sourceEvidence:'The listing says the deadline is different.',
+  resourceLinks:[{url:'https://directory.example/another-program'}]},true,async()=>({
+   ok:true,status:200,url,headers:new Headers({'content-type':'text/html'}),text:async()=>html
+  }));
+ assert.equal(result.audit.structuredEvidence.deadline,'2099-01-31');
+ assert.equal(result.audit.structuredEvidence.eligibilityExplicit,true);
+ assert.ok(!result.audit.evidenceText.includes('listing says'));
+ assert.deepEqual(result.audit.resourceLinks,[]);
+});
+test('queue audit preserves transient HTTP status without parsing the blocked page',async()=>{
+ const {inspect}=require('../scripts/audit-editorial-queue');
+ const url='https://official.example/blocked';
+ const result=await inspect({url,sourceEvidence:'A listing claimed this was open'},true,async()=>({
+  ok:false,status:503,url,headers:new Headers({'content-type':'text/html'}),
+  text(){throw Error('body must not be read');}
+ }));
+ assert.equal(result.audit.httpStatus,503);
+ assert.equal(result.audit.result,'inconclusive');
+ assert.equal(result.audit.evidenceText,'');
+});

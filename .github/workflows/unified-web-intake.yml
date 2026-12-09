@@ -337,6 +337,7 @@ jobs:
           cp scripts/audit-editorial-queue.js /tmp/audit-editorial-queue.js
           cp scripts/google-news-link.js /tmp/google-news-link.js
           cp scripts/editorial-page-evidence.js /tmp/editorial-page-evidence.js
+          cp scripts/primary-page-facts.js /tmp/primary-page-facts.js
           cp scripts/html-scripts.js /tmp/html-scripts.js
           cp scripts/editorial-text.js /tmp/editorial-text.js
           cp scripts/structured-lead-metadata.js /tmp/structured-lead-metadata.js

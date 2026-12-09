@@ -4,6 +4,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {extractEvidence}=require('./editorial-page-evidence');
+const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const reportPath=process.argv[3]||'intake/editorial-queue-audit.json';
@@ -66,15 +67,22 @@ function primaryCallUrl(html,source){
  }
  return null;
 }
-async function inspect(item,followPrimary=true){
+async function inspect(item,followPrimary=true,fetcher=fetch){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
  try{
-  const res=await fetch(item.url,{redirect:'follow',signal:ctrl.signal,headers:{'user-agent':'Radar-PLOT-Queue-Audit/1.0','accept':'text/html,application/json;q=0.9,*/*;q=0.8'}});
+  const res=await fetcher(item.url,{redirect:'follow',signal:ctrl.signal,headers:{'user-agent':'Radar-PLOT-Queue-Audit/1.0','accept':'text/html,application/json;q=0.9,*/*;q=0.8'}});
   const type=res.headers.get('content-type')||'';
+  if(!res.ok){
+   try{await res.body?.cancel();}catch{/* Preserve the HTTP result. */}
+   const transient=[401,403,408,429].includes(res.status)||res.status>=500;
+   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,
+    finalUrl:res.url||item.url,contentType:type,evidenceText:'',structuredData:[],resourceLinks:[],
+    result:transient?'inconclusive':'unavailable',reason:'Fonte retornou HTTP '+res.status+'.'}};
+  }
   const body=await res.text(),html=body.slice(0,500000);
   const primary=followPrimary&&res.ok?primaryCallUrl(html,res.url):null;
   if(primary&&item.category==='opportunities'){
-   const resolved=await inspect({...item,url:primary,sourceEvidence:'',resourceLinks:[]},false);
+   const resolved=await inspect({...item,url:primary,sourceEvidence:'',resourceLinks:[]},false,fetcher);
    return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};
   }
   const metadata=metadataForLink(extractStructuredMetadata(html,res.url),res.url);
@@ -83,9 +91,7 @@ async function inspect(item,followPrimary=true){
   const pageEvidence=extractEvidence(html,res.url);
   const normalized=(title+' '+description+' '+item.url).toLowerCase();
   let result='needs_editorial_review',reason='Página acessível; categoria e recurso ainda exigem confirmação específica.';
-  if(res.status===404||res.status===410){result='unavailable';reason='Fonte retornou HTTP '+res.status+'.'}
-  else if(!res.ok){result=[401,403,429].includes(res.status)?'inconclusive':'unavailable';reason='Fonte retornou HTTP '+res.status+'.'}
-  else if(excludedPath.test(new URL(res.url).pathname)||badTitle.test(title)){result='likely_non_resource';reason='Página parece artigo, evento, perfil, navegação ou página genérica.'}
+  if(excludedPath.test(new URL(res.url).pathname)||badTitle.test(title)){result='likely_non_resource';reason='Página parece artigo, evento, perfil, navegação ou página genérica.'}
   else if(/text\/html/i.test(type)){
    const category=item.category||'uncategorized';
    const signals={
@@ -97,11 +103,12 @@ async function inspect(item,followPrimary=true){
    else if(!title||title.length<4){result='weak_page_metadata';reason='Página sem título/metadados utilizáveis.'}
   }else if(/application\/(?:json|ld\+json)|text\/csv|application\/(?:zip|octet-stream)/i.test(type)){result='data_resource_candidate';reason='A URL entrega conteúdo estruturado/binário; validar formato, escopo, licença e uso editorial.'}
   else{result='non_html_resource_candidate';reason='URL acessível com tipo '+type+'; validar função e categoria.'}
-  const inheritedLinks=Array.isArray(item.resourceLinks)?item.resourceLinks:[];
-  const resourceLinks=[...inheritedLinks,...(pageEvidence.resourceLinks||[])].filter((x,i,a)=>x?.url&&!a.slice(0,i).some(y=>y.url===x.url)).slice(0,40);
-  const evidenceText=[pageEvidence.evidenceText,item.sourceEvidence].filter(Boolean).join(' ').slice(0,120000);
-  return{...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,pageTitle:title,pageDescription:description,evidenceText,structuredData:pageEvidence.structuredData,tabularData:pageEvidence.tabularData,resourceLinks,result,reason}}
- }catch(e){return{...item,audit:{checkedAt:now.toISOString(),httpStatus:null,contentType:'',pageTitle:item.title||'',pageDescription:'',evidenceText:String(item.sourceEvidence||''),structuredData:[],resourceLinks:Array.isArray(item.resourceLinks)?item.resourceLinks:[],result:'inconclusive',reason:e.name==='AbortError'?'Timeout; tentar em auditoria futura.':'Falha de rede; tentar em auditoria futura.'}}}
+  const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
+  return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
+   pageTitle:title,pageDescription:description,evidenceText:pageEvidence.evidenceText,
+   structuredData:pageEvidence.structuredData,structuredEvidence,tabularData:pageEvidence.tabularData,
+   resourceLinks:pageEvidence.resourceLinks,result,reason}}
+ }catch(e){return{...item,audit:{checkedAt:now.toISOString(),httpStatus:null,contentType:'',pageTitle:item.title||'',pageDescription:'',evidenceText:'',structuredData:[],resourceLinks:[],result:'inconclusive',reason:e.name==='AbortError'?'Timeout; tentar em auditoria futura.':'Falha de rede; tentar em auditoria futura.'}}}
  finally{clearTimeout(timer)}
 }
 async function main(){
@@ -138,4 +145,4 @@ async function main(){
  console.log(JSON.stringify({checked:due.length,pending:pending.length,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={auditDue,selectAuditBatch,primaryCallUrl,auditTarget};
+module.exports={auditDue,selectAuditBatch,primaryCallUrl,auditTarget,inspect};
