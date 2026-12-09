@@ -5,6 +5,7 @@ const path=require('node:path');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
+const {inspectionUrl}=require('./lead-identity');
 const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
@@ -90,7 +91,7 @@ function primaryCallUrl(html,source){
 async function inspect(item,followPrimary=true,fetcher=fetch){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
  try{
-  const res=await fetcher(item.url,{redirect:'follow',signal:ctrl.signal,headers:{'user-agent':'Radar-PLOT-Queue-Audit/1.0','accept':'text/html,application/json;q=0.9,*/*;q=0.8'}});
+  const res=await fetcher(inspectionUrl(item.url),{redirect:'follow',signal:ctrl.signal,headers:{'user-agent':'Radar-PLOT-Queue-Audit/1.0','accept':'text/html,application/json;q=0.9,*/*;q=0.8'}});
   const type=res.headers.get('content-type')||'';
   if(!res.ok){
    try{await res.body?.cancel();}catch{/* Preserve the HTTP result. */}

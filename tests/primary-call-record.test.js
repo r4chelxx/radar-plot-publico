@@ -199,3 +199,20 @@ test('a dataset draft takes coverage from its selected collection rather than a 
  assert.equal(draft.recordDraft.coverage,'2020/..');
  assert.doesNotMatch(draft.recordDraft.geoUnit,/vulnerability|around the world/);
 });
+
+test('FAPESP inspections use the working URL while keeping the stored identity',async()=>{
+ const {identity}=require('../scripts/lead-identity');
+ const {inspect:inspectLead}=require('../scripts/inspect-lead-pages');
+ const {inspect:auditLead}=require('../scripts/audit-editorial-queue');
+ const url='https://oportunidades.fapesp.br/centro-de-ia-e-gestao-publica-cia-gp/9910';
+ const lead={...identity(url),category:'opportunities'};
+ const fetcher=async target=>{
+  assert.equal(target,url+'/');
+  const response=new Response('<title>FAPESP — Bolsa de Jornalismo Científico</title>',{headers:{'content-type':'text/html'}});
+  Object.defineProperty(response,'url',{value:target});
+  return response;
+ };
+ assert.equal(identity(url+'/').id,lead.id);
+ assert.equal((await inspectLead(lead,{fetcher})).finalUrl,url+'/');
+ assert.equal((await auditLead(lead,true,fetcher)).audit.finalUrl,url+'/');
+});

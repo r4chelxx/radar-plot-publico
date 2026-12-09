@@ -2,6 +2,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {cleanText,cleanTitle}=require('./editorial-text');
 const {officialOpportunityTarget}=require('./opportunity-primary-target');
+const {inspectionUrl}=require('./lead-identity');
 const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
@@ -83,7 +84,7 @@ async function inspect(lead,options={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),googleNewsUrl?22000:9000);
  try{
   const fetcher=options.fetcher||fetch;
-  const response=await fetcher(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
+  const response=await fetcher(inspectionUrl(lead.url),{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
   const contentType=response.headers.get('content-type')||'';
   if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
   const html=(await response.text()).slice(0,500000);

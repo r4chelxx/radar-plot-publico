@@ -23,4 +23,13 @@ function canonical(raw){
  return u.toString();
 }
 function identity(raw){const url=canonical(raw);return {url,id:crypto.createHash('sha256').update(url).digest('hex')};}
-module.exports={canonical,identity};
+function inspectionUrl(raw){
+ const url=new URL(raw);
+ const vacancy=(url.hostname==='oportunidades.fapesp.br'&&/^\/[^/]+\/\d+$/.test(url.pathname))
+  ||(url.hostname==='fapesp.br'&&/^\/oportunidades\/[^/]+\/\d+$/.test(url.pathname));
+ if(!vacancy)return raw;
+ // FAPESP's detail routes return 404 without the final slash. The persisted ID stays stable.
+ url.pathname+='/';
+ return url.href;
+}
+module.exports={canonical,identity,inspectionUrl};
