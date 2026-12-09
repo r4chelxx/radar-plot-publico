@@ -1,31 +1,96 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:25:40.467Z",
-  "sourceQueueUpdatedAt": "2026-12-09T19:24:58.551Z",
+  "generatedAt": "2026-12-09T22:01:09.394Z",
+  "sourceQueueUpdatedAt": "2026-12-09T22:00:35.246Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 16,
-    "drafts": 16,
+    "eligibleForDrafting": 5,
+    "drafts": 5,
     "byCategory": {
       "opportunities": 3,
-      "datasets": 12,
+      "datasets": 1,
       "tools": 1
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 1,
+      "opportunities": 3,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 1
+        "org": 3
       },
       "datasets": {},
       "tools": {}
     }
   },
   "drafts": [
+    {
+      "schemaVersion": 1,
+      "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.tableau.com/community/iron-viz",
+        "discoveryProviders": [
+          "Data Visualization Society"
+        ],
+        "pageTitle": "Iron Viz | 2027 Qualifiers Now Open",
+        "checkedAt": "2026-12-09T22:00:35.246Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-18",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Iron Viz | 2027 Qualifiers Now Open | Tableau Skip to content Submit your entry 1. Download Tableau Desktop You must create your visualization with Tableau Desktop. Download and install the free version, Tableau Desktop Public Edition. Download now 2. Create a Tableau Public profile Vizzes must be published on Tableau Public to be considered as valid contest entries. Create a profile 3. Tell a data story Find any data that’s relevant to the theme and start storytelling — it’s your time to shine! Prep your data 4. Send it Publish your work on Tableau Public and submit a link to your visualization by Monday, January 18, 2027 at 11:59 a.m. PT. Submit now While Tableau Data Apps aren’t eligible for Iron Viz submissions, get ready to put your Data Apps skills to the test in a big way in the future — stay tuned! Find your 'why.' It’s not just about winning or comparing your viz to others. Build something you love, challenge your skills, and try something new. There are countless reasons to enter—and the community has your back. You won’t regret it. CJ Mayes Tableau Visionary and Iron Viz Finalist, London, UK 2026 Food and drink View food and drink vizzes 2025 Entertainment View entertainment vizzes 2024 Love View love vizzes Browse the Iron Viz gallery Design Visual elements add meaning and understanding Interactivity and layout are user-friendly, instructed/specified, and purposeful Charts clearly present the data and contribute to the story Charts contain a title, summary, and/or caption Accessible design: colorblind/low vision (contrast) friendly palette, limited use of images to convey text, 12pt+ font size Analysis Viz topic aligns with contest theme Dataset and calculations appear to be accurate and clean Analysis illustrates profound insights grasped from visualizations Analysis supports the storytelling Analysis mostly produced within Tableau Analysis highlights a broad range of Tableau capabilities Storytelling Clear, engaging storytelling Story flows through visualizations and guides consumers from question to insight Visualizations and animations support the narrative Presents a unique idea or perspective The story’s complexities elevate the vizzes Storytelling captures and maintains interest from start to finish What is Iron Viz? Iron Viz is the world’s largest data visualization competition. Three worthy contestants will advance from the qualifier round to the stage at Tableau Conference 2027. The viz wizzes will compete LIVE in front of a global audience, racing the clock to tell a compelling and awe-inspiring story in 20 minutes using the same data set. What is the theme? And when is the submission deadline? This year’s Iron Viz Qualifier theme is Time . All qualifier submissions are due by Monday, January 18, 2027 at 11:59 a.m. PT. What are the terms of participation? Please review the Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules for the full terms and conditions including eligibility and restrictions, and note that all entries must be native Tableau workbooks (data apps are not permitted). Can I submit a Data App for Iron Viz? No. Tableau Data Apps are not permitted for the Iron Viz competition. All entries must be built natively in Tableau Desktop or Tableau Desktop Public Edition and published as a standard workbook to your Tableau Public profile. That said, we love seeing what you’re building! A new way to put those data apps skills to the test is in the works — stay tuned for updates. How many entries per person? Participation is limited to one entry per person. Can I use any data? Yes, you can use any data that’s interesting to you and germane to this year’s theme of time . See tips for how to prepare your data for submission. Am I required to make my dataset(s) or viz downloadable? Yes. In order for our judges to thoroughly review your workbook and calculations, you must keep workbook downloads enabled on Tableau Public. Who can I contact if I’m having issues with Tableau Public? Post in the #tableau-public channel in the Tableau Community Slack to get peer advice or email public@tableau.com. How is the winner chosen? A panel of volunteer community judges will evaluate all submissions based on the following criteria: Design Storytelling Analysis Analysis will be the tiebreaker in case two vizzes have the same overall score. Should the Analysis score also be tied, the judges will make a final decision. Why isn’t my country included in the list of eligible countries for participation? Country eligibility is governed by local contest laws and U.S. trade regulations, which restrict us from awarding prizes in certain jurisdictions. How is the Iron Viz: Student Edition different from Iron Viz? Iron Viz: Student Edition is now integrated into the main Global Qualifiers as a Top-Scoring Student recognition category. Students compete under the exact same rules and self-sourced data requirements as everyone else, and are eligible if they meet the Official Contest Rules and are enrolled at an accredited higher-education institution. Submit your entry Install Tableau Desktop Free Edition",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://www.tableau.com/products/public/download",
+            "label": "Get Tableau for free"
+          },
+          {
+            "url": "https://www.tableau.com/products/public/download",
+            "label": "Download now"
+          },
+          {
+            "url": "https://www.tableau.com/products/public/download",
+            "label": "Install Tableau Desktop Free Edition"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+        "title": "Iron Viz | 2027 Qualifiers Now Open",
+        "org": null,
+        "summary": "The 2027 Iron Viz Qualifiers have officially begun. Submit your time-themed viz to enter in the world’s largest data visualization competition.",
+        "type": "contest",
+        "scope": "Submit now While Tableau Data Apps aren’t eligible for Iron Viz submissions, get ready to put your Data Apps skills to the test in a big way in the future — stay tuned! Create a Tableau Public profile Vizzes must be published on Tableau Public to be considered as valid contest entries. Please review the Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules for the full terms and conditions including eligibility and restrictions, and note that all entries must be native Tableau workbooks (data apps are not permitted). All entries must be built natively in Tableau Desktop or Tableau Desktop Public Edition and published as a standard workbook to your Tableau Public profile. Why isn’t my country included in the list of eligible countries for participation?",
+        "themes": [
+          "Oportunidades editoriais"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-18",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.tableau.com/community/iron-viz",
+        "apply": "https://www.tableau.com/community/iron-viz"
+      },
+      "missingFields": [
+        "org"
+      ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
     {
       "schemaVersion": 1,
       "id": "670bb6cae84bed784dfcd790ce0fe307d1674563c17ca4d45d2be59a6a65ab05",
@@ -192,1104 +257,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "4d757df7a9827e2250568684170bacf369315c9109e6c8e0ce7662b2541a184b",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://gfmd.info/fundings/agile-community-journalism-projects/",
-        "discoveryProviders": [
-          "GFMD funding"
-        ],
-        "pageTitle": "AGILE Community Journalism Projects",
-        "checkedAt": "2026-12-09T19:24:54.179Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-02-28",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "AGILE Community Journalism Projects - GFMD « Back to all Fundings AGILE Community Journalism Projects Organisation: Canal France International (CFI) Status: Open Type: Grant Theme: Media support Funding Size: Up to €15,000 Deadline: 28/02/2027 Funded by the European Union under the AGILE project and implemented by CFI – the French Media Development Agency, the programme provides grants of up to €15,000 for projects that strengthen community journalism, civic participation, and inclusive discourse. In addition to grant funding, successful applicants receive editorial mentoring, technical guidance, and capacity-building support throughout project implementation. Eligibility Eligible applicants must be legally registered organisations. Projects must be implemented in one or more eligible countries; projects must begin no earlier than 1 October 2026 and end no later than 30 September 2027; the implementation period must not exceed six months. At least one project team member must have successfully completed the AGILE Community Journalism Training before the grant agreement is signed. Applicants must choose either Community Journalism Projects or Collaborative Reporting — they cannot apply to both funding calls. Eligible countries span Africa, Asia, and the Americas across 32 countries within the AGILE project’s geographic scope Requirements Applicants must have a completed application form with project proposal and detailed budget estimate Legal registration documents and bank account details must be available Projects should contribute to community journalism, civic participation, and inclusive discourse. fundsforngos Applications accepted in English or French How to Apply Submit applications through CFI’s official call for applications portal before 28 February 2027. Apply here. For more information, please visit this page . For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter Sign Up Search Search for: This website uses cookies. By continuing to use the website you consent to the use and storage of cookies on your device. You are using an outdated browser which can not show modern web content. We suggest you download Chrome or Firefox .",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "name": "AGILE Community Journalism Projects - GFMD",
-            "url": "https://gfmd.info/fundings/agile-community-journalism-projects/",
-            "datePublished": "2026-12-04T16:16:26+00:00"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://gfmd.info/h-content/uploads/2024/01/jti-baltic-states-representative-lithuania-latvia-estonia-h-f-gfmd-11.png",
-            "contentUrl": "https://gfmd.info/h-content/uploads/2024/01/jti-baltic-states-representative-lithuania-latvia-estonia-h-f-gfmd-11.png"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "GFMD",
-            "description": "Global Forum for Media Development",
-            "url": "https://gfmd.info/"
-          },
-          {
-            "@type": "Organization",
-            "name": "Global Forum for Media Development",
-            "url": "https://gfmd.info/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "4d757df7a9827e2250568684170bacf369315c9109e6c8e0ce7662b2541a184b",
-        "title": "AGILE Community Journalism Projects",
-        "org": "Global Forum for Media Development",
-        "summary": "Funded by the European Union under the AGILE project and implemented by CFI – the French Media Development Agency, the programme provides grants of up to €15,000 for projects that strengthen community journalism, civic participation, and inclusive discourse. In addition to grant funding, successful applicants receive editorial mentoring, technical guidance, and capacity-building support throughout project […]",
-        "type": "Grant",
-        "scope": "Eligibility Eligible applicants must be legally registered organisations. Projects must be implemented in one or more eligible countries; projects must begin no earlier than 1 October 2026 and end no later than 30 September 2027; the implementation period must not exceed six months. Eligible countries span Africa, Asia, and the Americas across 32 countries within the AGILE project’s geographic scope Requirements Applicants must have a completed application form with project proposal and detailed budget estimate Legal registration documents and bank account details must be available Projects should contribute to community journalism, civic participation, and inclusive discourse.",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-02-28",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://gfmd.info/fundings/agile-community-journalism-projects/",
-        "apply": "https://gfmd.info/fundings/agile-community-journalism-projects/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
-        "discoveryProviders": [
-          "GFMD funding"
-        ],
-        "pageTitle": "Sustainable Media for Democracy (SM4D)",
-        "checkedAt": "2026-12-09T19:24:54.474Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-02-11",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Sustainable Media for Democracy (SM4D) - GFMD « Back to all Fundings Sustainable Media for Democracy (SM4D) Organisation: Journalismfund Europe Status: Open Type: Grant Theme: Media support Funding Size: €812,500 total available Deadline: 11/02/2027 The Sustainable Media for Democracy Grant Program, launched by Journalismfund Europe alongside International Media Support and Reporters Without Borders, seeks to bolster a diverse and vibrant media landscape across Europe. The programme provides financial support to local, regional, community, and investigative media outlets that operate in “news deserts” or areas where media pluralism is under strain. The programme is backed by the European Union and the Limelight Foundation and runs from 2026 to 2028. Eligibility Legal entities with a registered seat in EU27 countries, Iceland, Norway, Liechtenstein, Albania, Bosnia and Herzegovina, Montenegro, North Macedonia, and Serbia are eligible to apply. Projects that support local and regional media, community media, investigative journalism, and public interest news in “news deserts” are eligible. Media outlets must be small corporate legal entities officially incorporated at least one year before the application deadline of the grant call. Media outlets should already have made journalistic content available to the general public before 1 January 2024. Training organisations cannot apply for this grant. Requirements Project proposal must have a focus on innovation, business sustainability, or audience engagement Projects must provide evidence of operation in a “news desert” or area with strained media pluralism Projects must enhance media pluralism and diversity. How to Apply Submit the application through the Journalismfund Europe application portal before 11 February 2027 at 13:00 CET. Each call provides a total of €812,500 to be distributed among the supported projects. Apply here . For more information, please visit this page. For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter Sign Up Search Search for: This website uses cookies. By continuing to use the website you consent to the use and storage of cookies on your device. You are using an outdated browser which can not show modern web content. We suggest you download Chrome or Firefox .",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "name": "Sustainable Media for Democracy (SM4D) - GFMD",
-            "url": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
-            "datePublished": "2026-12-04T16:22:48+00:00"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://gfmd.info/h-content/uploads/2024/01/jti-baltic-states-representative-lithuania-latvia-estonia-h-f-gfmd-11.png",
-            "contentUrl": "https://gfmd.info/h-content/uploads/2024/01/jti-baltic-states-representative-lithuania-latvia-estonia-h-f-gfmd-11.png"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "GFMD",
-            "description": "Global Forum for Media Development",
-            "url": "https://gfmd.info/"
-          },
-          {
-            "@type": "Organization",
-            "name": "Global Forum for Media Development",
-            "url": "https://gfmd.info/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
-        "title": "Sustainable Media for Democracy (SM4D)",
-        "org": "Global Forum for Media Development",
-        "summary": "The Sustainable Media for Democracy Grant Program, launched by Journalismfund Europe alongside International Media Support and Reporters Without Borders, seeks to bolster a diverse and vibrant media landscape across Europe. The programme provides financial support to local, regional, community, and investigative media outlets that operate in “news deserts” or areas where media pluralism is under […]",
-        "type": "Grant",
-        "scope": "Eligibility Legal entities with a registered seat in EU27 countries, Iceland, Norway, Liechtenstein, Albania, Bosnia and Herzegovina, Montenegro, North Macedonia, and Serbia are eligible to apply. Media outlets must be small corporate legal entities officially incorporated at least one year before the application deadline of the grant call.",
-        "themes": [
-          "Oportunidades editoriais"
-        ],
-        "fit": 7,
-        "deadline": "2027-02-11",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
-        "apply": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.3_KHM.TOTA.AID.GPE",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cambodia; períodos observados: 2012 Target, 2011 Target, 2011. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Cambodia; períodos observados: 2012 Target, 2011 Target, 2011. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2012 Target, 2011 Target, 2011",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_KHM.TOTA.AID.GPE?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_KHM.TOTA.AID.GPE?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.3_KHM.TOTA.AID.GPE%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
-        "name": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2012 Target, 2011 Target, 2011. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2011",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_KHM.TOTA.AID.GPE?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.3_KHM.TOTA.AID.GPE",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.3_KHM.TOTA.AID.GPE",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.3_DJI.TOTA.AID.AFD",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, AFD to Djibouti (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, AFD to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Djibouti; períodos observados: 2013 Target, 2012, 2011. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, AFD to Djibouti (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Djibouti; períodos observados: 2013 Target, 2012, 2011. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012, 2011",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_DJI.TOTA.AID.AFD?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_DJI.TOTA.AID.AFD?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.3_DJI.TOTA.AID.AFD%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
-        "name": "International aid disbursed to total education, AFD to Djibouti (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Djibouti; períodos observados: 2013 Target, 2012, 2011. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012, 2011",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_DJI.TOTA.AID.AFD?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.3_DJI.TOTA.AID.AFD",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.3_DJI.TOTA.AID.AFD",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.3_CMR.TOTA.AID.FR",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cameroon; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Cameroon; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_CMR.TOTA.AID.FR?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_CMR.TOTA.AID.FR?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.3_CMR.TOTA.AID.FR%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
-        "name": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_CMR.TOTA.AID.FR?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.3_CMR.TOTA.AID.FR",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.3_CMR.TOTA.AID.FR",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.3_MDG.TOTA.AID.FR",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Madagascar; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Madagascar; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MDG.TOTA.AID.FR?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MDG.TOTA.AID.FR?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.3_MDG.TOTA.AID.FR%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
-        "name": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Madagascar; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MDG.TOTA.AID.FR?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.3_MDG.TOTA.AID.FR",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.3_MDG.TOTA.AID.FR",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.3_MWI.TOTA.AID.DFID",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, DFID to Malawi (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, DFID to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, DFID to Malawi (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MWI.TOTA.AID.DFID?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MWI.TOTA.AID.DFID?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.3_MWI.TOTA.AID.DFID%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
-        "name": "International aid disbursed to total education, DFID to Malawi (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MWI.TOTA.AID.DFID?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.3_MWI.TOTA.AID.DFID",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.3_MWI.TOTA.AID.DFID",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_GIN.TOTA.AID.ADPP.GPE%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
-        "name": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_AFG.TOTA.AID.DEU",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Germany to Afghanistan (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Germany to Afghanistan (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Afghanistan; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Germany to Afghanistan (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Afghanistan; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_AFG.TOTA.AID.DEU?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_AFG.TOTA.AID.DEU?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_AFG.TOTA.AID.DEU%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
-        "name": "International aid disbursed to total education, Germany to Afghanistan (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Afghanistan; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_AFG.TOTA.AID.DEU?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_AFG.TOTA.AID.DEU",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.4_AFG.TOTA.AID.DEU",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_GEO.TOTA.AID.WB",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, World Bank to Georgia (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, World Bank to Georgia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Georgia; períodos observados: 2010 Target, 2010. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, World Bank to Georgia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Georgia; períodos observados: 2010 Target, 2010. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010 Target, 2010",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GEO.TOTA.AID.WB?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GEO.TOTA.AID.WB?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_GEO.TOTA.AID.WB%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
-        "name": "International aid disbursed to total education, World Bank to Georgia (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Georgia; períodos observados: 2010 Target, 2010. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010 Target, 2010",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GEO.TOTA.AID.WB?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_GEO.TOTA.AID.WB",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.4_GEO.TOTA.AID.WB",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_KHM.TOTA.AID.EC",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, European Commission to Cambodia (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, European Commission to Cambodia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cambodia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, European Commission to Cambodia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Cambodia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_KHM.TOTA.AID.EC?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_KHM.TOTA.AID.EC?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_KHM.TOTA.AID.EC%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
-        "name": "International aid disbursed to total education, European Commission to Cambodia (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_KHM.TOTA.AID.EC?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_KHM.TOTA.AID.EC",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.4_KHM.TOTA.AID.EC",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.3_MRT.TOTA.AID.SP",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Mauritania; períodos observados: 2011, 2010. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Mauritania; períodos observados: 2011, 2010. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2011, 2010",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MRT.TOTA.AID.SP?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MRT.TOTA.AID.SP?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.3_MRT.TOTA.AID.SP%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
-        "name": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Mauritania; períodos observados: 2011, 2010. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2011, 2010",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MRT.TOTA.AID.SP?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.3_MRT.TOTA.AID.SP",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.3_MRT.TOTA.AID.SP",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_CIV.TOTA.AID.ISDB",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cote d'Ivoire; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Cote d'Ivoire; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_CIV.TOTA.AID.ISDB?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_CIV.TOTA.AID.ISDB?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_CIV.TOTA.AID.ISDB%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
-        "name": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Cote d'Ivoire; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_CIV.TOTA.AID.ISDB?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_CIV.TOTA.AID.ISDB",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-09",
-        "url": "https://data.worldbank.org/indicator/5.1.4_CIV.TOTA.AID.ISDB",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
       "category": "datasets",
       "status": "draft_only",
@@ -1371,6 +338,59 @@
         "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
       },
       "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+        "discoveryProviders": [
+          "Opportunity Desk"
+        ],
+        "pageTitle": "Alicia C. Shepard Legacy Fellowship - IWMF",
+        "checkedAt": "2026-12-09T22:00:35.246Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-11",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Alicia C. Shepard Legacy Fellowship - IWMF Skip to main content Apply by January 11, 2027! Alicia C. Shepard Legacy Fellowship The Alicia C. Shepard Legacy Fellowship, named after the late journalist and author, supports journalists pursuing ambitious storytelling that challenges conventional narratives, career-building professional development, and opportunities promoting diversity in journalism. Applications for the 2027 fellowship are open through January 11, 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winning journalist, author, educator, and mentor, she devoted her career to examining how journalism serves the public—and how it could do better. As NPR’s ombudsman, media critic, and author, Lisa explored questions of fairness, accuracy, accountability, and the people and institutions behind journalism’s defining moments. She was equally passionate about mentoring the next generation of journalists. For more than a decade, Lisa mentored students through the Washington Association of Black Journalists’ Urban Journalism Workshop, helping young journalists develop their reporting skills, confidence, and sense of purpose. She believed a stronger, more diverse news industry required both better journalism and greater opportunity for talented people to thrive. The Alicia C. Shepard Legacy Fellowship carries that commitment forward by supporting journalists who embody Lisa’s curiosity, courage, dignity, respect, passion, and a hefty dose of badassness to pursue meaningful work even when it is difficult or uncomfortable. Grants of up to $3,500 will be awarded to support reporting projects or professional development opportunities through a competitive application process. This opportunity is open to women and nonbinary journalists of all nationalities. We encourage applicants from underrepresented backgrounds, including socioeconomic, educational, and other diverse perspectives, to apply.",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+        "title": "Alicia C. Shepard Legacy Fellowship - IWMF",
+        "org": null,
+        "summary": "The Alicia C. Shepard Legacy Fellowship, named after the late journalist and author, supports journalists pursuing ambitious storytelling that challenges conventional narratives, career-building professional development, and opportunities promoting diversity in journalism.&#x0A;Applications for the 20...",
+        "type": "Fellowship",
+        "scope": "This opportunity is open to women and nonbinary journalists of all nationalities.",
+        "themes": [
+          "Gênero",
+          "Jornalismo"
+        ],
+        "fit": 5,
+        "deadline": "2027-01-11",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+        "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
+      },
+      "missingFields": [
+        "org"
+      ],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
