@@ -27,7 +27,7 @@ for(const item of evidenceResults){
    structuredData,structuredEvidence,tabularData,resourceLinks,sourceResolution}=item;
   evidenceById.set(id,{checkedAt,httpStatus,finalUrl,contentType,pageTitle,pageDescription,
    evidenceText,structuredData,structuredEvidence,tabularData,resourceLinks,sourceResolution,
-   result:'needs_editorial_review',reason:'Evidência da inspeção da fonte para revisão editorial.'});
+   evidenceOrigin:'primary-page',result:'needs_editorial_review',reason:'Evidência da inspeção da fonte para revisão editorial.'});
  }catch{}
 }
 // Public catalog membership is authoritative for publication status; reconcile the
@@ -110,9 +110,10 @@ for(const candidate of current.review||[]){
  const incomingLinks=Array.isArray(candidate.resourceLinks)?candidate.resourceLinks:[];
  const previousLinks=Array.isArray(old?.resourceLinks)?old.resourceLinks:[];
  const metadataChanged=JSON.stringify(incomingLinks)!==JSON.stringify(previousLinks)||String(candidate.sourceEvidence||'')!==String(old?.sourceEvidence||'')||String(candidate.verificationStatus||'')!==String(old?.verificationStatus||'');
+ const sameLink=old&&old.url===candidate.url;
  const proposedCategory=categoryFor(candidate);
  const category=proposedCategory!=='uncategorized'?proposedCategory:(historicalCategoryFor(candidate)||old?.category||'uncategorized');
- queue.set(candidate.id,{id:candidate.id,title:candidate.title,url:candidate.url,category,providers,resourceLinks:candidate.resourceLinks||old?.resourceLinks||[],sourceEvidence:String(candidate.sourceEvidence||old?.sourceEvidence||'').slice(0,1200),verificationStatus:candidate.verificationStatus||old?.verificationStatus||null,...(old?.audit&&old.url===candidate.url&&!metadataChanged?{audit:old.audit}:{}),firstSeen:old?.firstSeen||now,lastSeen:now,status:resolvedStatus(candidate)||old?.status||'pending',reviewPriority:candidate.reviewPriority||'normal'});
+ queue.set(candidate.id,{id:candidate.id,title:candidate.title,url:candidate.url,category,providers,resourceLinks:candidate.resourceLinks||old?.resourceLinks||[],sourceEvidence:String(candidate.sourceEvidence||old?.sourceEvidence||'').slice(0,1200),verificationStatus:candidate.verificationStatus||old?.verificationStatus||null,...(sameLink&&old.sourceResolution?{sourceResolution:old.sourceResolution}:{}),...(sameLink&&old.audit&&(!metadataChanged||old.audit.evidenceOrigin==='primary-page')?{audit:old.audit}:{}),firstSeen:old?.firstSeen||now,lastSeen:now,status:resolvedStatus(candidate)||old?.status||'pending',reviewPriority:candidate.reviewPriority||'normal'});
 }
 for(const [id,item] of queue){
  if(item.status==='pending'&&item.category==='opportunities'&&categoryFor(item)==='uncategorized')queue.set(id,{...item,category:'uncategorized'});

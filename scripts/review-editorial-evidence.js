@@ -6,7 +6,7 @@ const fs=require('node:fs');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {hasDocumentedToolFunction,hasGenericToolIdentity}=require('./tool-publication-evidence');
-const {explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern}=require('./build-editorial-record-drafts');
+const {explicitOrganization,knownOrganizationForUrl,publisherName,explicitApplicantScope,datasetDistributions,datasetFormatPattern}=require('./build-editorial-record-drafts');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
 
@@ -185,7 +185,7 @@ function review(c,asOf=new Date()){
   if(expiredExplicitDeadline)missing.push('prazo explícito da chamada já passou');
   const extractedEligibility=a.structuredEvidence?.eligibilityExplicit===true&&String(a.structuredEvidence.eligibility||'').trim().length>=20;
   const applicantCanApply=/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}\b(?:can|may)\s+(?:apply|enter|participate|submit)\b|\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}\b(?:podem|poderão)\s+(?:se candidatar|se inscrever|participar|enviar)\b/i.test(text);
-  checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|pueden postular|pueden participar|abiert[oa] a|ouvert(?:e)? aux|peuvent candidater)\b/i.test(text)||applicantCanApply||extractedEligibility;
+  checks.eligibility=/\b(eligib|eligible|eligibility|who can apply|who may apply|who is eligible to apply|who can enter|who can participate|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|pueden postular|pueden participar|abiert[oa] a|ouvert(?:e)? aux|peuvent candidater)\b/i.test(text)||applicantCanApply||extractedEligibility||Boolean(explicitApplicantScope(raw));
   if(/\b(?:applications?|submissions?|entries?)\b[^.!?]{0,120}\bclosed\b|inscri[cç][oõ]es\s+encerradas|(?:postulaciones|inscripciones)\s+cerradas|candidatures?\s+(?:closes?|ferm[eé]es?)/i.test(text))missing.push('chamada explicitamente encerrada');
   if(!checks.callSignal)missing.push('chamada de financiamento/bolsa identificável');
   // A separate rolling program in a page footer cannot reopen a call whose
@@ -198,7 +198,7 @@ function review(c,asOf=new Date()){
   const d=ld.find(x=>/dataset/.test(x.type))?.data
    ||(/dataset/i.test(flat(a.structuredEvidence?.['@type']||''))?a.structuredEvidence:null);
   if(/\/indicator\//i.test(c.url||'')&&/^(?:world bank open data|open data|data catalog)$/i.test(title)&&!d?.name)missing.push('nome específico do indicador ausente na página inspecionada');
-  const distributions=datasetDistributions(d).filter(item=>item.url);
+  const distributions=datasetDistributions(d,a.finalUrl||c.url).filter(item=>item.url);
   checks.datasetSignal=!!d||/(dataset|data catalog|open data|dados abertos|base de dados|microdata|microdados|data portal)/i.test(title+' '+text);
   const organizationText=[a.pageDescription||'',a.evidenceText||''].join(' ');
   checks.organization=!!(cleanDatasetValue(a.structuredEvidence?.organization)||publisherName(d||{})||explicitOrganization(organizationText)||knownOrganizationForUrl(a.finalUrl||c.url));

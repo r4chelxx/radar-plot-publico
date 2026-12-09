@@ -132,3 +132,20 @@ test('inspection evidence survives for historical pending leads without touching
   assert.equal(out.find(x=>x.id===destination.id).audit,undefined);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('rediscovery keeps a confirmed source and its original inspection date when listing metadata changes',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-rediscovered-source-'));
+ try{
+  const names=['quality','queue','history','decisions'].map(name=>path.join(dir,name+'.json'));
+  const original=identity('https://news.google.com/rss/articles/example');
+  const sourceResolution={discoveryUrl:original.url,primaryUrl:'https://publisher.example/real-call'};
+  const audit={checkedAt:'2026-12-08T10:00:00Z',httpStatus:200,evidenceOrigin:'primary-page',finalUrl:sourceResolution.primaryUrl};
+  fs.writeFileSync(names[0],JSON.stringify({review:[{...original,title:'Journalism Fellowship',sourceEvidence:'Updated listing',classification:'needs-editorial-review'}]}));
+  fs.writeFileSync(names[1],JSON.stringify({candidates:[{...original,sourceResolution,audit,status:'pending',firstSeen:'2026-10-01'}]}));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/merge-editorial-queue.js'),...names]);
+  const [item]=JSON.parse(fs.readFileSync(names[1])).candidates;
+  assert.deepEqual(item.sourceResolution,sourceResolution);
+  assert.deepEqual(item.audit,audit);
+  assert.equal(item.status,'pending');
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
