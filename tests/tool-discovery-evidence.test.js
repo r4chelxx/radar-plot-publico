@@ -4,7 +4,7 @@ const assert=require('node:assert/strict');
 const {reviewCandidate}=require('../scripts/review-editorial-evidence');
 const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
 const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
-const {hasDocumentedToolFunction,isEditorialPage}=require('../scripts/tool-publication-evidence');
+const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('../scripts/tool-publication-evidence');
 
 test('specific functions qualify a real tool, while a sign-in page alone does not',()=>{
  const checkedAt='2026-11-27T19:00:00.000Z';
@@ -49,5 +49,23 @@ test('a genuine software product is not rejected merely because its page mention
   const audit={pageTitle:'ChartMaker',pageDescription:'ChartMaker is a software tool to create interactive charts and maps.',evidenceText:'ChartMaker is a software tool to create interactive charts and maps. Download the application for free. Optional training courses and membership plans are available.',httpStatus:200,contentType:'text/html',checkedAt:new Date().toISOString(),structuredData:[{'@type':'SoftwareApplication',name:'ChartMaker',description:'Creates interactive charts and maps.',offers:{price:'0'}}]};
   const reviewed=reviewCandidate({id:'chartmaker',url,category,status:'pending',audit});
   assert.equal(reviewed.category,'tools',JSON.stringify(reviewed));assert.equal(reviewed.decision,'evidence_complete_for_record_draft',JSON.stringify(reviewed));
+ }
+});
+
+test('a newsroom article and a generic documentation heading cannot identify software products',()=>{
+ const checkedAt='2026-12-09T19:00:00.000Z';
+ const pages=[
+  {url:'https://cyberscoop.com/example-reporter-story/',name:'I used software to investigate a story'},
+  {url:'https://wordpress.org/documentation/',name:'Documentation'}
+ ];
+ const description='Software tools for data visualization and creating interactive graphs. Free online access and documentation.';
+ for(const page of pages){
+  assert(isEditorialPage(page)||hasGenericToolIdentity(page));
+  for(const category of ['tools','uncategorized']){
+   const audit={pageTitle:page.name,pageDescription:description,evidenceText:description,
+    finalUrl:page.url,httpStatus:200,contentType:'text/html',checkedAt,structuredData:[]};
+   const result=reviewCandidate({id:page.name,title:page.name,url:page.url,category,audit});
+   assert.equal(result.decision,'pending_more_evidence');
+  }
  }
 });

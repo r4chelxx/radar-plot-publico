@@ -13,6 +13,7 @@ function isEditorialPage(record, proof = {}) {
   try {
     const parsed = new URL(url);
     const path = decodeURIComponent(parsed.pathname);
+    if (/^(?:www\.)?cyberscoop\.com$/i.test(parsed.hostname) && /^\/[^/]+\/?$/.test(path)) return true;
     const bookEvidence = [record?.name, record?.desc, proof?.evidence].join(' ');
     if (/\/(?:book|books)\/?$/i.test(path) && /\b(?:this book|book introduces|preface|chapters|table of contents)\b/i.test(bookEvidence)) return true;
     if (editorialPath.test(decodeURIComponent(parsed.pathname)) || editorialReportRoute.test(decodeURIComponent(parsed.pathname))) return true;
@@ -48,7 +49,7 @@ function hasGenericToolIdentity(record, proof={}) {
     if(url.hostname==='apps.onibaku.co.uk'&&/^\/uk-public-data\/how-it-works\/?$/i.test(url.pathname))return true;
   } catch {}
   // Generic marketing descriptions and company profiles do not identify a product.
-  const generic=/^(?:data visualization (?:and|&) report automation software|data visualization software|report automation software|software for data visualization|ferramenta de visualiza[cç][aã]o de dados)$/i.test(title);
+  const generic=/^(?:documentation|docs|documenta[cç][aã]o|documentaci[oó]n|data visualization (?:and|&) report automation software|data visualization software|report automation software|software for data visualization|ferramenta de visualiza[cç][aã]o de dados)$/i.test(title);
   const company=/\b(?:is a software company that (?:offers|provides)|[eé] uma empresa de software que (?:oferece|fornece))\b/i.test(description);
   // A collective's workshops and membership describe an organization, not the software it teaches.
   const collective=/\b(?:collective|coletiv[oa])\b/i.test(context);

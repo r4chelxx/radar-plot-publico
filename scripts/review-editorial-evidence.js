@@ -5,7 +5,7 @@
 const fs=require('node:fs');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
-const {hasDocumentedToolFunction,hasGenericToolIdentity}=require('./tool-publication-evidence');
+const {hasDocumentedToolFunction,hasGenericToolIdentity,isEditorialPage}=require('./tool-publication-evidence');
 const {explicitOrganization,knownOrganizationForUrl,publisherName,explicitApplicantScope,datasetDistributions,datasetFormatPattern}=require('./build-editorial-record-drafts');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
@@ -44,7 +44,8 @@ const excludedToolUrl=/(?:creativeapplications\.net(?:\/|$)|propublica\.org\/dat
 const excludedToolContent=/\b(?:community of creative practitioners|critical making|published \d{2,}[,\d]* articles|membership plans?|research advisory|consulting services|course|training program|newsroom archive)\b/i;
 function toolIdentity(c,title,docs){
  const audit=c.audit||{},profileText=[c.title||'',audit.pageTitle||'',audit.pageDescription||'',audit.evidenceText||'',flat(docs)].join(' ');
- if(hasGenericToolIdentity({name:title,desc:profileText,url:audit.finalUrl||c.url},{evidence:profileText}))return false;
+ const identity={name:title,desc:profileText,url:audit.finalUrl||c.url};
+ if(hasGenericToolIdentity(identity)||isEditorialPage(identity))return false;
  if(jlabPublicationPage(c.url))return false;
  if(newsStoryPage(c)||editorialReportPage(c,title)||genericToolListing(c,title))return false;
  // A product mentioned inside a book, author profile or directory does not
