@@ -1,5 +1,23 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "auto-c16c21f90bf1589c",
+  "title": "The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK",
+  "org": "Global South Opportunities",
+  "summary": "The Guardian está convidando candidaturas para suas Bolsas de Meio-Carreira 2027, uma oportunidade emocionante para jornalistas experientes de sub-representados",
+  "type": "Fellowship",
+  "scope": "Link de Aplicação Oficial Jornalistas interessados e elegíveis podem acessar a vaga completa e enviar suas candidaturas através do site de recrutamento do Guardian. Compromisso com o Programa Os candidatos bem sucedidos devem estar disponíveis para a bolsa de dois anos completa e comprometer-se com as suas necessidades residenciais, incluindo o programa de 10 semanas em Oxford. Todos os documentos comprovativos devem ser combinados em um PDF ou documento antes da submissão.",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-01-03",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://www.globalsouthopportunities.com/2026/12/08/fellowship-349/",
+  "apply": "https://www.globalsouthopportunities.com/2026/12/08/fellowship-349/"
+}, 
   {
     "id": "auto-f69a2b7213eec40e",
     "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls",

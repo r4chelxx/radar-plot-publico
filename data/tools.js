@@ -1,6 +1,13 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "auto-7f7d6e8f4b9df18b",
+  "name": "Documentation",
+  "kind": "Datasette Charts",
+  "url": "https://charts.datasette.io/docs/",
+  "desc": "Sugere gráficos para qualquer tabela de Datasette, visualização ou consulta SQL, e permite que você construa o seu próprio."
+}, 
+{
   "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
   "name": "spaCy · Industrial-strength Natural Language Processing in Python",
   "kind": "strength Natural Language Processing in Python",
