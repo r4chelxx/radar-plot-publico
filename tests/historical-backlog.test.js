@@ -14,7 +14,7 @@ test('newly discovered opportunities are not starved by historical leads',()=>{
 test('inspection rotates without starving old backlog',()=>{
  const all=Array.from({length:230},(_,i)=>lead(i));
  const st=state(all),inspected=new Set();
- for(let day=0;day<16;day++){
+ for(let day=0;day<24;day++){
   const current=new Date(now.getTime()+day*86400000);
   const result=selectBacklog(st.leads?st:null,[],15,current);
   for(const item of result.selected){
@@ -162,4 +162,21 @@ test('fresh classification revives a historical uncategorized lead without erasi
  assert.equal(result.selected[0].title,'International Journalism Fellowship');
  assert.equal(result.selected[0].lastInspectedAt,historical.lastInspectedAt);
  assert.equal(result.selected[0].pageStatus,'fetch-failed');
+});
+
+test('a full category gives turns to new, historical first visits, and overdue rechecks',()=>{
+ const older=Array.from({length:18},(_,i)=>lead('old-'+i));
+ const due=Array.from({length:18},(_,i)=>lead('due-'+i,{lastInspectedAt:'2026-10-01'}));
+ const fresh=Array.from({length:18},(_,i)=>lead('fresh-'+i));
+ const result=selectBacklog(state([...older,...due]),fresh,15,now);
+ assert.equal(result.selected.filter(x=>x.origin==='new').length,5);
+ assert.equal(result.selected.filter(x=>x.origin==='historical'&&!x.lastInspectedAt).length,5);
+ assert.equal(result.selected.filter(x=>x.lastInspectedAt).length,5);
+});
+test('spare capacity never bypasses the recheck interval for successfully inspected pages',()=>{
+ const recent=lead('recent',{pageStatus:'html-fetched',lastInspectedAt:'2026-10-22'});
+ const result=selectBacklog(state([recent]),[],600,now,{rotate:true});
+ assert.equal(result.waiting,1);
+ assert.equal(result.eligibleReady,0);
+ assert.deepEqual(result.selected,[]);
 });

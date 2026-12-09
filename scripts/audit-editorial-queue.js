@@ -8,20 +8,40 @@ const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const reportPath=process.argv[3]||'intake/editorial-queue-audit.json';
 const maxItems=Math.min(250,Math.max(1,Number(process.env.RADAR_QUEUE_AUDIT_LIMIT||150)));
 const maxAgeDays=Math.max(1,Number(process.env.RADAR_QUEUE_AUDIT_MAX_AGE_DAYS||1));
-const now=new Date(),cutoff=now.getTime()-maxAgeDays*86400000;
+const now=new Date();
+const dayMs=86400000;
 
+function auditDue(item,nowMs,maxAgeDays){
+ const checked=Date.parse(item.audit?.checkedAt||'');
+ if(!Number.isFinite(checked))return true;
+ const status=item.audit?.httpStatus;
+ const cooldown=[404,410].includes(status)?14:item.audit?.result==='inconclusive'?3:1;
+ return nowMs-checked>=Math.max(maxAgeDays,cooldown)*dayMs;
+}
 function selectAuditBatch(items,limit=maxItems,priorityIds=new Set()){
- items=[...items].sort((a,b)=>Number(priorityIds.has(b.id))-Number(priorityIds.has(a.id)));
+ const lastService=item=>Date.parse(item.audit?.checkedAt||'')||Date.parse(item.firstSeen||'')||0;
+ const ordered=[...items].sort((a,b)=>lastService(a)-lastService(b));
  const selected=[],seen=new Set(),categories=['opportunities','datasets','tools'];
- // Reserve 20% of the audit window per catalog category, then fill by oldest age.
- const reserve=Math.max(1,Math.floor(limit*0.2));
- for(const category of categories){
-  for(const item of items.filter(x=>x.category===category).slice(0,reserve)){
-   if(selected.length>=limit)break;
-   if(!seen.has(item.id)){selected.push(item);seen.add(item.id);}
+ function take(pool,count){
+  for(const item of pool){
+   if(count<=0||selected.length>=limit)break;
+   if(seen.has(item.id))continue;
+   selected.push(item);
+   seen.add(item.id);
+   count--;
   }
  }
- for(const item of items){if(selected.length>=limit)break;if(!seen.has(item.id)){selected.push(item);seen.add(item.id);}}
+ // Reserve 20% for each category. Refresh drafts and official programs in
+ // at most one fifth of each reservation before returning to the oldest work.
+ const reserve=Math.max(1,Math.floor(limit*0.2));
+ for(const category of categories){
+  const pool=ordered.filter(item=>item.category===category);
+  const prioritized=pool.filter(item=>priorityIds.has(item.id));
+  const before=selected.length;
+  take(prioritized,Math.ceil(reserve*0.2));
+  take(pool,reserve-(selected.length-before));
+ }
+ take(ordered,limit-selected.length);
  return selected;
 }
 const excludedPath=/\/(?:blog|news|press|events?|conference|people|team|authors?|profiles?)\//i;
@@ -84,8 +104,7 @@ async function main(){
  const queue=JSON.parse(fs.readFileSync(queuePath,'utf8'));
  if(!Array.isArray(queue.candidates))throw Error('Queue requires candidates[]');
  const pending=queue.candidates.filter(x=>x.status==='pending'&&/^https:\/\//i.test(x.url||''));
- const dueCandidates=pending.filter(x=>x.verificationStatus==='official-web-search'&&x.audit?.result==='inconclusive'||!x.audit?.checkedAt||Date.parse(x.audit.checkedAt)<cutoff)
-  .sort((a,b)=>String(a.firstSeen||'').localeCompare(String(b.firstSeen||'')));
+ const dueCandidates=pending.filter(item=>auditDue(item,now.getTime(),maxAgeDays));
  const draftsPath=path.join(path.dirname(queuePath),'publication-drafts.json');
  const previousDrafts=fs.existsSync(draftsPath)?JSON.parse(fs.readFileSync(draftsPath,'utf8')).drafts||[]:[];
  const priorityIds=new Set([...previousDrafts.map(x=>x.id),...pending.filter(x=>x.verificationStatus==='official-program-source').map(x=>x.id)]);
@@ -101,4 +120,4 @@ async function main(){
  console.log(JSON.stringify({checked:due.length,pending:pending.length,remainingDue:report.remainingDue,counts}));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={selectAuditBatch,primaryCallUrl};
+module.exports={auditDue,selectAuditBatch,primaryCallUrl};

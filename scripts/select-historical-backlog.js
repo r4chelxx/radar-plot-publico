@@ -54,7 +54,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const category=retryCategories.get(x.id);
   return (!x.category||x.category==='uncategorized')&&['opportunities','datasets','tools'].includes(category)?{...x,category}:x;
  }).filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
-// First visit every historical lead; retries and recurring checks follow afterwards.
+ // Archived records use the most recent review or inspection as their recheck anchor.
  const inspectedAnchor=x=>{
   if(!isArchivedOpportunity(x))return x.lastInspectedAt;
   const timestamps=[x.reviewedAt,x.lastInspectedAt].map(v=>Date.parse(v||'')).filter(Number.isFinite);
@@ -98,25 +98,33 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const reserveIds=new Set(googleNewsReserve.map(x=>x.id));
  // Only the reserved wrappers consume the small resolver budget. The rest stay
  // in history and rotate on later runs without wasting HTML requests or slots.
- const excludedUnresolvedIds=new Set(actionable.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).map(x=>x.id));
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
  const translationRetry=eligibleReady.filter(retryDue).slice(0,Math.min(30,Math.max(1,Math.floor(cap/4))));
  const reservedFirst=cap>=18?[...new Map([...translationRetry,...googleNewsReserve].map(item=>[item.id,item])).values()].slice(0,cap):translationRetry;
- const selectedReady=balancedTake(eligibleReady,cap,reservedFirst);
- if(!options.rotate) return {selected:selectedReady,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:0};
- // Keep the inspection pipeline productive even while all remaining leads are
- // inside their recheck window: fill unused capacity with the oldest historical
- // candidates. This is evidence refresh only; it never bypasses approval gates.
- const selectedIds=new Set(selectedReady.map(x=>x.id));
- const rotation=actionable.filter(x=>!selectedIds.has(x.id)&&!excludedUnresolvedIds.has(x.id)&&(!retryIds.has(x.id)||retryDue(x))&&(!['http-error','fetch-failed'].includes(x.pageStatus)&&!isArchivedOpportunity(x)||ready.includes(x))).sort((a,b)=>
-  Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
-  categoryRank(a)-categoryRank(b)||
-  Number(Boolean(a.lastInspectedAt))-Number(Boolean(b.lastInspectedAt))||
-  indirect(a)-indirect(b)||
-  String(a.lastInspectedAt||a.firstSeen||'').localeCompare(String(b.lastInspectedAt||b.firstSeen||''))||
-  String(a.id).localeCompare(String(b.id)));
- const selected=selectedReady.concat(balancedTake(rotation,Math.max(0,cap-selectedReady.length)));
- return {selected,total:all.length,ready:ready.length,waiting:all.length-ready.length,rotation:Math.max(0,selected.length-selectedReady.length)};
+ const reservedIds=new Set(reservedFirst.map(item=>item.id));
+ const active=eligibleReady.filter(x=>!reservedIds.has(x.id)&&!isArchivedOpportunity(x));
+ // Give fresh links, old links awaiting their first visit, and due rechecks
+ // each a turn within every category. Unused shares go to the other groups.
+ const groupsByCategory=new Map();
+ for(const item of active){
+  if(!groupsByCategory.has(item.category))groupsByCategory.set(item.category,[[],[],[]]);
+  const cohort=item.origin==='new'?0:Number.isFinite(Date.parse(item.lastInspectedAt||''))?2:1;
+  groupsByCategory.get(item.category)[cohort].push(item);
+ }
+ const ordered=[];
+ for(const groups of groupsByCategory.values()){
+  for(let i=0;i<Math.max(...groups.map(group=>group.length));i++){
+   for(const group of groups)if(group[i])ordered.push(group[i]);
+  }
+ }
+ // Closed calls only use surplus slots, after active candidates are selected.
+ const selected=balancedTake(ordered,cap,reservedFirst);
+ const archived=eligibleReady.filter(isArchivedOpportunity);
+ selected.push(...archived.slice(0,cap-selected.length));
+ return {
+  selected,total:all.length,ready:ready.length,waiting:actionable.length-ready.length,
+  eligibleReady:eligibleReady.length,deferredWrappers:ready.length-eligibleReady.length,
+  excluded:all.length-actionable.length
+ };
 }
 module.exports={selectBacklog,recheckDays};
-

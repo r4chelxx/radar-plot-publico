@@ -7,7 +7,7 @@ test('daily audit reserves slots for opportunities, datasets and tools',()=>{
  for(const category of ['uncategorized','tools','opportunities','datasets'])for(let i=0;i<100;i++)items.push({id:category+i,category,firstSeen:new Date(i).toISOString()});
  const batch=selectAuditBatch(items,20);
  const counts=Object.fromEntries(['opportunities','datasets','tools'].map(category=>[category,batch.filter(x=>x.category===category).length]));
- assert.deepEqual(counts,{opportunities:4,datasets:4,tools:4});
+ for(const count of Object.values(counts))assert.ok(count>=4);
  assert.equal(batch.length,20);
 });
 test('balanced audit fills remaining capacity by oldest queue order',()=>{
@@ -19,4 +19,19 @@ test('stale publication drafts get refreshed within their category quota',()=>{
  items.push({id:'ready-call',category:'opportunities'},{id:'data',category:'datasets'},{id:'tool',category:'tools'});
  const batch=selectAuditBatch(items,3,new Set(['ready-call']));
  assert.deepEqual(batch.map(x=>x.id),['ready-call','data','tool']);
+});
+
+test('recently audited old links yield to items waiting longer for service',()=>{
+ const old={id:'old',category:'tools',firstSeen:'2026-01-01',audit:{checkedAt:'2026-10-20'}};
+ const waiting={id:'waiting',category:'tools',firstSeen:'2026-10-01'};
+ assert.deepEqual(selectAuditBatch([old,waiting],1).map(x=>x.id),['waiting']);
+});
+test('inconclusive official search leads and missing pages get a cooldown',()=>{
+ const {auditDue}=require('../scripts/audit-editorial-queue');
+ const now=Date.parse('2026-12-09T12:00:00Z');
+ const blocked={verificationStatus:'official-web-search',audit:{checkedAt:'2026-12-08T12:00:00Z',result:'inconclusive',httpStatus:403}};
+ assert.equal(auditDue(blocked,now,1),false);
+ assert.equal(auditDue(blocked,now+2*86400000,1),true);
+ assert.equal(auditDue({audit:{...blocked.audit,httpStatus:404}},now+2*86400000,1),false);
+ assert.equal(auditDue({audit:{checkedAt:'bad date'}},now,1),true);
 });
