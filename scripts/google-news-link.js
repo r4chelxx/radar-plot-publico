@@ -85,4 +85,19 @@ async function resolveGoogleNewsLinkFromPage(inputUrl,html,{fetch:fetchImpl=glob
  if(!url)throw new Error('Google News URL resolution returned no publisher URL');
  return url;
 }
-module.exports={articleIdFromGoogleNewsUrl,decodeParams,batchexecuteBody,parseBatchexecute,resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE};
+function storedPublisherUrl(item){
+ if(!articleIdFromGoogleNewsUrl(item.url))return null;
+ // The historical inspector owns publisher resolution under a separate budget.
+ // Use a previously verified publisher destination, or defer the wrapper.
+ const resolved=item.sourceResolution?.discoveryUrl===item.url?item.sourceResolution.primaryUrl:null;
+ const target=resolved||(item.audit?.httpStatus===200?item.audit.finalUrl:null);
+ try{
+  const url=new URL(target);
+  if(url.protocol==='https:'&&!url.username&&!url.password&&!url.port
+   &&!/(?:^|\.)google\.com$/i.test(url.hostname)
+   &&url.hostname!=='localhost'&&!/\.(?:local|internal)$/i.test(url.hostname)
+   &&!/^\d+\.\d+\.\d+\.\d+$/.test(url.hostname)&&!url.hostname.includes(':'))return url.href;
+ }catch{}
+ return null;
+}
+module.exports={storedPublisherUrl,articleIdFromGoogleNewsUrl,decodeParams,batchexecuteBody,parseBatchexecute,resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE};

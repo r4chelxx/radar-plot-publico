@@ -2,6 +2,7 @@
 // Audits persisted candidate URLs in bounded batches. Reachability is not editorial approval.
 const fs=require('node:fs');
 const path=require('node:path');
+const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {extractEvidence}=require('./editorial-page-evidence');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
@@ -45,19 +46,7 @@ function selectAuditBatch(items,limit=maxItems,priorityIds=new Set()){
  return selected;
 }
 function auditTarget(item){
- if(!/^https:\/\/news\.google\.com\/(?:rss\/)?articles\//i.test(item.url||''))return item.url;
- // The historical inspector owns publisher resolution under a separate budget.
- // Use a previously verified publisher destination, or defer the wrapper.
- const resolved=item.sourceResolution?.discoveryUrl===item.url?item.sourceResolution.primaryUrl:null;
- const target=resolved||(item.audit?.httpStatus===200?item.audit.finalUrl:null);
- try{
-  const url=new URL(target);
-  if(url.protocol==='https:'&&!url.username&&!url.password&&!url.port
-   &&!/(?:^|\.)google\.com$/i.test(url.hostname)
-   &&url.hostname!=='localhost'&&!/\.(?:local|internal)$/i.test(url.hostname)
-   &&!/^\d+\.\d+\.\d+\.\d+$/.test(url.hostname)&&!url.hostname.includes(':'))return url.href;
- }catch{}
- return null;
+ return articleIdFromGoogleNewsUrl(item.url)?storedPublisherUrl(item):item.url;
 }
 const excludedPath=/\/(?:blog|news|press|events?|conference|people|team|authors?|profiles?)\//i;
 const badTitle=/^(?:home|inicio|in[ií]cio|events?|eventos?|news|notícias|about|sobre|contact|contato|menu|blog|resources?)$/i;

@@ -1,6 +1,7 @@
 // Public-source lead history only. Never ingest Gmail messages or private identifiers.
 const fs=require('node:fs');
 const {identity}=require('./lead-identity');
+const {storedPublisherUrl}=require('./google-news-link');
 const triage=JSON.parse(fs.readFileSync('intake/candidate-triage.json','utf8'));
 const path='intake/lead-history-previous.json';
 const loaded=fs.existsSync(path);
@@ -16,13 +17,14 @@ for(const lead of triage.leads||[]){
  currentIds.add(id);
  const old=next.leads[id];
  const category=categories.has(old?.category)&&!categories.has(lead.category)?old.category:lead.category;
+ const sourceResolution=old?.sourceResolution||(storedPublisherUrl(lead)?lead.sourceResolution:null);
  const item={url,title:lead.title,source:lead.source,category,classification:lead.classification,
   firstSeen:old?.firstSeen||now,lastSeen:now,seenCount:(old?.seenCount||0)+1,
   editorialStatus:old?.editorialStatus||'unverified',
   lastInspectedAt:old?.lastInspectedAt||null,pageStatus:old?.pageStatus||null,httpStatus:old?.httpStatus??null,
   ...(old?.archiveKind?{archiveKind:old.archiveKind}:{}),
   inspectionCount:old?.inspectionCount||0,reviewedAt:old?.reviewedAt||null,reviewedBy:old?.reviewedBy||null,
-  ...(old?.sourceResolution?{sourceResolution:old.sourceResolution}:{}),
+  ...(sourceResolution?{sourceResolution}:{}),
   ...(old?.googleNewsResolutionError?{googleNewsResolutionError:old.googleNewsResolutionError}:{}),
   editorialEvidence:old?.editorialEvidence||null,decisionReason:old?.decisionReason||null,
   lastEditorialQueuedAt:old?.lastEditorialQueuedAt||null,editorialQueueCount:old?.editorialQueueCount||0};

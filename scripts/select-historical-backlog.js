@@ -1,12 +1,13 @@
 // Deterministic backlog rotation across historical public leads, not just today's discovery.
 const {identity}=require('./lead-identity');
+const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const TERMINAL=new Set(['published','duplicate','rejected']);
 const isArchivedOpportunity=lead=>lead.editorialStatus==='archived'&&lead.archiveKind==='closed-opportunity';
-const isGoogleNewsWrapper=url=>/^https:\/\/news\.google\.com\/(?:rss\/)?articles\//i.test(String(url||''));
+const isGoogleNewsWrapper=url=>Boolean(articleIdFromGoogleNewsUrl(url));
 const hasPublisherResolution=lead=>isGoogleNewsWrapper(lead.url)&&Boolean(lead.sourceResolution?.primaryUrl);
 const materializeResolution=lead=>hasPublisherResolution(lead)?{...lead,url:lead.sourceResolution.primaryUrl,historicalId:lead.id}:lead;
 function recheckDays(lead){
- if(/^https:\/\/news\.google\.com\/(?:rss\/)?articles\//i.test(lead.url||'')&&!lead.sourceResolution?.primaryUrl)return 0;
+ if(isGoogleNewsWrapper(lead.url)&&!lead.sourceResolution?.primaryUrl)return 0;
  if(isArchivedOpportunity(lead))return 30;
  if(lead.pageStatus==='http-error'&&Number(lead.httpStatus)===404)return 14;
  if(lead.pageStatus==='fetch-failed'||lead.pageStatus==='http-error')return 3;
@@ -30,7 +31,9 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
    const category=(!prior.category||prior.category==='uncategorized')&&['opportunities','datasets','tools'].includes(lead.category)?lead.category:prior.category;
    const generic=/^(?:untitled candidate|dataset candidate|read more|learn more|saiba mais|apply)$/i;
    const title=generic.test(String(prior.title||'').trim())&&lead.title&&!generic.test(String(lead.title).trim())?lead.title:prior.title;
-   seen.set(id,{...prior,category,title});
+   const recovered=storedPublisherUrl(lead);
+   const sourceResolution=prior.sourceResolution||(recovered?lead.sourceResolution:null);
+   seen.set(id,{...prior,category,title,...(sourceResolution?{sourceResolution}:{})});
   }
  }
  const indirect=x=>/^https:\/\/news\.google\.com\/rss\/articles\//i.test(x.url||'')?1:0;
