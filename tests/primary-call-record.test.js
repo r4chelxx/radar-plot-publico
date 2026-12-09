@@ -49,3 +49,15 @@ test('dataset title repair requires exact official dataset identity',()=>{
  assert.equal(officialName({url:'https://datacatalog.worldbank.org/search/dataset/123'},html),'Complete dataset name');
  assert.equal(officialName({url:'https://datacatalog.worldbank.org/search/dataset/999'},html),null);
 });
+
+test('the audit defers Google News wrappers until a publisher was inspected',()=>{
+ const {auditTarget}=require('../scripts/audit-editorial-queue');
+ const url='https://news.google.com/rss/articles/encoded';
+ const publisher='https://official.example/journalism-fellowship';
+ assert.equal(auditTarget({url,audit:{httpStatus:200,finalUrl:url}}),null);
+ assert.equal(auditTarget({url,audit:{httpStatus:403,finalUrl:publisher}}),null);
+ assert.equal(auditTarget({url,audit:{httpStatus:200,finalUrl:'https://127.0.0.1/page'}}),null);
+ assert.equal(auditTarget({url,audit:{httpStatus:200,finalUrl:publisher}}),publisher);
+ assert.equal(auditTarget({url:publisher}),publisher);
+ assert.equal(auditTarget({url,audit:{httpStatus:403},sourceResolution:{discoveryUrl:url,primaryUrl:publisher}}),publisher);
+});
