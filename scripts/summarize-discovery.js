@@ -24,6 +24,10 @@ lines.push('','### Funil editorial persistido',
  '- Pendentes sem classificação: '+(queueAvailable?(funnel.unclassifiedPending??'indisponível')+' ('+(funnel.unclassifiedShare??'indisponível')+'%)':'indisponível'),
  '- Sinais heurísticos de oportunidades: '+(queueAvailable?(funnel.opportunitySignalPending??'indisponível'):'indisponível'),
  '- Pendência mais antiga: '+(queueAvailable?(funnel.oldestPendingFirstSeen||'não informado'):'indisponível'));
+if(funnel.runProgress)lines.push(
+ '- Novos candidatos inspecionados: '+(funnel.runProgress.newInspected??'indisponível'),
+ '- Novos candidatos encontrados na fila gravada: '+(funnel.runProgress.newPersisted??'indisponível'),
+ '- Inspeções na execução, incluindo candidatos históricos: '+(funnel.runProgress.inspectionAttempts??'indisponível'));
 if(!queueAvailable)lines.push('A fila persistida não foi carregada; os números do funil não são apresentados como zero.');
 lines.push('A categoria desconhecida indica registros legados sem classificação. Sinais por palavras-chave não equivalem a editais verificados.');
 lines.push('','### Cobertura por família de fontes');
