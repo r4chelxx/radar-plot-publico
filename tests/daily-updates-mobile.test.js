@@ -19,15 +19,26 @@ test('daily update cards show each verified record description, not a repeated b
  assert(html.includes(unique.size+(unique.size===1?' inclusão':' inclusões')));
  const catalogs={'nova-oportunidade':D.opportunities,dados:D.datasets,ferramentas:D.tools};
  const hrefs={'nova-oportunidade':'#oportunidade/',dados:'#base/',ferramentas:'#ferramentas/'};
+ const moreHrefs={'nova-oportunidade':'#oportunidades',dados:'#dados',ferramentas:'#ferramentas'};
+ const displayedIds={};
  for(const entry of day){
   for(const item of entry.items||[]){
    const record=catalogs[entry.type].find(x=>x.id===item.id);
    assert(record,'missing '+entry.type+' record '+item.id);
    const detail=record.summary||record.description||record.desc||item.detail||'';
    assert(detail,'missing individual description '+item.id);
-   const short=vm.runInContext('shortDesc',context)({summary:detail});
-   assert(html.includes(short),'individual description missing '+item.id);
-   assert(html.includes(hrefs[entry.type]+item.id),'deep link missing '+item.id);
+   const ids=displayedIds[entry.type]??=new Set();
+   if(ids.has(item.id))continue;
+   ids.add(item.id);
+   const href=hrefs[entry.type]+encodeURIComponent(item.id);
+   if(ids.size<=4){
+    const short=vm.runInContext('shortDesc',context)({summary:detail});
+    assert(html.includes(short),'individual description missing '+item.id);
+    assert(html.includes(href),'deep link missing '+item.id);
+   }else{
+    assert(!html.includes(href),'unexpected card beyond the preview limit '+item.id);
+    assert(html.includes('class="updatemore" href="'+moreHrefs[entry.type]+'"'),'category link missing '+entry.type);
+   }
   }
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
  }
