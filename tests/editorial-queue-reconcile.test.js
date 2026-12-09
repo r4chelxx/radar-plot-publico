@@ -109,3 +109,26 @@ test('orphaned queue records are removed when no history, catalog, or fresh revi
   assert.equal(out.some(x=>x.id===fresh.id),true);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('inspection evidence survives for historical pending leads without touching terminal status',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-inspected-history-'));
+ try{
+  const original=identity('https://example.org/historical');
+  const rejected=identity('https://example.org/rejected');
+  const destination=identity('https://example.org/official');
+  const write=(name,data)=>fs.writeFileSync(path.join(dir,name+'.json'),JSON.stringify(data));
+  const queue=[original,rejected,destination].map(x=>({...x,title:'Research Data',category:'datasets',status:x===rejected?'rejected':'pending',firstSeen:'2026-10-20'}));
+  const inspected={httpStatus:200,pageStatus:'html-fetched',checkedAt:'2026-12-09T10:00:00Z',contentType:'text/html',url:destination.url,finalUrl:destination.url,evidenceText:'Primary source evidence',structuredEvidence:{organization:'Statistics office'}};
+  write('quality',{review:[]});
+  write('queue',{candidates:queue});
+  write('history',{leads:Object.fromEntries(queue.map(x=>[x.id,{}]))});
+  write('evidence',{results:[{...inspected,historicalId:original.id},{...inspected,historicalId:rejected.id}]});
+  const files=['quality','queue','history','decisions'].map(name=>path.join(dir,name+'.json'));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/merge-editorial-queue.js'),...files],{env:{...process.env,RADAR_LEAD_EVIDENCE_PATH:path.join(dir,'evidence.json')}});
+  const out=JSON.parse(fs.readFileSync(files[1],'utf8')).candidates;
+  assert.equal(out.find(x=>x.id===original.id).audit.structuredEvidence.organization,'Statistics office');
+  assert.equal(out.find(x=>x.id===original.id).status,'pending');
+  assert.equal(out.find(x=>x.id===rejected.id).audit,undefined);
+  assert.equal(out.find(x=>x.id===destination.id).audit,undefined);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});

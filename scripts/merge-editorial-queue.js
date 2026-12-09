@@ -16,8 +16,20 @@ const history=fs.existsSync(historyPath)?JSON.parse(fs.readFileSync(historyPath,
 const decisions=fs.existsSync(decisionsPath)?JSON.parse(fs.readFileSync(decisionsPath,'utf8')).decisions||[]:[];
 const evidencePath=process.env.RADAR_LEAD_EVIDENCE_PATH||'intake/lead-evidence.json';
 const evidenceResults=fs.existsSync(evidencePath)?(JSON.parse(fs.readFileSync(evidencePath,'utf8')).results||[]):[];
-const evidenceByKey=new Map();
-for(const item of evidenceResults){for(const key of [item.historicalId,item.id,item.url,item.finalUrl])if(key)evidenceByKey.set(String(key),item);}
+const evidenceById=new Map();
+for(const item of evidenceResults){
+ // A successful inspection can supply evidence, never an editorial decision.
+ // Match the original candidate, not another candidate sharing a redirect target.
+ if(item.pageStatus!=='html-fetched'||item.httpStatus!==200||!Number.isFinite(Date.parse(item.checkedAt||'')))continue;
+ try{
+  const id=item.historicalId||identity(item.discoveryUrl||item.url).id;
+  const {checkedAt,httpStatus,finalUrl,contentType,pageTitle,pageDescription,evidenceText,
+   structuredData,structuredEvidence,tabularData,resourceLinks,sourceResolution}=item;
+  evidenceById.set(id,{checkedAt,httpStatus,finalUrl,contentType,pageTitle,pageDescription,
+   evidenceText,structuredData,structuredEvidence,tabularData,resourceLinks,sourceResolution,
+   result:'needs_editorial_review',reason:'Evidência da inspeção da fonte para revisão editorial.'});
+ }catch{}
+}
 // Public catalog membership is authoritative for publication status; reconcile the
 // exact canonical URLs so published records are not audited and drafted again.
 const vm=require('node:vm');
@@ -98,13 +110,21 @@ for(const candidate of current.review||[]){
  const incomingLinks=Array.isArray(candidate.resourceLinks)?candidate.resourceLinks:[];
  const previousLinks=Array.isArray(old?.resourceLinks)?old.resourceLinks:[];
  const metadataChanged=JSON.stringify(incomingLinks)!==JSON.stringify(previousLinks)||String(candidate.sourceEvidence||'')!==String(old?.sourceEvidence||'')||String(candidate.verificationStatus||'')!==String(old?.verificationStatus||'');
- const inspected=evidenceByKey.get(String(candidate.id))||evidenceByKey.get(String(candidate.url));
  const proposedCategory=categoryFor(candidate);
  const category=proposedCategory!=='uncategorized'?proposedCategory:(historicalCategoryFor(candidate)||old?.category||'uncategorized');
- queue.set(candidate.id,{id:candidate.id,title:candidate.title,url:candidate.url,category,providers,resourceLinks:candidate.resourceLinks||old?.resourceLinks||[],sourceEvidence:String(candidate.sourceEvidence||old?.sourceEvidence||'').slice(0,1200),verificationStatus:candidate.verificationStatus||old?.verificationStatus||null,...(inspected?{audit:inspected}:old?.audit&&old.url===candidate.url&&!metadataChanged?{audit:old.audit}:{}),firstSeen:old?.firstSeen||now,lastSeen:now,status:resolvedStatus(candidate)||old?.status||'pending',reviewPriority:candidate.reviewPriority||'normal'});
+ queue.set(candidate.id,{id:candidate.id,title:candidate.title,url:candidate.url,category,providers,resourceLinks:candidate.resourceLinks||old?.resourceLinks||[],sourceEvidence:String(candidate.sourceEvidence||old?.sourceEvidence||'').slice(0,1200),verificationStatus:candidate.verificationStatus||old?.verificationStatus||null,...(old?.audit&&old.url===candidate.url&&!metadataChanged?{audit:old.audit}:{}),firstSeen:old?.firstSeen||now,lastSeen:now,status:resolvedStatus(candidate)||old?.status||'pending',reviewPriority:candidate.reviewPriority||'normal'});
 }
 for(const [id,item] of queue){
  if(item.status==='pending'&&item.category==='opportunities'&&categoryFor(item)==='uncategorized')queue.set(id,{...item,category:'uncategorized'});
+}
+// Persist inspected historical candidates even when absent from today's discovery.
+for(const [id,item] of queue){
+ if(item.status!=='pending')continue;
+ let audit=evidenceById.get(id);
+ if(!audit){try{audit=evidenceById.get(identity(item.url).id)}catch{}}
+ if(audit&&Date.parse(audit.checkedAt)>(Date.parse(item.audit?.checkedAt||'')||0)){
+  queue.set(id,{...item,audit});
+ }
 }
 // Reclassify old pending leads without changing reviewed or terminal decisions.
 for(const [id,item] of queue){
