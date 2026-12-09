@@ -2,6 +2,30 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-08",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-08",
+  "items": [
+    {
+      "id": "auto-c16c21f90bf1589c",
+      "title": "The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK."
+},
+{
+  "date": "2026-12-08",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-08",
+  "items": [
+    {
+      "id": "auto-7f7d6e8f4b9df18b",
+      "title": "Documentation"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Documentation."
+}, 
+{
+  "date": "2026-12-08",
   "type": "dados",
   "title": "Publicação editorial verificada — 2026-12-08",
   "items": [
