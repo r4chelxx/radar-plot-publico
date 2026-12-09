@@ -109,12 +109,12 @@ test('the generic World Bank page uses the exact indicator and observed data fro
  const {reviewCandidate}=require('../scripts/review-editorial-evidence');
  const url='https://data.worldbank.org/indicator/EXAMPLE.ID';
  const response=(url,json)=>({url,ok:true,status:200,headers:new Headers({'content-type':'text/html'}),
-  text:async()=>'<title>World Bank Open Data</title>',json:async()=>json});
+  text:async()=>'<title>World Bank Open Data</title><a href="/catalog">Open Data Portal</a>',json:async()=>json});
  const item={id:'example',url,category:'datasets',title:'Conflicting title from discovery'};
  const makeFetch=observationId=>async address=>{
   if(address===url)return response(address,null);
   if(address.includes('/v2/indicator/'))return response(address,[{},[{id:'EXAMPLE.ID',name:'Verified research observations',source:{id:'12'},sourceNote:'Official methodology for the observed figures.'}]]);
-  assert.match(address,/source=12/);
+  assert.match(address,/^https:\/\/api\.worldbank\.org\/v2\/country\/all\/indicator\/EXAMPLE\.ID\?source=12&/);
   return response(address,[{},[{indicator:{id:observationId},country:{value:'Brazil'},date:'2025',value:3}]]);
  };
  const confirmed=await inspect(item,true,makeFetch('EXAMPLE.ID'));
@@ -127,6 +127,24 @@ test('the generic World Bank page uses the exact indicator and observed data fro
  assert.equal(recordDraft.territoryTier,'Outros');
  assert.match(recordDraft.coverage,/Amostra.*Brazil.*2025/);
  assert.match(recordDraft.api,/source=12&format=json/);
+ const {inspect:inspectHistorical}=require('../scripts/inspect-lead-pages');
+ const historical=await inspectHistorical(item,{fetcher:makeFetch('EXAMPLE.ID')});
+ assert.equal(historical.pageStatus,'html-fetched');
+ assert.equal(historical.finalUrl,url);
+ assert.equal(historical.sourceResolution,undefined);
+ assert.equal(historical.pageTitle,confirmed.audit.pageTitle);
+ assert.deepEqual(historical.structuredData,confirmed.audit.structuredData);
+ const historicalCandidate={...historical,audit:historical};
+ const historicalReview=reviewCandidate(historicalCandidate);
+ assert.equal(historicalReview.decision,'evidence_complete_for_record_draft');
+ const historicalDrafts=buildDrafts({candidates:[historicalCandidate]},{records:[historicalReview]});
+ assert.deepEqual(historicalDrafts.drafts[0].recordDraft,recordDraft);
+ const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
+ assert.equal(buildAutomaticPublications(historicalDrafts).summary.automaticallyApproved,1);
+ const historicalMismatch=await inspectHistorical(item,{fetcher:makeFetch('OTHER.ID')});
+ assert.equal(historicalMismatch.finalUrl,url);
+ assert.equal(historicalMismatch.pageTitle,'World Bank Open Data');
+ assert.equal(reviewCandidate({...historicalMismatch,audit:historicalMismatch}).decision,'pending_more_evidence');
  const mismatch=await inspect(item,true,makeFetch('OTHER.ID'));
  assert.equal(mismatch.audit.pageTitle,'World Bank Open Data');
  assert.equal(reviewCandidate(mismatch).decision,'pending_more_evidence');

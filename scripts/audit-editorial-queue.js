@@ -4,6 +4,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {extractEvidence}=require('./editorial-page-evidence');
+const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
@@ -86,34 +87,6 @@ function primaryCallUrl(html,source){
  }
  return null;
 }
-// Some indicator pages send only the portal title in server-rendered HTML.
-async function worldBankEvidence(pageUrl,fetcher,signal){
- const page=new URL(pageUrl);
- const match=/^\/indicator\/([A-Z0-9_.-]{1,100})\/?$/i.exec(page.pathname);
- if(page.hostname!=='data.worldbank.org'||!match)return null;
- const code=match[1];
- const endpoint='https://api.worldbank.org/v2/';
- async function read(path){
-  const response=await fetcher(endpoint+path,{signal,headers:{accept:'application/json'}});
-  return response.ok?response.json():null;
- }
- try{
-  const metadata=await read('indicator/'+code+'?format=json');
-  const series=Array.isArray(metadata?.[1])?metadata[1].filter(item=>item.id===code):[];
-  if(series.length!==1||!series[0].name?.trim()||!/^\d+$/.test(String(series[0].source?.id||'')))return null;
-  const indicator=series[0];
-  const api=endpoint+'country/all/indicator/'+code+'?source='+indicator.source.id+'&format=json';
-  const data=await read(api.slice(endpoint.length)+'&mrv=3&per_page=100');
-  const observations=(Array.isArray(data?.[1])?data[1]:[]).filter(row=>
-   row.indicator?.id===code&&typeof row.value==='number'&&row.country?.value&&row.date
-  );
-  if(!observations.length)return null;
-  const dates=[...new Set(observations.map(row=>String(row.date)))].slice(0,8).join(', ');
-  const places=[...new Set(observations.map(row=>String(row.country.value)))].slice(0,8).join(', ');
-  return {title:indicator.name.trim().slice(0,240),description:String(indicator.sourceNote||'').trim().slice(0,800),
-   api,coverage:'Amostra de observações da API para '+places+'; períodos observados: '+dates+'. Confira a cobertura completa na fonte.',dates};
- }catch{return null;}
-}
 async function inspect(item,followPrimary=true,fetcher=fetch){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
  try{
@@ -150,15 +123,11 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
    else if(!title||title.length<4){result='weak_page_metadata';reason='Página sem título/metadados utilizáveis.'}
   }else if(/application\/(?:json|ld\+json)|text\/csv|application\/(?:zip|octet-stream)/i.test(type)){result='data_resource_candidate';reason='A URL entrega conteúdo estruturado/binário; validar formato, escopo, licença e uso editorial.'}
   else{result='non_html_resource_candidate';reason='URL acessível com tipo '+type+'; validar função e categoria.'}
-  const indicator=item.category==='datasets'&&/^(?:world bank open data|open data)$/i.test(title)
-   ?await worldBankEvidence(res.url||item.url,fetcher,ctrl.signal):null;
+  const indicator=item.category==='datasets'&&/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)
+   ?await enrichWorldBankIndicator(worldBankIndicatorCode(res.url||item.url),title,pageEvidence,fetcher,ctrl.signal):null;
   if(indicator){
    result='needs_editorial_review';
    reason='Código e observações confirmados na API oficial; revisar o escopo editorial.';
-   pageEvidence.structuredData.unshift({'@type':'Dataset',name:indicator.title,publisher:{name:'World Bank'},
-    description:indicator.description,coverageSample:indicator.coverage,temporalCoverage:'Períodos na amostra da API: '+indicator.dates,distribution:{contentUrl:indicator.api,encodingFormat:'application/json'}});
-   pageEvidence.resourceLinks.unshift({url:indicator.api,label:'World Bank API'});
-   pageEvidence.evidenceText=[indicator.title,indicator.description,indicator.coverage].filter(Boolean).join(' ');
   }
   const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
