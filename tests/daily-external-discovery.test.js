@@ -80,10 +80,24 @@ test('Gmail keeps hidden HTML button destinations and replays older parser check
   const first=await gmail.collect(fetcher,env);assert.equal(first.health[0].status,'ok');assert.equal(first.leads.length,2);assert.equal(reads,1);
   assert(first.leads.some(x=>x.url==='https://official.example/fellowship'));
   assert(!JSON.stringify(first).includes('<p>'));
-  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,4);
+  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,5);
   await gmail.collect(fetcher,env);assert.equal(reads,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+test('Gmail finds data and funding links behind generic buttons without promoting unrelated anchors',()=>{
+ const body=[
+  '<h2>Base de dados de despesas municipais</h2><p>Consulte a série histórica. <a href="https://example.org/resource-1">Acesse</a></p>',
+  '<h2>Oportunidades de bolsas para jornalismo</h2><p>Sinopse. <a href="https://example.org/resource-2">Leia mais</a></p>',
+  '<h2>Política de privacidade</h2><p><a href="https://example.org/privacy">Política de privacidade</a></p>'
+ ].join('\n');
+ const leads=gmail.extract({subject:'Boletim',body});
+ assert.deepEqual(leads.map(x=>[x.url,x.title]),[
+  ['https://example.org/resource-1','Base de dados de despesas municipais'],
+  ['https://example.org/resource-2','Oportunidades de bolsas para jornalismo']
+ ]);
+ assert(leads.every(x=>x.editorialStatus==='unverified'));
+});
+
 test('Indexed LinkedIn extraction rejects unrelated URLs',()=>{const xml='<item><title>Journalism grant fellowship</title><link>https://www.linkedin.com/posts/example-grant</link></item><item><title>Journalism grant</title><link>https://example.org/grant</link></item>';const r=linkedin.extract(xml);assert.equal(r.length,1);assert.equal(r[0].category,'opportunities')});
 
 test('Gmail historical pagination advances and saves a bounded checkpoint',async()=>{
@@ -267,7 +281,7 @@ test('Gmail unwraps opportunity links in Substack emails and names the item from
   assert.equal(r.leads[0].url,'https://www.faspe-ethics.org/how-to-apply');
   assert.match(r.leads[0].title,/FASPE abre inscri/);
   assert.equal(r.leads[0].editorialStatus,'unverified');
-  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,4);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,5);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 

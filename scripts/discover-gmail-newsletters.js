@@ -3,9 +3,9 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {canonical}=require('./lead-identity');
 const label=process.env.RADAR_GMAIL_LABEL||'Radar PLOT.';
-const extractionVersion=4;
-const allowed=/grant|fellowship|funding|scholarship|award|bolsa|edital|financiamento|journalism|jornalismo|dataset|database|ferramenta|tool/i;
-const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
+const extractionVersion=5;
+const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|opportunit(?:y|ies)|oportunidade(?:s)?|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
+const genericAnchor=/^(?:here|click here|read more|learn more|see more|view|open link|aqui|clique aqui|saiba mais|leia mais|acesse|veja mais)[.!…]?$/i;
 const opportunityHeading=/(?:grant|fellowship|scholarship|award|prize|pr[eê]mio|bolsa|edital|financiamento|call for|opportunit|resid[eê]ncia)/i;
 function textOnly(s){
  return String(s||'').replace(/<(script|style|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
@@ -51,9 +51,13 @@ function extract(message){
  const anchors=[...body.matchAll(/<a\b[^>]*href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
  const anchorUrls=new Set();
  for(const match of anchors){
-  const fallback=String(match[2]).replace(/<[^>]+>/g,' ');
-  const label=isSubstackRedirect(match[1])?(nearbyHeading(body,match.index,fallback)||fallback):fallback;
-  candidates.push({raw:match[1],context:label,title:label});
+  const fallback=textOnly(match[2]);
+  const wrapped=isSubstackRedirect(match[1]);
+  const generic=genericAnchor.test(fallback);
+  const heading=wrapped||generic?nearbyHeading(body,match.index,fallback):'';
+  const preceding=generic?textOnly(body.slice(Math.max(0,match.index-450),match.index)):'';
+  const context=[heading,preceding,fallback].filter(Boolean).join(' ');
+  candidates.push({raw:match[1],context,title:heading||fallback});
   try{anchorUrls.add(canonical(match[1]))}catch{}
  }
  // Retain only contextually relevant links; resolve Substack tracking wrappers
@@ -189,17 +193,15 @@ async function collect(fetcher=fetch,env=process.env){
      walk(item.payload);
      // Keep HTML anchors until extraction. Only sanitized URLs leave the collector.
      const body=parts.join(' ');
-     if(allowed.test(subject+' '+(item.snippet||'')+' '+body)){
-      for(const candidate of extract({subject,snippet:item.snippet,body})){
-       let lead=candidate;
-       if(candidate.redirectUrl){
-        let destination=null;
-        try{destination=await resolveSubstackRedirect(candidate.redirectUrl,fetcher)}catch{}
-        lead={...candidate,url:destination||candidate.url};
-        delete lead.redirectUrl;
-       }
-       if(!seen.has(lead.url)){seen.add(lead.url);leads.push(lead)}
+     for(const candidate of extract({subject,snippet:item.snippet,body})){
+      let lead=candidate;
+      if(candidate.redirectUrl){
+       let destination=null;
+       try{destination=await resolveSubstackRedirect(candidate.redirectUrl,fetcher)}catch{}
+       lead={...candidate,url:destination||candidate.url};
+       delete lead.redirectUrl;
       }
+      if(!seen.has(lead.url)){seen.add(lead.url);leads.push(lead)}
      }
      processedIds.add(messageHash);
      scanned++;
