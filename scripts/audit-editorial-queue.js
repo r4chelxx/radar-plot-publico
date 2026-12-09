@@ -46,26 +46,73 @@ function selectAuditBatch(items,limit=maxItems,priorityIds=new Set()){
  take(ordered,limit-selected.length);
  return selected;
 }
+const aggregatorHost=/(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com)$/i;
+const excludedSourceHost=/(^|\.)(?:facebook\.com|twitter\.com|x\.com|linkedin\.com|instagram\.com|youtube\.com|youtu\.be|google\.com)$/i;
+function directCallTarget(value,base){
+ if(typeof value!=='string'||!value.trim())return null;
+ try{
+  const url=new URL(value,base);
+  if(url.protocol!=='https:'||url.username||url.password||url.port||url.hostname===base.hostname
+   ||aggregatorHost.test(url.hostname)||excludedSourceHost.test(url.hostname)||!url.hostname.includes('.')
+   ||/\.(?:local|internal)$/i.test(url.hostname)||/^\d|:/.test(url.hostname))return null;
+  return url.href;
+ }catch{return null;}
+}
 function auditTarget(item){
- return articleIdFromGoogleNewsUrl(item.url)?storedPublisherUrl(item):item.url;
+ if(articleIdFromGoogleNewsUrl(item.url))return storedPublisherUrl(item)||
+  storedPublisherUrl({...item,sourceResolution:item.audit?.sourceResolution});
+ let base;
+ try{base=new URL(item.url);}catch{return item.url;}
+ if(item.category!=='opportunities'||!aggregatorHost.test(base.hostname)||[404,410].includes(item.audit?.httpStatus))return item.url;
+ for(const resolution of [item.sourceResolution,item.audit?.sourceResolution]){
+  if(resolution?.discoveryUrl!==item.url)continue;
+  const target=directCallTarget(resolution.primaryUrl,base);
+  if(target)return target;
+ }
+ return item.url;
 }
 const excludedPath=/\/(?:blog|news|press|events?|conference|people|team|authors?|profiles?)\//i;
 const badTitle=/^(?:home|inicio|in[ií]cio|events?|eventos?|news|notícias|about|sobre|contact|contato|menu|blog|resources?)$/i;
 function meta(html,key){for(const tag of html.match(/<meta[^>]*>/gi)||[]){const n=/name=["']([^"']+)["']/i.exec(tag)||/property=["']([^"']+)["']/i.exec(tag),v=/content=["']([^"']*)["']/i.exec(tag);if(n&&v&&n[1].toLowerCase()===key.toLowerCase())return v[1].replace(/&amp;/g,'&').trim()}return ''}
 function primaryCallUrl(html,source){
  const base=new URL(source);
- if(!/(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com)$/.test(base.hostname))return null;
+ if(!aggregatorHost.test(base.hostname))return null;
  for(const link of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
   const context=html.slice(Math.max(0,link.index-180),link.index).replace(/<[^>]+>/g,' ');
   const label=link[2].replace(/<[^>]+>/g,' ');
   if(!/official (?:website|page|call)|for more information.{0,140}(?:visit|see)?\s*$/i.test(label+' '+context))continue;
-  try{
-   const u=new URL(link[1].replace(/&amp;/g,'&'),source);
-   if(u.protocol!=='https:'||u.username||u.password||u.hostname===base.hostname||/(?:facebook|twitter|linkedin|instagram|youtube|opportunitydesk|gfmd|grantsforjournalists)\./i.test(u.hostname)||u.hostname==='localhost'||u.hostname.endsWith('.local')||u.hostname.endsWith('.internal')||/^\d|:/.test(u.hostname))continue;
-   return u.href;
-  }catch{}
+  const target=directCallTarget(link[1].replace(/&amp;/g,'&'),base);
+  if(target)return target;
  }
  return null;
+}
+// Some indicator pages send only the portal title in server-rendered HTML.
+async function worldBankEvidence(pageUrl,fetcher,signal){
+ const page=new URL(pageUrl);
+ const match=/^\/indicator\/([A-Z0-9_.-]{1,100})\/?$/i.exec(page.pathname);
+ if(page.hostname!=='data.worldbank.org'||!match)return null;
+ const code=match[1];
+ const endpoint='https://api.worldbank.org/v2/';
+ async function read(path){
+  const response=await fetcher(endpoint+path,{signal,headers:{accept:'application/json'}});
+  return response.ok?response.json():null;
+ }
+ try{
+  const metadata=await read('indicator/'+code+'?format=json');
+  const series=Array.isArray(metadata?.[1])?metadata[1].filter(item=>item.id===code):[];
+  if(series.length!==1||!series[0].name?.trim()||!/^\d+$/.test(String(series[0].source?.id||'')))return null;
+  const indicator=series[0];
+  const api=endpoint+'country/all/indicator/'+code+'?source='+indicator.source.id+'&format=json';
+  const data=await read(api.slice(endpoint.length)+'&mrv=3&per_page=100');
+  const observations=(Array.isArray(data?.[1])?data[1]:[]).filter(row=>
+   row.indicator?.id===code&&typeof row.value==='number'&&row.country?.value&&row.date
+  );
+  if(!observations.length)return null;
+  const dates=[...new Set(observations.map(row=>String(row.date)))].slice(0,8).join(', ');
+  const places=[...new Set(observations.map(row=>String(row.country.value)))].slice(0,8).join(', ');
+  return {title:indicator.name.trim().slice(0,240),description:String(indicator.sourceNote||'').trim().slice(0,800),
+   api,coverage:'Amostra de observações da API para '+places+'; períodos observados: '+dates+'. Confira a cobertura completa na fonte.',dates};
+ }catch{return null;}
 }
 async function inspect(item,followPrimary=true,fetcher=fetch){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
@@ -103,9 +150,19 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
    else if(!title||title.length<4){result='weak_page_metadata';reason='Página sem título/metadados utilizáveis.'}
   }else if(/application\/(?:json|ld\+json)|text\/csv|application\/(?:zip|octet-stream)/i.test(type)){result='data_resource_candidate';reason='A URL entrega conteúdo estruturado/binário; validar formato, escopo, licença e uso editorial.'}
   else{result='non_html_resource_candidate';reason='URL acessível com tipo '+type+'; validar função e categoria.'}
+  const indicator=item.category==='datasets'&&/^(?:world bank open data|open data)$/i.test(title)
+   ?await worldBankEvidence(res.url||item.url,fetcher,ctrl.signal):null;
+  if(indicator){
+   result='needs_editorial_review';
+   reason='Código e observações confirmados na API oficial; revisar o escopo editorial.';
+   pageEvidence.structuredData.unshift({'@type':'Dataset',name:indicator.title,publisher:{name:'World Bank'},
+    description:indicator.description,coverageSample:indicator.coverage,temporalCoverage:'Períodos na amostra da API: '+indicator.dates,distribution:{contentUrl:indicator.api,encodingFormat:'application/json'}});
+   pageEvidence.resourceLinks.unshift({url:indicator.api,label:'World Bank API'});
+   pageEvidence.evidenceText=[indicator.title,indicator.description,indicator.coverage].filter(Boolean).join(' ');
+  }
   const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
-   pageTitle:title,pageDescription:description,evidenceText:pageEvidence.evidenceText,
+   pageTitle:indicator?.title||title,pageDescription:indicator?.description||description,evidenceText:pageEvidence.evidenceText,
    structuredData:pageEvidence.structuredData,structuredEvidence,tabularData:pageEvidence.tabularData,
    resourceLinks:pageEvidence.resourceLinks,evidenceOrigin:'primary-page',result,reason}}
  }catch(e){return{...item,audit:{checkedAt:now.toISOString(),httpStatus:null,contentType:'',pageTitle:item.title||'',pageDescription:'',evidenceText:'',structuredData:[],resourceLinks:[],result:'inconclusive',reason:e.name==='AbortError'?'Timeout; tentar em auditoria futura.':'Falha de rede; tentar em auditoria futura.'}}}
@@ -128,11 +185,11 @@ async function main(){
   while(cursor<due.length){
    const item=due[cursor++],target=auditTargets.get(item.id);
    const result=await inspect({...item,url:target});
-   const sourceResolution=result.sourceResolution||
-    (target!==item.url?{discoveryUrl:item.url,primaryUrl:target}:null);
+   const primaryUrl=result.sourceResolution?.primaryUrl||(target!==item.url?target:null);
+   const sourceResolution=primaryUrl?{discoveryUrl:item.url,primaryUrl}:null;
    queue.candidates[positions.get(item.id)]={...item,
-    audit:target!==item.url?{...result.audit,sourceResolution}:result.audit,
-    ...(sourceResolution?{sourceResolution}:{})};
+    audit:sourceResolution?{...result.audit,sourceResolution}:result.audit,
+    sourceResolution};
   }
  });
  await Promise.all(workers);
