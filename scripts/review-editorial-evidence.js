@@ -3,6 +3,7 @@
 // Conservative, evidence-based triage. "Complete" means eligible for record drafting only;
 // it never grants publication approval.
 const fs=require('node:fs');
+const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {hasDocumentedToolFunction,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const {explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern}=require('./build-editorial-record-drafts');
@@ -146,6 +147,14 @@ function deadlineDates(text,confirmedCall=false){
  return [...new Set(dates)];
 }
 function review(c,asOf=new Date()){
+ if(articleIdFromGoogleNewsUrl(c.url)&&!storedPublisherUrl({url:c.url,audit:c.audit})){
+  const originalCategory=c.category||'uncategorized';
+  const resolved=storedPublisherUrl({...c,sourceResolution:c.sourceResolution||c.audit?.sourceResolution});
+  return {id:c.id,url:c.url,category:originalCategory,originalCategory,
+   checkedAt:c.audit?.checkedAt||null,checks:{},
+   missing:[resolved?'página original identificada, mas sem acesso HTTP 200 confirmado':'página original do link indireto ainda não confirmada'],
+   decision:'pending_more_evidence',publicationReady:false};
+ }
  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(asOf);
  const a=c.audit||{}, docs=a.structuredData||[], raw=[a.pageDescription||'',a.evidenceText||'',flat(docs)].filter(Boolean).join(' ').replace(/\s+/g,' ').trim();
  const months={jan:'january',feb:'february',mar:'march',apr:'april',jun:'june',jul:'july',aug:'august',sep:'september',sept:'september',oct:'october',nov:'november',dec:'december'};
