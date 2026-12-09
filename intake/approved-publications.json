@@ -4645,6 +4645,53 @@
           "rolling": false
         }
       }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-379648694a727739",
+        "name": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations",
+        "org": "ECMWF",
+        "territoryTier": "Outros",
+        "kind": "catalog",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "All station data are sourced directly from the European National Meteorological and Hydrological Services (NMHSs) or other data holding institutions.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "NetCDF, NetCDF",
+        "period": "1950-01-01T00:00:00+00:00Z",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "All station data are sourced directly from the European National Meteorological and Hydrological Services (NMHSs) or other data holding institutions.",
+        "api": "https://cds.climate.copernicus.eu/api/retrieve/v1/processes/insitu-gridded-observations-europe",
+        "docs": "https://cds.climate.copernicus.eu/datasets/insitu-gridded-observations-europe?tab=overview",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-08",
+        "url": "https://cds.climate.copernicus.eu/datasets/insitu-gridded-observations-europe?tab=overview",
+        "description": "E-OBS is a daily gridded land-only observational dataset over Europe, derived from in-situ station observations. The blended time series from the station network of the European Climate Assessment & Dataset (ECA&D) project form the basis for the gridded fields. All station data are sourced directly from the European National Meteorological and Hydrological Services (NMHSs) or other data holding institutions. For a considerable number of countries the number of stations used is the complete national network and therefore much more dense than the station network that is routinely shared among NM"
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-09",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://cds.climate.copernicus.eu/datasets/insitu-gridded-observations-europe?tab=overview",
+        "checkedAt": "2026-12-09T01:29:31.525Z",
+        "evidence": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations Overview Download Quality Documentation E-OBS is a daily gridded land-only observational dataset over Europe, derived from in-situ station observations. The blended time series from the station network of the European Climate Assessment & Dataset (ECA&D) project form the basis for the gridded fields. All station data are sourced directly from the European National Meteorological and Hydrological Services (NMHSs) or other data holding institutions. For a considerable number of countries the number of stations used is the complete national network and therefore much more dense than the station network that is routinely shared among NMHSs (which is the basis of other gridded datasets). The density of stations gradually increases through collaborations with NMHSs within European research contracts. Initially, in 2008, this gridded dataset was developed to provide validation for the suite of Europe-wide climate model simulations produced as part of the European Union ENSEMBLES project. While E-OBS remains an important dataset for model validation, it is also used more generally for monitoring the climate across Europe, particularly with regard to the assessment of the magnitude and frequency of daily extremes. The position of E-OBS is unique in Europe because of the relatively high spatial horizontal grid spacing, the daily resolution of the dataset, the provision of multiple variables and the length of the dataset. Finally, the station data on which E-OBS is based are available through the ECA&D webpages (where the owner of the data has given permission to do so). In these respects it contrasts with other datasets. The dataset is daily, meaning the observations cover 24 hours per time step. The exact 24-hour period can be different per region. The reason for this is that some data providers measure between midnight to midnight while others might measure from morning to morning. Since this is an observational dataset, no attempts have been made to adjust time series for this 24-hour offset. It is made sure, where known, that the largest part of the measured 24-hour period corresponds to the day attached to the time step (consistent with ECA&D). This catalogue entry serves two datasets that share the same methodology and the same meteorological input station dataset, but differ in their geographical coverage and data licence. Use the Licence type selector at the top of the Download form to choose between them. The two datasets are described in detail in the sections below. E-OBS — Restricted research licence (whole of Europe) E-OBS EU — Open data licence (EU area + Norway, Switzerland, Iceland and the United Kingdom) Main variables (common to both datasets) Name Units Description Mean temperature °C Daily mean air temperature measured near the surface, usually at height of 2 meters. Minimum temperature °C Daily minimum air temperature measured near the surface, usually at height of 2 meters. Maximum temperature °C Daily maximum air temperature measured near the surface, usually at height of 2 meters. Surface shortwave downwelling radiation W m -2 The flux of shortwave radiation (also known as solar radiation) measured at the Earth's surface. Precipitation amount mm Total daily amount of rain, snow and hail measured as the height of the equivalent liquid water in a... Show more Relative humidity % Daily mean relative humidity measured near the surface usually at a height of 2 meters. Relative hum... Show more Sea level pressure hPa Daily mean air pressure at sea level. In regions where the Earth's surface is above sea level the su... Show more Land surface elevation m Earth's surface height above sea level derived from the Global 30 Arc-Second Elevation Data Set (GTO... Show more Wind speed m s -1 Daily mean wind speed at 10 meter height. Read more Quality Assurance Data Management Accuracy and Consistency Reliable Access Versioning and Archiving Data records Consistency Uncertainty Updates Metadata Discovery and Use Interoperability Documentation Content Scientific Basis Quality Control User Guidance References Citation and attribution DOI: 10.24381/cds.151d3ec6 Licence E-OBS and E-OBS_EU product licences Publication date 2020-02-15 Update date 2026-11-25 Standard metadata STAC CSW Related datasets About C3S Help Privacy Terms of Use Cookies Background",
+        "evidenceHash": "079ae61f7960254738293608c60ae01c38b270f75fbd010fed2b2c9fd8ed17f4",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": true,
+          "format": true,
+          "coverage": true,
+          "license": true,
+          "licenseStatus": "stated"
+        }
+      }
     }
   ],
   "pending": [
