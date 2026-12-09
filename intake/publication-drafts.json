@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T19:19:26.126Z",
-  "sourceQueueUpdatedAt": "2026-12-09T19:19:01.485Z",
+  "generatedAt": "2026-12-09T19:25:40.467Z",
+  "sourceQueueUpdatedAt": "2026-12-09T19:24:58.551Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 15,
-    "drafts": 15,
+    "eligibleForDrafting": 16,
+    "drafts": 16,
     "byCategory": {
       "opportunities": 3,
-      "datasets": 11,
+      "datasets": 12,
       "tools": 1
     },
     "publicationReady": 0,
@@ -202,7 +202,7 @@
           "GFMD funding"
         ],
         "pageTitle": "AGILE Community Journalism Projects",
-        "checkedAt": "2026-12-09T19:18:57.658Z",
+        "checkedAt": "2026-12-09T19:24:54.179Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -278,7 +278,7 @@
           "GFMD funding"
         ],
         "pageTitle": "Sustainable Media for Democracy (SM4D)",
-        "checkedAt": "2026-12-09T19:18:57.585Z",
+        "checkedAt": "2026-12-09T19:24:54.474Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1282,6 +1282,92 @@
         "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
         "lastChecked": "2026-12-09",
         "url": "https://data.worldbank.org/indicator/5.1.4_CIV.TOTA.AID.ISDB",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, UNICEF to Djibouti (USD million)",
+        "checkedAt": "2026-12-09T19:24:58.551Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, UNICEF to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ghana; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, UNICEF to Djibouti (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Ghana; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_GHA.TOTA.AID.UNICEF%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
+        "name": "International aid disbursed to total education, UNICEF to Djibouti (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Ghana; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-09",
+        "url": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
         "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
       },
       "missingFields": [],
