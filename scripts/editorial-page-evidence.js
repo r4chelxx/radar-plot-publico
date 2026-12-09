@@ -3,7 +3,7 @@
 // never an approval decision. Keep only fields relevant to category-specific review.
 const {cleanText}=require('./editorial-text');
 const {jsonLdScripts}=require('./html-scripts');
-const FIELDS=['@type','name','description','url','license','publisher','author','creator','provider','organizer','distribution','datePublished','dateModified','startDate','endDate','validThrough','applicationDeadline','closingDate','deadline','temporalCoverage','spatialCoverage','encodingFormat','contentUrl','applicationCategory','operatingSystem','offers','featureList','softwareVersion'];
+const FIELDS=['@type','name','description','url','license','publisher','author','creator','provider','organizer','distribution','datePublished','dateModified','startDate','endDate','validThrough','applicationDeadline','closingDate','deadline','temporalCoverage','spatialCoverage','encodingFormat','contentUrl','downloadURL','mediaType','format','applicationCategory','operatingSystem','offers','featureList','softwareVersion'];
 function decode(text){return String(text||'').replace(/&nbsp;|&#160;/gi,' ').replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'").replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16)));}
 function compact(value,depth=0){
  if(depth>3||value==null)return undefined;

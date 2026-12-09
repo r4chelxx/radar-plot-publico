@@ -5,7 +5,7 @@
 const fs=require('node:fs');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {hasDocumentedToolFunction,hasGenericToolIdentity}=require('./tool-publication-evidence');
-const {explicitOrganization,knownOrganizationForUrl,publisherName}=require('./build-editorial-record-drafts');
+const {explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern}=require('./build-editorial-record-drafts');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const outPath=process.argv[3]||'intake/editorial-evidence-review.json';
 
@@ -181,17 +181,18 @@ function review(c,asOf=new Date()){
   const d=ld.find(x=>/dataset/.test(x.type))?.data
    ||(/dataset/i.test(flat(a.structuredEvidence?.['@type']||''))?a.structuredEvidence:null);
   if(/\/indicator\//i.test(c.url||'')&&/^(?:world bank open data|open data|data catalog)$/i.test(title)&&!d?.name)missing.push('nome específico do indicador ausente na página inspecionada');
-  const distribution=d?.distribution;
-  const distributions=[].concat(distribution||[]).filter(x=>x&&typeof x==='object');
+  const distributions=datasetDistributions(d).filter(item=>item.url);
   checks.datasetSignal=!!d||/(dataset|data catalog|open data|dados abertos|base de dados|microdata|microdados|data portal)/i.test(title+' '+text);
   const organizationText=[a.pageDescription||'',a.evidenceText||''].join(' ');
   checks.organization=!!(cleanDatasetValue(a.structuredEvidence?.organization)||publisherName(d||{})||explicitOrganization(organizationText)||knownOrganizationForUrl(a.finalUrl||c.url));
   const fileFormat=/\.(?:csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
   const linkedResource=(a.resourceLinks||[]).some(x=>{const u=String(x.url||'');return fileFormat.test(u)||((/\/(?:api|download|dataset|datasets|data)(?:\/|$)/i.test(u)||/^https:\/\/api\./i.test(u))&&/download|dataset|data|api/i.test(String(x.label||'')));});
-  checks.directResource=distributions.some(x=>/^https?:\/\//i.test(String(x.contentUrl||x.url||'')))||linkedResource;
+  checks.directResource=distributions.length>0||linkedResource;
   checks.webAccess=(a.tabularData||[]).some(x=>x.rows>=3&&x.columns>=2)&&!excludedPath.test(new URL(c.url).pathname);
   checks.directResource=checks.directResource||checks.webAccess;
-  checks.format=!!(distribution&&/(csv|json|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt|api)/i.test(flat(distribution)))||/\b(csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/i.test(text)||(a.resourceLinks||[]).some(x=>fileFormat.test(String(x.url||'')));
+  checks.format=datasetFormatPattern.test(cleanDatasetValue(d?.encodingFormat))
+   ||distributions.some(x=>x.format.some(format=>datasetFormatPattern.test(format))||fileFormat.test(x.url))
+   ||datasetFormatPattern.test(text)||(a.resourceLinks||[]).some(x=>fileFormat.test(String(x.url||'')));
   const temporalMetadata=[d?.temporalCoverage,d?.temporalResolution].some(value=>cleanDatasetValue(value));
   const spatialMetadata=[d?.spatialCoverage,d?.spatialResolution].some(value=>cleanDatasetValue(value));
   const temporalText=/\b(?:from|between|cover(?:s|ing)?|data for|records? for|observations? for|indicators? for|period|annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria|cobre|abrange|dados de)\b[^.!?]{0,120}\b(?:19|20)\d{2}\b/i.test(text)

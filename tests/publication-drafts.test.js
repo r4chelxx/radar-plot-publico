@@ -250,3 +250,22 @@ test('does not create tool drafts from report or directory pages even when label
  assert.equal(out.drafts.length,0);
 });
 
+
+test('a documented dataset can use a structured download without a file suffix',()=>{
+ const {extractEvidence}=require('../scripts/editorial-page-evidence');
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const url='https://official.example/observations', download='https://official.example/files/123';
+ const format='application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
+ const metadata={'@type':'Dataset',name:'Municipal observations',publisher:{name:'Statistics Office'},
+  temporalCoverage:'2020/2025',distribution:{'@type':'DataDownload',downloadURL:download,mediaType:format}};
+ const facts=extractEvidence('<script type="application/ld+json">'+JSON.stringify(metadata)+'</script>',url);
+ const candidate={id:'format',url,category:'datasets',status:'pending',audit:{pageTitle:metadata.name,httpStatus:200,contentType:'text/html',...facts}};
+ const review=reviewCandidate(candidate);
+ assert.equal(review.checks.directResource,true);
+ assert.equal(review.checks.format,true);
+ assert.equal(review.decision,'evidence_complete_for_record_draft');
+ const draft=buildDrafts({candidates:[candidate]},{records:[review]}).drafts[0];
+ assert.equal(draft.recordDraft.api,download);
+ assert.equal(draft.recordDraft.format,format);
+ assert.equal(draft.publicationReady,false);
+});
