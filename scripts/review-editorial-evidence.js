@@ -131,9 +131,17 @@ function deadlineDates(text,confirmedCall=false){
  const callTerms=/(apply|application|grant|fellowship|scholarship|submit|submission|entry|entries|inscri[cç][oõ]|candidatura|bolsa|edital|postulaci[oó]n|postulaciones|inscripci[oó]n|inscripciones|convocatoria|candidature|candidater|postuler)/i;
  const dates=[];
  for(const sentence of text.split(/(?<=[.!?])\s+/)){
-  if(!cues.test(sentence))continue;
+  const cue=cues.exec(sentence);
+  if(!cue)continue;
   const standalone=confirmedCall&&/^(?:the\s+)?(?:deadline|closing date|prazo(?: final)?)\s*(?::|is\b|[-–—])/i.test(sentence.trim());
-  if(standalone||callTerms.test(sentence))dates.push(...dateCandidates(sentence));
+  if(!standalone&&!callTerms.test(sentence))continue;
+  const context=sentence.slice(cue.index+cue[0].length).split(
+   /;|\b(?:applications? open|(?:programme?|training|fellowship|event|orientation) (?:starts?|begins?)|winners? (?:announced|selected))\b/i
+  )[0];
+  if(!/\b(?:to be announced|to be determined|coming soon|a definir)\b/i.test(context)){
+   const [date]=dateCandidates(context);
+   if(date)dates.push(date);
+  }
  }
  return [...new Set(dates)];
 }

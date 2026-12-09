@@ -57,3 +57,21 @@ test('extracts a deadline labeled in Spanish from the primary page',()=>{
  const facts=explicitPageFacts('<main><p>Fecha límite: 4 de diciembre de 2026.</p></main>',new Date('2026-12-02T12:00:00Z'));
  assert.equal(facts.deadline,'2026-12-04');
 });
+
+test('an opening date does not become a deadline for the application',()=>{
+ const facts=explicitPageFacts('<main><p>Applications open on January 8, 2099.</p><p>The program starts on March 12, 2099.</p></main>');
+ assert.equal(facts.deadline,null);
+});
+test('extracts explicitly labeled Portuguese and French submission deadlines',()=>{
+ for(const [notice,expected] of [
+  ['Inscrições até 1 de março de 2099.','2099-03-01'],
+  ['Date limite de candidature : 1er décembre 2099.','2099-12-01'],
+  ['Application deadline: Feb. 4, 2099.','2099-02-04']
+ ]){
+  assert.equal(explicitPageFacts('<main><p>'+notice+'</p></main>').deadline,expected);
+ }
+});
+test('does not fill an unannounced deadline with a date in the next sentence',()=>{
+ const facts=explicitPageFacts('<main><p>Application deadline: to be announced. The programme begins February 4, 2099.</p></main>');
+ assert.equal(facts.deadline,null);
+});

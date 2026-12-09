@@ -43,7 +43,7 @@ function structuredPageFacts(html){
   }
   return null;
  };
- const rawDeadline=first(['applicationDeadline','submissionDeadline','closingDate','validThrough','deadline','dueDate']);
+ const rawDeadline=first(['applicationDeadline','submissionDeadline','closingDate','deadline']);
  const deadline=isoDate(rawDeadline||'');
  const eligibility=first(['eligibility','eligibilityCriteria','eligibleApplicants','applicantType','audience']);
  const rawStatus=first(['applicationStatus','availability','status']);
