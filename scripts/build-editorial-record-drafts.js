@@ -232,8 +232,8 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.territoryTier='Outros';
    record.kind=/catalog|catálogo/i.test(pageTitle+' '+text)?'catalog':/portal/i.test(pageTitle+' '+text)?'portal':/system/i.test(pageTitle+' '+text)?'system':'dataset';
    record.themes=['Dados abertos'];
-   record.coverage=sentence(text,/(?:\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i)||clean(audit.pageDescription)||null;
-   const geography=[pageTitle,audit.pageDescription,JSON.stringify(data.spatialCoverage||''),record.coverage].filter(Boolean).join(' ');
+   record.coverage=clean(data.coverageSample)||sentence(text,/(?:\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i)||clean(audit.pageDescription)||null;
+   const geography=[pageTitle,audit.pageDescription,JSON.stringify(data.spatialCoverage||''),data.coverageSample?null:record.coverage].filter(Boolean).join(' ');
    if(!/\b(global|worldwide)\b/i.test(geography))record.territoryTier=/\b(?:munic[ií]pio de Salvador|Salvador[, ]+(?:Bahia|\(?BA\)?))\b/i.test(geography)?'Salvador':/\bBahia\b/i.test(geography)?'Bahia':/\b(?:Brasil|Brazil)\b/i.test(geography)?'Brasil':'Outros';
    record.frequency=sentence(text,/(?:update frequency|updated (?:daily|weekly|monthly|annually|quarterly)|monthly|annual|quarterly|atualiza[cç][aã]o (?:di[aá]ria|semanal|mensal|anual)|mensal|anual|trimestral)/i)||unknown;
    const fileFormat=/\.(csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
@@ -242,7 +242,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.format=clean(formats.join(', '))||linkedFormats.join(', ')||textFormats.join(', ')||(/\bapi\b/i.test(text)?'API':null);
    record.period=clean(data.temporalCoverage)||sentence(text,/\b20\d{2}\b.{0,30}\b20\d{2}\b/i)||unknown;
    record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
-   record.geoUnit=clean(spatial)||sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i)||unknown;
+   record.geoUnit=clean(spatial)||(!data.coverageSample&&sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i))||unknown;
    const resources=(audit.resourceLinks||[]).filter(x=>/^https:\/\//i.test(x.url||''));
    const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=distributions.find(x=>x.url&&x.format.some(value=>datasetFormatPattern.test(value)))||distributions.find(x=>x.url);
    record.api=distribution?.url||resource?.url||null;

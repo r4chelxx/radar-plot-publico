@@ -86,3 +86,48 @@ test('queue audit preserves transient HTTP status without parsing the blocked pa
  assert.equal(result.audit.result,'inconclusive');
  assert.equal(result.audit.evidenceText,'');
 });
+
+test('a transient failure rechecks the saved primary call even if the aggregator is unavailable',()=>{
+ const {auditTarget}=require('../scripts/audit-editorial-queue');
+ const url='https://opportunitydesk.org/program';
+ const primaryUrl='https://official.example/fellowship';
+ const candidate={url,category:'opportunities',audit:{httpStatus:503,sourceResolution:{discoveryUrl:url,primaryUrl}}};
+ assert.equal(auditTarget(candidate),primaryUrl);
+ assert.equal(auditTarget({...candidate,audit:{...candidate.audit,httpStatus:410}}),url);
+ assert.equal(auditTarget({...candidate,audit:{...candidate.audit,sourceResolution:{discoveryUrl:url,primaryUrl:'https://facebook.com/page'}}}),url);
+ assert.equal(auditTarget({...candidate,audit:{...candidate.audit,sourceResolution:{discoveryUrl:'https://opportunitydesk.org/another',primaryUrl}}}),url);
+});
+test('a Google News candidate can retry a source saved in its audit after a network failure',()=>{
+ const {auditTarget}=require('../scripts/audit-editorial-queue');
+ const url='https://news.google.com/rss/articles/known-call';
+ const primaryUrl='https://official.example/fellowship';
+ assert.equal(auditTarget({url,audit:{httpStatus:null,sourceResolution:{discoveryUrl:url,primaryUrl}}}),primaryUrl);
+});
+
+test('the generic World Bank page uses the exact indicator and observed data from the official API',async()=>{
+ const {inspect}=require('../scripts/audit-editorial-queue');
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const url='https://data.worldbank.org/indicator/EXAMPLE.ID';
+ const response=(url,json)=>({url,ok:true,status:200,headers:new Headers({'content-type':'text/html'}),
+  text:async()=>'<title>World Bank Open Data</title>',json:async()=>json});
+ const item={id:'example',url,category:'datasets',title:'Conflicting title from discovery'};
+ const makeFetch=observationId=>async address=>{
+  if(address===url)return response(address,null);
+  if(address.includes('/v2/indicator/'))return response(address,[{},[{id:'EXAMPLE.ID',name:'Verified research observations',source:{id:'12'},sourceNote:'Official methodology for the observed figures.'}]]);
+  assert.match(address,/source=12/);
+  return response(address,[{},[{indicator:{id:observationId},country:{value:'Brazil'},date:'2025',value:3}]]);
+ };
+ const confirmed=await inspect(item,true,makeFetch('EXAMPLE.ID'));
+ assert.equal(confirmed.audit.pageTitle,'Verified research observations');
+ assert.match(confirmed.audit.evidenceText,/Amostra.*Brazil.*2025/);
+ const review=reviewCandidate(confirmed);
+ assert.equal(review.decision,'evidence_complete_for_record_draft');
+ const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
+ const [{recordDraft}]=buildDrafts({candidates:[confirmed]},{records:[review]}).drafts;
+ assert.equal(recordDraft.territoryTier,'Outros');
+ assert.match(recordDraft.coverage,/Amostra.*Brazil.*2025/);
+ assert.match(recordDraft.api,/source=12&format=json/);
+ const mismatch=await inspect(item,true,makeFetch('OTHER.ID'));
+ assert.equal(mismatch.audit.pageTitle,'World Bank Open Data');
+ assert.equal(reviewCandidate(mismatch).decision,'pending_more_evidence');
+});
