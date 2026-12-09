@@ -212,3 +212,17 @@ test('Gmail unwraps opportunity links in Substack emails and names the item from
   assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,4);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('Gmail preflight separates OAuth rejection from API access without reading mail',async()=>{
+ const {probeGmail}=require('../scripts/discover-gmail-newsletters');
+ const env={RADAR_GMAIL_CLIENT_ID:'client',RADAR_GMAIL_CLIENT_SECRET:'secret',RADAR_GMAIL_REFRESH_TOKEN:'refresh'};
+ const rejected=await probeGmail(async()=>({ok:false,status:401,json:async()=>({error:'invalid_client'})}),env);
+ assert.deepEqual(rejected,{status:'error',stage:'oauth',reason:'invalid_client'});
+ const calls=[];
+ const result=await probeGmail(async url=>{
+  calls.push(url);
+  return {ok:true,json:async()=>url.includes('oauth2')?{access_token:'test-token'}:{labels:[{name:'Radar PLOT.'}]}};
+ },env);
+ assert.deepEqual(result,{status:'ok',stage:'gmail-label'});
+ assert.deepEqual(calls,['https://oauth2.googleapis.com/token','https://gmail.googleapis.com/gmail/v1/users/me/labels']);
+});

@@ -74,17 +74,41 @@ function extract(message){
   seen.add(url);return true;
  }).map(item=>({url:canonical(item.raw),...(isSubstackRedirect(item.raw)?{redirectUrl:new URL(item.raw).toString()}:{}),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:'uncategorized',sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
 }
+const credentialKeys=['RADAR_GMAIL_CLIENT_ID','RADAR_GMAIL_CLIENT_SECRET','RADAR_GMAIL_REFRESH_TOKEN'];
+async function refreshAccessToken(fetcher,id,secret,refresh){
+  const tokenResponse=await fetcher('https://oauth2.googleapis.com/token',{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},signal:AbortSignal.timeout(12000),body:new URLSearchParams({client_id:id,client_secret:secret,refresh_token:refresh,grant_type:'refresh_token'})});
+  if(!tokenResponse.ok){const oauthError=await tokenResponse.json().catch(()=>({}));const code=String(oauthError.error||'unknown').replace(/[^a-z0-9_-]/gi,'').slice(0,50);const failure=Error('OAuth HTTP '+tokenResponse.status+' '+code);failure.oauthStatus=tokenResponse.status;failure.oauthCode=code;throw failure;}
+  const token=(await tokenResponse.json()).access_token;
+  if(!token)throw Error('Missing access token');
+ return token;
+}
+async function probeGmail(fetcher=fetch,env=process.env){
+ const values=credentialKeys.map(key=>String(env[key]||'').trim());
+ const missing=credentialKeys.filter((_,i)=>!values[i]);
+ if(missing.length)return {status:'unconfigured',stage:'oauth',missing};
+ if(/^ya29\./.test(values[2]))return {status:'error',stage:'oauth',reason:'access-token-in-refresh-secret'};
+ let token;
+ try{token=await refreshAccessToken(fetcher,...values);}
+ catch(error){return {status:'error',stage:'oauth',reason:error.oauthCode||'token-request-failed'};}
+ try{
+  const result=await fetcher('https://gmail.googleapis.com/gmail/v1/users/me/labels',{
+   signal:AbortSignal.timeout(12000),headers:{authorization:'Bearer '+token}
+  });
+  if(!result.ok)return {status:'error',stage:'gmail-api',httpStatus:result.status};
+  const body=await result.json();
+  if(!Array.isArray(body.labels))return {status:'error',stage:'gmail-api',reason:'invalid-label-response'};
+  const expected=env.RADAR_GMAIL_LABEL||'Radar PLOT.';
+  return body.labels.some(item=>item.name===expected)?{status:'ok',stage:'gmail-label'}:{status:'error',stage:'gmail-label',reason:'label-not-found'};
+ }catch{return {status:'error',stage:'gmail-api',reason:'request-failed'};}
+}
 async function collect(fetcher=fetch,env=process.env){
  const health={source:'Gmail Radar PLOT',status:'unconfigured',items:0,coverageStatus:'unavailable'};
- const [id,secret,refresh]=['RADAR_GMAIL_CLIENT_ID','RADAR_GMAIL_CLIENT_SECRET','RADAR_GMAIL_REFRESH_TOKEN'].map(key=>String(env[key]||'').trim());
+ const [id,secret,refresh]=credentialKeys.map(key=>String(env[key]||'').trim());
  const missing=[['RADAR_GMAIL_CLIENT_ID',id],['RADAR_GMAIL_CLIENT_SECRET',secret],['RADAR_GMAIL_REFRESH_TOKEN',refresh]].filter(([,value])=>!String(value||'').trim()).map(([name])=>name);
  if(missing.length)return {source:'gmail',leads:[],health:[{...health,reason:'Missing GitHub Actions secret(s): '+missing.join(', ')}]};
  if(/^ya29\./.test(refresh))return {source:'gmail',leads:[],health:[{...health,status:'error',reason:'The refresh-token secret contains an access token, which cannot renew Gmail access.',failureClass:'oauth-token-type',errorCode:'access-token-in-refresh-secret'}]};
  try{
-  const tokenResponse=await fetcher('https://oauth2.googleapis.com/token',{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},body:new URLSearchParams({client_id:id,client_secret:secret,refresh_token:refresh,grant_type:'refresh_token'})});
-  if(!tokenResponse.ok){const oauthError=await tokenResponse.json().catch(()=>({}));const code=String(oauthError.error||'unknown').replace(/[^a-z0-9_-]/gi,'').slice(0,50);const failure=Error('OAuth HTTP '+tokenResponse.status+' '+code);failure.oauthStatus=tokenResponse.status;failure.oauthCode=code;throw failure;}
-  const token=(await tokenResponse.json()).access_token;
-  if(!token)throw Error('Missing access token');
+  const token=await refreshAccessToken(fetcher,id,secret,refresh);
   const retryBaseMs=Math.min(5000,Math.max(0,Number(env.RADAR_GMAIL_RETRY_BASE_MS||1000)));
   const api=async path=>{
    for(let attempt=0;attempt<5;attempt++){
@@ -170,4 +194,4 @@ async function collect(fetcher=fetch,env=process.env){
  }catch(e){const reason=String(e.message||e).replace(/[\r\n]/g,' ').slice(0,140);const diagnostics=e.oauthCode==='invalid_client'?{errorCode:'invalid_client',failureClass:'oauth-client-configuration',recommendedAction:'Reauthorize or replace the OAuth client ID/secret pair in the public repository.'}:e.oauthCode==='invalid_grant'?{errorCode:'invalid_grant',failureClass:'oauth-refresh-token',recommendedAction:'Generate a new refresh token for the same OAuth client and update the public repository secret.'}:e.gmailApiStatus===403&&e.gmailApiReason==='accessNotConfigured'?{errorCode:e.gmailApiReason,failureClass:'gmail-api-disabled',recommendedAction:'Enable Gmail API in the Google Cloud project that owns this OAuth client, then retry.'}:e.gmailApiStatus===403&&/insufficientPermissions|insufficient.*scope/i.test(e.gmailApiReason||'')?{errorCode:e.gmailApiReason,failureClass:'gmail-oauth-scope',recommendedAction:'Authorize the OAuth client with https://www.googleapis.com/auth/gmail.readonly and replace the refresh token.'}:e.gmailApiStatus===403?{errorCode:e.gmailApiReason,failureClass:'gmail-api-permission',recommendedAction:'Check Gmail API access, OAuth consent scopes, and whether the connected account permits read-only Gmail access.'}:{};return {source:'gmail',leads:[],health:[{...health,status:'error',reason,...diagnostics}]}}
 }
 if(require.main===module)collect().then(r=>{fs.mkdirSync('intake',{recursive:true});fs.writeFileSync('intake/gmail-discovery.json',JSON.stringify({source:r.source,leads:r.leads},null,2)+'\n');fs.writeFileSync('intake/gmail-health.json',JSON.stringify({health:r.health},null,2)+'\n');console.log(JSON.stringify({gmailCandidates:r.leads.length,health:r.health}));});
-module.exports={collect,extract,isSubstackRedirect,resolveSubstackRedirect};
+module.exports={collect,probeGmail,extract,isSubstackRedirect,resolveSubstackRedirect};

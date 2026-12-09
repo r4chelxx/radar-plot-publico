@@ -1,0 +1,28 @@
+name: Radar Gmail credential preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check OAuth and label access without reading messages
+        env:
+          RADAR_GMAIL_CLIENT_ID: ${{ secrets.RADAR_GMAIL_CLIENT_ID }}
+          RADAR_GMAIL_CLIENT_SECRET: ${{ secrets.RADAR_GMAIL_CLIENT_SECRET }}
+          RADAR_GMAIL_REFRESH_TOKEN: ${{ secrets.RADAR_GMAIL_REFRESH_TOKEN }}
+        run: |
+          node - <<'NODE'
+          const {probeGmail}=require('./scripts/discover-gmail-newsletters');
+          probeGmail().then(result=>{
+            console.log(JSON.stringify(result));
+            process.exitCode=result.status==='ok'?0:1;
+          }).catch(()=>{console.error('Gmail preflight failed');process.exitCode=1;});
+          NODE
