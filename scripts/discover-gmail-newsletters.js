@@ -3,12 +3,13 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {canonical}=require('./lead-identity');
 const label=process.env.RADAR_GMAIL_LABEL||'Radar PLOT.';
-const extractionVersion=5;
+const extractionVersion=6;
 const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|opportunit(?:y|ies)|oportunidade(?:s)?|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
+const ignoredAnchor=/^(?:unsubscribe|manage preferences|update your preferences|view in browser|view email in browser|cancelar inscri[cç][aã]o|gerenciar prefer[eê]ncias|ver no navegador)\b/i;
 const genericAnchor=/^(?:here|click here|read more|learn more|see more|view|open link|aqui|clique aqui|saiba mais|leia mais|acesse|veja mais)[.!…]?$/i;
 const opportunityHeading=/(?:grant|fellowship|scholarship|award|prize|pr[eê]mio|bolsa|edital|financiamento|call for|opportunit|resid[eê]ncia)/i;
 function textOnly(s){
- return String(s||'').replace(/<(script|style|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
+ return String(s||'').replace(/<(head|script|style|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
   .replace(/<br\b[^>]*>|<\/(?:p|div|li|tr|h[1-6])\s*>/gi,'\n')
   .replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ')
   .replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
@@ -48,10 +49,11 @@ function extract(message){
  const contextText=[message.snippet||'',body].join(' ');
  const obviousNoise=/(?:beehiiv\.com\/cdn-cgi|\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\.com\/|(?:threads\.net|youtu\.be|youtube\.com|t\.me)\/|\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\/)/i;
  const candidates=[];
- const anchors=[...body.matchAll(/<a\b[^>]*href=["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
+ const anchors=[...body.matchAll(/<a\b[^>]*href\s*=\s*["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
  const anchorUrls=new Set();
  for(const match of anchors){
   const fallback=textOnly(match[2]);
+  if(ignoredAnchor.test(fallback))continue;
   const wrapped=isSubstackRedirect(match[1]);
   const generic=genericAnchor.test(fallback);
   const heading=wrapped||generic?nearbyHeading(body,match.index,fallback):'';
@@ -62,17 +64,29 @@ function extract(message){
  }
  // Retain only contextually relevant links; resolve Substack tracking wrappers
  // before handing candidate URLs to the evidence gate.
- const plainText=contextText.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,' ');
- for(const match of plainText.matchAll(/https?:\/\/[^\s<>"')]+/g)){
+ const plainText=textOnly(contextText.replace(/<a\b[^>]*>[\s\S]*?<\/a>/gi,' '));
+ const markdown=/\[([^\]\r\n]{1,220})\]\(\s*(https?:\/\/[^\s<>)]+)\s*\)/gi;
+ for(const match of plainText.matchAll(markdown)){
+  if(!ignoredAnchor.test(match[1]))candidates.push({raw:match[2],title:match[1],context:match[1]});
+ }
+ const unlabelled=plainText.replace(markdown,' ');
+ for(const match of unlabelled.matchAll(/https?:\/\/[^\s<>"')]+/g)){
+
   let url;try{url=canonical(match[0])}catch{continue}
   if(anchorUrls.has(url))continue;
-  const context=plainText.slice(Math.max(0,match.index-1200),match.index+260);
-  const title=nearbyHeading(plainText,match.index,context)||subject;
+  const context=unlabelled.slice(Math.max(0,match.index-1200),match.index+260);
+  const previous=unlabelled.slice(0,match.index);
+  const inline=previous.slice(previous.lastIndexOf('\n')+1).replace(/^\W+|\W+$/g,'').trim();
+  if(ignoredAnchor.test(inline))continue;
+  const namedLink=/\(\s*$/.test(previous)&&inline.length>=8&&inline.length<=140;
+  const title=namedLink?inline:nearbyHeading(unlabelled,match.index,context)||subject;
   candidates.push({raw:match[0],context,title});
  }
  const seen=new Set();
  return candidates.filter(item=>{
   let url;try{url=canonical(item.raw)}catch{return false}
+  const host=new URL(url).hostname;
+  if(/(?:^|\.)list-manage\.com$|^(?:link\.mail\.beehiiv\.com|email\.beehiivstatus\.com|fonts\.googleapis\.com|fonts\.gstatic\.com|mailchi\.mp)$/i.test(host))return false;
   if(!/^https:\/\//.test(url)||(!isSubstackRedirect(url)&&obviousNoise.test(url))||seen.has(url))return false;
   if(!relevant.test(item.context)&&!relevant.test(url))return false;
   seen.add(url);return true;

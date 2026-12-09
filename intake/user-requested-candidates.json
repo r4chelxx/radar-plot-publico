@@ -87,6 +87,66 @@
         {"url":"https://docs.google.com/forms/d/e/1FAIpQLSf9edFJ-daXemi_FoeoLW0OY8Pf9UuucV8qayLibIKvR_ybnw/viewform","label":"Official application form"}
       ],
       "sourceEvidence": "Organization: Gênero e Número. Official call. Fellowship: Programa de Bolsas Aborto em Pílulas; five projects receive R$5,000 each. Applications close on 27 November 2026 at 23:59, after opening on 10 November 2026. Eligibility: journalists or communicators resident in Brazil, women cis/trans/travestis, trans men, transmasculine and non-binary people, with proven experience covering reproductive justice; individual or duo projects; active MEI or ME required for invoicing."
+    },
+    {
+      "title": "Prêmio Michael Elliott de Jornalismo",
+      "url": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+      "category": "opportunities",
+      "resourceLinks": [
+        {
+          "url": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+          "label": "Regulamento oficial do ICFJ"
+        }
+      ],
+      "sourceEvidence": "ICFJ. Prazo de inscrição 8 de janeiro de 2027. Jornalistas que trabalham na África, publicam em inglês ou apresentam tradução, e têm até dez anos de experiência."
+    },
+    {
+      "title": "Edital de Jornalismo de Educação — Categoria Estudante",
+      "url": "https://jeduca.org.br/edital/",
+      "category": "opportunities",
+      "resourceLinks": [
+        {
+          "url": "https://jeduca.org.br/edital/",
+          "label": "Edital e inscrições oficiais da Jeduca"
+        }
+      ],
+      "sourceEvidence": "Jeduca e Fundação Itaú. Inscrições até 29 de janeiro de 2027. Categoria estudante recebe TCCs de formandos de 2026 e recém-formados que apresentaram o trabalho em 2024 ou 2025."
+    },
+    {
+      "title": "Atlas da Notícia — painel e base sobre jornalismo local",
+      "url": "https://atlas.jor.br/dados/app/",
+      "category": "datasets",
+      "resourceLinks": [
+        {
+          "url": "https://atlas.jor.br/api/documentacao-da-api/",
+          "label": "Documentação da API do Atlas da Notícia"
+        }
+      ],
+      "sourceEvidence": "Projor e Volt Data Lab. Levantamento brasileiro de veículos jornalísticos por município, com painel público e API documentada. Verificar cobertura e versão antes de comparar séries."
+    },
+    {
+      "title": "Calculadora de variação percentual — The Calculator Site",
+      "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
+      "category": "tools",
+      "resourceLinks": [
+        {
+          "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
+          "label": "Calculadora gratuita no navegador"
+        }
+      ],
+      "sourceEvidence": "Calculadora gratuita para obter a diferença percentual entre um valor inicial e um valor final e conferir o cálculo. Requer JavaScript para funcionar."
+    },
+    {
+      "title": "OSINT Navigator — buscador de ferramentas de investigação",
+      "url": "https://navigator.indicator.media/",
+      "category": "tools",
+      "resourceLinks": [
+        {
+          "url": "https://navigator.indicator.media/",
+          "label": "Buscador público e metodologia"
+        }
+      ],
+      "sourceEvidence": "Indicator. Busca gratuita no navegador em um catálogo de ferramentas de pesquisa e verificação de fontes abertas. Confira a ferramenta recomendada em sua documentação original."
     }
   ]
 }
