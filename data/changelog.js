@@ -6,19 +6,15 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-09",
   "items": [
     {
-      "id": "bde1c59e7b6981e6f52bd6401dc1b2eb5e56b6613699d12f8d63537d5f738b68",
-      "title": "How the UK public data tools work"
-    },
-    {
       "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
-      "title": "Online investigation tool"
+      "title": "DNSlytics"
     },
     {
       "id": "auto-1533fbcba72b54d5",
-      "title": "Channel Search"
+      "title": "MW Geofind — Channel Search"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: How the UK public data tools work; Online investigation tool; Channel Search."
+  "detail": "Registros aprovados individualmente: DNSlytics e MW Geofind. Correção de 9/12: removemos a ficha How the UK public data tools work, que descrevia quatro produtos em uma página de documentação, e atualizamos os nomes e a descrição das ferramentas mantidas."
 }, 
 {
   "date": "2026-12-08",
