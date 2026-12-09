@@ -2,6 +2,70 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-09",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-09",
+  "items": [
+    {
+      "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
+      "title": "Sustainable Media for Democracy (SM4D)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Sustainable Media for Democracy (SM4D)."
+},
+{
+  "date": "2026-12-09",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-09",
+  "items": [
+    {
+      "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
+      "title": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)"
+    },
+    {
+      "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
+      "title": "International aid disbursed to total education, AFD to Djibouti (USD million)"
+    },
+    {
+      "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
+      "title": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)"
+    },
+    {
+      "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
+      "title": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million)"
+    },
+    {
+      "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
+      "title": "International aid disbursed to total education, DFID to Malawi (USD million)"
+    },
+    {
+      "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
+      "title": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million)"
+    },
+    {
+      "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
+      "title": "International aid disbursed to total education, Germany to Afghanistan (USD million)"
+    },
+    {
+      "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
+      "title": "International aid disbursed to total education, World Bank to Georgia (USD million)"
+    },
+    {
+      "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
+      "title": "International aid disbursed to total education, European Commission to Cambodia (USD million)"
+    },
+    {
+      "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
+      "title": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million)"
+    },
+    {
+      "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
+      "title": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million); International aid disbursed to total education, AFD to Djibouti (USD million); International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million); International aid to total education executed by AFD and French Embassy in Madagascar (USD million); International aid disbursed to total education, DFID to Malawi (USD million); International aid disbursed to total education, Global Partnership for Education to Guinea (USD million); International aid disbursed to total education, Germany to Afghanistan (USD million); International aid disbursed to total education, World Bank to Georgia (USD million); International aid disbursed to total education, European Commission to Cambodia (USD million); International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million); International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)."
+}, 
+{
+  "date": "2026-12-09",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-09",
   "items": [
