@@ -85,3 +85,18 @@ test('discovers Portuguese calls with plural and accented funding terms',()=>{
  const xml='<rss><channel><item><title>Jornalismo: inscrições abertas para programa de formação</title><link>https://example.org/inscricoes</link></item><item><title>Jornalismo: editais para projetos investigativos</title><link>https://example.org/editais</link></item><item><title>Jornalismo: prêmios para reportagens independentes</title><link>https://example.org/premios</link></item><item><title>Jornalismo: edital para projetos de reportagem</title><link>https://example.org/edital</link></item></channel></rss>';
  assert.equal(extract(xml).length,4);
 });
+
+test('RSS origin hints ignore homepages, unrelated domains and ambiguous publisher links',()=>{
+ const extractLinks=(links)=>extract('<rss><channel><item>'+
+  '<title>Investigative journalism fellowship applications open</title>'+
+  '<link>https://news.google.com/rss/articles/publisher-example</link>'+
+  '<source url="https://newsroom.example.org/">Example News</source>'+
+  '<description><![CDATA['+links.map(url=>'<a href="'+url+'">link</a>').join('')+']]></description>'+
+  '</item></channel></rss>')[0];
+ const homepage='https://newsroom.example.org/';
+ const other='https://other.example.org/fellowship';
+ const call='https://www.newsroom.example.org/programs/fellowship';
+ assert.equal(extractLinks([homepage,other,call]).url,call);
+ assert.equal(extractLinks([homepage,other]).url,'https://news.google.com/rss/articles/publisher-example');
+ assert.equal(extractLinks([call,'https://newsroom.example.org/programs/another']).url,'https://news.google.com/rss/articles/publisher-example');
+});

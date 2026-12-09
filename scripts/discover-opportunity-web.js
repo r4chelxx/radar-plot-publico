@@ -2,6 +2,7 @@
 // Targeted public web search via Google News RSS; news links are leads, never verified grants.
 const fs=require('node:fs');
 const {canonical}=require('./lead-identity');
+const {articleIdFromGoogleNewsUrl}=require('./google-news-link');
 // Search several Google News editions. The old collector sent even its
 // Portuguese queries to the US-English edition, which narrowed discovery to
 // English-language and US-indexed results.
@@ -39,17 +40,25 @@ function publisherInfo(body){
  const url=match[1].match(/\burl\s*=\s*(['"])(.*?)\1/i)?.[2]||'';
  return {name:decode(match[2]),url:decode(url)};
 }
-function externalArticleLink(body){
+function externalArticleLink(body,publisher){
+ const host=hostname=>hostname.toLowerCase().replace(/^www\./,'');
+ let publisherUrl;
+ try{publisherUrl=new URL(publisher.url);}catch{return '';}
+ const hostname=host(publisherUrl.hostname);
+ if(!hostname.includes('.')||/(?:^|\.)google\.com$|\.(?:local|internal)$/.test(hostname)||/^\d+\.\d+\.\d+\.\d+$/.test(hostname))return '';
+ const articleLinks=new Set();
  let description=field(body,'description').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
   .replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&amp;/g,'&');
  for(const match of description.matchAll(/<a\b[^>]*href\s*=\s*(['"])(.*?)\1/gi)){
   try{
    const url=new URL(decode(match[2]));
-   if(url.protocol!=='https:'||/(^|\.)news\.google\.com$/i.test(url.hostname)||/(^|\.)google\.com$/i.test(url.hostname))continue;
-   return url.href;
+   if(url.protocol!=='https:'||url.username||url.password||url.port||host(url.hostname)!==hostname)continue;
+   const landingPath=url.pathname.replace(/\/$/,'');
+   if(!landingPath||landingPath===publisherUrl.pathname.replace(/\/$/,'')||/^\/(?:about|contact|home|privacy|subscribe|newsletter|login)$/i.test(landingPath))continue;
+   articleLinks.add(canonical(url.href));
   }catch{}
  }
- return '';
+ return articleLinks.size===1?[...articleLinks][0]:'';
 }
 function extract(xml){
  const leads=[],seen=new Set();
@@ -57,9 +66,11 @@ function extract(xml){
   const body=match[1],title=decode(body.match(/<title>([\s\S]*?)<\/title>/i)?.[1]),raw=decode(body.match(/<link>([\s\S]*?)<\/link>/i)?.[1]);
   if(!opportunity.test(title)||!funding.test(title)||!raw)continue;
   try{
-   const discoveryUrl=canonical(raw),directUrl=externalArticleLink(body),url=canonical(directUrl||raw);
-   if(!/^https?:\/\//.test(url)||seen.has(url))continue;
    const publisher=publisherInfo(body);
+   const discoveryUrl=canonical(raw);
+   const directUrl=articleIdFromGoogleNewsUrl(discoveryUrl)?externalArticleLink(body,publisher):'';
+   const url=directUrl||discoveryUrl;
+   if(!/^https?:\/\//.test(url)||seen.has(url))continue;
    seen.add(url);
    const lead={url,title,category:'opportunities',sourceName:publisher.name?'Targeted public web search — '+publisher.name:'Targeted public web search',editorialStatus:'unverified',verificationRequired:true};
    if(url!==discoveryUrl){
