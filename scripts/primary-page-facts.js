@@ -49,13 +49,22 @@ function visibleFactText(html){
   .replace(/<noscript\b[\s\S]*?<\/noscript>/gi,' ')
   .replace(/<(?:header|nav|footer|aside)\b[^>]*>[\s\S]*?<\/(?:header|nav|footer|aside)\s*>/gi,' ')
   .replace(/<!--[\s\S]*?-->/g,' ');
- const main=source.match(/<(?:article|main)\b[^>]*>([\s\S]*?)<\/(?:article|main)\s*>/i);
- return cleanText(decode(main?main[1]:source),20000);
+ const sections=[];
+ const stack=[];
+ for(const tag of source.matchAll(/<(\/?)(article|main)\b[^>]*>/gi)){
+  const name=tag[2].toLowerCase();
+  if(!tag[1])stack.push({name,start:tag.index+tag[0].length});
+  else if(stack.at(-1)?.name===name){
+   const section=stack.pop();
+   if(!stack.length)sections.push(source.slice(section.start,tag.index));
+  }
+ }
+ return cleanText(decode(sections.length?sections.join(' '):source),20000);
 }
 function explicitPageFacts(html,now=new Date()){
  const text=visibleFactText(html);
  // Opening dates, publication dates and general program dates do not close a call.
- const deadlineCue=/(?:\b(?:deadline(?:\s+to\s+apply)?|closing date|prazo(?: final)?|fecha l[ií]mite(?: de (?:inscripci[oó]n|postulaci[oó]n))?|plazo (?:final|de (?:inscripci[oó]n|postulaci[oó]n))|date limite(?: de candidature| d['’]inscription)?)(?:\s*[:–—-]\s*|\s+(?:is|é|es|est)\s+)|\b(?:apply|submit|enter)\s+by\s+|\b(?:applications?|submissions?|entries?)\s+(?:close(?:s|d)?|end(?:s|ed)?|are due)\s+|\b(?:inscri[cç][oõ]es|candidaturas)\s+(?:(?:v[ãa]o|abertas)\s+)?at[ée]\s+|\b(?:inscripciones|postulaciones)\s+(?:hasta|cierran)\s+|\bcandidatures?\s+(?:jusqu['’]au|cl[oô]tur[ée]es? le)\s+)([^!?]{0,100})/gi;
+ const deadlineCue=/(?:\b(?:deadline(?:\s+(?:to\s+apply|for\s+(?:applications?|submissions?|entries?)))?|closing date|prazo(?: final)?|fecha l[ií]mite(?: de (?:inscripci[oó]n|postulaci[oó]n))?|plazo (?:final|de (?:inscripci[oó]n|postulaci[oó]n))|date limite(?: de candidature| d['’]inscription)?)(?:\s*[:–—-]\s*|\s+(?:is|é|es|est)\s+)|\b(?:apply|submit|enter)\s+by\s+|\b(?:applications?|submissions?|entries?)\s+(?:close(?:s|d)?|end(?:s|ed)?|are due)\s+|\b(?:inscri[cç][oõ]es|candidaturas)\s+(?:(?:v[ãa]o|abertas|podem ser (?:feitas|enviadas))\s+)?at[ée]\s+|\b(?:inscripciones|postulaciones)\s+(?:hasta|cierran)\s+|\bcandidatures?\s+(?:jusqu['’]au|cl[oô]tur[ée]es? le)\s+)([^!?]{0,100})/gi;
  const deadlineText=text.replace(/\b([ap])\.m\./gi,'$1m')
   .replace(/\b(jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec)\.(?=\s+\d)/gi,'$1');
  let deadline=null;
@@ -68,8 +77,10 @@ function explicitPageFacts(html,now=new Date()){
  }
  const eligibilityContext=text.match(/\b(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.]{0,240}\b(?:can|may|are eligible|qualify)\b[^.]{0,120}/i)
   ||text.match(/\b(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.]{0,240}\b(?:podem|poderão|são elegíveis|estão habilitados)\b[^.]{0,120}/i);
- const eligibilityMatch=text.match(/(?:eligib(?:ility|le)|who\s+(?:can|may)\s+apply|who\s+is\s+eligible\s+to\s+apply|eligible\s+applicants?|elegibilidade|quem\s+pod(?:e|em)\s+se\s+inscrever|open\s+to|available\s+to|for\s+(?:all\s+)?(?:journalists?|reporters?|newsrooms?|media\s+organizations?|researchers?))([^.]{0,320})/i);
- const eligibility=eligibilityContext|| (eligibilityMatch&&/\b(?:for|open to|available to|eligible|eligibility|who|jornalistas?|repórteres?|redações?|pesquisadores?)\b/i.test(eligibilityMatch[0])?eligibilityMatch[0]:null);
+ const eligibilityMatch=text.match(/(?:eligib(?:ility|le)|who\s+(?:can|may)\s+apply|who\s+is\s+eligible\s+to\s+apply|eligible\s+applicants?|elegibilidade|quem\s+pod(?:e|em)\s+(?:se\s+inscrever|participar)|open\s+to|available\s+to)([^.]{0,320})/i);
+ const eligibilityAnswer=text.match(/\bquem\s+pod(?:e|em)\s+(?:se\s+inscrever|participar)\s*\?\s*([^.?!]{20,250})/i)?.[1];
+ const restrictedAudience=text.match(/\b(?:categoria|bolsa|pr[eê]mio|edital)\b[^.!?]{0,75}\b(?:é|será)\s+exclusiv[oa]\s+para\s+([^.?!]{20,250})/i)?.[1];
+ const eligibility=restrictedAudience||eligibilityContext||eligibilityAnswer|| (eligibilityMatch&&/\b(?:for|open to|available to|eligible|eligibility|who|jornalistas?|repórteres?|redações?|pesquisadores?)\b/i.test(eligibilityMatch[0])?eligibilityMatch[0]:null);
  const organizationMatch=text.match(/\b(?:organized|organised|administered|hosted|offered|provided|published|produced|maintained|managed|funded|run|held)\s+by\s+((?:the\s+)?[\p{L}][\p{L}\d&.'’\-]*(?:\s+[\p{L}][\p{L}\d&.'’\-]*){1,6}?)(?=\s+(?:annually|since|for|in|on|to|which|that)\b|[,.!?]|$)/iu);
  const organizationCandidate=organizationMatch?.[1]?.trim().replace(/[.,!?;:]+$/,'')||null;
  const organization=organizationCandidate&&/[A-Z]/.test(organizationCandidate.replace(/^the\s+/i,''))?organizationCandidate:null;
@@ -77,6 +88,8 @@ function explicitPageFacts(html,now=new Date()){
  const closedMatch=text.match(/\b(?:applications?|submissions?|entries?|inscrições|inscricoes)\s+(?:are\s+)?closed\b|\b(?:call|fellowship|grant|award|edital|bolsa)\s+(?:is\s+)?closed\b/i);
  const pastDeadline=Boolean(deadline&&deadline<todayBahia(now));
  const status=closedMatch||pastDeadline?'encerrada':openMatch||deadline?'aberta':null;
- return {deadline:deadline||null,eligibility:eligibility?decode(eligibility).slice(0,320):null,eligibilityExplicit:Boolean(eligibility),organization,status};
+ const requirement=text.match(/\bapplicants? must (?:have|be)\s+[^.!?]{15,120}/i)?.[0];
+ const scope=eligibility?decode(eligibility).replace(/^eligibility\s*:?\s*/i,''):null;
+ return {deadline:deadline||null,eligibility:scope?[scope,requirement].filter(Boolean).join('. ').slice(0,320):null,eligibilityExplicit:Boolean(scope),organization,status};
 }
 module.exports={isoDate,todayBahia,visibleFactText,explicitPageFacts};

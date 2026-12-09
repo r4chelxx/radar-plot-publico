@@ -2,22 +2,22 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
   "id": "auto-2b6f9c2f163470ff",
-  "name": "AI discoveries dataset: JSON, CSV and API · AI Science Tracker",
+  "name": "Descobertas científicas com IA — AI Science Tracker",
   "org": "AI Science Tracker",
   "territoryTier": "Outros",
-  "kind": "catalog",
+  "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Conjunto de dados de vulnerabilidade global: os arquivos completos estão no Hugging Face; o site mantém vulnerabilidades-preview.json (vulnerabilidades exploradas e críticas recentes) e vulnerabilidades-overview.json (totais, categorias, fontes e licenças).",
+  "coverage": "Registros de descobertas científicas com participação de ferramentas de IA. As fichas incluem fontes, datas informadas e evidências para consulta.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json, text/csv",
-  "period": "2020/..",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Each component retains its stated license.",
+  "period": "Não informado pela fonte oficial",
+  "granularity": "Um registro por descoberta catalogada",
+  "geoUnit": "Não informada pela fonte oficial",
   "api": "https://aisciencetracker.org/data/discoveries.json",
   "docs": "https://aisciencetracker.org/dataset.html",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A cobertura depende das fontes reunidas pelo projeto. Os números e as alegações são reportados pelas fontes e não passaram por verificação independente pelo AI Science Tracker. Consulte o trabalho original.",
   "lastChecked": "2026-12-09",
   "url": "https://aisciencetracker.org/dataset.html",
   "description": "Registros de descoberta científica de IA relacionados a fontes, com evidências, datas e contexto de revisão editorial."

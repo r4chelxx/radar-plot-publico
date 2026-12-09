@@ -43,10 +43,17 @@ function extractEvidence(html,baseUrl=''){
    }
   }catch{/* invalid or relative links without a base URL are ignored */}
  }
- const visible=cleanText(source
+ let visible=cleanText(source
   .replace(/<(header|footer|nav)\b[^>]*>[\s\S]*?(?:<\/\1\s*>|$)/gi,' '),20000);
  const tabularData=[];
  const tableSource=source.replace(/<(script|style|template)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ');
+ if(/<title\b[^>]*>[^<]*percentage change calculator/i.test(tableSource)){
+  const calculator=[...tableSource.matchAll(/<form\b[^>]*>([\s\S]*?)<\/form>/gi)].some(([,form])=>
+   /<input\b[^>]*\bname\s*=\s*["']startValue["']/i.test(form)
+   &&/<input\b[^>]*\bname\s*=\s*["']endValue["']/i.test(form)
+   &&/<button\b[^>]*>\s*Calculate\s*<\/button>/i.test(form));
+  if(calculator)visible='Online percentage change calculator with fields for the initial and final values and a Calculate button. '+visible;
+ }
  for(const table of tableSource.matchAll(/<table\b[^>]*>([\s\S]*?)<\/table>/gi)){
   const rows=[...table[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)];
   const columns=Math.max(0,...rows.map(r=>(r[1].match(/<(?:td|th)\b/gi)||[]).length));
@@ -63,4 +70,24 @@ function rollingApplicationEvidence(text){
    ||/\b(?:applications?|submissions?|proposals?|pitches)\b.{0,100}\b(?:accepted|accepting|reviewed|considered|received)\b.{0,40}\b(?:on a )?rolling basis\b(?![^.!?]*(?:until|through|before|by\s+\d))/i.test(sentence)
    ||/\baccepting (?:applications?|submissions?|proposals?|pitches)\b.{0,60}\bon a rolling basis\b(?![^.!?]*(?:until|through|before|by\s+\d))/i.test(sentence)));
 }
-module.exports={extractEvidence,rollingApplicationEvidence};
+// The Atlas panel renders in an iframe. Confirm the documented, public subset
+// separately and label its actual scope rather than attributing the full Atlas to it.
+async function enrichAtlasEvidence(pageUrl,html,evidence,fetcher,signal){
+ let page;try{page=new URL(pageUrl)}catch{return null;}
+ if(page.origin!=='https://atlas.jor.br'||!/^\/dados\/app\/?$/.test(page.pathname)||!/apps\.nucleo\.jor\.br/i.test(html))return null;
+ const api='https://api.atlas.jor.br/api/v1/media/verified';
+ try{
+  const response=await fetcher(api,{signal,headers:{accept:'application/json'}});
+  if(!response.ok)return null;
+  const rows=await response.json();
+  if(!Array.isArray(rows)||!rows.some(x=>x&&typeof x.nome==='string'&&typeof x.cidade==='string'&&/^[A-Z]{2}$/.test(x.estado)))return null;
+  const title='Atlas da Notícia — veículos on-line verificados';
+  const description='Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil.';
+  evidence.structuredData.unshift({'@type':'Dataset',name:title,publisher:{name:'Projor'},description,
+   spatialCoverage:'Municípios do Brasil com veículos no recorte verificado',distribution:{contentUrl:api,encodingFormat:'application/json'}});
+  evidence.resourceLinks.unshift({url:api,label:'Atlas da Notícia — API pública de veículos verificados'});
+  evidence.evidenceText=description;
+  return {title,description};
+ }catch{return null;}
+}
+module.exports={extractEvidence,rollingApplicationEvidence,enrichAtlasEvidence};

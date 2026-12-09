@@ -1,5 +1,6 @@
 'use strict';
 
+const latinEntities={aacute:'á',agrave:'à',acirc:'â',atilde:'ã',auml:'ä',ccedil:'ç',eacute:'é',egrave:'è',ecirc:'ê',euml:'ë',iacute:'í',igrave:'ì',icirc:'î',iuml:'ï',ntilde:'ñ',oacute:'ó',ograve:'ò',ocirc:'ô',otilde:'õ',ouml:'ö',uacute:'ú',ugrave:'ù',ucirc:'û',uuml:'ü',ordm:'º',ordf:'ª'};
 const namedEntities={amp:'&',lt:'<',gt:'>',quot:'"',apos:"'",nbsp:' ',ndash:'–',mdash:'—',hellip:'…',laquo:'«',raquo:'»',rsquo:'’',lsquo:'‘',ldquo:'“',rdquo:'”',trade:'™',copy:'©',reg:'®'};
 
 function decodeEntities(value){
@@ -9,6 +10,7 @@ function decodeEntities(value){
    const n=lower[1]==='x'?parseInt(lower.slice(2),16):parseInt(lower.slice(1),10);
    return Number.isFinite(n)?String.fromCodePoint(Math.min(n,0x10ffff)):match;
   }
+  if(latinEntities[lower])return /^[A-Z]/.test(code)?latinEntities[lower].toUpperCase():latinEntities[lower];
   return Object.prototype.hasOwnProperty.call(namedEntities,lower)?namedEntities[lower]:match;
  });
 }

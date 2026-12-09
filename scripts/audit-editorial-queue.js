@@ -3,7 +3,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
-const {extractEvidence}=require('./editorial-page-evidence');
+const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
@@ -100,7 +100,9 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
     result:transient?'inconclusive':'unavailable',reason:'Fonte retornou HTTP '+res.status+'.'}};
   }
   const body=await res.text(),html=body.slice(0,500000);
-  const primary=followPrimary&&res.ok?primaryCallUrl(html,res.url):null;
+  const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
+  const hasCallFacts=structuredEvidence?.deadline&&structuredEvidence.eligibilityExplicit;
+  const primary=followPrimary&&item.category==='opportunities'&&!hasCallFacts?primaryCallUrl(html,res.url):null;
   if(primary&&item.category==='opportunities'){
    const resolved=await inspect({...item,url:primary,sourceEvidence:'',resourceLinks:[]},false,fetcher);
    return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};
@@ -125,13 +127,15 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
   else{result='non_html_resource_candidate';reason='URL acessível com tipo '+type+'; validar função e categoria.'}
   const indicator=item.category==='datasets'&&/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)
    ?await enrichWorldBankIndicator(worldBankIndicatorCode(res.url||item.url),title,pageEvidence,fetcher,ctrl.signal):null;
-  if(indicator){
+  const atlas=item.category==='datasets'&&/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)
+   ?await enrichAtlasEvidence(res.url||item.url,html,pageEvidence,fetcher,ctrl.signal):null;
+  if(indicator||atlas){
    result='needs_editorial_review';
-   reason='Código e observações confirmados na API oficial; revisar o escopo editorial.';
+   reason='Recurso confirmado na API oficial; revisar o escopo editorial.';
   }
-  const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
+
   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
-   pageTitle:indicator?.title||title,pageDescription:indicator?.description||description,evidenceText:pageEvidence.evidenceText,
+   pageTitle:atlas?.title||indicator?.title||title,pageDescription:atlas?.description||indicator?.description||description,evidenceText:pageEvidence.evidenceText,
    structuredData:pageEvidence.structuredData,structuredEvidence,tabularData:pageEvidence.tabularData,
    resourceLinks:pageEvidence.resourceLinks,evidenceOrigin:'primary-page',result,reason}}
  }catch(e){return{...item,audit:{checkedAt:now.toISOString(),httpStatus:null,contentType:'',pageTitle:item.title||'',pageDescription:'',evidenceText:'',structuredData:[],resourceLinks:[],result:'inconclusive',reason:e.name==='AbortError'?'Timeout; tentar em auditoria futura.':'Falha de rede; tentar em auditoria futura.'}}}

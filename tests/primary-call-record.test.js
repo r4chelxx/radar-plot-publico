@@ -149,3 +149,53 @@ test('the generic World Bank page uses the exact indicator and observed data fro
  assert.equal(mismatch.audit.pageTitle,'World Bank Open Data');
  assert.equal(reviewCandidate(mismatch).decision,'pending_more_evidence');
 });
+
+test('an official call keeps its evidence when a linked form may describe another edition',async()=>{
+ const {inspect}=require('../scripts/inspect-lead-pages');
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const url='https://organizer.example/award';
+ const html='<title>Investigation Journalism Award</title><main><p>Journalists can apply for the award.</p><p>The deadline for applications is Friday, January 8, 2099.</p><a href="https://forms.gle/previous-edition">Apply now</a></main>';
+ const lead=await inspect({id:'call',category:'opportunities',url},{
+  fetcher:async address=>{
+   assert.equal(address,url);
+   return {ok:true,status:200,url,headers:new Headers({'content-type':'text/html'}),text:async()=>html};
+  }
+ });
+ assert.equal(lead.finalUrl,url);
+ assert.equal(lead.structuredEvidence.deadline,'2099-01-08');
+ assert.equal(reviewCandidate({...lead,audit:lead}).checks.deadline,'2099-01-08');
+});
+
+test('Atlas panel only gains dataset evidence when the official public endpoint returns records',async()=>{
+ const {inspect}=require('../scripts/inspect-lead-pages');
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const url='https://atlas.jor.br/dados/app/';
+ const html='<title>Painel de dados e estatísticas</title><iframe src="https://apps.nucleo.jor.br/example"></iframe>';
+ for(const rows of [[],[{nome:'Veículo de exemplo',cidade:'Salvador',estado:'BA'}]]){
+  const fetcher=async address=>({ok:true,status:200,url:address,headers:new Headers({'content-type':'text/html'}),
+   text:async()=>html,json:async()=>rows});
+  const lead=await inspect({id:'atlas',category:'datasets',url},{fetcher});
+  const candidate={...lead,audit:lead};
+  const review=reviewCandidate(candidate);
+  assert.equal(review.decision,rows.length?'evidence_complete_for_record_draft':'pending_more_evidence');
+  if(rows.length){
+   const draft=buildDrafts({candidates:[candidate]},{records:[review]}).drafts[0];
+   assert.equal(draft.recordDraft.api,'https://api.atlas.jor.br/api/v1/media/verified');
+   assert.match(draft.recordDraft.description,/Recorte público/);
+  }
+ }
+});
+
+test('a dataset draft takes coverage from its selected collection rather than a sibling description',()=>{
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const url='https://catalog.example/science';
+ const candidate={id:'science',category:'datasets',url,audit:{httpStatus:200,
+  contentType:'text/html',checkedAt:new Date().toISOString(),finalUrl:url,pageTitle:'Science discoveries dataset',
+  pageDescription:'Source-linked scientific discoveries.',evidenceText:'Global vulnerability collection covers countries around the world.',
+  structuredData:[{'@type':'Dataset',name:'Science discoveries',description:'Source-linked scientific discoveries.',
+   temporalCoverage:'2020/..',publisher:{name:'Science Archive'},distribution:{contentUrl:'https://catalog.example/science.json',encodingFormat:'application/json'}}]}};
+ const review=reviewCandidate(candidate);
+ const draft=buildDrafts({candidates:[candidate]},{records:[review]}).drafts[0];
+ assert.equal(draft.recordDraft.coverage,'2020/..');
+ assert.doesNotMatch(draft.recordDraft.geoUnit,/vulnerability|around the world/);
+});
