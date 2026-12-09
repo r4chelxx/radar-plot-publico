@@ -6,6 +6,18 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-09",
   "items": [
     {
+      "id": "auto-2b6f9c2f163470ff",
+      "title": "AI discoveries dataset: JSON, CSV and API · AI Science Tracker"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: AI discoveries dataset: JSON, CSV and API · AI Science Tracker."
+}, 
+{
+  "date": "2026-12-09",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-09",
+  "items": [
+    {
       "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
       "title": "Ajuda do UNICEF à educação"
     }
