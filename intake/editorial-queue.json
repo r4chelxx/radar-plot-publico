@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T04:10:49.507Z",
+  "updatedAt": "2026-12-09T04:13:57.177Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -23304,7 +23304,7 @@
       },
       "firstSeen": "2026-10-30T18:07:58.707Z",
       "lastSeen": "2026-12-09T04:10:49.128Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "high"
     },
     {
@@ -23898,7 +23898,7 @@
       },
       "firstSeen": "2026-10-31T17:18:49.401Z",
       "lastSeen": "2026-12-09T04:10:49.128Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "high"
     },
     {
@@ -43487,7 +43487,7 @@
       ],
       "firstSeen": "2026-11-08T19:05:45.838Z",
       "lastSeen": "2026-11-08T19:05:45.838Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -44255,7 +44255,7 @@
       ],
       "firstSeen": "2026-11-08T19:05:45.838Z",
       "lastSeen": "2026-11-08T19:05:45.838Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -77027,7 +77027,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-11-13T18:31:33.336Z",
       "lastSeen": "2026-11-13T18:31:33.336Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "high",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
