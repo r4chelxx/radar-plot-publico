@@ -37,3 +37,15 @@ test('an event date after the deadline is not used to reopen an expired call',()
  assert.equal(result.checks.deadline,null);
  assert.ok(result.missing.includes('prazo explícito da chamada já passou'));
 });
+
+test('a Google News wrapper must have an inspected publisher page even if its own HTML has call text',()=>{
+ const url='https://news.google.com/rss/articles/example';
+ const publisher='https://example.org/journalism-fellowship';
+ const c={id:'wrapper',url,category:'opportunities',audit:{httpStatus:200,contentType:'text/html',finalUrl:url,
+  pageTitle:'Investigative Journalism Fellowship',evidenceText:'Applications are open to journalists globally. Apply by January 31, 2099.'}};
+ const now=new Date('2026-12-09T12:00:00Z');
+ assert.deepEqual(reviewCandidate(c,now).missing,['página original do link indireto ainda não confirmada']);
+ const resolved={...c,sourceResolution:{discoveryUrl:url,primaryUrl:publisher}};
+ assert.deepEqual(reviewCandidate(resolved,now).missing,['página original identificada, mas sem acesso HTTP 200 confirmado']);
+ assert.equal(reviewCandidate({...resolved,audit:{...c.audit,finalUrl:publisher}},now).decision,'evidence_complete_for_record_draft');
+});
