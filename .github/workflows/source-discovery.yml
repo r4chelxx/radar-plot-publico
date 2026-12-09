@@ -225,7 +225,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      actions: write
       issues: write
     steps:
       - uses: actions/checkout@v4
@@ -268,8 +267,8 @@ jobs:
           NODE
             if node -e "const fs=require('fs');const a=JSON.stringify(JSON.parse(fs.readFileSync('intake/approved-publications-merged.json')));const b=JSON.stringify(JSON.parse(fs.readFileSync('intake/approved-publications-current.json')));process.exit(a===b?0:1)"; then
               echo "Public approval manifest is already current."
-              echo "### Resultado de publicação: nenhuma publicação nova" >> "$GITHUB_STEP_SUMMARY"
-              echo "O manifesto permaneceu inalterado; esta rodada não publicou novos registros no site." >> "$GITHUB_STEP_SUMMARY"
+              echo "### Manifesto de aprovações inalterado" >> "$GITHUB_STEP_SUMMARY"
+              echo "A descoberta não incorporou aprovações ao manifesto. O publicador verificará separadamente a fila persistida e registrará o resultado." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             node - <<'NODE'
@@ -281,13 +280,7 @@ jobs:
             if gh api --method PUT "repos/${GITHUB_REPOSITORY}/contents/intake/approved-publications.json" --input intake/approved-manifest-update.json --silent; then
               echo "### Manifesto de aprovações auditadas atualizado" >> "$GITHUB_STEP_SUMMARY"
               echo "O manifesto público recebeu somente decisões com ficha completa, evidência oficial e aprovação explícita." >> "$GITHUB_STEP_SUMMARY"
-              if gh workflow run editorial-publish.yml --ref main; then
-                echo "### Publicador editorial disparado explicitamente" >> "$GITHUB_STEP_SUMMARY"
-                echo "A atualização do manifesto foi encaminhada ao workflow de publicação, sem depender de um novo evento push." >> "$GITHUB_STEP_SUMMARY"
-              else
-                echo "::error::Manifesto atualizado, mas não foi possível disparar o publicador editorial"
-                exit 1
-              fi
+              echo "O publicador será acionado após a conclusão bem-sucedida desta descoberta e terá acesso ao artefato da rodada." >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
             if [ "$attempt" -lt 3 ]; then sleep 5; fi

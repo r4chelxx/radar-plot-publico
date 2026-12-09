@@ -60,3 +60,14 @@ test('push to main does not claim persistence when the persist job is skipped',(
   assert.ok(summary.includes('**Persistência:** não gravada (execução de teste/PR).'));
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('source discovery hands off to one publisher after persistence and reports the manifest separately',()=>{
+ const source=fs.readFileSync(path.resolve('.github/workflows/source-discovery.yml'),'utf8');
+ const publisher=fs.readFileSync(path.resolve('.github/workflows/editorial-publish.yml'),'utf8');
+ assert.doesNotMatch(source,/gh workflow run editorial-publish\.yml|actions: write/);
+ assert.doesNotMatch(source,/Resultado de publicação: nenhuma publicação nova/);
+ assert.match(source,/Manifesto de aprovações inalterado/);
+ assert.match(publisher,/workflow_run:\s*workflows: \["Radar source discovery"\]\s*types: \[completed\]\s*branches: \[main\]/);
+ assert.match(publisher,/github\.event\.workflow_run\.conclusion == 'success'/);
+ assert.match(publisher,/run-id: \$\{\{ github\.event\.workflow_run\.id \}\}/);
+});
