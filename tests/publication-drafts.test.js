@@ -277,3 +277,23 @@ test('normalizes known product names without using marketing copy or interface l
  assert.equal(normalizeToolName('Online investigation tool','','https://dnslytics.com/'),'DNSlytics');
  assert.equal(normalizeToolName('Channel Search','','https://mattw.io/youtube-geofind/'),'MW Geofind — Channel Search');
 });
+
+test('a relative JSON-LD download is resolved against the inspected dataset, not the discovery page',()=>{
+ const {datasetDistributions}=require('../scripts/build-editorial-record-drafts');
+ const distributions=datasetDistributions({distribution:[
+  {contentUrl:'/resources/123',encodingFormat:'text/csv'},
+  {contentUrl:'http://example.org/unsafe'}
+ ]},'https://catalog.example/dataset/details');
+ assert.equal(distributions[0].url,'https://catalog.example/resources/123');
+ assert.equal(distributions[1].url,null);
+});
+test('the same explicit applicant wording is recognized in review and draft extraction',()=>{
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const {eligibilityScope}=require('../scripts/build-editorial-record-drafts');
+ const text='Applications are invited from freelance visual journalists based in Senegal. Apply by January 31, 2099.';
+ const c={id:'invited',url:'https://example.org/call',category:'opportunities',
+  audit:{httpStatus:200,contentType:'text/html',pageTitle:'Visual Journalism Fellowship',evidenceText:text}};
+ const r=reviewCandidate(c,new Date('2026-12-09T12:00:00Z'));
+ assert.equal(r.checks.eligibility,true);
+ assert.match(eligibilityScope(text),/freelance visual journalists based in Senegal/);
+});

@@ -107,7 +107,7 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
    pageTitle:title,pageDescription:description,evidenceText:pageEvidence.evidenceText,
    structuredData:pageEvidence.structuredData,structuredEvidence,tabularData:pageEvidence.tabularData,
-   resourceLinks:pageEvidence.resourceLinks,result,reason}}
+   resourceLinks:pageEvidence.resourceLinks,evidenceOrigin:'primary-page',result,reason}}
  }catch(e){return{...item,audit:{checkedAt:now.toISOString(),httpStatus:null,contentType:'',pageTitle:item.title||'',pageDescription:'',evidenceText:'',structuredData:[],resourceLinks:[],result:'inconclusive',reason:e.name==='AbortError'?'Timeout; tentar em auditoria futura.':'Falha de rede; tentar em auditoria futura.'}}}
  finally{clearTimeout(timer)}
 }

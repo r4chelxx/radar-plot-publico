@@ -16,9 +16,16 @@ const sentence=(text,re)=>String(text||'').split(/(?<=[.!?])\s+/).find(x=>re.tes
 const decodeHtmlEntities=x=>String(x||'').replace(/&mdash;|&#8212;|&#x2014;/gi,'—').replace(/&ndash;|&#8211;|&#x2013;/gi,'–').replace(/&amp;/gi,'&').replace(/&quot;/gi,'\"').replace(/&#39;|&apos;/gi,"'");
 const clean=x=>decodeHtmlEntities(String(x||'').replace(/\s+/g,' ').trim());
 const unknown='Não informado pela fonte oficial';
-function datasetDistributions(data){
+function datasetDistributions(data,pageUrl){
+ const distributionUrl=value=>{
+  if(typeof value!=='string'||!value.trim())return null;
+  try{
+   const url=new URL(value,pageUrl);
+   return url.protocol==='https:'&&!url.username&&!url.password&&url.href!==pageUrl?url.href:null;
+  }catch{return null;}
+ };
  return [].concat(data?.distribution||[]).filter(item=>item&&typeof item==='object').map(item=>({
-  url:[item.contentUrl,item.downloadURL,item.url].find(value=>typeof value==='string'&&/^https:\/\//i.test(value))||null,
+  url:[item.contentUrl,item.downloadURL,item.url].map(distributionUrl).find(Boolean)||null,
   format:[item.encodingFormat,item.mediaType,item.format].flat().filter(value=>typeof value==='string'&&value.trim())
  }));
 }
@@ -50,6 +57,9 @@ function explicitOrganization(text){
  const m=source.match(/(?:^|[.!?]\s+)(?:The\s+)?([A-Z][A-Za-z0-9&.'’-]*(?:\s+[A-Z][A-Za-z0-9&.'’-]*){0,3})\s+(?:invites|is pleased to announce|announces)\b/);
  return safe(m?.[1])||null;
 }
+function explicitApplicantScope(text){
+ return sentence(text,/\b(?:applications? (?:are )?(?:invited|accepted|welcome) from|candidaturas? (?:s[aã]o )?aceitas de|(?:postulaciones|candidaturas) (?:se aceptan de|reservadas? a)|candidatures? (?:r[eé]serv[eé]es? aux|accept[eé]es? de))\s+[^.!?]+/i);
+}
 function eligibilityScope(text){
  const normalized=String(text||'').replace(/\bU\.S\./g,'US');
  const labeled=normalized.match(/\b(?:eligibility(?: criteria)?|elegibilidade|elegibilidad|admissibilit[eé])\s*:\s*(.{10,1000}?)(?=\s+(?:target region|application language|type of funding|region|how to apply|thematics|requirements)\s*:|[.!?](?:\s|$)|$)/i);
@@ -64,6 +74,7 @@ function eligibilityScope(text){
   ||sentence(normalized,/(?:journalists?|reporters?|newsrooms?|media organizations?|researchers?)[^.!?]{0,240}(?:can|may|are eligible|qualify)\b/i)
   ||sentence(normalized,/(?:jornalistas?|repórteres?|redações?|pesquisadores?)[^.!?]{0,240}(?:podem|poderão|são elegíveis|estão habilitados)\b/i)
   ||sentence(normalized,/(?:periodistas?|journalistes?)[^.!?]{0,240}(?:pueden|podr[aá]n|peuvent|ouvert)\b/i)
+  ||explicitApplicantScope(normalized)
   ||sentence(normalized,/(eligible|eligibility|who (?:can|may) (?:apply|enter|participate)|participants must|entry requirements|age(?:d)? 18 and up|18 years and older|globally may enter|open to|elegibilidade|elegível|podem se candidatar|abiert[oa] a|ouvert(?:e)? aux)/i);
  const restrictions=normalized.split(/(?<=[.!?])\s+/).filter(x=>/citizens?|green card|permanent residen|eligible countries|must (?:be|reside)|nacionalidade|nacionalidad|nationalit[eé]|residir|r[eé]sider|deben ser|doivent [eê]tre/i.test(x));
  return scope?[...new Set([scope,...restrictions])].join(' ').slice(0,1200):null;
@@ -197,12 +208,12 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.fit=editorialFit(pageTitle,text+' '+record.scope);
    record.deadline=result.checks.deadline||null;
    record.deadlineStatus=record.deadline?'Prazo confirmado na fonte consultada; conferir horário e fuso no edital.':result.checks.rolling?'Fluxo contínuo confirmado na chamada; sem data final anunciada.':null;
-   record.eligibility=record.scope?(/must (?:also )?be US citizens?|green card holders|\b(?:limited|restricted) to\b|\bonly\b|\bselect\b.{0,100}\bcountries\b/i.test(record.scope)?'restrita':'parcial'):null;
+   record.eligibility=record.scope?(/must (?:also )?be US citizens?|green card holders|\b(?:limited|restricted) to\b|\bonly\b|reservad[ao]s? a|r[eé]serv[eé]es? aux|\bselect\b.{0,100}\bcountries\b/i.test(record.scope)?'restrita':'parcial'):null;
    record.status=(record.deadline&&record.deadline>=todayBahia(new Date(generatedAt))||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
    record.rules=url;record.apply=url;
   }else if(result.category==='datasets'){
    const data=structured(audit,/dataset/i);
-   const distributions=datasetDistributions(data);
+   const distributions=datasetDistributions(data,url);
    const formats=[data.encodingFormat,...distributions.filter(item=>item.url).flatMap(item=>item.format)]
     .flat().filter(value=>typeof value==='string'&&datasetFormatPattern.test(value));
    const spatial=[].concat(data.spatialCoverage||[]).map(x=>typeof x==='string'?x:x?.name||x?.description||'').filter(Boolean).join('; ');
@@ -295,5 +306,5 @@ if(require.main===module){
  fs.writeFileSync(outPath,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result.summary));
 }
-module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern};
+module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitApplicantScope,explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern};
 
