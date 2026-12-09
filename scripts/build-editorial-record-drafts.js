@@ -15,6 +15,13 @@ const sentence=(text,re)=>String(text||'').split(/(?<=[.!?])\s+/).find(x=>re.tes
 const decodeHtmlEntities=x=>String(x||'').replace(/&mdash;|&#8212;|&#x2014;/gi,'—').replace(/&ndash;|&#8211;|&#x2013;/gi,'–').replace(/&amp;/gi,'&').replace(/&quot;/gi,'\"').replace(/&#39;|&apos;/gi,"'");
 const clean=x=>decodeHtmlEntities(String(x||'').replace(/\s+/g,' ').trim());
 const unknown='Não informado pela fonte oficial';
+function datasetDistributions(data){
+ return [].concat(data?.distribution||[]).filter(item=>item&&typeof item==='object').map(item=>({
+  url:[item.contentUrl,item.downloadURL,item.url].find(value=>typeof value==='string'&&/^https:\/\//i.test(value))||null,
+  format:[item.encodingFormat,item.mediaType,item.format].flat().filter(value=>typeof value==='string'&&value.trim())
+ }));
+}
+const datasetFormatPattern=/\b(?:csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geopackage|geotiff|tiff?|vrt|spreadsheetml|ms-excel)\b/i;
 function structured(audit,pattern){
  return (audit.structuredData||[]).find(x=>String(Array.isArray(x['@type'])?x['@type'].join(' '):x['@type']||'').toLowerCase().match(pattern))||{};
 }
@@ -191,7 +198,10 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.status=(record.deadline&&record.deadline>=todayBahia(new Date(generatedAt))||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
    record.rules=url;record.apply=url;
   }else if(result.category==='datasets'){
-   const data=structured(audit,/dataset/i),distributions=[].concat(data.distribution||[]).filter(x=>x&&typeof x==='object'),formats=[data.encodingFormat,...distributions.map(x=>x.encodingFormat)].flat().filter(Boolean);
+   const data=structured(audit,/dataset/i);
+   const distributions=datasetDistributions(data);
+   const formats=[data.encodingFormat,...distributions.filter(item=>item.url).flatMap(item=>item.format)]
+    .flat().filter(value=>typeof value==='string'&&datasetFormatPattern.test(value));
    const spatial=[].concat(data.spatialCoverage||[]).map(x=>typeof x==='string'?x:x?.name||x?.description||'').filter(Boolean).join('; ');
    record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=org||explicitOrganization(text)||verifiedMetadataOrganization||knownOrganizationForUrl(url);
    // An institutional suffix is attributable only when structured organization
@@ -220,8 +230,8 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
    record.geoUnit=clean(spatial)||sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i)||unknown;
    const resources=(audit.resourceLinks||[]).filter(x=>/^https:\/\//i.test(x.url||''));
-   const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=distributions.find(x=>/^https:\/\//i.test(x.contentUrl||x.url||''))||{};
-   record.api=distribution.contentUrl||distribution.url||resource?.url||null;
+   const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=distributions.find(x=>x.url&&x.format.some(value=>datasetFormatPattern.test(value)))||distributions.find(x=>x.url);
+   record.api=distribution?.url||resource?.url||null;
    if(result.checks.webAccess&&!record.api)record.format='HTML — tabela pública consultável na página oficial';
    record.docs=url;
    const limitationEvidence=[...new Set(text.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600);
@@ -277,5 +287,5 @@ if(require.main===module){
  fs.writeFileSync(outPath,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result.summary));
 }
-module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitOrganization,knownOrganizationForUrl,publisherName};
+module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern};
 
