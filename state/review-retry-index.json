@@ -23,7 +23,7 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-09T19:35:06.786Z",
+      "lastSeen": "2026-12-09T22:03:03.195Z",
       "kinds": [
         "evidence"
       ]
@@ -170,6 +170,15 @@
       "category": "tools",
       "firstSeen": "2026-12-09T19:27:55.521Z",
       "lastSeen": "2026-12-09T19:27:55.521Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "2b6f9c2f163470ff28b8781c9087d3f369f76a72b1d38788b42a7fa76e5cc127",
+      "category": "datasets",
+      "firstSeen": "2026-12-09T22:03:03.195Z",
+      "lastSeen": "2026-12-09T22:03:03.195Z",
       "kinds": [
         "translation"
       ]
