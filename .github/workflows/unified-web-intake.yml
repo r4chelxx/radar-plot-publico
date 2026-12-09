@@ -335,6 +335,7 @@ jobs:
           cp scripts/lead-identity.js /tmp/lead-identity.js
           cp scripts/lead-category.js /tmp/lead-category.js
           cp scripts/audit-editorial-queue.js /tmp/audit-editorial-queue.js
+          cp scripts/google-news-link.js /tmp/google-news-link.js
           cp scripts/editorial-page-evidence.js /tmp/editorial-page-evidence.js
           cp scripts/html-scripts.js /tmp/html-scripts.js
           cp scripts/editorial-text.js /tmp/editorial-text.js

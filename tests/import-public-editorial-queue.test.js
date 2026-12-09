@@ -35,3 +35,24 @@ test('retains an existing tool category as an unverified review hint when title 
   assert.equal(lead.category,'tools');assert.equal(lead.classification,'needs-editorial-review');assert.equal(lead.editoriallyVerified,false);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('a confirmed publisher from the editorial queue reaches the historical inspector under the original id',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-publisher-handoff-'));
+ try{
+  const triage=path.join(dir,'triage.json'),queue=path.join(dir,'queue.json');
+  const url='https://news.google.com/rss/articles/recovered',publisher='https://official.example/fellowship';
+  const lead={url,title:'Journalism Fellowship',classification:'needs-editorial-review',category:'opportunities'};
+  const id=identity(url).id;
+  fs.writeFileSync(triage,JSON.stringify({leads:[lead]}));
+  fs.writeFileSync(queue,JSON.stringify({schemaVersion:1,candidates:[
+   {...lead,status:'pending',audit:{httpStatus:200,finalUrl:publisher}}
+  ]}));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/import-public-editorial-queue.js'),triage,queue]);
+  const {leads}=JSON.parse(fs.readFileSync(triage));
+  const {selectBacklog}=require('../scripts/select-historical-backlog');
+  const {selected}=selectBacklog({leads:{[id]:lead}},leads,10);
+  assert.equal(selected[0].url,publisher);
+  assert.equal(selected[0].historicalId,id);
+  assert.equal(selected[0].editorialStatus,undefined);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
