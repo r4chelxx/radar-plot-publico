@@ -151,6 +151,8 @@ test('builds traceable drafts only from evidence-complete primary-source reviews
  assert.equal(dataset.recordDraft.limitations,null);assert(dataset.missingFields.includes('limitations'));
  const tool=out.drafts.find(x=>x.category==='tools');
  assert.equal(tool.recordDraft.kind,'Mapping');
+ assert.equal(tool.recordDraft.linkCheckedAt,'2026-11-09');
+ assert.equal(tool.recordDraft.linkCheckStatus,'ok');
  assert.match(tool.recordDraft.desc,/Software lets journalists create interactive maps/);
  assert.equal(out.drafts.every(x=>x.status==='draft_only'&&x.publicationReady===false),true);
 });

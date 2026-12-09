@@ -254,6 +254,11 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.kind=toolKind(text,data.applicationCategory,titleKind)
      || (/record\s*linkage|matching two|un-linked data|linkage toolkit/i.test(text)?'record linkage e correspondência de dados':'software para análise de dados');
    record.url=url;
+   const checkedDate=new Date(audit.checkedAt||'');
+   if(audit.httpStatus===200&&Number.isFinite(checkedDate.getTime())&&checkedDate<=new Date(generatedAt)){
+    record.linkCheckedAt=todayBahia(checkedDate);
+    record.linkCheckStatus='ok';
+   }
    const limitation=sentence(text,/\b(?:limitations?|restrictions?|rate limit|free tier|subscription|requires? an? account|limitações|restrições|requer cadastro)\b/i);
    record.desc=sourceDescription?[sourceDescription,limitation&&!sourceDescription.includes(limitation)?limitation:null].filter(Boolean).join(' ').slice(0,1600):null;
   }
