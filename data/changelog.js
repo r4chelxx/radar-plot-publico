@@ -7,10 +7,10 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
-      "title": "Ajuda do UNICEF à educação — série 5.1.4_GHA.TOTA.AID.UNICEF"
+      "title": "Ajuda do UNICEF à educação"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação — série 5.1.4_GHA.TOTA.AID.UNICEF."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação."
 }, 
 {
   "date": "2026-12-09",
@@ -31,50 +31,50 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
-      "title": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)"
+      "title": "Ajuda à educação em Camboja — Parceria Global para a Educação"
     },
     {
       "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
-      "title": "International aid disbursed to total education, AFD to Djibouti (USD million)"
+      "title": "Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento"
     },
     {
       "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
-      "title": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)"
+      "title": "Ajuda à educação em Camarões — AFD e Embaixada da França"
     },
     {
       "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
-      "title": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million)"
+      "title": "Ajuda à educação em Madagascar — AFD e Embaixada da França"
     },
     {
       "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
-      "title": "International aid disbursed to total education, DFID to Malawi (USD million)"
+      "title": "Ajuda à educação em Maláui — DFID do Reino Unido"
     },
     {
       "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
-      "title": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million)"
+      "title": "Ajuda à educação em Guiné — Parceria Global para a Educação"
     },
     {
       "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
-      "title": "International aid disbursed to total education, Germany to Afghanistan (USD million)"
+      "title": "Ajuda à educação em Afeganistão — Alemanha"
     },
     {
       "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
-      "title": "International aid disbursed to total education, World Bank to Georgia (USD million)"
+      "title": "Ajuda à educação em Geórgia — Banco Mundial"
     },
     {
       "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
-      "title": "International aid disbursed to total education, European Commission to Cambodia (USD million)"
+      "title": "Ajuda à educação em Camboja — Comissão Europeia"
     },
     {
       "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
-      "title": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million)"
+      "title": "Ajuda à educação em Mauritânia — Cooperação Espanhola"
     },
     {
       "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
-      "title": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)"
+      "title": "Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million); International aid disbursed to total education, AFD to Djibouti (USD million); International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million); International aid to total education executed by AFD and French Embassy in Madagascar (USD million); International aid disbursed to total education, DFID to Malawi (USD million); International aid disbursed to total education, Global Partnership for Education to Guinea (USD million); International aid disbursed to total education, Germany to Afghanistan (USD million); International aid disbursed to total education, World Bank to Georgia (USD million); International aid disbursed to total education, European Commission to Cambodia (USD million); International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million); International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação em Camboja — Parceria Global para a Educação; Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento; Ajuda à educação em Camarões — AFD e Embaixada da França; Ajuda à educação em Madagascar — AFD e Embaixada da França; Ajuda à educação em Maláui — DFID do Reino Unido; Ajuda à educação em Guiné — Parceria Global para a Educação; Ajuda à educação em Afeganistão — Alemanha; Ajuda à educação em Geórgia — Banco Mundial; Ajuda à educação em Camboja — Comissão Europeia; Ajuda à educação em Mauritânia — Cooperação Espanhola; Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento."
 }, 
 {
   "date": "2026-12-09",

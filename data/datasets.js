@@ -2,17 +2,17 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
   "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
-  "name": "Ajuda do UNICEF à educação — série 5.1.4_GHA.TOTA.AID.UNICEF",
+  "name": "Ajuda do UNICEF à educação",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ghana; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Ghana; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
@@ -20,21 +20,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados. O glossário cita Djibuti, mas as observações analisadas na API identificam Gana. A atribuição geográfica exige confirmação junto à fonte.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.4_GHA.TOTA.AID.UNICEF",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda do UNICEF ao setor de educação. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. A amostra contém metas. O glossário aponta Djibuti e a API identifica Gana.",
+  "question": "Quais valores de ajuda à educação foram registrados como metas do UNICEF? Confirme a divergência geográfica antes de atribuí-los a um país.",
+  "seriesCode": "5.1.4_GHA.TOTA.AID.UNICEF"
 }, 
 {
   "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
-  "name": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)",
+  "name": "Ajuda à educação em Camboja — Parceria Global para a Educação",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2012 Target, 2011 Target, 2011. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2012 (meta), 2011 (meta), 2011. Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2011",
+  "period": "Períodos na amostra da API: 2012 (meta), 2011 (meta), 2011",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_KHM.TOTA.AID.GPE?source=34&format=json",
@@ -42,21 +44,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.3_KHM.TOTA.AID.GPE",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Camboja informados por Parceria Global para a Educação. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Camboja e quais eram metas?",
+  "seriesCode": "5.1.3_KHM.TOTA.AID.GPE"
 },
 {
   "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
-  "name": "International aid disbursed to total education, AFD to Djibouti (USD million)",
+  "name": "Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Djibouti; períodos observados: 2013 Target, 2012, 2011. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Djibouti; períodos observados: 2013 (meta), 2012, 2011. Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012, 2011",
+  "period": "Períodos na amostra da API: 2013 (meta), 2012, 2011",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_DJI.TOTA.AID.AFD?source=34&format=json",
@@ -64,21 +68,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.3_DJI.TOTA.AID.AFD",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Djibuti informados por Agência Francesa de Desenvolvimento. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Djibuti e quais eram metas?",
+  "seriesCode": "5.1.3_DJI.TOTA.AID.AFD"
 },
 {
   "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
-  "name": "International aid disbursed to total education, AFD and French Embassy to Cameroun (USD million)",
+  "name": "Ajuda à educação em Camarões — AFD e Embaixada da França",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_CMR.TOTA.AID.FR?source=34&format=json",
@@ -86,21 +92,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.3_CMR.TOTA.AID.FR",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Camarões informados por AFD e Embaixada da França. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Camarões e quais eram metas?",
+  "seriesCode": "5.1.3_CMR.TOTA.AID.FR"
 },
 {
   "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
-  "name": "International aid to total education executed by AFD and French Embassy in Madagascar (USD million)",
+  "name": "Ajuda à educação em Madagascar — AFD e Embaixada da França",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Madagascar; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Madagascar; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MDG.TOTA.AID.FR?source=34&format=json",
@@ -108,21 +116,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.3_MDG.TOTA.AID.FR",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Madagascar informados por AFD e Embaixada da França. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Madagascar e quais eram metas?",
+  "seriesCode": "5.1.3_MDG.TOTA.AID.FR"
 },
 {
   "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
-  "name": "International aid disbursed to total education, DFID to Malawi (USD million)",
+  "name": "Ajuda à educação em Maláui — DFID do Reino Unido",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_MWI.TOTA.AID.DFID?source=34&format=json",
@@ -130,21 +140,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.3_MWI.TOTA.AID.DFID",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Maláui informados por DFID do Reino Unido. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Maláui e quais eram metas?",
+  "seriesCode": "5.1.3_MWI.TOTA.AID.DFID"
 },
 {
   "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
-  "name": "International aid disbursed to total education, Global Partnership for Education to Guinea (USD million)",
+  "name": "Ajuda à educação em Guiné — Parceria Global para a Educação",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Guinea; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GIN.TOTA.AID.ADPP.GPE?source=34&format=json",
@@ -152,21 +164,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.4_GIN.TOTA.AID.ADPP.GPE",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Guiné informados por Parceria Global para a Educação. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Guiné e quais eram metas?",
+  "seriesCode": "5.1.4_GIN.TOTA.AID.ADPP.GPE"
 },
 {
   "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
-  "name": "International aid disbursed to total education, Germany to Afghanistan (USD million)",
+  "name": "Ajuda à educação em Afeganistão — Alemanha",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Afghanistan; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Afghanistan; períodos observados: 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Períodos na amostra da API: 2012 (meta), 2011 (meta), 2010 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_AFG.TOTA.AID.DEU?source=34&format=json",
@@ -174,21 +188,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.4_AFG.TOTA.AID.DEU",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Afeganistão informados por Alemanha. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Afeganistão e quais eram metas?",
+  "seriesCode": "5.1.4_AFG.TOTA.AID.DEU"
 },
 {
   "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
-  "name": "International aid disbursed to total education, World Bank to Georgia (USD million)",
+  "name": "Ajuda à educação em Geórgia — Banco Mundial",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Georgia; períodos observados: 2010 Target, 2010. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Georgia; períodos observados: 2010 (meta), 2010. Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2010 Target, 2010",
+  "period": "Períodos na amostra da API: 2010 (meta), 2010",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GEO.TOTA.AID.WB?source=34&format=json",
@@ -196,21 +212,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.4_GEO.TOTA.AID.WB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Geórgia informados por Banco Mundial. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Geórgia e quais eram metas?",
+  "seriesCode": "5.1.4_GEO.TOTA.AID.WB"
 },
 {
   "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
-  "name": "International aid disbursed to total education, European Commission to Cambodia (USD million)",
+  "name": "Ajuda à educação em Camboja — Comissão Europeia",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_KHM.TOTA.AID.EC?source=34&format=json",
@@ -218,11 +236,13 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.4_KHM.TOTA.AID.EC",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Camboja informados por Comissão Europeia. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Camboja e quais eram metas?",
+  "seriesCode": "5.1.4_KHM.TOTA.AID.EC"
 },
 {
   "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
-  "name": "International aid disbursed to total education, Spanish Cooperation to Mauritania (USD million)",
+  "name": "Ajuda à educação em Mauritânia — Cooperação Espanhola",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
@@ -240,21 +260,23 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.3_MRT.TOTA.AID.SP",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Mauritânia informados por Cooperação Espanhola. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Mauritânia e quais eram metas?",
+  "seriesCode": "5.1.3_MRT.TOTA.AID.SP"
 },
 {
   "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
-  "name": "International aid disbursed to total education, IsDB to Côte d'Ivoire (USD million)",
+  "name": "Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Cote d'Ivoire; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Amostra de observações da API para Cote d'Ivoire; períodos observados: 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
   "frequency": "Série histórica. Catálogo da fonte atualizado em 12/04/2013.",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Períodos na amostra da API: 2012 (meta), 2011 (meta), 2010 (meta)",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_CIV.TOTA.AID.ISDB?source=34&format=json",
@@ -262,7 +284,9 @@ window.RADAR_PARTS.datasets=[
   "limitations": "As entradas “Target” são metas ou valores previstos. Separe-as dos desembolsos observados.",
   "lastChecked": "2026-12-09",
   "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.4_CIV.TOTA.AID.ISDB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Registra, em milhões de dólares, valores de ajuda à educação em Costa do Marfim informados por Banco Islâmico de Desenvolvimento. Série histórica da Parceria Global para a Educação, disponível no DataBank do Banco Mundial. Os períodos marcados como metas correspondem a valores previstos.",
+  "question": "Que valores foram registrados como ajuda à educação em Costa do Marfim e quais eram metas?",
+  "seriesCode": "5.1.4_CIV.TOTA.AID.ISDB"
 }, 
 {
   "id": "auto-379648694a727739",
