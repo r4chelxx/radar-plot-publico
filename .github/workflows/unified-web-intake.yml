@@ -267,9 +267,10 @@ jobs:
           if(!fs.existsSync(p)){console.log('Gmail health artifact not generated');process.exit(0)}
           const item=JSON.parse(fs.readFileSync(p,'utf8')).health?.[0]||{};
           const line=['### Gmail source diagnosis',`- Status: ${item.status||'unknown'}`,`- Items: ${Number(item.items)||0}`,`- Scanned: ${Number(item.scanned)||0}`,`- Coverage: ${item.coverageStatus||'unknown'}`];
-          if(item.errorCode)line.push(`- OAuth code: ${item.errorCode}`,`- Failure class: ${item.failureClass||'unknown'}`,`- Recommended action: ${item.recommendedAction||'review the OAuth configuration'}`);
+          if(item.errorCode)line.push(`- Error code: ${item.errorCode}`,`- Failure class: ${item.failureClass||'unknown'}`,`- Recommended action: ${item.recommendedAction||'review the OAuth configuration'}`);
+          if(item.operation)line.push(`- Gmail API operation: ${item.operation}`);
           if(item.reason)line.push(`- Reason: ${String(item.reason).replace(/[\r\n]/g,' ')}`);
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,line.join('\\n')+'\n');
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,line.join('\n')+'\n');
           NODE
       - name: Discover indexed public LinkedIn posts (partial coverage)
         if: github.event_name != 'pull_request'
@@ -477,6 +478,6 @@ jobs:
           if node scripts/require-gmail-health.js; then
             echo 'Gmail source healthy.'
           else
-            echo '::warning::Gmail source is degraded; web, feeds and public discovery results remain available, but Gmail candidates are unavailable until OAuth is reauthorized.'
+            echo '::warning::Gmail source is degraded; web, feeds and public discovery results remain available. See the Gmail source diagnosis for the cause.'
           fi
 
