@@ -163,6 +163,9 @@ async function collect(fetcher=fetch,env=process.env){
   const labelChanged=cursor.labelName&&cursor.labelName!==label;
   const parserChanged=cursor.extractionVersion!==extractionVersion;
   const resetCheckpoint=Boolean(legacyExhausted||labelChanged||parserChanged);
+  // Persist the migrated cursor without the retired flags so the next run uses its new page token.
+  delete cursor.paginationExhausted;
+  delete cursor.incrementalFollowupRequired;
   if(parserChanged||labelChanged)cursor={...cursor,pageToken:'',processedIdHashes:[],extractionVersion,labelName:label};
   const leads=[],seen=new Set(),processedIds=new Set(cursor.processedIdHashes||[]);let scanned=0,skippedAlready=0,pages=0,nextToken=(cursor.complete||resetCheckpoint)?'':(cursor.pageToken||'');
   let quotaFailure=null;
