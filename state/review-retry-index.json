@@ -23,7 +23,7 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-09T19:23:16.955Z",
+      "lastSeen": "2026-12-09T19:27:55.521Z",
       "kinds": [
         "evidence"
       ]
@@ -124,7 +124,7 @@
       "id": "b00e77e11401ef5f81205d2c71bdae22757e41161a6e484cda447f0f9296a3dd",
       "category": "opportunities",
       "firstSeen": "2026-12-09T04:13:47.020Z",
-      "lastSeen": "2026-12-09T04:13:47.020Z",
+      "lastSeen": "2026-12-09T19:27:55.521Z",
       "kinds": [
         "translation"
       ]
@@ -160,7 +160,16 @@
       "id": "4d757df7a9827e2250568684170bacf369315c9109e6c8e0ce7662b2541a184b",
       "category": "opportunities",
       "firstSeen": "2026-12-09T19:23:16.955Z",
-      "lastSeen": "2026-12-09T19:23:16.955Z",
+      "lastSeen": "2026-12-09T19:27:55.521Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
+      "category": "tools",
+      "firstSeen": "2026-12-09T19:27:55.521Z",
+      "lastSeen": "2026-12-09T19:27:55.521Z",
       "kinds": [
         "translation"
       ]
