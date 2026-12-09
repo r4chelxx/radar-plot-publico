@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T22:28:37.820Z",
-  "sourceQueueUpdatedAt": "2026-12-08T22:28:30.724Z",
+  "generatedAt": "2026-12-09T01:27:58.758Z",
+  "sourceQueueUpdatedAt": "2026-12-09T01:27:44.646Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 0,
-    "drafts": 0,
+    "eligibleForDrafting": 3,
+    "drafts": 3,
     "byCategory": {
       "opportunities": 0,
       "datasets": 0,
-      "tools": 0
+      "tools": 3
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -23,5 +23,198 @@
       "tools": {}
     }
   },
-  "drafts": []
+  "drafts": [
+    {
+      "schemaVersion": 1,
+      "id": "bde1c59e7b6981e6f52bd6401dc1b2eb5e56b6613699d12f8d63537d5f738b68",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://apps.onibaku.co.uk/uk-public-data/how-it-works/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "How the UK public data tools work",
+        "checkedAt": "2026-12-03T01:44:48.339Z",
+        "httpStatus": 200,
+        "contentType": "text/html"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "How the UK public data tools work Skip to content Notes How the UK public data tools work Four small tools on top of UK government data: planning constraints, food hygiene ratings, the Charity Commission register and Ofsted. None of them scrape anything. Each time you run one, it reads the official API or open data file there and then, and gives you back one flat row per thing, so you're never looking at an old copy. October 2026, by Nav Planning constraints You give it postcodes or coordinates in England. It checks each one against 28 datasets on planning.data.gov.uk : conservation areas, listed buildings, Article 4 directions, tree preservation orders, flood zones, green belt, National Landscapes, SSSIs, scheduled monuments and so on. Postcodes are turned into coordinates with postcodes.io . You get back one row per location with a yes/no for each constraint, the council, ward and parish, and any listed buildings or protected trees nearby with their distance. BA1 1LZ in Bath, for example, has the Grand Pump Room (Grade I) 8 m away. Worth knowing: conservation areas, Article 4 and tree preservation orders depend on each council uploading their data, and not all of them have yet. So \"no\" means \"not in the data\", not \"definitely not\". Food hygiene ratings You search by business name, distance from a postcode, council, business type or rating. It asks the Food Standards Agency's ratings API , which covers every rated food business in the UK. You get back one row per business with its rating, inspection date, the three inspection scores, address, distance and a link to its page on the FSA site. Businesses that have opened but not been inspected yet show up as \"awaiting inspection\", which is a decent way of finding new openings. Charity Commission register You search by name, charity number, postcode area, income, what the charity does, who it helps or where it works. It reads the Commission's full register download , which they update every day and which covers all 170,000 or so registered charities in England and Wales. You get back one row per charity with contact details, website, latest income and spending, its own description of what it does, and its causes and areas of operation. The whole register takes about 11 seconds to go through, so even big searches are quick. Ofsted You search by name, postcode area, council, region, phase or inspection outcome, for schools, early years providers or both. It reads the newest management information files Ofsted publishes on GOV.UK: monthly for state-funded schools and twice a year for early years . You get back one row per school or provider. Schools inspected since November 2025 have their report card grades for each area (inclusion, achievement, leadership and so on) as separate columns, alongside the last overall grade from the old system and the latest ungraded inspection, plus a link to the report. Childminders' names and addresses are redacted by Ofsted, so those come back empty. Running them They're hosted on Apify . You can fill in a form and download the results as a spreadsheet, call them from your own code, put them on a schedule, or let Claude or Cursor use them as MCP tools. You pay per row through your own Apify account, fractions of a cent each, and rows that error aren't charged. UK Planning Constraints Checker UK Food Hygiene Ratings Search Charity Commission Register Search Ofsted Ratings & Report Cards Everything comes from data published under the Open Government Licence . If you've spotted something wrong, or there's a register you'd want next, email me at admin@onibaku.co.uk .",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.ratings.food.gov.uk/help",
+            "label": "ratings API"
+          },
+          {
+            "url": "https://register-of-charities.charitycommission.gov.uk/en/register/full-register-download",
+            "label": "full register download"
+          },
+          {
+            "url": "https://apify.com/onibaku",
+            "label": "Apify"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "bde1c59e7b6981e6f52bd6401dc1b2eb5e56b6613699d12f8d63537d5f738b68",
+        "name": "How the UK public data tools work",
+        "kind": "software para análise de dados",
+        "url": "https://apps.onibaku.co.uk/uk-public-data/how-it-works/",
+        "desc": "What goes in, where the data comes from and what comes out of the Onibaku tools for planning constraints, food hygiene ratings, the Charity Commission register and Ofsted."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://dnslytics.com/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Online investigation tool - Reverse IP, NS, MX, WHOIS and Search Tools",
+        "checkedAt": "2026-12-03T01:44:48.339Z",
+        "httpStatus": 200,
+        "contentType": "text/html"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Online investigation tool - Reverse IP, NS, MX, WHOIS and Search Tools Account Pricing API About Support The ultimate online investigation tool Examples: verizon - google.com - 188.114.96.3 - 2a06:98c1:3120::3 - as40528 What We Offer Find out everything about a domain name, IP address or provider. Discover relations between them and see historical data. Use it for your digital investigation, fraud prevention or brand protection. Try our tools or online reports. Tools AS/BGP Report CIDR Report TLD Report Premium Services Premium website access is for the IT professional. You get more page views, monitors, data and premium features. Month and year plans available. Our premium API enables programmable access to our data and tools. Select your service. Website Access API Monitoring Our Statistics 330+ million Active Domains 60+ million Mail Servers 7+ million Name Servers 1+ billion PTR Records 20+ million Google Tags 20+ billion Historical Events Why Choose US? IP/DNS data refreshed every 14 days New domains added daily Powerful domain search engine 10+ years of historical data Flexible subscriptions available Browser Extensions View our data inside your browser with our popular browser extensions . Terms and conditions | Privacy policy | Cookie policy | Credits We use cookies and related technologies to remember user preferences, for security, to analyse our traffic, and to enable website functionality. Learn more about cookies in our cookie and privacy policy. Accept",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://dnslytics.com/api/",
+            "label": "API"
+          },
+          {
+            "url": "https://dnslytics.com/api",
+            "label": "API"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
+        "name": "Online investigation tool",
+        "kind": "Reverse IP, NS, MX, WHOIS and Search Tools",
+        "url": "https://dnslytics.com/",
+        "desc": "DNSlytics provides the ultimate online investigation tool. See detailed information about every IP address, domain name and provider. Perform network tests like DNS lookup, email testing and WHOIS lookups."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "670bb6cae84bed784dfcd790ce0fe307d1674563c17ca4d45d2be59a6a65ab05",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "GitHub - documentedny-com/tiktok-content-reupload-tracker: Tools to track re-uploaded TikTok content, used in Documented's TikTok series",
+        "checkedAt": "2026-12-03T02:31:57.301Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": true,
+          "licenseStatus": "stated"
+        },
+        "sourceExcerpt": "GitHub - documentedny-com/tiktok-content-reupload-tracker: Tools to track re-uploaded TikTok content, used in Documented's TikTok series · GitHub Skip to content You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date notebooks notebooks raw raw sample_output sample_output .gitattributes .gitattributes .gitignore .gitignore LICENSE LICENSE README.md README.md requirements.txt requirements.txt View all files Repository files navigation TikTok Content Reupload Tracker This repository contains a TikTok re-upload analysis pipeline. Given a list of TikTok video URLs, the pipeline downloads the videos, transcribes their audio, translates any non-English transcripts to English, and then clusters the transcripts to identify groups of videos that share the same (or near-identical) spoken content — a signal that the same clip has been re-uploaded across multiple accounts or at different times. An optional pre-step is included to convert TikTok account export data (such as a particular account's watch history) into a CSV that can be used as the input for this pipeline. Input data The main pipeline reads from a CSV in raw/ where each row represents one TikTok video and includes, at minimum, a link column with a full TikTok URL. See raw/sample_video_list.csv as an example. Pipeline overview The notebooks run in order: 00 (Optional) — Convert watch history JSON to CSV notebooks/00-watch-history-to-csv.ipynb Converts TikTok account export JSON into a flat CSV using snake_case headers. It reads Your Activity -> Watch History -> VideoList (or Video List ) and writes raw/watch_history.csv . If you use this output as input for Step 01, make sure to change the name of ORIGINAL_VIDEO_LIST_FILE . 01 — Download videos notebooks/01-scrape.ipynb Reads the metadata CSV and filters to the months you specify, then downloads each video as an mp4 file using yt-dlp . An archive file tracks which videos have already been downloaded so re-running the notebook never downloads the same video twice. 02 — Transcribe audio notebooks/02-transcribe.ipynb Scans the video folder for mp4/mov/mkv/webm/mp3/wav/m4a/aac files and transcribes each one using faster-whisper (an optimised implementation of OpenAI Whisper). Audio is extracted to a cache folder so repeated runs skip re-extraction. Transcription runs in parallel threads and checkpoints results to CSV every SAVE_EVERY files so progress is not lost if the process is interrupted. The detected language of each video is saved alongside the transcript. 03 — Translate transcriptions notebooks/03-translate.ipynb Reads the transcriptions CSV and translates any non-English transcripts to English using Google Translate (via the deep-translator library). English transcripts are passed through unchanged. The notebook retries failed translations once and saves progress every SAVE_EVERY rows. After translation, the transcripts are merged with the original video metadata and saved as a combined CSV. 04 — Cluster by content similarity notebooks/04-cluster.ipynb Groups videos whose transcripts contain the same (or very similar) spoken content. Two similarity signals are combined: Semantic similarity — sentence embeddings from all-MiniLM-L6-v2 are compared with cosine similarity to catch paraphrased or near-identical speech. Containment similarity — detects cases where one transcript is a verbatim substring of another (e.g. a clipped re-upload of a longer original video). The combined distance matrix is fed into DBSCAN so that clusters form automatically without needing to specify the number of groups in advance. Videos that don't match any cluster are labelled as noise ( cluster_id = -1 ) and excluded from the output. Outputs File Description output/videofiles-extracted/ Downloaded mp4 video files, named by TikTok video ID output/videofiles-extracted/downloaded-list.txt yt-dlp archive file used to prevent duplicate downloads output/videofiles-extracted/*.info.json Per-video yt-dlp metadata sidecar JSON files output/videofiles-extracted/video_metadata.csv Consolidated metadata table from sidecar JSON files (author, date, engagement, etc.) output/audio-cache/ Extracted WAV audio files cached during transcription output/transcriptions.csv Raw transcription text and detected language for each video output/transcriptions_translated.csv Transcriptions with an added transcript_en column containing English translations output/transcriptions_and_translations.csv Translations merged with original video metadata output/cluster_summary.csv One row per cluster: cluster ID, number of videos in the cluster, and an example transcript output/clustered_translations.csv Full video metadata with cluster assignments (noise videos excluded) Running the pipeline Requirements Python 3.10+ The Python libraries listed in requirements.txt Setup pip install -r requirements.txt The transcription step also requires the ffmpeg system dependency. Follow the installation instructions in the ffmpeg install guide . Open the notebooks in order and run all cells: Optional: notebooks/00-watch-history-to-csv.ipynb notebooks/01-scrape.ipynb notebooks/02-transcribe.ipynb notebooks/03-translate.ipynb notebooks/04-cluster.ipynb Each notebook has a configuration block near the top — adjust the paths and parameters there before running. For Google Colab, each notebook includes commented-out lines for mounting Google Drive and installing dependencies inline. Known Issues & Troubleshooting Scraping videos directly from TikTok can be temperamental Rate limiting, behavioral tracking, and network connectivity issues, among other things can interfere with the scraping process and leave you with missing extraction videos or, in some cases, just missing audio. The Fix: Our script keeps a record of each video you download so you can run the scraper in batches, reducing volatility. Running the script in notebooks/02-transcribe.ipynb can help you spot videos with missing audio in case you want to try scraping those again, too. Google Translator services may shut you out While running notebooks/03-translate.ipynb , the script may return a HTTP 429 (Too Many Requests) and HTTP 403 (Forbidden) error when trying to make requests to Google Translate. This can sometimes happen when Google's automated anti-abuse systems detect high-frequency automated queries. The Fix: The deep-translator library to allow you to easily swap in a different translation service if Google Translate is not working properly or doesn’t meet your standards. Contributing If you do something cool and impactful with our code or otherwise want to contribute to this project, let us know! Drop us a line at sam.rabiyah@documentedny.com and lam.vo@documentedny.com . Licensing All code in this repository is available under the MIT License . The data files in the sample_output/ directory are available under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. All files in the raw/ directory are released into the public domain. About Tools to track re-uploaded TikTok content, used in Documented's TikTok series Resources Readme MIT license Activity Custom properties Stars 6 stars Watchers 0 watching Forks 0 forks Report repository Releases Packages Contributors Languages You can’t perform that action at this time.",
+        "structuredData": [],
+        "tabularData": [
+          {
+            "rows": 10,
+            "columns": 4
+          },
+          {
+            "rows": 11,
+            "columns": 2
+          }
+        ],
+        "resourceLinks": [
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/raw/sample_video_list.csv",
+            "label": "raw/sample_video_list.csv"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/notebooks/00-watch-history-to-csv.ipynb",
+            "label": "notebooks/00-watch-history-to-csv.ipynb"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/videofiles-extracted/downloaded-list.txt",
+            "label": "output/videofiles-extracted/downloaded-list.txt"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/videofiles-extracted",
+            "label": "output/videofiles-extracted/*.info.json"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/videofiles-extracted/video_metadata.csv",
+            "label": "output/videofiles-extracted/video_metadata.csv"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/transcriptions.csv",
+            "label": "output/transcriptions.csv"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/transcriptions_translated.csv",
+            "label": "output/transcriptions_translated.csv"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/transcriptions_and_translations.csv",
+            "label": "output/transcriptions_and_translations.csv"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/cluster_summary.csv",
+            "label": "output/cluster_summary.csv"
+          },
+          {
+            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/clustered_translations.csv",
+            "label": "output/clustered_translations.csv"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "670bb6cae84bed784dfcd790ce0fe307d1674563c17ca4d45d2be59a6a65ab05",
+        "name": "Tiktok Content Reupload Tracker",
+        "kind": "documentedny com/tiktok content reupload tracker: Tools to track re uploaded TikTok content, used in Documented's TikTok series",
+        "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker",
+        "desc": "Tools to track re-uploaded TikTok content, used in Documented's TikTok series - documentedny-com/tiktok-content-reupload-tracker"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    }
+  ]
 }
