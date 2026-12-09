@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
+  "title": "Sustainable Media for Democracy (SM4D)",
+  "org": "Global Forum for Media Development",
+  "summary": "O Programa de Subsídio de Mídia Sustentável para a Democracia, lançado pelo Journalismfund Europe ao lado do Apoio Internacional à Mídia e dos Repórteres Sem Fronteiras, procura reforçar um panorama mediático diversificado e vibrante em toda a Europa. O programa oferece apoio financeiro aos meios de comunicação locais, regionais, comunitários e investigativos que operam em “desércios de notícias” ou áreas onde o pluralismo dos meios de comunicação social está sob [...]",
+  "type": "Grant",
+  "scope": "Elegibilidade As entidades jurídicas com sede registada nos países da UE27, Islândia, Noruega, Liechtenstein, Albânia, Bósnia e Herzegovina, Montenegro, Macedónia do Norte e Sérvia são elegíveis. Os meios de comunicação social devem ser entidades jurídicas de pequena dimensão constituídas oficialmente pelo menos um ano antes do prazo de apresentação da candidatura.",
+  "themes": [
+    "Oportunidades editoriais"
+  ],
+  "fit": 7,
+  "deadline": "2027-02-11",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
+  "apply": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/"
+}, 
+{
   "id": "auto-c16c21f90bf1589c",
   "title": "The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK",
   "org": "Global South Opportunities",
