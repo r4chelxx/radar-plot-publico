@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T22:28:30.724Z",
+  "updatedAt": "2026-12-09T00:18:19.027Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -79606,7 +79606,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-11-20T21:31:41.368Z",
       "lastSeen": "2026-11-20T21:40:07.154Z",
-      "status": "published",
+      "status": "rejected",
       "reviewPriority": "high"
     },
     {
@@ -94317,7 +94317,7 @@
       "id": "216868ad60d68dc4a08a6f0dd205c4247f22e2f14ffedac0065b6587bff87548",
       "title": "Newsrooms will plan tools the way they plan content",
       "url": "https://www.niemanlab.org/2026/12/newsrooms-will-plan-tools-the-way-they-plan-content",
-      "category": "uncategorized",
+      "category": "tools",
       "providers": [
         "Nieman Lab"
       ],
