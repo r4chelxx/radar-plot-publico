@@ -28,3 +28,12 @@ test('closed Spanish and French application notices prevent draft eligibility',(
   assert.ok(r.missing.includes('chamada explicitamente encerrada'),notice);
  }
 });
+
+test('does not read a date earlier in the sentence as an application deadline',()=>{
+ assert.equal(review('The fellowship begins December 12, 2099 and its application deadline is to be announced.').checks.deadline,null);
+});
+test('an event date after the deadline is not used to reopen an expired call',()=>{
+ const result=review('Application deadline: November 30, 2026; the program starts January 5, 2099.');
+ assert.equal(result.checks.deadline,null);
+ assert.ok(result.missing.includes('prazo explícito da chamada já passou'));
+});
