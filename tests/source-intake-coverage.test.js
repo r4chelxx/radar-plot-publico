@@ -55,9 +55,31 @@ assert.match(triage,/sourceUrls\.has\(url\)&&!link\.sourcePageAsLead/,'An explic
 assert.match(source,/name:s\.name,type:s\.type\|\|''/,'Source type must travel with extracted product leads');
 assert.match(triage,/officialToolCard=\/tool\|ferrament\|product\|produto\/i\.test\(String\(source\.type\|\|''\)\)/,'Tool classification must require a registered tool source type');
 assert.match(triage,/glue-card\|card\[_-\]select\|tool-card\|product-card/,'Tool classification must require product-card markup');
-assert.match(source,/const leads=\(response\.ok\?links:\[\]\)\.filter/,'HTTP error pages must not contribute discovery leads');
 assert.match(source,/http-error-page/,'HTTP error pages must be explicitly diagnosed');
 console.log(JSON.stringify({syntax:'ok',uniqueSources:sources.length,dailyUnique:daily.length,defaultSweep:'all-sources',diagnosticLimit:15}));
 const summary=fs.readFileSync('scripts/write-run-summary.js','utf8');
 for(const indicator of ['Fontes diárias esperadas','Fontes diárias consultadas','Fontes diárias acessíveis','Fontes diárias com falha','Fontes com links temáticos extraídos','Fontes acessíveis sem links temáticos','Fontes bloqueadas ou com falha de rede'])assert.ok(summary.includes(indicator),'Missing source health indicator: '+indicator);
 assert.match(summary,/sourceDiagnostics/);
+
+const test=require('node:test');
+const {inspectSource}=require('../scripts/source-intake');
+test('blocked listings are reported without reading or following their error-page links',async()=>{
+ const calls=[];
+ const result=await inspectSource({name:'Official source',url:'https://official.example/'},async url=>{
+  calls.push(url);
+  return {ok:false,status:403,body:{cancel(){}},text(){assert.fail('read the blocked response body');}};
+ });
+ assert.deepEqual(calls,['https://official.example/']);
+ assert.equal(result.httpStatus,403);
+ assert.equal(result.extractionStatus,'http-error-page');
+ assert.equal(result.expansionAttempted,0);
+ assert.deepEqual(result.leads,[]);
+});
+test('connection timeout is distinguished from other network failures',async()=>{
+ const source={name:'Official source',url:'https://official.example/'};
+ const timeout=await inspectSource(source,async()=>{throw new DOMException('Expired','TimeoutError');});
+ const offline=await inspectSource(source,async()=>{throw Error('Unreachable');});
+ assert.equal(timeout.accessReason,'timeout');
+ assert.equal(offline.accessReason,'network-error');
+ assert.equal(timeout.extractionStatus,'not-attempted');
+});
