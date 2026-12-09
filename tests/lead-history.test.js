@@ -46,3 +46,26 @@ test('Google News publisher resolution updates the original wrapper history id',
   assert.equal(result.leads[id].lastInspectedAt!==null,true);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('rediscovery preserves category, archive metadata and HTTP status until reinspection',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-history-recheck-'));
+ try{
+  const intake=path.join(dir,'intake');
+  fs.mkdirSync(intake);
+  const url='https://example.org/fellowship',id=identity(url).id;
+  const write=(name,data)=>fs.writeFileSync(path.join(intake,name+'.json'),JSON.stringify(data));
+  const prior={url,category:'opportunities',editorialStatus:'archived',archiveKind:'closed-opportunity',httpStatus:404,pageStatus:'http-error'};
+  write('lead-history-previous',{schemaVersion:1,leads:{[id]:prior}});
+  write('candidate-triage',{leads:[{url,category:'uncategorized',classification:'needs-editorial-review'}]});
+  const run=()=>{
+   cp.execFileSync(process.execPath,[script],{cwd:dir});
+   return JSON.parse(fs.readFileSync(path.join(intake,'lead-history-next.json'))).leads[id];
+  };
+  const rediscovered=run();
+  assert.equal(rediscovered.category,'opportunities');
+  assert.equal(rediscovered.archiveKind,'closed-opportunity');
+  assert.equal(rediscovered.httpStatus,404);
+  write('lead-evidence',{results:[{url,historicalId:id,httpStatus:200,pageStatus:'html-fetched'}]});
+  assert.equal(run().httpStatus,200);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});

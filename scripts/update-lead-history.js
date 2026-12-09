@@ -9,15 +9,18 @@ if(previous.schemaVersion!==1||!previous.leads||Array.isArray(previous.leads))th
 const now=new Date().toISOString(),next={schemaVersion:1,updatedAt:now,leads:{...previous.leads}};
 const delta={new:[],returning:[],changed:[],invalid:[],stateLoaded:loaded};
 const currentIds=new Set();
+const categories=new Set(['opportunities','datasets','tools']);
 for(const lead of triage.leads||[]){
  let url,id;try{({url,id}=identity(lead.url))}catch{delta.invalid.push({url:String(lead.url||'').slice(0,200)});continue}
  if(currentIds.has(id))continue;
  currentIds.add(id);
  const old=next.leads[id];
- const item={url,title:lead.title,source:lead.source,category:lead.category,classification:lead.classification,
+ const category=categories.has(old?.category)&&!categories.has(lead.category)?old.category:lead.category;
+ const item={url,title:lead.title,source:lead.source,category,classification:lead.classification,
   firstSeen:old?.firstSeen||now,lastSeen:now,seenCount:(old?.seenCount||0)+1,
   editorialStatus:old?.editorialStatus||'unverified',
-  lastInspectedAt:old?.lastInspectedAt||null,pageStatus:old?.pageStatus||null,
+  lastInspectedAt:old?.lastInspectedAt||null,pageStatus:old?.pageStatus||null,httpStatus:old?.httpStatus??null,
+  ...(old?.archiveKind?{archiveKind:old.archiveKind}:{}),
   inspectionCount:old?.inspectionCount||0,reviewedAt:old?.reviewedAt||null,reviewedBy:old?.reviewedBy||null,
   ...(old?.sourceResolution?{sourceResolution:old.sourceResolution}:{}),
   ...(old?.googleNewsResolutionError?{googleNewsResolutionError:old.googleNewsResolutionError}:{}),
@@ -40,7 +43,7 @@ if(fs.existsSync(evidencePath)){
   let id;try{id=item.historicalId||identity(item.url).id}catch{continue}
   const old=next.leads[id]||previous.leads[id];
   if(!old)continue;
-  next.leads[id]={...old,lastInspectedAt:now,pageStatus:item.pageStatus,
+  next.leads[id]={...old,lastInspectedAt:now,pageStatus:item.pageStatus,httpStatus:item.httpStatus??null,
    inspectionCount:(old.inspectionCount||0)+1,
    ...(item.sourceResolution?{sourceResolution:item.sourceResolution}:{}),
    ...(item.googleNewsResolutionError?{googleNewsResolutionError:item.googleNewsResolutionError}:{googleNewsResolutionError:null}),

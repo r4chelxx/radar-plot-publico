@@ -149,9 +149,8 @@ async function inspect(lead,options={}){
  const retryCategories=new Map(retryIndex.items.map(x=>[x.id,x.category]));
  const matchedRetryIds=new Set(Object.keys(previous?.leads||{}).filter(id=>retryIds.has(id)));
  for(const item of input.leads||[]){try{const id=require('./lead-identity').identity(item.url).id;if(retryIds.has(id))matchedRetryIds.add(id)}catch{}}
- const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{rotate:true,retryIds,retryCategories});
+ const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{retryIds,retryCategories});
  const selected=backlog.selected;
- const selectionFallback=false;
  const results=[];
  const concurrency=Math.min(12,Math.max(1,Number(process.env.LEAD_INSPECTION_CONCURRENCY||12)));
  let cursor=0;
@@ -168,7 +167,7 @@ async function inspect(lead,options={}){
  const httpStatusCounts=results.reduce((a,x)=>(x.httpStatus&&(a[x.httpStatus]=(a[x.httpStatus]||0)+1),a),{});
  const health=inspectionHealth(statusCounts,results.length);
  const htmlFetched=health.htmlFetched;
- const out={statusCounts,httpStatusCounts,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.total,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,ready:backlog.ready,waiting:backlog.waiting,fallbackUsed:selectionFallback,noDueItems:backlog.ready===0&&selected.length===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>(a[x.origin]=(a[x.origin]||0)+1,a),{})},results};
+ const out={statusCounts,httpStatusCounts,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},results};
  fs.writeFileSync('intake/lead-evidence.json',JSON.stringify(out,null,2)+'\n');
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`### Fila de retomada\n- Índices: ${retryIds.size}\n- Encontrados no histórico ou na fila: ${matchedRetryIds.size}\n- Sem correspondência: ${retryIds.size-matchedRetryIds.size}\n- Selecionados para nova inspeção: ${out.selection.retrySelected}\n`);
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);

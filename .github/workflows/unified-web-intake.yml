@@ -42,6 +42,7 @@ on:
       - 'tests/lead-category.test.js'
       - 'scripts/merge-editorial-queue.js'
       - 'scripts/audit-editorial-queue.js'
+      - 'tests/audit-category-balance.test.js'
       - 'scripts/recheck-active-opportunities.js'
       - 'tests/active-opportunity-review.test.js'
       - 'scripts/review-editorial-evidence.js'
@@ -153,7 +154,7 @@ jobs:
       - name: Test daily discovery source health reporting
         run: node --test tests/discovery-operations.test.js tests/run-summary.test.js tests/editorial-funnel.test.js tests/persisted-editorial-queue.test.js
       - name: Test editorial queue reconciliation
-        run: node --test tests/lead-category.test.js tests/editorial-queue-reconcile.test.js tests/editorial-category-inference.test.js
+        run: node --test tests/lead-category.test.js tests/editorial-queue-reconcile.test.js tests/editorial-category-inference.test.js tests/audit-category-balance.test.js
       - name: Test operational editorial state reconciliation
         run: node --test tests/operational-state.test.js
       - name: Test editorial publication safeguards
