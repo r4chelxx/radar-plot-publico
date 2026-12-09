@@ -8,7 +8,11 @@ const sources=[
  {name:'GFMD funding',url:'https://gfmd.info/fundings/',fallback:'https://gfmd.info/find-funding/',additionalFallback:'https://gfmd.info/type_fund/fellowship/'},
  {name:'Opportunity Desk',url:'https://opportunitydesk.org/latest-posts/',fallback:'https://opportunitydesk.org/category/fellowships/'},
  {name:'NewsFuel',url:'https://newsfuel.org/opportunities',fallback:'https://newsfuel.org/opportunities?type=Grant'},
- {name:'Pulitzer Center',url:'https://pulitzercenter.org/opportunities/grants-fellowships',fallback:'https://pulitzercenter.org/grants'},
+ {name:'Pulitzer Center',url:'https://pulitzercenter.org/opportunities/grants-fellowships',fallback:'https://pulitzercenter.org/grants',directPrograms:[
+  {slug:'data-journalism-grants',title:'Data Journalism Reporting Grant'},
+  {slug:'global-reporting-grants',title:'Global Reporting Grant'},
+  {slug:'gender-equality-grant',title:'Gender Equality Reporting Grant'}
+ ]},
  {name:'Informed',url:'https://informedstories.org/en/opportunities/',fallback:'https://informedstories.org/en/earth/opportunities/'}
 ];
 function decode(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim()}
@@ -64,6 +68,19 @@ function uniqueLeads(leads){const seen=new Set();return leads.filter(item=>{if(s
 function programSources(registry){
  return registry.filter(x=>/oportunidad/i.test(x.category||'')&&/^(?:programa (?:de )?(?:fellowship|bolsas?|financiamento)|pr[eê]mio|edital)/i.test(x.type||''));
 }
+async function collectDirectPrograms(source,fetcher){
+ const programs=source.directPrograms||[];
+ return (await Promise.all(programs.map(async program=>{
+  const url='https://pulitzercenter.org/grants-fellowships/opportunities-journalists/'+program.slug;
+  try{
+   const res=await fetcher(url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0',accept:'text/html'}});
+   if(!res.ok||!/^text\/html\b/i.test(res.headers?.get('content-type')||''))return null;
+   if(canonical(res.url||url)!==canonical(url))return null;
+   return {url:canonical(url),title:program.title,category:'opportunities',sourceName:source.name,
+    editorialStatus:'unverified',verificationStatus:'official-program-source'};
+  }catch{return null;}
+ }))).filter(Boolean);
+}
 async function collect(fetcher=fetch,officialPrograms=[]){
  const leads=[],health=[];
  for(const source of [...sources,...officialPrograms.map(x=>({...x,individualProgram:true}))]){
@@ -83,7 +100,8 @@ async function collect(fetcher=fetch,officialPrograms=[]){
       if(found.length)break;
      }catch{}
     }
-    if(fallbackReachable){
+    if(!found.length)found=await collectDirectPrograms(source,fetcher);
+    if(fallbackReachable||found.length){
      leads.push(...found);
      health.push({source:source.name,status:'fallback',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus:response?'primary-http-'+response.status:'primary-network-error',primaryHttpStatus:response?.status||null,primaryError:primaryError?String(primaryError.message||primaryError).slice(0,160):null,extractionStatus:found.length?'candidate-links':'fallback-no-relevant-static-links',followUp:found.length?null:'review-official-fallback-content',needsReview:found.length===0});
      continue;
@@ -125,8 +143,12 @@ async function collect(fetcher=fetch,officialPrograms=[]){
      }
     }catch(error){fallbackStatus='official-fellowship-taxonomy-error: '+String(error.message||error).slice(0,80)}
    }
+   if(!found.length&&source.directPrograms){
+    found=await collectDirectPrograms(source,fetcher);
+    if(found.length)fallbackStatus='official-program-pages';
+   }
    leads.push(...found);
-   health.push({source:source.name,status:'ok',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus,extractionStatus:found.length?'candidate-links':primaryExtractionStatus,staticAnchorCount,followUp:found.length?null:followUp,needsReview:found.length===0});
+   health.push({source:source.name,status:fallbackStatus==='official-program-pages'?'fallback':'ok',items:found.length,coverageStatus:found.length?'partial':'no-relevant-static-links',fallbackStatus,extractionStatus:found.length?'candidate-links':primaryExtractionStatus,staticAnchorCount,followUp:found.length?null:followUp,needsReview:found.length===0});
   }catch(e){health.push({source:source.name,status:'error',items:0,coverageStatus:'partial',reason:String(e.message||e).slice(0,160),followUp:'review-official-access-or-alternate-public-source',needsReview:true})}
  }
  return {source:'web',leads,health};
