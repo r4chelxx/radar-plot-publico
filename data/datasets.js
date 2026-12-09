@@ -1,6 +1,28 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
+  "name": "International aid disbursed to total education, UNICEF to Djibouti (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Ghana; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-09",
+  "url": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+}, 
+{
   "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
   "name": "International aid disbursed to total education, Global Partnership for Education to Cambodia (USD million)",
   "org": "World Bank",
