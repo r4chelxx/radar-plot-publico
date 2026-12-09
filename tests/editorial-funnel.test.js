@@ -16,3 +16,21 @@ test('reports categorized backlog separately from keyword signals',()=>{const r=
 
 test('separates classified opportunities from uncategorized pending leads',()=>{const r=editorialFunnel({candidates:[{status:'pending',category:'opportunities'},{status:'pending',category:'uncategorized'},{status:'pending'},{status:'rejected',category:'uncategorized'}]},{approved:[]});assert.equal(r.classifiedOpportunityPending,1);assert.equal(r.unclassifiedPending,2);assert.equal(r.unclassifiedShare,66.7);});
 test('legacy unknown categories remain explicit until reclassified',()=>{const r=editorialFunnel({candidates:[{id:'legacy',status:'pending',title:'Unclassified lead'}]},{approved:[]});assert.equal(r.pendingByCategory.unknown,1);});
+
+test('counts new discoveries against the previous queue and measures subsequent inspection and persistence',()=>{
+ const previousQueue={candidates:[{id:'known'}]};
+ const queue={source:'radar-state',candidates:[{id:'known'},{id:'saved'}]};
+ const review=['known','saved','saved','unsaved'].map(id=>({id,classification:'needs-editorial-review'}));
+ const r=editorialFunnel(queue,{}, {review},new Date(),{
+  previousQueue,inspection:{results:[{historicalId:'known'},{historicalId:'saved',id:'redirected'}]}
+ });
+ assert.equal(r.currentRunNewCandidates,2);
+ assert.deepEqual(r.runProgress,{baselineAvailable:true,newFound:2,newInspected:1,newPersisted:1,inspectionAttempts:2});
+ assert.equal(r.queueTotal,2);
+ assert.equal(r.publicationConfirmedByThisReport,false);
+});
+test('a missing prior snapshot leaves discovery deltas unavailable',()=>{
+ const r=editorialFunnel({source:'radar-state',candidates:[]},{},{review:[]},new Date(),{previousQueue:null});
+ assert.equal(r.currentRunNewCandidates,null);
+ assert.equal(r.runProgress.newPersisted,null);
+});

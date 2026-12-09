@@ -433,7 +433,7 @@ jobs:
           NODE
       - name: Summarize collector reliability
         if: github.event_name != 'pull_request'
-        run: node scripts/report-discovery-operations.js
+        run: node scripts/report-discovery-operations.js /tmp/radar-previous-editorial-queue.json
       - name: Show source failures in workflow summary
         if: github.event_name != 'pull_request'
         run: node scripts/summarize-discovery.js
