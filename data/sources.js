@@ -352,16 +352,16 @@ window.RADAR_PARTS.sources=[
     "checkStatus": "pendente de auditoria"
   },
   {
-    "name": "Informed Earth — Climate Journalism Network",
-    "url": "https://informedstories.org/en/informed-earth/opportunities/apply-informed-climate-journalism-network/",
-    "type": "Editais e formação para jornalistas",
+    "name": "Informed Earth — oportunidades",
+    "url": "https://informedstories.org/en/earth/opportunities/",
+    "type": "Diretório de editais e formação para jornalistas",
     "scope": "Internacional ou ibero-americano",
     "role": "fonte oficial",
     "priority": "Alta",
     "cadence": "diária",
     "category": "oportunidades/jornalismo",
-    "lastChecked": "2026-10-23",
-    "checkStatus": "verificada"
+    "lastChecked": "2026-12-09",
+    "checkStatus": "rota oficial confirmada; acesso do runner a verificar"
   },
   {
     "name": "Columbia Journalism School — Knight-Bagehot",

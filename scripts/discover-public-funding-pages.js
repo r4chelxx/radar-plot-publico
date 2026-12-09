@@ -8,7 +8,8 @@ const sources=[
  {name:'GFMD funding',url:'https://gfmd.info/fundings/',fallback:'https://gfmd.info/find-funding/',additionalFallback:'https://gfmd.info/type_fund/fellowship/'},
  {name:'Opportunity Desk',url:'https://opportunitydesk.org/latest-posts/',fallback:'https://opportunitydesk.org/category/fellowships/'},
  {name:'NewsFuel',url:'https://newsfuel.org/opportunities',fallback:'https://newsfuel.org/opportunities?type=Grant'},
- {name:'Pulitzer Center',url:'https://pulitzercenter.org/opportunities/grants-fellowships'}
+ {name:'Pulitzer Center',url:'https://pulitzercenter.org/opportunities/grants-fellowships',fallback:'https://pulitzercenter.org/grants'},
+ {name:'Informed',url:'https://informedstories.org/en/opportunities/',fallback:'https://informedstories.org/en/earth/opportunities/'}
 ];
 function decode(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/\s+/g,' ').trim()}
 function extract(html,base,name){
@@ -32,7 +33,9 @@ function extract(html,base,name){
    const isOpportunityDeskDetail=name==='Opportunity Desk'&&['opportunitydesk.org','www.opportunitydesk.org'].includes(host)&&/^\/20\d{2}\/\d{2}\/\d{2}\/[^/]+\/?$/.test(path);
    if(name==='Opportunity Desk'&&!isOpportunityDeskDetail)continue;
    if(name==='NewsFuel'&&!(['newsfuel.org','www.newsfuel.org'].includes(host)&&/^\/opportunit(?:y|ies)\/[^/]+\/?$/.test(path)))continue;
-   if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/(?:opportunities-journalists\/)?[^/]+\/?$/.test(path))))continue;
+   if(name==='Informed'&&!(/^(?:www\.)?informedstories\.org$/.test(host)&&/^\/en\/(?:(?:informed-)?earth\/)?opportunities\/[^/]+\/?$/.test(path)&&!/\/(?:category|tag|page|search)\/?$/.test(path)))continue;
+   const pulitzerStandaloneGrant=path.replace(/\/$/,'')==='/transparency-governance-reporting-grants';
+   if(name==='Pulitzer Center'&&!(['pulitzercenter.org','www.pulitzercenter.org'].includes(host)&&(pulitzerStandaloneGrant||/\/opportunities\/(?:reporting-grants-fellowships|grants-fellowships)\/[^/]+\/?$/.test(path)||/\/grants-fellowships\/(?:opportunities-journalists\/)?[^/]+\/?$/.test(path))))continue;
    if(name==='Pulitzer Center'&&/^\/grants-fellowships\/opportunities-journalists\/?$/.test(path))continue;
    const isGfmdDetail=name==='GFMD funding'&&host==='gfmd.info'&&/^\/fundings\/[^/]+\/?$/.test(path);
    if(!isRelevant(title)&&!(isGfmdDetail&&title.length>=12)&&!(['NewsFuel','Pulitzer Center'].includes(name)&&title.length>=12))continue;

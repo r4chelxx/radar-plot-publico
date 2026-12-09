@@ -20,7 +20,7 @@ test('extracts relevant public links without claiming editorial approval',()=>{
 test('reports blocked pages without claiming full coverage',async()=>{
  const result=await collect(async()=>({ok:false,status:403}));
  assert.equal(result.leads.length,0);
- assert.equal(result.health.length,5);
+ assert.equal(result.health.length,6);
  assert.ok(result.health.every(x=>x.status==='error'&&x.coverageStatus==='partial'));
 });
 
@@ -69,7 +69,7 @@ test('Opportunity Desk accepts individual dated opportunity pages but excludes d
 });
 test('Opportunity Desk failure is reported separately and does not block other sources',async()=>{
  const result=await collect(async url=>({ok:!url.includes('opportunitydesk.org'),status:url.includes('opportunitydesk.org')?403:200,url,text:async()=>'<a href="/about/">About</a>'}));
- assert.equal(result.health.length,5);
+ assert.equal(result.health.length,6);
  assert.equal(result.health[2].source,'Opportunity Desk');
  assert.equal(result.health[2].status,'error');
 });
@@ -98,7 +98,7 @@ test('generic navigation on detail URLs is not treated as an opportunity',()=>{
 
 test('empty accessible sources are flagged for editorial follow-up',async()=>{
  const result=await collect(async url=>({ok:true,status:200,url,text:async()=>'<a href="/about">About us</a>'}));
- assert.equal(result.health.length,5);
+ assert.equal(result.health.length,6);
  assert.ok(result.health.every(x=>x.items===0&&x.needsReview===true));
 });
 test('fallback records primary HTTP error while preserving candidate provenance',async()=>{
@@ -203,4 +203,22 @@ test('NewsFuel tries official filtered listing after an empty main listing',asyn
  const h=result.health.find(x=>x.source==='NewsFuel');
  assert.equal(h.fallbackStatus,'found-candidates');
  assert(result.leads.some(x=>x.url==='https://newsfuel.org/opportunity/reporting-fellowship'));
+});
+
+test('Informed accepts official detail routes and drops navigational and third-party links',()=>{
+ const html='<a href="/en/earth/opportunities/reporting-fellowship/">Climate Reporting Fellowship</a><a href="/en/opportunities/category/fellowship/">All fellowships</a><a href="https://example.com/en/opportunities/copied/">Copy of fellowship</a>';
+ const leads=extract(html,'https://informedstories.org/en/opportunities/','Informed');
+ assert.deepEqual(leads.map(x=>x.url),['https://informedstories.org/en/earth/opportunities/reporting-fellowship']);
+ assert.equal(leads[0].editorialStatus,'unverified');
+});
+
+test('Pulitzer recovers a linked standalone grant on an official alternate directory',async()=>{
+ const result=await collect(async url=>{
+  const blocked=url==='https://pulitzercenter.org/opportunities/grants-fellowships';
+  return {ok:!blocked,status:blocked?403:200,url,text:async()=>url==='https://pulitzercenter.org/grants'?
+   '<a href="/transparency-governance-reporting-grants">Transparency and Governance Reporting Grant</a><a href="/apply">How to apply</a>':'<a href="/about">About</a>'};
+ });
+ assert.equal(result.health.find(x=>x.source==='Pulitzer Center').primaryHttpStatus,403);
+ assert.deepEqual(result.leads.filter(x=>x.sourceName==='Pulitzer Center').map(x=>x.url),
+ ['https://pulitzercenter.org/transparency-governance-reporting-grants']);
 });
