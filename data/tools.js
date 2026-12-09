@@ -1,6 +1,27 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "bde1c59e7b6981e6f52bd6401dc1b2eb5e56b6613699d12f8d63537d5f738b68",
+  "name": "How the UK public data tools work",
+  "kind": "software para análise de dados",
+  "url": "https://apps.onibaku.co.uk/uk-public-data/how-it-works/",
+  "desc": "O que entra, de onde os dados vêm e o que sai das ferramentas Onibaku para planejamento de restrições, classificações de higiene alimentar, o registro da Comissão de Caridade e Ofsted."
+},
+{
+  "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
+  "name": "Online investigation tool",
+  "kind": "Reverse IP, NS, MX, WHOIS and Search Tools",
+  "url": "https://dnslytics.com/",
+  "desc": "DNSlytics fornece a ferramenta de investigação online final. Veja informações detalhadas sobre cada endereço IP, nome de domínio e provedor. Execute testes de rede como pesquisa DNS, teste de e-mail e buscas WHOIS."
+},
+{
+  "id": "auto-1533fbcba72b54d5",
+  "name": "Channel Search",
+  "kind": "Discover Geo tagged Videos MW Geofind",
+  "url": "https://mattw.io/youtube-geofind/",
+  "desc": "Procure vídeos marcados geograficamente pelo local, tópico ou canal. Os vídeos podem ser visualizados em um mapa e dados exportáveis em JSON e CSV."
+}, 
+{
   "id": "auto-7f7d6e8f4b9df18b",
   "name": "Documentation",
   "kind": "Datasette Charts",
