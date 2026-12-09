@@ -23,7 +23,7 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-09T02:36:48.671Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
       "kinds": [
         "evidence"
       ]
@@ -59,7 +59,7 @@
       "id": "0b8106dcb8b66d0318c27bb8f7094b62290d9f9e7997333477563cd82a479419",
       "category": "opportunities",
       "firstSeen": "2026-12-09T00:18:07.629Z",
-      "lastSeen": "2026-12-09T00:19:48.750Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
       "kinds": [
         "translation"
       ]
@@ -95,18 +95,20 @@
       "id": "bde1c59e7b6981e6f52bd6401dc1b2eb5e56b6613699d12f8d63537d5f738b68",
       "category": "tools",
       "firstSeen": "2026-12-09T01:31:27.801Z",
-      "lastSeen": "2026-12-09T02:36:48.671Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
       "kinds": [
-        "evidence"
+        "evidence",
+        "translation"
       ]
     },
     {
       "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
       "category": "tools",
       "firstSeen": "2026-12-09T01:31:27.801Z",
-      "lastSeen": "2026-12-09T02:36:48.671Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
       "kinds": [
-        "evidence"
+        "evidence",
+        "translation"
       ]
     },
     {
@@ -116,6 +118,33 @@
       "lastSeen": "2026-12-09T02:36:48.671Z",
       "kinds": [
         "evidence"
+      ]
+    },
+    {
+      "id": "b00e77e11401ef5f81205d2c71bdae22757e41161a6e484cda447f0f9296a3dd",
+      "category": "opportunities",
+      "firstSeen": "2026-12-09T04:13:47.020Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "982c63edec2e289d16e332ce605ee20157f4561fc7ec19be90b98b40b01dbad3",
+      "category": "opportunities",
+      "firstSeen": "2026-12-09T04:13:47.020Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "d19b89b97b0dd68359cc87c249c32e6679c6d3eeabbe80e3428ea2749b7f414e",
+      "category": "tools",
+      "firstSeen": "2026-12-09T04:13:47.020Z",
+      "lastSeen": "2026-12-09T04:13:47.020Z",
+      "kinds": [
+        "translation"
       ]
     }
   ]
