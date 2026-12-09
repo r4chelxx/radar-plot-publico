@@ -44,6 +44,21 @@ function selectAuditBatch(items,limit=maxItems,priorityIds=new Set()){
  take(ordered,limit-selected.length);
  return selected;
 }
+function auditTarget(item){
+ if(!/^https:\/\/news\.google\.com\/(?:rss\/)?articles\//i.test(item.url||''))return item.url;
+ // The historical inspector owns publisher resolution under a separate budget.
+ // Use a previously verified publisher destination, or defer the wrapper.
+ const resolved=item.sourceResolution?.discoveryUrl===item.url?item.sourceResolution.primaryUrl:null;
+ const target=resolved||(item.audit?.httpStatus===200?item.audit.finalUrl:null);
+ try{
+  const url=new URL(target);
+  if(url.protocol==='https:'&&!url.username&&!url.password&&!url.port
+   &&!/(?:^|\.)google\.com$/i.test(url.hostname)
+   &&url.hostname!=='localhost'&&!/\.(?:local|internal)$/i.test(url.hostname)
+   &&!/^\d+\.\d+\.\d+\.\d+$/.test(url.hostname)&&!url.hostname.includes(':'))return url.href;
+ }catch{}
+ return null;
+}
 const excludedPath=/\/(?:blog|news|press|events?|conference|people|team|authors?|profiles?)\//i;
 const badTitle=/^(?:home|inicio|in[ií]cio|events?|eventos?|news|notícias|about|sobre|contact|contato|menu|blog|resources?)$/i;
 function meta(html,key){for(const tag of html.match(/<meta[^>]*>/gi)||[]){const n=/name=["']([^"']+)["']/i.exec(tag)||/property=["']([^"']+)["']/i.exec(tag),v=/content=["']([^"']*)["']/i.exec(tag);if(n&&v&&n[1].toLowerCase()===key.toLowerCase())return v[1].replace(/&amp;/g,'&').trim()}return ''}
@@ -105,19 +120,33 @@ async function main(){
  if(!Array.isArray(queue.candidates))throw Error('Queue requires candidates[]');
  const pending=queue.candidates.filter(x=>x.status==='pending'&&/^https:\/\//i.test(x.url||''));
  const dueCandidates=pending.filter(item=>auditDue(item,now.getTime(),maxAgeDays));
+ const auditTargets=new Map(dueCandidates.map(item=>[item.id,auditTarget(item)]));
+ const readyCandidates=dueCandidates.filter(item=>auditTargets.get(item.id));
  const draftsPath=path.join(path.dirname(queuePath),'publication-drafts.json');
  const previousDrafts=fs.existsSync(draftsPath)?JSON.parse(fs.readFileSync(draftsPath,'utf8')).drafts||[]:[];
  const priorityIds=new Set([...previousDrafts.map(x=>x.id),...pending.filter(x=>x.verificationStatus==='official-program-source').map(x=>x.id)]);
- const due=selectAuditBatch(dueCandidates,maxItems,priorityIds);
- let cursor=0;const workers=Array.from({length:8},async()=>{while(cursor<due.length){const i=cursor++;queue.candidates[queue.candidates.findIndex(x=>x.id===due[i].id)]=await inspect(due[i])}});
+ const due=selectAuditBatch(readyCandidates,maxItems,priorityIds);
+ let cursor=0;
+ const positions=new Map(queue.candidates.map((item,index)=>[item.id,index]));
+ const workers=Array.from({length:8},async()=>{
+  while(cursor<due.length){
+   const item=due[cursor++],target=auditTargets.get(item.id);
+   const result=await inspect({...item,url:target});
+   const sourceResolution=result.sourceResolution||
+    (target!==item.url?{discoveryUrl:item.url,primaryUrl:target}:null);
+   queue.candidates[positions.get(item.id)]={...item,
+    audit:target!==item.url?{...result.audit,sourceResolution}:result.audit,
+    ...(sourceResolution?{sourceResolution}:{})};
+  }
+ });
  await Promise.all(workers);
  const audited=due.map(x=>queue.candidates.find(y=>y.id===x.id));
  const counts={};for(const x of audited)counts[x.audit.result]=(counts[x.audit.result]||0)+1;
  queue.updatedAt=now.toISOString();
  fs.writeFileSync(queuePath,JSON.stringify(queue,null,2)+'\n');
- const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,remainingDue:Math.max(0,dueCandidates.length-due.length),priorityDraftsChecked:due.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
+ const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,remainingDue:readyCandidates.length-due.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length,priorityDraftsChecked:due.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
  fs.mkdirSync(path.dirname(reportPath),{recursive:true});fs.writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({checked:due.length,pending:pending.length,remainingDue:report.remainingDue,counts}));
+ console.log(JSON.stringify({checked:due.length,pending:pending.length,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={auditDue,selectAuditBatch,primaryCallUrl};
+module.exports={auditDue,selectAuditBatch,primaryCallUrl,auditTarget};
