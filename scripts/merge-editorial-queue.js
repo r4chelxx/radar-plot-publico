@@ -69,14 +69,13 @@ function inferTechnicalCategory(item){
 }
 function categoryFor(item){
  const supplied=item.category==='datasets'?'datasets':null;
- // Preserve only the explicit category emitted by the dedicated dataset collector.
- // Opportunity/tool labels remain inference-only because generic feeds can attach
- // those labels to headlines that are not actually records in those categories.
+ // Discovery labels remain review hints. Corroborate tool labels with the item title or URL.
  if(supplied)return supplied;
  const detected=inferCategory(item.title);
  if(detected!=='uncategorized')return detected;
  // Multilingual opportunity signals classify a candidate for review only.
- if(classifyLead({title:item.title,url:item.url})==='opportunities')return 'opportunities';
+ const classified=classifyLead({title:item.title,url:item.url});
+ if(classified==='opportunities'||(classified==='tools'&&item.category==='tools'))return classified;
  return inferTechnicalCategory(item);
 }
 function historicalCategoryFor(item){

@@ -149,3 +149,16 @@ test('rediscovery keeps a confirmed source and its original inspection date when
   assert.equal(item.status,'pending');
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('a newsletter tool with a corroborating title keeps its priority category',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-newsletter-tool-'));
+ try{
+  const p=name=>path.join(dir,name),lead={...identity('https://research.example/chart-check'),category:'tools',
+   providers:['Gmail Radar PLOT newsletter'],title:'A new tool for interactive chart review',classification:'needs-editorial-review'};
+  fs.writeFileSync(p('quality.json'),JSON.stringify({review:[lead]}));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/merge-editorial-queue.js'),p('quality.json'),p('queue.json'),p('history.json'),p('decisions.json')]);
+  const [item]=JSON.parse(fs.readFileSync(p('queue.json'),'utf8')).candidates;
+  assert.equal(item.category,'tools');
+  assert.equal(item.status,'pending');
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
