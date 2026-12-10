@@ -26,18 +26,12 @@ const safeOrganization=value=>{const name=String(value||'').trim();return name.l
 function jlabPublicationPage(value){try{const u=new URL(value),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}}
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
 function readPublishedOpportunityCatalogs(dir='data'){
- const records=[],ids=new Set(),urls=new Set();
- for(const file of ['opportunities.js','public-opportunities.js']){
-  const filePath=path.join(dir,file);if(!fs.existsSync(filePath))continue;
-  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
-  vm.runInContext(fs.readFileSync(filePath,'utf8'),context,{filename:filePath});
-  for(const record of context.window.RADAR_PARTS.opportunities||[]){
-   const url=canonical(record.rules||record.apply||record.url);
-   if(record.id&&ids.has(record.id)||url&&urls.has(url))continue;
-   records.push(record);if(record.id)ids.add(record.id);if(url)urls.add(url);
-  }
- }
- return records;
+ const publicFile=path.join(dir,'public-opportunities.js');
+ const file=fs.existsSync(publicFile)?publicFile:path.join(dir,'opportunities.js');
+ if(!fs.existsSync(file))return [];
+ const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
+ vm.runInContext(fs.readFileSync(file,'utf8'),context,{filename:file});
+ return context.window.RADAR_PARTS.opportunities||[];
 }
 function readPublishedResourceCatalogs(dir='data'){
  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);

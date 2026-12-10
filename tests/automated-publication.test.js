@@ -148,3 +148,17 @@ test('a published World Bank aid series is recognized through its catalog or API
  assert.equal(result.summary.skipped.duplicate,1);
  assert.deepEqual(result.reviewNeeded.records,[]);
 });
+
+test('duplicate check reads the opportunity catalog actually served to the public',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+ const {readPublishedOpportunityCatalogs}=require('../scripts/build-automated-publications');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-public-catalog-gate-'));
+ try{
+  const write=(file,records)=>fs.writeFileSync(path.join(dir,file),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.opportunities='+JSON.stringify(records)+';');
+  write('opportunities.js',[{id:'internal-only',rules:'https://example.org/hidden'}]);
+  write('public-opportunities.js',[{id:'visible',rules:'https://example.org/visible'}]);
+  assert.deepEqual(Array.from(readPublishedOpportunityCatalogs(dir),x=>x.id),['visible']);
+  fs.rmSync(path.join(dir,'public-opportunities.js'));
+  assert.deepEqual(Array.from(readPublishedOpportunityCatalogs(dir),x=>x.id),['internal-only']);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
