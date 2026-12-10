@@ -1,6 +1,22 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "auto-0dd712861ed75c7a",
+    "title": "SEJ Awards: FAQs",
+    "org": "SEJ",
+    "summary": "Critérios de Elegibilidade e Entrada Quais são os prazos? Quem pode entrar? Sou elegível para a categoria de estudante? Estou na categoria Grande ou Pequena Sala de Notícias? Quais são as datas de publicação elegíveis? Posso entrar mais de uma vez? Aceita entradas não inglesas e internacionais? Processo de submissão Como submeto minha entrada? O que deve incluir a minha entrada? Posso enviar uma carta de apresentação? Como",
+    "type": "Award",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "Prêmios SEJ: Perguntas frequentes (Perguntas Frequentes) Quais são os prazos? As inscrições, incluindo todos os formulários em linha, devem ser preenchidas até ao prazo aplicável. Sim, mas cada entrada deve ser única. Todas as entradas devem ser enviadas online através do portal Submittable da SEJ. Sim, todas as entradas não inglesas devem ser enviadas com uma tradução completa e precisa do inglês. As questões técnicas devem ser imediatamente comunicadas para garantir a elegibilidade.",
+    "deadline": "2026-12-21",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.sej.org/sej-awards-faqs",
+    "apply": "https://www.sej.org/sej-awards-faqs"
+  },
+  {
     "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
     "title": "Sustainable Media for Democracy (SM4D)",
     "org": "Global Forum for Media Development",
