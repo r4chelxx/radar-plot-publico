@@ -96,7 +96,7 @@ function dailyUpdatePanel(){
     if(!id||!record)continue;
     items.push({id,title:item.title||record?.title||record?.name||entry.title,
      detail:record?.summary||record?.description||record?.desc||item.detail||"",
-     series:type==="dados"&&/^https:\/\/api\.worldbank\.org\/v2\/country\/all\/indicator\/5\.1\.[^?]+\?source=34(?:&|$)/i.test(record.api||"")});
+     series:type==="dados"&&/^https:\/\/api\.worldbank\.org\/v2\/country\/(?:all|[A-Z]{3})\/indicator\/5\.1\.[^?]+\?source=34(?:&|$)/i.test(record.api||"")});
    }
   }
   const series=items.filter(item=>item.series);

@@ -9,18 +9,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Geórgia; períodos observados: 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Geórgia por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2012.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 (meta), 2011 (meta), 2010 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2012.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Geórgia",
+  "api": "https://api.worldbank.org/v2/country/GEO/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.2_GEO.TOTA.AID.UNICEF",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Geórgia, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.2_GEO.TOTA.AID.UNICEF",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Geórgia, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.2_GEO.TOTA.AID.UNICEF"
 },
 {
   "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
@@ -31,18 +32,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guiné; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Guiné por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2013.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2013.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Guiné",
+  "api": "https://api.worldbank.org/v2/country/GIN/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.6_GIN.TOTA.AID.ADPP.KFW"
 },
 {
   "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
@@ -53,18 +55,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Moçambique; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Moçambique por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2014.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2014.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Moçambique",
+  "api": "https://api.worldbank.org/v2/country/MOZ/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_MOZ.TOTA.AID.DEU",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Alemanha (GIZ e KfW) ao setor de educação em Moçambique, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_MOZ.TOTA.AID.DEU",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Alemanha (GIZ e KfW) ao setor de educação em Moçambique, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.6_MOZ.TOTA.AID.DEU"
 },
 {
   "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
@@ -75,18 +78,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Malawi por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2014.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2014.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Malawi",
+  "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.5_MWI.TOTA.AID.GPE",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Parceria Global para a Educação ao setor de educação em Malawi, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.5_MWI.TOTA.AID.GPE",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Parceria Global para a Educação ao setor de educação em Malawi, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.5_MWI.TOTA.AID.GPE"
 },
 {
   "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
@@ -97,18 +101,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guiné-Bissau; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Guiné-Bissau por doador e ano. A API registra desembolso em 2010 e metas de 2011 a 2013.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2011 a 2013.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Guiné-Bissau",
+  "api": "https://api.worldbank.org/v2/country/GNB/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_GNB.TOTA.AID.PORT",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Cooperação Portuguesa ao setor de educação em Guiné-Bissau, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_GNB.TOTA.AID.PORT",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Cooperação Portuguesa ao setor de educação em Guiné-Bissau, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.6_GNB.TOTA.AID.PORT"
 },
 {
   "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
@@ -119,18 +124,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Malawi por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2014.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2014.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Malawi",
+  "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_MWI.TOTA.AID.JICA",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação em Malawi, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_MWI.TOTA.AID.JICA",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação em Malawi, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.6_MWI.TOTA.AID.JICA"
 },
 {
   "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
@@ -141,18 +147,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Burkina Faso por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2013.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2013.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Burkina Faso",
+  "api": "https://api.worldbank.org/v2/country/BFA/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_BFA.TOTA.AID.NLD",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Países Baixos ao setor de educação em Burkina Faso, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_BFA.TOTA.AID.NLD",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Países Baixos ao setor de educação em Burkina Faso, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.6_BFA.TOTA.AID.NLD"
 }, 
 {
   "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
@@ -163,18 +170,19 @@ window.RADAR_PARTS.datasets=[
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Laos; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+  "coverage": "Ajuda à educação em Laos por doador e ano. A API registra desembolso em 2010 e metas de 2010 a 2013.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_LAO.TOTA.AID.JICA?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_LAO.TOTA.AID.JICA",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "period": "Desembolso de 2010. Metas de 2010 a 2013.",
+  "granularity": "Uma observação por país, doador, ano e tipo de valor.",
+  "geoUnit": "Laos",
+  "api": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.6_LAO.TOTA.AID.JICA?source=34&format=json",
+  "docs": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_LAO.TOTA.AID.JICA",
+  "limitations": "Metas são valores programados ou projetados, separados dos desembolsos. O glossário alerta que os doadores usaram calendários distintos e nem sempre informaram a taxa de câmbio.",
   "lastChecked": "2026-12-10",
-  "url": "https://data.worldbank.org/indicator/5.1.6_LAO.TOTA.AID.JICA",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação em Laos, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+  "url": "https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/5.1.6_LAO.TOTA.AID.JICA",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação em Laos, em milhões de dólares dos EUA. A série reúne valores de desembolso e de metas.",
+  "seriesCode": "5.1.6_LAO.TOTA.AID.JICA"
 }, 
 {
   "id": "4bcacca6f73e6a833e292349549232d3b05b1852522805b8c7c2c8903abc8527",

@@ -1,3 +1,4 @@
+const {educationAidCollection}=require('../scripts/world-bank-indicator-evidence');
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 function loadParts(){
  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
@@ -31,7 +32,7 @@ test('daily update cards show each verified record description, not a repeated b
    if(ids.has(item.id))continue;
    ids.add(item.id);
    const href=hrefs[entry.type]+encodeURIComponent(item.id);
-   if(entry.type==='dados'&&/api\.worldbank\.org\/v2\/country\/all\/indicator\/5\.1\.[^?]+\?source=34/.test(record.api||'')&&html.includes('séries de ajuda à educação')){
+   if(entry.type==='dados'&&educationAidCollection(record)&&html.includes('séries de ajuda à educação')){
     assert(html.includes(href),'group does not retain series link '+item.id);
     continue;
    }
