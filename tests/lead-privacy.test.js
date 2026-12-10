@@ -11,3 +11,11 @@ test('public history rejects credentials and internal URLs',()=>{
 test('distinct numeric public page IDs remain distinct',()=>{
  assert.notEqual(identity('https://example.org/?p=10').id,identity('https://example.org/?p=11').id);
 });
+
+test('newsletter graphics and font CDN files stay out of editorial intake',()=>{
+ const {isStaticEditorialAsset}=require('../scripts/lead-identity');
+ assert.equal(isStaticEditorialAsset('https://fonts.gstatic.com/s/inter/font.woff2'),true);
+ assert.equal(isStaticEditorialAsset('https://media.beehiiv.com/cdn-cgi/image/format=auto/image.png'),true);
+ assert.equal(isStaticEditorialAsset('https://media.beehiiv.com/resources/metadata.csv'),false);
+ assert.equal(isStaticEditorialAsset('https://research.example/data/satellite.tiff'),false);
+});

@@ -2,7 +2,7 @@
 // Join the PUBLIC unified discovery queue to the historical daily inspection rotation.
 // Does not approve or publish candidates. Existing editorial decisions remain authoritative.
 const fs=require('node:fs');
-const {identity}=require('./lead-identity');
+const {identity,isStaticEditorialAsset}=require('./lead-identity');
 const {storedPublisherUrl}=require('./google-news-link');
 const {classifyLead}=require('./lead-category');
 const triagePath=process.argv[2]||'intake/candidate-triage.json';
@@ -17,7 +17,7 @@ for(const item of queue.candidates){
  if(item.status!=='pending'&&item.status!=='in-review'){totals.excluded++;continue}
  if(!item.url||!item.title){totals.excluded++;continue}
  let id,url;try{({id,url}=identity(item.url))}catch{totals.excluded++;continue}
- if(!url.startsWith('https://')){totals.excluded++;continue}
+ if(!url.startsWith('https://')||isStaticEditorialAsset(url)){totals.excluded++;continue}
  const providers=(item.providers||[]).filter(x=>typeof x==='string').slice(0,10);
  const source=providers.join(' / ').slice(0,200)||'Public web discovery';
  const title=String(item.title).replace(/[\r\n]+/g,' ').trim().slice(0,220);

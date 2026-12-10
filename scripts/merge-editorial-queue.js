@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Persist public candidate metadata across daily discovery runs without approval by inference.
 const fs=require('node:fs');
-const {identity}=require('./lead-identity');
+const {identity,isStaticEditorialAsset}=require('./lead-identity');
 const {classifyLead}=require('./lead-category');
 const current=JSON.parse(fs.readFileSync(process.argv[2]||'intake/discovery-quality.json','utf8'));
 const dest=process.argv[3]||'intake/editorial-queue.json';
@@ -97,9 +97,11 @@ function resolvedStatus(candidate){
 for(const [id,item] of queue){
  const status=resolvedStatus(item);
  if(status)queue.set(id,{...item,status});
+ else if(item.status==='pending'&&isStaticEditorialAsset(item.url))queue.set(id,{...item,status:'archived',decisionReason:'Arquivo estático de fonte tipográfica ou imagem de newsletter.'});
 }
 for(const candidate of current.review||[]){
  if(candidate.classification!=='needs-editorial-review')continue;
+ if(isStaticEditorialAsset(candidate.url))continue;
  if(!candidate.id||!/^https:\/\//.test(candidate.url||''))continue;
  const old=queue.get(candidate.id);
  if(old&&terminal.has(old.status)){
