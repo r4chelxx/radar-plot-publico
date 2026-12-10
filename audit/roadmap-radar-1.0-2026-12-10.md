@@ -13,7 +13,7 @@ Base desta varredura: código do PR #701, testes locais e arquivos persistidos d
 ## P1 — Ampliar a coleta verificável
 
 - [x] Gmail: leitura de partes textuais completas e preservação de hashes por versão do extrator no PR.
-- [ ] Reconciliar os 2.277 IDs mencionados na auditoria anterior com os 427 da versão 6. Os hashes antigos não foram recuperados por esta mudança. Examinar o histórico persistido antes de qualquer migração do estado.
+- [x] Recuperar o checkpoint pré-reset com 2.277 hashes do commit `9c54822e6e0f181fb4d909c99b3327f5bf8a0be5` e preparar a reconciliação idempotente no fluxo diário. O histórico fica na geração `legacy`; os 427 hashes da versão 6 continuam ativos até a migração para o extrator 7. A leitura efetiva das mensagens antigas continua pendente da rodada real.
 - [ ] Verificar em rodada real a leitura integral das newsletters Indicator, GIJN, Abraji, Fiquem Sabendo e outras da etiqueta Radar PLOT. Confirmar URLs e itens distintos extraídos, inclusive botões e links finais do HTML.
 - [x] A capacidade padrão de resolução de links indiretos Google News foi elevada de 18 para 30 por execução.
 - [ ] Medir a conversão de 248 links indiretos ainda sem página original confirmada. Um HTTP 200 do intermediário não comprova a fonte primária.

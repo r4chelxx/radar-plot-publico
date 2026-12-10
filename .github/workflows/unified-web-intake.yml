@@ -33,6 +33,8 @@ on:
       - 'scripts/google-news-link.js'
       - 'tests/google-news-link.test.js'
       - 'scripts/discover-gmail-newsletters.js'
+      - 'scripts/reconcile-gmail-checkpoint.js'
+      - 'tests/gmail-checkpoint-recovery.test.js'
       - 'scripts/require-gmail-health.js'
       - 'scripts/discover-linkedin-indexed.js'
       - 'tests/daily-external-discovery.test.js'
@@ -138,7 +140,7 @@ jobs:
       - name: Test evidence-based publication record drafts
         run: node --test tests/publication-drafts.test.js
       - name: Test daily Gmail and LinkedIn collector safeguards
-        run: node --test tests/daily-external-discovery.test.js
+        run: node --test tests/daily-external-discovery.test.js tests/gmail-checkpoint-recovery.test.js
       - name: Test targeted opportunity discovery
         run: node --test tests/opportunity-web-discovery.test.js tests/public-catalog-reuse.test.js
       - name: Test public funding page discovery
@@ -230,6 +232,14 @@ jobs:
           if gh api "repos/${GITHUB_REPOSITORY}/contents/state/gmail-backfill-cursor.json?ref=radar-state" --jq .content > /tmp/radar-gmail-cursor-base64 2>/dev/null; then
             base64 --decode /tmp/radar-gmail-cursor-base64 > intake/gmail-backfill-cursor.json
           fi
+      - name: Reconcile pre-reset Gmail checkpoint
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/contents/state/gmail-backfill-cursor.json?ref=9c54822e6e0f181fb4d909c99b3327f5bf8a0be5" --jq .content > /tmp/radar-gmail-legacy-base64
+          base64 --decode /tmp/radar-gmail-legacy-base64 > /tmp/radar-gmail-legacy-cursor.json
+          node scripts/reconcile-gmail-checkpoint.js intake/gmail-backfill-cursor.json /tmp/radar-gmail-legacy-cursor.json
       - name: Preflight public-repository Gmail secret presence
         if: github.event_name != 'pull_request'
         env:
@@ -268,7 +278,7 @@ jobs:
           const p='intake/gmail-health.json';
           if(!fs.existsSync(p)){console.log('Gmail health artifact not generated');process.exit(0)}
           const item=JSON.parse(fs.readFileSync(p,'utf8')).health?.[0]||{};
-          const line=['### Gmail source diagnosis',`- Status: ${item.status||'unknown'}`,`- Items: ${Number(item.items)||0}`,`- Scanned: ${Number(item.scanned)||0}`,`- Coverage: ${item.coverageStatus||'unknown'}`];
+          const line=['### Gmail source diagnosis',`- Status: ${item.status||'unknown'}`,`- Items: ${Number(item.items)||0}`,`- Scanned: ${Number(item.scanned)||0}`,`- Full bodies read: ${Number(item.fullBodiesRead)||0}`,`- Checkpoint under current extractor: ${Number(item.checkpointIds)||0}`,`- Archived hashes from older extractors: ${Number(item.historicalCheckpointIds)||0}`,`- Coverage: ${item.coverageStatus||'unknown'}`];
           if(item.errorCode)line.push(`- Error code: ${item.errorCode}`,`- Failure class: ${item.failureClass||'unknown'}`,`- Recommended action: ${item.recommendedAction||'review the OAuth configuration'}`);
           if(item.operation)line.push(`- Gmail API operation: ${item.operation}`);
           if(item.reason)line.push(`- Reason: ${String(item.reason).replace(/[\r\n]/g,' ')}`);
