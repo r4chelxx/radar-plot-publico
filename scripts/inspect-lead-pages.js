@@ -13,8 +13,8 @@ const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=req
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
-const configuredResolverLimit=Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT??18);
-const googleNewsResolveLimit=Number.isFinite(configuredResolverLimit)?Math.min(30,Math.max(0,Math.floor(configuredResolverLimit))):18;
+const configuredResolverLimit=Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT??30);
+const googleNewsResolveLimit=Number.isFinite(configuredResolverLimit)?Math.min(30,Math.max(0,Math.floor(configuredResolverLimit))):30;
 let googleNewsResolutionAttempts=0,googleNewsResolutionSuccesses=0,googleNewsResolutionFailures=0;
 function decode(value){return String(value||'').replace(/&(?:amp|and);/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&nbsp;/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();}
 function visibleText(html){return cleanText(String(html||'')).slice(0,1200);}
