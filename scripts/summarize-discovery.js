@@ -8,7 +8,13 @@ const lines=['## Radar PLOT — Descoberta diária','',
  '| Fontes com erro | '+r.totals.failed+' |',
  '| Links candidatos | '+r.totals.candidates+' |',
  '| Links já no catálogo | '+r.totals.catalogMatches+' |',
- '| Revisão editorial pendente | '+r.totals.needsReview+' |','','### Fontes com falha'];
+ '| Revisão editorial pendente | '+r.totals.needsReview+' |'];
+if(r.catalogReuse){
+ lines.push('','### Reencontros no Radar');
+ lines.push('- Já constavam no Radar antes da inspeção histórica: '+r.catalogReuse.beforeInspection);
+ lines.push('- Já constavam no Radar após resolver o destino: '+r.catalogReuse.afterResolution);
+ lines.push('- Correspondências descartadas antes do limite da busca por oportunidades: '+r.catalogReuse.atSearch);
+}
 const funnel=r.editorialFunnel||{};
 const queueAvailable=r.editorialQueueSource==='radar-state';
 lines.push('','### Funil editorial persistido',
@@ -53,6 +59,7 @@ const recovered=r.sources.filter(x=>x.status==='fallback');
 lines.push('','### Fontes recuperadas por alternativa oficial');
 if(!recovered.length)lines.push('Nenhuma recuperação necessária.');
 else for(const item of recovered)lines.push('- '+item.name+': '+item.candidates+' candidatos; origem primária indisponível.');
+lines.push('','### Fontes com falha');
 if(!failures.length)lines.push('Nenhuma falha identificada.');
 else for(const item of failures)lines.push('- '+item.name+': '+(item.error||'falha desconhecida').replace(/[\r\n]/g,' '));
 lines.push('','**Observação:** links candidatos não são publicados sem verificação editorial. Este workflow tenta consultar o Gmail com OAuth quando configurado e pesquisa posts públicos indexados do LinkedIn; a cobertura é parcial e nenhum candidato é automaticamente aprovado.');

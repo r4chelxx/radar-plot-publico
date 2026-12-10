@@ -24,7 +24,14 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   if(lead.classification!=='needs-editorial-review')continue;
   let id;try{id=identity(lead.url).id}catch{continue}
   const historical=previous?.leads?.[id];
-  if(historical&&(TERMINAL.has(historical.editorialStatus)||historical.editorialStatus==='archived'))continue;
+  if(historical&&(TERMINAL.has(historical.editorialStatus)||historical.editorialStatus==='archived')){
+   // A credible edition change deserves inspection, even with the same URL.
+   // Keep the persisted editorial decision intact and respect a daily cooldown.
+   if(lead.catalogRenewalHint===true&&['published','archived'].includes(historical.editorialStatus)){
+    seen.set(id,{...historical,...lead,id,origin:'historical',editorialStatus:historical.editorialStatus,lastInspectedAt:historical.lastInspectedAt});
+   }
+   continue;
+  }
   if(!seen.has(id))seen.set(id,{...lead,id,origin:'new'});
   else{
    const prior=seen.get(id);
@@ -33,7 +40,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
    const title=generic.test(String(prior.title||'').trim())&&lead.title&&!generic.test(String(lead.title).trim())?lead.title:prior.title;
    const recovered=storedPublisherUrl(lead);
    const sourceResolution=prior.sourceResolution||(recovered?lead.sourceResolution:null);
-   seen.set(id,{...prior,category,title,...(sourceResolution?{sourceResolution}:{})});
+   seen.set(id,{...prior,category,title,...(lead.catalogRenewalHint===true?{catalogRenewalHint:true}:{}),...(lead.catalogUrlAmbiguous===true?{catalogUrlAmbiguous:true}:{}),...(sourceResolution?{sourceResolution}:{})});
   }
  }
  const indirect=x=>/^https:\/\/news\.google\.com\/rss\/articles\//i.test(x.url||'')?1:0;
@@ -53,13 +60,15 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   return false;
  }
  const retryCategories=options.retryCategories instanceof Map?options.retryCategories:new Map();
- const actionable=all.map(x=>{
+ const classified=all.map(x=>{
   const category=retryCategories.get(x.id);
   return (!x.category||x.category==='uncategorized')&&['opportunities','datasets','tools'].includes(category)?{...x,category}:x;
  }).filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
+ const actionable=options.knownCatalog?classified.filter(item=>!options.knownCatalog(item)):classified;
+ const alreadyInCatalog=classified.length-actionable.length;
  // Archived records use the most recent review or inspection as their recheck anchor.
  const inspectedAnchor=x=>{
-  if(!isArchivedOpportunity(x))return x.lastInspectedAt;
+  if(!isArchivedOpportunity(x)||x.catalogRenewalHint)return x.lastInspectedAt;
   const timestamps=[x.reviewedAt,x.lastInspectedAt].map(v=>Date.parse(v||'')).filter(Number.isFinite);
   return timestamps.length?new Date(Math.max(...timestamps)).toISOString():null;
  };
@@ -69,7 +78,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const delay=['http-error','fetch-failed'].includes(x.pageStatus)?recheckDays(x):1;
   return !x.lastInspectedAt||!Number.isFinite(Date.parse(x.lastInspectedAt))||nowMs-Date.parse(x.lastInspectedAt)>=delay*86400000;
  };
- const ready=actionable.filter(x=>{if(Date.parse(x.retryAfterAt||'')>nowMs)return false;const at=inspectedAnchor(x);return retryDue(x)||!at||!Number.isFinite(Date.parse(at))||nowMs-Date.parse(at)>=recheckDays(x)*86400000});
+ const ready=actionable.filter(x=>{if(Date.parse(x.retryAfterAt||'')>nowMs)return false;const at=inspectedAnchor(x);return retryDue(x)||!at||!Number.isFinite(Date.parse(at))||nowMs-Date.parse(at)>=(x.catalogRenewalHint?1:recheckDays(x))*86400000});
  ready.sort((a,b)=>Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   accessibilityRank(a)-accessibilityRank(b)||
@@ -111,7 +120,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const translationRetry=balancedTake(eligibleReady.filter(retryDue),Math.min(30,Math.max(1,Math.floor(cap/4))));
  const reservedFirst=cap>=18?[...new Map([...translationRetry,...googleNewsReserve].map(item=>[item.id,item])).values()].slice(0,cap):translationRetry;
  const reservedIds=new Set(reservedFirst.map(item=>item.id));
- const active=eligibleReady.filter(x=>!reservedIds.has(x.id)&&!isArchivedOpportunity(x));
+ const active=eligibleReady.filter(x=>!reservedIds.has(x.id)&&(!isArchivedOpportunity(x)||x.catalogRenewalHint));
  // Give fresh links, old links awaiting their first visit, and due rechecks
  // each a turn within every category. Unused shares go to the other groups.
  const groupsByCategory=new Map();
@@ -128,10 +137,10 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  }
  // Closed calls only use surplus slots, after active candidates are selected.
  const selected=balancedTake(ordered,cap,reservedFirst);
- const archived=eligibleReady.filter(isArchivedOpportunity);
+ const archived=eligibleReady.filter(x=>isArchivedOpportunity(x)&&!x.catalogRenewalHint);
  selected.push(...archived.slice(0,cap-selected.length));
  return {
-  selected,total:all.length,ready:ready.length,waiting:actionable.length-ready.length,
+  selected,total:all.length,alreadyInCatalog,ready:ready.length,waiting:actionable.length-ready.length,
   eligibleReady:eligibleReady.length,deferredWrappers:ready.length-eligibleReady.length,
   excluded:all.length-actionable.length
  };

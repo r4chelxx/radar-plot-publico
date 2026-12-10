@@ -87,6 +87,7 @@ const urlKey=value=>{try{const u=new URL(value);u.hash='';return u.toString().re
 const byUrl=new Map((review.candidates||[]).map(x=>[urlKey(x.url),x]));
 const decisions=[], blockers=[];
 for(const lead of results){
+ if(lead.pageStatus==='catalog-match')continue;
  const r=byId.get(lead.historicalId||lead.id)||byUrl.get(urlKey(lead.url))||lead;
  const url=lead.finalUrl||lead.url;
  const base={url:lead.discoveryUrl||lead.sourceResolution?.discoveryUrl||lead.url||url,historicalId:lead.historicalId||null,category:lead.category,reviewedBy:'Radar PLOT — auditoria automática conservadora',reviewedAt:today};

@@ -2,6 +2,7 @@
 // Audits persisted candidate URLs in bounded batches. Reachability is not editorial approval.
 const fs=require('node:fs');
 const path=require('node:path');
+const {findCatalogMatch,loadCatalogIndex}=require('./public-catalog-index');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
@@ -174,7 +175,15 @@ async function main(){
  const skippedStaticAssets=allPending.length-pending.length;
  const dueCandidates=pending.filter(item=>auditDue(item,now.getTime(),maxAgeDays));
  const auditTargets=new Map(dueCandidates.map(item=>[item.id,auditTarget(item)]));
- const readyCandidates=dueCandidates.filter(item=>auditTargets.get(item.id));
+ const catalog=loadCatalogIndex(process.env.RADAR_CATALOG_DIR||'data');
+ const alreadyInCatalog=new Set();
+ const readyCandidates=dueCandidates.filter(item=>{
+  const target=auditTargets.get(item.id);
+  const candidate={...item,structuredEvidence:item.audit?.structuredEvidence};
+  const hit=findCatalogMatch(catalog,candidate,now)||(target?findCatalogMatch(catalog,{...candidate,url:target},now):null);
+  if(hit&&!hit.editionNeedsReview){alreadyInCatalog.add(item.id);return false;}
+  return Boolean(target);
+ });
  const draftsPath=path.join(path.dirname(queuePath),'publication-drafts.json');
  const previousDrafts=fs.existsSync(draftsPath)?JSON.parse(fs.readFileSync(draftsPath,'utf8')).drafts||[]:[];
  const indexPath='state/review-retry-index.json';
@@ -206,9 +215,9 @@ async function main(){
  const counts={};for(const x of audited)counts[x.audit.result]=(counts[x.audit.result]||0)+1;
  queue.updatedAt=now.toISOString();
  fs.writeFileSync(queuePath,JSON.stringify(queue,null,2)+'\n');
- const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,skippedStaticAssets,checked:audited.length,remainingDue:readyCandidates.length-audited.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length,priorityDraftsChecked:audited.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
+ const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,skippedStaticAssets,alreadyInCatalog:alreadyInCatalog.size,checked:audited.length,remainingDue:readyCandidates.length-audited.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length-alreadyInCatalog.size,priorityDraftsChecked:audited.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
  fs.mkdirSync(path.dirname(reportPath),{recursive:true});fs.writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({checked:audited.length,selected:due.length,batchLimit:maxItems,pending:pending.length,skippedStaticAssets,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
+ console.log(JSON.stringify({checked:audited.length,selected:due.length,batchLimit:maxItems,pending:pending.length,skippedStaticAssets,alreadyInCatalog:report.alreadyInCatalog,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
 module.exports={auditBatchLimit,auditDue,selectAuditBatch,primaryCallUrl,auditTarget,inspect};
