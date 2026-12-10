@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:57:58.942Z",
-  "sourceQueueUpdatedAt": "2026-12-10T05:57:27.391Z",
+  "generatedAt": "2026-12-10T08:24:01.020Z",
+  "sourceQueueUpdatedAt": "2026-12-10T08:23:45.777Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 5,
-    "drafts": 5,
+    "eligibleForDrafting": 11,
+    "drafts": 11,
     "byCategory": {
       "opportunities": 4,
-      "datasets": 1,
+      "datasets": 7,
       "tools": 0
     },
     "publicationReady": 0,
@@ -165,6 +165,92 @@
     },
     {
       "schemaVersion": 1,
+      "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, UNICEF to Georgia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.2_GEO.TOTA.AID.UNICEF%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
+        "name": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-10",
+        "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
       "category": "opportunities",
       "status": "draft_only",
@@ -218,17 +304,17 @@
     },
     {
       "schemaVersion": 1,
-      "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
+      "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
       "category": "datasets",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_LAO.TOTA.AID.JICA",
+        "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
         "discoveryProviders": [
           "World Bank Open Data"
         ],
-        "pageTitle": "International aid disbursed to total education, JICA to Laos (USD million)",
-        "checkedAt": "2026-12-10T05:57:27.391Z",
+        "pageTitle": "International aid disbursed to total education, KfW to Guinea (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -243,19 +329,19 @@
           "license": false,
           "licenseStatus": "not stated in captured source"
         },
-        "sourceExcerpt": "International aid disbursed to total education, JICA to Laos (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Lao PDR; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "sourceExcerpt": "International aid disbursed to total education, KfW to Guinea (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
         "structuredData": [
           {
             "@type": "Dataset",
-            "name": "International aid disbursed to total education, JICA to Laos (USD million)",
+            "name": "International aid disbursed to total education, KfW to Guinea (USD million)",
             "publisher": {
               "name": "World Bank"
             },
             "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Lao PDR; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+            "coverageSample": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
             "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
             "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_LAO.TOTA.AID.JICA?source=34&format=json",
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
               "encodingFormat": "application/json"
             }
           }
@@ -263,7 +349,7 @@
         "tabularData": [],
         "resourceLinks": [
           {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_LAO.TOTA.AID.JICA?source=34&format=json",
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
             "label": "World Bank API"
           },
           {
@@ -271,31 +357,461 @@
             "label": "Data Portals and Tools"
           },
           {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_LAO.TOTA.AID.JICA%22?downloadformat=csv",
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_GIN.TOTA.AID.ADPP.KFW%22?downloadformat=csv",
             "label": "CSV"
           }
         ]
       },
       "recordDraft": {
-        "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
-        "name": "International aid disbursed to total education, JICA to Laos (USD million)",
+        "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
+        "name": "International aid disbursed to total education, KfW to Guinea (USD million)",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Lao PDR; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
         "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_LAO.TOTA.AID.JICA?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_LAO.TOTA.AID.JICA",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
         "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
         "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.6_LAO.TOTA.AID.JICA",
+        "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_MOZ.TOTA.AID.DEU%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
+        "name": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-10",
+        "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.5_MWI.TOTA.AID.GPE%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
+        "name": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-10",
+        "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_GNB.TOTA.AID.PORT%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
+        "name": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-10",
+        "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, JICA to Malawi (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, JICA to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, JICA to Malawi (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_MWI.TOTA.AID.JICA%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
+        "name": "International aid disbursed to total education, JICA to Malawi (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-10",
+        "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
+        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
+        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_BFA.TOTA.AID.NLD%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
+        "name": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-10",
+        "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
         "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
       },
       "missingFields": [],
