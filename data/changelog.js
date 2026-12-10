@@ -1,6 +1,18 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-10",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-10",
+  "items": [
+    {
+      "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
+      "title": "International aid disbursed to total education, JICA to Laos (USD million)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education, JICA to Laos (USD million)."
+}, 
+{
   "date": "2026-12-09",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-09",
