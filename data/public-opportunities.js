@@ -2,30 +2,30 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
     "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-    "title": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
+    "title": "Bolsa JAWS 2027 de Jornalismo de Saúde",
     "org": "Journalism & Women Symposium",
-    "summary": "Prazo de inscrição prorrogado: sexta-feira, 11 de dezembro de 2026 $4.000 reportando salário Início da carreira Jornalistas dos EUA são encorajados a se candidatar para o 2027 Journalism & Women Simpósio (JAWS) Health Journalism Fellowship . Esta oportunidade única inclui um salário de $4.000, oficina",
+    "summary": "A JAWS oferece US$ 4 mil, oficinas e mentoria para produzir uma reportagem aprofundada sobre saúde. As participantes apresentam o trabalho no JAWS CAMP 2027.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
     ],
-    "scope": "Aberto apenas para candidatos dentro dos EUA",
+    "scope": "Mulheres e pessoas que se identificam como mulheres, nos Estados Unidos, com dois a sete anos de experiência profissional em jornalismo. Podem concorrer profissionais de redação e independentes.",
     "deadline": "2026-12-11",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "deadlineStatus": "Inscrições prorrogadas até 11 de dezembro de 2026, conforme a chamada oficial.",
     "status": "aberta",
     "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
     "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
   },
   {
     "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
-    "title": "Iron Viz | 2027 Qualifiers Now Open",
+    "title": "Iron Viz 2027 — classificatória do Tableau",
     "org": "Tableau",
-    "summary": "O 2027 Iron Viz Qualifiers começaram oficialmente. Envie seu tema temporal para entrar na maior competição mundial de visualização de dados.",
+    "summary": "A classificatória do Iron Viz 2027 pede uma visualização de dados sobre o tema tempo. O projeto deve ser criado no Tableau e publicado no Tableau Public.",
     "type": "contest",
     "themes": [
       "Oportunidades editoriais"
     ],
-    "scope": "Envie agora Embora os aplicativos de dados do Tableau não sejam elegíveis para submissões do Iron Viz, prepare-se para testar suas habilidades do Data Apps de uma forma grande no futuro — fique atento! Criar um perfil do Tableau Public Vizzes deve ser publicado no Tableau Public para ser considerado como entradas válidas para concursos. Por favor, reveja as regras do Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules para os termos e condições completos, incluindo elegibilidade e restrições, e observe que todas as entradas devem ser pastas de trabalho nativas do Tableau (os aplicativos de dados não são permitidos). Todas as entradas devem ser construídas nativamente no Tableau Desktop ou Tableau Desktop Public Edition e publicadas como uma pasta de trabalho padrão para o seu perfil Tableau Public. Por que meu país não está incluído na lista de países elegíveis para participação?",
+    "scope": "As regras da classificatória listam países elegíveis e critérios para a inscrição. A proposta precisa ser entregue como uma pasta de trabalho do Tableau publicada no perfil público da pessoa participante.",
     "deadline": "2027-01-18",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "status": "aberta",
@@ -34,15 +34,15 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
-    "title": "Alicia C. Shepard Legacy Fellowship - IWMF",
+    "title": "Alicia C. Shepard Legacy Fellowship",
     "org": "International Women’s Media Foundation",
-    "summary": "A Alicia C. Shepard Legacy Fellowship, nomeada em homenagem ao falecido jornalista e autor, apoia jornalistas perseguindo histórias ambiciosas que desafiam narrativas convencionais, desenvolvimento profissional de carreira e oportunidades de promoção da diversidade no jornalismo. Aplicações para o 20...",
+    "summary": "A bolsa da IWMF apoia projetos de reportagem que desafiem narrativas convencionais e promove o desenvolvimento profissional e a diversidade no jornalismo.",
     "type": "Fellowship",
     "themes": [
       "Gênero",
       "Jornalismo"
     ],
-    "scope": "aberto a mulheres e jornalistas não-binários de todas as nacionalidades",
+    "scope": "Mulheres e pessoas não binárias que trabalham com jornalismo podem se candidatar, independentemente da nacionalidade.",
     "deadline": "2027-01-11",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "status": "aberta",

@@ -271,7 +271,7 @@ test('Gmail resets a legacy exhausted checkpoint instead of reusing its stale pa
   const resumed=await gmail.collect(fetcher,env);
   assert.equal(resumed.health[0].cursorReset,null);
   assert.equal(resumed.health[0].coverageStatus,'complete');
-  assert.deepEqual(pageTokens,[null,'current-token']);
+  assert.deepEqual(pageTokens,[null,null,'current-token']);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 

@@ -20,3 +20,23 @@ test('only unique catalog IDs count toward the daily target',()=>{
 test('Bahia date follows its local calendar across UTC midnight',()=>{
  assert.equal(bahiaDate(new Date('2026-11-10T01:30:00Z')),'2026-11-09');
 });
+
+test('deployed audit counts IDs once and flags an announcement missing from the served catalog',async()=>{
+ const {readDeployed}=require('../scripts/check-publication');
+ const date='2026-12-10', asset=(key,data)=>'window.RADAR_PARTS.'+key+'='+JSON.stringify(data)+';';
+ const files={
+  'index.html':['changelog','public-opportunities','tools','datasets'].map(name=>'<script src="data/'+name+'.js?v=served"></script>').join(''),
+  'data/changelog.js':asset('changelog',[{date,type:'nova-oportunidade',items:[{id:'public'},{id:'hidden'},{id:'public'}]},
+   {date:'2026-12-09',type:'nova-oportunidade',items:[{id:'previous'}]}]),
+  'data/public-opportunities.js':asset('opportunities',[{id:'public',title:'Open call'},{id:'previous',title:'Old call'}]),
+  'data/tools.js':asset('tools',[]),'data/datasets.js':asset('datasets',[])
+ };
+ const report=await readDeployed('https://example.org/radar',date,async url=>{
+  const key=url.pathname.replace('/radar/','');
+  if(key!=='index.html')assert.equal(url.searchParams.get('v'),'served');
+  return {ok:true,text:async()=>files[key]};
+ });
+ assert.equal(report.categories.opportunities.confirmed.length,1);
+ assert.equal(report.categories.opportunities.confirmed[0].url,'https://example.org/radar/#oportunidade/public');
+ assert.deepEqual(report.categories.opportunities.missing,['hidden']);
+});

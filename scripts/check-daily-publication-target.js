@@ -27,8 +27,9 @@ function bahiaDate(now=new Date()){
  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
  return parts.year+'-'+parts.month+'-'+parts.day;
 }
+function catalogPath(category){return 'data/'+(category==='opportunities'?'public-opportunities':category)+'.js';}
 function loadAt(commit,category){
- const source=cp.execFileSync('git',['show',commit+':data/'+category+'.js'],{encoding:'utf8',maxBuffer:20*1024*1024});
+ const source=cp.execFileSync('git',['show',commit+':'+catalogPath(category)],{encoding:'utf8',maxBuffer:20*1024*1024});
  return parseCatalog(source,category);
 }
 function run(){
@@ -36,8 +37,9 @@ function run(){
  const midnightUtc=new Date(day+'T00:00:00-03:00').toISOString();
  let baseline='';
  try{baseline=cp.execFileSync('git',['rev-list','-1','--before='+midnightUtc,'origin/main'],{encoding:'utf8'}).trim()}catch{}
- const before=Object.fromEntries(categories.map(category=>[category,baseline?loadAt(baseline,category):[]]));
- const after=Object.fromEntries(categories.map(category=>[category,parseCatalog(fs.readFileSync('data/'+category+'.js','utf8'),category)]));
+ if(!baseline)throw Error('Daily publication count is unavailable without the previous public catalog');
+ const before=Object.fromEntries(categories.map(category=>[category,loadAt(baseline,category)]));
+ const after=Object.fromEntries(categories.map(category=>[category,parseCatalog(fs.readFileSync(catalogPath(category),'utf8'),category)]));
  const counts=addedCounts(before,after);
  const met=targetMet(counts,Number(process.env.RADAR_DAILY_MINIMUM||2));
  const minimum=Number(process.env.RADAR_DAILY_MINIMUM||2);

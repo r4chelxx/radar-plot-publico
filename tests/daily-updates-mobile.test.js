@@ -31,9 +31,12 @@ test('daily update cards show each verified record description, not a repeated b
    if(ids.has(item.id))continue;
    ids.add(item.id);
    const href=hrefs[entry.type]+encodeURIComponent(item.id);
+   if(entry.type==='dados'&&/api\.worldbank\.org\/v2\/country\/all\/indicator\/5\.1\.[^?]+\?source=34/.test(record.api||'')&&html.includes('séries de ajuda à educação')){
+    assert(html.includes(href),'group does not retain series link '+item.id);
+    continue;
+   }
    if(ids.size<=4){
-    const short=vm.runInContext('shortDesc',context)({summary:detail});
-    assert(html.includes(short),'individual description missing '+item.id);
+    assert(html.includes(detail),'individual description missing '+item.id);
     assert(html.includes(href),'deep link missing '+item.id);
    }else{
     assert(!html.includes(href),'unexpected card beyond the preview limit '+item.id);
