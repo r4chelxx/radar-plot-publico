@@ -232,3 +232,20 @@ test('education aid cards distinguish target figures and genuine location confli
  assert.equal(conflicting.name,'Ajuda à educação — JICA');
  assert.match(conflicting.limitations,/fonte indica Laos e a amostra da API identifica Gana/);
 });
+
+test('education aid reads the recipient series without limiting the result to recent targets',async()=>{
+ const {enrichWorldBankIndicator,onlyEducationAidTargets}=require('../scripts/world-bank-indicator-evidence');
+ const code='5.1.2_GEO.TOTA.AID.UNICEF',name='International aid disbursed to total education, UNICEF to Georgia (USD million)';
+ const evidence={structuredData:[],resourceLinks:[]};
+ const observed=await enrichWorldBankIndicator(code,'World Bank Open Data',evidence,async url=>{
+  const request=new URL(url);
+  if(request.pathname.startsWith('/v2/indicator/'))return {ok:true,json:async()=>[{},[{id:code,name,source:{id:'34'}}]]};
+  assert.match(request.pathname,/\/country\/GEO\//);
+  assert.equal(request.searchParams.has('mrv'),false);
+  return {ok:true,json:async()=>[{pages:1},['2012 Target','2011 Target','2010 Target','2010'].map(date=>({date,indicator:{id:code},country:{id:'GEO',value:'Georgia'},value:1}))]};
+ });
+ assert.equal(observed.title,name);
+ const data=evidence.structuredData[0];
+ assert.match(data.temporalCoverage,/2010,/);
+ assert.equal(onlyEducationAidTargets({api:data.distribution.contentUrl,period:data.temporalCoverage}),false);
+});
