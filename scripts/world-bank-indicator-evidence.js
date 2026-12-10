@@ -45,15 +45,24 @@ async function enrichWorldBankIndicator(code,title,pageEvidence,fetcher,signal){
 const educationPlaces={Georgia:'Geórgia',Guinea:'Guiné',Mozambique:'Moçambique',Malawi:'Malawi','Guinea Bissau':'Guiné-Bissau','Guinea-Bissau':'Guiné-Bissau','Burkina Faso':'Burkina Faso',Laos:'Laos','Lao PDR':'Laos',Ghana:'Gana',Djibouti:'Djibuti'};
 const educationDonors={'Germany (GIZ and KfW)':'Alemanha (GIZ e KfW)','Global Partnership for Education':'Parceria Global para a Educação','Portuguese Cooperation':'Cooperação Portuguesa',Netherlands:'Países Baixos'};
 
+function educationAidCollection(record){
+ return /^https:\/\/api\.worldbank\.org\/v2\/country\/all\/indicator\/5\.1\.\d+_[A-Z]{3}\.TOTA\.AID\.[A-Z0-9_.-]+\?source=34&format=json(?:&|$)/.test(String(record?.api||''))
+  ? 'Parceria Global para a Educação — séries de ajuda à educação' : null;
+}
+function onlyEducationAidTargets(record){
+ const period=String(record?.period||'');
+ return Boolean(educationAidCollection(record)&&/\b\d{4}\s+(?:Target|\(meta\))/i.test(period)
+  &&!/\b\d{4}\b(?!\s+(?:Target|\(meta\)))/i.test(period));
+}
 function localizeEducationAid(record){
  const title=/^International aid disbursed to total education, (.+?) to (.+?) \(USD million\)$/i.exec(String(record.name||''));
- if(!title||!/^https:\/\/api\.worldbank\.org\/v2\/country\/all\/indicator\/5\.1\.\d+_[A-Z]{3}\.TOTA\.AID\.[A-Z0-9_.-]+\?source=34&format=json(?:&|$)/.test(String(record.api||'')))return record;
+ if(!title||!educationAidCollection(record))return record;
  const [,sourceDonor,sourcePlace]=title;
  const apiPlace=/^Amostra de observações da API para ([^;]+);/.exec(String(record.coverage||''))?.[1];
  const donor=educationDonors[sourceDonor]||sourceDonor,place=educationPlaces[sourcePlace]||sourcePlace;
  const observedPlace=educationPlaces[apiPlace]||apiPlace;
  const samePlace=observedPlace?.trim().toLowerCase()===place.trim().toLowerCase();
- const targetsOnly=/\b\d{4}\s+Target\b/i.test(record.period||'')&&!/\b\d{4}\b(?!\s+Target)/i.test(record.period||'');
+ const targetsOnly=onlyEducationAidTargets(record);
  const periods=value=>String(value||'').replace(/\b(\d{4}) Target\b/gi,'$1 (meta)');
  const limitation='Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.';
  const discrepancy=apiPlace&&!samePlace?' O título da fonte indica '+place+' e a amostra da API identifica ' +observedPlace+'. Confirme a atribuição geográfica antes de usar a série.':'';
@@ -67,4 +76,4 @@ function localizeEducationAid(record){
  };
 }
 
-module.exports={worldBankIndicatorCode,enrichWorldBankIndicator,localizeEducationAid};
+module.exports={worldBankIndicatorCode,enrichWorldBankIndicator,localizeEducationAid,educationAidCollection,onlyEducationAidTargets};

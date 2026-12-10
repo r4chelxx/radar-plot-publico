@@ -2,6 +2,7 @@
 'use strict';
 // Convert only fresh, category-complete evidence drafts into machine-verified approvals.
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),path=require('node:path');
+const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
@@ -73,6 +74,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if(category==='opportunities'){
    if(record.status!=='aberta'||(!rolling&&(!validDate(record.deadline)||record.deadline<localDay))||!safeUrl(record.rules)||!record.eligibility){failEvidence(draft,'opportunity-status-or-rules');continue}
   }else if(category==='datasets'){
+   if(onlyEducationAidTargets(record)){failEvidence(draft,'education-aid-targets-only',true);continue;}
    const datasetText=String(record.name||'')+' '+String(record.coverage||'')+' '+String(record.description||'')+' '+String(record.url||'');
    const datasetNoise=/(?:podcast|youtube|ranking|rankings|top ai companies|newsletter|blog|article|press release)/i.test(datasetText);
    if(datasetNoise||!safeUrl(record.url)||(!safeUrl(record.api)&&!webAccess)||!safeUrl(record.docs)){failEvidence(draft,'dataset-resource-or-identity');continue}

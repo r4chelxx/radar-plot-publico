@@ -2,6 +2,7 @@
 // Read-only Gmail newsletter discovery. Never persist email bodies or credentials.
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {canonical}=require('./lead-identity');
+const {classifyLead}=require('./lead-category');
 const label=process.env.RADAR_GMAIL_LABEL||'Radar PLOT.';
 const extractionVersion=6;
 const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|opportunit(?:y|ies)|oportunidade(?:s)?|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
@@ -47,7 +48,7 @@ function extract(message){
  const body=String(message.body||'');
  const subject=String(message.subject||'');
  const contextText=[message.snippet||'',body].join(' ');
- const obviousNoise=/(?:beehiiv\.com\/cdn-cgi|\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\.com\/|(?:threads\.net|youtu\.be|youtube\.com|t\.me)\/|\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\/)/i;
+ const obviousNoise=/(?:beehiiv\.com\/cdn-cgi|\.(?:png|jpe?g|gif|webp|svg)(?:[?#]|$)|(?:twitter|x|facebook|instagram|linkedin|whatsapp|tiktok|reddit|pinterest)\.com\/|(?:threads\.net|youtu\.be|youtube\.com|t\.me)\/)/i;
  const candidates=[];
  const anchors=[...body.matchAll(/<a\b[^>]*href\s*=\s*["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)];
  const anchorUrls=new Set();
@@ -88,9 +89,11 @@ function extract(message){
   const host=new URL(url).hostname;
   if(/(?:^|\.)list-manage\.com$|^(?:link\.mail\.beehiiv\.com|email\.beehiivstatus\.com|fonts\.googleapis\.com|fonts\.gstatic\.com|mailchi\.mp)$/i.test(host))return false;
   if(!/^https:\/\//.test(url)||(!isSubstackRedirect(url)&&obviousNoise.test(url))||seen.has(url))return false;
+  const isEditorialPath=/\/(?:news|article|articles|story|stories|magazine|podcast|podcasts|newsletter|press)\//i.test(new URL(url).pathname);
+  if(isEditorialPath&&!/(?:call for (?:applications?|entries)|applications? (?:are )?(?:open|close)|opens? applications|apply by|inscri[cç][oõ]es|edital|chamada|dataset|open data|base de dados|dados abertos|launch(?:es|ed)? (?:an? )?(?:new )?(?:tool|software|platform)|repo(?:sitory|sitório))/i.test(item.title+' '+new URL(url).pathname.replace(/[-_]/g,' ')))return false;
   if(!relevant.test(item.context)&&!relevant.test(url))return false;
   seen.add(url);return true;
- }).map(item=>({url:canonical(item.raw),...(isSubstackRedirect(item.raw)?{redirectUrl:new URL(item.raw).toString()}:{}),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:'uncategorized',sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
+ }).map(item=>({url:canonical(item.raw),...(isSubstackRedirect(item.raw)?{redirectUrl:new URL(item.raw).toString()}:{}),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:classifyLead({title:item.title,url:canonical(item.raw)}),sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
 }
 const isGmailRateLimit=(status,reason)=>status===429||(status===403&&/^(?:rateLimitExceeded|userRateLimitExceeded)$/i.test(reason));
 const credentialKeys=['RADAR_GMAIL_CLIENT_ID','RADAR_GMAIL_CLIENT_SECRET','RADAR_GMAIL_REFRESH_TOKEN'];
@@ -187,14 +190,15 @@ async function collect(fetcher=fetch,env=process.env){
   if(parserChanged||labelChanged)cursor={...cursor,pageToken:'',processedIdHashes:[],extractionVersion,labelName:label};
   const leads=[],seen=new Set(),processedIds=new Set(cursor.processedIdHashes||[]);let scanned=0,skippedAlready=0,pages=0,nextToken=(cursor.complete||resetCheckpoint)?'':(cursor.pageToken||'');
   let quotaFailure=null;
-  try{
-   for(let page=0;page<maxPages;page++){
-    const params=new URLSearchParams({maxResults:String(pageSize)});
-    if(found)params.set('labelIds',found.id);else params.set('q',labelQuery);
-    if(nextToken)params.set('pageToken',nextToken);
-    const list=await api('messages?'+params);
-    pages++;
-    for(const m of list.messages||[]){
+  let freshScanned=0,tokenExpired=false;
+  const pageQuery=(size,pageToken='')=>{
+   const params=new URLSearchParams({maxResults:String(size)});
+   if(found)params.set('labelIds',found.id);else params.set('q',labelQuery);
+   if(pageToken)params.set('pageToken',pageToken);
+   return api('messages?'+params);
+  };
+  async function processMessages(messages){
+   for(const m of messages||[]){
      const messageHash=crypto.createHash('sha256').update(m.id).digest('hex');
      if(processedIds.has(messageHash)){skippedAlready++;continue;}
      const item=await api('messages/'+encodeURIComponent(m.id)+'?format=full');
@@ -219,7 +223,25 @@ async function collect(fetcher=fetch,env=process.env){
      }
      processedIds.add(messageHash);
      scanned++;
+   }
+  }
+  try{
+   if(nextToken){
+    const recent=await pageQuery(10);
+    await processMessages(recent.messages);
+    freshScanned=scanned;
+   }
+   for(let page=0;page<maxPages;page++){
+    let list;
+    try{list=await pageQuery(pageSize,nextToken);}
+    catch(error){
+     if(!nextToken||error.gmailApiStatus!==400||!/(?:invalid(?:argument|page)?|badrequest|failedprecondition)/i.test(error.gmailApiReason))throw error;
+     nextToken='';
+     tokenExpired=true;
+     list=await pageQuery(pageSize);
     }
+    pages++;
+    await processMessages(list.messages);
     nextToken=list.nextPageToken||'';
     if(!nextToken)break;
    }
@@ -230,8 +252,8 @@ async function collect(fetcher=fetch,env=process.env){
   const complete=!quotaFailure&&!nextToken;
   saveCursor(nextToken,[...processedIds],complete);
   return {source:'gmail',leads,health:[{
-   ...health,status:'ok',items:leads.length,scanned,skippedAlready,checkpointIds:processedIds.size,pages,
-   coverageStatus:complete?'complete':'partial',checkpoint:cursorFile,cursorReset:resetCheckpoint?'stale-or-legacy-checkpoint':null,
+   ...health,status:'ok',items:leads.length,scanned,freshScanned,skippedAlready,checkpointIds:processedIds.size,pages,
+   coverageStatus:complete?'complete':'partial',checkpoint:cursorFile,cursorReset:tokenExpired?'expired-page-token':resetCheckpoint?'stale-or-legacy-checkpoint':null,
    ...(quotaFailure?{
     reason:quotaFailure.message,errorCode:quotaFailure.gmailApiReason,failureClass:'gmail-api-rate-limit',operation:quotaFailure.gmailOperation,
     recommendedAction:'Resume from the saved cursor when Gmail API quota is available.'

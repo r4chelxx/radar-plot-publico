@@ -1,27 +1,97 @@
-// Publication monitor: verifies HTTP availability and the deployed changelog.
-// This does NOT claim that new opportunities have been researched or published.
+'use strict';
 const fs = require('node:fs');
-if (!process.env.RADAR_URL) throw new Error('Configure RADAR_URL for the current publication destination');
-const base = process.env.RADAR_URL.replace(/\/$/, '/');
-const changelog = fs.readFileSync('data/changelog.js', 'utf8');
-const today = new Date().toISOString().slice(0, 10);
-const dates = [...changelog.matchAll(/"date"\s*:\s*"(20\d{2}-\d{2}-\d{2})"/g)].map(m => m[1]).sort().reverse();
-const latest = dates[0];
-if (!latest) throw new Error('No dated changelog entries found');
-async function get(path) {
-  const url = base + path + '?monitor=' + Date.now();
-  const response = await fetch(url, {signal: AbortSignal.timeout(20000), cache:'no-store'});
-  if (!response.ok) throw new Error(url + ' HTTP ' + response.status);
-  return response.text();
+const {bahiaDate} = require('./check-daily-publication-target');
+const {educationAidCollection} = require('./world-bank-indicator-evidence');
+
+const catalogs = {
+  opportunities: {path:'data/public-opportunities.js', type:'nova-oportunidade', route:'oportunidade'},
+  tools: {path:'data/tools.js', type:'ferramentas', route:'ferramentas'},
+  datasets: {path:'data/datasets.js', type:'dados', route:'base'},
+};
+
+function parsePublicArray(source, key) {
+  const marker = 'window.RADAR_PARTS.' + key + '=';
+  const assignment = source.indexOf(marker);
+  if (assignment < 0) throw new Error('Public asset lacks ' + key);
+  const records = JSON.parse(source.slice(assignment + marker.length).trim().replace(/;$/, ''));
+  if (!Array.isArray(records)) throw new Error('Public asset is not an array for ' + key);
+  return records;
 }
-(async () => {
-  const [index, remote] = await Promise.all([get('index.html'), get('data/changelog.js')]);
-  if (!index.includes('app.js')) throw new Error('Pages index lacks app.js');
-  if (remote !== changelog) throw new Error('Pages changelog differs from main');
-  const ageDays = Math.floor((Date.parse(today) - Date.parse(latest)) / 86400000);
-  console.log(JSON.stringify({latestChangelogDate:latest, ageDays, pages:base, deployed:true}));
-  if (ageDays > 1) {
-    console.warn('EDITORIAL_STALE: changelog is ' + ageDays + ' days old; technical deployment succeeded but editorial publication is stale');
-    if (process.env.FAIL_ON_EDITORIAL_STALE === 'true') process.exitCode = 2;
+
+function reconcilePublications(day, changelog, assets, base) {
+  const entries = changelog.filter(row => row.date === day);
+  const result = {};
+  for (const [category, config] of Object.entries(catalogs)) {
+    const records = new Map(assets[category].map(record => [record.id, record]));
+    const idsFor = rows => new Set(rows.filter(row => row.type === config.type).flatMap(row => row.items || []).map(item => item.id).filter(Boolean));
+    const mentioned = idsFor(entries);
+    const previouslyAnnounced = idsFor(changelog.filter(row => row.date < day));
+    const missing = [], confirmed = [], reannounced = [];
+    for (const id of mentioned) {
+      const record = records.get(id);
+      if (!record) {missing.push(id); continue;}
+      if (previouslyAnnounced.has(id)) {reannounced.push(id); continue;}
+      const collection = category === 'datasets' ? educationAidCollection(record) : null;
+      confirmed.push({id, title:record.title || record.name, url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection} : {})});
+    }
+    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(confirmed.map(item => item.collection || item.id)).size};
   }
-})().catch(error => {console.error(error); process.exitCode=1;});
+  return result;
+}
+
+async function readDeployed(base, day, request = fetch) {
+  const root = new URL(base.replace(/\/?$/, '/'));
+  async function get(url) {
+    const response = await request(url, {signal:AbortSignal.timeout(20000), cache:'no-store'});
+    if (!response.ok) throw new Error(url.pathname + ' HTTP ' + response.status);
+    return response.text();
+  }
+  const index = await get(new URL('index.html', root));
+  const scripts = [...index.matchAll(/<script\b[^>]*\bsrc=["']([^"']+)["']/gi)].map(match => new URL(match[1], root));
+  const paths = {changelog:'data/changelog.js', ...Object.fromEntries(Object.entries(catalogs).map(([key, config]) => [key, config.path]))};
+  const assets = {}, sources = {};
+  await Promise.all(Object.entries(paths).map(async ([key, path]) => {
+    const expected = new URL(path, root);
+    const url = scripts.find(script => script.origin === expected.origin && script.pathname === expected.pathname);
+    if (!url) throw new Error('Public index lacks ' + path);
+    sources[key] = await get(url);
+    assets[key] = parsePublicArray(sources[key], key);
+  }));
+  return {date:day, checkedAt:new Date().toISOString(), categories:reconcilePublications(day, assets.changelog, assets, root.href),
+    latestChangelogDate:assets.changelog.map(row => row.date).filter(Boolean).sort().at(-1), sources, paths};
+}
+
+async function main() {
+  const day = process.env.RADAR_BAHIA_DATE || bahiaDate();
+  let report;
+  try {
+    if (!process.env.RADAR_URL) throw new Error('Configure RADAR_URL for this deployment');
+    const {sources, paths, ...live} = await readDeployed(process.env.RADAR_URL, day);
+    const differences = Object.entries(paths).filter(([key, path]) => sources[key] !== fs.readFileSync(path, 'utf8')).map(([, path]) => path);
+    report = {...live, status:Object.values(live.categories).some(category => category.missing.length) ? 'inconsistent' : 'confirmed', differences};
+    const age = (Date.parse(day) - Date.parse(live.latestChangelogDate)) / 86400000;
+    if (differences.length || report.status === 'inconsistent') process.exitCode = 1;
+    if (age > 1 && process.env.FAIL_ON_EDITORIAL_STALE === 'true') process.exitCode = 2;
+  } catch (error) {
+    report = {date:day, status:'unavailable', reason:error.message};
+    process.exitCode = 1;
+  }
+  console.log(JSON.stringify(report));
+  if (!process.env.GITHUB_STEP_SUMMARY) return;
+  const rows = ['## Radar publicado em ' + day + ' · Salvador'];
+  if (!report.categories) rows.push('Publicação não confirmada: ' + report.reason);
+  else {
+    for (const [category, data] of Object.entries(report.categories)) {
+      rows.push('### ' + category + ' · ' + data.confirmed.length + ' confirmado(s)');
+      rows.push(...data.confirmed.map(item => '- [' + item.title.replace(/[\[\]\r\n]/g, ' ') + '](' + item.url + ')' + (item.collection ? ' · ' + item.collection : '')));
+      if (category === 'datasets') rows.push('- Coleções ou bases distintas: ' + data.distinctResources);
+      if (data.reannounced.length) rows.push('- Fichas já anunciadas antes: ' + data.reannounced.length);
+      if (data.missing.length) rows.push('- IDs no changelog ausentes no catálogo: ' + data.missing.join(', '));
+    }
+    if (report.differences.length) rows.push('Arquivos servidos diferem do checkout: ' + report.differences.join(', '));
+  }
+  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, rows.join('\n') + '\n');
+}
+
+if (require.main === module) main();
+module.exports = {readDeployed, reconcilePublications, parsePublicArray};

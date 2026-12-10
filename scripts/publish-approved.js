@@ -6,6 +6,7 @@ const {cleanText,cleanTitle,cleanSummary}=require('./editorial-text');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
 const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
+const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {assertPublicationContent}=require('./public-content-policy');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
@@ -112,7 +113,8 @@ for(const entry of source.approved){
  }
  const old=D[category].find(x=>x.id===record.id);
  if(!old&&entry.translation?.status==='needs_review')throw Error('Translation needs editorial review: '+record.id);
- if(!old)assertPublicationContent(category,record);
+ if(!old&&!historicalRecord)assertPublicationContent(category,record,{requireCompleteSummary:machinePolicy});
+ if(!old&&machinePolicy&&category==='datasets'&&onlyEducationAidTargets(record))throw Error('Education aid series contains only confirmed targets in the inspected sample: '+record.id);
  const canonical=canonicalUrl(record[rule.field]);
  const matchingId=existingUrls.get(canonical);
  if(matchingId&&matchingId!==record.id)throw Error('Official URL already published under '+matchingId+': '+record.id);

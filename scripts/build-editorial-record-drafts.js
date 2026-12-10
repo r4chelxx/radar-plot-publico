@@ -90,11 +90,20 @@ function editorialFit(title,text){
  return Math.min(10,score);
 }
 function evidenceSummary(text,description){
- const meta=clean(description);
- if(meta.length>=120)return meta.slice(0,1200);
- const matches=String(text||'').split(/(?<=[.!?])\s+/).filter(x=>!/(?:skip to|primary navigation|close menu|view full list)/i.test(x)&&/(grant|fellowship|funding|award|scholarship|prize|contest|competition|application|deadline|eligib|journalism|reporting|bolsa|edital|inscri[cç][aã]o|jornalismo)/i.test(x));
- const value=clean(matches.join(' '));
- return value.length>=120?value.slice(0,1200):null;
+ const signal=/grant|fellowship|funding|award|scholarship|prize|contest|competition|application|journalis|reporting|bolsa|edital|jornalismo/i;
+ const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©/i;
+ const complete=[];
+ for(const source of [description,text]){
+  if(!source)continue;
+  for(const part of new Intl.Segmenter('en',{granularity:'sentence'}).segment(clean(source))){
+   const candidate=part.segment.trim();
+   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
+   if(!complete.includes(candidate))complete.push(candidate);
+  }
+  if(complete.join(' ').length>=100)break;
+ }
+ const summary=complete.slice(0,3).join(' ');
+ return summary.length>=60?summary:null;
 }
 function toolKind(text,applicationCategory,titleKind){
  if(/percentage (?:change|increase or decrease)|varia[cç][aã]o percentual/i.test(text))return 'Calculadora de variação percentual';
