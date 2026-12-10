@@ -3,6 +3,7 @@
 // Build traceable catalog-record drafts from complete source reviews.
 // Drafts are not approvals; only the independent evidence gate can authorize publication.
 const fs=require('node:fs');
+const {localizeEducationAid}=require('./world-bank-indicator-evidence');
 const {cleanTitle}=require('./editorial-text');
 const {hasGenericToolIdentity}=require('./tool-publication-evidence');
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
@@ -55,7 +56,7 @@ function explicitOrganization(text){
  if(unlabeled?.[1]){const value=safe(unlabeled[1]);if(value)return value;}
  const host=source.match(/\b(?:[Bb]ased at|[Hh]osted by|[Aa]dministered by|[Oo]rganized by|[Oo]rganised by|[Ss]ediad[ao] (?:na|no)|[Rr]ealizad[ao] pel[ao])\s+([A-Z][\w.’'&-]*(?:\s+[A-Z][\w’'&-]*){0,7})/);
  if(host?.[1])return safe(host[1]);
- const m=source.match(/(?:^|[.!?]\s+)(?:The\s+)?([A-Z][A-Za-z0-9&.'’-]*(?:\s+[A-Z][A-Za-z0-9&.'’-]*){0,3})\s+(?:invites|is pleased to announce|announces)\b/);
+ const m=source.match(/(?:^|[.!?]\s+)(?:The\s+)?([A-Z][A-Za-z0-9&.'’-]*(?:\s+[A-Z][A-Za-z0-9&.'’-]*){0,3})\s+(?:invites|is pleased to announce|is (?:now )?accepting applications|announces)\b/);
  return safe(m?.[1])||null;
 }
 function explicitApplicantScope(text){
@@ -178,6 +179,7 @@ function knownOrganizationForUrl(url){
   if(host==='jeduca.org.br'&&/^(?:\/edital(?:\/|$)|\/noticia\/abertas-as-inscricoes-para-a-categoria-estudante-do-)/.test(path))return 'Jeduca';
   if(host==='tableau.com'&&/^\/community\/iron-viz(?:\/|$)/.test(path))return 'Tableau';
   if(host==='iwmf.org'&&path.startsWith('/programs/'))return 'International Women’s Media Foundation';
+  if(host==='pulitzercenter.org'&&/^\/grants-fellowships\/opportunities-journalists(?:\/|$)/.test(path))return 'Pulitzer Center';
   if(host==='jaws.org'&&path.startsWith('/news/'))return 'Journalism & Women Symposium';
  }catch{}
  return null;
@@ -209,7 +211,10 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const typeMatch=/(fellowship|grant|scholarship|award|prize|contest|competition|bolsa|edital|premia[cç][aã]o|mentorship|mentoria|training|workshop|internship|residency|pitches|pitch)/i.exec(pageTitle+' '+text);
    record.type=typeMatch?typeMatch[0]:'Chamada editorial com financiamento ou prêmio';
    const topicMap=[[/climate|environment|clima|ambiental/i,'Meio ambiente'],[/data journalism|data visualization|dados|visualiza[cç][aã]o/i,'Jornalismo de dados'],[/investigativ|investiga[cç][aã]o/i,'Jornalismo investigativo'],[/gender|women|gênero|mulheres/i,'Gênero'],[/photo|fotografia/i,'Fotografia'],[/journalism|journalist|jornalismo|jornalista/i,'Jornalismo']];
-   record.scope=audit.structuredEvidence?.eligibilityExplicit?clean(audit.structuredEvidence.eligibility).slice(0,320):eligibilityScope(text);
+   const extractedScope=audit.structuredEvidence?.eligibilityExplicit?clean(audit.structuredEvidence.eligibility).slice(0,320):null;
+   const abbreviatedScope=extractedScope?.match(/\bwithin the U$/);
+   const completeScope=abbreviatedScope&&text.match(/\bopen to applicants within the U\.S\.(?:\s+only)?/i)?.[0];
+   record.scope=completeScope||extractedScope||eligibilityScope(text);
    // Themes come from the call title and verified eligibility scope; page-wide descriptions
    // can mention unrelated topics (for example, an organization's work environment).
    const topicalEvidence=[pageTitle,record.scope].filter(Boolean).join(' ');
@@ -273,6 +278,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const checkedDate=new Date(audit.checkedAt||'');
    record.lastChecked=Number.isFinite(checkedDate.getTime())?todayBahia(checkedDate):null;
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
+   Object.assign(record,localizeEducationAid(record));
   }else{
    const data=structured(audit,/softwareapplication|softwareproduct|software/i);
    const repositoryTitle=/^github\s*[-–—]\s+[^/]+\/[^:]+:/i.test(pageTitle);

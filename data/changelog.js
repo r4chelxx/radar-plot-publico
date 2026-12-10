@@ -7,34 +7,34 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
-      "title": "International aid disbursed to total education, UNICEF to Georgia (USD million)"
+      "title": "Ajuda à educação — UNICEF · Geórgia"
     },
     {
       "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
-      "title": "International aid disbursed to total education, KfW to Guinea (USD million)"
+      "title": "Ajuda à educação — KfW · Guiné"
     },
     {
       "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
-      "title": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)"
+      "title": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique"
     },
     {
       "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
-      "title": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)"
+      "title": "Ajuda à educação — Parceria Global para a Educação · Malawi"
     },
     {
       "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
-      "title": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)"
+      "title": "Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau"
     },
     {
       "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
-      "title": "International aid disbursed to total education, JICA to Malawi (USD million)"
+      "title": "Ajuda à educação — JICA · Malawi"
     },
     {
       "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
-      "title": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)"
+      "title": "Ajuda à educação — Países Baixos · Burkina Faso"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education, UNICEF to Georgia (USD million); International aid disbursed to total education, KfW to Guinea (USD million); International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million); International aid disbursed to total education, Global Partnership for Education to Malawi (USD million); International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million); International aid disbursed to total education, JICA to Malawi (USD million); International aid disbursed to total education, Netherlands to Burkina Faso (USD million)."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — KfW · Guiné; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau; Ajuda à educação — JICA · Malawi; Ajuda à educação — Países Baixos · Burkina Faso."
 }, 
 {
   "date": "2026-12-10",
@@ -43,10 +43,10 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
-      "title": "International aid disbursed to total education, JICA to Laos (USD million)"
+      "title": "Ajuda à educação — JICA · Laos"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education, JICA to Laos (USD million)."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — JICA · Laos."
 }, 
 {
   "date": "2026-12-09",
