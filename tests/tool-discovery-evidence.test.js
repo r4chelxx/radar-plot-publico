@@ -69,3 +69,19 @@ test('a newsroom article and a generic documentation heading cannot identify sof
   }
  }
 });
+
+test('a documented product is not replaced by the first generic documentation link',async()=>{
+ const {inspect}=require('../scripts/inspect-lead-pages');
+ const url='https://research.example/chartbuilder';
+ const metadata={ '@type':'SoftwareApplication',name:'Chartbuilder',description:'Build interactive charts online in the browser.',operatingSystem:'Web' };
+ const html='<title>Chartbuilder</title><a href="/docs">Documentation</a><script type="application/ld+json">'+JSON.stringify(metadata)+'</script>';
+ const requests=[];
+ const result=await inspect({url,category:'tools'},{fetcher:async target=>{
+  requests.push(target);
+  const res=new Response(html,{headers:{'content-type':'text/html'}});
+  Object.defineProperty(res,'url',{value:target});
+  return res;
+ }});
+ assert.deepEqual(requests,[url]);
+ assert.equal(result.finalUrl,url);
+});
