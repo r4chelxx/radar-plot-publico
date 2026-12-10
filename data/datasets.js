@@ -1,6 +1,160 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
+  "name": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
+  "name": "International aid disbursed to total education, KfW to Guinea (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
+  "name": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
+  "name": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
+  "name": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
+  "name": "International aid disbursed to total education, JICA to Malawi (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
+  "name": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-10",
+  "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+}, 
+{
   "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
   "name": "International aid disbursed to total education, JICA to Laos (USD million)",
   "org": "World Bank",
