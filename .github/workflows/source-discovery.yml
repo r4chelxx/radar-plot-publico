@@ -84,6 +84,8 @@ on:
       - 'tests/review-retry-persistence.test.js'
       - 'scripts/apply-editorial-decisions.js'
       - 'scripts/validate-approved-manifest.js'
+      - 'scripts/merge-approved-manifests.js'
+      - 'tests/opportunity-renewal-publication.test.js'
       - 'tests/apply-editorial-decisions.test.js'
       - 'intake/historical-decisions.json'
       - 'tests/historical-backlog.test.js'
@@ -103,7 +105,7 @@ jobs:
         with:
           node-version: '22'
       - name: Test source discovery and publication gates
-        run: node --test tests/public-catalog-reuse.test.js tests/public-feed-html.test.js tests/public-feed-sources.test.js tests/public-feed-relevance.test.js tests/source-intake-coverage.test.js tests/structured-lead-metadata.test.js tests/editorial-page-evidence.test.js tests/build-editorial-record-drafts.test.js tests/catalog-metadata-policy.test.js tests/source-page-links.test.js tests/review-editorial-evidence.test.js tests/publication-drafts.test.js tests/automated-publication.test.js tests/opportunity-primary-target.test.js tests/jsk-opportunity-evidence.test.js tests/tool-discovery-evidence.test.js tests/filter-rejected-approvals.test.js tests/primary-page-facts.test.js tests/primary-call-record.test.js tests/opportunity-deadline-formats.test.js tests/google-news-link.test.js tests/approval-flow.test.js tests/reconcile-published-history.test.js tests/inspection-health.test.js tests/require-inspection-health.test.js tests/auto-audit-candidates.test.js tests/apply-editorial-decisions.test.js tests/audit-capacity.test.js tests/backlog-health.test.js tests/historical-backlog.test.js tests/historical-editorial-batch.test.js tests/lead-history.test.js tests/source-catalog.test.js tests/editorial-review.test.js tests/editorial-priority.test.js tests/inspection-order.test.js tests/lead-privacy.test.js tests/normalize-lead-link.test.js tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/run-summary.test.js
+        run: node --test tests/opportunity-renewal-publication.test.js tests/public-catalog-reuse.test.js tests/public-feed-html.test.js tests/public-feed-sources.test.js tests/public-feed-relevance.test.js tests/source-intake-coverage.test.js tests/structured-lead-metadata.test.js tests/editorial-page-evidence.test.js tests/build-editorial-record-drafts.test.js tests/catalog-metadata-policy.test.js tests/source-page-links.test.js tests/review-editorial-evidence.test.js tests/publication-drafts.test.js tests/automated-publication.test.js tests/opportunity-primary-target.test.js tests/jsk-opportunity-evidence.test.js tests/tool-discovery-evidence.test.js tests/filter-rejected-approvals.test.js tests/primary-page-facts.test.js tests/primary-call-record.test.js tests/opportunity-deadline-formats.test.js tests/google-news-link.test.js tests/approval-flow.test.js tests/reconcile-published-history.test.js tests/inspection-health.test.js tests/require-inspection-health.test.js tests/auto-audit-candidates.test.js tests/apply-editorial-decisions.test.js tests/audit-capacity.test.js tests/backlog-health.test.js tests/historical-backlog.test.js tests/historical-editorial-batch.test.js tests/lead-history.test.js tests/source-catalog.test.js tests/editorial-review.test.js tests/editorial-priority.test.js tests/inspection-order.test.js tests/lead-privacy.test.js tests/normalize-lead-link.test.js tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/run-summary.test.js
   discover:
     if: github.event_name != 'pull_request' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
@@ -265,7 +267,7 @@ jobs:
           const fs=require('fs');
           const r=JSON.parse(fs.readFileSync('intake/approved-manifest-merge.json','utf8'));
           const newApprovals=Math.max(0,r.merged-r.current);
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,['### Ponte auditoria → publicação','- Aprovações no manifesto atual: '+r.current,'- Registros reapresentados pela auditoria (não são novos): '+r.incoming,'- Novas aprovações incorporadas nesta rodada: '+newApprovals,'- Aprovações após merge: '+r.merged].join('\n')+'\n');
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,['### Ponte auditoria → publicação','- Aprovações no manifesto atual: '+r.current,'- Registros reapresentados pela auditoria: '+r.incoming,'- Novas aprovações incorporadas nesta rodada: '+newApprovals,'- Edições renovadas no manifesto: '+(r.renewed||0),'- Aprovações após merge: '+r.merged].join('\n')+'\n');
           NODE
             if node -e "const fs=require('fs');const a=JSON.stringify(JSON.parse(fs.readFileSync('intake/approved-publications-merged.json')));const b=JSON.stringify(JSON.parse(fs.readFileSync('intake/approved-publications-current.json')));process.exit(a===b?0:1)"; then
               echo "Public approval manifest is already current."

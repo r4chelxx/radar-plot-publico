@@ -66,6 +66,7 @@ on:
       - 'scripts/publish-approved.js'
       - 'scripts/build-automated-publications.js'
       - 'tests/automated-publication.test.js'
+      - 'tests/opportunity-renewal-publication.test.js'
       - 'scripts/verify-published-records.js'
       - 'scripts/validate-approved-manifest.js'
       - 'intake/approved-publications.json'

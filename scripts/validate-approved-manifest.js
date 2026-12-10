@@ -4,7 +4,8 @@ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=r
 const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-approved-dryrun-'));
 try{
  fs.mkdirSync(path.join(root,'data'));fs.mkdirSync(path.join(root,'intake'));
- for(const part of ['opportunities','datasets','sources','tools','changelog']){
+ for(const part of ['opportunities','public-opportunities','datasets','sources','tools','changelog']){
+  if(!fs.existsSync(path.resolve('data',part+'.js')))continue;
   fs.copyFileSync(path.resolve('data',part+'.js'),path.join(root,'data',part+'.js'));
  }
  const manifestPath=process.env.RADAR_APPROVED_MANIFEST||'intake/approved-publications.json';
@@ -24,6 +25,11 @@ try{
   const alias=(second.publicationAliases||[]).find(x=>x.category===category&&x.id===id&&x.primaryId!==id);
   if(!has(id)&&!(alias&&has(alias.primaryId)))throw Error('Approved record missing after dry-run: '+id);
   if(alias&&has(id))throw Error('Duplicate approved alias remains after dry-run: '+id);
+  if(category==='opportunities'&&fs.existsSync(path.join(root,'data/public-opportunities.js'))){
+   const publicText=fs.readFileSync(path.join(root,'data/public-opportunities.js'),'utf8');
+   const publicId=alias?.primaryId||id;
+   if(!publicText.includes('"id": "'+publicId+'"')&&!publicText.includes('"id":"'+publicId+'"'))throw Error('Approved opportunity missing from public catalog after dry-run: '+publicId);
+  }
  }
  console.log(JSON.stringify({validated:records.length,newRecords:first.published,idempotent:true,originalCatalogsUnmodified:true}));
 }finally{fs.rmSync(root,{recursive:true,force:true})}

@@ -8,7 +8,7 @@ Base desta varredura: código do PR #701, testes locais e arquivos persistidos d
 - [x] Decisões editoriais: o status publicado agora exige correspondência com o catálogo público. Aprovações de ferramenta e base na mesma página são independentes por categoria.
 - [x] Oportunidades com nova edição no mesmo URL: a descoberta, o histórico e a fila preservam o sinal de renovação e exigem evidência nova.
 - [ ] Conferir em execução completa quantos candidatos inéditos passam por revisão, rascunho, manifesto, publicador e catálogo servido. No snapshot, 11 rascunhos completos reproduzidos com o código do PR foram reconhecidos como fichas já publicadas, portanto não geram inclusões.
-- [ ] Verificar separadamente como uma edição nova de oportunidade já publicada atualiza a ficha pública, sem converter a edição em duplicata nem substituir evidência antiga sem revalidação.
+- [x] Preparar atualização de edição no mesmo endereço, com prazo novo confirmado, evidência recente e ID público preservado. O manifesto substitui a aprovação anterior apenas nessas condições; o catálogo interno e a ficha pública são atualizados e o changelog registra retificação, sem contar inclusão inédita. Falta a confirmação no fluxo real após integração.
 
 ## P1 — Ampliar a coleta verificável
 

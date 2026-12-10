@@ -78,6 +78,8 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   ?[record.title,record.org].map(value=>String(value).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()).join('|'):null;
  const knownProgrammes=new Set([...publishedOpportunities,...manualItems.filter(x=>x.category==='opportunities').map(x=>x.record)].map(programmeKey).filter(Boolean));
  const publishedExact=new Set(publishedOpportunities.map(record=>String(record.id)+'|'+canonical(record.rules)));
+ const publishedByUrl=new Map();
+ for(const item of publishedOpportunities){const key=canonical(item.rules);if(!key)continue;const matches=publishedByUrl.get(key)||[];matches.push(item);publishedByUrl.set(key,matches)}
  for(const draft of drafts.drafts||[]){
   if(draft.status!=='draft_only'||draft.publicationReady!==false||draft.reviewDecision!=='evidence_complete_for_record_draft'){skipped.notDraft++;continue}
   const category=draft.category,record=draft.recordDraft||{},checks=draft.evidence?.checks||{},source=draft.source||{},excerpt=String(draft.evidence?.sourceExcerpt||'');
@@ -118,17 +120,27 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if(!safeUrl(recordUrl)||new URL(recordUrl).hostname!==new URL(source.url).hostname){failEvidence(draft,'publication-url-mismatch',true);continue}
   const identity=canonical(recordUrl);
   const programme=category==='opportunities'?programmeKey(record):null;
-  if(knownIds.has(record.id)||knownUrls.has(identity)||programme&&knownProgrammes.has(programme)&&!publishedExact.has(String(record.id)+'|'+identity)){skipped.duplicate++;continue}
+  const matches=category==='opportunities'?publishedByUrl.get(identity)||[]:[];
+  const prior=matches.length===1?matches[0]:null;
+  const renewal=prior&&validDate(record.deadline)&&validDate(prior.deadline)&&record.deadline>prior.deadline
+   &&checks.deadline===record.deadline&&canonical(source.url)===identity
+   &&(!record.id||record.id===prior.id||!knownIds.has(record.id))
+   ?{previousDeadline:prior.deadline,previousTitle:prior.title}:null;
+  if(knownIds.has(record.id)||knownUrls.has(identity)||programme&&knownProgrammes.has(programme)&&!publishedExact.has(String(record.id)+'|'+identity)){
+   if(!renewal||matches.length!==1||manualItems.some(x=>x.category==='opportunities'&&x.record?.id===prior.id&&x.record.deadline!==prior.deadline)){skipped.duplicate++;continue}
+  }
+  if(renewal)record.id=prior.id;
   if(programme)knownProgrammes.add(programme);
   knownIds.add(record.id);knownUrls.add(identity);
   approved.push({category,record,review:{
    decision:'approved',reviewedBy:'Radar evidence gate v1',reviewedAt:source.checkedAt.slice(0,10),
    reviewPolicyVersion:'radar-evidence-v1',officialUrl:source.url,...(source.discoveryUrl?{discoveryUrl:source.discoveryUrl}:{}),checkedAt:source.checkedAt,evidence:excerpt,
    evidenceHash:crypto.createHash('sha256').update(excerpt).digest('hex'),
-   sourceStatus:source.httpStatus,contentType:source.contentType,evidenceChecks:checks
+   sourceStatus:source.httpStatus,contentType:source.contentType,evidenceChecks:checks,...(renewal?{renewal}:{})
   }});
  }
- return {reviewNeeded:{schemaVersion:1,records:retained},manifest:{schemaVersion:1,policy:'Human approvals plus deterministic evidence-gate v1 approvals. Each automated approval is source-linked and independently validated by the publisher.',approved:[...manualItems,...approved]},summary:{manualApproved:manualItems.length,automaticallyApproved:approved.length,byCategory:Object.fromEntries(['opportunities','datasets','tools'].map(category=>[category,approved.filter(x=>x.category===category).length])),skipped,evidenceFailures}};
+ const renewed=new Set(approved.filter(x=>x.review.renewal).map(x=>x.record.id));
+ return {reviewNeeded:{schemaVersion:1,records:retained},manifest:{schemaVersion:1,policy:'Human approvals plus deterministic evidence-gate v1 approvals. Each automated approval is source-linked and independently validated by the publisher.',approved:[...manualItems.filter(x=>x.category!=='opportunities'||!renewed.has(x.record?.id)),...approved]},summary:{manualApproved:manualItems.length,automaticallyApproved:approved.length,renewedOpportunities:renewed.size,byCategory:Object.fromEntries(['opportunities','datasets','tools'].map(category=>[category,approved.filter(x=>x.category===category&&!x.review.renewal).length])),skipped,evidenceFailures}};
 }
 if(require.main===module){
  const [draftPath,manualPath,outPath]=process.argv.slice(2);
