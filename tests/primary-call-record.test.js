@@ -216,3 +216,19 @@ test('FAPESP inspections use the working URL while keeping the stored identity',
  assert.equal((await inspectLead(lead,{fetcher})).finalUrl,url+'/');
  assert.equal((await auditLead(lead,true,fetcher)).audit.finalUrl,url+'/');
 });
+
+test('education aid cards distinguish target figures and genuine location conflicts',()=>{
+ const {localizeEducationAid}=require('../scripts/world-bank-indicator-evidence');
+ const series={name:'International aid disbursed to total education, JICA to Laos (USD million)',
+  api:'https://api.worldbank.org/v2/country/all/indicator/5.1.6_LAO.TOTA.AID.JICA?source=34&format=json',
+  coverage:'Amostra de observações da API para Lao PDR; períodos observados: 2013 Target, 2012 Target.',
+  period:'Períodos na amostra da API: 2013 Target, 2012 Target'};
+ const card=localizeEducationAid(series);
+ assert.equal(card.name,'Ajuda à educação — JICA · Laos');
+ assert.match(card.description,/correspondem a metas/);
+ assert.match(card.period,/2013 \(meta\)/);
+ assert.equal(card.api,series.api);
+ const conflicting=localizeEducationAid({...series,coverage:series.coverage.replace('Lao PDR','Ghana')});
+ assert.equal(conflicting.name,'Ajuda à educação — JICA');
+ assert.match(conflicting.limitations,/fonte indica Laos e a amostra da API identifica Gana/);
+});

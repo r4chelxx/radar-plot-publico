@@ -40,6 +40,8 @@ for(const name of ['gmail','linkedin']){
 }
 lines.push('**Limitação:** Gmail depende de credenciais OAuth de leitura configuradas; LinkedIn usa busca pública indexada, sem garantia de cobertura completa.');
 lines.push('- Gmail configurado nesta execução: '+(r.sourceLimitations?.gmailConfigured===true?'sim':'não confirmado')+'.');
+const gmailCoverage={complete:'completa',partial:'parcial',unavailable:'indisponível'}[r.sourceLimitations?.gmailCoverage]||'não informada';
+lines.push('- Cobertura do Gmail nesta execução: '+gmailCoverage+(r.sourceLimitations?.gmailRateLimited?' (limite de leitura da API)':'')+'.');
 lines.push('- Cobertura integral do LinkedIn confirmada: não.');
 lines.push('- Publicação de novos registros confirmada por este relatório: não.');
 lines.push('','**Estado da coleta:** '+(r.overallStatus||'unknown'));

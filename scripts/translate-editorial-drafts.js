@@ -6,6 +6,25 @@ const fs=require('node:fs'),crypto=require('node:crypto');
 const digest=value=>crypto.createHash('sha256').update(String(value)).digest('hex');
 const prose={opportunities:['summary','desc','scope','deadlineStatus'],datasets:['description','coverage','limitations'],tools:['desc']};
 const protectedTokens=value=>[...String(value).matchAll(/https?:\/\/[^\s]+|\b\d+(?:[.,:/-]\d+)*(?:st|nd|rd|th)?\b/gi)].map(m=>/^https?:/i.test(m[0])?'url:'+m[0]:'number:'+m[0].replace(/(?:st|nd|rd|th)$/i,'')).sort();
+// Permit changes to the thousands separator for explicitly marked US dollar
+// amounts when translating English to Portuguese. Keep the currency and value.
+function normalizeUsdGroups(value,separator){
+ const grouping=separator==='.'?'\\.':',';
+ const currency=String.raw`(?<![A-Z])(?:US\$|\$|\bUSD)\s*`;
+ return String(value).replace(new RegExp(currency+`(\\d{1,3}(?:${grouping}\\d{3})+)\\b(?![.,]\\d)`,'gi'),
+  (_,amount)=>'USD '+amount.split(separator).join(''));
+}
+function factsPreserved(source,translation,detected){
+ const same=(a,b,includeCurrency=false)=>{
+  const tokens=value=>includeCurrency?[
+   ...protectedTokens(value),
+   ...Array.from(String(value).matchAll(/(?<![A-Z])(?:US\$|\$|\bUSD)\s*(\d+(?:[.,]\d+)*)/gi),match=>'usd:'+match[1]).sort(),
+  ]:protectedTokens(value);
+  return JSON.stringify(tokens(a))===JSON.stringify(tokens(b));
+ };
+ if(same(source,translation,true))return true;
+ return /^en(?:-|$)/.test(detected)&&same(normalizeUsdGroups(source,','),normalizeUsdGroups(translation,'.'),true);
+}
 async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000,publishedIds=new Set(),now=new Date()}={}){
  const drafts=structuredClone(input),summary={translated:0,unchanged:0,failed:0,unconfigured:!endpoint,skippedPublished:0,failures:[]};
  if(!endpoint)return {drafts,summary};
@@ -34,7 +53,7 @@ async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=1
     if(Number.isFinite(json.detectedLanguage?.confidence)&&json.detectedLanguage.confidence<70)throw Error('source language detection confidence too low');
     if(/^pt(?:-|$)/.test(detected))continue;
     if(detected&&!/^pt(?:-|$)/.test(detected)&&translation.trim()===value.trim())throw Error('foreign text returned unchanged');
-    if(JSON.stringify(protectedTokens(value))!==JSON.stringify(protectedTokens(translation)))throw Error('numbers or URLs changed');
+    if(!factsPreserved(value,translation,detected))throw Error('numbers or URLs changed');
     proposed[field]=translation;sourceHashes[field]=digest(value);outputHashes[field]=digest(translation);changed ||= translation!==value;
    }
    if(draft.recordDraft)draft.recordDraft=proposed;else draft.record=proposed;
