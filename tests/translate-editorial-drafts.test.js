@@ -122,3 +122,15 @@ test('translation failures identify the record and prose field for review',async
  const result=await translateDrafts(manifest,{endpoint:'https://translation.example/',request});
  assert.deepEqual(result.summary.failures[0],{id:'rsf-berlin',category:'opportunities',field:'summary',reason:'numbers or URLs changed'});
 });
+
+test('English dollar amounts may change separators, but never their currency or value',async()=>{
+ const endpoint='https://translation.example';
+ const draft={id:'jaws',category:'opportunities',recordDraft:{summary:'The 2027 fellowship provides a $4,000 stipend.'}};
+ const run=translatedText=>translateDrafts({drafts:[draft]},{endpoint,request:async()=>({ok:true,json:async()=>({translatedText,detectedLanguage:{language:'en',confidence:100}})})});
+ const accepted=await run('A bolsa de 2027 oferece uma ajuda de US$ 4.000.');
+ assert.equal(accepted.summary.translated,1);
+ for(const text of ['A bolsa de 2027 oferece R$ 4.000.','A bolsa de 2027 oferece US$ 5.000.','A bolsa de 2028 oferece US$ 4.000.','A bolsa de 2027 oferece US$ 4,00.']){
+  const rejected=await run(text);
+  assert.equal(rejected.summary.failed,1);
+ }
+});

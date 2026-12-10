@@ -4,7 +4,7 @@
 // Drafts are not approvals; only the independent evidence gate can authorize publication.
 const fs=require('node:fs');
 const {localizeEducationAid}=require('./world-bank-indicator-evidence');
-const {cleanTitle}=require('./editorial-text');
+const {cleanTitle,decodeEntities}=require('./editorial-text');
 const {hasGenericToolIdentity}=require('./tool-publication-evidence');
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
 function jlabPublicationPage(value){try{const u=new URL(value),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}}
@@ -15,8 +15,7 @@ const categoryFields={
 };
 const slug=value=>String(value||'candidate').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9-]+/g,'-').replace(/^-+|-+$/g,'').slice(0,80)||'candidate';
 const sentence=(text,re)=>String(text||'').split(/(?<=[.!?])\s+/).find(x=>re.test(x))?.trim().slice(0,900)||null;
-const decodeHtmlEntities=x=>String(x||'').replace(/&mdash;|&#8212;|&#x2014;/gi,'—').replace(/&ndash;|&#8211;|&#x2013;/gi,'–').replace(/&amp;/gi,'&').replace(/&quot;/gi,'\"').replace(/&#39;|&apos;/gi,"'");
-const clean=x=>decodeHtmlEntities(String(x||'').replace(/\s+/g,' ').trim());
+const clean=value=>decodeEntities(value).replace(/\s+/g,' ').trim();
 const unknown='Não informado pela fonte oficial';
 function datasetDistributions(data,pageUrl){
  const distributionUrl=value=>{
