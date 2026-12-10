@@ -69,7 +69,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   const delay=['http-error','fetch-failed'].includes(x.pageStatus)?recheckDays(x):1;
   return !x.lastInspectedAt||!Number.isFinite(Date.parse(x.lastInspectedAt))||nowMs-Date.parse(x.lastInspectedAt)>=delay*86400000;
  };
- const ready=actionable.filter(x=>{const at=inspectedAnchor(x);return retryDue(x)||!at||!Number.isFinite(Date.parse(at))||nowMs-Date.parse(at)>=recheckDays(x)*86400000});
+ const ready=actionable.filter(x=>{if(Date.parse(x.retryAfterAt||'')>nowMs)return false;const at=inspectedAnchor(x);return retryDue(x)||!at||!Number.isFinite(Date.parse(at))||nowMs-Date.parse(at)>=recheckDays(x)*86400000});
  ready.sort((a,b)=>Number(isArchivedOpportunity(a))-Number(isArchivedOpportunity(b))||
   categoryRank(a)-categoryRank(b)||
   accessibilityRank(a)-accessibilityRank(b)||
@@ -102,7 +102,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  // Only the reserved wrappers consume the small resolver budget. The rest stay
  // in history and rotate on later runs without wasting HTML requests or slots.
  const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
- const translationRetry=eligibleReady.filter(retryDue).slice(0,Math.min(30,Math.max(1,Math.floor(cap/4))));
+ const translationRetry=balancedTake(eligibleReady.filter(retryDue),Math.min(30,Math.max(1,Math.floor(cap/4))));
  const reservedFirst=cap>=18?[...new Map([...translationRetry,...googleNewsReserve].map(item=>[item.id,item])).values()].slice(0,cap):translationRetry;
  const reservedIds=new Set(reservedFirst.map(item=>item.id));
  const active=eligibleReady.filter(x=>!reservedIds.has(x.id)&&!isArchivedOpportunity(x));

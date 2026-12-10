@@ -3,9 +3,9 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
-const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
+const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
-const {inspectionUrl,isStaticEditorialAsset}=require('./lead-identity');
+const {identity,inspectionUrl,isStaticEditorialAsset}=require('./lead-identity');
 const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
@@ -16,6 +16,7 @@ const now=new Date();
 const dayMs=86400000;
 
 function auditDue(item,nowMs,maxAgeDays){
+ if(Date.parse(item.audit?.retryAfterAt||'')>nowMs)return false;
  const checked=Date.parse(item.audit?.checkedAt||'');
  if(!Number.isFinite(checked))return true;
  const status=item.audit?.httpStatus;
@@ -97,24 +98,34 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
    try{await res.body?.cancel();}catch{/* Preserve the HTTP result. */}
    const transient=[401,403,408,429].includes(res.status)||res.status>=500;
    return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,
-    finalUrl:res.url||item.url,contentType:type,evidenceText:'',structuredData:[],resourceLinks:[],
+    finalUrl:res.url||item.url,contentType:type,retryAfterAt:retryAfterAt(res,now),evidenceText:'',structuredData:[],resourceLinks:[],
     result:transient?'inconclusive':'unavailable',reason:'Fonte retornou HTTP '+res.status+'.'}};
   }
-  const body=await res.text(),html=body.slice(0,500000);
+  const htmlType=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type);
+  const jsonType=/^application\/(?:json|ld\+json)\b/i.test(type);
+  if(!htmlType&&!jsonType){
+   try{await res.body?.cancel();}catch{}
+   const downloadable=/^(?:text\/csv|application\/(?:zip|octet-stream))\b/i.test(type);
+   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url||item.url,contentType:type,
+    evidenceText:'',structuredData:[],resourceLinks:[],result:downloadable?'data_resource_candidate':'non_html_resource_candidate',
+    reason:'URL acessível com tipo '+type+'; validar função e categoria.'}};
+  }
+  const html=await readBoundedEvidence(res);
   const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
   const hasCallFacts=structuredEvidence?.deadline&&structuredEvidence.eligibilityExplicit;
-  const primary=followPrimary&&item.category==='opportunities'&&!hasCallFacts?primaryCallUrl(html,res.url):null;
+  const finalUrl=res.url||item.url;
+  const primary=followPrimary&&item.category==='opportunities'&&!hasCallFacts?primaryCallUrl(html,finalUrl):null;
   if(primary&&item.category==='opportunities'){
    const resolved=await inspect({...item,url:primary,sourceEvidence:'',resourceLinks:[]},false,fetcher);
-   return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};
+   if(resolved.audit.httpStatus===200)return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};
   }
-  const metadata=metadataForLink(extractStructuredMetadata(html,res.url),res.url);
+  const metadata=metadataForLink(extractStructuredMetadata(html,finalUrl),finalUrl);
   const title=(metadata?.title||/<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1]||meta(html,'og:title')||item.title||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,240);
   const description=(meta(html,'description')||meta(html,'og:description')).slice(0,800);
-  const pageEvidence=extractEvidence(html,res.url);
+  const pageEvidence=extractEvidence(html,finalUrl);
   const normalized=(title+' '+description+' '+item.url).toLowerCase();
   let result='needs_editorial_review',reason='Página acessível; categoria e recurso ainda exigem confirmação específica.';
-  if(excludedPath.test(new URL(res.url).pathname)||badTitle.test(title)){result='likely_non_resource';reason='Página parece artigo, evento, perfil, navegação ou página genérica.'}
+  if(excludedPath.test(new URL(finalUrl).pathname)||badTitle.test(title)){result='likely_non_resource';reason='Página parece artigo, evento, perfil, navegação ou página genérica.'}
   else if(/text\/html/i.test(type)){
    const category=item.category||'uncategorized';
    const signals={
@@ -135,7 +146,7 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
    reason='Recurso confirmado na API oficial; revisar o escopo editorial.';
   }
 
-  return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
+  return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl,contentType:type,
    pageTitle:atlas?.title||indicator?.title||title,pageDescription:atlas?.description||indicator?.description||description,evidenceText:pageEvidence.evidenceText,
    structuredData:pageEvidence.structuredData,structuredEvidence,tabularData:pageEvidence.tabularData,
    resourceLinks:pageEvidence.resourceLinks,evidenceOrigin:'primary-page',result,reason}}
@@ -153,7 +164,14 @@ async function main(){
  const readyCandidates=dueCandidates.filter(item=>auditTargets.get(item.id));
  const draftsPath=path.join(path.dirname(queuePath),'publication-drafts.json');
  const previousDrafts=fs.existsSync(draftsPath)?JSON.parse(fs.readFileSync(draftsPath,'utf8')).drafts||[]:[];
+ const indexPath='state/review-retry-index.json';
+ const retryItems=fs.existsSync(indexPath)?JSON.parse(fs.readFileSync(indexPath,'utf8')).items||[]:[];
+ const retryIds=new Set(retryItems.map(item=>item.id));
  const priorityIds=new Set([...previousDrafts.map(x=>x.id),...pending.filter(x=>x.verificationStatus==='official-program-source').map(x=>x.id)]);
+ for(const item of pending){
+  const urls=[item.url,item.audit?.finalUrl,item.sourceResolution?.primaryUrl];
+  if(retryIds.has(item.id)||urls.some(url=>{try{return retryIds.has(identity(url).id)}catch{return false}}))priorityIds.add(item.id);
+ }
  const due=selectAuditBatch(readyCandidates,maxItems,priorityIds);
  let cursor=0;
  const positions=new Map(queue.candidates.map((item,index)=>[item.id,index]));

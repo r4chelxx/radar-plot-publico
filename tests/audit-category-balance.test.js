@@ -35,3 +35,17 @@ test('inconclusive official search leads and missing pages get a cooldown',()=>{
  assert.equal(auditDue({audit:{...blocked.audit,httpStatus:404}},now+2*86400000,1),false);
  assert.equal(auditDue({audit:{checkedAt:'bad date'}},now,1),true);
 });
+
+test('dated rate limits defer inspection without downloading an unrelated binary resource',async()=>{
+ const {auditDue,inspect}=require('../scripts/audit-editorial-queue');
+ const url='https://example.org/resource';
+ const limited=new Response('limit',{status:429,headers:{'retry-after':'432000'}});
+ const blocked=await inspect({url,category:'tools'},true,async()=>limited);
+ assert.equal(auditDue(blocked,Date.now()+4*86400000,1),false);
+ assert.equal(auditDue(blocked,Date.now()+6*86400000,1),true);
+ let downloaded=false;
+ const resource={ok:true,status:200,url,headers:new Headers({'content-type':'image/png'}),text:async()=>{downloaded=true;return ''}};
+ const item=await inspect({url,category:'tools'},true,async()=>resource);
+ assert.equal(item.audit.result,'non_html_resource_candidate');
+ assert.equal(downloaded,false);
+});

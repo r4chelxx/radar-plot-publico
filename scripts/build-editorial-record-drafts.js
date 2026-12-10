@@ -312,7 +312,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   });
   return {
    schemaVersion:1,id,category:result.category,status:'draft_only',publicationReady:false,
-   source:{url,discoveryProviders:(candidate.providers||[]).map(clean).filter(Boolean),pageTitle,checkedAt:audit.checkedAt||null,httpStatus:audit.httpStatus??null,contentType:audit.contentType||null},
+   source:{url,...(candidate.url&&candidate.url!==url?{discoveryUrl:candidate.url}:{}),discoveryProviders:(candidate.providers||[]).map(clean).filter(Boolean),pageTitle,checkedAt:audit.checkedAt||null,httpStatus:audit.httpStatus??null,contentType:audit.contentType||null},
    evidence:{checks:result.checks||{},sourceExcerpt:rawText,structuredData:audit.structuredData||[],tabularData:audit.tabularData||[],resourceLinks:audit.resourceLinks||[]},
    recordDraft:record,missingFields,reviewDecision:result.decision,
    note:'Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação.'

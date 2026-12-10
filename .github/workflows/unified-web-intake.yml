@@ -386,7 +386,24 @@ jobs:
           if [ -f state/gmail-backfill-cursor.json ]; then git add state/gmail-backfill-cursor.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Editorial: persist pending public candidates [skip ci]"
-            git push origin radar-state
+            pushed=false
+            for attempt in 1 2 3; do
+              if git push origin HEAD:refs/heads/radar-state; then
+                pushed=true
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then break; fi
+              git fetch --no-tags origin radar-state
+              if ! git rebase FETCH_HEAD; then
+                git rebase --abort || true
+                echo "::error::Concurrent editorial queue update changed the same state. Saved the remote state; this run did not advance the Gmail checkpoint."
+                exit 1
+              fi
+            done
+            if [ "$pushed" != true ]; then
+              echo "::error::Cannot persist the editorial queue and Gmail checkpoint"
+              exit 1
+            fi
           fi
           git switch -
       - name: Reload current persisted editorial queue for reporting

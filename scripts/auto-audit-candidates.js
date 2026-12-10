@@ -95,12 +95,12 @@ for(const lead of results){
  if(lead.checkedAt&&typeof lead.evidenceText==='string'){
   const {reviewCandidate}=require('./review-editorial-evidence');
   const {buildDrafts}=require('./build-editorial-record-drafts');
-  const {buildAutomaticPublications}=require('./build-automated-publications');
+  const {buildAutomaticPublications,readPublishedResourceCatalogs}=require('./build-automated-publications');
   const candidate={...lead,id:derivedId(url),status:'pending',audit:lead};
   const semantic=reviewCandidate(candidate);
   const drafts=buildDrafts({candidates:[candidate]},{records:[semantic]});
   const matches=lead.possibleMatches||r?.possibleMatches||[];
-  const result=buildAutomaticPublications(drafts);
+  const result=buildAutomaticPublications(drafts,undefined,new Date(),[],readPublishedResourceCatalogs());
   const approved=result.manifest.approved[0];
   if(approved&&!matches.length&&lead.pageStatus==='html-fetched'){
    decisions.push({...base,category:approved.category,status:'approved',officialUrl:url,publicationReviewV1:approved.review,reason:'Source evidence passed the shared category review, record builder and independent publication gate.',record:approved.record});

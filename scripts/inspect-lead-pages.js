@@ -8,7 +8,7 @@ const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
-const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
+const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
@@ -87,8 +87,11 @@ async function inspect(lead,options={}){
   const fetcher=options.fetcher||fetch;
   const response=await fetcher(inspectionUrl(lead.url),{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
   const contentType=response.headers.get('content-type')||'';
-  if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
-  const html=(await response.text()).slice(0,500000);
+  if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType)){
+  await response.body?.cancel().catch(()=>{});
+  return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,retryAfterAt:retryAfterAt(response),editoriallyVerified:false};
+ }
+  const html=await readBoundedEvidence(response);
   const structuredMetadata=extractStructuredMetadata(html,response.url||lead.url);
   const pageEvidence=extractEvidence(html,response.url||lead.url);
   const metadata=metadataForLink(structuredMetadata,response.url||lead.url,lead.category)||metadataForLink(structuredMetadata,lead.url,lead.category)||null;

@@ -3,6 +3,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {canonical}=require('./lead-identity');
 const {classifyLead}=require('./lead-category');
+const {decodeEntities}=require('./editorial-text');
 const label=process.env.RADAR_GMAIL_LABEL||'Radar PLOT.';
 const extractionVersion=6;
 const relevant=/(?:apply|application|grant|fellowship|funding|scholarship|award|prize|contest|competition|dataset|database|data portal|open data|tool|platform|software|library|framework|api|download|call for|opportunit(?:y|ies)|oportunidade(?:s)?|inscri[cç][aã]o|edital|bolsa|financiamento|pr[eê]mio|concurso|dados abertos|base de dados|ferramenta|plataforma|baixar)/i;
@@ -10,11 +11,9 @@ const ignoredAnchor=/^(?:unsubscribe|manage preferences|update your preferences|
 const genericAnchor=/^(?:here|click here|read more|learn more|see more|view|open link|aqui|clique aqui|saiba mais|leia mais|acesse|veja mais)[.!…]?$/i;
 const opportunityHeading=/(?:grant|fellowship|scholarship|award|prize|pr[eê]mio|bolsa|edital|financiamento|call for|opportunit|resid[eê]ncia)/i;
 function textOnly(s){
- return String(s||'').replace(/<(head|script|style|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
+ return decodeEntities(String(s||'').replace(/<(head|script|style|noscript)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,' ')
   .replace(/<br\b[^>]*>|<\/(?:p|div|li|tr|h[1-6])\s*>/gi,'\n')
-  .replace(/<[^>]*>/g,' ').replace(/&nbsp;|&#160;/gi,' ')
-  .replace(/&amp;/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;|&apos;/gi,"'")
-  .replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n)))
+  .replace(/<[^>]*>/g,' '))
   .replace(/[ \t]+/g,' ').replace(/ *\n */g,'\n').trim();
 }
 function nearbyHeading(source,index,fallback=''){
@@ -34,7 +33,7 @@ async function resolveSubstackRedirect(raw,fetcher=fetch){
  let current=new URL(raw);const seen=new Set();
  for(let attempt=0;attempt<4;attempt++){
   const key=current.toString();if(seen.has(key))return null;seen.add(key);
-  const response=await fetcher(key,{redirect:'manual',headers:{'user-agent':'RadarPLOT-Gmail-link-resolver/1.0'}});
+  const response=await fetcher(key,{redirect:'manual',signal:AbortSignal.timeout(3500),headers:{'user-agent':'RadarPLOT-Gmail-link-resolver/1.0'}});
   if(![301,302,303,307,308].includes(Number(response.status)))return null;
   const location=response.headers?.get?.('location');if(!location)return null;
   let next;try{next=new URL(location,current)}catch{return null}
@@ -96,6 +95,7 @@ function extract(message){
  }).map(item=>({url:canonical(item.raw),...(isSubstackRedirect(item.raw)?{redirectUrl:new URL(item.raw).toString()}:{}),title:(item.title||subject||'Newsletter candidate').slice(0,220),category:classifyLead({title:item.title,url:canonical(item.raw)}),sourceName:'Gmail Radar PLOT newsletter',editorialStatus:'unverified'}));
 }
 const isGmailRateLimit=(status,reason)=>status===429||(status===403&&/^(?:rateLimitExceeded|userRateLimitExceeded)$/i.test(reason));
+const isGmailTemporaryFailure=(status,reason)=>status===408||status>=500||(status===403&&/^backendError$/i.test(reason));
 const credentialKeys=['RADAR_GMAIL_CLIENT_ID','RADAR_GMAIL_CLIENT_SECRET','RADAR_GMAIL_REFRESH_TOKEN'];
 async function refreshAccessToken(fetcher,id,secret,refresh){
   const tokenResponse=await fetcher('https://oauth2.googleapis.com/token',{method:'POST',headers:{'content-type':'application/x-www-form-urlencoded'},signal:AbortSignal.timeout(12000),body:new URLSearchParams({client_id:id,client_secret:secret,refresh_token:refresh,grant_type:'refresh_token'})});
@@ -136,12 +136,17 @@ async function collect(fetcher=fetch,env=process.env){
    const operation=path==='labels'?'list-labels':path.startsWith('messages?')?'list-messages':'read-message';
    for(let attempt=0;attempt<5;attempt++){
     let retryDeferred=false;
-    const r=await fetcher('https://gmail.googleapis.com/gmail/v1/users/me/'+path,{signal:AbortSignal.timeout(12000),headers:{authorization:'Bearer '+token}});
+    let r;
+    try{r=await fetcher('https://gmail.googleapis.com/gmail/v1/users/me/'+path,{signal:AbortSignal.timeout(12000),headers:{authorization:'Bearer '+token}});}
+    catch(error){
+     if(!['AbortError','TimeoutError','TypeError'].includes(error.name))throw error;
+     r={ok:false,status:error.name==='TypeError'?503:408,json:async()=>({error:{status:'transportError'}})};
+    }
     if(r.ok)return r.json();
     const payload=await r.json().catch(()=>({}));
     const raw=payload.error?.errors?.[0]?.reason||payload.error?.status||payload.error?.message||'unknown';
     const reason=String(raw).replace(/[^a-z0-9_-]/gi,'').slice(0,60)||'unknown';
-    const retryable=isGmailRateLimit(r.status,reason)||r.status>=500||(r.status===403&&/^backendError$/i.test(reason));
+    const retryable=isGmailRateLimit(r.status,reason)||isGmailTemporaryFailure(r.status,reason);
     if(retryable&&attempt<4){
      const retryAfter=r.headers?.get?.('retry-after');
      const serverDelay=retryAfter==null?NaN:/^\d+$/.test(retryAfter)?Number(retryAfter)*1000:Date.parse(retryAfter)-Date.now();
@@ -175,6 +180,8 @@ async function collect(fetcher=fetch,env=process.env){
   try{cursor=JSON.parse(fs.readFileSync(cursorFile,'utf8'))}catch{}
   const maxPages=Math.min(20,Math.max(1,Number(env.RADAR_GMAIL_MAX_PAGES||3)));
   const pageSize=Math.min(50,Math.max(10,Number(env.RADAR_GMAIL_PAGE_SIZE||50)));
+  const configuredReads=Number(env.RADAR_GMAIL_MAX_MESSAGE_READS||90);
+  const maxMessageReads=Number.isFinite(configuredReads)?Math.max(1,Math.min(200,Math.floor(configuredReads))):90;
   const saveCursor=(pageToken,processedIdHashes,complete)=>{fs.mkdirSync(require('node:path').dirname(cursorFile),{recursive:true});fs.writeFileSync(cursorFile,JSON.stringify({...cursor,pageToken,processed:processedIdHashes.length,processedIdHashes,updatedAt:new Date().toISOString(),complete},null,2)+'\n')};
   // Gmail page tokens expire. Older Radar checkpoints also recorded a completed
   // historical pass while leaving a stale token and incrementalFollowupRequired.
@@ -189,7 +196,7 @@ async function collect(fetcher=fetch,env=process.env){
   delete cursor.incrementalFollowupRequired;
   if(parserChanged||labelChanged)cursor={...cursor,pageToken:'',processedIdHashes:[],extractionVersion,labelName:label};
   const leads=[],seen=new Set(),processedIds=new Set(cursor.processedIdHashes||[]);let scanned=0,skippedAlready=0,pages=0,nextToken=(cursor.complete||resetCheckpoint)?'':(cursor.pageToken||'');
-  let quotaFailure=null;
+  let stalled=null,readAttempts=0,missingMessages=0,budgetReached=false;
   let freshScanned=0,tokenExpired=false;
   const pageQuery=(size,pageToken='')=>{
    const params=new URLSearchParams({maxResults:String(size)});
@@ -201,11 +208,20 @@ async function collect(fetcher=fetch,env=process.env){
    for(const m of messages||[]){
      const messageHash=crypto.createHash('sha256').update(m.id).digest('hex');
      if(processedIds.has(messageHash)){skippedAlready++;continue;}
-     const item=await api('messages/'+encodeURIComponent(m.id)+'?format=full');
+     if(readAttempts>=maxMessageReads){budgetReached=true;return;}
+     readAttempts++;
+     let item;
+     try{item=await api('messages/'+encodeURIComponent(m.id)+'?format=full');}
+     catch(error){
+      if(![404,410].includes(error.gmailApiStatus))throw error;
+      processedIds.add(messageHash);
+      missingMessages++;
+      continue;
+     }
      const subject=(item.payload?.headers||[]).find(x=>x.name.toLowerCase()==='subject')?.value||'';
      const parts=[];
      const walk=part=>{
-      if(part?.body?.data){try{parts.push(Buffer.from(part.body.data,'base64url').toString('utf8').slice(0,100000))}catch{}}
+      if(part?.body?.data&&(!part.mimeType||/^text\/(?:plain|html)(?:;|$)/i.test(part.mimeType))){try{parts.push(Buffer.from(part.body.data,'base64url').toString('utf8').slice(0,100000))}catch{}}
       for(const child of part?.parts||[])walk(child);
      };
      walk(item.payload);
@@ -231,7 +247,7 @@ async function collect(fetcher=fetch,env=process.env){
     await processMessages(recent.messages);
     freshScanned=scanned;
    }
-   for(let page=0;page<maxPages;page++){
+   for(let page=0;page<maxPages&&!budgetReached;page++){
     let list;
     try{list=await pageQuery(pageSize,nextToken);}
     catch(error){
@@ -242,21 +258,23 @@ async function collect(fetcher=fetch,env=process.env){
     }
     pages++;
     await processMessages(list.messages);
+    if(budgetReached)break;
     nextToken=list.nextPageToken||'';
     if(!nextToken)break;
    }
   }catch(error){
-   if(!scanned||!isGmailRateLimit(error.gmailApiStatus,error.gmailApiReason))throw error;
-   quotaFailure=error;
+   if(!(scanned||missingMessages)||!(isGmailRateLimit(error.gmailApiStatus,error.gmailApiReason)||isGmailTemporaryFailure(error.gmailApiStatus,error.gmailApiReason)))throw error;
+   stalled=error;
   }
-  const complete=!quotaFailure&&!nextToken;
+  const complete=!stalled&&!budgetReached&&!nextToken;
   saveCursor(nextToken,[...processedIds],complete);
   return {source:'gmail',leads,health:[{
-   ...health,status:'ok',items:leads.length,scanned,freshScanned,skippedAlready,checkpointIds:processedIds.size,pages,
+   ...health,status:'ok',items:leads.length,scanned,freshScanned,skippedAlready,readAttempts,missingMessages,budgetReached,checkpointIds:processedIds.size,pages,
    coverageStatus:complete?'complete':'partial',checkpoint:cursorFile,cursorReset:tokenExpired?'expired-page-token':resetCheckpoint?'stale-or-legacy-checkpoint':null,
-   ...(quotaFailure?{
-    reason:quotaFailure.message,errorCode:quotaFailure.gmailApiReason,failureClass:'gmail-api-rate-limit',operation:quotaFailure.gmailOperation,
-    recommendedAction:'Resume from the saved cursor when Gmail API quota is available.'
+   ...(stalled?{
+    reason:stalled.message,errorCode:stalled.gmailApiReason,
+    failureClass:isGmailRateLimit(stalled.gmailApiStatus,stalled.gmailApiReason)?'gmail-api-rate-limit':'gmail-api-temporary',operation:stalled.gmailOperation,
+    recommendedAction:'Resume from the saved cursor after the Gmail API recovers.'
    }:{})
   }]};
  }catch(e){const reason=String(e.message||e).replace(/[\r\n]/g,' ').slice(0,140);const diagnostics=e.oauthCode==='invalid_client'?{errorCode:'invalid_client',failureClass:'oauth-client-configuration',recommendedAction:'Reauthorize or replace the OAuth client ID/secret pair in the public repository.'}:e.oauthCode==='invalid_grant'?{errorCode:'invalid_grant',failureClass:'oauth-refresh-token',recommendedAction:'Generate a new refresh token for the same OAuth client and update the public repository secret.'}:isGmailRateLimit(e.gmailApiStatus,e.gmailApiReason)?{errorCode:e.gmailApiReason,failureClass:'gmail-api-rate-limit',operation:e.gmailOperation,recommendedAction:'Check Gmail API quotas for the OAuth project and retry when quota is available.'}:e.gmailApiStatus===403&&e.gmailApiReason==='accessNotConfigured'?{errorCode:e.gmailApiReason,failureClass:'gmail-api-disabled',recommendedAction:'Enable Gmail API in the Google Cloud project that owns this OAuth client, then retry.'}:e.gmailApiStatus===403&&/insufficientPermissions|insufficient.*scope/i.test(e.gmailApiReason||'')?{errorCode:e.gmailApiReason,failureClass:'gmail-oauth-scope',recommendedAction:'Authorize the OAuth client with https://www.googleapis.com/auth/gmail.readonly and replace the refresh token.'}:e.gmailApiStatus===403?{errorCode:e.gmailApiReason,failureClass:'gmail-api-permission',recommendedAction:'Check Gmail API access, OAuth consent scopes, and whether the connected account permits read-only Gmail access.'}:{};return {source:'gmail',leads:[],health:[{...health,status:'error',reason,...diagnostics}]}}

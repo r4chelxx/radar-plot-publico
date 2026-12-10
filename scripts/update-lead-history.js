@@ -21,7 +21,7 @@ for(const lead of triage.leads||[]){
  const item={url,title:lead.title,source:lead.source,category,classification:lead.classification,
   firstSeen:old?.firstSeen||now,lastSeen:now,seenCount:(old?.seenCount||0)+1,
   editorialStatus:old?.editorialStatus||'unverified',
-  lastInspectedAt:old?.lastInspectedAt||null,pageStatus:old?.pageStatus||null,httpStatus:old?.httpStatus??null,
+  lastInspectedAt:old?.lastInspectedAt||null,...(old?.retryAfterAt?{retryAfterAt:old.retryAfterAt}:{}),pageStatus:old?.pageStatus||null,httpStatus:old?.httpStatus??null,
   ...(old?.archiveKind?{archiveKind:old.archiveKind}:{}),
   inspectionCount:old?.inspectionCount||0,reviewedAt:old?.reviewedAt||null,reviewedBy:old?.reviewedBy||null,
   ...(sourceResolution?{sourceResolution}:{}),
@@ -45,7 +45,7 @@ if(fs.existsSync(evidencePath)){
   let id;try{id=item.historicalId||identity(item.url).id}catch{continue}
   const old=next.leads[id]||previous.leads[id];
   if(!old)continue;
-  next.leads[id]={...old,lastInspectedAt:now,pageStatus:item.pageStatus,httpStatus:item.httpStatus??null,
+  next.leads[id]={...old,lastInspectedAt:now,pageStatus:item.pageStatus,httpStatus:item.httpStatus??null,retryAfterAt:item.retryAfterAt||null,
    inspectionCount:(old.inspectionCount||0)+1,
    ...(item.sourceResolution?{sourceResolution:item.sourceResolution}:{}),
    ...(item.googleNewsResolutionError?{googleNewsResolutionError:item.googleNewsResolutionError}:{googleNewsResolutionError:null}),

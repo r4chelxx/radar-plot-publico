@@ -313,3 +313,30 @@ test('Gmail preflight separates OAuth rejection from API access without reading 
  assert.deepEqual(result,{status:'ok',stage:'gmail-label'});
  assert.deepEqual(calls,['https://oauth2.googleapis.com/token','https://gmail.googleapis.com/gmail/v1/users/me/labels']);
 });
+
+test('Gmail resumes a budget-limited page and preserves leads around deleted messages',async()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-budget-')),cursor=path.join(dir,'cursor.json');
+ const attempts=[];
+ const fetcher=async url=>{
+  const u=new URL(url);
+  if(u.hostname==='oauth2.googleapis.com')return {ok:true,json:async()=>({access_token:'mock'})};
+  if(u.pathname.endsWith('/labels'))return {ok:true,json:async()=>({labels:[{id:'L',name:'Radar PLOT.'}]})};
+  if(u.pathname.endsWith('/messages'))return {ok:true,json:async()=>({messages:[{id:'one'},{id:'deleted'},{id:'two'}]})};
+  const id=u.pathname.split('/').at(-1);attempts.push(id);
+  if(id==='deleted')return {ok:false,status:404,json:async()=>({error:{status:'NOT_FOUND'}})};
+  return {ok:true,json:async()=>({payload:{body:{data:Buffer.from('<a href="https://example.org/'+id+'">Applications open for a reporting fellowship</a>').toString('base64url')}}})};
+ };
+ try{
+  const env={RADAR_GMAIL_CLIENT_ID:'x',RADAR_GMAIL_CLIENT_SECRET:'y',RADAR_GMAIL_REFRESH_TOKEN:'z',RADAR_GMAIL_CURSOR_FILE:cursor,RADAR_GMAIL_MAX_MESSAGE_READS:'2'};
+  const first=await gmail.collect(fetcher,env);
+  assert.equal(first.health[0].budgetReached,true);
+  assert.equal(first.health[0].coverageStatus,'partial');
+  assert.equal(first.health[0].missingMessages,1);
+  assert.deepEqual(first.leads.map(x=>x.url),['https://example.org/one']);
+  const second=await gmail.collect(fetcher,env);
+  assert.equal(second.health[0].coverageStatus,'complete');
+  assert.deepEqual(second.leads.map(x=>x.url),['https://example.org/two']);
+  assert.deepEqual(attempts,['one','deleted','two']);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});

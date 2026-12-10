@@ -138,3 +138,13 @@ test('a repository description may mention a reporting series without changing i
  const {collect}=require('../scripts/review-retry-index');
  assert.equal(collect(rejected.reviewNeeded).matched,1);
 });
+
+test('a published World Bank aid series is recognized through its catalog or API alias',()=>{
+ const code='5.1.2_GEO.TOTA.AID.UNICEF';
+ const existing={id:'existing',url:'https://databank.worldbank.org/metadataglossary/global-partnership-for-education/series/'+code};
+ const draft={status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',category:'datasets',
+  recordDraft:{id:'other',url:'https://data.worldbank.org/indicator/'+code}};
+ const result=buildAutomaticPublications({drafts:[draft]},{approved:[]},now,[],{datasets:[existing]});
+ assert.equal(result.summary.skipped.duplicate,1);
+ assert.deepEqual(result.reviewNeeded.records,[]);
+});
