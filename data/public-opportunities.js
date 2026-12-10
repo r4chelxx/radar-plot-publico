@@ -1,6 +1,22 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
+    "title": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
+    "org": "Journalism & Women Symposium",
+    "summary": "Prazo de inscrição prorrogado: sexta-feira, 11 de dezembro de 2026 $4.000 reportando salário Início da carreira Jornalistas dos EUA são encorajados a se candidatar para o 2027 Journalism & Women Simpósio (JAWS) Health Journalism Fellowship . Esta oportunidade única inclui um salário de $4.000, oficina",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "Aberto apenas para candidatos dentro dos EUA",
+    "deadline": "2026-12-11",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
+    "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
+  },
+  {
     "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
     "title": "Iron Viz | 2027 Qualifiers Now Open",
     "org": "Tableau",
