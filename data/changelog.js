@@ -6,6 +6,18 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-10",
   "items": [
     {
+      "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
+      "title": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS."
+}, 
+{
+  "date": "2026-12-10",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-10",
+  "items": [
+    {
       "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
       "title": "Iron Viz | 2027 Qualifiers Now Open"
     },
