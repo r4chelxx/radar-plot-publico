@@ -3,6 +3,7 @@
 // Build traceable catalog-record drafts from complete source reviews.
 // Drafts are not approvals; only the independent evidence gate can authorize publication.
 const fs=require('node:fs');
+const {cleanTitle}=require('./editorial-text');
 const {hasGenericToolIdentity}=require('./tool-publication-evidence');
 function socialPostUrl(value){try{const host=new URL(value).hostname.toLowerCase().replace(/^www\./,'');return /^(?:instagram\.com|facebook\.com|linkedin\.com|tiktok\.com|x\.com|twitter\.com|youtube\.com|youtu\.be|threads\.net|reddit\.com|pinterest\.com|t\.me)$/.test(host)}catch{return false}}
 function jlabPublicationPage(value){try{const u=new URL(value),host=(u.hostname.toLowerCase().startsWith('www.')?u.hostname.slice(4):u.hostname.toLowerCase()),path=u.pathname.toLowerCase();return (host==='j-lab.org'&&path.startsWith('/publications/'))||(host==='sej.org'&&(path==='/library/reporting-tools/overview'||path==='/library/reporting-tools/overview/'))}catch{return false}}
@@ -96,6 +97,7 @@ function evidenceSummary(text,description){
  return value.length>=120?value.slice(0,1200):null;
 }
 function toolKind(text,applicationCategory,titleKind){
+ if(/percentage (?:change|increase or decrease)|varia[cç][aã]o percentual/i.test(text))return 'Calculadora de variação percentual';
  if(/reverse image search|search by image/i.test(text))return 'Pesquisa reversa de imagens';
  if(/satellite imagery explorer|explore,?\s*search,?\s*and\s+analy[sz]e.{0,120}\bsatellite imagery/i.test(text))return 'Exploração e análise de imagens de satélite';
  if(/file,? track and share public records requests/i.test(text))return 'Gestão de pedidos de acesso à informação';
@@ -171,6 +173,12 @@ function knownOrganizationForUrl(url){
   // CKAN pages on the CVM's official open-data host identify the agency in the portal brand, not in JSON-LD publisher metadata.
   if(host==='isric.org'||host.endsWith('.isric.org'))return 'ISRIC';
   if(host==='dados.cvm.gov.br')return 'Comissão de Valores Mobiliários (CVM)';
+  const path=new URL(url).pathname;
+  if(host==='icfj.org'&&path.startsWith('/our-work/'))return 'International Center for Journalists';
+  if(host==='jeduca.org.br'&&/^(?:\/edital(?:\/|$)|\/noticia\/abertas-as-inscricoes-para-a-categoria-estudante-do-)/.test(path))return 'Jeduca';
+  if(host==='tableau.com'&&/^\/community\/iron-viz(?:\/|$)/.test(path))return 'Tableau';
+  if(host==='iwmf.org'&&path.startsWith('/programs/'))return 'International Women’s Media Foundation';
+  if(host==='jaws.org'&&path.startsWith('/news/'))return 'Journalism & Women Symposium';
  }catch{}
  return null;
 }
@@ -194,12 +202,14 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   const id=slug(candidate.id||url);
   const record={id};
   if(result.category==='opportunities'){
-   record.title=clean(pageTitle).replace(/\s*[-–—|]\s*(?:Opportunity Desk|GFMD|Grants for Journalists)\s*$/i,'');record.org=org||explicitOrganization(text)||verifiedMetadataOrganization;
+   record.org=org||explicitOrganization(text)||verifiedMetadataOrganization||knownOrganizationForUrl(url);
+   record.title=cleanTitle(pageTitle,record.org);
+   if(record.org&&record.title.toLowerCase().startsWith(record.org.toLowerCase()+' | '))record.title=record.title.slice(record.org.length+3).trim();
    record.summary=evidenceSummary(text,audit.pageDescription);
    const typeMatch=/(fellowship|grant|scholarship|award|prize|contest|competition|bolsa|edital|premia[cç][aã]o|mentorship|mentoria|training|workshop|internship|residency|pitches|pitch)/i.exec(pageTitle+' '+text);
    record.type=typeMatch?typeMatch[0]:'Chamada editorial com financiamento ou prêmio';
    const topicMap=[[/climate|environment|clima|ambiental/i,'Meio ambiente'],[/data journalism|data visualization|dados|visualiza[cç][aã]o/i,'Jornalismo de dados'],[/investigativ|investiga[cç][aã]o/i,'Jornalismo investigativo'],[/gender|women|gênero|mulheres/i,'Gênero'],[/photo|fotografia/i,'Fotografia'],[/journalism|journalist|jornalismo|jornalista/i,'Jornalismo']];
-   record.scope=eligibilityScope(text);
+   record.scope=audit.structuredEvidence?.eligibilityExplicit?clean(audit.structuredEvidence.eligibility).slice(0,320):eligibilityScope(text);
    // Themes come from the call title and verified eligibility scope; page-wide descriptions
    // can mention unrelated topics (for example, an organization's work environment).
    const topicalEvidence=[pageTitle,record.scope].filter(Boolean).join(' ');
@@ -232,23 +242,26 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.territoryTier='Outros';
    record.kind=/catalog|catálogo/i.test(pageTitle+' '+text)?'catalog':/portal/i.test(pageTitle+' '+text)?'portal':/system/i.test(pageTitle+' '+text)?'system':'dataset';
    record.themes=['Dados abertos'];
-   record.coverage=clean(data.coverageSample)||sentence(text,/(?:\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i)||clean(audit.pageDescription)||null;
+   const hasStructuredDataset=Boolean(data.name||data.description||data.distribution);
+   const scopedText=hasStructuredDataset?clean(data.description||audit.pageDescription):text;
+   const structuredCoverage=[spatial,clean(data.temporalCoverage)].filter(Boolean).join(' · ');
+   record.coverage=clean(data.coverageSample)||structuredCoverage||sentence(scopedText,/(?:\b20\d{2}\b|annual|monthly|municipal|national|global|covering|cobre|abrange)/i)||clean(audit.pageDescription)||null;
    const geography=[pageTitle,audit.pageDescription,JSON.stringify(data.spatialCoverage||''),data.coverageSample?null:record.coverage].filter(Boolean).join(' ');
    if(!/\b(global|worldwide)\b/i.test(geography))record.territoryTier=/\b(?:munic[ií]pio de Salvador|Salvador[, ]+(?:Bahia|\(?BA\)?))\b/i.test(geography)?'Salvador':/\bBahia\b/i.test(geography)?'Bahia':/\b(?:Brasil|Brazil)\b/i.test(geography)?'Brasil':'Outros';
-   record.frequency=sentence(text,/(?:update frequency|updated (?:daily|weekly|monthly|annually|quarterly)|monthly|annual|quarterly|atualiza[cç][aã]o (?:di[aá]ria|semanal|mensal|anual)|mensal|anual|trimestral)/i)||unknown;
+   record.frequency=sentence(scopedText,/(?:update frequency|updated (?:daily|weekly|monthly|annually|quarterly)|monthly|annual|quarterly|atualiza[cç][aã]o (?:di[aá]ria|semanal|mensal|anual)|mensal|anual|trimestral)/i)||unknown;
    const fileFormat=/\.(csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
    const linkedFormats=[...new Set((audit.resourceLinks||[]).map(x=>String(x.url||'').match(fileFormat)?.[1]?.toUpperCase()).filter(Boolean))];
    const textFormats=[...new Set((text.match(/\b(?:csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/gi)||[]).map(x=>x.toUpperCase()))];
    record.format=clean(formats.join(', '))||linkedFormats.join(', ')||textFormats.join(', ')||(/\bapi\b/i.test(text)?'API':null);
-   record.period=clean(data.temporalCoverage)||sentence(text,/\b20\d{2}\b.{0,30}\b20\d{2}\b/i)||unknown;
-   record.granularity=sentence(text,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
-   record.geoUnit=clean(spatial)||(!data.coverageSample&&sentence(text,/(?:municipal|city|county|state|province|national|global|munic[ií]pio|estado|pa[ií]s)/i))||unknown;
+   record.period=clean(data.temporalCoverage)||sentence(scopedText,/\b20\d{2}\b.{0,30}\b20\d{2}\b/i)||unknown;
+   record.granularity=sentence(scopedText,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
+   record.geoUnit=clean(spatial)||(!data.coverageSample&&sentence(scopedText,/\b(?:municipality|municipalities|city|cities|county|counties|province|provinces|countries|munic[ií]pios?|estados?|pa[ií]ses)\b/i))||unknown;
    const resources=(audit.resourceLinks||[]).filter(x=>/^https:\/\//i.test(x.url||''));
    const resource=resources.find(x=>fileFormat.test(x.url))||resources.find(x=>(/\/(?:api|download|data|datasets?)(?:\/|$)/i.test(new URL(x.url).pathname)||(/^api\./i.test(new URL(x.url).hostname)&&/\bAPI\b/i.test(x.label||'')))&&x.url!==url),distribution=distributions.find(x=>x.url&&x.format.some(value=>datasetFormatPattern.test(value)))||distributions.find(x=>x.url);
    record.api=distribution?.url||resource?.url||null;
    if(result.checks.webAccess&&!record.api)record.format='HTML — tabela pública consultável na página oficial';
    record.docs=url;
-   const limitationEvidence=[...new Set(text.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600);
+   const limitationEvidence=[...new Set(scopedText.split(/(?<=[.!?])\s+/).filter(x=>/(?:not updated|not covered|limited to|does not include|subject to|revisions?|prediction uncertainty|prediction interval|temporarily pause|beta stage|guarantee of uptime|reapresenta[cç][oõ]es|n[aã]o inclui|n[aã]o abrang|sem atualiza[cç][aã]o|limita[cç][oõ]es|restri[cç][oõ]es)/i.test(x)))].slice(0,5).join(' ').slice(0,1600);
    // A documented gap in the captured primary page is useful to readers, but
    // must not be phrased as a claim that the underlying dataset has no limits.
    const limitationGap='No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.';
@@ -262,10 +275,12 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.url=url;record.description=clean(data.description)||clean(audit.pageDescription)||sentence(text,/(?:dataset|data|dados|records|statistics|estat[ií]sticas)/i)||null;
   }else{
    const data=structured(audit,/softwareapplication|softwareproduct|software/i);
-   const titleKind=pageTitle.split(/[-—–]/).slice(1).join(' ').trim()||null;
+   const repositoryTitle=/^github\s*[-–—]\s+[^/]+\/[^:]+:/i.test(pageTitle);
+   const titleKind=repositoryTitle?null:pageTitle.split(/\s+[-—–]\s+/).slice(1).join(' ').trim()||null;
    const sourceDescription=clean(data.description)||clean(audit.pageDescription)||(/javascript 3d library/i.test(pageTitle)?pageTitle:sentence(text,/\b(?:tool|software|application|library|platform|programming language|statistical computing|data analytics)\b/i));
    record.name=normalizeToolName(clean(data.name)||pageTitle,text,url);
-   record.kind=toolKind(text,data.applicationCategory,titleKind)
+   const repositoryKind=repositoryTitle&&/\bpython\s+\d/i.test(rawText)&&/\bpip install\b/i.test(rawText)?'Código em Python':null;
+   record.kind=toolKind(text,data.applicationCategory,titleKind)||repositoryKind
      || (/record\s*linkage|matching two|un-linked data|linkage toolkit/i.test(text)?'record linkage e correspondência de dados':'software para análise de dados');
    record.url=url;
    const checkedDate=new Date(audit.checkedAt||'');

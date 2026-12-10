@@ -19,6 +19,7 @@ function officialOpportunityTarget(html,baseUrl){
   const label=m[2].replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
   const raw=m[1].trim();
   if(!evidenceLabel.test(label)&&!officialLabel.test(label)&&!generalLabel.test(label))continue;
+  if(/\b(?:results?|resultados?|winners?|vencedor(?:as?|es)?|selecionad[oa]s?|past recipients)\b/i.test(label+' '+raw.replace(/[-_]/g,' ')))continue;
   try{
    if(/^(?:mailto:|javascript:|#)/i.test(raw))continue;
    const u=new URL(raw,base),normalized=u.href.replace(/#.*$/,'').replace(/\/$/,'');

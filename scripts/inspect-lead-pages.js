@@ -2,11 +2,12 @@
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {cleanText,cleanTitle}=require('./editorial-text');
 const {officialOpportunityTarget}=require('./opportunity-primary-target');
+const {inspectionUrl}=require('./lead-identity');
 const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
-const {extractEvidence}=require('./editorial-page-evidence');
+const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
@@ -83,10 +84,10 @@ async function inspect(lead,options={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),googleNewsUrl?22000:9000);
  try{
   const fetcher=options.fetcher||fetch;
-  const response=await fetcher(lead.url,{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
+  const response=await fetcher(inspectionUrl(lead.url),{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
   const contentType=response.headers.get('content-type')||'';
   if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
-  const html=(await response.text()).slice(0,120000);
+  const html=(await response.text()).slice(0,500000);
   const structuredMetadata=extractStructuredMetadata(html,response.url||lead.url);
   const pageEvidence=extractEvidence(html,response.url||lead.url);
   const metadata=metadataForLink(structuredMetadata,response.url||lead.url,lead.category)||metadataForLink(structuredMetadata,lead.url,lead.category)||null;
@@ -94,13 +95,14 @@ async function inspect(lead,options={}){
  const metadataTitle=metadata?.title||rawTitle;
  const indicatorCode=lead.category==='datasets'?worldBankIndicatorCode(response.url||lead.url):null;
  const indicator=await enrichWorldBankIndicator(indicatorCode,decode(metadataTitle),pageEvidence,fetcher,controller.signal);
- const title=indicator?.title||cleanTitle(metadataTitle,metadata?.organization||lead.source||'');
+ const atlas=lead.category==='datasets'?await enrichAtlasEvidence(response.url||lead.url,html,pageEvidence,fetcher,controller.signal):null;
+ const title=atlas?.title||indicator?.title||cleanTitle(metadataTitle,metadata?.organization||lead.source||'');
  const metaDescription=((html.match(/<meta[^>]+(?:name|property)=["'](?:description|og:description)["'][^>]+content=["']([^"']{1,1200})/i)||[])[1]||'').trim();
- const description=cleanText(indicator?.description||metadata?.description||metaDescription||editorialText(html),1200);
+ const description=cleanText(atlas?.description||indicator?.description||metadata?.description||metaDescription||editorialText(html),1200);
  const pageFacts=explicitPageFacts(html);
  const structuredFacts=structuredPageFacts(html);
  const facts={deadline:pageFacts.deadline||structuredFacts.deadline||null,eligibility:pageFacts.eligibility||structuredFacts.eligibility||null,eligibilityExplicit:Boolean(pageFacts.eligibility||structuredFacts.eligibility),organization:structuredFacts.organization||pageFacts.organization||metadata?.organization||null,status:pageFacts.status||structuredFacts.status||null};
- const structuredEvidence={...(metadata||{}),...structuredFacts,title:indicator?.title||cleanTitle(metadata?.title||title,metadata?.organization||lead.source||''),description,...(facts.deadline?{deadline:facts.deadline}:{}),...(facts.eligibility?{eligibility:facts.eligibility,eligibilityExplicit:true}:{}),...(facts.organization?{organization:facts.organization}:{}),...(facts.status?{status:facts.status}:{})};
+ const structuredEvidence={...(metadata||{}),...structuredFacts,title:atlas?.title||indicator?.title||cleanTitle(metadata?.title||title,metadata?.organization||lead.source||''),description,...(facts.deadline?{deadline:facts.deadline}:{}),...(facts.eligibility?{eligibility:facts.eligibility,eligibilityExplicit:true}:{}),...(facts.organization?{organization:facts.organization}:{}),...(facts.status?{status:facts.status}:{})};
  // Google News RSS links point to opaque wrappers. Resolve only a small,
  // run-limited sample, then inspect the publisher page under the same evidence gate.
  if(googleNewsUrl&&!options.followed){
@@ -128,7 +130,8 @@ async function inspect(lead,options={}){
  // Aggregator/listing pages are discovery surfaces, not sufficient evidence by
  // themselves. Follow one clearly labelled external official/application link
  // once, then use the primary page's facts for the draft.
- if(['opportunities','datasets','tools'].includes(lead.category)&&!options.followed&&!indicatorCode){
+ const hasCallFacts=lead.category==='opportunities'&&facts.deadline&&facts.eligibilityExplicit;
+ if(['opportunities','datasets','tools'].includes(lead.category)&&!options.followed&&!indicatorCode&&!hasCallFacts&&!atlas){
   const primaryUrl=lead.category==='opportunities' ? officialOpportunityTarget(html,response.url||lead.url) : primaryResourceTarget(html,response.url||lead.url,lead.category);
   if(primaryUrl){
    const primary=await inspect({...lead,url:primaryUrl},{...options,followed:true});

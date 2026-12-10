@@ -403,10 +403,10 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "auto-2b6f9c2f163470ff",
-      "title": "AI discoveries dataset: JSON, CSV and API · AI Science Tracker"
+      "title": "Descobertas científicas com IA — AI Science Tracker"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: AI discoveries dataset: JSON, CSV and API · AI Science Tracker."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Descobertas científicas com IA — AI Science Tracker."
 }, 
 {
   "date": "2026-12-09",

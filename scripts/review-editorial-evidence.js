@@ -66,7 +66,7 @@ function toolIdentity(c,title,docs){
  try{const u=new URL(c.audit?.finalUrl||c.url);cranPackage=/(^|\.)r-project\.org$/.test(u.hostname)&&(/^[A-Za-z][A-Za-z0-9.]{0,79}$/.test(u.searchParams.get('package')||'')||/^\/package=[A-Za-z][A-Za-z0-9.]{0,79}\/?$|\/packages\/[A-Za-z][A-Za-z0-9.]{0,79}(?:\/|$)/.test(u.pathname));}catch{}
  const newsletterSource=/Gmail Radar PLOT/i.test([c.sourceName||'',...(c.providers||[])].join(' '));
  const surface=[newsletterSource?'':title,newsletterSource?'':String(c.title||''),String(c.url||'').split('/').filter(Boolean).slice(-1)[0]||'',String(c.audit?.pageTitle||''),String(c.audit?.pageDescription||'')].join(' ');
- return structured||cranPackage||(!excluded.test(surface)&&/(software|tool|platform|application|library|framework|plugin|extension|programming language|statistical computing|ferramenta|plataforma|aplicativo|biblioteca|reverse image search|search by image|satellite imagery explorer)/i.test(surface));
+ return structured||cranPackage||(!excluded.test(surface)&&/(software|tool|platform|application|library|framework|plugin|extension|calculator|calculadora|programming language|statistical computing|ferramenta|plataforma|aplicativo|biblioteca|reverse image search|search by image|satellite imagery explorer)/i.test(surface));
 }
 function toolFunction(text,docs){
  return hasDocumentedToolFunction([text,flat(docs)].filter(Boolean).join(' '));
@@ -114,7 +114,7 @@ function dateCandidates(text){
 }
 function actionableOpportunity(title,text){
  const noun=/\b(grants?|fellowships?|funding|scholarships?|journalism awards?|awards?|prizes?|contests?|competitions?|bolsas?|editais|edital|financiamento|premia[cç][aã]o|pr[eê]mios?|concursos?|mentorship|mentoria|journalism training|reporting workshop|journalism internship|journalism residency|pitches|pitch|convocatorias?|becas?|subvenciones?|premios?|bourses?|subventions?|concours|prix)\b/i;
- const action=/\b(applications?\b[^.!?]{0,100}\b(?:open|accepted|closing|close|closes|closed|deadline)|call for (?:applications?|entries?|submissions?|proposals?)|apply(?:ing)?(?: now| today| by)?|enter(?: now| by)?|submit (?:an? )?(?:application|proposal|entry|entries|story)|entries? (?:are )?(?:open|accepted|closing|close|closes|closed)|submissions? (?:are )?(?:open|accepted|closing|close|closes|closed)|inscri[cç][oõ]es? abertas|candidaturas? abertas|candidatar-se até|submiss[oõ]es? abertas|convocatoria abierta|(?:postulaciones|inscripciones) abiertas|appel (?:à|a) candidatures|candidatures? ouvertes?)\b/i;
+ const action=/\b(applications?\b[^.!?]{0,100}\b(?:open|accepted|closing|close|closes|closed|deadline)|call for (?:applications?|entries?|submissions?|proposals?)|apply(?:ing)?(?: now| today| by)?|enter(?: now| by)?|submit (?:an? )?(?:application|proposal|entry|entries|story)|entries? (?:are )?(?:open|accepted|closing|close|closes|closed)|submissions? (?:are )?(?:open|accepted|closing|close|closes|closed)|inscri[cç][oõ]es? abertas|abertas as inscri[cç][oõ]es|candidaturas? abertas|candidatar-se até|submiss[oõ]es? abertas|convocatoria abierta|(?:postulaciones|inscripciones) abiertas|appel (?:à|a) candidatures|candidatures? ouvertes?)\b/i;
  const sentences=String(text||'').split(/(?<=[.!?])\s+/);
  const pitchAction=/\b(?:accept(?:s|ing)? (?:freelance )?pitches|pitch us|send (?:us )?(?:your )?pitch|pitches (?:are )?(?:open|accepted))\b/i;
  return (noun.test(title||'')&&(action.test(text||'')||pitchAction.test(text||'')))||sentences.some(s=>noun.test(s)&&(action.test(s)||pitchAction.test(s)));
@@ -169,7 +169,7 @@ function review(c,asOf=new Date()){
  if(category==='opportunities'){
   const genericPage=genericOpportunityTitle.test(title.trim());
   const namedCall=raw.match(/\b(?:[A-Z][\w.’'&-]*\s+){1,8}(?:Fellowships?|Grants?|Awards?|Competitions?)\b(?:\s+for(?:\s+[A-Z][\w.’'&-]*){1,5})?/u)?.[0]||null;
-  const callTitle=namedCall|| (genericPage?String(a.pageDescription||c.title||title):title);
+  const callTitle=genericPage?(namedCall||String(a.pageDescription||c.title||title)):title;
   const editorialScope=/\b(?:journalis\w*|jornalismo|jornalistas?|periodis\w*|reporting|reporters?|newsrooms?|photojournal\w*|documentary|storymaps|geospatial story|data visuali\w*|visual storytelling)\b/i.test(title+' '+String(a.pageDescription||'')+' '+String(a.evidenceText||''));
   if(!editorialScope)missing.push('escopo jornalístico ausente no título e descrição da chamada');
   const verifiedOpportunityEvidence=c.verificationStatus==='official-web-search' &&
@@ -213,10 +213,11 @@ function review(c,asOf=new Date()){
    ||datasetFormatPattern.test(text)||(a.resourceLinks||[]).some(x=>fileFormat.test(String(x.url||'')));
   const temporalMetadata=[d?.temporalCoverage,d?.temporalResolution].some(value=>cleanDatasetValue(value));
   const spatialMetadata=[d?.spatialCoverage,d?.spatialResolution].some(value=>cleanDatasetValue(value));
-  const temporalText=/\b(?:from|between|cover(?:s|ing)?|data for|records? for|observations? for|indicators? for|period|annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria|cobre|abrange|dados de)\b[^.!?]{0,120}\b(?:19|20)\d{2}\b/i.test(text)
-   ||/\b(?:19|20)\d{2}\s*[-–—/]\s*(?:19|20)\d{2}\b/i.test(text)
-   ||/\b(?:annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria)\b[^.!?]{0,60}\b(?:data|observations?|records?|indicators?|statistics|dados|registros|indicadores)\b/i.test(text);
-  const spatialText=/\b(?:municipal|citywide|countywide|statewide|national|country(?:-level)?|global|worldwide|in (?:Brazil|Brasil|Bahia|Salvador)|munic[ií]pio|municipal|estadual|nacional|mundial|global|em (?:Brasil|Bahia|Salvador)|cobre|abrange)\b/i.test(text);
+  const coverageText=d?.name||d?.description||d?.distribution?String(d?.description||a.pageDescription||'').toLowerCase():text;
+  const temporalText=/\b(?:from|between|cover(?:s|ing)?|data for|records? for|observations? for|indicators? for|period|annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria|cobre|abrange|dados de)\b[^.!?]{0,120}\b(?:19|20)\d{2}\b/i.test(coverageText)
+   ||/\b(?:19|20)\d{2}\s*[-–—/]\s*(?:19|20)\d{2}\b/i.test(coverageText)
+   ||/\b(?:annual|annually|monthly|quarterly|daily|anual|mensal|trimestral|di[aá]ria)\b[^.!?]{0,60}\b(?:data|observations?|records?|indicators?|statistics|dados|registros|indicadores)\b/i.test(coverageText);
+  const spatialText=/\b(?:municipal|citywide|countywide|statewide|national|country(?:-level)?|global|worldwide|in (?:Brazil|Brasil|Bahia|Salvador)|munic[ií]pio|municipal|estadual|nacional|mundial|global|em (?:Brasil|Bahia|Salvador)|cobre|abrange)\b/i.test(coverageText);
   checks.coverage=temporalMetadata||spatialMetadata||temporalText||spatialText;
   checks.format=checks.format||checks.webAccess;
   checks.license=!!(d?.license)||/(license|licen[çc]a|cc by|cc0|public domain|terms of use)/i.test(text);
