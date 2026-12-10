@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T01:35:44.430Z",
+  "updatedAt": "2026-12-10T04:28:53.635Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -57201,7 +57201,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -57540,7 +57540,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -57800,7 +57800,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -58944,7 +58944,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -59135,7 +59135,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -60389,7 +60389,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -60652,7 +60652,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -61380,7 +61380,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -61445,7 +61445,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -62902,7 +62902,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -64810,7 +64810,7 @@
       },
       "firstSeen": "2026-11-10T20:44:59.238Z",
       "lastSeen": "2026-12-04T03:27:16.327Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -67402,68 +67402,50 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-09T04:10:49.507Z",
+        "checkedAt": "2026-12-10T04:28:08.270Z",
         "httpStatus": 200,
-        "finalUrl": "https://github.com/documentedny-com/tiktok-content-reupload-tracker",
+        "finalUrl": "https://docs.github.com/en",
         "contentType": "text/html; charset=utf-8",
-        "pageTitle": "GitHub - documentedny-com/tiktok-content-reupload-tracker: Tools to track re-uploaded TikTok content, used in Documented&#39;s TikTok series",
-        "pageDescription": "Tools to track re-uploaded TikTok content, used in Documented&#39;s TikTok series - documentedny-com/tiktok-content-reupload-tracker",
-        "evidenceText": "GitHub - documentedny-com/tiktok-content-reupload-tracker: Tools to track re-uploaded TikTok content, used in Documented's TikTok series · GitHub Skip to content You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert main Branches Tags Go to file Code Open more actions menu Latest commit History 2 Commits 2 Commits Folders and files Name Name Last commit message Last commit date notebooks notebooks raw raw sample_output sample_output .gitattributes .gitattributes .gitignore .gitignore LICENSE LICENSE README.md README.md requirements.txt requirements.txt View all files Repository files navigation TikTok Content Reupload Tracker This repository contains a TikTok re-upload analysis pipeline. Given a list of TikTok video URLs, the pipeline downloads the videos, transcribes their audio, translates any non-English transcripts to English, and then clusters the transcripts to identify groups of videos that share the same (or near-identical) spoken content — a signal that the same clip has been re-uploaded across multiple accounts or at different times. An optional pre-step is included to convert TikTok account export data (such as a particular account's watch history) into a CSV that can be used as the input for this pipeline. Input data The main pipeline reads from a CSV in raw/ where each row represents one TikTok video and includes, at minimum, a link column with a full TikTok URL. See raw/sample_video_list.csv as an example. Pipeline overview The notebooks run in order: 00 (Optional) — Convert watch history JSON to CSV notebooks/00-watch-history-to-csv.ipynb Converts TikTok account export JSON into a flat CSV using snake_case headers. It reads Your Activity -> Watch History -> VideoList (or Video List ) and writes raw/watch_history.csv . If you use this output as input for Step 01, make sure to change the name of ORIGINAL_VIDEO_LIST_FILE . 01 — Download videos notebooks/01-scrape.ipynb Reads the metadata CSV and filters to the months you specify, then downloads each video as an mp4 file using yt-dlp . An archive file tracks which videos have already been downloaded so re-running the notebook never downloads the same video twice. 02 — Transcribe audio notebooks/02-transcribe.ipynb Scans the video folder for mp4/mov/mkv/webm/mp3/wav/m4a/aac files and transcribes each one using faster-whisper (an optimised implementation of OpenAI Whisper). Audio is extracted to a cache folder so repeated runs skip re-extraction. Transcription runs in parallel threads and checkpoints results to CSV every SAVE_EVERY files so progress is not lost if the process is interrupted. The detected language of each video is saved alongside the transcript. 03 — Translate transcriptions notebooks/03-translate.ipynb Reads the transcriptions CSV and translates any non-English transcripts to English using Google Translate (via the deep-translator library). English transcripts are passed through unchanged. The notebook retries failed translations once and saves progress every SAVE_EVERY rows. After translation, the transcripts are merged with the original video metadata and saved as a combined CSV. 04 — Cluster by content similarity notebooks/04-cluster.ipynb Groups videos whose transcripts contain the same (or very similar) spoken content. Two similarity signals are combined: Semantic similarity — sentence embeddings from all-MiniLM-L6-v2 are compared with cosine similarity to catch paraphrased or near-identical speech. Containment similarity — detects cases where one transcript is a verbatim substring of another (e.g. a clipped re-upload of a longer original video). The combined distance matrix is fed into DBSCAN so that clusters form automatically without needing to specify the number of groups in advance. Videos that don't match any cluster are labelled as noise ( cluster_id = -1 ) and excluded from the output. Outputs File Description output/videofiles-extracted/ Downloaded mp4 video files, named by TikTok video ID output/videofiles-extracted/downloaded-list.txt yt-dlp archive file used to prevent duplicate downloads output/videofiles-extracted/*.info.json Per-video yt-dlp metadata sidecar JSON files output/videofiles-extracted/video_metadata.csv Consolidated metadata table from sidecar JSON files (author, date, engagement, etc.) output/audio-cache/ Extracted WAV audio files cached during transcription output/transcriptions.csv Raw transcription text and detected language for each video output/transcriptions_translated.csv Transcriptions with an added transcript_en column containing English translations output/transcriptions_and_translations.csv Translations merged with original video metadata output/cluster_summary.csv One row per cluster: cluster ID, number of videos in the cluster, and an example transcript output/clustered_translations.csv Full video metadata with cluster assignments (noise videos excluded) Running the pipeline Requirements Python 3.10+ The Python libraries listed in requirements.txt Setup pip install -r requirements.txt The transcription step also requires the ffmpeg system dependency. Follow the installation instructions in the ffmpeg install guide . Open the notebooks in order and run all cells: Optional: notebooks/00-watch-history-to-csv.ipynb notebooks/01-scrape.ipynb notebooks/02-transcribe.ipynb notebooks/03-translate.ipynb notebooks/04-cluster.ipynb Each notebook has a configuration block near the top — adjust the paths and parameters there before running. For Google Colab, each notebook includes commented-out lines for mounting Google Drive and installing dependencies inline. Known Issues & Troubleshooting Scraping videos directly from TikTok can be temperamental Rate limiting, behavioral tracking, and network connectivity issues, among other things can interfere with the scraping process and leave you with missing extraction videos or, in some cases, just missing audio. The Fix: Our script keeps a record of each video you download so you can run the scraper in batches, reducing volatility. Running the script in notebooks/02-transcribe.ipynb can help you spot videos with missing audio in case you want to try scraping those again, too. Google Translator services may shut you out While running notebooks/03-translate.ipynb , the script may return a HTTP 429 (Too Many Requests) and HTTP 403 (Forbidden) error when trying to make requests to Google Translate. This can sometimes happen when Google's automated anti-abuse systems detect high-frequency automated queries. The Fix: The deep-translator library to allow you to easily swap in a different translation service if Google Translate is not working properly or doesn’t meet your standards. Contributing If you do something cool and impactful with our code or otherwise want to contribute to this project, let us know! Drop us a line at sam.rabiyah@documentedny.com and lam.vo@documentedny.com . Licensing All code in this repository is available under the MIT License . The data files in the sample_output/ directory are available under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. All files in the raw/ directory are released into the public domain. About Tools to track re-uploaded TikTok content, used in Documented's TikTok series Resources Readme MIT license Activity Custom properties Stars 6 stars Watchers 0 watching Forks 0 forks Report repository Releases Packages Contributors Languages You can’t perform that action at this time.",
+        "pageTitle": "GitHub.com Help Documentation",
+        "pageDescription": "Get started, troubleshoot, and make the most of GitHub. Documentation for new users, developers, administrators, and all of GitHub's products.",
+        "evidenceText": "GitHub Docs Skip to main content Skip to content GitHub Docs Help for wherever you are on your GitHub journey. Search for anything... / All docs Get started Get started Migrations Account and profile Subscriptions & notifications Authentication Billing and payments Site policy Collaborative coding Codespaces Repositories Pull requests GitHub Discussions Integrations GitHub Copilot GitHub Copilot Plans Copilot cloud agent Tutorials GitHub Copilot Cookbook Customization library Copilot CLI CI/CD and DevOps GitHub Actions GitHub Packages GitHub Pages Security and code quality Security and code quality Secure your secrets Find and fix code vulnerabilities Secure your supply chain Maintain quality code Secure at scale Client apps GitHub CLI GitHub Mobile GitHub Desktop Project management GitHub Issues Projects Search on GitHub Enterprise and teams Organizations Secure at scale Enterprise onboarding Enterprise administrators Developers Apps REST API GraphQL API Webhooks Community Building communities GitHub Sponsors GitHub Education GitHub for Nonprofits GitHub Support Contribute to GitHub Docs More docs CodeQL query writing Electron npm GitHub Well-Architected",
         "structuredData": [],
-        "tabularData": [
-          {
-            "rows": 10,
-            "columns": 4
-          },
-          {
-            "rows": 11,
-            "columns": 2
-          }
-        ],
+        "structuredEvidence": {
+          "url": "https://docs.github.com/en",
+          "title": "GitHub.com Help Documentation",
+          "description": "Get started, troubleshoot, and make the most of GitHub. Documentation for new users, developers, administrators, and all of GitHub's products.",
+          "organization": "GitHub Docs",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
+        "tabularData": [],
         "resourceLinks": [
           {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/raw/sample_video_list.csv",
-            "label": "raw/sample_video_list.csv"
+            "url": "https://docs.github.com/en/rest",
+            "label": "REST API"
           },
           {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/notebooks/00-watch-history-to-csv.ipynb",
-            "label": "notebooks/00-watch-history-to-csv.ipynb"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/videofiles-extracted/downloaded-list.txt",
-            "label": "output/videofiles-extracted/downloaded-list.txt"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/videofiles-extracted",
-            "label": "output/videofiles-extracted/*.info.json"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/videofiles-extracted/video_metadata.csv",
-            "label": "output/videofiles-extracted/video_metadata.csv"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/transcriptions.csv",
-            "label": "output/transcriptions.csv"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/transcriptions_translated.csv",
-            "label": "output/transcriptions_translated.csv"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/transcriptions_and_translations.csv",
-            "label": "output/transcriptions_and_translations.csv"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/cluster_summary.csv",
-            "label": "output/cluster_summary.csv"
-          },
-          {
-            "url": "https://github.com/documentedny-com/tiktok-content-reupload-tracker/blob/main/sample_output/clustered_translations.csv",
-            "label": "output/clustered_translations.csv"
+            "url": "https://docs.github.com/en/graphql",
+            "label": "GraphQL API"
           }
         ],
+        "sourceResolution": {
+          "discoveryUrl": "https://github.com/documentedny-com/tiktok-content-reupload-tracker",
+          "primaryUrl": "https://docs.github.com/en",
+          "primaryFinalUrl": "https://docs.github.com/en",
+          "kind": "tools"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       }
     },
     {
@@ -86378,18 +86360,61 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: magazine GEO (https://www.geo.fr). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:52:14.378Z",
+        "checkedAt": "2026-12-10T04:28:08.771Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUY1bkxJclVkanlnTDVBcGhTZXExbXVIblBnWHRsMEhpRTVlZV9TUVlBZmdOVUJoQU1ITVpqM002U3F2X1RucFNpUnNuMUE3T1VjbWhzbmRmWEpfcmFBdmxKbGE3bUpnTW96RHg4SUxBUjkzR3ZadFZZMGVMSEdmWURXV3dmdGF6WXc?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "Comment participer à la Bourse GEO du jeune reporter 2025? - magazine GEO",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: magazine GEO (https://www.geo.fr). The exact article URL was not resolved; this is not verification.",
-        "structuredData": [],
+        "finalUrl": "https://www.geo.fr/voyage/comment-participer-bourse-geo-jeune-reporter-2025-202266",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "Comment participer à la Bourse GEO du jeune reporter 2025?",
+        "pageDescription": "Reconnu pour l'excellence de son journalisme de terrain depuis 45 ans, GEO soutient depuis sept ans, au travers de ce concours, la nouvelle génération de journalistes-reporters et photojournalistes. Le lauréat verra son travail publié grâce à un financement de son reportage et à un encadrement par la rédaction du magazine.",
+        "evidenceText": "Comment participer à la Bourse GEO du jeune reporter 2025? - Geo.fr Aller au contenu DOSSIER : BOURSE GEO DU JEUNE REPORTER Comment participer à la Bourse GEO du jeune reporter 2025? Reconnu pour l'excellence de son journalisme de terrain depuis 45 ans, GEO soutient depuis sept ans, au travers de ce concours, la nouvelle génération de journalistes-reporters et photojournalistes. Le lauréat verra son travail publié grâce à un financement de son reportage et à un encadrement par la rédaction du magazine. Vidéo GEO France - Tout savoir sur la Bourse GEO du jeune reporter Le gagnant pourra réaliser un reportage qui sera publié dans GEO. © Pixabay Par La rédaction Mis à jour le 3 janvier 2025 à 15h49. Initialement publié le 30 octobre 2024. Lecture : 2 min Lire plus tard Sauvegardé Partager Facebook Pinterest X (ex Twitter) Linkedin Copier le lien Ajouter GEO France à vos sources préférées Qu’est-ce que la bourse GEO ? Concours de journalisme et de photojournalisme, la Bourse GEO s’adresse à de jeunes talents âgés de 18 à 30 ans. À compter du 30 octobre 2024 et jusqu'au 17 janvier 2025, les participants peuvent soumettre leur dossier de candidature – un curriculum vitae accompagné d’une lettre de motivation et du synopsis détaillé d’un projet de reportage (accompagné d'un portfolio dans le cas d'un photographe) à la rédaction de GEO, via la page Bourse GEO . Le jury - qui rassemble la rédaction en chef et des représentants de la rédaction de GEO, ainsi que deux grands reporters de renom - étudiera début février les projets qui entrent dans la ligne éditoriale du titre. C’est-à-dire traitant notamment de la découverte de nouveaux territoires, de préservation de l’environnement et de la biodiversité, des différentes cultures et sociétés, et sont le plus à même d’enrichir les lecteurs... Le projet qui remporte le plus de voix remporte la Bourse. La Bourse GEO, une chance unique pour un jeune reporter Le gagnant remporte un financement de 5000 euros lui permettant de réaliser son reportage et de se rémunérer pour ce travail. La rédaction de GEO lui adjoint un coéquipier journaliste ou photographe (selon le besoin) expérimenté, en vue d’une publication du sujet dans le magazine et sur le site web de GEO. Avant de partir sur le terrain, le lauréat bénéficie d'un mentorat de la rédaction, afin de l’aider à mieux adapter son travail à l’écriture magazine et en particulier à celle de GEO, assorti de conseils concrets sur l’organisation et la logistique du reportage. À tout moment, il peut solliciter l’assistance d’un chef de service aguerri de la rédaction, qui suit le projet de bout en bout, comme le fait GEO avec ses collaborateurs pigistes. Durant la réalisation du reportage, le lauréat profite aussi d’une assurance fournie par Prisma Media. Les 7 étapes à suivre pour participer à la Bourse GEO 1. Soumettre votre projet à la rédaction de GEO, sous forme d'un dossier de candidature comportant : 1 CV (1 page maximum) 1 lettre de motivation (1 page maximum) 1 synopsis détaillé du sujet 2. Les sujets qui seront examinés par le comité de sélection sont tous ceux qui entrent dans le territoire habituel de GEO : découverte de nouveaux territoires, environnement, peuples et sociétés, géopolitique... et se prêtent à une narration en photos aussi bien qu'en texte (situations visuelles envisagées à inclure dans le projet). 3. Une fois les dossiers reçus, le comité de sélection, dirigé par la rédaction en chef de GEO, effectuera un premier tri sur la base des dossiers. Parmi ceux qui seront les mieux notés, le comité de sélection retiendra les projets qui conviennent le mieux à la ligne éditoriale de GEO et à l'information de ses lecteurs. Ceux-ci seront proposés par la suite au jury, qui choisira le meilleur. 4. Le gagnant sera invité à réaliser des briefings avec la rédaction avant de se lancer dans l'exécution de son projet. Il travaillera son angle avec un chef de service de GEO et/ou le service photo. Il pourra aussi bénéficier de l'expérience du terrain d'un reporter aguerri aux méthodes et aux conditions de travail de GEO. À son retour, il participera à un \"debrief\" avant de se lancer dans la rédaction de son article ou dans son travail d'editing photo. 5. Les candidatures peuvent nous parvenir jusqu'au 17 janvier 2025 à 23h59. Elles doivent être déposées via ce formulaire . 6. Le nom du vainqueur sera annoncé dans notre numéro d'avril 2025. 7. La production du sujet sur le terrain se déroulera au cours de l'année 2025. Le sujet sera publié dans GEO dans les mois qui suivront le reportage. Les dates clés de la Bourse GEO : 30 octobre 2024 : lancement de l’appel à candidatures 17 janvier 2025 : date limite d’envoi des dossiers Février 2025 : délibération du jury composé d’une partie de la rédaction GEO et de grands reporters. Avril 2025 : Remise du prix au gagnant et publication du GEO d’avril annonçant le nom du ou de la gagnant(e). Au cours des mois qui suivent : préparation du reportage avec la rédaction de GEO, réalisation du sujet sur le terrain puis publication dès que possible. Pour participer, ça se passe sur l' espace dédié à la Bourse GEO Thèmes associés photo grand reportage reportage Outbrain Plongez dans le sujet photo Bourse GEO du jeune reporter : qui est Emma Belmonte, lauréate de l'édition 2024 ? Le jury de la Bourse GEO du jeune reporter, créée en 2019 à l’occasion des 40 ans de notre magazine et dotée de 5 000 euros en vue de transmettre aux générations qui nous suivent notre passion et notre savoir-faire dans le grand reportage, a désigné le dossier gagnant pour 2024. concours photo L'Œil du climat, le concours photo de Météo-France et GEO: à vos candidatures pour participer à l'édition 2026 concours Les résultats de la bourse GEO du jeune reporter Allez + loin concours photo Concours photo l'Œil du climat, avec Météo-France : les candidatures sont ouvertes pour l'édition 2024 ! grand reportage Bourse GEO du jeune reporter : rencontre avec Olorin Maquindus, lauréat de l'édition 2023 concours photo L'Œil du climat, le concours photo de Météo-France et GEO: à vos candidatures pour participer à l'édition 2025 Voyage Bourse du jeune reporter : les délibérations du jury photo Photojournalisme : les photos gagnantes du concours World Press Photo 2024 concours photo L'Œil du Climat: les photos gagnantes de l'édition 2024 du concours organisé par Météo France et GEO Tintin Un article de GEO sacré \"meilleur reportage\" de 2020 Tourisme Pérou, Écosse… Ces 25 destinations sont à découvrir absolument en 2027 selon le National Geographic Noël Et si, pour Noël, vous offriez un abonnement au magazine GEO à vos proches ? photo Voici les photos hilarantes du Nikon Comedy Photography Awards 2025 photo Travel Photographer of the Year: Découvrez les plus belles photos de l'édition 2024 du concours photo Les magnifiques clichés gagnants du \"Wildlife Photographer of the Year\" 2024 photo Découvrez les clichés gagnants de l'Underwater Photographer of the Year 2025 photo Les clichés hilarants des finalistes du \"Comedy Wildlife Photography Award\" de 2024 nature Le magazine GEO, 45 ans de reportages engagés Outbrain Connexion à Prisma Connect Fermer Logo",
+        "structuredData": [
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "NewsArticle",
+            "description": "Reconnu pour l'excellence de son journalisme de terrain depuis 45 ans, GEO soutient depuis sept ans, au travers de ce concours, la nouvelle génération de journalistes-reporters et photojournalistes. Le lauréat verra son travail publié grâce à un financement de son reportage et à un encadrement par la rédaction du magazine.",
+            "url": "https://www.geo.fr/voyage/comment-participer-bourse-geo-jeune-reporter-2025-202266",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Geo.fr",
+              "url": "https://www.geo.fr"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "La rédaction"
+            },
+            "datePublished": "2024-10-30T08:44:19+00:00",
+            "dateModified": "2025-01-03T14:49:22+00:00"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://www.geo.fr/voyage/comment-participer-bourse-geo-jeune-reporter-2025-202266",
+          "title": "Comment participer à la Bourse GEO du jeune reporter 2025?",
+          "description": "Reconnu pour l'excellence de son journalisme de terrain depuis 45 ans, GEO soutient depuis sept ans, au travers de ce concours, la nouvelle génération de journalistes-reporters et photojournalistes. Le lauréat verra son travail publié grâce à un financement de son reportage et à un encadrement par la rédaction du magazine.",
+          "organization": "Geo.fr",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": "NewsArticle",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUY1bkxJclVkanlnTDVBcGhTZXExbXVIblBnWHRsMEhpRTVlZV9TUVlBZmdOVUJoQU1ITVpqM002U3F2X1RucFNpUnNuMUE3T1VjbWhzbmRmWEpfcmFBdmxKbGE3bUpnTW96RHg4SUxBUjkzR3ZadFZZMGVMSEdmWURXV3dmdGF6WXc",
+          "primaryUrl": "https://www.geo.fr/voyage/comment-participer-bourse-geo-jeune-reporter-2025-202266",
+          "primaryFinalUrl": "https://www.geo.fr/voyage/comment-participer-bourse-geo-jeune-reporter-2025-202266",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
@@ -86440,18 +86465,41 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: International Journalists' Network (https://ijnet.org). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:52:14.378Z",
+        "checkedAt": "2026-12-10T04:28:08.371Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbVlUdi1tTWhIUU9nUXk2RW40WEZyMmw4YlI5SkN4NkdMaEpMUmpvVGFBS0xVbDBESjlDZmwyTWdCV2dtaVp0VXlOZWdwOENpXzNzVGRDY2Y5dl9PNUZuVXk3V0V6cXlwckU4NGRwNDI1SDZZR0hmeUxBakdQLW9ISmdBN3h2ZVdQSlo2Yk43U0lGSk1ZRzJZT0lmQ2gzTDdNYUpjZ2VIalo0TElaVVhSMEhaMA?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "Appel à candidatures pour des bourses de reportage du Centre Pulitzer [Monde] - International Journalists' Network",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: International Journalists' Network (https://ijnet.org). The exact article URL was not resolved; this is not verification.",
+        "finalUrl": "https://ijnet.org/fr/opportunity/appel-%C3%A0-candidatures-pour-des-bourses-de-reportage-du-centre-pulitzer-monde",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "Appel à candidatures pour des bourses de reportage du Centre Pulitzer [Monde]",
+        "pageDescription": "Les journalistes étudiants sont invités à concourir pour une bourse de reportage en soumettant des propositions axées sur l'égalité des sexes, la justice ou la science climatique. Le Centre Pulitzer accepte les candidatures pour des bourses sur l'égalité des sexes, la justice et la science climatique, respectivement. Le Centre Pulitzer sensibilise l'opinion publique aux problèmes mondiaux non couverts par les médias, en soutenant directement le journalisme de qualité sur toutes les plateformes médiatiques.",
+        "evidenceText": "Appel à candidatures pour des bourses de reportage du Centre Pulitzer [Monde] | Réseau international des journalistes Skip to main content Un projet porté par Français Toggle Dropdown Français English Español Português 简体中文 عربى Русский فارسی Appel à candidatures pour des bourses de reportage du Centre Pulitzer [Monde] Posted on 16 nov 2022 dans Sujets spécialisés Les journalistes étudiants sont invités à concourir pour une bourse de reportage en soumettant des propositions axées sur l'égalité des sexes, la justice ou la science climatique. Le Centre Pulitzer accepte les candidatures pour des bourses sur l'égalité des sexes, la justice et la science climatique, respectivement. Le Centre Pulitzer sensibilise l'opinion publique aux problèmes mondiaux non couverts par les médias, en soutenant directement le journalisme de qualité sur toutes les plateformes médiatiques. Les lauréats bénéficieront d'un mentorat de la part du personnel du Centre Pulitzer et d'autres bénéficiaires de bourses, d'un réseau de reporters et de rédacteurs professionnels, et participeront à des ateliers visant à développer le journalisme, virtuellement ou en personne, si possible. Les lauréats de la bourse recevront une allocation de 3 000 dollars US. Ils seront conviés à l'événement annuel du Centre Pulitzer, le Washington Weekend qui se tient à Washington D.C. La date limite est le jeudi 1 er décembre. En savoir plus et déposer une candidature Retrouvez sur IJNet tous les conseils , toutes les tendances et annonces de formation pour les journalistes en huit langues . Abonnez-vous à notre newsletter hebdomadaire ici : S'inscrire",
         "structuredData": [],
+        "structuredEvidence": {
+          "url": "https://ijnet.org/fr/opportunity/appel-%C3%A0-candidatures-pour-des-bourses-de-reportage-du-centre-pulitzer-monde",
+          "title": "Appel à candidatures pour des bourses de reportage du Centre Pulitzer [Monde]",
+          "description": "Les journalistes étudiants sont invités à concourir pour une bourse de reportage en soumettant des propositions axées sur l'égalité des sexes, la justice ou la science climatique. Le Centre Pulitzer accepte les candidatures pour des bourses sur l'égalité des sexes, la justice et la science climatique, respectivement. Le Centre Pulitzer sensibilise l'opinion publique aux problèmes mondiaux non couverts par les médias, en soutenant directement le journalisme de qualité sur toutes les plateformes médiatiques.",
+          "organization": "Réseau international des journalistes",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbVlUdi1tTWhIUU9nUXk2RW40WEZyMmw4YlI5SkN4NkdMaEpMUmpvVGFBS0xVbDBESjlDZmwyTWdCV2dtaVp0VXlOZWdwOENpXzNzVGRDY2Y5dl9PNUZuVXk3V0V6cXlwckU4NGRwNDI1SDZZR0hmeUxBakdQLW9ISmdBN3h2ZVdQSlo2Yk43U0lGSk1ZRzJZT0lmQ2gzTDdNYUpjZ2VIalo0TElaVVhSMEhaMA",
+          "primaryUrl": "https://ijnet.org/fr/opportunity/appel-%C3%A0-candidatures-pour-des-bourses-de-reportage-du-centre-pulitzer-monde",
+          "primaryFinalUrl": "https://ijnet.org/fr/opportunity/appel-%C3%A0-candidatures-pour-des-bourses-de-reportage-du-centre-pulitzer-monde",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
@@ -86622,18 +86670,70 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: Bogota.gov.co (https://bogota.gov.co). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:15:35.285Z",
+        "checkedAt": "2026-12-10T04:28:08.792Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmphY3VRZ0tOcngxNGR3dzVQQnRDUk8wLU9qMWJkcTlDZU5TeWVXUmhMTGwwdFowMEhhd1hKR2E4emN4bWdRQjMtX01PQmlvSDNXazFrLUpvMHlHOWVYOVFpMkk0MmhFTzVLa19yYzNkd21odkRhamJGMkJ4SHdGQnVRM0lWTHJIbFpWRHVteEhMeVRkNS1ERVh2TXFIYjlSUVhjb1R6SFFLSVl0R0dPVThB?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad - Bogota.gov.co",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: Bogota.gov.co (https://bogota.gov.co). The exact article URL was not resolved; this is not verification.",
-        "structuredData": [],
+        "finalUrl": "https://bogota.gov.co/boletin-oferta-internacional/biodiversity-media-grants-2026-financiamiento-para-periodismo",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad",
+        "pageDescription": "Biodiversity Media Grants – Earth Journalism Network Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad Fecha de fin: Sáb, 28/03/2026 - 12:00 Categoría: Subvenciones Dirigida a: Comunidad La biodiversidad sostiene la vida en el planeta, pero muchas de sus historias siguen sin contarse. Fortalecer el periodismo ambiental es clave para que la ciudadanía comprenda los desafíos que enfrenta la naturaleza y las soluciones que ya están en marcha. Nombre de la oferta: Biodiversity Media Grants 2026 Institución responsable: Earth Journalism Network (EJN) – Internews Fecha de cierre: 28 de marzo de 2026 Categoría: Subvención Público: Esta convocatoria está dirigida a organizaciones de medios, redes de periodistas, instituciones académicas, organizaciones de la sociedad civil y escuelas de periodismo en países de ingresos bajos y medios. Para equipos y organizaciones que desde Bogotá trabajan en comunicación, periodismo o investigación ambiental, esta es una oportunidad para fortalecer la cobertura de temas clave para el planeta, conectando el talento local con redes internacionales a través de #BogotáInternacional . Detalles: A través de su Biodiversity ",
+        "evidenceText": "Biodiversity Media Grants 2026: financiamiento para periodismo | Bogota.gov.co 9 Diciembre Clima en Bogotá Inicio boletin oferta internacional Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad Biodiversity Media Grants – Earth Journalism Network La biodiversidad sostiene la vida en el planeta, pero muchas de sus historias siguen sin contarse. Fortalecer el periodismo ambiental es clave para que la ciudadanía comprenda los desafíos que enfrenta la naturaleza y las soluciones que ya están en marcha. Nombre de la oferta: Biodiversity Media Grants 2026 Institución responsable: Earth Journalism Network (EJN) – Internews Fecha de cierre: 28 de marzo de 2026 Categoría: Subvención Público: Esta convocatoria está dirigida a organizaciones de medios, redes de periodistas, instituciones académicas, organizaciones de la sociedad civil y escuelas de periodismo en países de ingresos bajos y medios. Para equipos y organizaciones que desde Bogotá trabajan en comunicación, periodismo o investigación ambiental, esta es una oportunidad para fortalecer la cobertura de temas clave para el planeta, conectando el talento local con redes internacionales a través de #BogotáInternacional . Detalles: A través de su Biodiversity Media Initiative, Earth Journalism Network busca fortalecer la calidad y la cantidad de historias sobre biodiversidad en los medios. La convocatoria apoya proyectos que aumenten la comprensión pública sobre las amenazas que enfrenta la biodiversidad y las soluciones para protegerla. Desde el #BoletindeOfertaInternacional , esta oportunidad se comparte para que organizaciones de Bogotá puedan desarrollar investigaciones periodísticas, series de contenidos, proyectos colaborativos o iniciativas de formación que fortalezcan el periodismo ambiental. Beneficios: Las organizaciones seleccionadas podrán recibir subvenciones entre 10.000 y 12.000 euros para desarrollar proyectos periodísticos sobre biodiversidad. Además del financiamiento, los equipos contarán con acompañamiento de mentores expertos durante el desarrollo de su proyecto, fortaleciendo sus capacidades para producir historias de alto impacto que contribuyan al debate público sobre la conservación de la naturaleza. Requisitos: Las propuestas deben presentar un proyecto periodístico sólido que contribuya a mejorar la cobertura sobre biodiversidad y conservación. Los proyectos pueden incluir investigaciones periodísticas, series multimedia, iniciativas de formación para periodistas o herramientas innovadoras que fortalezcan la producción y difusión de información ambiental. Las solicitudes deben presentarse en inglés y deben incluir un presupuesto detallado para la ejecución del proyecto. URL oficial de la oferta: Biodiversity Media Grants 2026 En el marco de #BogotáMiCiudadMiCasa , esta convocatoria demuestra que el conocimiento y las historias que nacen en la ciudad también pueden contribuir a los debates globales sobre la protección de la naturaleza. Porque cuando el periodismo conecta comunidades, conocimiento y acción, #AquíSíPasa . Este contenido fue creado a partir de la información proporcionada y difundida por Earth Journalism Network https://earthjournalism.net/ . El artículo fue curado por un o una periodista de la Consejeria de Relaciones Internacionales. Si tienes alguna sugerencia, observación o necesitas más información sobre la nota publicada, puedes hacerlo a través de los canales de atención a la ciudadanía de la entidad mencionada o en Bogotá te Escucha: https://bogota.gov.co/sdqs/. COMPARTE: Subscríbete a nuestro boletín Recibe las últimas ofertas internacionales directamente en tu correo electrónico. Nombre y apellido Correo electrónico Está de acuerdo con la Política de confidencialidad y términos de uso Pol&iacute;tica de confidencialidad y t&eacute;rminos de uso Enviar Política de confidencialidad y términos de uso ¿Tienes algún comentario sobre este contenido? Sí, comentar aquí ❯ Formulario Comentarios Contenidos y Errores Técnicos Nombre Nombre Correo electrónico Tipo de comentario - Seleccionar - Contenido Funcionamiento Mensaje Enviar",
+        "structuredData": [
+          {
+            "@type": "Article",
+            "name": "Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad",
+            "publisher": {
+              "@type": "Organization",
+              "name": "fcharker.",
+              "url": "https://bogota.gov.co/usuarioportalweb/4877"
+            },
+            "author": {
+              "@type": "Organization",
+              "name": "fcharker",
+              "url": "https://bogota.gov.co/usuarioportalweb/4877"
+            },
+            "datePublished": "2026-03-09T16:33:50-0500",
+            "dateModified": "2026-03-09T16:33:50-0500"
+          },
+          {
+            "@type": "Event",
+            "name": "Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad",
+            "url": "https://bogota.gov.co/boletin-oferta-internacional/biodiversity-media-grants-2026-financiamiento-para-periodismo",
+            "startDate": "2026-03-09T16:33:50-0500",
+            "endDate": "2026-03-09T16:33:50-0500"
+          },
+          {
+            "@type": "ImageObject",
+            "name": "Periodismo ambiental sobre biodiversidad y conservación",
+            "url": "https://bogota.gov.co/sites/default/files/2026-03/2026_BOI_0098.png"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://bogota.gov.co/boletin-oferta-internacional/biodiversity-media-grants-2026-financiamiento-para-periodismo",
+          "title": "Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad",
+          "description": "Biodiversity Media Grants – Earth Journalism Network Biodiversity Media Grants 2026: apoyo internacional para periodismo sobre biodiversidad Fecha de fin: Sáb, 28/03/2026 - 12:00 Categoría: Subvenciones Dirigida a: Comunidad La biodiversidad sostiene la vida en el planeta, pero muchas de sus historias siguen sin contarse. Fortalecer el periodismo ambiental es clave para que la ciudadanía comprenda los desafíos que enfrenta la naturaleza y las soluciones que ya están en marcha. Nombre de la oferta: Biodiversity Media Grants 2026 Institución responsable: Earth Journalism Network (EJN) – Internews Fecha de cierre: 28 de marzo de 2026 Categoría: Subvención Público: Esta convocatoria está dirigida a organizaciones de medios, redes de periodistas, instituciones académicas, organizaciones de la sociedad civil y escuelas de periodismo en países de ingresos bajos y medios. Para equipos y organizaciones que desde Bogotá trabajan en comunicación, periodismo o investigación ambiental, esta es una oportunidad para fortalecer la cobertura de temas clave para el planeta, conectando el talento local con redes internacionales a través de #BogotáInternacional . Detalles: A través de su Biodiversity ",
+          "organization": "fcharker.",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": "Article",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
         "tabularData": [],
         "resourceLinks": [],
-        "result": "weak_category_evidence",
-        "reason": "Metadados da página não confirmam a categoria opportunities."
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmphY3VRZ0tOcngxNGR3dzVQQnRDUk8wLU9qMWJkcTlDZU5TeWVXUmhMTGwwdFowMEhhd1hKR2E4emN4bWdRQjMtX01PQmlvSDNXazFrLUpvMHlHOWVYOVFpMkk0MmhFTzVLa19yYzNkd21odkRhamJGMkJ4SHdGQnVRM0lWTHJIbFpWRHVteEhMeVRkNS1ERVh2TXFIYjlSUVhjb1R6SFFLSVl0R0dPVThB",
+          "primaryUrl": "https://bogota.gov.co/boletin-oferta-internacional/biodiversity-media-grants-2026-financiamiento-para-periodismo",
+          "primaryFinalUrl": "https://bogota.gov.co/boletin-oferta-internacional/biodiversity-media-grants-2026-financiamiento-para-periodismo",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
+        "result": "needs_editorial_review",
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
@@ -86653,18 +86753,69 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: YOP L-FRII (https://yop.l-frii.com). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:52:14.378Z",
+        "checkedAt": "2026-12-10T04:28:08.719Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0U1S0hENWdzVjBqYURUd1ZIUTBWaDc5VnprOFpsYS12U2loSXNMOGVfTXNfRk0zVzFBeU01S2VwaXhxTDJ6V054ejNZQVFKWkhlTWRVLWppN1NmaTA2WjU5c3Nub0hINGF3TXV1MTVmelo4N0JadDNrSWxZOHBkc2tjMVZDSmVXZ3BjTGFNOXZUMGY5NHhiZVRHQmVqTUFpUU9NbDh3?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "États-Unis : ouverture du programme de bourses Knight Science en journalisme 2026 - YOP L-FRII",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: YOP L-FRII (https://yop.l-frii.com). The exact article URL was not resolved; this is not verification.",
-        "structuredData": [],
+        "finalUrl": "https://yop.l-frii.com/etats-unis-ouverture-du-programme-de-bourses-knight-science-en-journalisme-2026/",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "États-Unis : ouverture du programme de bourses Knight Science en journalisme 2026",
+        "pageDescription": "Chaque année, le programme Knight Science Journalisme du MIT propose des bourses d’études à 10 journalistes scientifiques du monde entier",
+        "evidenceText": "États-Unis : ouverture du programme de bourses Knight Science en journalisme 2026 - YOP L-FRII Aller au contenu Recherche Rechercher Rechercher Contenus à découvrir Formations & Concours Burkina Faso : la répartition des candidats aux concours directs 2026 disponible 10 déc. 2026 Bourses d'Études Sénégal : 60 bourses d’études complètes offertes en Chine pour 2026-2027 10 déc. 2026 Formations & Concours Burkina Faso / concours directs et professionnels inter-États 2027 : le dépôt des dossiers prolongé jusqu’au 14 décembre 10 déc. 2026 L'Actu France : elle reproche à son ancien collaborateur d’avoir divulgué les secrets de l’entreprise 10 déc. 2026 PUBLICITE PUBLICITE Chaque année, le programme Knight Science Journalisme du MIT propose des bourses d’études à 10 journalistes scientifiques du monde entier, leur offrant l’opportunité d’explorer la science, la technologie et l’art du journalisme ; de se concentrer sur une spécialité scientifique ; et d’apprendre dans certaines des meilleures universités de recherche au monde. Il est temps de poursuivre un projet passionné Pendant leur séjour à Cambridge, les boursiers mèneront un projet de recherche qui exploite de manière unique les ressources et les contacts dont ils disposent au MIT et dans la grande région de Boston. Le projet de recherche doit être lié au journalisme. D’anciens boursiers ont utilisé leur temps pour : mener des recherches et des reportages pour une série narrative ou narrative de longue durée ; développer des projets de reportage multimédia, vidéo et audio ; faire des recherches pour une proposition de livre ; et développer une connaissance approfondie d’un nouveau domaine scientifique, parmi d’autres projets de projet. Des réunions régulières sont organisées pour surveiller et aider aux projets. Les boursiers présentent officiellement leurs projets à la fin de l’année universitaire ; De nombreux projets sont publiés sous forme d’articles de magazines, de livres, de vidéos ou de podcasts après la fin de la bourse. Richesse de la programmation Le programme de bourses est divisé entre des activités organisées par l’équipe de journalisme de Knight Science et des activités autogérées. PUBLICITE Séminaires : Le temps des boursiers à Cambridge est enrichi par des séminaires réguliers animés par des chercheurs et professionnels des médias de premier plan. Sorties scolaires : KSJ organise chaque année plusieurs voyages vers des lieux d’intérêt particulier pour les journalistes scientifiques et technologiques. Parmi les destinations passées figurent l’Institut océanographique de Woods Hole et le Laboratoire de biologie marine à Woods Hole, MA, le Jackson Laboratory à Bar Harbor, ME, et la forêt de Harvard à Petersham, MA. Ateliers axés sur les compétences : Le nombre de canaux de storytelling ouverts aux journalistes se multiplie, et nous voulons que nos Fellows reviennent sur le marché du travail avec plus de compétences techniques qu’elles n’en avaient à leur arrivée. Chaque année, nous incluons quelques ateliers basés sur les compétences. Les ateliers précédents se sont concentrés sur la vidéo mobile, la photographie fixe, le montage numérique, le journalisme de données et le podcasting. Cursus : Les boursiers auditent des cours au MIT, à Harvard et dans d’autres collèges et universités de la région. Tant que les boursiers incluent un cours de sciences par semestre, ils ont une grande flexibilité pour choisir la suite de cours qu’ils souhaitent suivre. Les professeurs de ces cours doivent approuver la demande des boursiers pour auditer en auditeur. Le programme organise également des activités sociales — allant des fêtes de bienvenue aux célébrations de fêtes — afin de renforcer un sentiment de communauté. Les boursiers rapportent souvent que la vie à Cambridge et le sentiment de collégialité au sein de la promotion de bourses comptent parmi les aspects les plus gratifiants de l’année. Avantages Les boursiers reçoivent une allocation de 85 000 $ versée en versements sur 9,5 mois Une allocation de voyage et de logement était versée au début de la bourse Assurance santé de base pour chaque fellow et sa famille Qui est éligible ? Pour être éligible à une bourse KSJ, les candidats doivent remplir les critères suivants : Soyez journaliste à plein temps, que ce soit en équipe ou en freelance. Les scénaristes ou producteurs à temps partiel ne sont pas éligibles. Posséder au moins trois années consécutives d’expérience dans la couverture des reportages scientifiques, de santé, de technologie et d’environnement. Soyez reporters, écrivains, monteurs, producteurs, illustrateurs, cinéastes ou photojournalistes. Cela inclut le travail pour des journaux, des magazines, la télévision, la radio et les médias numériques. Les candidats ne doivent pas avoir complété une bourse de quatre mois ou plus durant les deux années précédant la demande de bourse Knight Science Journalism. Le programme est conçu pour reconnaître les journalistes du monde entier qui démontrent un haut niveau d’excellence professionnelle et d’accomplissement ainsi qu’un engagement à long terme envers leur métier. Les candidatures pour la promotion 2026-2027 ont ouvert le 15 novembre 2025 et se clôtureront le 9 janvier 2026. POSTULEZ DÈS MAINTENANT Mots-clés bourses Knight Science PUBLICITE À lire aussi Formations & Concours Burkina Faso : la répartition des candidats aux concours directs 2026 disponible 10 déc. 2026 Bourses d'Études Sénégal : 60 bourses d’études complètes offertes en Chine pour 2026-2027 10 déc. 2026 Formations & Concours Burkina Faso / concours directs et professionnels inter-États 2027 : le dépôt des dossiers prolongé jusqu’au 14 décembre 10 déc. 2026 L'Actu France : elle reproche à son ancien collaborateur d’avoir divulgué les secrets de l’entreprise 10 déc. 2026 Offres d'Emplois L’Entraide protestante suisse HEKS-EPER recrute pour ce poste – 09 décembre 2026 10 déc. 2026 PUBLICITE Autres Bourses d'Études Sénégal : 60 bourses d’études complètes offertes en Chine pour 2026-2027 10 déc. 2026 Bourses d’études au Cameroun : l’IFORD ouvre le concours pour 2027 9 déc. 2026 Bourses d’études en Chine 2027-2028 aux étudiants ivoiriens : les conditions 8 déc. 2026 Appel à candidatures : 12 bourses de Master de l’École Inter-États des Sciences et Médecine Vétérinaires (EISMV) 8 déc. 2026",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "États-Unis : ouverture du programme de bourses Knight Science en journalisme 2026 - YOP L-FRII",
+            "description": "Chaque année, le programme Knight Science Journalisme du MIT propose des bourses d’études à 10 journalistes scientifiques du monde entier",
+            "url": "https://yop.l-frii.com/etats-unis-ouverture-du-programme-de-bourses-knight-science-en-journalisme-2026/",
+            "datePublished": "2025-12-22T11:00:36+00:00",
+            "dateModified": "2025-12-22T11:01:01+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://yop.l-frii.com/wp-content/uploads/2025/12/Etats-Unis-ouverture-du-programme-de-bourses-Knight-Science-en-journalisme-2026.png",
+            "contentUrl": "https://yop.l-frii.com/wp-content/uploads/2025/12/Etats-Unis-ouverture-du-programme-de-bourses-Knight-Science-en-journalisme-2026.png"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "YOP L-FRII",
+            "description": "Le Média du Jeune Africain",
+            "url": "https://yop.l-frii.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "YOP L-FRII",
+            "url": "https://yop.l-frii.com/"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://yop.l-frii.com/etats-unis-ouverture-du-programme-de-bourses-knight-science-en-journalisme-2026/",
+          "title": "États-Unis : ouverture du programme de bourses Knight Science en journalisme 2026",
+          "description": "Chaque année, le programme Knight Science Journalisme du MIT propose des bourses d’études à 10 journalistes scientifiques du monde entier",
+          "organization": "YOP L-FRII",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": "WebPage",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0U1S0hENWdzVjBqYURUd1ZIUTBWaDc5VnprOFpsYS12U2loSXNMOGVfTXNfRk0zVzFBeU01S2VwaXhxTDJ6V054ejNZQVFKWkhlTWRVLWppN1NmaTA2WjU5c3Nub0hINGF3TXV1MTVmelo4N0JadDNrSWxZOHBkc2tjMVZDSmVXZ3BjTGFNOXZUMGY5NHhiZVRHQmVqTUFpUU9NbDh3",
+          "primaryUrl": "https://yop.l-frii.com/etats-unis-ouverture-du-programme-de-bourses-knight-science-en-journalisme-2026/",
+          "primaryFinalUrl": "https://yop.l-frii.com/etats-unis-ouverture-du-programme-de-bourses-knight-science-en-journalisme-2026/",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
@@ -86684,18 +86835,68 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: YOP L-FRII (https://yop.l-frii.com). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:52:14.378Z",
+        "checkedAt": "2026-12-10T04:28:08.876Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTg0Y2pRLVZPVGIyZWdieWY2TXVQdFNlT1BHY3hNMVlOMENlc3RmWFZiT2xSMmN2M1dGTU9odDNJZ29TMVBXUTQ5S1AxQW44eXlKLTJINm9fdy05LURwNkVOS3ZNUnJMdFNyaGwyZjhUWk9DaVRUNFduYlhlUHFYOE9uRjJaR3ZYMnA1QzUzejc4MDdnNHVJUDN6blFsUW8ycGlSYnpQZDI1VlFqakxBM2JWMlc2MVdJTlV6TVN3?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "Appel à candidatures pour le programme de bourses de journalisme Erasmus Mundus 2027 : postulez ici - YOP L-FRII",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: YOP L-FRII (https://yop.l-frii.com). The exact article URL was not resolved; this is not verification.",
-        "structuredData": [],
+        "finalUrl": "https://yop.l-frii.com/appel-a-candidatures-pour-le-programme-de-bourses-de-journalisme-erasmus-mundus-2027-postulez-ici/",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "Appel à candidatures pour le programme de bourses de journalisme Erasmus Mundus 2027 : postulez ici",
+        "pageDescription": "Le Master Erasmus Mundus en journalisme, médias et mondialisation accueille les candidatures de candidats du monde entier qui auront",
+        "evidenceText": "Appel à candidatures pour le programme de bourses de journalisme Erasmus Mundus 2027 : postulez ici Aller au contenu Recherche Rechercher Rechercher Contenus à découvrir Formations & Concours Burkina Faso : la répartition des candidats aux concours directs 2026 disponible 10 déc. 2026 Bourses d'Études Sénégal : 60 bourses d’études complètes offertes en Chine pour 2026-2027 10 déc. 2026 Formations & Concours Burkina Faso / concours directs et professionnels inter-États 2027 : le dépôt des dossiers prolongé jusqu’au 14 décembre 10 déc. 2026 L'Actu France : elle reproche à son ancien collaborateur d’avoir divulgué les secrets de l’entreprise 10 déc. 2026 PUBLICITE Crédit Photo : DR PUBLICITE Le Master Erasmus Mundus en journalisme , médias et mondialisation accueille les candidatures de candidats du monde entier qui auront obtenu une licence avant le début du programme. Vous pouvez postuler même si vous n’avez pas encore obtenu votre baccalauréat actuel. Cependant, vous devez être en mesure de documenter la fin de votre licence avant le 1er août, soit un mois avant le début du cours. Veuillez visiter notre guide d’application étape par étape . Vous postulez à la fois à l’admission et à la bourse Erasmus Mundus via le même processus de candidature. Dates importantes Période de candidature : 1er novembre – 10 janvier (13h00, heure d’Europe centrale) Notification des résultats : avant le 1er mars Bourses Erasmus Mundus et bourses Erasmus+ B ourses Erasmus Mundus Pour le programme 2027–2029, nous prévoyons d’offrir 10–15 bourses Erasmus Mundus, ouvertes aux candidats de toutes nationalités. Une bourse Erasmus Mundus couvre à la fois vos frais de scolarité et vos frais de subsistance pour le programme complet de journalisme Mundus. PUBLICITE Les boursiers reçoivent : Une dispense complète de tous les frais de scolarité pour les deux années du programme €1 400 par mois pendant 24 mois maximum , que vous pouvez utiliser pour le logement, la nourriture, les voyages, les visas et tous les autres frais liés aux études et à la vie en Europe Assurance santé et responsabilité civile gratuite Bourses Eras mus+ Les candidats qui ne reçoivent pas de bourse Erasmus Mundus devraient avoir droit à une bourse Erasmus+ pouvant aller jusqu’à €6 000, offrant un soutien financier pour la deuxième année d’études. Avantages au-delà de l’aide financière Compétences prêtes pour la carrière Chaque université du Mundus Journalism Consortium propose des ressources d’orientation professionnelle, notamment des conseils individuels, des ateliers et des événements de réseautage. Ces services vous aident à développer vos compétences en matière d’employabilité et à vous préparer à la transition de la vie étudiante à une carrière professionnelle. Les étudiants diplômés reçoivent également des informations et des conseils du conseil consultatif, et de nouvelles initiatives connectent les étudiants et les anciens élèves à travers les régions et les parcours professionnels — renforçant ainsi notre communauté mondiale solidaire. Couverture santé et responsabilité civile Tous les étudiants bénéficient d’une assurance santé et responsabilité civile gratuite tout au long du programme de deux ans. Possibilités post-diplômeLes diplômés sont éligibles à un visa de travail au Danemark et dans leur pays d’accueil de deuxième année, offrant ainsi la flexibilité d’acquérir une expérience professionnelle en Europe après l’obtention de leur diplôme. Portée mondiale de la bourse Erasmus Mundus Chaque année, le Consortium de journalisme Mundus reçoit entre 400 et 500 candidatures et admet jusqu’à 80–90 étudiants. Nos étudiants viennent du monde entier et représentent des milieux académiques et culturels divers. La carte ci-dessous montre les pays d’origine de tous nos étudiants et anciens élèves, ainsi que le nombre d’étudiants que nous avons accueillis de chaque pays. Toutes les informations pour postulez disponibles sur ce lien Mots-clés master Erasmus Mundus PUBLICITE À lire aussi Formations & Concours Burkina Faso : la répartition des candidats aux concours directs 2026 disponible 10 déc. 2026 Bourses d'Études Sénégal : 60 bourses d’études complètes offertes en Chine pour 2026-2027 10 déc. 2026 Formations & Concours Burkina Faso / concours directs et professionnels inter-États 2027 : le dépôt des dossiers prolongé jusqu’au 14 décembre 10 déc. 2026 L'Actu France : elle reproche à son ancien collaborateur d’avoir divulgué les secrets de l’entreprise 10 déc. 2026 Offres d'Emplois L’Entraide protestante suisse HEKS-EPER recrute pour ce poste – 09 décembre 2026 10 déc. 2026 PUBLICITE Autres Bourses d'Études Sénégal : 60 bourses d’études complètes offertes en Chine pour 2026-2027 10 déc. 2026 Bourses d’études au Cameroun : l’IFORD ouvre le concours pour 2027 9 déc. 2026 Bourses d’études en Chine 2027-2028 aux étudiants ivoiriens : les conditions 8 déc. 2026 Appel à candidatures : 12 bourses de Master de l’École Inter-États des Sciences et Médecine Vétérinaires (EISMV) 8 déc. 2026",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Appel à candidatures pour le programme de bourses de journalisme Erasmus Mundus 2027 : postulez ici",
+            "description": "Le Master Erasmus Mundus en journalisme, médias et mondialisation accueille les candidatures de candidats du monde entier qui auront",
+            "url": "https://yop.l-frii.com/appel-a-candidatures-pour-le-programme-de-bourses-de-journalisme-erasmus-mundus-2027-postulez-ici/",
+            "datePublished": "2026-11-18T12:44:58+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://yop.l-frii.com/wp-content/uploads/2026/11/Erasmus-Mundus.webp",
+            "contentUrl": "https://yop.l-frii.com/wp-content/uploads/2026/11/Erasmus-Mundus.webp"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "YOP L-FRII",
+            "description": "Le Média du Jeune Africain",
+            "url": "https://yop.l-frii.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "YOP L-FRII",
+            "url": "https://yop.l-frii.com/"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://yop.l-frii.com/appel-a-candidatures-pour-le-programme-de-bourses-de-journalisme-erasmus-mundus-2027-postulez-ici/",
+          "title": "Appel à candidatures pour le programme de bourses de journalisme Erasmus Mundus 2027 : postulez ici",
+          "description": "Le Master Erasmus Mundus en journalisme, médias et mondialisation accueille les candidatures de candidats du monde entier qui auront",
+          "organization": "YOP L-FRII",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": "WebPage",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTg0Y2pRLVZPVGIyZWdieWY2TXVQdFNlT1BHY3hNMVlOMENlc3RmWFZiT2xSMmN2M1dGTU9odDNJZ29TMVBXUTQ5S1AxQW44eXlKLTJINm9fdy05LURwNkVOS3ZNUnJMdFNyaGwyZjhUWk9DaVRUNFduYlhlUHFYOE9uRjJaR3ZYMnA1QzUzejc4MDdnNHVJUDN6blFsUW8ycGlSYnpQZDI1VlFqakxBM2JWMlc2MVdJTlV6TVN3",
+          "primaryUrl": "https://yop.l-frii.com/appel-a-candidatures-pour-le-programme-de-bourses-de-journalisme-erasmus-mundus-2027-postulez-ici/",
+          "primaryFinalUrl": "https://yop.l-frii.com/appel-a-candidatures-pour-le-programme-de-bourses-de-journalisme-erasmus-mundus-2027-postulez-ici/",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
@@ -88581,13 +88782,13 @@
         "primaryUrl": "https://www.opportunitiesforafricans.com/knight-wallace-journalism-fellowship-2025-2026/"
       },
       "audit": {
-        "checkedAt": "2026-12-09T22:00:35.246Z",
+        "checkedAt": "2026-12-10T04:28:07.987Z",
         "httpStatus": 200,
         "finalUrl": "https://www.opportunitiesforafricans.com/knight-wallace-journalism-fellowship-2025-2026/",
         "contentType": "text/html; charset=UTF-8",
         "pageTitle": "Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) | Opportunities For Africans",
-        "pageDescription": "Application Deadline: December 1, 2024. Applications are now open for the 2025/2026 Knight-Wallace Journalism Fellowship. The Knight-Wallace Fellowships offer accomplished journalists two rare commodities: time and resources. Journalists eager for growth&hellip;",
-        "evidenceText": "Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) | Opportunities For Africans Home Call for Applications Scholarships Fellowships Internships Contests Contact Us Home » Fellowships » Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) Fellowships Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) by OFA October 3, 2024 written by OFA October 3, 2024 0 comments 0 Facebook Twitter Linkedin Whatsapp Email 4.9K Application Deadline: December 1, 2024. Applications are now open for the 2 025/2026 Knight-Wallace Journalism Fellowship. The Knight-Wallace Fellowships offer accomplished journalists two rare commodities: time and resources. Journalists eager for growth and deeply committed to the future of journalism spend an academic year at the University of Michigan to access the resources of a world-class university and dive into a journalism project. Areas of focus can include but are not limited to sharpening professional skills, addressing a challenge facing your newsroom, digging into data and research for a long-term reporting project, or developing a journalism venture. Eligibility Requirements Qualified applicants must have a minimum of five years of experience and be currently working in some aspect of journalism for a news organization or as an independent journalist. The Fellowship is looking for a diverse range of journalists, including reporters, editors, data experts, visual journalists, audio producers, engagement specialists, designers, developers, entrepreneurs and organizational change agents. The Fellowship select up to 20 Fellows from all facets of journalism who are ready to take the next career step and join us in Ann Arbor for this once-in-a-lifetime opportunity. Spouses and partners are invited to participate in fellowship activities and audit university courses as well Eight-month program from late August through April of immersive study away from daily deadlines Individual journalism projects designed to develop topical depth, gain new skills, address a newsroom challenge or explore a journalism venture Specialized resources and access to faculty at the University of Michigan Private seminars with newsroom leaders, change agents and world-renowned experts for candid, off-the-record conversations Workshops to sharpen professional skills and leadership ability $85,000 stipend plus $5,000 for relocation expenses distributed monthly from August through April for living expenses (costs for health insurance, auditing courses, and participating in required workshops and fellowship activities paid for by Wallace House) Individual relocation support and assistance with finding and securing housing to meet each Fellow’s housing needs Application Procedure: Review application and fellowship FAQ . Review preparing your international application or preparing your U.S. application . Fill out and submit the application form. Ap Application Deadline: The deadline for international applicants (journalists who do not hold a U.S. passport) to apply for the 2025-2026 academic year is December 1, 2024. For More Information: Visit the Official Webpage of the Knight-Wallace Journalism Fellowship 0 Facebook Twitter Linkedin Whatsapp Email OFA Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected] previous post Lafarge Africa TSDP Placement Recruitment 2024 for young Nigerian graduates. next post Washington College of Law Human Rights Essay Award 2025 for Scholarly Work in International Human Rights Law. You may also like TWAS-USM Postdoctoral Fellowship Programme 2018 for young scientists from developing... August 2, 2018 TWAS Sustainability Visiting Expert Programme 2020 for scientists in developing... July 8, 2020 Institute for Justice and Reconciliation (IJR) Transitional Justice in Africa... June 20, 2016 The Sir Harry Evans Global Fellowship 2026/2027 for early career... June 3, 2026 The AWARD Climate Action (ACA) Fellowship 2025 for high-potential African women. May 16, 2025 Social Entrepreneurs Transforming Africa Fellowship Programme. November 8, 2013 2014 Ford Motor Company International Fellowship of 92nd Street Y... January 29, 2013 Iso Lomso Fellowships 2017 for Early Career African Researchers (Fully... September 5, 2017 The CAN Data Science Fellowship 2025 for emerging data science... March 27, 2025 Atlas Corps Fellowship 2024 for Communications & Digital Marketing Professionals July 3, 2023 Leave a Comment Save my name, email, and website in this browser for the next time I comment. Δ This site uses Akismet to reduce spam. Learn how your comment data is processed. Keep in touch Facebook Twitter Linkedin Instagram Email Search Search Follow Us on Facebook Follow Us on Facebook Categories Call for Applications (8,419) Scholarships (4,201) Fellowships (3,761) Internships (3,162) Contests (2,505) South Africa (2,248) Nigeria (2,174) Kenya (1,084) Ghana (724) Uganda (656) Read also x UN Reham Al-Farra Memorial Journalists Fellowship... March 22, 2022 WAN-IFRA Women in News Editorial Leadership... March 19, 2018 TWAS-SN Bose Postgraduate Fellowship Programme 2021... March 30, 2021 We use cookies on this site to enhance your user experience. By clicking any link on this page you are giving your consent for us to set cookies. Accept More Info Privacy & Cookies Policy",
+        "pageDescription": "Application Deadline: December 1, 2024. Applications are now open for the 2025/2026 Knight-Wallace Journalism Fellowship. The Knight-Wallace Fellowships offer accomplished journalists two rare commodities: time and resources. Journalists eager for growth…",
+        "evidenceText": "Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) | Opportunities For Africans Home Call for Applications Scholarships Fellowships Internships Contests Contact Us Home » Fellowships » Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) Fellowships Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) by OFA October 3, 2024 written by OFA October 3, 2024 0 comments 0 Facebook Twitter Linkedin Whatsapp Email 4.9K Application Deadline: December 1, 2024. Applications are now open for the 2 025/2026 Knight-Wallace Journalism Fellowship. The Knight-Wallace Fellowships offer accomplished journalists two rare commodities: time and resources. Journalists eager for growth and deeply committed to the future of journalism spend an academic year at the University of Michigan to access the resources of a world-class university and dive into a journalism project. Areas of focus can include but are not limited to sharpening professional skills, addressing a challenge facing your newsroom, digging into data and research for a long-term reporting project, or developing a journalism venture. Eligibility Requirements Qualified applicants must have a minimum of five years of experience and be currently working in some aspect of journalism for a news organization or as an independent journalist. The Fellowship is looking for a diverse range of journalists, including reporters, editors, data experts, visual journalists, audio producers, engagement specialists, designers, developers, entrepreneurs and organizational change agents. The Fellowship select up to 20 Fellows from all facets of journalism who are ready to take the next career step and join us in Ann Arbor for this once-in-a-lifetime opportunity. Spouses and partners are invited to participate in fellowship activities and audit university courses as well Eight-month program from late August through April of immersive study away from daily deadlines Individual journalism projects designed to develop topical depth, gain new skills, address a newsroom challenge or explore a journalism venture Specialized resources and access to faculty at the University of Michigan Private seminars with newsroom leaders, change agents and world-renowned experts for candid, off-the-record conversations Workshops to sharpen professional skills and leadership ability $85,000 stipend plus $5,000 for relocation expenses distributed monthly from August through April for living expenses (costs for health insurance, auditing courses, and participating in required workshops and fellowship activities paid for by Wallace House) Individual relocation support and assistance with finding and securing housing to meet each Fellow’s housing needs Application Procedure: Review application and fellowship FAQ . Review preparing your international application or preparing your U.S. application . Fill out and submit the application form. Ap Application Deadline: The deadline for international applicants (journalists who do not hold a U.S. passport) to apply for the 2025-2026 academic year is December 1, 2024.",
         "structuredData": [
           {
             "@type": "Article",
@@ -88656,21 +88857,31 @@
           }
         ],
         "structuredEvidence": {
+          "url": "https://www.opportunitiesforafricans.com/knight-wallace-journalism-fellowship-2025-2026/",
+          "title": "Knight-Wallace Journalism Fellowship 2025/2026 for mid-career Journalists to study at the University of Michighan-USA (Fully Funded) | Opportunities For Africans",
+          "description": "Application Deadline: December 1, 2024. Applications are now open for the 2025/2026 Knight-Wallace Journalism Fellowship. The Knight-Wallace Fellowships offer accomplished journalists two rare commodities: time and resources. Journalists eager for growth…",
+          "organization": "",
           "deadline": "2024-12-01",
           "eligibility": "Eligibility Requirements Qualified applicants must have a minimum of five years of experience and be currently working in some aspect of journalism for a news organization or as an independent journalist",
           "eligibilityExplicit": true,
-          "organization": null,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
           "status": "encerrada"
         },
         "tabularData": [],
         "resourceLinks": [],
-        "evidenceOrigin": "primary-page",
-        "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica.",
         "sourceResolution": {
+          "kind": "google-news-url-resolution",
           "discoveryUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVVkaW9DakVocURzVndIZk5wMlVZRkxDd3ZpVTZfM3lmNUhKbGExbE9GRGlmbU5idUk2R24xWFRIQ3pWbEh1LUhlNEpibXFnNXJXdThyWnBXMUlac2xCVXFSR2pZQlRIcmhkR3k0T0V0WEJmSEJ4cHpWQkVuSXNuWXdmMURSeERvcTllQ0k0d0lvdw",
           "primaryUrl": "https://www.opportunitiesforafricans.com/knight-wallace-journalism-fellowship-2025-2026/"
-        }
+        },
+        "evidenceOrigin": "primary-page",
+        "result": "needs_editorial_review",
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T01:44:48.031Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
@@ -90294,7 +90505,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-08T19:24:33.531Z",
@@ -90362,7 +90573,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -90524,7 +90735,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -90612,7 +90823,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -90684,7 +90895,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:42.346Z",
@@ -90786,7 +90997,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:40.046Z",
@@ -90872,7 +91083,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:40.157Z",
@@ -91144,7 +91355,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:42.486Z",
@@ -91330,7 +91541,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -91402,7 +91613,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -91564,7 +91775,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:44.848Z",
@@ -91680,7 +91891,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:44.874Z",
@@ -91766,7 +91977,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:44.871Z",
@@ -91852,7 +92063,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:45.823Z",
@@ -91938,7 +92149,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -92099,7 +92310,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -92171,7 +92382,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-08T22:28:30.724Z",
@@ -92401,7 +92612,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T01:27:44.646Z",
@@ -92501,7 +92712,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T01:27:44.646Z",
@@ -92685,7 +92896,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T01:27:44.646Z",
@@ -92755,7 +92966,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T01:27:44.646Z",
@@ -92911,7 +93122,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T01:27:44.646Z",
@@ -92951,7 +93162,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-05T13:56:28.058Z",
       "lastSeen": "2026-12-05T22:29:17.947Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T01:27:44.646Z",
@@ -93251,7 +93462,7 @@
       },
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -93289,7 +93500,7 @@
       },
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -93465,7 +93676,7 @@
       },
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -93756,7 +93967,7 @@
       },
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -94107,7 +94318,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94222,7 +94433,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94360,7 +94571,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94438,7 +94649,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94486,7 +94697,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94534,7 +94745,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94679,7 +94890,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94727,7 +94938,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94775,7 +94986,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -94853,7 +95064,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-06T01:02:51.601Z",
       "lastSeen": "2026-12-06T22:29:23.985Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T04:10:49.507Z",
@@ -96511,7 +96722,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -96707,7 +96918,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -96760,7 +96971,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -97093,7 +97304,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -97264,7 +97475,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -97379,7 +97590,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -97460,7 +97671,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-07T01:19:41.702Z",
       "lastSeen": "2026-12-07T01:19:41.702Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-09T19:24:58.551Z",
@@ -98985,7 +99196,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -99377,7 +99588,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -99477,7 +99688,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -99565,7 +99776,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -99637,7 +99848,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -99737,7 +99948,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -99809,7 +100020,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-08T19:22:35.487Z",
       "lastSeen": "2026-12-08T22:28:30.344Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:57.217Z",
@@ -102219,7 +102430,7 @@
       },
       "firstSeen": "2026-12-09T19:24:58.138Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "pending",
+      "status": "published",
       "reviewPriority": "high"
     },
     {
@@ -107616,7 +107827,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:39.335Z",
@@ -107804,7 +108015,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:38.797Z",
@@ -107946,7 +108157,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:38.372Z",
@@ -108318,7 +108529,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:39.490Z",
@@ -108841,7 +109052,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:39.417Z",
@@ -109120,7 +109331,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:41.558Z",
@@ -109216,7 +109427,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:42.419Z",
@@ -109389,7 +109600,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:42.480Z",
@@ -110354,7 +110565,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:45.063Z",
@@ -110649,7 +110860,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:45.158Z",
@@ -110745,7 +110956,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:44.593Z",
@@ -110981,7 +111192,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:45.021Z",
@@ -111061,7 +111272,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal",
       "audit": {
         "checkedAt": "2026-12-10T01:32:45.866Z",
@@ -111329,7 +111540,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -111597,7 +111808,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
@@ -111901,7 +112112,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-10T01:32:56.779Z",
       "lastSeen": "2026-12-10T01:32:56.779Z",
-      "status": "in-review",
+      "status": "published",
       "reviewPriority": "normal"
     },
     {
