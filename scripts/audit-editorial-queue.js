@@ -181,7 +181,7 @@ async function main(){
   const target=auditTargets.get(item.id);
   const candidate={...item,structuredEvidence:item.audit?.structuredEvidence};
   const hit=findCatalogMatch(catalog,candidate,now)||(target?findCatalogMatch(catalog,{...candidate,url:target},now):null);
-  if(hit&&!hit.editionNeedsReview){alreadyInCatalog.add(item.id);return false;}
+  if(hit&&!hit.editionNeedsReview&&item.catalogRenewalHint!==true){alreadyInCatalog.add(item.id);return false;}
   return Boolean(target);
  });
  const draftsPath=path.join(path.dirname(queuePath),'publication-drafts.json');

@@ -28,6 +28,7 @@ for(const lead of triage.leads||[]){
   ...(sourceResolution?{sourceResolution}:{}),
   ...(old?.catalogTargetUrl?{catalogTargetUrl:old.catalogTargetUrl}:{}),
   ...(lead.catalogUrlAmbiguous||old?.catalogUrlAmbiguous?{catalogUrlAmbiguous:true}:{}),
+  ...(lead.catalogRenewalHint===true?{catalogRenewalHint:true}:{}),
   ...(old?.googleNewsResolutionError?{googleNewsResolutionError:old.googleNewsResolutionError}:{}),
   editorialEvidence:old?.editorialEvidence||null,decisionReason:old?.decisionReason||null,
   lastEditorialQueuedAt:old?.lastEditorialQueuedAt||null,editorialQueueCount:old?.editorialQueueCount||0};
