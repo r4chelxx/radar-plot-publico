@@ -2,6 +2,354 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-09",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-09",
+  "items": [
+    {
+      "id": "auto-0dd712861ed75c7a",
+      "title": "SEJ Awards: FAQs"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SEJ Awards: FAQs."
+},
+{
+  "date": "2026-12-09",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-09",
+  "items": [
+    {
+      "id": "4bcacca6f73e6a833e292349549232d3b05b1852522805b8c7c2c8903abc8527",
+      "title": "Poverty Headcount ($2.50 a day)-Rural"
+    },
+    {
+      "id": "77444ec999cfcabda28f5ae06facbe6d100445485b0f6a1c45f30fa0ad088f19",
+      "title": "Poverty Severity ($1.90 a day)"
+    },
+    {
+      "id": "1265954bca9fc4c657da4a7f3c26f9379b2864e3e754a87c76d8c00eb974757a",
+      "title": "International aid disbursed to total education, USAID to Ethiopia (USD million)"
+    },
+    {
+      "id": "21071e997cdb1cb47933a1599adcfc72a1b991b949ade3df171393db6d24d39d",
+      "title": "International aid disbursed to total education, World Bank to Cameroun (USD million)"
+    },
+    {
+      "id": "28cced212c95108ede214371df4d01d66a224cc236957a29257c97b59751f958",
+      "title": "International aid disbursed to total education, World Bank to Mozambique (USD million)"
+    },
+    {
+      "id": "2b93dd9d7697149223d687899b569322e17420a576f0227df14ec49d43282a0a",
+      "title": "International aid disbursed to total education, UNICEF to Ethiopia (USD million)"
+    },
+    {
+      "id": "2c98a5c753b781b6be83fba728772a9f993e7c182442bce470e7e18c0123baea",
+      "title": "International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million)"
+    },
+    {
+      "id": "2fa105f91a9ed2f05c6d7b8a9c1b6443cfd26eefc6ff0e6ec694cbab5a8d20ed",
+      "title": "International aid disbursed to total education, Netherlands to Ethiopia (USD million)"
+    },
+    {
+      "id": "4973f90c6e7e4a3b6054634be050d5f26ccb1de831300c720f55aec27c999961",
+      "title": "International aid disbursed to total education, UNICEF to Mozambique (USD million)"
+    },
+    {
+      "id": "5289d5b81ab0c1d37a35047a36025aac7673dc3e02e80482e2bbb9435864c505",
+      "title": "International aid disbursed to total education, AusAID to Laos (USD million)"
+    },
+    {
+      "id": "55cec0eacf06daa76cd218e9ec5366b7423b24c9cf0a9ef48c0ea8f943cfd213",
+      "title": "International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million)"
+    },
+    {
+      "id": "660eee876fae832868b0872cbcf24febd01a7905ea4777d137c61a92b6ba15f0",
+      "title": "International aid disbursed to total education, AFD to Burkina Faso (USD million)"
+    },
+    {
+      "id": "691e69db9cc912dd75dbac3fe9b73c3ddbf971bdbe35c62a804ed0df39637300",
+      "title": "International aid disbursed to total education, USAID to Mozambique (USD million)"
+    },
+    {
+      "id": "6a75a8e51bd626a60da9b92e05395ff52320d99ecec42b99016f817adac9cdd0",
+      "title": "International aid disbursed to total education, USAID to Liberia (USD million)"
+    },
+    {
+      "id": "73f222ef40d2d30e0d9e3d70a07cd64c961f4d44e68be12a92d4aa67a1e9ca12",
+      "title": "International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million)"
+    },
+    {
+      "id": "798d7f97f2ba5392a58815606e67f952a0df30c85f20fbd0bd55e20839ed0574",
+      "title": "International aid disbursed to total education, Sida to Ethiopia (USD million)"
+    },
+    {
+      "id": "8a60ebf618072d95e9d84d521c027d6b1d8e0958092d2af292aaffc44e989804",
+      "title": "International aid disbursed to total education, World Bank to Ethiopia (USD million)"
+    },
+    {
+      "id": "2ef84124db1b6ecc8f4b5887cf83901a84fa00e0bd16b84605efad3e42e9ea2f",
+      "title": "International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million)"
+    },
+    {
+      "id": "3fed4a37e43fe3dbd950e0d4f35b3bd73b6669fabe2601e981fac1d12a60acb2",
+      "title": "International aid disbursed to total education, Switzerland to Burkina Faso (USD million)"
+    },
+    {
+      "id": "c3e6a0f40898ba448c82d7e138a4b291f426d7755d4a9bbe4d51d11c6fe3170e",
+      "title": "International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million)"
+    },
+    {
+      "id": "d664ac5e8942d6d34839644d323cabff8866bacab52c2ac02575da4a33655ca3",
+      "title": "International aid disbursed to total education, European Commission to Tajikistan (USD million)"
+    },
+    {
+      "id": "da03391bc364b4e50e989b9491020f458c6248cc06f5fceccec6191463b419f6",
+      "title": "International aid disbursed to total education, Japan to Cambodia (USD million)"
+    },
+    {
+      "id": "e15a2cb9a7996ee053f823708a20f4632a0652e9b9b5adf0ef15cdc72ae528a5",
+      "title": "International aid disbursed to total education, Flanders to Mozambique (USD million)"
+    },
+    {
+      "id": "ea6d09ffcfcb7863262f6c9088eaf449b7c9c9d41109dfcb208d214e3f53e394",
+      "title": "International aid to total education executed by JICA in Madagascar (USD million)"
+    },
+    {
+      "id": "f244bcc079257f56bda820c0adf21adbf946de2b68a6efa1e9330cb6997e24ad",
+      "title": "International aid disbursed to total education, UNESCO to Cameroun (USD million)"
+    },
+    {
+      "id": "f759991a4539826878a3d9bbbcc80fc9623b79374a5ca0ab334ea84b4c32afb9",
+      "title": "International aid disbursed to total education, FSD to Côte d'Ivoire (USD million)"
+    },
+    {
+      "id": "00e60c7758eecb76cb6b92ec223ef0a51d04d26acc5d248d442bb26d53dd71d9",
+      "title": "International aid to total education executed by UNESCO in Madagascar (USD million)"
+    },
+    {
+      "id": "0471479fed04921d84d43f40373fb4c4bd71e23ed7e0d215ae3dcecc7166c303",
+      "title": "International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million)"
+    },
+    {
+      "id": "0bc4d441f6bd6ad580d34df4e8095b6e7d66ac150a942e0621b5f31f2227038a",
+      "title": "International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million)"
+    },
+    {
+      "id": "1d148c0454d80b9c8ad847e08b24f060a082874365bee7b827e53128e2c16e2b",
+      "title": "International aid disbursed to total education, UNICEF to Guinea (USD million)"
+    },
+    {
+      "id": "355d76da8a64da05d5778ab1b491c320640ba5ad8a724ed152818390b26ceb58",
+      "title": "International aid disbursed to total education, KfW to Malawi (USD million)"
+    },
+    {
+      "id": "3eb07f614562bc56ecb90d2f5ae0f47680af28db3b563f9883167dd8d9755dd4",
+      "title": "International aid disbursed to total education, USAID to Côte d'Ivoire (USD million)"
+    },
+    {
+      "id": "41b84e3f88b7ed92534014834544f8e31844b8824808e7342a0808f63c09080b",
+      "title": "International aid disbursed to total education, World Bank to Djibouti (USD million)"
+    },
+    {
+      "id": "44aee4141a889e462545c15ad32c84324c9c1e5b27ac405a59009882a5fc0a7e",
+      "title": "International aid disbursed to total education, European Commission to Burkina Faso (USD million)"
+    },
+    {
+      "id": "788394e613c169c9f150824e675195e135bff017f80d609fee3d235ba809f565",
+      "title": "International aid disbursed to total education, UNICEF to Burkina Faso (USD million)"
+    },
+    {
+      "id": "7daffb0b67b3c1d946d34393ec00d4a5274d4c40090a57adb8a563f357710dee",
+      "title": "International aid disbursed to total education, GPE to Mozambique (USD million)"
+    },
+    {
+      "id": "810777bd4c5b58ae5592f0de5905d54ce81bd0b799f065ce20d58c54aa136e27",
+      "title": "International aid disbursed to total education, UNESCO to Cambodia (USD million)"
+    },
+    {
+      "id": "8bb6e9e73abe1721f73e71aee0da275512f38ad14290266fd7633128711d6183",
+      "title": "International aid disbursed to total education, Netherlands to Afghanistan (USD million)"
+    },
+    {
+      "id": "90654ad21194f1267add57325a5c5a0a43e8d9c37923fb4688f73c236ba2ff7f",
+      "title": "International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-9be519274d37ec6e",
+      "title": "International aid disbursed to total education, JICA to Afghanistan (USD million)"
+    },
+    {
+      "id": "auto-c36d3558ef3bce6b",
+      "title": "International aid disbursed to total education, UNESCO to Laos (USD million)"
+    },
+    {
+      "id": "auto-d1cd24cbc2f21d34",
+      "title": "International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-02e895bd471bd5d7",
+      "title": "International aid disbursed to total education, DANIDA to Afghanistan (USD million)"
+    },
+    {
+      "id": "auto-097c804e9fb3b663",
+      "title": "Vulnerable ($4-10 a day) Headcount"
+    },
+    {
+      "id": "auto-14781539f3dd5f97",
+      "title": "International aid disbursed to total education, CIDA to Malawi (USD million)"
+    },
+    {
+      "id": "auto-14d304c6894bd0aa",
+      "title": "International aid disbursed to total education, France to Afghanistan (USD million)"
+    },
+    {
+      "id": "auto-177e49e413fca7dc",
+      "title": "Poverty Headcount ($4 a day)"
+    },
+    {
+      "id": "auto-1e537e478e9f2748",
+      "title": "Poverty Severity ($4 a day)"
+    },
+    {
+      "id": "auto-4eba945084a27d3b",
+      "title": "Poverty Headcount ($4 a day)-Rural"
+    },
+    {
+      "id": "auto-6dad12369b188654",
+      "title": "International aid disbursed to total education, World Bank to Kyrgyzstan (USD million)"
+    },
+    {
+      "id": "auto-6ddda12735eb314a",
+      "title": "International aid to total education executed by ILO in Madagascar (USD million)"
+    },
+    {
+      "id": "auto-7789783b80ee542f",
+      "title": "International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million)"
+    },
+    {
+      "id": "auto-77c8f0f89b881218",
+      "title": "International aid disbursed to total education, AfDB to Djibouti (USD million)"
+    },
+    {
+      "id": "auto-77d1c75abc2c7c53",
+      "title": "International aid disbursed to total education, European Commission to Laos (USD million)"
+    },
+    {
+      "id": "auto-7ec944b0ff90dc27",
+      "title": "Official Moderate Poverty Rate-National"
+    },
+    {
+      "id": "auto-8bf0d513f4e54f34",
+      "title": "International aid disbursed to total education, GIZ to Kyrgyzstan (USD million)"
+    },
+    {
+      "id": "auto-94f40904e9554cb0",
+      "title": "Poverty Severity ($2.50 a day)"
+    },
+    {
+      "id": "auto-96bb3ec7d9dcc6a4",
+      "title": "Poverty Headcount ($2.50 a day)"
+    },
+    {
+      "id": "auto-998f1861ac36fc98",
+      "title": "International aid disbursed to total education, JICA to Djibouti (USD million)"
+    },
+    {
+      "id": "auto-a195385e79aa2c91",
+      "title": "International aid disbursed to total education, World Bank to Guinea (USD million)"
+    },
+    {
+      "id": "auto-a22eb4dd8bb28b3f",
+      "title": "International aid disbursed to total education, DVV international to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-a9412447f6c86300",
+      "title": "International aid disbursed to total education, World Bank to Moldova (USD million)"
+    },
+    {
+      "id": "auto-b13636df9f5eab02",
+      "title": "International aid disbursed to total education, BEI to Albania (USD million)"
+    },
+    {
+      "id": "auto-b2d1bfbf8daed648",
+      "title": "International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million)"
+    },
+    {
+      "id": "auto-b4ba6324643d0da3",
+      "title": "International aid disbursed to total education, DFID to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-b9d234f6073ebbba",
+      "title": "International aid disbursed to total education, IsDB to Mauritania (USD million)"
+    },
+    {
+      "id": "auto-bbcc816afa5168fd",
+      "title": "International aid disbursed to total education, Denmark to Burkina Faso (USD million)"
+    },
+    {
+      "id": "auto-bed673f3c3698b36",
+      "title": "Poverty Gap ($2.50 a day)"
+    },
+    {
+      "id": "auto-bfe2bd52548e46e0",
+      "title": "International aid disbursed to total education, Belgium to Cambodia (USD million)"
+    },
+    {
+      "id": "auto-c4b0f142a8e858eb",
+      "title": "International aid disbursed to total education, USAID to Georgia (USD million)"
+    },
+    {
+      "id": "auto-c7a0201fceb92336",
+      "title": "International aid disbursed to total education, CEIB to Albania (USD million)"
+    },
+    {
+      "id": "auto-d409e00ba5027e9e",
+      "title": "International aid disbursed to total education, WFP to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-d7d82b95727817e8",
+      "title": "International aid disbursed to total education, World Bank to Liberia (USD million)"
+    },
+    {
+      "id": "auto-da5d7604a9ceb3e9",
+      "title": "International aid disbursed to total education, European Commission to Guinea Bissau (USD million)"
+    },
+    {
+      "id": "auto-e20762c5517a4bbd",
+      "title": "International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-f7186792c86b6325",
+      "title": "International aid disbursed to total education, Spain to Mozambique (USD million)"
+    },
+    {
+      "id": "auto-fa29ccc6c37d3fba",
+      "title": "International aid disbursed to total education, FSD to Djibouti (USD million)"
+    },
+    {
+      "id": "auto-ffeba8d2c67c5e33",
+      "title": "Poverty Gap ($1.90 a day)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Poverty Headcount ($2.50 a day)-Rural; Poverty Severity ($1.90 a day); International aid disbursed to total education, USAID to Ethiopia (USD million); International aid disbursed to total education, World Bank to Cameroun (USD million); International aid disbursed to total education, World Bank to Mozambique (USD million); International aid disbursed to total education, UNICEF to Ethiopia (USD million); International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million); International aid disbursed to total education, Netherlands to Ethiopia (USD million); International aid disbursed to total education, UNICEF to Mozambique (USD million); International aid disbursed to total education, AusAID to Laos (USD million); International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million); International aid disbursed to total education, AFD to Burkina Faso (USD million); International aid disbursed to total education, USAID to Mozambique (USD million); International aid disbursed to total education, USAID to Liberia (USD million); International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million); International aid disbursed to total education, Sida to Ethiopia (USD million); International aid disbursed to total education, World Bank to Ethiopia (USD million); International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million); International aid disbursed to total education, Switzerland to Burkina Faso (USD million); International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million); International aid disbursed to total education, European Commission to Tajikistan (USD million); International aid disbursed to total education, Japan to Cambodia (USD million); International aid disbursed to total education, Flanders to Mozambique (USD million); International aid to total education executed by JICA in Madagascar (USD million); International aid disbursed to total education, UNESCO to Cameroun (USD million); International aid disbursed to total education, FSD to Côte d'Ivoire (USD million); International aid to total education executed by UNESCO in Madagascar (USD million); International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million); International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million); International aid disbursed to total education, UNICEF to Guinea (USD million); International aid disbursed to total education, KfW to Malawi (USD million); International aid disbursed to total education, USAID to Côte d'Ivoire (USD million); International aid disbursed to total education, World Bank to Djibouti (USD million); International aid disbursed to total education, European Commission to Burkina Faso (USD million); International aid disbursed to total education, UNICEF to Burkina Faso (USD million); International aid disbursed to total education, GPE to Mozambique (USD million); International aid disbursed to total education, UNESCO to Cambodia (USD million); International aid disbursed to total education, Netherlands to Afghanistan (USD million); International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million); International aid disbursed to total education, JICA to Afghanistan (USD million); International aid disbursed to total education, UNESCO to Laos (USD million); International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million); International aid disbursed to total education, DANIDA to Afghanistan (USD million); Vulnerable ($4-10 a day) Headcount; International aid disbursed to total education, CIDA to Malawi (USD million); International aid disbursed to total education, France to Afghanistan (USD million); Poverty Headcount ($4 a day); Poverty Severity ($4 a day); Poverty Headcount ($4 a day)-Rural; International aid disbursed to total education, World Bank to Kyrgyzstan (USD million); International aid to total education executed by ILO in Madagascar (USD million); International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million); International aid disbursed to total education, AfDB to Djibouti (USD million); International aid disbursed to total education, European Commission to Laos (USD million); Official Moderate Poverty Rate-National; International aid disbursed to total education, GIZ to Kyrgyzstan (USD million); Poverty Severity ($2.50 a day); Poverty Headcount ($2.50 a day); International aid disbursed to total education, JICA to Djibouti (USD million); International aid disbursed to total education, World Bank to Guinea (USD million); International aid disbursed to total education, DVV international to Ethiopia (USD million); International aid disbursed to total education, World Bank to Moldova (USD million); International aid disbursed to total education, BEI to Albania (USD million); International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million); International aid disbursed to total education, DFID to Ethiopia (USD million); International aid disbursed to total education, IsDB to Mauritania (USD million); International aid disbursed to total education, Denmark to Burkina Faso (USD million); Poverty Gap ($2.50 a day); International aid disbursed to total education, Belgium to Cambodia (USD million); International aid disbursed to total education, USAID to Georgia (USD million); International aid disbursed to total education, CEIB to Albania (USD million); International aid disbursed to total education, WFP to Ethiopia (USD million); International aid disbursed to total education, World Bank to Liberia (USD million); International aid disbursed to total education, European Commission to Guinea Bissau (USD million); International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million); International aid disbursed to total education, Spain to Mozambique (USD million); International aid disbursed to total education, FSD to Djibouti (USD million); Poverty Gap ($1.90 a day)."
+},
+{
+  "date": "2026-12-09",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-09",
+  "items": [
+    {
+      "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
+      "title": "BikeNetKit"
+    },
+    {
+      "id": "auto-aa91f4899886ba3e",
+      "title": "Platform Extractivism by Julian Posada"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: BikeNetKit; Platform Extractivism by Julian Posada."
+}, 
+{
+  "date": "2026-12-09",
   "type": "dados",
   "title": "Publicação editorial verificada — 2026-12-09",
   "items": [

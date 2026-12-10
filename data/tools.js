@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
+  "name": "BikeNetKit",
+  "kind": "software para análise de dados",
+  "url": "https://bikenetkit.org/",
+  "linkCheckedAt": "2026-12-09",
+  "linkCheckStatus": "ok",
+  "desc": "Ferramentas Python livres e de código aberto para projetar infraestrutura de bicicletas bem conectadas, com visualizações interativas para cidades em todo o mundo."
+},
+{
+  "id": "auto-aa91f4899886ba3e",
+  "name": "Platform Extractivism by Julian Posada",
+  "kind": "Paper",
+  "url": "https://www.ucpress.edu/books/platform-extractivism/paper",
+  "linkCheckedAt": "2026-12-09",
+  "linkCheckStatus": "ok",
+  "desc": "A bolsa de estudos é uma ferramenta poderosa para mudar como as pessoas pensam, planejam e governam. Ao dar voz a mentes brilhantes e ideias ousadas, procuramos promover a compreensão e impulsionar a mudança progressiva."
+}, 
+{
   "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
   "name": "DNSlytics",
   "kind": "Consulta de domínios e DNS",
