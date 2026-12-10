@@ -1,5 +1,5 @@
 // Deterministic backlog rotation across historical public leads, not just today's discovery.
-const {identity}=require('./lead-identity');
+const {identity,isStaticEditorialAsset}=require('./lead-identity');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const TERMINAL=new Set(['published','duplicate','rejected']);
 const isArchivedOpportunity=lead=>lead.editorialStatus==='archived'&&lead.archiveKind==='closed-opportunity';
@@ -40,7 +40,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const categoryRank=x=>({opportunities:0,datasets:1,tools:2,uncategorized:3}[x.category]??4);
  const accessibilityRank=x=>['http-error','fetch-failed','non-html','blocked-url'].includes(x.pageStatus)?1:0;
  const nowMs=now.getTime();
- const all=[...seen.values()];
+ const all=[...seen.values()].filter(item=>!isStaticEditorialAsset(item.url));
  // Keep the technical inspection budget focused on publishable categories.
  // Uncategorized/navigation pages remain in history but must not displace
  // opportunities, datasets, or tools from the rotating evidence batch.

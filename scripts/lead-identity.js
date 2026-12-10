@@ -32,4 +32,11 @@ function inspectionUrl(raw){
  url.pathname+='/';
  return url.href;
 }
-module.exports={canonical,identity,inspectionUrl};
+function isStaticEditorialAsset(raw){
+ try{
+  const url=new URL(raw);
+  return (url.hostname==='fonts.gstatic.com'&&/\.(?:woff2?|ttf|otf)$/i.test(url.pathname))
+   ||(url.hostname==='media.beehiiv.com'&&/\.(?:png|jpe?g|gif|webp|avif|svg)$/i.test(url.pathname));
+ }catch{return false;}
+}
+module.exports={canonical,identity,inspectionUrl,isStaticEditorialAsset};

@@ -5,7 +5,7 @@ const path=require('node:path');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
 const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
-const {inspectionUrl}=require('./lead-identity');
+const {inspectionUrl,isStaticEditorialAsset}=require('./lead-identity');
 const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
@@ -145,7 +145,9 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
 async function main(){
  const queue=JSON.parse(fs.readFileSync(queuePath,'utf8'));
  if(!Array.isArray(queue.candidates))throw Error('Queue requires candidates[]');
- const pending=queue.candidates.filter(x=>x.status==='pending'&&/^https:\/\//i.test(x.url||''));
+ const allPending=queue.candidates.filter(x=>x.status==='pending'&&/^https:\/\//i.test(x.url||''));
+ const pending=allPending.filter(item=>!isStaticEditorialAsset(item.url));
+ const skippedStaticAssets=allPending.length-pending.length;
  const dueCandidates=pending.filter(item=>auditDue(item,now.getTime(),maxAgeDays));
  const auditTargets=new Map(dueCandidates.map(item=>[item.id,auditTarget(item)]));
  const readyCandidates=dueCandidates.filter(item=>auditTargets.get(item.id));
@@ -171,9 +173,9 @@ async function main(){
  const counts={};for(const x of audited)counts[x.audit.result]=(counts[x.audit.result]||0)+1;
  queue.updatedAt=now.toISOString();
  fs.writeFileSync(queuePath,JSON.stringify(queue,null,2)+'\n');
- const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,remainingDue:readyCandidates.length-due.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length,priorityDraftsChecked:due.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
+ const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,skippedStaticAssets,remainingDue:readyCandidates.length-due.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length,priorityDraftsChecked:due.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
  fs.mkdirSync(path.dirname(reportPath),{recursive:true});fs.writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({checked:due.length,pending:pending.length,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
+ console.log(JSON.stringify({checked:due.length,pending:pending.length,skippedStaticAssets,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
 module.exports={auditDue,selectAuditBatch,primaryCallUrl,auditTarget,inspect};
