@@ -2,6 +2,22 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-10",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-10",
+  "items": [
+    {
+      "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+      "title": "Iron Viz | 2027 Qualifiers Now Open"
+    },
+    {
+      "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+      "title": "Alicia C. Shepard Legacy Fellowship - IWMF"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Iron Viz | 2027 Qualifiers Now Open; Alicia C. Shepard Legacy Fellowship - IWMF."
+}, 
+{
+  "date": "2026-12-10",
   "type": "dados",
   "title": "Publicação editorial verificada — 2026-12-10",
   "items": [

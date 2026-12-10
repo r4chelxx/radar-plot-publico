@@ -1,6 +1,39 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+    "title": "Iron Viz | 2027 Qualifiers Now Open",
+    "org": "Tableau",
+    "summary": "O 2027 Iron Viz Qualifiers começaram oficialmente. Envie seu tema temporal para entrar na maior competição mundial de visualização de dados.",
+    "type": "contest",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "Envie agora Embora os aplicativos de dados do Tableau não sejam elegíveis para submissões do Iron Viz, prepare-se para testar suas habilidades do Data Apps de uma forma grande no futuro — fique atento! Criar um perfil do Tableau Public Vizzes deve ser publicado no Tableau Public para ser considerado como entradas válidas para concursos. Por favor, reveja as regras do Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules para os termos e condições completos, incluindo elegibilidade e restrições, e observe que todas as entradas devem ser pastas de trabalho nativas do Tableau (os aplicativos de dados não são permitidos). Todas as entradas devem ser construídas nativamente no Tableau Desktop ou Tableau Desktop Public Edition e publicadas como uma pasta de trabalho padrão para o seu perfil Tableau Public. Por que meu país não está incluído na lista de países elegíveis para participação?",
+    "deadline": "2027-01-18",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.tableau.com/community/iron-viz",
+    "apply": "https://www.tableau.com/community/iron-viz"
+  },
+  {
+    "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+    "title": "Alicia C. Shepard Legacy Fellowship - IWMF",
+    "org": "International Women’s Media Foundation",
+    "summary": "A Alicia C. Shepard Legacy Fellowship, nomeada em homenagem ao falecido jornalista e autor, apoia jornalistas perseguindo histórias ambiciosas que desafiam narrativas convencionais, desenvolvimento profissional de carreira e oportunidades de promoção da diversidade no jornalismo. Aplicações para o 20...",
+    "type": "Fellowship",
+    "themes": [
+      "Gênero",
+      "Jornalismo"
+    ],
+    "scope": "aberto a mulheres e jornalistas não-binários de todas as nacionalidades",
+    "deadline": "2027-01-11",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+    "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
+  },
+  {
     "id": "auto-0dd712861ed75c7a",
     "title": "SEJ Awards: FAQs",
     "org": "SEJ",
