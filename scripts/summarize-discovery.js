@@ -43,6 +43,7 @@ lines.push('- Gmail configurado nesta execução: '+(r.sourceLimitations?.gmailC
 const gmailCoverage={complete:'completa',partial:'parcial',unavailable:'indisponível'}[r.sourceLimitations?.gmailCoverage]||'não informada';
 const gmailStop=r.sourceLimitations?.gmailRateLimited?'limite de leitura da API':r.sourceLimitations?.gmailTemporaryFailure?'falha temporária da API':r.sourceLimitations?.gmailReadBudget?'limite de mensagens por execução':null;
 lines.push('- Cobertura do Gmail nesta execução: '+gmailCoverage+(gmailStop?' ('+gmailStop+')':'')+'.');
+if(r.gmailBodies)lines.push('- Corpos de e-mail lidos por inteiro: '+r.gmailBodies.full+'. Apenas trechos: '+r.gmailBodies.snippetOnly+'. Partes de texto indisponíveis: '+r.gmailBodies.missingTextParts+'.');
 lines.push('- Cobertura integral do LinkedIn confirmada: não.');
 lines.push('- Publicação de novos registros confirmada por este relatório: não.');
 lines.push('','**Estado da coleta:** '+(r.overallStatus||'unknown'));

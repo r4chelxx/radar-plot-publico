@@ -80,7 +80,7 @@ test('Gmail keeps hidden HTML button destinations and replays older parser check
   const first=await gmail.collect(fetcher,env);assert.equal(first.health[0].status,'ok');assert.equal(first.leads.length,2);assert.equal(reads,1);
   assert(first.leads.some(x=>x.url==='https://official.example/fellowship'));
   assert(!JSON.stringify(first).includes('<p>'));
-  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,6);
+  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,7);
   await gmail.collect(fetcher,env);assert.equal(reads,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
@@ -296,7 +296,7 @@ test('Gmail unwraps opportunity links in Substack emails and names the item from
   assert.equal(r.leads[0].url,'https://www.faspe-ethics.org/how-to-apply');
   assert.match(r.leads[0].title,/FASPE abre inscri/);
   assert.equal(r.leads[0].editorialStatus,'unverified');
-  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,6);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'cursor.json'))).extractionVersion,7);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 
@@ -338,5 +338,35 @@ test('Gmail resumes a budget-limited page and preserves leads around deleted mes
   assert.equal(second.health[0].coverageStatus,'complete');
   assert.deepEqual(second.leads.map(x=>x.url),['https://example.org/two']);
   assert.deepEqual(attempts,['one','deleted','two']);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
+
+test('Gmail reads the end of large HTML bodies and separately stored text MIME parts',async()=>{
+ const id='edition';
+ const fs=require('node:fs'),path=require('node:path'),os=require('node:os');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-gmail-full-'));
+ const cursor=path.join(dir,'cursor.json'),requests=[];
+ const encode=body=>Buffer.from(body).toString('base64url');
+ const fetcher=async url=>{
+  const u=new URL(url);requests.push(u.pathname);
+  let result;
+  if(u.hostname==='oauth2.googleapis.com')result={access_token:'token'};
+  else if(u.pathname.endsWith('/labels'))result={labels:[{id:'label',name:'Radar PLOT.'}]};
+  else if(u.pathname.endsWith('/messages'))result={messages:[{id}]};
+  else if(u.pathname.endsWith('/attachments/text-body'))result={data:encode('Reporting fellowship applications open: <https://publisher.example/call>')};
+  else result={snippet:'https://snippet.example/funding-not-in-body',payload:{mimeType:'multipart/alternative',parts:[
+   {mimeType:'text/plain',body:{attachmentId:'text-body',size:90}},
+   {mimeType:'text/html',body:{data:encode('x'.repeat(110000)+'<h2>Base de dados municipal</h2><p><a href=https://provider.example/series>Acesse</a></p>')}},
+   {mimeType:'application/pdf',body:{attachmentId:'nontext-file',size:500}}
+  ]}};
+  return {ok:true,json:async()=>result};
+ };
+ try{
+  const result=await gmail.collect(fetcher,{RADAR_GMAIL_CLIENT_ID:'x',RADAR_GMAIL_CLIENT_SECRET:'y',RADAR_GMAIL_REFRESH_TOKEN:'z',RADAR_GMAIL_CURSOR_FILE:cursor});
+  assert.deepEqual(result.leads.map(x=>x.url),['https://provider.example/series','https://publisher.example/call']);
+  assert.equal(result.health[0].fullBodiesRead,1);
+  assert.equal(result.health[0].snippetOnly,0);
+  assert(!requests.some(p=>p.endsWith('/nontext-file')));
+  assert.doesNotMatch(fs.readFileSync(cursor,'utf8'),/text-body|Reporting fellowship/);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });

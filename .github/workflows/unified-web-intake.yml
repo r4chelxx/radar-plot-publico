@@ -305,7 +305,7 @@ jobs:
           fs.writeFileSync('intake/candidate-triage.json',JSON.stringify({generatedAt:new Date().toISOString(),leads},null,2)+'\n');
           console.log(JSON.stringify({candidateTriage:leads.length}));
           NODE
-          LEAD_PAGE_LIMIT=240 LEAD_INSPECTION_CONCURRENCY=12 node scripts/inspect-lead-pages.js
+          LEAD_PAGE_LIMIT=360 LEAD_INSPECTION_CONCURRENCY=12 node scripts/inspect-lead-pages.js
           node scripts/require-inspection-health.js intake/lead-evidence.json
       - name: Prepare editorial review sample
         if: github.event_name != 'pull_request'

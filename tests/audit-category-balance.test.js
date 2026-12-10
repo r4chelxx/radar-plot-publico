@@ -49,3 +49,19 @@ test('dated rate limits defer inspection without downloading an unrelated binary
  assert.equal(item.audit.result,'non_html_resource_candidate');
  assert.equal(downloaded,false);
 });
+
+test('pressure expands the audit and reserves turns for recent leads, imminent calls and older work',()=>{
+ const {auditBatchLimit,selectAuditBatch}=require('../scripts/audit-editorial-queue');
+ const asOf=new Date('2026-12-10T11:00:00Z');
+ assert.equal(auditBatchLimit(1300,''),320);
+ assert.equal(auditBatchLimit(50,''),150);
+ assert.equal(auditBatchLimit(1300,'999'),360);
+ const older=Array.from({length:80},(_,i)=>({id:'old-'+i,category:'opportunities',firstSeen:'2026-02-01'}));
+ const urgent={id:'call',category:'opportunities',firstSeen:'2026-12-01',audit:{httpStatus:200,checkedAt:'2026-12-09T06:00:00Z',structuredEvidence:{deadline:'2026-12-12'}}};
+ const recent={id:'recent',category:'opportunities',firstSeen:'2026-12-10'};
+ const result=selectAuditBatch([...older,urgent,recent],40,new Set(),asOf);
+ assert(result.slice(0,8).includes(urgent));
+ assert(result.slice(0,8).includes(recent));
+ assert(result.slice(0,8).some(x=>x.id.startsWith('old-')));
+ assert.equal(result.length,40);
+});

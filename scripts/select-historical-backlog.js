@@ -95,9 +95,15 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   for(const item of items){if(selected.length>=n)break;if(!used.has(item.id)){selected.push(item);used.add(item.id)}}
   return selected;
  };
- const googleNewsReserve=ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl)
+ const unresolvedWrappers=ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl)
   .sort((a,b)=>String(a.lastInspectedAt||a.firstSeen||'').localeCompare(String(b.lastInspectedAt||b.firstSeen||''))||String(a.id).localeCompare(String(b.id)))
-  .slice(0,Math.min(6,Math.max(1,Math.floor(cap/3))));
+ const wrapperLimit=Math.min(options.googleNewsResolveLimit??6,Math.max(1,Math.floor(cap/3)));
+ const freshWrappers=wrapperLimit>=9?unresolvedWrappers.filter(item=>{
+  const firstSeen=Date.parse(item.firstSeen||'');
+  return item.category==='opportunities'&&!item.lastInspectedAt&&(item.origin==='new'||Number.isFinite(firstSeen)&&nowMs-firstSeen<=7*86400000);
+ }).slice(0,Math.floor(wrapperLimit/3)):[];
+ const freshWrapperIds=new Set(freshWrappers.map(item=>item.id));
+ const googleNewsReserve=[...freshWrappers,...unresolvedWrappers.filter(item=>!freshWrapperIds.has(item.id))].slice(0,wrapperLimit);
  const reserveIds=new Set(googleNewsReserve.map(x=>x.id));
  // Only the reserved wrappers consume the small resolver budget. The rest stay
  // in history and rotate on later runs without wasting HTML requests or slots.

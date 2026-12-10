@@ -12,7 +12,8 @@ const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=req
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
-const googleNewsResolveLimit=Math.max(0,Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT||6));
+const configuredResolverLimit=Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT??18);
+const googleNewsResolveLimit=Number.isFinite(configuredResolverLimit)?Math.min(30,Math.max(0,Math.floor(configuredResolverLimit))):18;
 let googleNewsResolutionAttempts=0,googleNewsResolutionSuccesses=0,googleNewsResolutionFailures=0;
 function decode(value){return String(value||'').replace(/&(?:amp|and);/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&nbsp;/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();}
 function visibleText(html){return cleanText(String(html||'')).slice(0,1200);}
@@ -164,7 +165,7 @@ async function main(){
  const retryCategories=new Map(retryIndex.items.map(x=>[x.id,x.category]));
  const matchedRetryIds=new Set(Object.keys(previous?.leads||{}).filter(id=>retryIds.has(id)));
  for(const item of input.leads||[]){try{const id=require('./lead-identity').identity(item.url).id;if(retryIds.has(id))matchedRetryIds.add(id)}catch{}}
- const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{retryIds,retryCategories});
+ const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{retryIds,retryCategories,googleNewsResolveLimit});
  const selected=backlog.selected;
  const results=[];
  const concurrency=Math.min(12,Math.max(1,Number(process.env.LEAD_INSPECTION_CONCURRENCY||12)));
