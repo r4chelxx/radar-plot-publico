@@ -19,11 +19,11 @@ function mergeApprovedManifests(current,incoming){
  const byUrl=new Map();
  for(const item of merged.approved){
   for(const url of entryUrls(item))byUrl.set((item.category||'')+':'+url,item);
-  if(item.review?.officialUrl)byOfficial.set(canonicalUrl(item.review.officialUrl),item);
+  if(item.review?.officialUrl)byOfficial.set((item.category||'')+':'+canonicalUrl(item.review.officialUrl),item);
  }
  for(const entry of incoming.approved||[]){
   const key=(entry.category||'')+':'+(entry.record?.id||entry.review?.officialUrl||'');
-  const existing=byKey.get(key)||byOfficial.get(canonicalUrl(entry.review?.officialUrl));
+  const existing=byKey.get(key)||byOfficial.get((entry.category||'')+':'+canonicalUrl(entry.review?.officialUrl));
   const urlDuplicate=entryUrls(entry).map(url=>byUrl.get((entry.category||'')+':'+url)).find(Boolean);
   // Different IDs that point to the same category-specific official page are aliases.
   // Preserve strict conflict detection when the approval identity itself matches.
@@ -38,7 +38,7 @@ function mergeApprovedManifests(current,incoming){
    continue;
   }
   merged.approved.push(entry);byKey.set(key,entry);
-  if(entry.review?.officialUrl)byOfficial.set(canonicalUrl(entry.review.officialUrl),entry);
+  if(entry.review?.officialUrl)byOfficial.set((entry.category||'')+':'+canonicalUrl(entry.review.officialUrl),entry);
   for(const url of entryUrls(entry))byUrl.set((entry.category||'')+':'+url,entry);
  }
  return merged;
