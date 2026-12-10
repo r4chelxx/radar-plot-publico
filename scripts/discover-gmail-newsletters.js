@@ -229,7 +229,14 @@ async function collect(fetcher=fetch,env=process.env){
   // Persist the migrated cursor without the retired flags so the next run uses its new page token.
   delete cursor.paginationExhausted;
   delete cursor.incrementalFollowupRequired;
-  if(parserChanged||labelChanged)cursor={...cursor,pageToken:'',processedIdHashes:[],extractionVersion,labelName:label};
+  if(parserChanged||labelChanged){
+   const historical=cursor.processedIdHashesByVersion||{};
+   const previousVersion=String(cursor.extractionVersion??'legacy');
+   if(Array.isArray(cursor.processedIdHashes)&&cursor.processedIdHashes.length){
+    historical[previousVersion]=[...new Set([...(historical[previousVersion]||[]),...cursor.processedIdHashes])];
+   }
+   cursor={...cursor,pageToken:'',processedIdHashes:historical[String(extractionVersion)]||[],processedIdHashesByVersion:historical,extractionVersion,labelName:label};
+  }
   const leads=[],seen=new Set(),processedIds=new Set(cursor.processedIdHashes||[]);let scanned=0,skippedAlready=0,pages=0,nextToken=(cursor.complete||resetCheckpoint)?'':(cursor.pageToken||'');
   let stalled=null,readAttempts=0,missingMessages=0,budgetReached=false;
   let freshScanned=0,tokenExpired=false,fullBodiesRead=0,snippetOnly=0,missingTextParts=0;
@@ -304,7 +311,7 @@ async function collect(fetcher=fetch,env=process.env){
   const complete=!stalled&&!budgetReached&&!nextToken;
   saveCursor(nextToken,[...processedIds],complete);
   return {source:'gmail',leads,health:[{
-   ...health,status:'ok',items:leads.length,scanned,freshScanned,fullBodiesRead,snippetOnly,missingTextParts,skippedAlready,readAttempts,missingMessages,budgetReached,checkpointIds:processedIds.size,pages,
+   ...health,status:'ok',items:leads.length,scanned,freshScanned,fullBodiesRead,snippetOnly,missingTextParts,skippedAlready,readAttempts,missingMessages,budgetReached,checkpointIds:processedIds.size,historicalCheckpointIds:Object.values(cursor.processedIdHashesByVersion||{}).reduce((n,ids)=>n+ids.length,0),pages,
    coverageStatus:complete?'complete':'partial',checkpoint:cursorFile,cursorReset:tokenExpired?'expired-page-token':resetCheckpoint?'stale-or-legacy-checkpoint':null,
    ...(stalled?{
     reason:stalled.message,errorCode:stalled.gmailApiReason,

@@ -65,3 +65,12 @@ test('pressure expands the audit and reserves turns for recent leads, imminent c
  assert(result.slice(0,8).some(x=>x.id.startsWith('old-')));
  assert.equal(result.length,40);
 });
+
+test('classified resources fill the audit batch ahead of uncategorized links',()=>{
+ const items=[];
+ for(let i=0;i<20;i++)items.push({id:'unclassified-'+i,category:'uncategorized',firstSeen:'2026-01-01'});
+ for(const category of ['opportunities','datasets','tools'])for(let i=0;i<10;i++)items.push({id:category+i,category,firstSeen:'2026-09-01'});
+ const batch=selectAuditBatch(items,20);
+ assert.equal(batch.filter(x=>x.category==='uncategorized').length,0);
+ assert.equal(batch.length,20);
+});

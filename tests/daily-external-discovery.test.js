@@ -80,7 +80,11 @@ test('Gmail keeps hidden HTML button destinations and replays older parser check
   const first=await gmail.collect(fetcher,env);assert.equal(first.health[0].status,'ok');assert.equal(first.leads.length,2);assert.equal(reads,1);
   assert(first.leads.some(x=>x.url==='https://official.example/fellowship'));
   assert(!JSON.stringify(first).includes('<p>'));
-  assert.equal(JSON.parse(fs.readFileSync(cursor)).extractionVersion,7);
+  const saved=JSON.parse(fs.readFileSync(cursor));
+  assert.equal(saved.extractionVersion,7);
+  assert.equal(saved.processedIdHashesByVersion.legacy.length,1);
+  assert.equal(saved.processedIdHashes.length,1);
+  assert.equal(first.health[0].historicalCheckpointIds,1);
   await gmail.collect(fetcher,env);assert.equal(reads,1);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });

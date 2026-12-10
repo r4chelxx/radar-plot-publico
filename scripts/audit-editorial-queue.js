@@ -60,6 +60,7 @@ function selectAuditBatch(items,limit=defaultAuditLimit,priorityIds=new Set(),as
   take(pool.filter(recent),Math.floor(reserve/4));
   take(pool,reserve-(selected.length-before));
  }
+ take(ordered.filter(item=>categories.includes(item.category)),limit-selected.length);
  take(ordered,limit-selected.length);
  return selected;
 }
