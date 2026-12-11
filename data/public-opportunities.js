@@ -1,6 +1,39 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
+    "title": "Bolsa GIJC27 para jornalistas investigativos",
+    "org": "Global Investigative Journalism Network",
+    "summary": "A GIJN oferece bolsas para jornalistas participarem da conferência de jornalismo investigativo GIJC27, em Roterdã. A modalidade integral cobre passagem aérea, hotel por quatro noites e inscrição; despesas com visto e transporte até o aeroporto de origem ficam por conta da pessoa selecionada.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "Jornalistas profissionais, inclusive freelancers, de países em desenvolvimento ou em transição. A GIJN prioriza candidaturas do Sul Global e de grupos historicamente sub-representados; exige inglês para acompanhar a conferência e preencher a inscrição.",
+    "deadline": "2027-01-31",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://gijn.org/stories/gijc2027-fellowship-application/",
+    "apply": "https://docs.google.com/forms/d/1BFw81_Kv0nZ94FjNi_0VuQziRLLYyTACK0IKbYbeqV0/viewform"
+  },
+  {
+    "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+    "title": "NCS Award for Best Commentary",
+    "org": "New Competition School",
+    "summary": "Prêmio de artigo de opinião sobre direito da concorrência, economia e concentração do poder empresarial, promovido pela New Competition School em parceria com a Tech Policy Press. A proposta vencedora e até três finalistas podem ser editadas e publicadas pela parceira.",
+    "type": "Award",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "Estudantes universitários, doutorandos e pessoas formadas nos últimos três anos em áreas relacionadas. O texto deve ser em inglês, ter de 800 a 1.500 palavras e abordar um dos temas do edital.",
+    "deadline": null,
+    "deadlineStatus": "Prazo em revisão: a divulgação da Tech Policy Press citava 30/11/2026; não foi confirmada a prorrogação para 14/12/2026.",
+    "status": "em verificação",
+    "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+    "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
+  },
+  {
     "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
     "title": "Bolsa JAWS 2027 de Jornalismo de Saúde",
     "org": "Journalism & Women Symposium",
@@ -664,7 +697,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Europa ou vínculo editorial/temático europeu: cumprir pelo menos dois de três critérios oficiais",
     "deadline": "2026-12-10",
     "deadlineStatus": "Confirmado na página oficial: 10/12/2026, 12h CET",
-    "status": "aberta",
+    "status": "encerrada",
     "value": "Premiação por categoria; consultar valores e regras vigentes antes da inscrição",
     "duration": "Edição 2027; obras publicadas entre 01/12/2025 e 31/12/2026",
     "modality": "Inscrição de trabalho jornalístico publicado",

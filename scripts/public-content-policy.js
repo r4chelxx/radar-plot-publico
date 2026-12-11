@@ -1,5 +1,7 @@
 const PROCESS_LANGUAGE = /\b(?:nesta (?:ficha|revis[aã]o|leitura)|ficha de descoberta|fonte de descoberta|revis[aã]o assistida|publicad[oa] manualmente|extra[ií]d[oa] de|respondeu http|source note|captured page|(?:n[aã]o )?(?:foi|foram) (?:testad|conferid|verificad|confirmad)|metadados? (?:confirmad|verificad)|fora do pipeline)\b/i;
 const NAVIGATION_NOISE = /\b(?:back to all|jump to content|main menu|navigation|create account|log in|contact us|all rights reserved|page discussion|read edit view history)\b/i;
+const SOCIAL_SHARE_NOISE = /(?:Facebook\s+X\s+LinkedIn\s+WhatsApp|Share via Email\s+Print|Compartilhar (?:no|por) (?:Facebook|WhatsApp))/i;
+const PROMOTIONAL_CTA = /(?:Procurando por .{3,80}\?\s*(?:Ignore|Ignorar|Acesse)|(?:Comece|Experimente|Acesse) agora (?:gr[aá]tis|noss[ao]s?))/i;
 const DATASET_PAGE_NOISE = /(?:Seguidores\s+0|Não há descrição para essa organização|Social\s+Twitter\s+Facebook|Dados e recursos\s+Dicionário de Dados|Explorar\s+Mais informações\s+Ir para recurso|Skip to main content\s+Início\s+Organizações)/i;
 const GENERIC_DATASET_LIMITATION = /A página consultada não detalha todas as limitações, a atualização e a qualidade do recurso/i;
 const TAG_DUMP = /(?:^|\.\s)(?:[A-Z][A-Z0-9-]{2,}\s+){3,}[A-Z][A-Z0-9-]{2,}(?:\.|$)/;
@@ -29,6 +31,8 @@ function publicContentIssues(category,record) {
     if(typeof value!=='string'||!value.trim())continue;
     if(PROCESS_LANGUAGE.test(value))issues.push(`${field}: linguagem de processo interno`);
     if(NAVIGATION_NOISE.test(value))issues.push(`${field}: texto de navegação ou página copiado`);
+    if(SOCIAL_SHARE_NOISE.test(value))issues.push(`${field}: botões de compartilhamento copiados`);
+    if(PROMOTIONAL_CTA.test(value))issues.push(`${field}: chamada promocional copiada`);
     if(TAG_DUMP.test(value))issues.push(`${field}: sequência de etiquetas copiada`);
     if(category==='datasets'&&DATASET_PAGE_NOISE.test(value))issues.push(`${field}: navegação do portal copiada`);
     if(category==='datasets'&&field==='limitations'&&GENERIC_DATASET_LIMITATION.test(value))issues.push('limitations: aviso genérico sem limite documentado');
@@ -63,6 +67,7 @@ function assertPublicationContent(category,record,{requireCompleteSummary=false}
 
   const main=category==='opportunities'?record?.summary:category==='datasets'?record?.description:record?.desc;
   if(category==='opportunities'&&requireCompleteSummary&&(!/[.!?]["”']?$/.test(String(main||'').trim())||/(?:\.{3}|…)/.test(String(main||''))||/Consulte a página oficial para verificar prazo, elegibilidade/i.test(String(main||''))))blocking.push('summary: resumo incompleto ou genérico');
+  if(category==='opportunities'&&record?.scope&&/(?:\betc\s*$|\b(?:antes do dia|at[ée] o dia)\s+\d{1,2}\s+de\s+\w+\s*$)/i.test(record.scope))blocking.push('scope: requisito truncado');
   if(category==='datasets'&&!String(main||'').trim())blocking.push('description: descrição editorial ausente');
   if(category==='tools'&&/A página do produto não detalha todos os limites de uso, preços, retenção ou licença/i.test(String(main||'')))blocking.push('desc: aviso genérico em vez de limite documentado');
   if(blocking.length)throw new Error(`Public content policy rejected ${record?.id||'record'}: ${blocking.join('; ')}`);

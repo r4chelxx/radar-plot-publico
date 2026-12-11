@@ -91,13 +91,13 @@ function editorialFit(title,text){
 }
 function evidenceSummary(text,description){
  const signal=/grant|fellowship|funding|award|scholarship|prize|contest|competition|application|journalis|reporting|bolsa|edital|jornalismo/i;
- const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©/i;
+ const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©|Facebook\s+X\s+LinkedIn|Share via Email\s+Print/i;
  const complete=[];
  for(const source of [description,text]){
   if(!source)continue;
   for(const part of new Intl.Segmenter('en',{granularity:'sentence'}).segment(clean(source))){
    const candidate=part.segment.trim();
-   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
+   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||/Facebook\s+X\s+LinkedIn|Share via Email\s+Print/i.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
    if(!complete.includes(candidate))complete.push(candidate);
   }
   if(complete.join(' ').length>=100)break;

@@ -4692,6 +4692,194 @@
           "licenseStatus": "stated"
         }
       }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-2b830c2aa8a798c5",
+        "name": "Ajuda à educação — KfW · Guiné",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Guiné; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/GIN/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-11",
+        "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-11",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+        "checkedAt": "2026-12-11T04:28:31.603Z",
+        "evidence": "International aid disbursed to total education, KfW to Guinea (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Guinea; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "b358398557b288439ec552611e3268f7f0236e826404c39932257808abb3aa6f",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-9ab76409e70984d0",
+        "name": "Ajuda à educação — UNICEF",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
+        "lastChecked": "2026-12-11",
+        "url": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-11",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+        "checkedAt": "2026-12-11T04:28:31.609Z",
+        "evidence": "International aid disbursed to total education, UNICEF to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ghana; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "6b2ecb7dbe9b6c357cc77e1a09c588602eb07003c2255a4814cf19096d99fc2b",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-12166c30cc062af8",
+        "name": "Ajuda à educação — UNICEF · Cambodia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/KHM/indicator/5.1.8_KHM.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.8_KHM.TOTA.AID.UNICEF",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-11",
+        "url": "https://data.worldbank.org/indicator/5.1.8_KHM.TOTA.AID.UNICEF",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Cambodia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-11",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.8_KHM.TOTA.AID.UNICEF",
+        "checkedAt": "2026-12-11T04:28:31.972Z",
+        "evidence": "International aid disbursed to total education, UNICEF to Cambodia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cambodia; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "c98c5a75bd6fc2d676ddabf60ed986c54add0ce353d3f7cdd9a525fa5ca782aa",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-865cae798f80d9bb",
+        "name": "Ajuda à educação — New Zealand · Afghanistan",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Afghanistan; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/AFG/indicator/5.1.9_AFG.TOTA.AID.NZL?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-11",
+        "url": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de New Zealand ao setor de educação em Afghanistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-11",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
+        "checkedAt": "2026-12-11T04:28:32.706Z",
+        "evidence": "International aid disbursed to total education, New Zealand to Afghanistan (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Afghanistan; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "47109e45b1a155e5231fb2663bb662bd256204a1b1472a20d7a69eb319bd6012",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
     }
   ],
   "pending": [

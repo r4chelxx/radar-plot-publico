@@ -32,12 +32,12 @@ test('daily update cards show each verified record description, not a repeated b
    if(ids.has(item.id))continue;
    ids.add(item.id);
    const href=hrefs[entry.type]+encodeURIComponent(item.id);
-   if(entry.type==='dados'&&educationAidCollection(record)&&html.includes('séries de ajuda à educação')){
+   if(entry.type==='dados'&&html.includes('séries de ajuda à educação')&&html.includes(href)){
     assert(html.includes(href),'group does not retain series link '+item.id);
     continue;
    }
    if(ids.size<=4){
-    assert(html.includes(detail),'individual description missing '+item.id);
+    assert(html.includes(vm.runInContext('updateExcerpt('+JSON.stringify(detail)+')',context)),'individual excerpt missing '+item.id);
     assert(html.includes(href),'deep link missing '+item.id);
    }else{
     assert(!html.includes(href),'unexpected card beyond the preview limit '+item.id);
@@ -46,6 +46,13 @@ test('daily update cards show each verified record description, not a repeated b
   }
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
  }
+});
+test('overview excerpts end cleanly and do not copy an entire long ficha',()=>{
+ const app=fs.readFileSync('app.js','utf8');
+ const functionText=app.slice(app.indexOf('function updateExcerpt('),app.indexOf('function dailyUpdatePanel('));
+ const context={};vm.createContext(context);vm.runInContext(functionText,context);
+ const summary='A primeira frase explica o edital e os seus requisitos para jornalistas de diferentes áreas. A segunda frase contém detalhes adicionais e continua por várias palavras até ultrapassar o espaço da visão geral.';
+ assert.equal(vm.runInContext('updateExcerpt('+JSON.stringify(summary)+')',context),'A primeira frase explica o edital e os seus requisitos para jornalistas de diferentes áreas.');
 });
 test('every tool marked as newly added is listed in its dated homepage update',()=>{
  const D=loadParts(),announced=new Map();

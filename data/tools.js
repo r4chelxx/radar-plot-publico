@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+  "name": "SpiderFoot.tools (serviço independente)",
+  "kind": "Consultas OSINT no navegador",
+  "url": "https://spiderfoot.tools/",
+  "linkCheckedAt": "2026-12-11",
+  "linkCheckStatus": "ok",
+  "desc": "Serviço independente para consultar sinais públicos relacionados a nomes de usuário, emails e endereços IP no navegador. Não é operado nem endossado pelo projeto SpiderFoot de código aberto; confira os resultados nas fontes originais."
+}, 
+{
   "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
   "name": "BikeNetKit",
   "kind": "software para análise de dados",

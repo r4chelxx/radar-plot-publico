@@ -1,6 +1,82 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-11",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+      "title": "SpiderFoot"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SpiderFoot."
+}, 
+{
+  "date": "2026-12-11",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
+      "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South."
+},
+{
+  "date": "2026-12-11",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
+      "title": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan."
+}, 
+{
+  "date": "2026-12-11",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+      "title": "NCS Award for Best Commentary"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: NCS Award for Best Commentary."
+},
+{
+  "date": "2026-12-11",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "auto-2b830c2aa8a798c5",
+      "title": "Ajuda à educação — KfW · Guiné"
+    },
+    {
+      "id": "auto-9ab76409e70984d0",
+      "title": "Ajuda à educação — UNICEF"
+    },
+    {
+      "id": "auto-12166c30cc062af8",
+      "title": "Ajuda à educação — UNICEF · Cambodia"
+    },
+    {
+      "id": "auto-865cae798f80d9bb",
+      "title": "Ajuda à educação — New Zealand · Afghanistan"
+    },
+    {
+      "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
+      "title": "Atlas da Notícia — veículos on-line verificados"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — KfW · Guiné; Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
+}, 
+{
   "date": "2026-12-10",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-10",

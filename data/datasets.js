@@ -1,6 +1,138 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
+  "name": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-11",
+  "url": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Global Partnership for Education (CF and EPDF) ao setor de educação em Tajikistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+}, 
+{
+  "id": "auto-2b830c2aa8a798c5",
+  "name": "Ajuda à educação — KfW · Guiné",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Guiné; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/GIN/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-11",
+  "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "auto-9ab76409e70984d0",
+  "name": "Ajuda à educação — UNICEF",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
+  "lastChecked": "2026-12-11",
+  "url": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "auto-12166c30cc062af8",
+  "name": "Ajuda à educação — UNICEF · Cambodia",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Cambodia; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/KHM/indicator/5.1.8_KHM.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_KHM.TOTA.AID.UNICEF",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-11",
+  "url": "https://data.worldbank.org/indicator/5.1.8_KHM.TOTA.AID.UNICEF",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Cambodia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "auto-865cae798f80d9bb",
+  "name": "Ajuda à educação — New Zealand · Afghanistan",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Afghanistan; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/AFG/indicator/5.1.9_AFG.TOTA.AID.NZL?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-11",
+  "url": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de New Zealand ao setor de educação em Afghanistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
+  "name": "Atlas da Notícia — veículos on-line verificados",
+  "org": "Projor",
+  "territoryTier": "Brasil",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Municípios do Brasil com veículos no recorte verificado",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Não informado pela fonte oficial",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Municípios do Brasil com veículos no recorte verificado",
+  "api": "https://api.atlas.jor.br/api/v1/media/verified",
+  "docs": "https://atlas.jor.br/dados/app/",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-11",
+  "url": "https://atlas.jor.br/dados/app/",
+  "description": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil."
+}, 
+{
   "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
   "name": "Ajuda à educação — UNICEF · Geórgia",
   "org": "World Bank",
