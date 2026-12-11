@@ -1,6 +1,46 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-11",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+      "title": "NCS Award for Best Commentary"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: NCS Award for Best Commentary."
+},
+{
+  "date": "2026-12-11",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "auto-2b830c2aa8a798c5",
+      "title": "Ajuda à educação — KfW · Guiné"
+    },
+    {
+      "id": "auto-9ab76409e70984d0",
+      "title": "Ajuda à educação — UNICEF"
+    },
+    {
+      "id": "auto-12166c30cc062af8",
+      "title": "Ajuda à educação — UNICEF · Cambodia"
+    },
+    {
+      "id": "auto-865cae798f80d9bb",
+      "title": "Ajuda à educação — New Zealand · Afghanistan"
+    },
+    {
+      "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
+      "title": "Atlas da Notícia — veículos on-line verificados"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — KfW · Guiné; Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
+}, 
+{
   "date": "2026-12-10",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-10",

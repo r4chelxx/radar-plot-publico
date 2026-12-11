@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+  "org": "New Competition School",
+  "title": "NCS Award for Best Commentary",
+  "summary": "Nova Escola de Competição e Política de Tecnologia Imprensa: Prêmio de Melhor Comentário É estudante universitário, candidato a doutoramento ou recém-graduado com interesse em direito da concorrência, economia ou política?",
+  "type": "Award",
+  "scope": "As inscrições devem ser escritas em inglês e submetidas antes do dia 14 de dezembro Os participantes devem ser matriculados em um diploma universitário, ou ter concluído esse diploma nos últimos três anos (não incluindo pausas de carreira para cuidar responsabilidades etc",
+  "themes": [
+    "Oportunidades editoriais"
+  ],
+  "fit": 5,
+  "deadline": "2026-12-14",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+  "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
+}, 
+{
   "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
   "org": "Journalism & Women Symposium",
   "title": "Bolsa JAWS 2027 de Jornalismo de Saúde",
@@ -770,7 +788,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Confirmado na página oficial: 10/12/2026, 12h CET",
     "eligibility": "restrita",
     "fit": 6,
-    "status": "aberta",
+    "status": "encerrada",
     "value": "Premiação por categoria; consultar valores e regras vigentes antes da inscrição",
     "duration": "Edição 2027; obras publicadas entre 01/12/2025 e 31/12/2026",
     "modality": "Inscrição de trabalho jornalístico publicado",
