@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T07:49:47.387Z",
-  "sourceQueueUpdatedAt": "2026-12-11T07:49:16.877Z",
+  "generatedAt": "2026-12-11T09:49:42.273Z",
+  "sourceQueueUpdatedAt": "2026-12-11T09:49:00.902Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 14,
-    "drafts": 14,
+    "eligibleForDrafting": 8,
+    "drafts": 8,
     "byCategory": {
       "opportunities": 6,
-      "datasets": 7,
-      "tools": 1
+      "datasets": 0,
+      "tools": 2
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -161,85 +161,49 @@
     },
     {
       "schemaVersion": 1,
-      "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
-      "category": "datasets",
+      "id": "ab7d0cc353dbb340267eee15f2ab4844aaaf46380f797baf26f4f738f7ec9d16",
+      "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "url": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
         "discoveryProviders": [
-          "World Bank Open Data"
+          "Opportunity Desk"
         ],
-        "pageTitle": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
+        "pageTitle": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists",
+        "checkedAt": "2026-12-11T09:49:00.902Z",
         "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
+        "contentType": "text/html; charset=UTF-8"
       },
       "evidence": {
         "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
+          "callSignal": true,
+          "deadline": "2026-12-15",
+          "eligibility": true,
+          "rolling": false
         },
-        "sourceExcerpt": "International aid disbursed to total education, UNICEF to Georgia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
+        "sourceExcerpt": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. Please apply online starting November 15th, 2026 until December 15th, 2026. Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time off from their daily obligations and recover from their difficult working conditions, whilst learning new skills to better protect themselves by taking part in comprehensive safety trainings program on digital security. THE FELLOWSHIP PROGRAM The 2027 RSF Fellowship Program runs from May until October and encompasses: A comprehensive, hands-on training program in digital security, including individual risk assessments and mentoring in risk mitigation strategies. Workshops on safety and resilience-building for journalists covering sensitive issues. Peer-to-peer exchange with colleagues from different regions and professional backgrounds. Insights into the activities of Reporters Without Borders, a human rights organisation active around the world. Networking opportunities with German media professionals and newsrooms. Opportunities to meet with relevant stakeholders in German civil society and policy fields. Holistic support for individual psychosocial needs. We expect fellows to be available for all program activities. Please plan to spend up to approximately 20 to 25 hours per week on training, workshops and activities. Although there will be breaks in the programme that can be individually used for travel or work purposes, it will not be possible to keep to a full-time editorial schedule while taking part in the fellowship. The fellowship aims to empower journalists to promote digital self-defence among their colleagues and networks of media professionals. After completing the fellowship, participants are expected to conduct at least one workshop or training session in their country of residence. WHAT RSF GERMANY PROPOSES In addition to the program outlined above, RSF will cover: Visa and travel expenses Assistance with all visa-related matters A furnished studio apartment in Berlin for the duration of the fellowship A monthly stipend Travel and health insurance Public transportation costs within Germany Travel to networking events and/or journalism conferences A co-working space in a Berlin media hub Touristic and social activities PERIOD OF STAY IN BERLIN The Fellowship runs from May to October 2027. The exact travel dates to and from Berlin will be coordinated with the selected participants. RSF will assist with obtaining the necessary visa. However, being selected for the program does not automatically guarantee a positive or timely visa outcome. WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. This includes both full-time staff and freelancers working in any type of medium. We actively promote diversity and encourage applicants from a range of backgrounds to apply. Expectations include: Fellows are expected to openly discuss their experiences and challenges as working journalists with a group of peers from diverse backgrounds. They should also share the knowledge they acquire during the programme with their colleagues back home. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). The program will be conducted entirely in English, so fluency in speaking, reading and writing English is required in order to participate fully. Please be aware that: The RSF Fellowship is open to applicants from any country who are at significant risk due to their journalistic work. However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes. RSF can only support journalists working in independent media; those working in government or politically affiliated media workers will not be considered. Applicants working as investigative journalists on topics related to human rights, such as climate change, corruption, labour rights or migration, will be given positive consideration in the selection process. To apply, candidates will be asked to address the following: Their experiences of threats or persecution, and how these relate directly to their journalistic activity. Concrete ideas demonstrating how the fellowship will positively impact their current work situation. They should also describe the type of digital threats they encounter and explain how digital security training would impact their personal safety, as well as that of their colleagues and sources. THE TRAINING PROGRAM FOR DIGITAL SELF-DEFENSE A main goal of the program will be to improve the participants’ digital security. Fellows should demonstrate a strong interest in developing an in-depth understanding of digital safety for journalists. However, a high level of existing proficiency in digital security is not required.The application is open to anyone who is familiar with using computers and smartphones. Topics covered in the workshops include: Operational security, including risk assessments and security planning Online identity management for investigative journalists, including the technical background and practical use of anonymization tools Secure online communication concepts, technology and tools, including secure online conferencing for interviews Password and account security and data protection for social media and other online accounts used for media work Device security for the computers and mobile phones of journalists at risk Website security for media websites under attack Secure online and offline data storage including encryption for media files Open Source Intelligence (OSINT) Concepts against digital violence, including online gender-based violence, doxxing, impersonation and trolling Safe use of AI for media professionals, including the protection of sensitive data and the use of AI assistants as tools for developing security concepts HOW TO APPLY If you match the eligibility criteria outlined above, you can apply for the RSF Fellowship Program until December 15th, 2026. Please register and fill out the online application form and upload the required documents here .Please be prepared to submit the following: A completed online application form A scan of your passport CV Contact information for two professional references The deadline for applications is Tuesday, December 15th, 2026 at 12:00 PM (CET). PARTNERS & COOPERATIONS The RSF BERLIN FELLOWSHIP PROGRAM is funded by the Berlin Senate Department for Economic Affairs, Energy and Public Enterprises , as well as the generous support of Reporters without Borders Germany’s members and donors. Latest Posts What to do when your device is seized Online content takedowns in India: dealing with legal pressure and self-censorship Online content takedowns: 10 practical recommendations for journalists The Propaganda Monitor Toolkit: resources for journalists How the Kremlin uses disinformation to push its narrative Navigating Interrogations in China (Part 2): 20 Practical Rules for Journalists Interrogated in China Navigating Interrogations in China (Part 1): Key insights about the interrogation system RSF Berlin Fellowship 2027: Applications Now Open",
+        "structuredData": [],
         "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.2_GEO.TOTA.AID.UNICEF%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
+        "resourceLinks": []
       },
       "recordDraft": {
-        "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
-        "name": "Ajuda à educação — UNICEF · Geórgia",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
+        "id": "ab7d0cc353dbb340267eee15f2ab4844aaaf46380f797baf26f4f738f7ec9d16",
+        "org": "The Berlin Senate Department",
+        "title": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists",
+        "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program.",
+        "type": "Fellowship",
+        "scope": "WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa ap",
         "themes": [
-          "Dados abertos"
+          "Jornalismo"
         ],
-        "coverage": "Amostra de observações da API para Geórgia; períodos observados: 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Geórgia, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+        "fit": 5,
+        "deadline": "2026-12-15",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
+        "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -298,436 +262,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_MOZ.TOTA.AID.DEU%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
-        "name": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Moçambique; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Alemanha (GIZ e KfW) ao setor de educação em Moçambique, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.5_MWI.TOTA.AID.GPE%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
-        "name": "Ajuda à educação — Parceria Global para a Educação · Malawi",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Parceria Global para a Educação ao setor de educação em Malawi, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_GNB.TOTA.AID.PORT%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
-        "name": "Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Guiné-Bissau; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Cooperação Portuguesa ao setor de educação em Guiné-Bissau, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, JICA to Malawi (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, JICA to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, JICA to Malawi (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_MWI.TOTA.AID.JICA%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
-        "name": "Ajuda à educação — JICA · Malawi",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação em Malawi, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_BFA.TOTA.AID.NLD%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
-        "name": "Ajuda à educação — Países Baixos · Burkina Faso",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Países Baixos ao setor de educação em Burkina Faso, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
       "category": "tools",
       "status": "draft_only",
@@ -736,7 +270,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-11T07:49:02.036Z",
+        "checkedAt": "2026-12-11T09:48:55.420Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -768,92 +302,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Global Partnership for Education (CF and EPDF) to Tajikistan (USD million)",
-        "checkedAt": "2026-12-11T07:49:16.877Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Global Partnership for Education (CF and EPDF) to Tajikistan (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Global Partnership for Education (CF and EPDF) to Tajikistan (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_TJK.TOTA.AID.GPE%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
-        "name": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-11",
-        "url": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Global Partnership for Education (CF and EPDF) ao setor de educação em Tajikistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -862,7 +310,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-11T07:48:59.638Z",
+        "checkedAt": "2026-12-11T09:48:52.926Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -902,116 +350,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
-        "discoveryProviders": [
-          "Targeted public web search — Global South Opportunities"
-        ],
-        "pageTitle": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities",
-        "checkedAt": "2026-12-11T07:49:00.439Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-31",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . The programme is intended for journalists working in developing or transitioning countries, with priority given to applicants from the Global South and historically underrepresented groups. The fellowship offers eligible journalists an opportunity to participate in an international investigative journalism conference, develop their professional knowledge and strengthen their capacity to produce impactful journalism. Journalists working in print, online media, television, video, radio, documentary and multimedia formats are eligible to apply. Applicants with experience in investigative journalism or data journalism are particularly encouraged, although the supplied eligibility criteria describe this experience as an advantage rather than a strict requirement. The application deadline is 31 January 2027 , and successful applicants will be notified by email by the end of April 2027. GIJC27 Fellowship Overview Opportunity: Global Investigative Journalism Conference 2027 Fellowship Organiser: Global Investigative Journalism Network (GIJN) Target applicants: Professional journalists in developing or transitioning countries Priority groups: Journalists from the Global South and historically underrepresented communities Eligible media: Print, online, television, video, radio, documentary and multimedia Preferred experience: Investigative journalism or data journalism Language requirement: Working knowledge of English Application deadline: 31 January 2027 Notification of successful applicants: By the end of April 2027 Post-conference requirement: Produce a related story or present conference learnings to colleagues or the wider journalism community Application method: Online application form About the Global Investigative Journalism Network The Global Investigative Journalism Network is an international organisation supporting investigative journalism and the journalists who pursue it. Its work includes connecting journalists, sharing investigative reporting techniques and promoting journalism that holds powerful institutions and individuals accountable. The Global Investigative Journalism Conference brings together journalists and other professionals to exchange knowledge, explore investigative methods and strengthen reporting skills. Through the GIJC27 Fellowship, eligible journalists can seek support to participate in this professional learning opportunity. Who Is Eligible to Apply? The fellowship is open to professional journalists working in developing or transitioning countries. Eligible applicants may work in: Print journalism and newspapers Online journalism and digital publications Television and video journalism Radio and audio journalism Documentary production Multimedia journalism Experience in investigative reporting or data journalism is an advantage. The organisers prioritise applications from the Global South and historically underrepresented groups. Applicants should consult the developing-country reference list provided in the application information to determine whether their country is included. Journalists who cannot afford the cost of attending the conference but are based in a country outside that list are still encouraged to apply and explain their circumstances in the additional notes section. English proficiency is required. Conference panels and workshops will be conducted in English, and applications must also be submitted in English. Fellowship Requirements Selected fellows must demonstrate how they will apply and share the knowledge gained at GIJC27. Following the conference, each fellow is required to complete one of two activities: Produce a story: Publish or produce a story directly related to the conference. Share knowledge: Deliver a presentation based on the knowledge gained at GIJC27 to colleagues or the wider journalism community. Applicants should review the organisers’ detailed guidelines and examples before applying. These requirements are important because fellowship participation carries a responsibility to transfer the benefits of the conference to the broader journalism community. Detailed guidelines: https://docs.google.com/document/d/1U1ln_H1-p-xfZyZaMrlBvLTt6mERsSGqVZIQzCTgb1U/edit?usp=sharing How to Apply for the GIJC27 Fellowship Interested journalists should complete the official online application form before the deadline. The supplied form requests basic personal and professional information, including: Email address First and last name Gender Nationality Region Country or territory where the applicant works City where the applicant works Applicants should read the full application carefully and provide accurate information. They should also review the eligibility criteria and post-conference requirements before submitting their applications. Application deadline: 31 January 2027. Successful fellows will be notified by email by the end of April 2027. Due to the high volume of applications, the organisers state that they cannot provide individual updates to applicants about their application status. How to Strengthen an Application Applicants can improve the clarity and relevance of their submissions by taking the following steps: Demonstrate professional journalism experience: Clearly explain their current journalism role and the type of media work they produce. Highlight investigative or data journalism skills: Where applicable, provide evidence of experience investigating complex issues, analysing data or producing accountability-focused reporting. Explain the value of participation: Identify the reporting skills, investigative methods or professional knowledge they hope to gain from the conference. Plan to share knowledge: Consider in advance whether they could produce a conference-related story or present new techniques to colleagues after attending. Explain financial barriers where relevant: Applicants outside the listed eligible countries who cannot afford attendance costs should use the additional notes section to explain their circumstances, as directed by the organisers. Submit in English: Ensure all application responses are clear and complete. VISIT OFFICIAL WEBSITE TO APPLY Journalists interested in investigative reporting, data journalism and professional development should review the official criteria and apply before 31 January 2027. Applicants should also note that the supplied announcement does not specify the conference location, the exact financial benefits of the fellowship or whether all attendance expenses are covered. These details should be confirmed through the official GIJN information and application process. For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations. Tags DataJournalism GIJC27 GIJN GlobalInvestigativeJournalismNetwork globalsouth GlobalSouthOpportunities InternationalJournalism InvestigativeJournalism JournalismFellowship JournalismOpportunities MediaFellowship ProfessionalDevelopment GSO Plug 3 Send an email October 14, 2026 4 minutes read Facebook X LinkedIn WhatsApp Telegram Share via Email Print Share Facebook X LinkedIn WhatsApp Telegram Share via Email GSO Plug 3 Get USD 75,000 for Innovative Climate Intervention Research: CIEIF Opens Sixth Grant Round Worldwide Get USD 75,000 for Innovative Climate Intervention Research: CIEIF Opens Sixth Grant Round Worldwide A Job That Has Never Existed Before: The Earth Foundation is Hiring a Remote Head of Partnerships to Build 40+ Country Sponsorships A Job That Has Never Existed Before: The Earth Foundation is Hiring a Remote Head of Partnerships to Build 40+ Country Sponsorships Related Articles TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago Internet Society Fellowship Program 2027: Fully Funded Leadership Fellowship with US$5,000 Project Grant 16 hours ago Fully Funded ETH Zurich Summer Research Fellowship 2027 in Switzerland | CHF 4,000 Stipend 19 hours ago Humboldt Residency Programme 2027: Applications Open for International Researchers, Artists and Civil Society Professionals 19 hours ago Check Also Close fellowships Humboldt Residency Programme 2027: Applications Open for International Researchers, Artists and Civil Society Professionals 19 hours ago . Enter your Email address Recent Posts Africa Wiki Women Project Manager Job 2027: Remote Opportunity to Lead the African Gender Knowledge Initiative 4 minutes ago Apply Now: MEXT Scholarship 2027 Fully Funded Teacher Training Opportunities for Primary and High School Teachers 12 minutes ago LEEP is Hiring Two Senior Career Opportunities in Anglophone Africa, Regional Head and Senior Program Manager 22 minutes ago TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students 16 hours ago By GSO Plug 3 TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students 16 hours ago Internet Society Fellowship Program 2027: Fully Funded Leadership Fellowship with US$5,000 Project Grant 16 hours ago NSF Scholarships in Science, Technology, Engineering and Mathematics (S-STEM) Programme 2027 – Funding Opportunities for US Higher Education Institutions 16 hours ago NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding 17 hours ago All (4774) Categories Jobs 5,866 fellowships 3,251 Scholarships 1,741 Internships 1,396 Funding 1,068 GSO 157 Opinion Articles 14 Facebook X LinkedIn WhatsApp Telegram Viber Back to top button Close Search for: Facebook X LinkedIn YouTube Instagram Telegram TikTok WhatsApp Most Commented February 9, 2026 Understanding pathogen loads from food handlers’ speech: Implications for foodborne illness risks January 6, 2023 RELOCATE & WORK IN THE UK AS A HEALTHCARE ASSISTANT January 6, 2023 ATTENDING FUNDED INTERNATIONAL CONFERENCES IS A NECESSITY: HERE IS WHY February 12, 2023 FROM GOKWE TO OXFORD: THE STORY OF A GIRL WHO DARED TO DREAM February 20, 2023 Global South Indaba: Inviting Opinion Articles February 24, 2023 A DEDICATED LIFE OF GIVING BACK TO COMMUNITY: THE STIRRING STORY OF ERIC NGANG (UNIVERSITY OF BIRMINGHAM) Popular Posts Jobs Africa Wiki Women Project Manager Job 2027: Remote Opportunity to Lead the African Gender Knowledge Initiative 4 minutes ago Apply Now: MEXT Scholarship 2027 Fully Funded Teacher Training Opportunities for Primary and High School Teachers 12 minutes ago LEEP is Hiring Two Senior Career Opportunities in Anglophone Africa, Regional Head and Senior Program Manager 22 minutes ago TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students 16 hours ago Recent Close Search for Close Log In Forget? Remember me Log In",
-        "structuredData": [
-          {
-            "@type": [
-              "Person",
-              "Organization"
-            ],
-            "name": "Global South Opportunities"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Global South Opportunities",
-            "url": "https://www.globalsouthopportunities.com"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/10/CIJC.png"
-          },
-          {
-            "@type": "WebPage",
-            "name": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities",
-            "url": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
-            "datePublished": "2026-10-14T11:24:42+00:00",
-            "dateModified": "2026-10-14T16:12:16+00:00"
-          },
-          {
-            "@type": "Person",
-            "name": "GSO Plug 3",
-            "url": "https://www.globalsouthopportunities.com/author/asmuringaigmail-com/"
-          },
-          {
-            "@type": "BlogPosting",
-            "name": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global",
-            "description": "The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027",
-            "author": {
-              "name": "GSO Plug 3"
-            },
-            "datePublished": "2026-10-14T11:24:42+00:00",
-            "dateModified": "2026-10-14T16:12:16+00:00"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "Article",
-            "name": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
-            "description": "The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027 (GIJC27) Fellowship. The programme is intended",
-            "url": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Global South Opportunities"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "GSO Plug 3",
-              "url": "https://www.globalsouthopportunities.com/author/asmuringaigmail-com/"
-            },
-            "datePublished": "2026-10-14T11:24:42+00:00",
-            "dateModified": "2026-10-14T16:12:16+00:00"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
-        "org": "Global South Opportunities",
-        "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
-        "summary": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . The programme is intended for journalists working in developing or transitioning countries, with priority given to applicants from the Global South and historically underrepresented groups. The fellowship offers eligible journalists an opportunity to participate in an international investigative journalism conference, develop their professional knowledge and strengthen their capacity to produce impactful journalism.",
-        "type": "Fellowship",
-        "scope": "Journalists working in print, online media, television, video, radio, documentary and multimedia formats are eligible to apply",
-        "themes": [
-          "Jornalismo investigativo",
-          "Jornalismo"
-        ],
-        "fit": 7,
-        "deadline": "2027-01-31",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
-        "apply": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
       "category": "opportunities",
       "status": "draft_only",
@@ -1022,7 +360,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "checkedAt": "2026-12-11T07:49:01.806Z",
+        "checkedAt": "2026-12-11T07:50:56.415Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1059,6 +397,48 @@
       "missingFields": [
         "org"
       ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://spiderfoot.tools/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "SpiderFoot - Online OSINT Tools for Asset Recon",
+        "checkedAt": "2026-12-11T09:48:55.922Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "SpiderFoot - Online OSINT Tools for Asset Recon $ ./spiderfoot --scan █ > SpiderFoot: Powerful OSINT Tools, Directly in Your Browser > Skip the complex GitHub deployments and Python environments. Run comprehensive open-source intelligence (OSINT) scans, trace digital footprints, and uncover attack surfaces instantly. No installation required. spiderfoot@osint:~/username$ Username Email Profile Viewers IP Address $ [ Execute Scan ] Privacy Search OFF When enabled, no history task is created and this scan’s query and results are not saved to the database. Google public-web results can still load without being saved. Required providers still receive the submitted query. Recent usernames are shared between Username Search and Profile Viewers in this browser. Privacy Search skips adding your query to this list. Recent usernames Show all [i] // USAGE_TIPS > Enter exact username without @ symbol > Try variations: username123, user.name, user_name > Executing scan across datasources... Process may require several moments [√] SCAN_RESULTS [!] SCAN_FAILED [0] NO_RESULTS > Adjust query parameters or select different module RECON_WORKFLOW // SEE_THE SCAN_FLOW > A username search moves from common public checks to wider web context and a transparent scan record. 01 COMMON_SCAN_RESULTS 02 SEARCH_ENGINE_RESULTS 03 COMMON_SITE_SCAN_LOG OUTPUT_01 // START_HERE Check up to 1,875 sites by username. The scan API checks public-site responses across 17 configured categories. Results appear as each page returns, with progress based on the number of sites checked. 1,875 API sites are grouped into 17 categories: Social, Creator, Developer, Creative, Community, Gaming, Entertainment, Music, Learning, Shopping, Donation, Finance, Email, Other, Dating, Political, Adult. Follow the returned site checks and matching profiles as the scan progresses. Treat every returned match as a lead to verify, not proof of identity or account ownership. RUN_A_USERNAME_SCAN OUTPUT_02 // EXPAND_CONTEXT Add public-web context to the search. Search-engine results extend the initial scan with discoverable public pages, helping you review source context rather than relying on a single platform result. Surface relevant public references from the broader indexed web. Compare wording, dates, and source context before drawing conclusions. Use results as research leads, with authorization and proportionate follow-up. EXPLORE_PUBLIC_CONTEXT OUTPUT_03 // TRACE_ACTIVITY Follow the scan as it works. The common-site scan log makes the process easier to inspect by showing checks, outcomes, and the activity behind the result summary. See which common-site checks are running and which have completed. Keep research progress visible instead of treating the scan as a black box. Use the log to understand coverage and choose an appropriate next step. VIEW_SCAN_ACTIVITY FULL_WORKFLOW_DEMO 01—03 Your browser does not support embedded video. 01 / 03 WORKFLOW_PREVIEW PREVIOUS NEXT POPULAR_RESEARCH // HOT BLOG > Practical OSINT guides and privacy notes from the research log. MORE_POSTS May 15, 2026 Elena Hartmann How to Use SpiderFoot.tools: Complete Browser-Based OSINT Guide for Username, Email & IP Scans Learn how to use SpiderFoot.tools for browser-based username, email, and IP OSINT scans, interpret each result layer, and verify leads respons... 18722 26 READ → May 08, 2026 Elena Hartmann Is SpiderFoot Safe to Use? A Practical OSINT Safety Guide SpiderFoot can be a safe and valuable OSINT tool when it is installed from trusted sources, kept private and updated, used only with authoriza... 4035 23 READ → May 30, 2026 Elena Hartmann What Can Someone Find From Your Username? A Digital Footprint Guide A username alone may reveal little. Reused across public platforms, however, it can become a correlation point that links profiles, posts, pro... 3364 19 READ → MORE_POSTS KNOWLEDGE_BASE // OSINT FAQ > Key guidance for using public-information research tools carefully, accurately, and within an authorized scope. 01 // What Is SpiderFoot.tools? SpiderFoot.tools is an independent browser-based OSINT service for researching publicly available information. It is a third-party service, not the SpiderFoot open-source project. Read more about the service and its operating standards on About . 02 // How long does a full scan take? A full username scan usually takes about 120 seconds (2 minutes) , while a full email scan takes about 60 seconds (1 minute) . These are estimates; scans may take longer during busy periods as more people scan at the same time. The username workflow covers more than 2,500 sites across 15+ categories, so checking this volume takes time. Read our methodology to learn how scans run and how coverage is handled. We are continuing to optimize scan performance and increase server capacity to shorten wait times. 03 // How should I read and verify results? Treat every result as a research lead. Review the original source, compare independent evidence, check dates and context, and separate observed facts from inference. Our methodology explains the verification approach in more detail. 04 // Can a match be a false positive? Yes. Shared usernames, stale records, copied content, and incomplete third-party data can all produce misleading matches. Do not use one result, an AI summary, or a public profile as proof of identity, ownership, intent, or wrongdoing. 05 // What data sources are checked? Available checks depend on the input type, feature availability, and third-party source status. They may include public websites, indexed pages, profile services, and network-context providers. A source being queried does not make its output complete, current, or conclusive. 06 // How are privacy and retention handled? Search inputs and limited technical metadata may be retained to operate features, prevent abuse, and provide research-history continuity. Submit only information you are authorized to investigate and review the Privacy Policy before using the service. MORE_QUESTIONS? Explore guidance for username, email, IP, safe verification, and responsible OSINT research. VIEW_FULL_FAQ",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+        "name": "SpiderFoot",
+        "kind": "Online OSINT Tools for Asset Recon",
+        "url": "https://spiderfoot.tools/",
+        "linkCheckedAt": "2026-12-11",
+        "linkCheckStatus": "ok",
+        "desc": "Looking for SpiderFoot online? Skip the SpiderFoot GitHub setup. Access our free OSINT tools directly in your browser for instant threat reconnaissance."
+      },
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
