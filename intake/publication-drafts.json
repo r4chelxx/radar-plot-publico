@@ -1,24 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T04:27:19.155Z",
-  "sourceQueueUpdatedAt": "2026-12-11T04:27:03.742Z",
+  "generatedAt": "2026-12-11T07:49:47.387Z",
+  "sourceQueueUpdatedAt": "2026-12-11T07:49:16.877Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 15,
-    "drafts": 15,
+    "eligibleForDrafting": 14,
+    "drafts": 14,
     "byCategory": {
       "opportunities": 6,
-      "datasets": 8,
+      "datasets": 7,
       "tools": 1
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 0,
+      "opportunities": 1,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
-      "opportunities": {},
+      "opportunities": {
+        "org": 1
+      },
       "datasets": {},
       "tools": {}
     }
@@ -289,92 +291,6 @@
         "status": "aberta",
         "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
         "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, KfW to Guinea (USD million)",
-        "checkedAt": "2026-12-10T08:23:45.777Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, KfW to Guinea (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, KfW to Guinea (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_GIN.TOTA.AID.ADPP.KFW%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
-        "name": "Ajuda à educação — KfW · Guiné",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Guiné; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-10",
-        "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -812,166 +728,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "91e4b6b14332a11009c1d94f91322b0ad3a29420cca7de6c27146c2cc5258644",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/our-work-environment-grants",
-        "discoveryProviders": [
-          "Pulitzer Center"
-        ],
-        "pageTitle": "Our Work/Environment Reporting Grants",
-        "checkedAt": "2026-12-10T05:57:27.391Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": null,
-          "eligibility": true,
-          "rolling": true
-        },
-        "sourceExcerpt": "Our Work/Environment Reporting Grants | Pulitzer Center Skip to main content Main Menu Navigation Our Work/Environment Reporting Grants The Pulitzer Center is now accepting applications for its initiative focused on climate change and its effects on workers and work. As the world heats up, what jobs and employment sectors, what factory practices, what sorts of manufacturing–from computer chips to batteries to food production to fast-fashion–are threatened or must change? How to Apply Apply Now GRANT OVERVIEW The Pulitzer Center, a nonprofit organization that supports independent global journalism, is now accepting applications for a reporting initiative focused on climate change and its effects on workers and work. This ambitious initiative, Our Work/Environment , seeks to explore the global climate risks playing out in fields and on factory floors and being discussed in company boardrooms. As the world heats up, what jobs and employment sectors, what factory practices, what sorts of manufacturing–from computer chips to batteries to food production to fast-fashion–are threatened or must change? What factors will affect work? Heat, yes. Competition for water, for sure. We want you to reveal the real-world problems of working as temperatures rise, and then tell us much more. Stories that document the impact on labor rights and the livelihoods of some of the world’s most vulnerable workers—including women who are often heads of household—as well as those that document companies that are working on solutions, and which are aiming for sustainability at scale, are of interest. We encourage stories that help inform the public about the interconnected nature of business, climate, and consumer choices. We welcome stories that explain policy in real terms and plumb legal suits, when useful. Transparency and governance is a cross-cutting theme for all of our focus areas. We seek to support deep dive reporting projects that follow the money across borders; shed light on opaque and harmful supply chains; and investigate the systems, organizations, and people that enable corruption. We encourage freelance and staff journalists with ambitious enterprise and strong in-depth reporting ideas to apply for Pulitzer Center support to cover the intersection of labor and climate in their communities. We are particularly interested in reporting from regions in Southeast Asia, Europe, Africa, and South America. All types of formats are welcome: print, digital, broadcast TV, radio, and film projects, as well as data and computer-assisted journalism. We encourage vivid, innovative storytelling that can be shared across platforms and in multiple languages. The amount awarded depends on the scope and complexity of the project, the media formats involved, and the distribution plan. This grant opportunity is now open, and applications will be reviewed on a first-come, rolling basis. We will prioritize proposals that can be completed, including publication, in one-four months. TO APPLY, YOU WILL BE ASKED TO PROVIDE THE FOLLOWING: A description of the proposed project in no more than 250 words; A preliminary budget estimate, including a basic breakdown of costs; A compelling distribution plan We aim to support teams that reflect the communities they report on. We hope this grant can help our partner organizations advance their diversity, equity, and inclusion goals and commitments. Proposals should include detailed distribution plans and letters of commitment from outlets where the stories will be published. The Pulitzer Center also encourages creative forms of content distribution and audience engagement beyond story publication. If you have ideas and strategies for engaging diverse audiences with your reporting project, please include them in our proposal submission form. We accept grant proposals on a rolling basis. You typically will hear back from us one-two weeks after submitting your application. Please refer to “ Tips for a Successful Pulitzer Center Grant Application ” for more information on how to apply. FREQUENTLY ASKED QUESTIONS Who is eligible to apply? This opportunity is open to U.S. residents and journalists around the world. We are open to proposals from freelance data journalists, staff journalists, or groups of newsrooms working in collaboration with a data project idea. We want to make sure that people from many backgrounds and perspectives are empowered to produce data journalism. We strongly encourage proposals from journalists and newsrooms who represent a broad array of social, racial, ethnic, underrepresented groups, and economic backgrounds. When will you be notifying applicants on whether they've been selected? We begin reviewing applications as soon as they are received and typically notify applicants within a month if they're being considered for support. If there is some urgency to the field reporting, the applicant should state the reason in the application. What is the budget range for the data journalism proposals? We do not have budget range for these data journalism awards. We will consider projects of any scope and size and and we are open to supporting multiple projects each year. Most awards for our past data journalism project support has been between $10,000-20,000, but may be more or less depending on circumstances. Do you pay stipends or salaries for freelance journalists? We expect news organizations to pay freelance journalists for their work, though in exceptional cases, we may consider stipends to cover a reporter's time, if provided in the budget with an explanation. It is OK to include costs of contractors, such as data researchers or data visualization/story designers in your proposal and budget. Please do not include stipends for journalists/team members who are in the employ of newsrooms or are being paid by a publisher. What are examples of editorial products or project expenses that the Pulitzer Center grants DON’T cover? Books (we can support a story that might become part of a book, as long as the story is published independently in a media outlet) Feature-length films (we do support short documentaries with ambitious distribution plans) Staff salaries Equipment purchases (equipment rentals are considered on a case-by-case basis) An outlet’s general expenses (for example rent, utilities, insurance) Seed money for start-ups Routine breaking news and coverage Advocacy/marketing campaigns Data projects aimed solely at academic research. Data should be developed to enhance/support journalism. More questions? Email us at [email protected] . We check emails daily and look forward to hearing from you. APPLY NOW",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "91e4b6b14332a11009c1d94f91322b0ad3a29420cca7de6c27146c2cc5258644",
-        "org": "Pulitzer Center",
-        "title": "Our Work/Environment Reporting Grants",
-        "summary": "Our Work/Environment Reporting Grants. The Pulitzer Center is now accepting applications for its initiative focused on climate change and its effects on workers and work.",
-        "type": "Grant",
-        "scope": "This opportunity is open to US residents and journalists around the world. We are open to proposals from freelance data journalists, staff journalists, or groups of newsrooms working in collaboration with a data project idea. We want to make sure that people from many backgrounds and perspectives are empowered to produce data journalism. We strongly encourage proposals from journalists and newsrooms who represent a broad array of social, racial, ethnic, underrepresented groups, and economic backgrounds.",
-        "themes": [
-          "Meio ambiente",
-          "Jornalismo de dados",
-          "Jornalismo"
-        ],
-        "fit": 7,
-        "deadline": null,
-        "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/our-work-environment-grants",
-        "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/our-work-environment-grants"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://atlas.jor.br/dados/app/",
-        "discoveryProviders": [],
-        "pageTitle": "Atlas da Notícia — veículos on-line verificados",
-        "checkedAt": "2026-12-11T04:27:03.742Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "Atlas da Notícia — veículos on-line verificados",
-            "publisher": {
-              "name": "Projor"
-            },
-            "description": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil.",
-            "spatialCoverage": "Municípios do Brasil com veículos no recorte verificado",
-            "distribution": {
-              "contentUrl": "https://api.atlas.jor.br/api/v1/media/verified",
-              "encodingFormat": "application/json"
-            }
-          },
-          {
-            "@type": "Article",
-            "description": "Veículos cadastrados, desertos de notícia e não desertos",
-            "url": "https://atlas.jor.br/dados/app/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Atlas da Notícia",
-              "url": "https://atlas.jor.br/"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Atlas da Notícia",
-              "url": "https://atlas.jor.br/equipe/atlas/"
-            },
-            "datePublished": "2022-01-01T15:55:00.000Z",
-            "dateModified": "2026-12-03T21:28:36.000Z"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.atlas.jor.br/api/v1/media/verified",
-            "label": "Atlas da Notícia — API pública de veículos verificados"
-          },
-          {
-            "url": "https://atlas.jor.br/api/",
-            "label": "API"
-          },
-          {
-            "url": "https://atlas.jor.br/api/",
-            "label": "API"
-          },
-          {
-            "url": "https://atlas.jor.br/api/",
-            "label": "API"
-          },
-          {
-            "url": "https://atlas.jor.br/api/",
-            "label": "API"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
-        "name": "Atlas da Notícia — veículos on-line verificados",
-        "org": "Projor",
-        "territoryTier": "Brasil",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Municípios do Brasil com veículos no recorte verificado",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Não informado pela fonte oficial",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Municípios do Brasil com veículos no recorte verificado",
-        "api": "https://api.atlas.jor.br/api/v1/media/verified",
-        "docs": "https://atlas.jor.br/dados/app/",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-11",
-        "url": "https://atlas.jor.br/dados/app/",
-        "description": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
       "category": "tools",
       "status": "draft_only",
@@ -980,7 +736,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-11T04:26:52.933Z",
+        "checkedAt": "2026-12-11T07:49:02.036Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -1012,6 +768,92 @@
     },
     {
       "schemaVersion": 1,
+      "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Global Partnership for Education (CF and EPDF) to Tajikistan (USD million)",
+        "checkedAt": "2026-12-11T07:49:16.877Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Global Partnership for Education (CF and EPDF) to Tajikistan (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Global Partnership for Education (CF and EPDF) to Tajikistan (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_TJK.TOTA.AID.GPE%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
+        "name": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.6_TJK.TOTA.AID.GPE?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-11",
+        "url": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Global Partnership for Education (CF and EPDF) ao setor de educação em Tajikistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -1020,7 +862,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-11T04:26:41.653Z",
+        "checkedAt": "2026-12-11T07:48:59.638Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1060,55 +902,163 @@
     },
     {
       "schemaVersion": 1,
-      "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+      "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+        "url": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
         "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
+          "Targeted public web search — Global South Opportunities"
         ],
-        "pageTitle": "NCS Award for Best Commentary",
-        "checkedAt": "2026-12-11T04:26:43.620Z",
+        "pageTitle": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities",
+        "checkedAt": "2026-12-11T07:49:00.439Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
       "evidence": {
         "checks": {
           "callSignal": true,
-          "deadline": "2026-12-14",
+          "deadline": "2027-01-31",
           "eligibility": true,
           "rolling": false
         },
-        "sourceExcerpt": "NCS Award for Best Commentary – New Competition School Skip to content New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy? Are you concerned about the dangers of concentrated economic power? Do you have views on how it could, or should, be countered? If so, consider entering the inaugural New Competition School Award for Best Commentary. The New Competition School (NCS) is a community of academics, members of civil society, practitioners and journalists seeking to address rising concentrations of private corporate power and the economic, political and societal dangers that flow from it. We take no corporate funding. The NCS Award for Best Commentary aims to recognise and platform outstanding work by students interested in competition law, economics and policy. We are looking for lively, practical contributions with a touch of ingenuity, which have the potential to shift the Overton window within competition law and policy. This year, we have teamed up with Tech Policy Press , a nonprofit publication read by policymakers, academics, journalists and technologists across the world. The winning entry and up to three runners-up will be edited and published there. For intellectually ambitious students and early career researchers, a publication in TPP is prestigious, and a great way to get your ideas out there alongside those of former ministers and regulators. Topic Europe’s economy is increasingly dominated by big business. Recent technological revolutions – particularly digitisation, platformisation, and the development of generative artificial intelligence – have opened up a plethora of new possibilities. Among them, has been an enhanced potential for the businesses that create and build these technologies to use them as an instrument to coerce and extract from other businesses that depend on them: a phenomenon that economist Cecilia Rikap calls “ control beyond ownership ”. A collective dependence on a small number of companies, whether in technology, pharma, agriculture or other sectors, leads to economic domination, where powerful businesses arbitrarily interfere with less powerful actors that depend on them. This situation is inherently anti-democratic , and fundamentally inimical to Europe’s socio-economic model . The abuse of economic power by large companies to harm smaller competitors or customers is often overlooked, and its pathological economic and social effects underacknowledged. Where instances of abuse have been detected and documented, competition authorities have been slow to react, and largely ineffective when they have. This neutering of the law has been the product of many factors, but a key contributor has been the rise of the “ more economic approach ” that has dramatically reduced the conceptual range of the law, and the scope for intervention. Among its prescriptions is that structural remedies, including but not limited to breakups, should only be used as a last resort. As Regulation 1/2003 prescribes , behavioural remedies have been used instead, in almost every instance. Yet the systemic concentration of market power we observe today is structural in nature, and must be addressed with a response that seeks to alter that structure. In that light, entries to the New Competition School Award for Best Commentary should be on one of the following topics: Choose one competition law decision in which behavioural remedies were preferred over structural remedies, and propose an alternate outcome and timeline where a spinoff or breakup was used instead. Describe and analyse an act (or acts) of aggression by an economically powerful business towards smaller competitors, suppliers, customers or other stakeholders from a perspective of an impacted company or an impacted person. Submission details Contributions should be complete drafts of a short article between 800 and 1500 words, themed around one of the two topics above. It must be drafted in line with the TPP contributor guidelines , and should be accessible to a policy-literate, but non-specialist audience. Submissions should include the names and affiliations of all authors, be in .docx or .odt format, and emailed to: newcompetitionschool@rebalance-now.de with the subject line “NCS Award for Best Commentary Submission”. Any conflicts of interest and corporate financing must be disclosed. If you have questions, please get in touch via the above email address. Eligibility Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc.: please get in touch if you are unsure). Co-authorship is encouraged, especially where it facilitates interdisciplinarity, providing all authors are eligible. Generative AI use should be declared, and is permitted for spell-checking, proof-reading, translation and general research purposes only. AI slop will not be considered. The entry must be unpublished and not under consideration elsewhere. Timeline Submissions close 14 December 2026 at 23:59 CET. Entrants will be notified on or before 31 January 2027. Jury and evaluation criteria Submissions will be evaluated according to their structure of thought, evidence base, practicality to inform enforcement and state intervention, awareness of the dangers of corporate power, and their relevance to current news and recent developments in competition policy. Entries will be pre-screened by New Competition School members Spencer Cohen (Geradin Partners), Todd Davies (University College London), Justine Haekens (KU Leuven) and Brianna Rock (Rebalance Now). The independent jury consists of scholars, practitioners, enforcers and policymakers: Barry Lynn (Executive Director, Open Markets Institute), Kati Cseres (Professor, University of Amsterdam), Alberto Alemanno (Professor, HEC Paris) and Ramsha Jahangir (Deputy Editor at Tech Policy Press).",
+        "sourceExcerpt": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . The programme is intended for journalists working in developing or transitioning countries, with priority given to applicants from the Global South and historically underrepresented groups. The fellowship offers eligible journalists an opportunity to participate in an international investigative journalism conference, develop their professional knowledge and strengthen their capacity to produce impactful journalism. Journalists working in print, online media, television, video, radio, documentary and multimedia formats are eligible to apply. Applicants with experience in investigative journalism or data journalism are particularly encouraged, although the supplied eligibility criteria describe this experience as an advantage rather than a strict requirement. The application deadline is 31 January 2027 , and successful applicants will be notified by email by the end of April 2027. GIJC27 Fellowship Overview Opportunity: Global Investigative Journalism Conference 2027 Fellowship Organiser: Global Investigative Journalism Network (GIJN) Target applicants: Professional journalists in developing or transitioning countries Priority groups: Journalists from the Global South and historically underrepresented communities Eligible media: Print, online, television, video, radio, documentary and multimedia Preferred experience: Investigative journalism or data journalism Language requirement: Working knowledge of English Application deadline: 31 January 2027 Notification of successful applicants: By the end of April 2027 Post-conference requirement: Produce a related story or present conference learnings to colleagues or the wider journalism community Application method: Online application form About the Global Investigative Journalism Network The Global Investigative Journalism Network is an international organisation supporting investigative journalism and the journalists who pursue it. Its work includes connecting journalists, sharing investigative reporting techniques and promoting journalism that holds powerful institutions and individuals accountable. The Global Investigative Journalism Conference brings together journalists and other professionals to exchange knowledge, explore investigative methods and strengthen reporting skills. Through the GIJC27 Fellowship, eligible journalists can seek support to participate in this professional learning opportunity. Who Is Eligible to Apply? The fellowship is open to professional journalists working in developing or transitioning countries. Eligible applicants may work in: Print journalism and newspapers Online journalism and digital publications Television and video journalism Radio and audio journalism Documentary production Multimedia journalism Experience in investigative reporting or data journalism is an advantage. The organisers prioritise applications from the Global South and historically underrepresented groups. Applicants should consult the developing-country reference list provided in the application information to determine whether their country is included. Journalists who cannot afford the cost of attending the conference but are based in a country outside that list are still encouraged to apply and explain their circumstances in the additional notes section. English proficiency is required. Conference panels and workshops will be conducted in English, and applications must also be submitted in English. Fellowship Requirements Selected fellows must demonstrate how they will apply and share the knowledge gained at GIJC27. Following the conference, each fellow is required to complete one of two activities: Produce a story: Publish or produce a story directly related to the conference. Share knowledge: Deliver a presentation based on the knowledge gained at GIJC27 to colleagues or the wider journalism community. Applicants should review the organisers’ detailed guidelines and examples before applying. These requirements are important because fellowship participation carries a responsibility to transfer the benefits of the conference to the broader journalism community. Detailed guidelines: https://docs.google.com/document/d/1U1ln_H1-p-xfZyZaMrlBvLTt6mERsSGqVZIQzCTgb1U/edit?usp=sharing How to Apply for the GIJC27 Fellowship Interested journalists should complete the official online application form before the deadline. The supplied form requests basic personal and professional information, including: Email address First and last name Gender Nationality Region Country or territory where the applicant works City where the applicant works Applicants should read the full application carefully and provide accurate information. They should also review the eligibility criteria and post-conference requirements before submitting their applications. Application deadline: 31 January 2027. Successful fellows will be notified by email by the end of April 2027. Due to the high volume of applications, the organisers state that they cannot provide individual updates to applicants about their application status. How to Strengthen an Application Applicants can improve the clarity and relevance of their submissions by taking the following steps: Demonstrate professional journalism experience: Clearly explain their current journalism role and the type of media work they produce. Highlight investigative or data journalism skills: Where applicable, provide evidence of experience investigating complex issues, analysing data or producing accountability-focused reporting. Explain the value of participation: Identify the reporting skills, investigative methods or professional knowledge they hope to gain from the conference. Plan to share knowledge: Consider in advance whether they could produce a conference-related story or present new techniques to colleagues after attending. Explain financial barriers where relevant: Applicants outside the listed eligible countries who cannot afford attendance costs should use the additional notes section to explain their circumstances, as directed by the organisers. Submit in English: Ensure all application responses are clear and complete. VISIT OFFICIAL WEBSITE TO APPLY Journalists interested in investigative reporting, data journalism and professional development should review the official criteria and apply before 31 January 2027. Applicants should also note that the supplied announcement does not specify the conference location, the exact financial benefits of the fellowship or whether all attendance expenses are covered. These details should be confirmed through the official GIJN information and application process. For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations. Tags DataJournalism GIJC27 GIJN GlobalInvestigativeJournalismNetwork globalsouth GlobalSouthOpportunities InternationalJournalism InvestigativeJournalism JournalismFellowship JournalismOpportunities MediaFellowship ProfessionalDevelopment GSO Plug 3 Send an email October 14, 2026 4 minutes read Facebook X LinkedIn WhatsApp Telegram Share via Email Print Share Facebook X LinkedIn WhatsApp Telegram Share via Email GSO Plug 3 Get USD 75,000 for Innovative Climate Intervention Research: CIEIF Opens Sixth Grant Round Worldwide Get USD 75,000 for Innovative Climate Intervention Research: CIEIF Opens Sixth Grant Round Worldwide A Job That Has Never Existed Before: The Earth Foundation is Hiring a Remote Head of Partnerships to Build 40+ Country Sponsorships A Job That Has Never Existed Before: The Earth Foundation is Hiring a Remote Head of Partnerships to Build 40+ Country Sponsorships Related Articles TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago Internet Society Fellowship Program 2027: Fully Funded Leadership Fellowship with US$5,000 Project Grant 16 hours ago Fully Funded ETH Zurich Summer Research Fellowship 2027 in Switzerland | CHF 4,000 Stipend 19 hours ago Humboldt Residency Programme 2027: Applications Open for International Researchers, Artists and Civil Society Professionals 19 hours ago Check Also Close fellowships Humboldt Residency Programme 2027: Applications Open for International Researchers, Artists and Civil Society Professionals 19 hours ago . Enter your Email address Recent Posts Africa Wiki Women Project Manager Job 2027: Remote Opportunity to Lead the African Gender Knowledge Initiative 4 minutes ago Apply Now: MEXT Scholarship 2027 Fully Funded Teacher Training Opportunities for Primary and High School Teachers 12 minutes ago LEEP is Hiring Two Senior Career Opportunities in Anglophone Africa, Regional Head and Senior Program Manager 22 minutes ago TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students 16 hours ago By GSO Plug 3 TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students 16 hours ago Internet Society Fellowship Program 2027: Fully Funded Leadership Fellowship with US$5,000 Project Grant 16 hours ago NSF Scholarships in Science, Technology, Engineering and Mathematics (S-STEM) Programme 2027 – Funding Opportunities for US Higher Education Institutions 16 hours ago NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding 17 hours ago All (4774) Categories Jobs 5,866 fellowships 3,251 Scholarships 1,741 Internships 1,396 Funding 1,068 GSO 157 Opinion Articles 14 Facebook X LinkedIn WhatsApp Telegram Viber Back to top button Close Search for: Facebook X LinkedIn YouTube Instagram Telegram TikTok WhatsApp Most Commented February 9, 2026 Understanding pathogen loads from food handlers’ speech: Implications for foodborne illness risks January 6, 2023 RELOCATE & WORK IN THE UK AS A HEALTHCARE ASSISTANT January 6, 2023 ATTENDING FUNDED INTERNATIONAL CONFERENCES IS A NECESSITY: HERE IS WHY February 12, 2023 FROM GOKWE TO OXFORD: THE STORY OF A GIRL WHO DARED TO DREAM February 20, 2023 Global South Indaba: Inviting Opinion Articles February 24, 2023 A DEDICATED LIFE OF GIVING BACK TO COMMUNITY: THE STIRRING STORY OF ERIC NGANG (UNIVERSITY OF BIRMINGHAM) Popular Posts Jobs Africa Wiki Women Project Manager Job 2027: Remote Opportunity to Lead the African Gender Knowledge Initiative 4 minutes ago Apply Now: MEXT Scholarship 2027 Fully Funded Teacher Training Opportunities for Primary and High School Teachers 12 minutes ago LEEP is Hiring Two Senior Career Opportunities in Anglophone Africa, Regional Head and Senior Program Manager 22 minutes ago TWAS-FAPESP Postdoctoral Fellowship 2027 in Brazil | Fully Funded Research Opportunity 16 hours ago University of Manchester Global Futures Scholarships 2027: Over £6 Million for International Undergraduate and Master’s Students 16 hours ago Recent Close Search for Close Log In Forget? Remember me Log In",
         "structuredData": [
           {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Global South Opportunities"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/10/CIJC.png"
+          },
+          {
+            "@type": "WebPage",
+            "name": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
+            "datePublished": "2026-10-14T11:24:42+00:00",
+            "dateModified": "2026-10-14T16:12:16+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "GSO Plug 3",
+            "url": "https://www.globalsouthopportunities.com/author/asmuringaigmail-com/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global",
+            "description": "The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027",
+            "author": {
+              "name": "GSO Plug 3"
+            },
+            "datePublished": "2026-10-14T11:24:42+00:00",
+            "dateModified": "2026-10-14T16:12:16+00:00"
+          },
+          {
             "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "Article",
+            "name": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
+            "description": "The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027 (GIJC27) Fellowship. The programme is intended",
+            "url": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Global South Opportunities"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "GSO Plug 3",
+              "url": "https://www.globalsouthopportunities.com/author/asmuringaigmail-com/"
+            },
+            "datePublished": "2026-10-14T11:24:42+00:00",
+            "dateModified": "2026-10-14T16:12:16+00:00"
           }
         ],
         "tabularData": [],
         "resourceLinks": []
       },
       "recordDraft": {
-        "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
-        "org": "New Competition School",
-        "title": "NCS Award for Best Commentary",
-        "summary": "New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy?",
-        "type": "Award",
-        "scope": "Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc",
+        "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
+        "org": "Global South Opportunities",
+        "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
+        "summary": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print The Global Investigative Journalism Network (GIJN) is inviting professional journalists to apply for the Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . The programme is intended for journalists working in developing or transitioning countries, with priority given to applicants from the Global South and historically underrepresented groups. The fellowship offers eligible journalists an opportunity to participate in an international investigative journalism conference, develop their professional knowledge and strengthen their capacity to produce impactful journalism.",
+        "type": "Fellowship",
+        "scope": "Journalists working in print, online media, television, video, radio, documentary and multimedia formats are eligible to apply",
         "themes": [
-          "Oportunidades editoriais"
+          "Jornalismo investigativo",
+          "Jornalismo"
         ],
-        "fit": 5,
-        "deadline": "2026-12-14",
+        "fit": 7,
+        "deadline": "2027-01-31",
         "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
         "eligibility": "parcial",
         "status": "aberta",
-        "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
-        "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
+        "rules": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
+        "apply": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/"
       },
       "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
+        "checkedAt": "2026-12-11T07:49:01.806Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-22",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. Eric Jackman Award for Excellence in Journalism Jury CJF Award for Climate Solutions Reporting Jury CJF Edward Burtynsky Award for Climate Photojournalism Jury CJF Hinton Award for Excellence in AI Safety Reporting CJF-Hinton Award for Excellence in AI Safety Reporting – Jury The Landsberg Award Jury 2027 2026 2025 2024 2023 2022 2021 2020 2019 Fellowships CJF Indigenous Health Journalism Fellowship Selection Committee CJF Black Journalism Fellowships Jury Black Journalism Fellowship Recipients 2025 Black Journalism Fellows Amarachi Amadike – 2025 Myrialine Catule – 2025 Amal Mohamud – 2025 Adriel Smiley – 2025 Bianca Thompson – 2025 Kayla Thompson – 2025 2024 Black Journalism Fellows Démar Grant – 2024 Dominique Gené – 2024 Zuhra Jibril – 2024 Daysha Loppie – 2024 Aajah Sauter – 2024 2023 Black Journalism Fellows Leïla Ahouman – 2023 Serena Lopez – 2023 Mzwandile Poncana – 2023 Daniel Reale-Chin – 2023 Rahma Shafi – 2023 2022 Black Journalism Fellows Wendy-Ann Clarke 2022 Ashleigh-Rae Thomas – 2022 Kiernan Green – 2022 Dorcas Marfo 2022 2021 Black Journalism Fellows Josie Fomé – 2021 Tiffany Mboyo Mongu – 2021 Dannielle Piper – 2021 CJF-CBC Indigenous Journalism Fellowship Jury CJF-CBC Indigenous Journalism Recipients 2025 CJF-CBC Indigenous Journalism Fellow Joy SpearChief-Morris – 2025 CJF-CBC Indigenous Journalism Fellow 2024 CJF-CBC Indigenous Journalism Fellows Savannah Ridley – 2024 CJF-CBC Indigenous Journalism Fellow Cory Bilyea – 2023-24 CJF-CBC Indigenous Journalism Fellow Jaclyn Hall – 2024 CJF-CBC Indigenous Journalism Fellow 2023 CJF-CBC Indigenous Journalism Fellows Sara Kae (Kanutski) – 2023-24 Tchadas Leo – 2023-24 Tanner Isaac – 2023-24 2022 CJF-CBC Indigenous Journalism Fellows Erin Blondeau – 2022-23 Renée Lilley – 2022-23 2021 CJF-CBC Indigenous Journalism Fellows Riley Yesno – 2021 2020 CJF-CBC Indigenous Journalism Fellows Karl Dockstader – 2020 2019 CJF-CBC Indigenous Journalism Fellows Charnel Anderson – 2019 2018 CJF-CBC Indigenous Journalism Fellows Jasmine Kabatay – 2018 Ntawnis Piapot – 2018 2017 CJF-CBC Indigenous Journalism Fellows Julian Brave NoiseCat – 2017 Lenard Monkman – 2017 2016 CJF-CBC Indigenous Journalism Fellows Stephanie Cram – 2016 Trevor Jang – 2016 2015 CJF-CBC Indigenous Journalism Fellows Nikki Wiart – 2015 2014 CJF-CBC Indigenous Journalism Fellows Chantelle Bellrichard – 2014 Tom Hanson Photojournalism Criteria Sammy Kogan – 2025 Evan Buhler – 2021 Marissa Tiel – 2020 Andrew Lahodynskyj – 2019 Tijana Martin – 2018 Chris Donovan – 2017 Eduardo Lima – 2016 Marta Iwanek – 2015 Hannah Yoon -2014 Galit Rodan – 2013 Michelle Siu – 2012 Aaron Vincent Elkaim – 2011 Adrien Veczan – 2010 Research and Education CJF Emerging News Voices Program CJF Emerging News Voices Program Frequently Asked Questions CJF NextGen Creator-Journalists Training Program CJF NextGen Creator-Journalists Training Program Frequently Asked Questions Research CJF Distinguished Research Fellow — John Wright Divided on facts and pessimistic about the world, Canadians still trust journalists Canadians want more local news on the issues that matter most Independent news impactful, but not replacing traditional journalism Digital deception now a ‘daily reality’ for nearly half of Canadians, new survey reveals Canadians want transparent media AI policy, poll says CJF & Maru Public Opinion: Media Literacy in the Age of AI Poisoned Well: Industry Roundtable on Journalists and Online Hate Canadians on Misinformation and Coronavirus Canadians on Vaccine Knowledge and Trust in News Quebecers on Vaccine Knowledge and Trust in News Media Literacy NewsWise Trust Wisely Keep Truth Human Keep Truth Well Doubt It? Check It. Challenge It. The Shattered Mirror Supporters DONATE NOW About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. Eric Jackman Award for Excellence in Journalism Jury CJF Award for Climate Solutions Reporting Jury CJF Edward Burtynsky Award for Climate Photojournalism Jury CJF Hinton Award for Excellence in AI Safety Reporting CJF-Hinton Award for Excellence in AI Safety Reporting – Jury The Landsberg Award Jury 2027 2026 2025 2024 2023 2022 2021 2020 2019 Fellowships CJF Indigenous Health Journalism Fellowship Selection Committee CJF Black Journalism Fellowships Jury Black Journalism Fellowship Recipients 2025 Black Journalism Fellows Amarachi Amadike – 2025 Myrialine Catule – 2025 Amal Mohamud – 2025 Adriel Smiley – 2025 Bianca Thompson – 2025 Kayla Thompson – 2025 2024 Black Journalism Fellows Démar Grant – 2024 Dominique Gené – 2024 Zuhra Jibril – 2024 Daysha Loppie – 2024 Aajah Sauter – 2024 2023 Black Journalism Fellows Leïla Ahouman – 2023 Serena Lopez – 2023 Mzwandile Poncana – 2023 Daniel Reale-Chin – 2023 Rahma Shafi – 2023 2022 Black Journalism Fellows Wendy-Ann Clarke 2022 Ashleigh-Rae Thomas – 2022 Kiernan Green – 2022 Dorcas Marfo 2022 2021 Black Journalism Fellows Josie Fomé – 2021 Tiffany Mboyo Mongu – 2021 Dannielle Piper – 2021 CJF-CBC Indigenous Journalism Fellowship Jury CJF-CBC Indigenous Journalism Recipients 2025 CJF-CBC Indigenous Journalism Fellow Joy SpearChief-Morris – 2025 CJF-CBC Indigenous Journalism Fellow 2024 CJF-CBC Indigenous Journalism Fellows Savannah Ridley – 2024 CJF-CBC Indigenous Journalism Fellow Cory Bilyea – 2023-24 CJF-CBC Indigenous Journalism Fellow Jaclyn Hall – 2024 CJF-CBC Indigenous Journalism Fellow 2023 CJF-CBC Indigenous Journalism Fellows Sara Kae (Kanutski) – 2023-24 Tchadas Leo – 2023-24 Tanner Isaac – 2023-24 2022 CJF-CBC Indigenous Journalism Fellows Erin Blondeau – 2022-23 Renée Lilley – 2022-23 2021 CJF-CBC Indigenous Journalism Fellows Riley Yesno – 2021 2020 CJF-CBC Indigenous Journalism Fellows Karl Dockstader – 2020 2019 CJF-CBC Indigenous Journalism Fellows Charnel Anderson – 2019 2018 CJF-CBC Indigenous Journalism Fellows Jasmine Kabatay – 2018 Ntawnis Piapot – 2018 2017 CJF-CBC Indigenous Journalism Fellows Julian Brave NoiseCat – 2017 Lenard Monkman – 2017 2016 CJF-CBC Indigenous Journalism Fellows Stephanie Cram – 2016 Trevor Jang – 2016 2015 CJF-CBC Indigenous Journalism Fellows Nikki Wiart – 2015 2014 CJF-CBC Indigenous Journalism Fellows Chantelle Bellrichard – 2014 Tom Hanson Photojournalism Criteria Sammy Kogan – 2025 Evan Buhler – 2021 Marissa Tiel – 2020 Andrew Lahodynskyj – 2019 Tijana Martin – 2018 Chris Donovan – 2017 Eduardo Lima – 2016 Marta Iwanek – 2015 Hannah Yoon -2014 Galit Rodan – 2013 Michelle Siu – 2012 Aaron Vincent Elkaim – 2011 Adrien Veczan – 2010 Research and Education CJF Emerging News Voices Program CJF Emerging News Voices Program Frequently Asked Questions CJF NextGen Creator-Journalists Training Program CJF NextGen Creator-Journalists Training Program Frequently Asked Questions Research CJF Distinguished Research Fellow — John Wright Divided on facts and pessimistic about the world, Canadians still trust journalists Canadians want more local news on the issues that matter most Independent news impactful, but not replacing traditional journalism Digital deception now a ‘daily reality’ for nearly half of Canadians, new survey reveals Canadians want transparent media AI policy, poll says CJF & Maru Public Opinion: Media Literacy in the Age of AI Poisoned Well: Industry Roundtable on Journalists and Online Hate Canadians on Misinformation and Coronavirus Canadians on Vaccine Knowledge and Trust in News Quebecers on Vaccine Knowledge and Trust in News Media Literacy NewsWise Trust Wisely Keep Truth Human Keep Truth Well Doubt It? Check It. Challenge It. The Shattered Mirror Supporters DONATE NOW CJF Hinton Award for Excellence in AI Safety Reporting The CJF Hinton Award for Excellence in AI Safety Reporting This annual award recognizes exceptional journalism that critically examines the safety implications of artificial intelligence (AI)—a transformative technology with far-reaching societal impacts. While AI offers tremendous potential for positive change, responsible development and implementation requires careful attention to safety considerations. The goal of this award is to promote thoughtful, evidence-based reporting that raises awareness of catastrophic risks * associated with AI, fosters public understanding, and encourages dialogue on creating a safer future for humanity. The Award is named for Nobel laureate Dr.Geoffrey Hinton, one of the pioneers of modern artificial deep learning, who is also one of its most prominent critics and cautionary voices. The CJF Hinton Award for Excellence in AI Safety Reporting also seeks to highlight journalism that not only identifies challenges but also explores innovative solutions and pathways to mitigate risks – advancing public conversation on how AI technologies can be developed and applied responsibly. Submit an application Award Details Prize: $10,000 Eligibility: Open to Canadian journalists or teams whose work is published on a national media platform. Media Formats Accepted: Long-form Investigative Reporting or Series Digital Media / Multimedia Storytelling Podcast Audio Reporting (eg. Radio Features Documentary (Audio or Video) Submissions will be evaluated on how the story/series accomplishes the following: Provides nuanced, evidence-based reporting on AI safety challenges Explores ethical dilemmas, societal risks, and the potential catastrophic risks of AI technologies Investigates and highlights solutions that aim to mitigate risks and enhance AI safety Highlights the necessary safeguards of AI to ensure a secure and safe future Demonstrates scientific accuracy and upholds journalistic integrity Promotes public understanding of complex AI safety issues The deadline for submissions is January 22, 2027. Submit an application *Catastrophic Risks According to the AI Safety Foundation and leading researchers, “catastrophic risks” include, but are not limited to: Bioterrorism Automated warfare Cyberwarfare Accidental release of dangerous AI Uncontrollable AI: systems that acquire power to pursue their own goals Disinformation Submit an application Previous Recipients The 2026 CJF Hinton Award for Excellence in AI Safety Reporting Winner, Craig Silverman and Alexios Mantzarlis, Indicator This award is supported by the AI Safety Foundation , and by a generous gift by Richard Wernham and Julia West . About the AI Safety Foundation The AI Safety Foundation increases awareness and scientific understanding of the catastrophic risks of artificial intelligence by advancing education and research in order to ensure a safer future for humanity. One of the flagship initiatives of the Foundation is “The Hinton Lectures”, named after Nobel Laureate Geoffrey Hinton, an AISF board member. The lectures are held annually on the topic of AI Safety, delivered by world-leading experts in artificial intelligence. The Foundation is a registered charitable organization. About Geoffrey Hinton Geoffrey Hinton, 2024 Nobel Laureate in Physics and the “Godfather of AI,” is internationally renowned as a pioneer in the field of deep learning as a mode of artificial intelligence. With John J. Hopfield, he received the Nobel Prize in Physics “for foundational discoveries and inventions that enable machine learning with artificial neural networks,” including his invention of the Boltzmann machine using statistical physics techniques. In 2018, he received the Association for Computing Machinery’s A.M. Turing Award , often called the “Nobel Prize in Computing,” alongside Yoshua Bengio and Yann LeCun “for conceptual and engineering breakthroughs that have made deep neural networks a critical component of computing.” He is a board member of the AI Safety Foundation. CJF names shortlist for inaugural CJF-Hinton Award for Excellence in AI Safety Reporting Toronto, April 8, 2026 – The Canadian Journalism Foundation (CJF) is proud to announce its shortlist for the inaugural CJF Hinton Award for Excellence in AI Safety Reporting . Launched in October 2025 in partnership with the AI Safety Foundation, the award is named for Nobel laureate Dr. Geoffrey Hinton, a pioneer of modern deep learning and a prominent voice alerting governments and the public to artificial intelligence’s (AI’s) potential threat to humankind. It recognizes exceptional journalism that critically examines the safety implications of AI, a transformative technology with far-reaching societal impacts. It also honours reporting that not only identifies challenges but explores innovative solutions and pathways to mitigate risks, advancing public conversation on how AI can be developed and applied responsibly. The goal of this award is to promote thoughtful, evidence-based reporting that raises awareness of catastrophic risks associated with AI, fosters public understanding, and encourages dialogue on creating a safer future for humanity. The winner receives $10,000. “AI’s risks are no longer theoretical. They are immediate, complex and deeply consequential. This year’s shortlisted entries confront some of the most urgent safety challenges of our time, including non-consensual deepfakes and coordinated disinformation, with rigour, originality and real-world impact. This is exactly the kind of reporting this award was created to recognize,” says Natalie Turvey, CJF president and executive director. The three finalists for this year’s award and the stories or series shortlisted are: Nam Kiwanuka and the team at TVO’s The Thread with Nam Kiwanuka (Chantale Dahmer, Ali Zaidi and Diego A. Garcia) for How AI is turning your image into an explicit deepfake . The episode examines non-consensual deepfakes targeting girls, featuring Toronto students’ experiences, expert insights, legal gaps, policing challenges and advocacy for protections and digital rights reform. “The terrorization of women at scale with near-zero accountability was palpable. The situation it presented felt like a civilizational step backwards from the progress we have made towards gender equality,” remarks jury member Matthew Lee. “The piece made clear that the proliferation of AI tools capable of generating nonconsensual intimate imagery cannot be adequately addressed through legal prohibition or platform moderation alone.” Craig Silverman , co-founder of Indicator , with co-founder Alexios Mantzarlis , and co-authors Santiago Lakatos and Benjamin Shultz for three articles from Indicator’s body of reporting on AI nudifiers . These tools of abuse allow anyone to turn a single photo of a person into a realistic pornographic image or video without the subject’s consent, and are used by millions of people around the world to abuse women and girls . Jury member Cillian Crosson calls the series “impressive accountability journalism,” noting “Their reporting has already produced concrete results — Google revoked SSO for 23 sites and Meta removed thousands of ads promoting nudifying sites.” Rory White , of Canada’s National Observer , with additional contributions from Managing Editor David McKie for a three part investigative series, uncovering a group that used artificial intelligence to create persuasive climate disinformation targeting local politicians across Canada , exploring cross-governmental knowledge sharing as a solution and introducing a purpose-built tool that makes coordinated messaging detectable across over 500 local governments , which enabled a real-time intervention in Cochrane, Alberta, where councillors voted to remain in the program. Jury chair Nikita Roy calls the series “A strong solutions-oriented investigation that not only exposes but demonstrates a real-world intervention.” This award is supported by the AI Safety Foundation and by a generous gift from philanthropists Richard Wernham and Julia West. info@cjf-fjc.ca 77 Bloor St. West, Suite 600, Toronto, ON M5S 1M2 (437) 783-5826 Charitable Registration No. 132489212RR0001 ABOUT US Founded in 1990, The Canadian Journalism Foundation promotes, celebrates and facilitates excellence in journalism. The foundation runs a prestigious awards and fellowships program featuring an industry gala where news leaders… READ MORE Ⓒ2025 The Canadian Journalism Foundation. All Rights Reserved. English Français",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
+        "org": null,
+        "title": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
+        "summary": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr.",
+        "type": "Award",
+        "scope": "Open to Canadian journalists or teams whose work is published on a national media platform",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-22",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/",
+        "apply": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/"
+      },
+      "missingFields": [
+        "org"
+      ],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
