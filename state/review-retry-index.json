@@ -23,7 +23,7 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-10T19:58:36.362Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
       "kinds": [
         "evidence"
       ]
@@ -68,7 +68,7 @@
       "id": "9fd7b7776d77b4853045561dd51955c38f967fdd3d54188631fe0a77d43c51c3",
       "category": "opportunities",
       "firstSeen": "2026-12-09T00:18:07.629Z",
-      "lastSeen": "2026-12-09T00:19:48.750Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
       "kinds": [
         "translation"
       ]
@@ -161,7 +161,7 @@
       "id": "4d757df7a9827e2250568684170bacf369315c9109e6c8e0ce7662b2541a184b",
       "category": "opportunities",
       "firstSeen": "2026-12-09T19:23:16.955Z",
-      "lastSeen": "2026-12-09T19:35:06.786Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
       "kinds": [
         "translation"
       ]
@@ -197,9 +197,10 @@
       "id": "d00198ef9fe6909f9f7423416331560f31149767227bdfa8e1b37ba15f285c10",
       "category": "opportunities",
       "firstSeen": "2026-12-09T22:04:45.644Z",
-      "lastSeen": "2026-12-10T11:34:54.267Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
       "kinds": [
-        "evidence"
+        "evidence",
+        "translation"
       ]
     },
     {
@@ -920,6 +921,51 @@
       "lastSeen": "2026-12-10T19:58:36.362Z",
       "kinds": [
         "evidence"
+      ]
+    },
+    {
+      "id": "76755752a8b7511eb188592675313b7dcaefeabfd39467d3eb33019831b512cd",
+      "category": "opportunities",
+      "firstSeen": "2026-12-11T04:29:13.849Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "8a2bd0d5c85b84c952d4ea49fd8e145698719ad5c92f15eda59e95ed79675cd4",
+      "category": "opportunities",
+      "firstSeen": "2026-12-11T04:29:13.849Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "4060a2b24ce8c2e4a65ef431e3821359239c2ff3f84e40e9a93145bec411c64b",
+      "category": "datasets",
+      "firstSeen": "2026-12-11T04:29:13.849Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "7e79d74a769c4eba218b3e4c532dff4a6849b2ef66273dfba89a0b2b5dbe0f59",
+      "category": "datasets",
+      "firstSeen": "2026-12-11T04:29:13.849Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "eb7c3022db4e16634d81ed3dabb1dd9d359ea2e8140630609bc239e21923d43c",
+      "category": "datasets",
+      "firstSeen": "2026-12-11T04:29:13.849Z",
+      "lastSeen": "2026-12-11T04:29:13.849Z",
+      "kinds": [
+        "translation"
       ]
     }
   ]
