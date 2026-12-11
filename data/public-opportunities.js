@@ -29,7 +29,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Estudantes universitários, doutorandos e pessoas formadas nos últimos três anos em áreas relacionadas. O texto deve ser em inglês, ter de 800 a 1.500 palavras e abordar um dos temas do edital.",
     "deadline": null,
     "deadlineStatus": "Prazo em revisão: a divulgação da Tech Policy Press citava 30/11/2026; não foi confirmada a prorrogação para 14/12/2026.",
-    "status": "em verificação",
+    "status": "monitorar",
     "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
     "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
   },

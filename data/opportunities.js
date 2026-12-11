@@ -33,7 +33,7 @@ window.RADAR_PARTS.opportunities=[
   "deadline": null,
   "deadlineStatus": "Prazo em revisão: a divulgação da Tech Policy Press citava 30/11/2026; não foi confirmada a prorrogação para 14/12/2026.",
   "eligibility": "parcial",
-  "status": "em verificação",
+  "status": "monitorar",
   "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
   "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
 }, 
