@@ -1,26 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:24:01.020Z",
-  "sourceQueueUpdatedAt": "2026-12-10T08:23:45.777Z",
+  "generatedAt": "2026-12-11T04:27:19.155Z",
+  "sourceQueueUpdatedAt": "2026-12-11T04:27:03.742Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 11,
-    "drafts": 11,
+    "eligibleForDrafting": 15,
+    "drafts": 15,
     "byCategory": {
-      "opportunities": 4,
-      "datasets": 7,
-      "tools": 0
+      "opportunities": 6,
+      "datasets": 8,
+      "tools": 1
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 4,
+      "opportunities": 0,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
-      "opportunities": {
-        "org": 4
-      },
+      "opportunities": {},
       "datasets": {},
       "tools": {}
     }
@@ -38,7 +36,7 @@
           "Data Visualization Society"
         ],
         "pageTitle": "Iron Viz | 2027 Qualifiers Now Open",
-        "checkedAt": "2026-12-09T22:00:35.246Z",
+        "checkedAt": "2026-12-11T04:27:03.742Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -69,11 +67,11 @@
       },
       "recordDraft": {
         "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+        "org": "Tableau",
         "title": "Iron Viz | 2027 Qualifiers Now Open",
-        "org": null,
-        "summary": "The 2027 Iron Viz Qualifiers have officially begun. Submit your time-themed viz to enter in the world’s largest data visualization competition.",
+        "summary": "Submit your time-themed viz to enter in the world’s largest data visualization competition. Create a Tableau Public profile Vizzes must be published on Tableau Public to be considered as valid contest entries. Iron Viz is the world’s largest data visualization competition.",
         "type": "contest",
-        "scope": "Submit now While Tableau Data Apps aren’t eligible for Iron Viz submissions, get ready to put your Data Apps skills to the test in a big way in the future — stay tuned! Create a Tableau Public profile Vizzes must be published on Tableau Public to be considered as valid contest entries. Please review the Tableau Iron Viz 2027 Global Qualifiers Official Contest Rules for the full terms and conditions including eligibility and restrictions, and note that all entries must be native Tableau workbooks (data apps are not permitted). All entries must be built natively in Tableau Desktop or Tableau Desktop Public Edition and published as a standard workbook to your Tableau Public profile. Why isn’t my country included in the list of eligible countries for participation?",
+        "scope": "eligible for Iron Viz submissions, get ready to put your Data Apps skills to the test in a big way in the future — stay tuned",
         "themes": [
           "Oportunidades editoriais"
         ],
@@ -85,9 +83,7 @@
         "rules": "https://www.tableau.com/community/iron-viz",
         "apply": "https://www.tableau.com/community/iron-viz"
       },
-      "missingFields": [
-        "org"
-      ],
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     },
@@ -103,7 +99,7 @@
           "Opportunity Desk"
         ],
         "pageTitle": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-        "checkedAt": "2026-12-09T19:19:01.485Z",
+        "checkedAt": "2026-12-11T04:27:03.742Z",
         "httpStatus": 200,
         "contentType": "text/html;charset=utf-8"
       },
@@ -139,11 +135,11 @@
       },
       "recordDraft": {
         "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
+        "org": "Journalism & Women Symposium",
         "title": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-        "org": null,
-        "summary": "Application deadline extended: Friday, December 11, 2026&nbsp; $4,000 reporting stipend Early career U.S. journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship . This unique opportunity includes a $4,000 stipend, workshop",
+        "summary": "Application deadline extended: Friday, December 11, 2026 $4,000 reporting stipend Early career U.S. journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship .",
         "type": "Fellowship",
-        "scope": "Contact Liz Seegert, project director, liz@jaws.com * Open to applicants within the US only APPLY NOW Journalism & Women Symposium Previous Previous JAWS CAMP 2026 Photo & Video Recap Next Next JAWS Announces 2027 Board of Directors Election Winners Application deadline extended: Friday, December 11, 2026&nbsp; $4,000 reporting stipend Early career US journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship .",
+        "scope": "Open to applicants within the US only APPLY NOW Journalism & Women Symposium Previous Previous JAWS CAMP 2026 Photo & Video Recap Next Next JAWS Announces 2027 Board of Directors Election Winners",
         "themes": [
           "Gênero",
           "Fotografia",
@@ -157,9 +153,7 @@
         "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
         "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
       },
-      "missingFields": [
-        "org"
-      ],
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     },
@@ -225,25 +219,25 @@
       },
       "recordDraft": {
         "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
-        "name": "International aid disbursed to total education, UNICEF to Georgia (USD million)",
+        "name": "Ajuda à educação — UNICEF · Geórgia",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Georgia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Geórgia; períodos observados: 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+        "period": "Períodos na amostra da API: 2012 (meta), 2011 (meta), 2010 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Geórgia, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -261,7 +255,7 @@
           "Opportunity Desk"
         ],
         "pageTitle": "Alicia C. Shepard Legacy Fellowship - IWMF",
-        "checkedAt": "2026-12-09T22:00:35.246Z",
+        "checkedAt": "2026-12-11T04:27:03.742Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -279,11 +273,11 @@
       },
       "recordDraft": {
         "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+        "org": "International Women’s Media Foundation",
         "title": "Alicia C. Shepard Legacy Fellowship - IWMF",
-        "org": null,
-        "summary": "The Alicia C. Shepard Legacy Fellowship, named after the late journalist and author, supports journalists pursuing ambitious storytelling that challenges conventional narratives, career-building professional development, and opportunities promoting diversity in journalism.&#x0A;Applications for the 20...",
+        "summary": "Shepard Legacy Fellowship, named after the late journalist and author, supports journalists pursuing ambitious storytelling that challenges conventional narratives, career-building professional development, and opportunities promoting diversity in journalism.",
         "type": "Fellowship",
-        "scope": "This opportunity is open to women and nonbinary journalists of all nationalities.",
+        "scope": "open to women and nonbinary journalists of all nationalities",
         "themes": [
           "Gênero",
           "Jornalismo"
@@ -296,9 +290,7 @@
         "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
         "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
       },
-      "missingFields": [
-        "org"
-      ],
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     },
@@ -364,25 +356,25 @@
       },
       "recordDraft": {
         "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
-        "name": "International aid disbursed to total education, KfW to Guinea (USD million)",
+        "name": "Ajuda à educação — KfW · Guiné",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Guinea; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Guiné; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -450,25 +442,25 @@
       },
       "recordDraft": {
         "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
-        "name": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million)",
+        "name": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Moçambique; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+        "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Alemanha (GIZ e KfW) ao setor de educação em Moçambique, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -536,25 +528,25 @@
       },
       "recordDraft": {
         "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
-        "name": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million)",
+        "name": "Ajuda à educação — Parceria Global para a Educação · Malawi",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+        "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Parceria Global para a Educação ao setor de educação em Malawi, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -622,25 +614,25 @@
       },
       "recordDraft": {
         "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
-        "name": "International aid disbursed to total education, Portuguese Cooperation to Guinea Bissau (USD million)",
+        "name": "Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Guiné-Bissau; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_GNB.TOTA.AID.PORT?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.6_GNB.TOTA.AID.PORT",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Cooperação Portuguesa ao setor de educação em Guiné-Bissau, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -708,25 +700,25 @@
       },
       "recordDraft": {
         "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
-        "name": "International aid disbursed to total education, JICA to Malawi (USD million)",
+        "name": "Ajuda à educação — JICA · Malawi",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 (meta), 2013 (meta), 2012 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+        "period": "Períodos na amostra da API: 2014 (meta), 2013 (meta), 2012 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_MWI.TOTA.AID.JICA?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.6_MWI.TOTA.AID.JICA",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação em Malawi, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -794,25 +786,25 @@
       },
       "recordDraft": {
         "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
-        "name": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million)",
+        "name": "Ajuda à educação — Países Baixos · Burkina Faso",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
         "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
         "lastChecked": "2026-12-10",
         "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
-        "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education."
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Países Baixos ao setor de educação em Burkina Faso, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -848,9 +840,9 @@
       },
       "recordDraft": {
         "id": "91e4b6b14332a11009c1d94f91322b0ad3a29420cca7de6c27146c2cc5258644",
+        "org": "Pulitzer Center",
         "title": "Our Work/Environment Reporting Grants",
-        "org": null,
-        "summary": "Our Work/Environment Reporting Grants. The Pulitzer Center is now accepting applications for its initiative focused on climate change and its effects on workers and work. As the world heats up, what jobs and employment sectors, what...",
+        "summary": "Our Work/Environment Reporting Grants. The Pulitzer Center is now accepting applications for its initiative focused on climate change and its effects on workers and work.",
         "type": "Grant",
         "scope": "This opportunity is open to US residents and journalists around the world. We are open to proposals from freelance data journalists, staff journalists, or groups of newsrooms working in collaboration with a data project idea. We want to make sure that people from many backgrounds and perspectives are empowered to produce data journalism. We strongly encourage proposals from journalists and newsrooms who represent a broad array of social, racial, ethnic, underrepresented groups, and economic backgrounds.",
         "themes": [
@@ -866,9 +858,257 @@
         "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/our-work-environment-grants",
         "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/our-work-environment-grants"
       },
-      "missingFields": [
-        "org"
-      ],
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://atlas.jor.br/dados/app/",
+        "discoveryProviders": [],
+        "pageTitle": "Atlas da Notícia — veículos on-line verificados",
+        "checkedAt": "2026-12-11T04:27:03.742Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "Atlas da Notícia — veículos on-line verificados",
+            "publisher": {
+              "name": "Projor"
+            },
+            "description": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil.",
+            "spatialCoverage": "Municípios do Brasil com veículos no recorte verificado",
+            "distribution": {
+              "contentUrl": "https://api.atlas.jor.br/api/v1/media/verified",
+              "encodingFormat": "application/json"
+            }
+          },
+          {
+            "@type": "Article",
+            "description": "Veículos cadastrados, desertos de notícia e não desertos",
+            "url": "https://atlas.jor.br/dados/app/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Atlas da Notícia",
+              "url": "https://atlas.jor.br/"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Atlas da Notícia",
+              "url": "https://atlas.jor.br/equipe/atlas/"
+            },
+            "datePublished": "2022-01-01T15:55:00.000Z",
+            "dateModified": "2026-12-03T21:28:36.000Z"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.atlas.jor.br/api/v1/media/verified",
+            "label": "Atlas da Notícia — API pública de veículos verificados"
+          },
+          {
+            "url": "https://atlas.jor.br/api/",
+            "label": "API"
+          },
+          {
+            "url": "https://atlas.jor.br/api/",
+            "label": "API"
+          },
+          {
+            "url": "https://atlas.jor.br/api/",
+            "label": "API"
+          },
+          {
+            "url": "https://atlas.jor.br/api/",
+            "label": "API"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
+        "name": "Atlas da Notícia — veículos on-line verificados",
+        "org": "Projor",
+        "territoryTier": "Brasil",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Municípios do Brasil com veículos no recorte verificado",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Não informado pela fonte oficial",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Municípios do Brasil com veículos no recorte verificado",
+        "api": "https://api.atlas.jor.br/api/v1/media/verified",
+        "docs": "https://atlas.jor.br/dados/app/",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-11",
+        "url": "https://atlas.jor.br/dados/app/",
+        "description": "Recorte público do Atlas da Notícia com veículos jornalísticos on-line verificados por critérios de transparência. Os registros em JSON identificam veículo, município e estado no Brasil."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
+        "discoveryProviders": [],
+        "pageTitle": "Percentage Change Calculator",
+        "checkedAt": "2026-12-11T04:26:52.933Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Online percentage change calculator with fields for the initial and final values and a Calculate button. Percentage Change Calculator Add as preferred Google source Quick Search: Finance Finance Calculators Compound Interest Compound Interest (Daily) Amortization Calculator APY Calculator CAGR Calculator Car Loan Calculator Cash Back Calculator Currency Converter Forex Compounding Future Value Calculator How Long to Save Interest Rate Calculator Investment Calculator IRR Calculator Loan Calculator Loan Payoff Calculator Margin Calculator Million to Billion Converter MMA Calculator Money Counter Price Per Square Foot Savings Calculators Savings Goals Savings Withdrawal Calc Simple Interest Calculator SIP Calculator Stock Average Calculator Pay Hourly to Salary Calc Overtime Calculator Pay Raise Calculator Salary to Hourly Calc Time and a Half Calculator Cooking Cooking & Baking Cooking Converter Air Fryer Converter Baking Conversions Butter Converter Cups to Grams Cups to mL Cups to Pounds Cups to Tablespoons Grams to Cups Grams to mL Grams to Ounces Grams to Pounds Grams to Tablespoons Grams to Teaspoons mL to Grams Ounces to Cups Ounces to mL Ounces to Grams Oven Temperatures Pints to Cups Pounds to Cups Quarts to Cups Tablespoons to Grams Tablespoons to Teaspoons Teaspoons to Grams Teaspoons to mL Featured Units Height / Length Cm to feet Cm to inches Feet to cm Feet to inches Feet to meters Inches to cm Inches to feet Meters to feet & inches mm to inches Mass (Weight) Grams to pounds Kilos to stone & lb Kilos to pounds Micrograms to mg Micrograms to grams Milligrams to grams Ounces to pounds Stone to pounds Volume Cubic feet to gallons Gallons to ounces Liters to gallons Liters to ounces Volume to Weight Cubic yards to tons Gallons to pounds Liters to tons Force Inch-pounds to ft-lb Newton-Meters to ft lb Area Acres to square ft Square ft to acres Square meters to square ft Area to Volume Square feet to cubic feet Square feet to cubic yds Energy Amps to watts Hertz to seconds Lumens to Watts Watts to amps Unit Groups Unit Converters Acceleration Area Data Storage Data Transfer Rate Energy Fuel Consumption Gold Weight Height Length and Distance Liquid Volume Mass and Weight Power Pressure Temperature Time Velocity Water Weight Weight Weight to Volume Home/Garden Materials & Measurement CBM Calculator Cubic Feet Calculator Cubic Yards Calculator Square Footage How Much Flooring Asphalt Calculator Gravel Calculator Mulch Calculator Home Energy Electricity Cost Calculator LED Savings Calculator Miles Per kWh Calculator MPGe Calculator Misc Time Age Calculator Age Difference Calculator Chronological Age Date Calculator Days Between Dates Days From Today Days Until... Generation Calculator Education Final Grade Calculator Uni Grade Calculator Math Decimal to Fraction Density Calculator Fractions Calculators Hex to Decimal Percentage Calculator Percentage Change Handy Birthday Calculator Roman Numerals Scientific Calculator Exercise Exercise Calculators How Long to Walk a Mile How Many Steps in a Mile Kilojoules to Calories Miles to Steps Steps to Calories Steps to Km Steps to Miles Contact Us home » math calculators » percentage change calculator Percentage Change Calculator Percentage Calculator Percentage Change Initial Value: Final Value: Calculate You can use our calculator to work out the percentage increase or decrease from one value to another. Or, scroll down to read our explanation of what percentage change is and how to calculate it. Disclaimer: Our calculators are for general information purposes only. They are not intended to amount to advice on which you should rely. Although reasonable efforts have been made when building them, we make no representations, warranties or guarantees, whether express or implied, that the content on our site is accurate, complete or up to date. Results should not be used as a substitute for professional advice and should be used as general information only. Please speak to a qualified professional or specialist providing advice before making decisions. Full terms and disclaimer . Table of contents: Percentage change calculator Understanding percentage change How to calculate percent change Percentage discount example Percentage increase example Understanding percentage change Let's begin by discussing what percentage change is, and we can then go through how to calculate it, with some examples to help. Percentage change is a fundamental mathematical concept that allows us to measure and compare the relative difference between two values. Performing this calculation can help us see how much something has increased or decreased in value or quantity over time. You'll find percentage change figures widely referenced in fields such as finance, economics and statistics. For example, you may find yourself looking at a statement for an investment and wondering what the percentage increase (in interest) has been compared to your initial investment. You'll also find occasions in everyday life where calculating percentage change is useful. For example, there may be a sale at your local electrical store, and you might find yourself wanting to compare the price of an item before and after a discount, to evaluate the discount. How to calculate percent change To calculate percentage change, subtract your initial value from your final value to get the difference, and then divide that figure by the initial value. Multiply the result by 100 to get the percentage: (finalValue − initialValue) / initialValue &times; 100 . Here's the step-by-step process for calculating percentage change: Determine the initial value (old value) and the final value (new value). Subtract the initial value from the final value: final value - initial value . Divide the resulting figure by the initial value . Multiply the result by 100 to convert to a percentage . The result from above represents the percentage change between the initial value and the final value. If the result is positive, it indicates an increase, while a negative result signifies a decrease. Let's have a look at this as a formula... Percentage = (finalValue - initialValue) / initialValue &times; 100 Using this formula, when numbers go up, you can work out the percentage increase . When numbers go down, you can work out the percentage decrease . You need to make sure you do the calculation in the correct order, using PEMDAS . So, numbers within brackets first. Percentage discount example Example scenario 1 : You are shopping for a new laptop, and you come across a model that initially costs $1,000. However, you notice that it is on sale at a discounted price. You want to calculate the percentage change in price. First, let's get our values: Initial price : $1,000 (old value). Discounted price : $800 (new value). Now, we can calculate the percentage change: Subtract the initial price from the discounted price: $800 - $1,000 = -$200. Divide the result by the initial price: -$200 / $1,000 = -0.2. Multiply the resulting figure by 100 to convert it into a percentage: -0.2 * 100 = -20%. The calculated percentage change is -20%, indicating a 20% discount on the original price. Percentage increase example Example scenario 2 : You find out that your landlord is increasing your rent from $650 to $700 per month and you want to know what the percentage increase is. Let's work it out... New number - old number = increase $700 (new rent) - $650 (old rent) = $50 increase ( increase / old number) &times; 100 $50 (increase) / $650 (old number) = 0.0769. Then &times; 100 = 7.69% increase The increase in rent in our example works out at 7.69%. To check your calculation, you can use calculator at the top of the page . Simply enter your 650 figure into the first box and 700 into the second. I hope you found our calculator and article useful. You can learn more about how to calculate percentage change in our article here . And, it's well worth bookmarking our main percentage calculator for everyday percentage calculations. Calculator by Alastair Hazell If you have any problems using our percentage change calculator, please contact us . Math features Percentage Calculator Decimal to Fraction Calculator How Does PEMDAS Work? Density Formula - How To Calculate Density Hex to Decimal Converter Finance Compound Interest Calculator CAGR Calculator Percentage Calculator Salary to Hourly Calculator Simple Interest Calculator All Finance Calculators... Home & Garden CBM Calculator Cubic Feet Calculator Cubic Yards Calculator Mulch Calculator Square Footage Calculator All Construction Calculators... Cooking Cups to Grams Grams to Cups Grams to Tablespoons Grams to Teaspoons mL to Grams All Cooking Calculators... Website Articles About The Calculator Site Privacy Policy Cookie Policy Terms and Conditions Contact Us Copyright © 2026, Hazell Industries Ltd, London, UK. All rights reserved.",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
+        "name": "Percentage Change Calculator",
+        "kind": "Calculadora de variação percentual",
+        "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
+        "linkCheckedAt": "2026-12-11",
+        "linkCheckStatus": "ok",
+        "desc": "Use this calculator to work out the percentage increase or decrease from one number to another"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
+        "discoveryProviders": [],
+        "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
+        "checkedAt": "2026-12-11T04:26:41.653Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-29",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Este site usa cookies e dados pessoais de acordo com a nossa Política de Privacidade e, ao continuar navegando neste site, você declara estar ciente dessas condições. OK ASSOCIE-SE LOGIN ASSOCIADO A associação Notícias Guias Congressos Dados educacionais Edital Editora pública Banco de fontes CONTATO ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca Você é recém-formado e seu TCC foi um produto comunicacional de educação? Sobre jornalismo de educação? Sim? Então, esse prêmio é para você! A partir de hoje (16/11), estão abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação, iniciativa da Jeduca em parceria com a Fundação Itaú. Serão premiados três TCCs (Trabalhos de Conclusão de Curso) que tenham como tema principal a educação ou o jornalismo de educação. Os prêmios são de R$ 4,5 mil para o 1º lugar, R$ 3 mil para o 2º lugar e R$ 1,5 mil para o 3º lugar. As inscrições da Categoria Estudante vão até às 23h59 do dia 29 de janeiro de 2027. Para conferir o regulamento completo e se inscrever, basta clicar aqui. A Categoria Estudante é exclusiva para estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024. No Edital, são aceitos TCCs nos formatos de produtos comunicacionais (como reportagens, documentários, podcasts etc.) de temas relacionados à educação pública brasileira e jornalismo de educação ou monografias , desde que tratem, obrigatoriamente, de jornalismo de educação . Projetos de comunicação ou educação midiática desenvolvidos em escolas - que não tenham gerado produtos comunicacionais (como reportagens ou podcasts) -, trabalhos acadêmicos de outras áreas - como cultura, esportes, direitos humanos - sobre aspectos da educação, mas que fujam do escopo de jornalismo de educação, ou seja, não sejam nem um produto de comunicação e nem análise de cobertura da área, por exemplo, não serão aceitos. Os trabalhos serão avaliados por uma Comissão Julgadora formada pelos jornalistas Denise Chiarato, coordenadora do grupo, Eduardo Geraque, Juliana Cézar Nunes, Marta Avancini, Ricardo Falzetta e Rodrigo Ratier. A avaliação levará em conta a originalidade, qualidade, diversidade e relevância do tema do projeto. O resultado da seleção será publicado até o dia 31 de março de 2027. Sobre a Categoria Estudante No ar desde 2019, o Edital contabiliza 753 projetos inscritos de estudantes e recém-formados de todas as UFs (Unidades da Federação). Em sete edições, 21 TCCs foram premiados. Os estudantes vencedores são de 12 UFs: Bahia, Goiás, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina e São Paulo. Os TCCs vencedores da 7ª edição abordaram a ocupação de escolas por estudantes secundaristas em 2015 e 2016, em São Paulo; a educação como forma de resistência de mulheres Potiguaras; e a cobertura jornalística do Massacre de Realengo, ocorrido em 2011, no Rio de Janeiro. Perguntas e respostas Quem pode participar? Profissionais recém-formados dos anos de 2026, 2025 e 2024. Valores dos prêmios: 1º lugar - R$ 4.500; 2º lugar - R$ 3.000; 3º lugar - R$ 1.500. Como fazer a inscrição? Por meio do site jeduca.org.br/edital. É preciso preencher a ficha de inscrição e anexar o arquivo em PDF do trabalho. Caso seja um conteúdo em vídeo ou áudio, colocar o(s) link(s) em um arquivo e enviá-lo em pdf. Pode inscrever qualquer tipo de trabalho? Não, só são aceitos TCCs (Trabalhos de Conclusão de Curso) que já tenham sido concluídos e apresentados. Pode ser qualquer formato de TCC? Sim, diferentes formatos como livro-reportagem, especial multimídia, programa de rádio/podcast, documentário ou monografia. Pode inscrever trabalhos sobre qualquer tema? Não, os TCCs podem ser em diferentes formatos de produtos comunicacionais, mas devem ser sobre temas relacionados à educação brasileira e jornalismo de educação ou monografias, desde que tratem, obrigatoriamente, de jornalismo de educação. Pode inscrever TCC feito em grupo? Sim, individual ou em grupo. Quando em grupo, o valor da premiação será o mesmo e a inscrição deverá ser feita por apenas um membro do grupo - com as informações de todos os demais membros do grupo. Qual é o prazo para inscrição? As inscrições podem ser feitas até dia 29 de janeiro de 2027. Quando saem os resultados? Até o dia 31 de março de 2027. Ainda tem dúvida? Escreva para contato@jeduca.org.br #Edita #CategoriaEstudante Arquivo Pessoal Editais Reportagens do 8º Edital discutem questões regionais e nacionais da educação brasileira Rafa Neddermeyer/Agência Brasil Outros Censo da Educação Superior 2025 sinaliza estabilização da EAD e persistência de desafios Tomaz Silva/Agência Brasil Outros Recomposição das aprendizagens: estratégia para superar desafios históricos da educação brasileira José Cruz/Agência Brasil Outros IA na educação: o que muda com as novas diretrizes homologadas pelo MEC? Marcello Casal Jr/Agência Brasil/Arquivo Outros Permanência no ensino superior: os desafios enfrentados pelos estudantes na região Amazônica Guga Scatena/Jeduca Congressos Bastidores de reportagens de educação no Congresso da Jeduca Guga Scatena/Jeduca Congressos Oficinas do Congresso da Jeduca trataram de temas para apoiar a cobertura de educação Guga Scatena/Jeduca Congressos Quem define o que o estudante aprende: os professores ou as plataformas? PARCEIROS FINANCIADORES PARCEIROS INSTITUCIONAIS ASSOCIAÇÃO DE JORNALISTAS DE EDUCAÇÃO",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
+        "org": "Jeduca",
+        "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
+        "summary": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Este site usa cookies e dados pessoais de acordo com a nossa Política de Privacidade e, ao continuar navegando neste site, você declara estar ciente dessas condições. OK ASSOCIE-SE LOGIN ASSOCIADO A associação Notícias Guias Congressos Dados educacionais Edital Editora pública Banco de fontes CONTATO ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca Você é recém-formado e seu TCC foi um produto comunicacional de educação? A partir de hoje (16/11), estão abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação, iniciativa da Jeduca em parceria com a Fundação Itaú.",
+        "type": "Edital",
+        "scope": "estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 5,
+        "deadline": "2027-01-29",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
+        "apply": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "NCS Award for Best Commentary",
+        "checkedAt": "2026-12-11T04:26:43.620Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2026-12-14",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "NCS Award for Best Commentary – New Competition School Skip to content New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy? Are you concerned about the dangers of concentrated economic power? Do you have views on how it could, or should, be countered? If so, consider entering the inaugural New Competition School Award for Best Commentary. The New Competition School (NCS) is a community of academics, members of civil society, practitioners and journalists seeking to address rising concentrations of private corporate power and the economic, political and societal dangers that flow from it. We take no corporate funding. The NCS Award for Best Commentary aims to recognise and platform outstanding work by students interested in competition law, economics and policy. We are looking for lively, practical contributions with a touch of ingenuity, which have the potential to shift the Overton window within competition law and policy. This year, we have teamed up with Tech Policy Press , a nonprofit publication read by policymakers, academics, journalists and technologists across the world. The winning entry and up to three runners-up will be edited and published there. For intellectually ambitious students and early career researchers, a publication in TPP is prestigious, and a great way to get your ideas out there alongside those of former ministers and regulators. Topic Europe’s economy is increasingly dominated by big business. Recent technological revolutions – particularly digitisation, platformisation, and the development of generative artificial intelligence – have opened up a plethora of new possibilities. Among them, has been an enhanced potential for the businesses that create and build these technologies to use them as an instrument to coerce and extract from other businesses that depend on them: a phenomenon that economist Cecilia Rikap calls “ control beyond ownership ”. A collective dependence on a small number of companies, whether in technology, pharma, agriculture or other sectors, leads to economic domination, where powerful businesses arbitrarily interfere with less powerful actors that depend on them. This situation is inherently anti-democratic , and fundamentally inimical to Europe’s socio-economic model . The abuse of economic power by large companies to harm smaller competitors or customers is often overlooked, and its pathological economic and social effects underacknowledged. Where instances of abuse have been detected and documented, competition authorities have been slow to react, and largely ineffective when they have. This neutering of the law has been the product of many factors, but a key contributor has been the rise of the “ more economic approach ” that has dramatically reduced the conceptual range of the law, and the scope for intervention. Among its prescriptions is that structural remedies, including but not limited to breakups, should only be used as a last resort. As Regulation 1/2003 prescribes , behavioural remedies have been used instead, in almost every instance. Yet the systemic concentration of market power we observe today is structural in nature, and must be addressed with a response that seeks to alter that structure. In that light, entries to the New Competition School Award for Best Commentary should be on one of the following topics: Choose one competition law decision in which behavioural remedies were preferred over structural remedies, and propose an alternate outcome and timeline where a spinoff or breakup was used instead. Describe and analyse an act (or acts) of aggression by an economically powerful business towards smaller competitors, suppliers, customers or other stakeholders from a perspective of an impacted company or an impacted person. Submission details Contributions should be complete drafts of a short article between 800 and 1500 words, themed around one of the two topics above. It must be drafted in line with the TPP contributor guidelines , and should be accessible to a policy-literate, but non-specialist audience. Submissions should include the names and affiliations of all authors, be in .docx or .odt format, and emailed to: newcompetitionschool@rebalance-now.de with the subject line “NCS Award for Best Commentary Submission”. Any conflicts of interest and corporate financing must be disclosed. If you have questions, please get in touch via the above email address. Eligibility Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc.: please get in touch if you are unsure). Co-authorship is encouraged, especially where it facilitates interdisciplinarity, providing all authors are eligible. Generative AI use should be declared, and is permitted for spell-checking, proof-reading, translation and general research purposes only. AI slop will not be considered. The entry must be unpublished and not under consideration elsewhere. Timeline Submissions close 14 December 2026 at 23:59 CET. Entrants will be notified on or before 31 January 2027. Jury and evaluation criteria Submissions will be evaluated according to their structure of thought, evidence base, practicality to inform enforcement and state intervention, awareness of the dangers of corporate power, and their relevance to current news and recent developments in competition policy. Entries will be pre-screened by New Competition School members Spencer Cohen (Geradin Partners), Todd Davies (University College London), Justine Haekens (KU Leuven) and Brianna Rock (Rebalance Now). The independent jury consists of scholars, practitioners, enforcers and policymakers: Barry Lynn (Executive Director, Open Markets Institute), Kati Cseres (Professor, University of Amsterdam), Alberto Alemanno (Professor, HEC Paris) and Ramsha Jahangir (Deputy Editor at Tech Policy Press).",
+        "structuredData": [
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+        "org": "New Competition School",
+        "title": "NCS Award for Best Commentary",
+        "summary": "New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy?",
+        "type": "Award",
+        "scope": "Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc",
+        "themes": [
+          "Oportunidades editoriais"
+        ],
+        "fit": 5,
+        "deadline": "2026-12-14",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+        "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
+      },
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
