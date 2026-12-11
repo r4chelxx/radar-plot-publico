@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-11",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-11",
+  "items": [
+    {
+      "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+      "title": "SpiderFoot"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SpiderFoot."
+}, 
+{
+  "date": "2026-12-11",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-11",
   "items": [
