@@ -1,6 +1,23 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
+    "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
+    "org": "Global South Opportunities",
+    "summary": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print A Global Investigative Journalism Network (GIJN) está convidando jornalistas profissionais a se candidatarem à Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . O programa destina-se aos jornalistas que trabalham em países em desenvolvimento ou em transição, dando prioridade aos candidatos do Sul Global e aos grupos historicamente sub-representados. A bolsa oferece aos jornalistas elegíveis uma oportunidade de participar de uma conferência internacional de jornalismo investigativo, desenvolver seus conhecimentos profissionais e fortalecer sua capacidade de produzir jornalismo impactante.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "Os jornalistas que trabalham em formatos impressos, em linha, televisão, vídeo, rádio, documentário e multimédia podem candidatar-se",
+    "deadline": "2027-01-31",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
+    "apply": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/"
+  },
+  {
     "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
     "title": "NCS Award for Best Commentary",
     "org": "New Competition School",
