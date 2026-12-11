@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:27:03.742Z",
+  "updatedAt": "2026-12-11T04:29:26.731Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -26743,7 +26743,7 @@
       "sourceEvidence": "",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.017Z",
+        "checkedAt": "2026-12-11T04:28:33.782Z",
         "httpStatus": 200,
         "finalUrl": "https://www.aosfatos.org/",
         "contentType": "text/html; charset=utf-8",
@@ -65456,20 +65456,21 @@
       "sourceEvidence": "Official ISRIC SoilGrids documentation. Dataset: global modeled soil-property maps at 250 m resolution and six standard depth intervals. Format: raster data and programmatic access. Coverage: global. License: CC BY 4.0; predictions and model uncertainty must be checked before editorial use.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-11T04:27:03.742Z",
+        "checkedAt": "2026-12-11T04:28:26.904Z",
         "httpStatus": 200,
         "finalUrl": "https://docs.isric.org/globaldata/soilgrids/index.html",
         "contentType": "text/html",
         "pageTitle": "SoilGrids - global gridded soil information – SoilGrids Documentation",
-        "pageDescription": "",
+        "pageDescription": "SoilGrids - global gridded soil information A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses. Please help us by filling this survey: https://forms.office.com/r/Hmi1GCG7pn SoilGrids TM (hereafter SoilGrids) is a system for global digital soil mapping that uses state-of-the-art machine learning methods to map the spatial distribution of soil properties across the globe. SoilGrids prediction models are fitted using over 230 000 soil profile observations from the WoSIS database and a series of environmental covariates. Covariates were selected from a pool of over 400 environmental layers from Earth observation derived products and other environmental information including climate, land cover and terrain morphology. The outputs of SoilGrids are global soil property maps at six standard depth intervals (according to the GlobalSoilMap IUSS working group and its specifications) at a spatial resolution of 250 meters. Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. The additio",
         "evidenceText": "SoilGrids - global gridded soil information – SoilGrids Documentation A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses. Please help us by filling this survey: https://forms.office.com/r/Hmi1GCG7pn SoilGrids TM (hereafter SoilGrids) is a system for global digital soil mapping that uses state-of-the-art machine learning methods to map the spatial distribution of soil properties across the globe. SoilGrids prediction models are fitted using over 230 000 soil profile observations from the WoSIS database and a series of environmental covariates. Covariates were selected from a pool of over 400 environmental layers from Earth observation derived products and other environmental information including climate, land cover and terrain morphology. The outputs of SoilGrids are global soil property maps at six standard depth intervals (according to the GlobalSoilMap IUSS working group and its specifications) at a spatial resolution of 250 meters. Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. The additional uncertainty layer displayed at soilgrids.org is the ratio between the inter-quantile range and the median. The SoilGrids maps are publicly available under the CC-BY 4.0 License . Maps of the following soil properties are available: pH, soil organic carbon content, bulk density, coarse fragments content, sand content, silt content, clay content, cation exchange capacity (CEC), total nitrogen as well as soil organic carbon density and soil organic carbon stock. For additional information please visit the SoilGrids FAQ page. Main Improvements SoilGrids has evolved considerably since the previous release ( 2017 ), both in the methodologies employed as in the computation infrastructure and the data inputs. The following improvements can be highlighted: Wider selection of soil observations: more profile observations, increased quality assessment and improved and consistent standardisation across the different point datasets. Quantification of prediction uncertainty at pixel level with the 90% prediction interval using Quantile Random Forest. Improved model calibration and cross-validation procedure to better take into account the uneven spatial distribution of data points across the world. Improved covariates selection and model parameter tuning. Texture fractions modelled and mapped not independently from each other, but as compositional data with the sum of the fractions constrained to 100%. Data Access Caution REST API Announcement Unfortunately, we are currently experiencing issues with the REST API for SoilGrids, and have decided to temporarily pause the service. We are working on a solution. However, at this time, we cannot provide an estimated timeline for when the service will be restored. Please note that our API is a complementary service we provide to access SoilGrids. It is still under active development (beta stage). Occasional issues and downtimes may occur. We want to emphasise that it does not come with a guarantee of uptime or other types of support. Please remain informed about its status, especially if you are planning to build a production system based on it. There are alternative, more stable ways to access SoilGrids that, in this case, may better suit your needs. More information on alternative ways to access SoilGrids can be found below. We will update as soon as the service is restored. WMS : access for visualisation and data overview. Instructions for using WMS with commonly used GIS software can be found here WCS : best way to obtain a subset of a map and use SoilGrids as input to other modelling pipelines. Examples on how to access WCS with python and R are provided here . WebDAV : download the complete global map(s) in VRT format. Examples can be found here . SoilGrids predictions are been made available on Google Earth Engine as community contributed datasets. Please see here for more details. The data can be browsed at the new website: soilgrids.org Acknowledgements SoilGrids was funded from ISRIC’s core funding, with additional support from the EU-H2020 CIRCASA project. A wide range of agencies and experts have provided data for the WoSIS/SoilGrids effort; we gratefully thank them for their contributions. Further reading SoilGrids.org — soil webmapping site FAQ SoilGrids FAQ WoSIS Last updated on 2025-12-18",
         "structuredData": [],
         "structuredEvidence": {
           "deadline": null,
           "eligibility": null,
           "eligibilityExplicit": false,
-          "organization": null,
-          "status": null
+          "status": null,
+          "title": "SoilGrids - global gridded soil information – SoilGrids Documentation",
+          "description": "SoilGrids - global gridded soil information A system for digital soil mapping based on global compilation of soil profile data and environmental layers We are collecting information on SoilGrids’ user base to improve the products and better understand their uses. Please help us by filling this survey: https://forms.office.com/r/Hmi1GCG7pn SoilGrids TM (hereafter SoilGrids) is a system for global digital soil mapping that uses state-of-the-art machine learning methods to map the spatial distribution of soil properties across the globe. SoilGrids prediction models are fitted using over 230 000 soil profile observations from the WoSIS database and a series of environmental covariates. Covariates were selected from a pool of over 400 environmental layers from Earth observation derived products and other environmental information including climate, land cover and terrain morphology. The outputs of SoilGrids are global soil property maps at six standard depth intervals (according to the GlobalSoilMap IUSS working group and its specifications) at a spatial resolution of 250 meters. Prediction uncertainty is quantified by the lower and upper limits of a 90% prediction interval. The additio"
         },
         "tabularData": [],
         "resourceLinks": [
@@ -65479,8 +65480,8 @@
           }
         ],
         "evidenceOrigin": "primary-page",
-        "result": "weak_category_evidence",
-        "reason": "Metadados da página não confirmam a categoria datasets."
+        "result": "needs_editorial_review",
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-11-10T23:30:50.469Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
@@ -66978,7 +66979,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-10T04:28:08.270Z",
+        "checkedAt": "2026-12-11T04:28:26.912Z",
         "httpStatus": 200,
         "finalUrl": "https://docs.github.com/en",
         "contentType": "text/html; charset=utf-8",
@@ -88486,18 +88487,41 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: Banouto.bj (https://www.banouto.bj). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:52:14.378Z",
+        "checkedAt": "2026-12-11T04:28:27.968Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYXlSMnZkZzJsTVpJVWluZ244aGM4eHZPbUpMMUdHZzBRUURFaFpiemRnWG96eHVFMmhTVXNVMnQ4cUxoaFZnWW9rZGszR2JMS0ppUmQ0SkFOQzVmRllLR1VHZnlMU0VKZXhhbENPMGxFR25zTWE0aWd6Z05GOHk0OVdPMXNla3RwUm5iWTQzS2d6UlpJRk16QnRnckJyNnozMlhNNVUyTS1vU2trUnNPTDBCUl9jTzUyc0ZtNjIyYmNzaUZlZzNCUkoySDBfYTl2a1VyMlJFNXYwQQ?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "Bourses de formation en journalisme et réalisation au Bénin: l'UPMB lance un appel à candidature - Banouto.bj",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: Banouto.bj (https://www.banouto.bj). The exact article URL was not resolved; this is not verification.",
+        "finalUrl": "https://www.banouto.bj/societe/article/20260914-bourses-de-formation-en-journalisme-et-realisation-au-benin-lupmb-lance-un-appel-a-candidature",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "Bourses de formation en journalisme et réalisation au Bénin: l'UPMB lance un appel à candidature",
+        "pageDescription": "L’Union des professionnels des médias du Bénin (UPMB) relance son partenariat avec l’ESAE pour la rentrée 2026-2027. À la clé, des bourses et demi-bourses destinées aux professionnels des médias, mais aussi aux enfants de professionnels décédés. Les candidatures sont ouvertes jusqu’au 2 octobre 2026.",
+        "evidenceText": "Bourses de formation en journalisme et réalisation au Bénin: l'UPMB lance un appel à candidature vendredi 11 décembre 2026 ça crépite Flash Infos Investigation, innovation et leadership dans les médias: Léonce Gamaï Davodoun de BANOUTO distingué aux Trophées Africa Excellence Awards 2026 Wadagni annoncé à Ouagadougou pour la célébration du 66e anniversaire de l’indépendance du Burkina Faso Permis de conduire et assurance moto au Bénin : le Sénat recommande une application molo molo Ouidah Cité-Musée : 05 jours pour faire parler la mémoire afro-atlantique avant l’ouverture au public Accident de bus à Parakou : un accident d’un bus occasionne 16 victimes, aucun décès societe Bourses de formation en journalisme et réalisation au Bénin: l'UPMB lance un appel à candidature Bourses de formation en journalisme et réalisation au Bénin: l'UPMB lance un appel à candidature L’Union des professionnels des médias du Bénin (UPMB) relance son partenariat avec l’ESAE pour la rentrée 2026-2027. À la clé, des bourses et demi-bourses destinées aux professionnels des médias, mais aussi aux enfants de professionnels décédés. Les candidatures sont ouvertes jusqu’au 2 octobre 2026. L’Union des professionnels des médias du Bénin (UPMB) relance son partenariat avec l’ESAE pour la rentrée 2026-2027. À la clé, des bourses et demi-bourses destinées aux professionnels des médias, mais aussi aux enfants de professionnels décédés. Les candidatures sont ouvertes jusqu’au 2 octobre 2026. Par Arthur SELO 14 septembre 2026 17:30 Par Arthur SELO 14 septembre 2026 17:30 0 commentaire Image d'illustrations Les professionnels des médias désireux de renforcer leurs compétences ont désormais une nouvelle possibilité de formation diplômante. L’UPMB lance un appel à candidatures pour plusieurs parcours à l’ESAE, avec des prises en charge partielles ou totales selon les profils.   L’initiative s’inscrit dans le cinquième axe de la 8e mandature du Bureau exécutif national de l’UPMB, consacré au renforcement de la formation et de la spécialisation des professionnels des médias. L’objectif affiché est de « professionnaliser l’écosystème des médias ».     Plusieurs formations proposées   Pour les professionnels souhaitant obtenir une Licence d’État en journalisme, 20 bourses sont disponibles. Les candidats doivent notamment être titulaires du Bac, justifier de deux ans d’ancienneté dans la profession et être disponibles pour suivre la formation. La contribution demandée est de 300 000 FCFA pour la durée de la formation, hors frais de dossier et d’uniforme.   L’appel prévoit également 20 demi-bourses en graphisme, infographie et réalisation-caméra, dans le cadre d’une Licence en métiers de l’audiovisuel. Les candidats doivent avoir le Bac ou un niveau terminal, deux ans d’ancienneté et être disponibles. Le coût annoncé est de 300 000 FCFA par an pendant trois ans, hors frais complémentaires.     Les professionnels déjà titulaires d’une Licence peuvent, eux, postuler à 20 demi-bourses en Master professionnel de journalisme et à 20 autres en Master professionnel de réalisation. La formation est proposée à 670 000 FCFA par an, frais d’inscription compris.     Une ouverture aux enfants de professionnels décédés   L’UPMB réserve aussi des possibilités de formation aux enfants de professionnels des médias défunts. Des bourses sont prévues pour une Licence d’État dans la filière de leur choix. Les bénéficiaires devront être titulaires du Bac et disponibles. La participation est fixée à 50 000 FCFA par an, auxquels s’ajoutent les frais de dossier et d’uniforme.   Des demi-bourses sont également proposées aux enfants de professionnels des médias, avec une contribution annuelle de 300 000 FCFA, en plus des frais de dossier et d’uniforme. Pour l’UPMB, cette opération traduit la volonté de faire de la formation un levier durable de consolidation du secteur.     Les dossiers à déposer avant le 2 octobre   Les candidats doivent constituer leur dossier en fonction de la catégorie choisie. Les pièces doivent être déposées sous pli fermé avec la mention « Candidatures pour bourses ESAE » au secrétariat de l’UPMB, à la Maison des Médias « Thomas Mègnassan ». La date limite est fixée au 2 octobre 2026 à 12h. Pour les professionnels des médias intéressés, le délai est donc désormais le principal rendez-vous à ne pas manquer.   Lire aussi : Bénin: ce qu'il faut retenir des échanges entre Bio Tchané et une délégation du MCC reçue au CES Videos Retrouvez Banouto sur Les plus lus de la semaine 1 politique Education au Bénin : ce que le gouvernement prévoit pour les AME encore en attente de déploiement 2 societe Claude Borna : 04 choses à savoir sur la nouvelle présidente du Conseil d’administration de la Fondation Sèmè-City 3 societe Immigration clandestine : ce qu’il faut savoir du décès de plus de 200 Sénégalais dans un naufrage en Mauritanie 4 societe \"Plaies chroniques et cicatrisation\" au Bénin : le gouvernement annonce le renforcement des capacités des soignants 5 societe Bénin : des bases de coopération installées entre le CES et l'Union européenne Faites le choix d'une information fiable Le contenu de ce site est le fruit du travail de plusieurs journalistes qui vous apportent chaque jour une information de qualité et fiable. Abonnez-vous Abonnez-vous Nos lecteurs ont aussi lu Nos lecteurs ont aussi lu 0 commentaire Donnez votre avis 0 commentaire Donnez votre avis Ooops! Abonnement réussi ! Vous recevrez chaque jour la matinale de Banouto Ajouter votre commentaire Nom: Ce champ est obligatoire. Veuillez le remplir svp Commentaire: Ce champ est obligatoire. Veuillez le remplir svp Annuler Commenter Ce site web utilise des cookies. Les cookies nous permettent de personnaliser le contenu, d'offrir des fonctionnalités relatives aux médias sociaux et d'analyser notre trafic. Ce sont des cookies nécessaires au bon fonctionnement de notre site. Les cookies nous permettent de personnaliser le contenu, d'offrir des fonctionnalités relatives aux médias sociaux et d'analyser notre trafic. Ce sont des cookies nécessaires au bon fonctionnement de notre site. Accepter Fagnon Christian - 6 décembre 2026 07:53 @Kpanou Bernard , Aider moi Kpanou Bernard - 5 décembre 2026 12:27 @ADEBAYO , Comment obtenir le prêt Mouvi David - 5 décembre 2026 12:08 Je veux un prêt pour mon commerces soir développement Tomassou - 5 décembre 2026 08:42 @Rogatien , Je veux prêté ADEBAYO - 4 décembre 2026 17:32 @Clarisse QUENUM , Jeux veux un prêt pour le développermment SEVALOU exaucé Audre - 3 décembre 2026 10:51 @Clarisse QUENUM , Je veux faire un prêt pour développer ma commerces Agbozo Angelo - 2 décembre 2026 22:39 @Clarisse QUENUM , Je veux un prêt AGOSSOU Idelphonse - 2 décembre 2026 20:29 @Clarisse QUENUM , Je veux un prêt pour mon commerce Samadi - 2 décembre 2026 19:52 @Clarisse QUENUM , 0149935532 Clarisse QUENUM - 2 décembre 2026 18:59 Je veux faire un prêt pour développer mon commerce",
         "structuredData": [],
+        "structuredEvidence": {
+          "url": "https://www.banouto.bj/societe/article/20260914-bourses-de-formation-en-journalisme-et-realisation-au-benin-lupmb-lance-un-appel-a-candidature",
+          "title": "Bourses de formation en journalisme et réalisation au Bénin: l'UPMB lance un appel à candidature",
+          "description": "L’Union des professionnels des médias du Bénin (UPMB) relance son partenariat avec l’ESAE pour la rentrée 2026-2027. À la clé, des bourses et demi-bourses destinées aux professionnels des médias, mais aussi aux enfants de professionnels décédés. Les candidatures sont ouvertes jusqu’au 2 octobre 2026.",
+          "organization": "Banouto",
+          "deadline": "2026-10-02",
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": "encerrada"
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYXlSMnZkZzJsTVpJVWluZ244aGM4eHZPbUpMMUdHZzBRUURFaFpiemRnWG96eHVFMmhTVXNVMnQ4cUxoaFZnWW9rZGszR2JMS0ppUmQ0SkFOQzVmRllLR1VHZnlMU0VKZXhhbENPMGxFR25zTWE0aWd6Z05GOHk0OVdPMXNla3RwUm5iWTQzS2d6UlpJRk16QnRnckJyNnozMlhNNVUyTS1vU2trUnNPTDBCUl9jTzUyc0ZtNjIyYmNzaUZlZzNCUkoySDBfYTl2a1VyMlJFNXYwQQ",
+          "primaryUrl": "https://www.banouto.bj/societe/article/20260914-bourses-de-formation-en-journalisme-et-realisation-au-benin-lupmb-lance-un-appel-a-candidature",
+          "primaryFinalUrl": "https://www.banouto.bj/societe/article/20260914-bourses-de-formation-en-journalisme-et-realisation-au-benin-lupmb-lance-un-appel-a-candidature",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
@@ -101019,7 +101043,7 @@
       },
       "firstSeen": "2026-12-09T01:27:44.395Z",
       "lastSeen": "2026-12-09T22:00:34.913Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal",
       "sourceResolution": null
     },
@@ -119187,7 +119211,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.841Z",
+        "checkedAt": "2026-12-11T04:28:29.073Z",
         "httpStatus": 200,
         "finalUrl": "https://www.aosfatos.org/noticias/governo-lula-extinguir-bolsa-familia/",
         "contentType": "text/html; charset=utf-8",
@@ -119472,7 +119496,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:42.255Z",
+        "checkedAt": "2026-12-11T04:28:27.228Z",
         "httpStatus": 200,
         "finalUrl": "https://fundaciongabo.org/es/noticias/articulo/aplica-una-de-las-diez-becas-para-periodistas-del-world-press-institute",
         "contentType": "text/html; charset=UTF-8",
@@ -119511,10 +119535,9 @@
         "tabularData": [],
         "resourceLinks": [],
         "sourceResolution": {
+          "kind": "google-news-url-resolution",
           "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenFuLUt6U0thMGR2NjJPMWpBZS1oTVprR0NaZDd4a2FtRklQdU9uZk5hblg0bzBxUlhMd0xiVTd4dGhUOUgtdjlWcUg3WDNVNE1GUmd6N1p3NXNiVzdFbzRuc0h5YTd6TFhkZFBDM2l4TDlkWHViTjhQUlRKaV9FYnBpSFMzR28ybVQ5THNFR2w2WDMzYTFIdi13dHM4Q3o2SV9IUVpETTg5NXA3TG95UUZ4MGVSTzVVOVE",
-          "primaryUrl": "https://fundaciongabo.org/es/noticias/articulo/aplica-una-de-las-diez-becas-para-periodistas-del-world-press-institute",
-          "primaryFinalUrl": "https://fundaciongabo.org/es/noticias/articulo/aplica-una-de-las-diez-becas-para-periodistas-del-world-press-institute",
-          "kind": "google-news-url-resolution"
+          "primaryUrl": "https://fundaciongabo.org/es/noticias/articulo/aplica-una-de-las-diez-becas-para-periodistas-del-world-press-institute"
         },
         "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
@@ -119539,7 +119562,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-11T04:27:03.396Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
@@ -119558,7 +119581,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:42.103Z",
+        "checkedAt": "2026-12-11T04:28:27.539Z",
         "httpStatus": 200,
         "finalUrl": "https://cominmag.ch/bourse-jordi-2026-appel-a-candidatures-pour-soutenir-le-journalisme-en-suisse-romande/",
         "contentType": "text/html; charset=UTF-8",
@@ -119646,10 +119669,9 @@
         "tabularData": [],
         "resourceLinks": [],
         "sourceResolution": {
+          "kind": "google-news-url-resolution",
           "discoveryUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRkhiU1p2LVlUS1BkSVgxbFJRZEJTUm4xd2VGaTdvaXVKU0pUNlBGX29MMkdMMEhmWEc2LXRmNHdnZ2ZmYnB5c0xoWXNBQXV3RDllMWJUa09xYjV4TER2ZFdOYTZnNDY3U3hjZ25Oc3NhZDI1TGRJTXZqSUkyanF3b0VZTTc5VklxMllncW1DX3RLb192ZWZwNjdTdlFjUjhEc2Z4bEx2UEZ1Z9IBqgFBVV95cUxPRkhiU1p2LVlUS1BkSVgxbFJRZEJTUm4xd2VGaTdvaXVKU0pUNlBGX29MMkdMMEhmWEc2LXRmNHdnZ2ZmYnB5c0xoWXNBQXV3RDllMWJUa09xYjV4TER2ZFdOYTZnNDY3U3hjZ25Oc3NhZDI1TGRJTXZqSUkyanF3b0VZTTc5VklxMllncW1DX3RLb192ZWZwNjdTdlFjUjhEc2Z4bEx2UEZ1Zw",
-          "primaryUrl": "https://cominmag.ch/bourse-jordi-2026-appel-a-candidatures-pour-soutenir-le-journalisme-en-suisse-romande/",
-          "primaryFinalUrl": "https://cominmag.ch/bourse-jordi-2026-appel-a-candidatures-pour-soutenir-le-journalisme-en-suisse-romande/",
-          "kind": "google-news-url-resolution"
+          "primaryUrl": "https://cominmag.ch/bourse-jordi-2026-appel-a-candidatures-pour-soutenir-le-journalisme-en-suisse-romande/"
         },
         "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
@@ -119994,7 +120016,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.262Z",
+        "checkedAt": "2026-12-11T04:28:33.890Z",
         "httpStatus": 200,
         "finalUrl": "https://www.thewrap.com/media-platforms/journalism/washington-post-coo-alex-wallace/",
         "contentType": "text/html; charset=UTF-8",
@@ -120101,7 +120123,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.414Z",
+        "checkedAt": "2026-12-11T04:28:34.394Z",
         "httpStatus": 200,
         "finalUrl": "https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/",
         "contentType": "text/html; charset=UTF-8",
@@ -120220,7 +120242,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:46.152Z",
+        "checkedAt": "2026-12-11T04:28:29.613Z",
         "httpStatus": 200,
         "finalUrl": "https://algorithmwatch.org/en/global-partnership-on-ai/",
         "contentType": "text/html; charset=UTF-8",
@@ -120267,7 +120289,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:42.381Z",
+        "checkedAt": "2026-12-11T04:28:27.734Z",
         "httpStatus": 200,
         "finalUrl": "https://www.cnn.com/2026/10/21/tech/ai-detectors-pangram-literary-prizes-cec",
         "contentType": "text/html; charset=utf-8",
@@ -120349,7 +120371,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.390Z",
+        "checkedAt": "2026-12-11T04:28:34.355Z",
         "httpStatus": 200,
         "finalUrl": "https://arstechnica.com/ai/2026/10/software-is-over-bold-ai-developer-takes-aim-at-adobe-with-open-source-clones/",
         "contentType": "text/html; charset=UTF-8",
@@ -120576,7 +120598,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-11T04:27:03.396Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
@@ -121308,7 +121330,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.981Z",
+        "checkedAt": "2026-12-11T04:28:29.265Z",
         "httpStatus": 200,
         "finalUrl": "https://www.aosfatos.org/noticias/foto-eleitores-pt-tornozeleira-IA/",
         "contentType": "text/html; charset=utf-8",
@@ -121414,7 +121436,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-11T04:27:03.396Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
@@ -121499,7 +121521,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-11T04:27:03.396Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
@@ -121667,7 +121689,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:54.155Z",
+        "checkedAt": "2026-12-11T04:28:34.545Z",
         "httpStatus": 200,
         "finalUrl": "https://www.thewrap.com/media-platforms/journalism/washington-post-118-layoffs-closes-virginia-printing-plant/",
         "contentType": "text/html; charset=UTF-8",
@@ -122100,7 +122122,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-11T04:27:03.396Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "high",
       "audit": {
         "checkedAt": "2026-12-11T04:26:43.620Z",
@@ -122287,7 +122309,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.020Z",
+        "checkedAt": "2026-12-11T04:28:29.137Z",
         "httpStatus": 200,
         "finalUrl": "https://opportunitydesk.org/2026/12/11/anso-cas-twas-unesco-phd-scholarship-2026-2027-2/",
         "contentType": "text/html; charset=UTF-8",
@@ -122428,7 +122450,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.467Z",
+        "checkedAt": "2026-12-11T04:28:29.346Z",
         "httpStatus": 200,
         "finalUrl": "https://www.poder360.com.br/poder-economia/dolar-sobe-169-e-fecha-aos-r-5782-com-pec-fiscal-e-pos-copom/",
         "contentType": "text/html; charset=UTF-8",
@@ -122647,7 +122669,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.537Z",
+        "checkedAt": "2026-12-11T04:28:34.679Z",
         "httpStatus": 200,
         "finalUrl": "https://indicator.media/p/ai-generators-are-now-required-to-offer-detection-tools-we-tested-them-and-they-need-work",
         "contentType": "text/html; charset=utf-8",
@@ -122826,7 +122848,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.001Z",
+        "checkedAt": "2026-12-11T04:28:29.187Z",
         "httpStatus": 200,
         "finalUrl": "https://bsky.app/profile/gijn.org",
         "contentType": "text/html; charset=UTF-8",
@@ -122925,7 +122947,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.146Z",
+        "checkedAt": "2026-12-11T04:28:29.726Z",
         "httpStatus": 200,
         "finalUrl": "https://awfulannouncing.com/nfl/mike-ditka-media-star-pop-culture-icon-being-himself.html",
         "contentType": "text/html; charset=UTF-8",
@@ -123363,7 +123385,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.606Z",
+        "checkedAt": "2026-12-11T04:28:34.806Z",
         "httpStatus": 200,
         "finalUrl": "https://indicator.media/p/29-osint-tools-and-tips-i-discovered-at-the-global-investigative-journalism-conference",
         "contentType": "text/html; charset=utf-8",
@@ -123448,7 +123470,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:53.711Z",
+        "checkedAt": "2026-12-11T04:28:34.918Z",
         "httpStatus": 200,
         "finalUrl": "https://indicator.media/p/25-tips-and-osint-tools-i-learned-at-the-summer-school-for-investigative-reporting",
         "contentType": "text/html; charset=utf-8",
@@ -123551,7 +123573,7 @@
       "verificationStatus": null,
       "firstSeen": "2026-12-11T04:27:03.396Z",
       "lastSeen": "2026-12-11T04:27:03.396Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
@@ -123666,7 +123688,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:43.345Z",
+        "checkedAt": "2026-12-11T04:28:29.842Z",
         "httpStatus": 200,
         "finalUrl": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
         "contentType": "text/html; charset=UTF-8",
@@ -123839,7 +123861,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-11T04:26:54.179Z",
+        "checkedAt": "2026-12-11T04:28:35.814Z",
         "httpStatus": 200,
         "finalUrl": "https://www.aosfatos.org/noticias/video-mulher-droga-ato-pro-lula-na-paulista/",
         "contentType": "text/html; charset=utf-8",
