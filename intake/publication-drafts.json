@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T09:49:42.273Z",
-  "sourceQueueUpdatedAt": "2026-12-11T09:49:00.902Z",
+  "generatedAt": "2026-12-12T04:15:32.945Z",
+  "sourceQueueUpdatedAt": "2026-12-12T04:15:09.317Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 8,
-    "drafts": 8,
+    "eligibleForDrafting": 13,
+    "drafts": 13,
     "byCategory": {
-      "opportunities": 6,
-      "datasets": 0,
-      "tools": 2
+      "opportunities": 7,
+      "datasets": 5,
+      "tools": 1
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -91,69 +91,257 @@
     },
     {
       "schemaVersion": 1,
-      "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-      "category": "opportunities",
+      "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
+      "category": "datasets",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
+        "url": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
         "discoveryProviders": [
-          "Opportunity Desk"
+          "World Bank Open Data"
         ],
-        "pageTitle": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-        "checkedAt": "2026-12-11T04:27:03.742Z",
+        "pageTitle": "Access to electricity (% of total population)",
+        "checkedAt": "2026-12-12T04:14:41.265Z",
         "httpStatus": 200,
-        "contentType": "text/html;charset=utf-8"
+        "contentType": "text/html; charset=utf-8"
       },
       "evidence": {
         "checks": {
-          "callSignal": true,
-          "deadline": "2026-12-11",
-          "eligibility": true,
-          "rolling": false
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
         },
-        "sourceExcerpt": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS 0 Call for Applications: JAWS 2027 Health Journalism Fellowship Oct 20 Written by Journalism & Women Symposium Application deadline extended: Friday, December 11, 2026 $4,000 reporting stipend Early career U.S. journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship . This unique opportunity includes a $4,000 stipend, workshops, mentoring and more! The fellowship is open* to women and individuals who identify as women with 2 to 7 years of professional journalism experience. This fellowship, made possible with support from The Commonwealth Fund, is in keeping with JAWS’ mission to advance the professional empowerment and personal growth of women in journalism and advocate for more inclusive coverage of the diverse experiences and cultures that comprise our society. Learn from veteran health journalists/mentors and outside experts while you report and produce an in-depth project on a key component of healthcare, including but not limited to: Health equity/disparities Cost and quality of care Healthcare coverage and access Women’s health/women’s reproductive health Delivery system reform Medicare/Medicaid The fellows will present their work at JAWS CAMP 2027, with complimentary travel expenses and registration (a $3,500 value) and receive a one-year complimentary membership to JAWS (a $75 value). Both staff reporters and independent journalists in all mediums are encouraged to apply. Questions? Contact Liz Seegert, project director, liz@jaws.com * Open to applicants within the U.S. only APPLY NOW Journalism & Women Symposium Previous Previous JAWS CAMP 2026 Photo & Video Recap Next Next JAWS Announces 2027 Board of Directors Election Winners",
+        "sourceExcerpt": "Access to electricity (% of total population) Access to electricity is the percentage of population with access to electricity. Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
         "structuredData": [
           {
-            "@type": "WebSite",
-            "name": "JAWS",
-            "url": "https://www.jaws.org"
-          },
-          {
-            "@type": "Article",
-            "name": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-            "url": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
+            "@type": "Dataset",
+            "name": "Access to electricity (% of total population)",
             "publisher": {
-              "@type": "Organization",
-              "name": "JAWS"
+              "name": "World Bank"
             },
-            "author": "Journalism & Women Symposium",
-            "datePublished": "2026-10-20T16:17:46-0400",
-            "dateModified": "2026-12-02T17:14:37-0500"
+            "description": "Access to electricity is the percentage of population with access to electricity.",
+            "coverageSample": "Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2016, 2015, 2014",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
+              "encodingFormat": "application/json"
+            }
           }
         ],
         "tabularData": [],
-        "resourceLinks": []
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%221.1_ACCESS.ELECTRICITY.TOT%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
       },
       "recordDraft": {
-        "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-        "org": "Journalism & Women Symposium",
-        "title": "Call for Applications: JAWS 2027 Health Journalism Fellowship — JAWS",
-        "summary": "Application deadline extended: Friday, December 11, 2026 $4,000 reporting stipend Early career U.S. journalists are encouraged to apply for the 2027 Journalism & Women Symposium (JAWS) Health Journalism Fellowship .",
-        "type": "Fellowship",
-        "scope": "Open to applicants within the US only APPLY NOW Journalism & Women Symposium Previous Previous JAWS CAMP 2026 Photo & Video Recap Next Next JAWS Announces 2027 Board of Directors Election Winners",
+        "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
+        "name": "Access to electricity (% of total population)",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
         "themes": [
-          "Gênero",
-          "Fotografia",
-          "Jornalismo"
+          "Dados abertos"
         ],
-        "fit": 5,
-        "deadline": "2026-12-11",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "restrita",
-        "status": "aberta",
-        "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
-        "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
+        "coverage": "Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2016, 2015, 2014",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
+        "docs": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
+        "description": "Access to electricity is the percentage of population with access to electricity."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "Middle Class ($10-50 a day) Headcount-Rural",
+        "checkedAt": "2026-12-12T04:14:57.903Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Middle Class ($10-50 a day) Headcount-Rural The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line. Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "Middle Class ($10-50 a day) Headcount-Rural",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line.",
+            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.HCount.Mid10to50%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
+        "name": "Middle Class ($10-50 a day) Headcount-Rural",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2014, 2013, 2012",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
+        "docs": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
+        "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "Vulnerable ($4-10 a day) Headcount-Rural",
+        "checkedAt": "2026-12-12T04:15:09.317Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Vulnerable ($4-10 a day) Headcount-Rural The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line. Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "Vulnerable ($4-10 a day) Headcount-Rural",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line.",
+            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.HCount.Vul4to10%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
+        "name": "Vulnerable ($4-10 a day) Headcount-Rural",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2014, 2013, 2012",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
+        "docs": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
+        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
+        "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -204,6 +392,178 @@
         "status": "aberta",
         "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
         "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "0ccfe4628b7c9c42dd27a80146b0656fbe0d2a24687fcb7edd4aa02990a94f1a",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Belgium to Niger (USD million)",
+        "checkedAt": "2026-12-12T04:14:40.097Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Belgium to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total  education, Belgium to Niger (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.2_NER.TOTA.AID.BEL%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "0ccfe4628b7c9c42dd27a80146b0656fbe0d2a24687fcb7edd4aa02990a94f1a",
+        "name": "Ajuda à educação — Belgium · Niger",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Belgium ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "73093f11060b777be1f32092eb488590edf0fb1fb6f2c2fc85662887ef18aed3",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Japan to Zambia (USD million)",
+        "checkedAt": "2026-12-12T04:14:59.383Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Japan to Zambia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Zambia; períodos observados: 2010, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Japan to Zambia (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Zambia; períodos observados: 2010, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_ZMB.TOTA.AID.JPN%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "73093f11060b777be1f32092eb488590edf0fb1fb6f2c2fc85662887ef18aed3",
+        "name": "Ajuda à educação — Japan · Zambia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Zambia; períodos observados: 2010, 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Japan ao setor de educação em Zambia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -270,7 +630,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-11T09:48:55.420Z",
+        "checkedAt": "2026-12-12T04:14:58.981Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -292,9 +652,59 @@
         "name": "Percentage Change Calculator",
         "kind": "Calculadora de variação percentual",
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
-        "linkCheckedAt": "2026-12-11",
+        "linkCheckedAt": "2026-12-12",
         "linkCheckStatus": "ok",
         "desc": "Use this calculator to work out the percentage increase or decrease from one number to another"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "The Michael Elliott Award for Excellence in African Storytelling | International Center for Journalists",
+        "checkedAt": "2026-12-12T04:15:09.317Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-08",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "The Michael Elliott Award for Excellence in African Storytelling | International Center for Journalists Skip to main content The Michael Elliott Award for Excellence in African Storytelling Dorcas Wangira at the Michael Elliott Award 2019 ceremony. In her speech, she said she will only stop telling stories about female genital mutilation the day it stops. The International Center for Journalists (ICFJ), the ONE Campaign, and the Elliott family are pleased to announce a call for entries for the Michael Elliott Award for Excellence in African Storytelling. The program is entering its eleventh year and is widely considered to be one of the most prestigious journalism awards in Africa. The award honors up-and-coming journalists in Africa who strive to strengthen people's voices and illuminate the transformational change taking place on the continent. Submissions may be investigative pieces on a wide range of topics, including business and politics, as well as solutions-oriented stories. The award entries must represent groundbreaking journalistic work published between December 1, 2025, and December 1, 2026. Winners will be selected on the quality of their piece and the impact their work has had in communities. We welcome excellent submissions in all media, especially those that demonstrate analytical skills in addition to outstanding writing ability. The winners will receive a $5,000 cash prize and a personalized award certificate. The winners will have an extraordinary opportunity to complete a two-week internship at The Economist in London, UK, from June 14, 2027, to June 25, 2027. Eligibility The contest is open to English-speaking journalists working in Africa for print, broadcast, and online news media. Applicants must have no more than 10 years of journalism experience. Applicants must submit one published piece that exemplifies Africa through thoughtful reporting and excellent storytelling. We are looking for impactful investigative or explanatory pieces, especially those that illuminate transformational change in Africa. A copy of the published story or broadcast clip must be submitted in English. Works in other languages must include English translations. We welcome submissions from print, broadcast, or digital journalists. Multimedia submissions may include web, audio, video, visual, or mixed media. The submitted story must be published between December 1, 2025, and December 1, 2026. A distinguished international jury including media leaders from the US, UK, and Africa will select the winners. We will reach out to all applicants to notify them of their status by the spring of 2027. The application form for the 2027 cycle is available here . The deadline for applications is Friday, January 8, 2027. About the Award The Award was established in honor of Michael Elliott, an outstanding editor, philanthropist, and former ICFJ director, whose life was a testament to the power of storytelling to bear witness to and improve the human condition. Elliott served as a distinguished editor at The Economist , Newsweek , and Time before becoming CEO of ONE. In 2016, he had spoken of his dream to establish an award that would bring together his belief in great journalism with his commitment to progress in Africa. This prestigious annual award recognizes emerging journalists in Africa who strive to strengthen people's voices and illuminate the transformational change taking place on the continent. Most recently, Stephani Wangari’s article, “ Malawi’s new farmhand: AI that speaks the local language ,” looks at how farmers in Malawi are using an AI app in their own language to achieve better farming outcomes. Her piece ran in Rest of World. Annie Zulu’s piece, “ Sold for labour: The untold story of Zambian housekeepers trapped in Pakistan ,” uncovers a cross-border human trafficking operation, revealing how Zambian women moving to Pakistan in search of a better life are often being trafficked or placed into servitude. Asediba’s story,“ Troubled Morgue ,” reveals the horrific conditions within a Ghanaian morgue. Jonathan’s article, “ How Telegram, TikTok aided Russian disinformation that led to incarceration of Nigerian minors ,” demonstrates the ways in which foreign disinformation campaigns can influence African politics and society. Past award winners include Mercy Juma and Dorcas Wangira of Kenya; Kiki Mordi, Abubakar Ibrahim, Zainab Bala, and Adekunle Adebajo from Nigeria; Farai Shawn Matiashe from Zimbabwe; Bernadette Vivuya from the Democratic Republic of Congo; Godown Asediba from Ghana; and Silas Jonathan from Nigeria. Asediba’s story,“ Troubled Morgue ,” reveals the horrific conditions within a Ghanaian morgue. Jonathan’s article, “ How Telegram, TikTok aided Russian disinformation that led to incarceration of Nigerian minors ,” demonstrates the ways in which foreign disinformation campaigns can influence African politics and society. Adebajo’s winning story, “Keeping Up With The Chibok Girls,\" examines the fate of some of the students kidnapped by Boko Haram in 2014 who later escaped or were released from captivity. Matiashe’s story for CNN spotlights an all-women fishing cooperative on the Zambezi River in Zimbabwe, the first such group in the community. Akua’s winning entry for BBC Future Planet, “ The Invasive Weed that Traveled the World ,” examines how a fishing community in Cameroon is racing to save Lake Ossa, one of the country’s largest, from an invasive plant that thrives in warm freshwater. Bencherif’s story, “ How Climate Change Turned This Moroccan Village into a Ghost Town ,” describes how parts of Morocco, including his hometown, are now uninhabitable due to climate change. Vivuya’s winning entry focused on children in Congo who toiled in niobium, cassiterite and coltan mines that produce raw materials used in making capacitors for electronic devices. Bala’s documentary The Almajiri is a gripping documentary that focused on children in northern Nigeria who left their homes for Islamic education in the nation’s capital where they were neglected and abused by their religious teachers. Mordi’s story, “ Sex for Grades, ” exposes sexual harassment in African universities. Wangira's award-winning story, “ The App and The Cut ,” covered the harm caused by female genital mutilation and the hope offered by five high school girls who invented an app to connect vulnerable girls with resources and rescue centers. Ibrahim's piece, \" All That Was Familiar ,\" chronicles the struggle of two women --one from Cameroon and one from Nigeria -- to find their loved ones who had been internally displaced by Boko Haram's insurgency. Juma's story, “ Teen Mums of Kwale ,” tells of primary school girls whose families make the controversial choice to let them use contraceptives even though the practice is taboo in the Muslim communities of Kenya’s Kwale County. Applications Open: 11/3/2026 - 1/8/2027 Program Dates: 6/14/2027 - 6/25/2027 Program Type Contest Apply Now More about this program The Michael Elliott Award for Excellence in African Storytelling Meet the Michael Elliott Award Winners Expand Contact Info programs@icfj.org News about this program April 13, 2026 Journalists Stephanie Wangari of Kenya and Annie Zulu of Zambia Win 2026 Michael Elliott Award March 18, 2026 ICFJ Elliott Award Alumni to Investigate Press Freedom and Democracy Threats Across Africa February 12, 2026 ICFJ Elliott Award: Khalid Bencherif, Amplifying Marginalized Voices in North Africa More News We exposed corruption and human rights abuses working in a cross-border network supported by ICFJ. — Lisseth Boon, Venezuela Sign up for ICFJ updates By checking this box, you agree to get email updates from ICFJ.",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+        "org": "International Center for Journalists",
+        "title": "The Michael Elliott Award for Excellence in African Storytelling",
+        "summary": "The Michael Elliott Award for Excellence in African Storytelling, a collaboration between the International Center for Journalists (ICFJ), ONE, and the Elliott family, honors up-and-coming journalists in Africa who strive to strengthen people's voices and improve their well-being.",
+        "type": "Award",
+        "scope": "The contest is open to English-speaking journalists working in Africa for print, broadcast, and online news media. Applicants must have no more than 10 years of journalism experience",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-08",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+        "apply": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -310,7 +720,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-11T09:48:52.926Z",
+        "checkedAt": "2026-12-12T04:14:27.177Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -321,7 +731,7 @@
           "eligibility": true,
           "rolling": false
         },
-        "sourceExcerpt": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Este site usa cookies e dados pessoais de acordo com a nossa Política de Privacidade e, ao continuar navegando neste site, você declara estar ciente dessas condições. OK ASSOCIE-SE LOGIN ASSOCIADO A associação Notícias Guias Congressos Dados educacionais Edital Editora pública Banco de fontes CONTATO ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca Você é recém-formado e seu TCC foi um produto comunicacional de educação? Sobre jornalismo de educação? Sim? Então, esse prêmio é para você! A partir de hoje (16/11), estão abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação, iniciativa da Jeduca em parceria com a Fundação Itaú. Serão premiados três TCCs (Trabalhos de Conclusão de Curso) que tenham como tema principal a educação ou o jornalismo de educação. Os prêmios são de R$ 4,5 mil para o 1º lugar, R$ 3 mil para o 2º lugar e R$ 1,5 mil para o 3º lugar. As inscrições da Categoria Estudante vão até às 23h59 do dia 29 de janeiro de 2027. Para conferir o regulamento completo e se inscrever, basta clicar aqui. A Categoria Estudante é exclusiva para estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024. No Edital, são aceitos TCCs nos formatos de produtos comunicacionais (como reportagens, documentários, podcasts etc.) de temas relacionados à educação pública brasileira e jornalismo de educação ou monografias , desde que tratem, obrigatoriamente, de jornalismo de educação . Projetos de comunicação ou educação midiática desenvolvidos em escolas - que não tenham gerado produtos comunicacionais (como reportagens ou podcasts) -, trabalhos acadêmicos de outras áreas - como cultura, esportes, direitos humanos - sobre aspectos da educação, mas que fujam do escopo de jornalismo de educação, ou seja, não sejam nem um produto de comunicação e nem análise de cobertura da área, por exemplo, não serão aceitos. Os trabalhos serão avaliados por uma Comissão Julgadora formada pelos jornalistas Denise Chiarato, coordenadora do grupo, Eduardo Geraque, Juliana Cézar Nunes, Marta Avancini, Ricardo Falzetta e Rodrigo Ratier. A avaliação levará em conta a originalidade, qualidade, diversidade e relevância do tema do projeto. O resultado da seleção será publicado até o dia 31 de março de 2027. Sobre a Categoria Estudante No ar desde 2019, o Edital contabiliza 753 projetos inscritos de estudantes e recém-formados de todas as UFs (Unidades da Federação). Em sete edições, 21 TCCs foram premiados. Os estudantes vencedores são de 12 UFs: Bahia, Goiás, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina e São Paulo. Os TCCs vencedores da 7ª edição abordaram a ocupação de escolas por estudantes secundaristas em 2015 e 2016, em São Paulo; a educação como forma de resistência de mulheres Potiguaras; e a cobertura jornalística do Massacre de Realengo, ocorrido em 2011, no Rio de Janeiro. Perguntas e respostas Quem pode participar? Profissionais recém-formados dos anos de 2026, 2025 e 2024. Valores dos prêmios: 1º lugar - R$ 4.500; 2º lugar - R$ 3.000; 3º lugar - R$ 1.500. Como fazer a inscrição? Por meio do site jeduca.org.br/edital. É preciso preencher a ficha de inscrição e anexar o arquivo em PDF do trabalho. Caso seja um conteúdo em vídeo ou áudio, colocar o(s) link(s) em um arquivo e enviá-lo em pdf. Pode inscrever qualquer tipo de trabalho? Não, só são aceitos TCCs (Trabalhos de Conclusão de Curso) que já tenham sido concluídos e apresentados. Pode ser qualquer formato de TCC? Sim, diferentes formatos como livro-reportagem, especial multimídia, programa de rádio/podcast, documentário ou monografia. Pode inscrever trabalhos sobre qualquer tema? Não, os TCCs podem ser em diferentes formatos de produtos comunicacionais, mas devem ser sobre temas relacionados à educação brasileira e jornalismo de educação ou monografias, desde que tratem, obrigatoriamente, de jornalismo de educação. Pode inscrever TCC feito em grupo? Sim, individual ou em grupo. Quando em grupo, o valor da premiação será o mesmo e a inscrição deverá ser feita por apenas um membro do grupo - com as informações de todos os demais membros do grupo. Qual é o prazo para inscrição? As inscrições podem ser feitas até dia 29 de janeiro de 2027. Quando saem os resultados? Até o dia 31 de março de 2027. Ainda tem dúvida? Escreva para contato@jeduca.org.br #Edita #CategoriaEstudante Arquivo Pessoal Editais Reportagens do 8º Edital discutem questões regionais e nacionais da educação brasileira Rafa Neddermeyer/Agência Brasil Outros Censo da Educação Superior 2025 sinaliza estabilização da EAD e persistência de desafios Tomaz Silva/Agência Brasil Outros Recomposição das aprendizagens: estratégia para superar desafios históricos da educação brasileira José Cruz/Agência Brasil Outros IA na educação: o que muda com as novas diretrizes homologadas pelo MEC? Marcello Casal Jr/Agência Brasil/Arquivo Outros Permanência no ensino superior: os desafios enfrentados pelos estudantes na região Amazônica Guga Scatena/Jeduca Congressos Bastidores de reportagens de educação no Congresso da Jeduca Guga Scatena/Jeduca Congressos Oficinas do Congresso da Jeduca trataram de temas para apoiar a cobertura de educação Guga Scatena/Jeduca Congressos Quem define o que o estudante aprende: os professores ou as plataformas? PARCEIROS FINANCIADORES PARCEIROS INSTITUCIONAIS ASSOCIAÇÃO DE JORNALISTAS DE EDUCAÇÃO",
+        "sourceExcerpt": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Este site usa cookies e dados pessoais de acordo com a nossa Política de Privacidade e, ao continuar navegando neste site, você declara estar ciente dessas condições. OK ASSOCIE-SE LOGIN ASSOCIADO A associação Notícias Guias Congressos Dados educacionais Edital Editora pública Banco de fontes CONTATO ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca Você é recém-formado e seu TCC foi um produto comunicacional de educação? Sobre jornalismo de educação? Sim? Então, esse prêmio é para você! A partir de hoje (16/11), estão abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação, iniciativa da Jeduca em parceria com a Fundação Itaú. Serão premiados três TCCs (Trabalhos de Conclusão de Curso) que tenham como tema principal a educação ou o jornalismo de educação. Os prêmios são de R$ 4,5 mil para o 1º lugar, R$ 3 mil para o 2º lugar e R$ 1,5 mil para o 3º lugar. As inscrições da Categoria Estudante vão até às 23h59 do dia 29 de janeiro de 2027. Para conferir o regulamento completo e se inscrever, basta clicar aqui. A Categoria Estudante é exclusiva para estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024. No Edital, são aceitos TCCs nos formatos de produtos comunicacionais (como reportagens, documentários, podcasts etc.) de temas relacionados à educação pública brasileira e jornalismo de educação ou monografias , desde que tratem, obrigatoriamente, de jornalismo de educação . Projetos de comunicação ou educação midiática desenvolvidos em escolas - que não tenham gerado produtos comunicacionais (como reportagens ou podcasts) -, trabalhos acadêmicos de outras áreas - como cultura, esportes, direitos humanos - sobre aspectos da educação, mas que fujam do escopo de jornalismo de educação, ou seja, não sejam nem um produto de comunicação e nem análise de cobertura da área, por exemplo, não serão aceitos. Os trabalhos serão avaliados por uma Comissão Julgadora formada pelos jornalistas Denise Chiarato, coordenadora do grupo, Eduardo Geraque, Juliana Cézar Nunes, Marta Avancini, Ricardo Falzetta e Rodrigo Ratier. A avaliação levará em conta a originalidade, qualidade, diversidade e relevância do tema do projeto. O resultado da seleção será publicado até o dia 31 de março de 2027. Sobre a Categoria Estudante No ar desde 2019, o Edital contabiliza 753 projetos inscritos de estudantes e recém-formados de todas as UFs (Unidades da Federação). Em sete edições, 21 TCCs foram premiados. Os estudantes vencedores são de 12 UFs: Bahia, Goiás, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina e São Paulo. Os TCCs vencedores da 7ª edição abordaram a ocupação de escolas por estudantes secundaristas em 2015 e 2016, em São Paulo; a educação como forma de resistência de mulheres Potiguaras; e a cobertura jornalística do Massacre de Realengo, ocorrido em 2011, no Rio de Janeiro. Perguntas e respostas Quem pode participar? Profissionais recém-formados dos anos de 2026, 2025 e 2024. Valores dos prêmios: 1º lugar - R$ 4.500; 2º lugar - R$ 3.000; 3º lugar - R$ 1.500. Como fazer a inscrição? Por meio do site jeduca.org.br/edital. É preciso preencher a ficha de inscrição e anexar o arquivo em PDF do trabalho. Caso seja um conteúdo em vídeo ou áudio, colocar o(s) link(s) em um arquivo e enviá-lo em pdf. Pode inscrever qualquer tipo de trabalho? Não, só são aceitos TCCs (Trabalhos de Conclusão de Curso) que já tenham sido concluídos e apresentados. Pode ser qualquer formato de TCC? Sim, diferentes formatos como livro-reportagem, especial multimídia, programa de rádio/podcast, documentário ou monografia. Pode inscrever trabalhos sobre qualquer tema? Não, os TCCs podem ser em diferentes formatos de produtos comunicacionais, mas devem ser sobre temas relacionados à educação brasileira e jornalismo de educação ou monografias, desde que tratem, obrigatoriamente, de jornalismo de educação. Pode inscrever TCC feito em grupo? Sim, individual ou em grupo. Quando em grupo, o valor da premiação será o mesmo e a inscrição deverá ser feita por apenas um membro do grupo - com as informações de todos os demais membros do grupo. Qual é o prazo para inscrição? As inscrições podem ser feitas até dia 29 de janeiro de 2027. Quando saem os resultados? Até o dia 31 de março de 2027. Ainda tem dúvida? Escreva para contato@jeduca.org.br #Edita #CategoriaEstudante Dados e indicadores Censo apresenta panorama inédito da pós-graduação acadêmica Arquivo Pessoal Editais Reportagens do 8º Edital discutem questões regionais e nacionais da educação brasileira Rafa Neddermeyer/Agência Brasil Outros Censo da Educação Superior 2025 sinaliza estabilização da EAD e persistência de desafios Tomaz Silva/Agência Brasil Outros Recomposição das aprendizagens: estratégia para superar desafios históricos da educação brasileira José Cruz/Agência Brasil Outros IA na educação: o que muda com as novas diretrizes homologadas pelo MEC? Marcello Casal Jr/Agência Brasil/Arquivo Outros Permanência no ensino superior: os desafios enfrentados pelos estudantes na região Amazônica Guga Scatena/Jeduca Congressos Bastidores de reportagens de educação no Congresso da Jeduca Guga Scatena/Jeduca Congressos Oficinas do Congresso da Jeduca trataram de temas para apoiar a cobertura de educação PARCEIROS FINANCIADORES PARCEIROS INSTITUCIONAIS ASSOCIAÇÃO DE JORNALISTAS DE EDUCAÇÃO",
         "structuredData": [],
         "tabularData": [],
         "resourceLinks": []
@@ -402,41 +812,90 @@
     },
     {
       "schemaVersion": 1,
-      "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
-      "category": "tools",
+      "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
+      "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://spiderfoot.tools/",
+        "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
         "discoveryProviders": [
           "Gmail Radar PLOT newsletter"
         ],
-        "pageTitle": "SpiderFoot - Online OSINT Tools for Asset Recon",
-        "checkedAt": "2026-12-11T09:48:55.922Z",
+        "pageTitle": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
+        "checkedAt": "2026-12-12T04:14:29.506Z",
         "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
+        "contentType": "text/html; charset=UTF-8"
       },
       "evidence": {
         "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
+          "callSignal": true,
+          "deadline": "2027-01-22",
+          "eligibility": true,
+          "rolling": false
         },
-        "sourceExcerpt": "SpiderFoot - Online OSINT Tools for Asset Recon $ ./spiderfoot --scan █ > SpiderFoot: Powerful OSINT Tools, Directly in Your Browser > Skip the complex GitHub deployments and Python environments. Run comprehensive open-source intelligence (OSINT) scans, trace digital footprints, and uncover attack surfaces instantly. No installation required. spiderfoot@osint:~/username$ Username Email Profile Viewers IP Address $ [ Execute Scan ] Privacy Search OFF When enabled, no history task is created and this scan’s query and results are not saved to the database. Google public-web results can still load without being saved. Required providers still receive the submitted query. Recent usernames are shared between Username Search and Profile Viewers in this browser. Privacy Search skips adding your query to this list. Recent usernames Show all [i] // USAGE_TIPS > Enter exact username without @ symbol > Try variations: username123, user.name, user_name > Executing scan across datasources... Process may require several moments [√] SCAN_RESULTS [!] SCAN_FAILED [0] NO_RESULTS > Adjust query parameters or select different module RECON_WORKFLOW // SEE_THE SCAN_FLOW > A username search moves from common public checks to wider web context and a transparent scan record. 01 COMMON_SCAN_RESULTS 02 SEARCH_ENGINE_RESULTS 03 COMMON_SITE_SCAN_LOG OUTPUT_01 // START_HERE Check up to 1,875 sites by username. The scan API checks public-site responses across 17 configured categories. Results appear as each page returns, with progress based on the number of sites checked. 1,875 API sites are grouped into 17 categories: Social, Creator, Developer, Creative, Community, Gaming, Entertainment, Music, Learning, Shopping, Donation, Finance, Email, Other, Dating, Political, Adult. Follow the returned site checks and matching profiles as the scan progresses. Treat every returned match as a lead to verify, not proof of identity or account ownership. RUN_A_USERNAME_SCAN OUTPUT_02 // EXPAND_CONTEXT Add public-web context to the search. Search-engine results extend the initial scan with discoverable public pages, helping you review source context rather than relying on a single platform result. Surface relevant public references from the broader indexed web. Compare wording, dates, and source context before drawing conclusions. Use results as research leads, with authorization and proportionate follow-up. EXPLORE_PUBLIC_CONTEXT OUTPUT_03 // TRACE_ACTIVITY Follow the scan as it works. The common-site scan log makes the process easier to inspect by showing checks, outcomes, and the activity behind the result summary. See which common-site checks are running and which have completed. Keep research progress visible instead of treating the scan as a black box. Use the log to understand coverage and choose an appropriate next step. VIEW_SCAN_ACTIVITY FULL_WORKFLOW_DEMO 01—03 Your browser does not support embedded video. 01 / 03 WORKFLOW_PREVIEW PREVIOUS NEXT POPULAR_RESEARCH // HOT BLOG > Practical OSINT guides and privacy notes from the research log. MORE_POSTS May 15, 2026 Elena Hartmann How to Use SpiderFoot.tools: Complete Browser-Based OSINT Guide for Username, Email & IP Scans Learn how to use SpiderFoot.tools for browser-based username, email, and IP OSINT scans, interpret each result layer, and verify leads respons... 18722 26 READ → May 08, 2026 Elena Hartmann Is SpiderFoot Safe to Use? A Practical OSINT Safety Guide SpiderFoot can be a safe and valuable OSINT tool when it is installed from trusted sources, kept private and updated, used only with authoriza... 4035 23 READ → May 30, 2026 Elena Hartmann What Can Someone Find From Your Username? A Digital Footprint Guide A username alone may reveal little. Reused across public platforms, however, it can become a correlation point that links profiles, posts, pro... 3364 19 READ → MORE_POSTS KNOWLEDGE_BASE // OSINT FAQ > Key guidance for using public-information research tools carefully, accurately, and within an authorized scope. 01 // What Is SpiderFoot.tools? SpiderFoot.tools is an independent browser-based OSINT service for researching publicly available information. It is a third-party service, not the SpiderFoot open-source project. Read more about the service and its operating standards on About . 02 // How long does a full scan take? A full username scan usually takes about 120 seconds (2 minutes) , while a full email scan takes about 60 seconds (1 minute) . These are estimates; scans may take longer during busy periods as more people scan at the same time. The username workflow covers more than 2,500 sites across 15+ categories, so checking this volume takes time. Read our methodology to learn how scans run and how coverage is handled. We are continuing to optimize scan performance and increase server capacity to shorten wait times. 03 // How should I read and verify results? Treat every result as a research lead. Review the original source, compare independent evidence, check dates and context, and separate observed facts from inference. Our methodology explains the verification approach in more detail. 04 // Can a match be a false positive? Yes. Shared usernames, stale records, copied content, and incomplete third-party data can all produce misleading matches. Do not use one result, an AI summary, or a public profile as proof of identity, ownership, intent, or wrongdoing. 05 // What data sources are checked? Available checks depend on the input type, feature availability, and third-party source status. They may include public websites, indexed pages, profile services, and network-context providers. A source being queried does not make its output complete, current, or conclusive. 06 // How are privacy and retention handled? Search inputs and limited technical metadata may be retained to operate features, prevent abuse, and provide research-history continuity. Submit only information you are authorized to investigate and review the Privacy Policy before using the service. MORE_QUESTIONS? Explore guidance for username, email, IP, safe verification, and responsible OSINT research. VIEW_FULL_FAQ",
-        "structuredData": [],
+        "sourceExcerpt": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter DONATE What do you want to search? Submit Sign In | Membership News Training Ethics Fact-Checking Media Literacy AI Events Future of Public Media Newmark Ethics Center IFCN MediaWise PolitiFact Contest Donate About Us Press Freedom Watch The Poynter 50 Podcasts Artificial Intelligence Business & Work Reporting & Editing Fact-Checking Ethics & Trust Local News Journalism, Media & Communication Training Poynter Membership Categories Consulting & Coaching For ACES Members For Local News Funders All Categories Broadcast & Visual Journalism Business & Work Ethics Fact-Checking & Media Literacy Leadership Reporting & Editing Writing Poynter ACES Introductory Certificate in Editing Poynter ACES Intermediate Certificate in Editing Poynter ACES Advanced Certificate in Editing Workshops and Coaching Tools for Funders Ethics Ethics Training Ethics Articles AI Ethics Public Editor Project Get Ethics Advice Fact-Checking Articles IFCN IFCN Grants International Fact-Checking Day Teen Creator Network PolitiFact MediaWise Media Literacy Resources AI Literacy Ambassadors Teen Creator Network Research & News International en Español MediaWise Training All Events The 2026 Poynter Journalism Prizes The Markoff Family National Prize for Investigative Reporting on Misinformation and Disinformation Poynter Journalism Prizes Winners Oops! We could not locate your form. Sign In Register Sign into your account Sign In or Register to Enroll - OR - Checkout as a Guest Remember Me Reset Password Don't have an account? Register Sign In Register Register a new account Sign In or Register to Enroll Password should contain at least: Eight characters One uppercase letter One lowercase letter One number One of the following special characters: @ # - _ $ * % ^ & + = § ! ? Already have an account? Sign In Sign In Register Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) $ 499.00 Out of stock Reporting & Editing Online Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy. October 6, 2026 – November 3, 2026 Overview Join in on Tuesdays for live, 75 minute online instructions from ProPublica deputy managing editor Alexandra Zayas. Analyze award-winning investigations and apply those reporters’ strategies to your own work. Complete weekly assignments, interact with your peers and get feedback from Zayas on your work. Join the hundreds of journalists who have graduated from this seminar with tangible, practical investigative skills. Enroll as soon as you know this training is for you. Now in its 13th iteration, this seminar regularly sells out. Out of stock SKU: POGS05B-26 Tags: Alexandra Zayas , Investigative reporting , Online group seminar Learning Outcomes By the end of this course, you will be able to: Spot investigative opportunities that may have otherwise passed you by. Commit to the right story by asking the right questions before you start. Learn how to access information that isn’t available to the public. Discover how to utilize the power of human reporting. Construct an investigative story around findings to make a powerful case. Learn strategies you can employ, before and after publication, to help your story make a difference. Out of Stock $ 499.00 Out of stock Overview Join in on Tuesdays for live, 75 minute online instructions from ProPublica deputy managing editor Alexandra Zayas. Analyze award-winning investigations and apply those reporters’ strategies to your own work. Complete weekly assignments, interact with your peers and get feedback from Zayas on your work. Join the hundreds of journalists who have graduated from this seminar with tangible, practical investigative skills. Enroll as soon as you know this training is for you. Now in its 13th iteration, this seminar regularly sells out. Training 5 or More People? get consulting & coaching Description Schedule Requirements This five-week, hands-on seminar is for reporters and editors who want to make investigative journalism a meaningful part of their work. Led by ProPublica deputy managing editor Alexandra Zayas, Will Work For Impact takes journalists through the investigative process, from recognizing a promising story and asking the right questions at the outset to finding information that isn’t readily available, developing human sources and building a compelling case around what the reporting reveals. Throughout the seminar, you’ll analyze award-winning investigations and examine the reporting strategies behind them. You’ll then put those approaches into practice through weekly assignments, discussions with fellow journalists and feedback from Zayas on your own work. The course also goes beyond finding and reporting an investigation. You’ll explore how to think about impact from the beginning of the reporting process and learn strategies you can use before and after publication to help your journalism make a difference. Now in its 13th iteration, Will Work For Impact has helped hundreds of journalists develop tangible, practical investigative skills they can bring back to their newsrooms. The seminar regularly sells out. One 2024 participant described the experience: “It was both inspiring and actually specific enough to be actionable – a rare combination I find!” – Rachel Schraer, Senior Global Health Reporter, The Bureau of Investigative Journalism, Will Work For Impact: Fundamentals of Investigative Reporting 2024 Questions? If you need assistance, email us at info@poynter.org . This seminar unfolds over five weeks, beginning Oct. 6 . Live sessions will take place on Tuesdays at 2 p.m. Eastern. Participants are strongly encouraged to attend the live session, but sessions will also be recorded in case something comes up. In addition to the live instruction, participants will interact in an online forum and complete weekly assignments. Alexandra Zayas will be available to talk through participants’ journalism challenges with them. Week 1: Oct. 6, 2-3:15 p.m. Eastern Choose the right story by answering an essential question: What’s the harm? Learn how to spot the seed of a possible investigation. Almost every one that won an award last year from IRE got kicked off in a similar way. Learn how to make this work for you. Week 2: Oct. 13, 2-3:15 p.m. Eastern Launch into reporting . Learn how to hone your mindset to avoid obstacles – including some of your own making. Get a lay of the land. Dive into the world of public records, including ones you may not have ever heard of. Week 3: Oct. 20, 2-3:15 p.m. Eastern Sniffing the ground and eating the stuff. Zayas will walk you through her own award-winning work to discuss creative approaches to reporting beyond public records. She’ll share tips from her best reporters about how to penetrate institutions and get insiders to spill. Week 4: Oct. 27, 2-3:15 p.m. Eastern Putting it all together. Using your findings to build a spine, and the narrative gems in your notebook, to give your story heart. Participants will look at 11 years’ worth of leads that placed in the Pulitzer Prize’s investigative category. How effective were they? Week 5: Nov. 3, 2-3:15 p.m. Eastern Planning for impact . Strategies to help your investigation make a difference, including newsroom partnerships. Participants will hear advice from winners of the Selden Ring Award, which is an award given specifically because of the impact generated by a story. Who should enroll? Reporters and editors of any level who want to spend time reading, thinking and talking about successful investigative journalism, and learn from real-world scenarios to give their own work an edge. Cost Tuition for this five-week online group seminar is $499 . It includes five live lessons, weekly assignments, community interaction and feedback from the instructor. Questions? If you need assistance, email us at info@poynter.org . Instructors Alexandra Zayas Deputy Managing Editor Alexandra Zayas is the deputy managing editor at ProPublica, where she edited an investigation that won the 2025 Pulitzer Prize for Public Service and part of a series... Read More Related Products Online Mining for Memoir – A Memoir Writing & Publishing Workshop Series (2026) $ 499.00 Certificate Online Clarity is Key: Making Writing Clean and Concise $ 50.00 Sale Apply by Jan 22, 2027 Online Lead with Influence (February 2027) $ 599.00 Original price was: $599.00. $ 499.00 Current price is: $499.00. Online Conducting Interviews That Matter $ 25.00",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
+            "description": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy.",
+            "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
+            "datePublished": "2026-01-31T11:00:18+00:00",
+            "dateModified": "2026-10-30T13:34:22+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://www.poynter.org/wp-content/uploads/2025/04/WWFI-April-2024-1.jpg",
+            "contentUrl": "https://www.poynter.org/wp-content/uploads/2025/04/WWFI-April-2024-1.jpg"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Poynter",
+            "description": "A global leader in journalism. Strengthening democracy.",
+            "url": "https://www.poynter.org/"
+          },
+          {
+            "@type": "Organization",
+            "name": "The Poynter Institute",
+            "url": "https://www.poynter.org/"
+          },
+          {
+            "@type": "Product",
+            "name": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
+            "description": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy. ",
+            "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
+            "offers": [
+              {
+                "@type": "Offer",
+                "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
+              }
+            ]
+          }
+        ],
         "tabularData": [],
         "resourceLinks": []
       },
       "recordDraft": {
-        "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
-        "name": "SpiderFoot",
-        "kind": "Online OSINT Tools for Asset Recon",
-        "url": "https://spiderfoot.tools/",
-        "linkCheckedAt": "2026-12-11",
-        "linkCheckStatus": "ok",
-        "desc": "Looking for SpiderFoot online? Skip the SpiderFoot GitHub setup. Access our free OSINT tools directly in your browser for instant threat reconnaissance."
+        "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
+        "org": "The Poynter Institute",
+        "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
+        "summary": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy.",
+        "type": "Training",
+        "scope": "journalists develop tangible, practical investigative skills they can bring back to their newsrooms",
+        "themes": [
+          "Jornalismo investigativo",
+          "Jornalismo"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-22",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
+        "apply": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
