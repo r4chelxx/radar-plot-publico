@@ -31,9 +31,9 @@ window.RADAR_PARTS.opportunities=[
   ],
   "fit": 5,
   "deadline": null,
-  "deadlineStatus": "Prazo em revisão: a divulgação da Tech Policy Press citava 30/11/2026; não foi confirmada a prorrogação para 14/12/2026.",
+  "deadlineStatus": "Inscrições encerradas. A divulgação da Tech Policy Press indicava prazo em 30/11/2026; não encontrei confirmação da prorrogação para 14/12.",
   "eligibility": "parcial",
-  "status": "monitorar",
+  "status": "encerrada",
   "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
   "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
 }, 
@@ -820,8 +820,8 @@ window.RADAR_PARTS.opportunities=[
       "Cinco categorias: Distinguished Reporting, Innovation, Investigative Reporting, Public Discourse e Migration Journalism",
       "Verificar regras de tradução, autoria e formatos na inscrição"
     ],
-    "rules": "https://www.europeanpressprize.com/before-you-enter/",
-    "apply": "https://www.europeanpressprize.com/before-you-enter/",
+    "rules": "https://www.europeanpressprize.com/",
+    "apply": "https://www.europeanpressprize.com/",
     "verified": "2026-11-01",
     "desc": "A organização confirma inscrições abertas até 10/12/2026 às 12h CET e elegibilidade europeia por combinação de dois critérios. Não é bolsa de produção; é premiação de trabalhos publicados.",
     "discoveryUrl": "https://www.europeanpressprize.com/judging/submission-rules/",
@@ -829,7 +829,7 @@ window.RADAR_PARTS.opportunities=[
       {
         "date": "2026-11-01",
         "status": "aberta",
-        "source": "https://www.europeanpressprize.com/before-you-enter/"
+        "source": "https://www.europeanpressprize.com/"
       }
     ]
   },
