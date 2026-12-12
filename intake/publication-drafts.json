@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:15:32.945Z",
-  "sourceQueueUpdatedAt": "2026-12-12T04:15:09.317Z",
+  "generatedAt": "2026-12-12T07:52:24.179Z",
+  "sourceQueueUpdatedAt": "2026-12-12T07:52:05.944Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 13,
-    "drafts": 13,
+    "eligibleForDrafting": 10,
+    "drafts": 10,
     "byCategory": {
-      "opportunities": 7,
-      "datasets": 5,
-      "tools": 1
+      "opportunities": 6,
+      "datasets": 1,
+      "tools": 3
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -38,7 +38,7 @@
           "Data Visualization Society"
         ],
         "pageTitle": "Iron Viz | 2027 Qualifiers Now Open",
-        "checkedAt": "2026-12-11T04:27:03.742Z",
+        "checkedAt": "2026-12-12T07:52:05.944Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -84,264 +84,6 @@
         "status": "aberta",
         "rules": "https://www.tableau.com/community/iron-viz",
         "apply": "https://www.tableau.com/community/iron-viz"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "Access to electricity (% of total population)",
-        "checkedAt": "2026-12-12T04:14:41.265Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Access to electricity (% of total population) Access to electricity is the percentage of population with access to electricity. Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "Access to electricity (% of total population)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "Access to electricity is the percentage of population with access to electricity.",
-            "coverageSample": "Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2016, 2015, 2014",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%221.1_ACCESS.ELECTRICITY.TOT%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
-        "name": "Access to electricity (% of total population)",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2016, 2015, 2014",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
-        "docs": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
-        "description": "Access to electricity is the percentage of population with access to electricity."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "Middle Class ($10-50 a day) Headcount-Rural",
-        "checkedAt": "2026-12-12T04:14:57.903Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Middle Class ($10-50 a day) Headcount-Rural The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line. Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "Middle Class ($10-50 a day) Headcount-Rural",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line.",
-            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.HCount.Mid10to50%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
-        "name": "Middle Class ($10-50 a day) Headcount-Rural",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014, 2013, 2012",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
-        "docs": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
-        "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "Vulnerable ($4-10 a day) Headcount-Rural",
-        "checkedAt": "2026-12-12T04:15:09.317Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Vulnerable ($4-10 a day) Headcount-Rural The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line. Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "Vulnerable ($4-10 a day) Headcount-Rural",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line.",
-            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.HCount.Vul4to10%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
-        "name": "Vulnerable ($4-10 a day) Headcount-Rural",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014, 2013, 2012",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
-        "docs": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
-        "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2005 PPP) below the poverty line."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -399,178 +141,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "0ccfe4628b7c9c42dd27a80146b0656fbe0d2a24687fcb7edd4aa02990a94f1a",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Belgium to Niger (USD million)",
-        "checkedAt": "2026-12-12T04:14:40.097Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Belgium to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total  education, Belgium to Niger (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.2_NER.TOTA.AID.BEL%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "0ccfe4628b7c9c42dd27a80146b0656fbe0d2a24687fcb7edd4aa02990a94f1a",
-        "name": "Ajuda à educação — Belgium · Niger",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Belgium ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "73093f11060b777be1f32092eb488590edf0fb1fb6f2c2fc85662887ef18aed3",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Japan to Zambia (USD million)",
-        "checkedAt": "2026-12-12T04:14:59.383Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Japan to Zambia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Zambia; períodos observados: 2010, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Japan to Zambia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Zambia; períodos observados: 2010, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_ZMB.TOTA.AID.JPN%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "73093f11060b777be1f32092eb488590edf0fb1fb6f2c2fc85662887ef18aed3",
-        "name": "Ajuda à educação — Japan · Zambia",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Zambia; períodos observados: 2010, 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Japan ao setor de educação em Zambia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
       "category": "opportunities",
       "status": "draft_only",
@@ -581,7 +151,7 @@
           "Opportunity Desk"
         ],
         "pageTitle": "Alicia C. Shepard Legacy Fellowship - IWMF",
-        "checkedAt": "2026-12-11T04:27:03.742Z",
+        "checkedAt": "2026-12-12T07:52:05.944Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -622,6 +192,194 @@
     },
     {
       "schemaVersion": 1,
+      "id": "a93058814ac037f19c400996635c2585543643a97856f4beb85995944e8c538a",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Finland to Ethiopia (USD million)",
+        "checkedAt": "2026-12-12T04:17:36.384Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Finland to Ethiopia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Finland to Ethiopia (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_ETH.TOTA.AID.FIN%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "a93058814ac037f19c400996635c2585543643a97856f4beb85995944e8c538a",
+        "name": "Ajuda à educação — Finland · Ethiopia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Finland ao setor de educação em Ethiopia, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://github.com/getredportfolio/london-transport-data-platform",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "GitHub - getredportfolio/london-transport-data-platform",
+        "checkedAt": "2026-12-12T07:52:05.944Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "GitHub - getredportfolio/london-transport-data-platform · GitHub Skip to content You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert main Branches Tags Go to file Code Open more actions menu Latest commit History 39 Commits 39 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows airflow airflow dbt dbt sql sql src/ tfl_pipeline src/ tfl_pipeline tests tests .env.example .env.example .gitignore .gitignore README.md README.md docker-compose.yml docker-compose.yml pyproject.toml pyproject.toml View all files Repository files navigation London Transport Data Platform A data engineering platform that ingests live London Underground data from the Transport for London API, validates and persists recurring snapshots in PostgreSQL, transforms them with dbt, and orchestrates the end-to-end workflow with Apache Airflow. The project turns a real-time API into a historical analytical dataset that can be used to measure service performance and disruption over time. Architecture flowchart LR A[TfL API] --> B[Python Ingestion] B --> C[Pydantic Validation] C --> D[(PostgreSQL)] D --> E[dbt Staging Models] E --> F[Line Reliability Mart] F --> G[dbt Data Tests] H[Apache Airflow] --> B H --> E H --> G I[GitHub Actions] --> J[Ruff] I --> K[Pytest] Loading The scheduled Airflow workflow is: ingest_tfl ↓ dbt_run ↓ dbt_test It runs hourly with catch-up disabled so historical observations are collected from the point the pipeline is running rather than creating artificial historical snapshots. What the Project Does The pipeline retrieves current Tube line and status data from TfL, validates the payloads using Pydantic, and loads the results into PostgreSQL. Two different persistence strategies are used: Tube lines are upserted because each Underground line represents a stable entity identified by line_id . Status observations are appended because repeated observations are the historical data the platform is intended to preserve. This converts TfL's real-time status API into an accumulating historical dataset. dbt then transforms the persisted data into staging models and an analytics-ready reliability mart. Data Flow TfL API │ ▼ fetch_tube_lines() fetch_tube_status() │ ▼ Pydantic validation │ ▼ PostgreSQL ├── tube_lines └── tube_status_snapshots │ ▼ dbt staging ├── stg_tube_lines └── stg_tube_status_snapshots │ ▼ mart_line_reliability Analytical Model The mart_line_reliability model has a grain of: one row per London Underground line It calculates: total status observations Good Service observations disrupted observations percentage of collected observations reporting Good Service The reliability percentage is calculated as: Good Service observations ------------------------- × 100 Total observations TfL status severity 10 is treated as Good Service . Other observed status severities are treated as disrupted observations. This metric represents the percentage of snapshots collected by this pipeline in which TfL reported Good Service. It should not be interpreted as an official TfL availability or SLA metric. Tech Stack Area Technology Language Python 3.13 API ingestion Requests Validation Pydantic Database PostgreSQL 17 Database client psycopg Transformation dbt Core / dbt-postgres Orchestration Apache Airflow 3.4 Containers Docker / Docker Compose Testing pytest Linting Ruff CI GitHub Actions Repository Structure . ├── .github/ │ └── workflows/ │ └── ci.yml │ ├── airflow/ │ ├── dags/ │ │ └── tfl_pipeline_dag.py │ └── Dockerfile │ ├── dbt/ │ ├── models/ │ │ ├── mart_line_reliability.sql │ │ ├── schema.yml │ │ ├── sources.yml │ │ ├── stg_tube_lines.sql │ │ └── stg_tube_status_snapshots.sql │ ├── tests/ │ │ └── assert_reliability_percentage_range.sql │ ├── dbt_project.yml │ └── profiles.airflow.yml │ ├── sql/ │ ├── 001_create_tube_lines.sql │ └── 002_create_tube_status_snapshots.sql │ ├── src/ │ └── tfl_pipeline/ │ ├── __main__.py │ ├── api.py │ ├── database.py │ ├── pipeline.py │ └── validation.py │ ├── tests/ │ ├── test_api.py │ ├── test_database.py │ ├── test_database_integration.py │ ├── test_pipeline.py │ ├── test_smoke.py │ └── test_validation.py │ ├── .env.example ├── docker-compose.yml └── pyproject.toml Database Design tube_lines Stores one row per Underground line. Key fields include: line_id line_name ingested_at line_id is the primary key. Repeated pipeline runs use an upsert so line metadata can be updated without generating duplicate line records. tube_status_snapshots Stores the historical observations collected by the pipeline. Key fields include: snapshot_id line_id observed_at status_severity status_description Each ingestion run appends new observations. observed_at represents when this platform observed the status rather than a historical timestamp supplied by TfL. Data Validation Incoming API payloads are validated before persistence using Pydantic models. Validation covers fields including: TubeLine ├── id └── name TubeStatusSnapshot ├── line_id ├── status_severity └── status_description Invalid records raise validation errors rather than silently entering the database. dbt Models Staging stg_tube_lines Provides the dbt representation of the persisted Tube line data. stg_tube_status_snapshots Provides the dbt representation of historical status observations. Mart mart_line_reliability Joins line metadata to historical observations and produces one analytical record per Tube line. A left join is deliberately used so lines can remain represented even when they currently have no observations. Data Quality Tests dbt tests enforce: unique line_id values in staged Tube lines non-null line_id unique status snapshot IDs non-null snapshot IDs non-null snapshot line IDs valid relationships between snapshots and Tube lines unique and non-null line IDs in the reliability mart reliability percentages between 0 and 100 The custom reliability test returns failing rows outside the valid percentage range; zero returned rows represents a passing test. Python Tests The Python test suite covers multiple layers of the application. API Tests HTTP requests are mocked to test: correct TfL endpoints request timeout behaviour returned payloads HTTP error propagation Validation Tests Tests cover valid and invalid API payloads, including nested TfL status structures and missing required data. Database Tests Database behaviour is tested at two levels: mocked unit tests for SQL execution and transaction behaviour integration tests against a real PostgreSQL instance The integration tests verify both Tube line upserts and append-only historical snapshot behaviour. Pipeline Tests The orchestration logic inside the Python ingestion pipeline is tested independently from Airflow. Tests verify the expected sequence: fetch → validate → persist Failure-path tests also ensure downstream operations are not called when an earlier stage fails. Airflow Orchestration The Airflow DAG is defined in: airflow/dags/tfl_pipeline_dag.py Airflow does not duplicate the ingestion implementation. Instead, the DAG calls the existing Python pipeline: from tfl_pipeline . pipeline import run_ingestion This keeps responsibilities separated: Python pipeline → how data is fetched, validated and persisted Airflow → when tasks execute and in what order After ingestion succeeds, Airflow executes: dbt run followed by: dbt test A failure at any stage prevents downstream tasks from being treated as successful. Local Setup Prerequisites Install: Git Python 3.13+ Docker Desktop or Docker Engine with Docker Compose Clone the repository: git clone https://github.com/getredportfolio/london-transport-data-platform.git cd london-transport-data-platform 1. Configure Environment Variables Copy the example environment file: cp .env.example .env On PowerShell: Copy-Item .env.example .env Update the password in .env if required. Example: POSTGRES_HOST = 127.0.0.1 POSTGRES_DB = tfl POSTGRES_USER = tfl_user POSTGRES_PASSWORD = change_me POSTGRES_PORT = 5433 Port 5433 is exposed on the host so it does not conflict with an existing local PostgreSQL installation using 5432 . Inside Docker, Airflow communicates with the PostgreSQL service using: postgres:5432 2. Create the Python Environment python -m venv .venv Activate it. PowerShell: .\\.venv\\Scripts\\Activate.ps1 macOS/Linux: source .venv/bin/activate Install the project and development dependencies: pip install -e \" .[dev] \" 3. Start PostgreSQL docker compose up -d postgres Check its status: docker compose ps 4. Initialise the Database Schema Run: python -c \" from pathlib import Path; from tfl_pipeline.database import get_connection; conn = get_connection(); conn.execute(Path('sql/001_create_tube_lines.sql').read_text()); conn.execute(Path('sql/002_create_tube_status_snapshots.sql').read_text()); conn.commit(); conn.close() \" 5. Start Airflow Build and start the Airflow container: docker compose up -d --build airflow Check the services: docker compose ps Airflow is exposed at: http://localhost:8080 For the development-only standalone Airflow environment, the generated admin password can be found in the logs: docker compose logs airflow 6. Run the Pipeline The DAG is named: tfl_data_pipeline Triggering it executes: ingest_tfl ↓ dbt_run ↓ dbt_test The DAG is configured with an hourly schedule once enabled. Running the Python Pipeline Directly The ingestion layer can also be executed independently of Airflow: python -m tfl_pipeline This is useful for development and debugging because the core ingestion code does not depend on the Airflow scheduler. Running dbt Manually dbt can be executed from inside the Airflow container using the same project and profile used by the DAG. Run the models: docker compose exec airflow dbt run \\ --project-dir /opt/airflow/app/dbt \\ --profiles-dir /opt/airflow/app/dbt Run the data tests: docker compose exec airflow dbt test \\ --project-dir /opt/airflow/app/dbt \\ --profiles-dir /opt/airflow/app/dbt Running Tests Locally Run the Python test suite: pytest Run Ruff: ruff check . Continuous Integration GitHub Actions runs on pushes and pull requests targeting main . The current CI pipeline: checkout ↓ Python 3.13 ↓ install dependencies ↓ start PostgreSQL 17 ↓ create database schema ↓ Ruff ↓ pytest The PostgreSQL integration tests therefore run against a real database service in CI rather than relying exclusively on mocked database behaviour. Engineering Decisions Persist Snapshots Instead of Only Storing the Current Status The TfL endpoint exposes current status data. Persisting each observation creates the historical dataset required for later reliability and disruption analysis. Upsert Entities, Append Observations Tube lines and status snapshots have different data semantics. A line represents an entity, so duplicate identifiers should be prevented. A status snapshot represents an observation at a particular point in time, so repeated observations are intentional. Validate Before Persistence Pydantic validation creates a boundary between external API data and trusted application data. Malformed payloads fail before reaching PostgreSQL. Keep Orchestration Separate From Business Logic Airflow calls the existing Python ingestion function instead of reimplementing API and database logic inside the DAG. This keeps the ingestion layer independently testable and executable. Separate Raw, Staging and Analytical Layers PostgreSQL stores the persisted operational data, while dbt creates staging models and purpose-built analytical datasets. This separates ingestion concerns from analytics logic. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment. Potential extensions include: run dbt models and dbt tests directly in GitHub Actions persist Airflow metadata across container recreation replace Airflow Standalone and its development authentication with a production deployment model add richer disruption and time-window analytics collect a longer observation history for more meaningful reliability analysis add monitoring and alerting for failed scheduled runs introduce additional TfL datasets and transport modes add analytical dashboards on top of the dbt marts Project Goal The project demonstrates an end-to-end data engineering workflow rather than only an API script: API ingestion + validation + relational persistence + historical data modelling + SQL transformation + data-quality testing + orchestration + containerisation + integration testing + continuous integration The result is a reproducible platform that continuously converts live transport data into tested, analytics-ready historical datasets. About No description, website, or topics provided. Resources Readme Activity Stars 3 stars Watchers 0 watching Forks 0 forks Report repository Releases Packages Contributors Languages You can’t perform that action at this time.",
+        "structuredData": [],
+        "tabularData": [
+          {
+            "rows": 13,
+            "columns": 4
+          },
+          {
+            "rows": 12,
+            "columns": 2
+          }
+        ],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+        "name": "London Transport Data Platform",
+        "kind": "getredportfolio/london-transport-data-platform",
+        "url": "https://github.com/getredportfolio/london-transport-data-platform",
+        "linkCheckedAt": "2026-12-12",
+        "linkCheckStatus": "ok",
+        "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "9c7cfb70e47bf53417e073e81e5375b91a63578cf42371679c06d7ea3d4f7b70",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://github.com/getredportfolio/london-transport-data-platform",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "GitHub - getredportfolio/london-transport-data-platform",
+        "checkedAt": "2026-12-12T07:52:05.944Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "GitHub - getredportfolio/london-transport-data-platform · GitHub Skip to content You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert main Branches Tags Go to file Code Open more actions menu Latest commit History 39 Commits 39 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows airflow airflow dbt dbt sql sql src/ tfl_pipeline src/ tfl_pipeline tests tests .env.example .env.example .gitignore .gitignore README.md README.md docker-compose.yml docker-compose.yml pyproject.toml pyproject.toml View all files Repository files navigation London Transport Data Platform A data engineering platform that ingests live London Underground data from the Transport for London API, validates and persists recurring snapshots in PostgreSQL, transforms them with dbt, and orchestrates the end-to-end workflow with Apache Airflow. The project turns a real-time API into a historical analytical dataset that can be used to measure service performance and disruption over time. Architecture flowchart LR A[TfL API] --> B[Python Ingestion] B --> C[Pydantic Validation] C --> D[(PostgreSQL)] D --> E[dbt Staging Models] E --> F[Line Reliability Mart] F --> G[dbt Data Tests] H[Apache Airflow] --> B H --> E H --> G I[GitHub Actions] --> J[Ruff] I --> K[Pytest] Loading The scheduled Airflow workflow is: ingest_tfl ↓ dbt_run ↓ dbt_test It runs hourly with catch-up disabled so historical observations are collected from the point the pipeline is running rather than creating artificial historical snapshots. What the Project Does The pipeline retrieves current Tube line and status data from TfL, validates the payloads using Pydantic, and loads the results into PostgreSQL. Two different persistence strategies are used: Tube lines are upserted because each Underground line represents a stable entity identified by line_id . Status observations are appended because repeated observations are the historical data the platform is intended to preserve. This converts TfL's real-time status API into an accumulating historical dataset. dbt then transforms the persisted data into staging models and an analytics-ready reliability mart. Data Flow TfL API │ ▼ fetch_tube_lines() fetch_tube_status() │ ▼ Pydantic validation │ ▼ PostgreSQL ├── tube_lines └── tube_status_snapshots │ ▼ dbt staging ├── stg_tube_lines └── stg_tube_status_snapshots │ ▼ mart_line_reliability Analytical Model The mart_line_reliability model has a grain of: one row per London Underground line It calculates: total status observations Good Service observations disrupted observations percentage of collected observations reporting Good Service The reliability percentage is calculated as: Good Service observations ------------------------- × 100 Total observations TfL status severity 10 is treated as Good Service . Other observed status severities are treated as disrupted observations. This metric represents the percentage of snapshots collected by this pipeline in which TfL reported Good Service. It should not be interpreted as an official TfL availability or SLA metric. Tech Stack Area Technology Language Python 3.13 API ingestion Requests Validation Pydantic Database PostgreSQL 17 Database client psycopg Transformation dbt Core / dbt-postgres Orchestration Apache Airflow 3.4 Containers Docker / Docker Compose Testing pytest Linting Ruff CI GitHub Actions Repository Structure . ├── .github/ │ └── workflows/ │ └── ci.yml │ ├── airflow/ │ ├── dags/ │ │ └── tfl_pipeline_dag.py │ └── Dockerfile │ ├── dbt/ │ ├── models/ │ │ ├── mart_line_reliability.sql │ │ ├── schema.yml │ │ ├── sources.yml │ │ ├── stg_tube_lines.sql │ │ └── stg_tube_status_snapshots.sql │ ├── tests/ │ │ └── assert_reliability_percentage_range.sql │ ├── dbt_project.yml │ └── profiles.airflow.yml │ ├── sql/ │ ├── 001_create_tube_lines.sql │ └── 002_create_tube_status_snapshots.sql │ ├── src/ │ └── tfl_pipeline/ │ ├── __main__.py │ ├── api.py │ ├── database.py │ ├── pipeline.py │ └── validation.py │ ├── tests/ │ ├── test_api.py │ ├── test_database.py │ ├── test_database_integration.py │ ├── test_pipeline.py │ ├── test_smoke.py │ └── test_validation.py │ ├── .env.example ├── docker-compose.yml └── pyproject.toml Database Design tube_lines Stores one row per Underground line. Key fields include: line_id line_name ingested_at line_id is the primary key. Repeated pipeline runs use an upsert so line metadata can be updated without generating duplicate line records. tube_status_snapshots Stores the historical observations collected by the pipeline. Key fields include: snapshot_id line_id observed_at status_severity status_description Each ingestion run appends new observations. observed_at represents when this platform observed the status rather than a historical timestamp supplied by TfL. Data Validation Incoming API payloads are validated before persistence using Pydantic models. Validation covers fields including: TubeLine ├── id └── name TubeStatusSnapshot ├── line_id ├── status_severity └── status_description Invalid records raise validation errors rather than silently entering the database. dbt Models Staging stg_tube_lines Provides the dbt representation of the persisted Tube line data. stg_tube_status_snapshots Provides the dbt representation of historical status observations. Mart mart_line_reliability Joins line metadata to historical observations and produces one analytical record per Tube line. A left join is deliberately used so lines can remain represented even when they currently have no observations. Data Quality Tests dbt tests enforce: unique line_id values in staged Tube lines non-null line_id unique status snapshot IDs non-null snapshot IDs non-null snapshot line IDs valid relationships between snapshots and Tube lines unique and non-null line IDs in the reliability mart reliability percentages between 0 and 100 The custom reliability test returns failing rows outside the valid percentage range; zero returned rows represents a passing test. Python Tests The Python test suite covers multiple layers of the application. API Tests HTTP requests are mocked to test: correct TfL endpoints request timeout behaviour returned payloads HTTP error propagation Validation Tests Tests cover valid and invalid API payloads, including nested TfL status structures and missing required data. Database Tests Database behaviour is tested at two levels: mocked unit tests for SQL execution and transaction behaviour integration tests against a real PostgreSQL instance The integration tests verify both Tube line upserts and append-only historical snapshot behaviour. Pipeline Tests The orchestration logic inside the Python ingestion pipeline is tested independently from Airflow. Tests verify the expected sequence: fetch → validate → persist Failure-path tests also ensure downstream operations are not called when an earlier stage fails. Airflow Orchestration The Airflow DAG is defined in: airflow/dags/tfl_pipeline_dag.py Airflow does not duplicate the ingestion implementation. Instead, the DAG calls the existing Python pipeline: from tfl_pipeline . pipeline import run_ingestion This keeps responsibilities separated: Python pipeline → how data is fetched, validated and persisted Airflow → when tasks execute and in what order After ingestion succeeds, Airflow executes: dbt run followed by: dbt test A failure at any stage prevents downstream tasks from being treated as successful. Local Setup Prerequisites Install: Git Python 3.13+ Docker Desktop or Docker Engine with Docker Compose Clone the repository: git clone https://github.com/getredportfolio/london-transport-data-platform.git cd london-transport-data-platform 1. Configure Environment Variables Copy the example environment file: cp .env.example .env On PowerShell: Copy-Item .env.example .env Update the password in .env if required. Example: POSTGRES_HOST = 127.0.0.1 POSTGRES_DB = tfl POSTGRES_USER = tfl_user POSTGRES_PASSWORD = change_me POSTGRES_PORT = 5433 Port 5433 is exposed on the host so it does not conflict with an existing local PostgreSQL installation using 5432 . Inside Docker, Airflow communicates with the PostgreSQL service using: postgres:5432 2. Create the Python Environment python -m venv .venv Activate it. PowerShell: .\\.venv\\Scripts\\Activate.ps1 macOS/Linux: source .venv/bin/activate Install the project and development dependencies: pip install -e \" .[dev] \" 3. Start PostgreSQL docker compose up -d postgres Check its status: docker compose ps 4. Initialise the Database Schema Run: python -c \" from pathlib import Path; from tfl_pipeline.database import get_connection; conn = get_connection(); conn.execute(Path('sql/001_create_tube_lines.sql').read_text()); conn.execute(Path('sql/002_create_tube_status_snapshots.sql').read_text()); conn.commit(); conn.close() \" 5. Start Airflow Build and start the Airflow container: docker compose up -d --build airflow Check the services: docker compose ps Airflow is exposed at: http://localhost:8080 For the development-only standalone Airflow environment, the generated admin password can be found in the logs: docker compose logs airflow 6. Run the Pipeline The DAG is named: tfl_data_pipeline Triggering it executes: ingest_tfl ↓ dbt_run ↓ dbt_test The DAG is configured with an hourly schedule once enabled. Running the Python Pipeline Directly The ingestion layer can also be executed independently of Airflow: python -m tfl_pipeline This is useful for development and debugging because the core ingestion code does not depend on the Airflow scheduler. Running dbt Manually dbt can be executed from inside the Airflow container using the same project and profile used by the DAG. Run the models: docker compose exec airflow dbt run \\ --project-dir /opt/airflow/app/dbt \\ --profiles-dir /opt/airflow/app/dbt Run the data tests: docker compose exec airflow dbt test \\ --project-dir /opt/airflow/app/dbt \\ --profiles-dir /opt/airflow/app/dbt Running Tests Locally Run the Python test suite: pytest Run Ruff: ruff check . Continuous Integration GitHub Actions runs on pushes and pull requests targeting main . The current CI pipeline: checkout ↓ Python 3.13 ↓ install dependencies ↓ start PostgreSQL 17 ↓ create database schema ↓ Ruff ↓ pytest The PostgreSQL integration tests therefore run against a real database service in CI rather than relying exclusively on mocked database behaviour. Engineering Decisions Persist Snapshots Instead of Only Storing the Current Status The TfL endpoint exposes current status data. Persisting each observation creates the historical dataset required for later reliability and disruption analysis. Upsert Entities, Append Observations Tube lines and status snapshots have different data semantics. A line represents an entity, so duplicate identifiers should be prevented. A status snapshot represents an observation at a particular point in time, so repeated observations are intentional. Validate Before Persistence Pydantic validation creates a boundary between external API data and trusted application data. Malformed payloads fail before reaching PostgreSQL. Keep Orchestration Separate From Business Logic Airflow calls the existing Python ingestion function instead of reimplementing API and database logic inside the DAG. This keeps the ingestion layer independently testable and executable. Separate Raw, Staging and Analytical Layers PostgreSQL stores the persisted operational data, while dbt creates staging models and purpose-built analytical datasets. This separates ingestion concerns from analytics logic. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment. Potential extensions include: run dbt models and dbt tests directly in GitHub Actions persist Airflow metadata across container recreation replace Airflow Standalone and its development authentication with a production deployment model add richer disruption and time-window analytics collect a longer observation history for more meaningful reliability analysis add monitoring and alerting for failed scheduled runs introduce additional TfL datasets and transport modes add analytical dashboards on top of the dbt marts Project Goal The project demonstrates an end-to-end data engineering workflow rather than only an API script: API ingestion + validation + relational persistence + historical data modelling + SQL transformation + data-quality testing + orchestration + containerisation + integration testing + continuous integration The result is a reproducible platform that continuously converts live transport data into tested, analytics-ready historical datasets. About No description, website, or topics provided. Resources Readme Activity Stars 3 stars Watchers 0 watching Forks 0 forks Report repository Releases Packages Contributors Languages You can’t perform that action at this time.",
+        "structuredData": [],
+        "tabularData": [
+          {
+            "rows": 13,
+            "columns": 4
+          },
+          {
+            "rows": 12,
+            "columns": 2
+          }
+        ],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "9c7cfb70e47bf53417e073e81e5375b91a63578cf42371679c06d7ea3d4f7b70",
+        "name": "London Transport Data Platform",
+        "kind": "getredportfolio/london-transport-data-platform",
+        "url": "https://github.com/getredportfolio/london-transport-data-platform",
+        "linkCheckedAt": "2026-12-12",
+        "linkCheckStatus": "ok",
+        "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
       "category": "tools",
       "status": "draft_only",
@@ -630,7 +388,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-12T04:14:58.981Z",
+        "checkedAt": "2026-12-12T07:51:58.857Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -662,56 +420,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "The Michael Elliott Award for Excellence in African Storytelling | International Center for Journalists",
-        "checkedAt": "2026-12-12T04:15:09.317Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-08",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "The Michael Elliott Award for Excellence in African Storytelling | International Center for Journalists Skip to main content The Michael Elliott Award for Excellence in African Storytelling Dorcas Wangira at the Michael Elliott Award 2019 ceremony. In her speech, she said she will only stop telling stories about female genital mutilation the day it stops. The International Center for Journalists (ICFJ), the ONE Campaign, and the Elliott family are pleased to announce a call for entries for the Michael Elliott Award for Excellence in African Storytelling. The program is entering its eleventh year and is widely considered to be one of the most prestigious journalism awards in Africa. The award honors up-and-coming journalists in Africa who strive to strengthen people's voices and illuminate the transformational change taking place on the continent. Submissions may be investigative pieces on a wide range of topics, including business and politics, as well as solutions-oriented stories. The award entries must represent groundbreaking journalistic work published between December 1, 2025, and December 1, 2026. Winners will be selected on the quality of their piece and the impact their work has had in communities. We welcome excellent submissions in all media, especially those that demonstrate analytical skills in addition to outstanding writing ability. The winners will receive a $5,000 cash prize and a personalized award certificate. The winners will have an extraordinary opportunity to complete a two-week internship at The Economist in London, UK, from June 14, 2027, to June 25, 2027. Eligibility The contest is open to English-speaking journalists working in Africa for print, broadcast, and online news media. Applicants must have no more than 10 years of journalism experience. Applicants must submit one published piece that exemplifies Africa through thoughtful reporting and excellent storytelling. We are looking for impactful investigative or explanatory pieces, especially those that illuminate transformational change in Africa. A copy of the published story or broadcast clip must be submitted in English. Works in other languages must include English translations. We welcome submissions from print, broadcast, or digital journalists. Multimedia submissions may include web, audio, video, visual, or mixed media. The submitted story must be published between December 1, 2025, and December 1, 2026. A distinguished international jury including media leaders from the US, UK, and Africa will select the winners. We will reach out to all applicants to notify them of their status by the spring of 2027. The application form for the 2027 cycle is available here . The deadline for applications is Friday, January 8, 2027. About the Award The Award was established in honor of Michael Elliott, an outstanding editor, philanthropist, and former ICFJ director, whose life was a testament to the power of storytelling to bear witness to and improve the human condition. Elliott served as a distinguished editor at The Economist , Newsweek , and Time before becoming CEO of ONE. In 2016, he had spoken of his dream to establish an award that would bring together his belief in great journalism with his commitment to progress in Africa. This prestigious annual award recognizes emerging journalists in Africa who strive to strengthen people's voices and illuminate the transformational change taking place on the continent. Most recently, Stephani Wangari’s article, “ Malawi’s new farmhand: AI that speaks the local language ,” looks at how farmers in Malawi are using an AI app in their own language to achieve better farming outcomes. Her piece ran in Rest of World. Annie Zulu’s piece, “ Sold for labour: The untold story of Zambian housekeepers trapped in Pakistan ,” uncovers a cross-border human trafficking operation, revealing how Zambian women moving to Pakistan in search of a better life are often being trafficked or placed into servitude. Asediba’s story,“ Troubled Morgue ,” reveals the horrific conditions within a Ghanaian morgue. Jonathan’s article, “ How Telegram, TikTok aided Russian disinformation that led to incarceration of Nigerian minors ,” demonstrates the ways in which foreign disinformation campaigns can influence African politics and society. Past award winners include Mercy Juma and Dorcas Wangira of Kenya; Kiki Mordi, Abubakar Ibrahim, Zainab Bala, and Adekunle Adebajo from Nigeria; Farai Shawn Matiashe from Zimbabwe; Bernadette Vivuya from the Democratic Republic of Congo; Godown Asediba from Ghana; and Silas Jonathan from Nigeria. Asediba’s story,“ Troubled Morgue ,” reveals the horrific conditions within a Ghanaian morgue. Jonathan’s article, “ How Telegram, TikTok aided Russian disinformation that led to incarceration of Nigerian minors ,” demonstrates the ways in which foreign disinformation campaigns can influence African politics and society. Adebajo’s winning story, “Keeping Up With The Chibok Girls,\" examines the fate of some of the students kidnapped by Boko Haram in 2014 who later escaped or were released from captivity. Matiashe’s story for CNN spotlights an all-women fishing cooperative on the Zambezi River in Zimbabwe, the first such group in the community. Akua’s winning entry for BBC Future Planet, “ The Invasive Weed that Traveled the World ,” examines how a fishing community in Cameroon is racing to save Lake Ossa, one of the country’s largest, from an invasive plant that thrives in warm freshwater. Bencherif’s story, “ How Climate Change Turned This Moroccan Village into a Ghost Town ,” describes how parts of Morocco, including his hometown, are now uninhabitable due to climate change. Vivuya’s winning entry focused on children in Congo who toiled in niobium, cassiterite and coltan mines that produce raw materials used in making capacitors for electronic devices. Bala’s documentary The Almajiri is a gripping documentary that focused on children in northern Nigeria who left their homes for Islamic education in the nation’s capital where they were neglected and abused by their religious teachers. Mordi’s story, “ Sex for Grades, ” exposes sexual harassment in African universities. Wangira's award-winning story, “ The App and The Cut ,” covered the harm caused by female genital mutilation and the hope offered by five high school girls who invented an app to connect vulnerable girls with resources and rescue centers. Ibrahim's piece, \" All That Was Familiar ,\" chronicles the struggle of two women --one from Cameroon and one from Nigeria -- to find their loved ones who had been internally displaced by Boko Haram's insurgency. Juma's story, “ Teen Mums of Kwale ,” tells of primary school girls whose families make the controversial choice to let them use contraceptives even though the practice is taboo in the Muslim communities of Kenya’s Kwale County. Applications Open: 11/3/2026 - 1/8/2027 Program Dates: 6/14/2027 - 6/25/2027 Program Type Contest Apply Now More about this program The Michael Elliott Award for Excellence in African Storytelling Meet the Michael Elliott Award Winners Expand Contact Info programs@icfj.org News about this program April 13, 2026 Journalists Stephanie Wangari of Kenya and Annie Zulu of Zambia Win 2026 Michael Elliott Award March 18, 2026 ICFJ Elliott Award Alumni to Investigate Press Freedom and Democracy Threats Across Africa February 12, 2026 ICFJ Elliott Award: Khalid Bencherif, Amplifying Marginalized Voices in North Africa More News We exposed corruption and human rights abuses working in a cross-border network supported by ICFJ. — Lisseth Boon, Venezuela Sign up for ICFJ updates By checking this box, you agree to get email updates from ICFJ.",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
-        "org": "International Center for Journalists",
-        "title": "The Michael Elliott Award for Excellence in African Storytelling",
-        "summary": "The Michael Elliott Award for Excellence in African Storytelling, a collaboration between the International Center for Journalists (ICFJ), ONE, and the Elliott family, honors up-and-coming journalists in Africa who strive to strengthen people's voices and improve their well-being.",
-        "type": "Award",
-        "scope": "The contest is open to English-speaking journalists working in Africa for print, broadcast, and online news media. Applicants must have no more than 10 years of journalism experience",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-01-08",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
-        "apply": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -720,7 +428,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-12T04:14:27.177Z",
+        "checkedAt": "2026-12-12T07:51:55.050Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -812,90 +520,108 @@
     },
     {
       "schemaVersion": 1,
-      "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
+      "id": "a38c26796d67c883d1b06da5657d39be917c7a24cf3473bbe510977403573025",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
+        "url": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
         "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
+          "Targeted public web search — Global South Opportunities"
         ],
-        "pageTitle": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
-        "checkedAt": "2026-12-12T04:14:29.506Z",
+        "pageTitle": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities",
+        "checkedAt": "2026-12-12T07:51:55.070Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
       "evidence": {
         "checks": {
           "callSignal": true,
-          "deadline": "2027-01-22",
+          "deadline": "2027-02-01",
           "eligibility": true,
           "rolling": false
         },
-        "sourceExcerpt": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter DONATE What do you want to search? Submit Sign In | Membership News Training Ethics Fact-Checking Media Literacy AI Events Future of Public Media Newmark Ethics Center IFCN MediaWise PolitiFact Contest Donate About Us Press Freedom Watch The Poynter 50 Podcasts Artificial Intelligence Business & Work Reporting & Editing Fact-Checking Ethics & Trust Local News Journalism, Media & Communication Training Poynter Membership Categories Consulting & Coaching For ACES Members For Local News Funders All Categories Broadcast & Visual Journalism Business & Work Ethics Fact-Checking & Media Literacy Leadership Reporting & Editing Writing Poynter ACES Introductory Certificate in Editing Poynter ACES Intermediate Certificate in Editing Poynter ACES Advanced Certificate in Editing Workshops and Coaching Tools for Funders Ethics Ethics Training Ethics Articles AI Ethics Public Editor Project Get Ethics Advice Fact-Checking Articles IFCN IFCN Grants International Fact-Checking Day Teen Creator Network PolitiFact MediaWise Media Literacy Resources AI Literacy Ambassadors Teen Creator Network Research & News International en Español MediaWise Training All Events The 2026 Poynter Journalism Prizes The Markoff Family National Prize for Investigative Reporting on Misinformation and Disinformation Poynter Journalism Prizes Winners Oops! We could not locate your form. Sign In Register Sign into your account Sign In or Register to Enroll - OR - Checkout as a Guest Remember Me Reset Password Don't have an account? Register Sign In Register Register a new account Sign In or Register to Enroll Password should contain at least: Eight characters One uppercase letter One lowercase letter One number One of the following special characters: @ # - _ $ * % ^ & + = § ! ? Already have an account? Sign In Sign In Register Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) $ 499.00 Out of stock Reporting & Editing Online Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy. October 6, 2026 – November 3, 2026 Overview Join in on Tuesdays for live, 75 minute online instructions from ProPublica deputy managing editor Alexandra Zayas. Analyze award-winning investigations and apply those reporters’ strategies to your own work. Complete weekly assignments, interact with your peers and get feedback from Zayas on your work. Join the hundreds of journalists who have graduated from this seminar with tangible, practical investigative skills. Enroll as soon as you know this training is for you. Now in its 13th iteration, this seminar regularly sells out. Out of stock SKU: POGS05B-26 Tags: Alexandra Zayas , Investigative reporting , Online group seminar Learning Outcomes By the end of this course, you will be able to: Spot investigative opportunities that may have otherwise passed you by. Commit to the right story by asking the right questions before you start. Learn how to access information that isn’t available to the public. Discover how to utilize the power of human reporting. Construct an investigative story around findings to make a powerful case. Learn strategies you can employ, before and after publication, to help your story make a difference. Out of Stock $ 499.00 Out of stock Overview Join in on Tuesdays for live, 75 minute online instructions from ProPublica deputy managing editor Alexandra Zayas. Analyze award-winning investigations and apply those reporters’ strategies to your own work. Complete weekly assignments, interact with your peers and get feedback from Zayas on your work. Join the hundreds of journalists who have graduated from this seminar with tangible, practical investigative skills. Enroll as soon as you know this training is for you. Now in its 13th iteration, this seminar regularly sells out. Training 5 or More People? get consulting & coaching Description Schedule Requirements This five-week, hands-on seminar is for reporters and editors who want to make investigative journalism a meaningful part of their work. Led by ProPublica deputy managing editor Alexandra Zayas, Will Work For Impact takes journalists through the investigative process, from recognizing a promising story and asking the right questions at the outset to finding information that isn’t readily available, developing human sources and building a compelling case around what the reporting reveals. Throughout the seminar, you’ll analyze award-winning investigations and examine the reporting strategies behind them. You’ll then put those approaches into practice through weekly assignments, discussions with fellow journalists and feedback from Zayas on your own work. The course also goes beyond finding and reporting an investigation. You’ll explore how to think about impact from the beginning of the reporting process and learn strategies you can use before and after publication to help your journalism make a difference. Now in its 13th iteration, Will Work For Impact has helped hundreds of journalists develop tangible, practical investigative skills they can bring back to their newsrooms. The seminar regularly sells out. One 2024 participant described the experience: “It was both inspiring and actually specific enough to be actionable – a rare combination I find!” – Rachel Schraer, Senior Global Health Reporter, The Bureau of Investigative Journalism, Will Work For Impact: Fundamentals of Investigative Reporting 2024 Questions? If you need assistance, email us at info@poynter.org . This seminar unfolds over five weeks, beginning Oct. 6 . Live sessions will take place on Tuesdays at 2 p.m. Eastern. Participants are strongly encouraged to attend the live session, but sessions will also be recorded in case something comes up. In addition to the live instruction, participants will interact in an online forum and complete weekly assignments. Alexandra Zayas will be available to talk through participants’ journalism challenges with them. Week 1: Oct. 6, 2-3:15 p.m. Eastern Choose the right story by answering an essential question: What’s the harm? Learn how to spot the seed of a possible investigation. Almost every one that won an award last year from IRE got kicked off in a similar way. Learn how to make this work for you. Week 2: Oct. 13, 2-3:15 p.m. Eastern Launch into reporting . Learn how to hone your mindset to avoid obstacles – including some of your own making. Get a lay of the land. Dive into the world of public records, including ones you may not have ever heard of. Week 3: Oct. 20, 2-3:15 p.m. Eastern Sniffing the ground and eating the stuff. Zayas will walk you through her own award-winning work to discuss creative approaches to reporting beyond public records. She’ll share tips from her best reporters about how to penetrate institutions and get insiders to spill. Week 4: Oct. 27, 2-3:15 p.m. Eastern Putting it all together. Using your findings to build a spine, and the narrative gems in your notebook, to give your story heart. Participants will look at 11 years’ worth of leads that placed in the Pulitzer Prize’s investigative category. How effective were they? Week 5: Nov. 3, 2-3:15 p.m. Eastern Planning for impact . Strategies to help your investigation make a difference, including newsroom partnerships. Participants will hear advice from winners of the Selden Ring Award, which is an award given specifically because of the impact generated by a story. Who should enroll? Reporters and editors of any level who want to spend time reading, thinking and talking about successful investigative journalism, and learn from real-world scenarios to give their own work an edge. Cost Tuition for this five-week online group seminar is $499 . It includes five live lessons, weekly assignments, community interaction and feedback from the instructor. Questions? If you need assistance, email us at info@poynter.org . Instructors Alexandra Zayas Deputy Managing Editor Alexandra Zayas is the deputy managing editor at ProPublica, where she edited an investigation that won the 2025 Pulitzer Prize for Public Service and part of a series... Read More Related Products Online Mining for Memoir – A Memoir Writing & Publishing Workshop Series (2026) $ 499.00 Certificate Online Clarity is Key: Making Writing Clean and Concise $ 50.00 Sale Apply by Jan 22, 2027 Online Lead with Influence (February 2027) $ 599.00 Original price was: $599.00. $ 499.00 Current price is: $499.00. Online Conducting Interviews That Matter $ 25.00",
+        "sourceExcerpt": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships , a journalism funding programme supporting international reporting by journalists based in Chicago and the American Midwest. The fellowship offers financial assistance to journalists developing investigative and international reporting projects that explore global issues affecting local communities. The 2027 Richard C. Longworth Media Fellowships will award one or two grants ranging from $8,000 to $15,000 to support reporting projects examining international developments and their implications for Chicago and Midwestern audiences. The application deadline is February 1, 2027 . The programme seeks to strengthen international journalism, expand foreign reporting in regional news media, and help audiences understand how developments around the world influence their communities, economies, and everyday lives. About the Richard C. Longworth Media Fellowships The Richard C. Longworth Media Fellowships are administered by the Pulitzer Center and supported through a grant from The Clinton Family Fund. The initiative honours Richard C. Longworth, a former foreign correspondent for the Chicago Tribune who advocated for stronger international reporting in regional journalism. The fellowship responds to the declining availability of foreign correspondence in local and regional news organisations. As international developments increasingly influence local economies, politics, public policy, and communities, the programme seeks to restore meaningful connections between global events and regional audiences. Supported journalists are expected to produce timely, credible, and engaging international reporting that demonstrates why global developments matter to people living in Chicago and the broader Midwest. The fellowship provides an opportunity for journalists to pursue international reporting projects that might otherwise face financial limitations due to shrinking newsroom budgets. Fellowship Benefits and Funding The 2027 Richard C. Longworth Media Fellowships provide financial support for selected journalism projects. Successful applicants can receive: Fellowship grants ranging from $8,000 to $15,000. Funding for proposed international reporting projects. Financial support for reporting-related travel and logistical expenses. An opportunity to investigate international issues with direct relevance to Chicago and Midwestern communities. A platform for distributing international journalism through regional print, online, and broadcast media. The programme expects to award one or two fellowships, depending on the selection process and available funding. Applicants should prepare a realistic project budget demonstrating how the proposed grant will support the reporting process and contribute to the successful completion of the project. Eligibility Criteria The Richard C. Longworth Media Fellowships are designed for professional journalists based in Chicago or elsewhere in the American Midwest. Eligible applicants include: Print journalists working for newspapers, magazines, or other publications. Broadcast journalists working in radio or television. Online journalists producing digital news and reporting. Staff journalists employed by news organisations. Freelance journalists with established professional reporting experience. Applicants must propose international reporting projects involving field reporting from international locations. Projects should focus on timely global issues with clear relevance, significance, and interest to audiences in Chicago and other Midwestern communities. The fellowship is geographically focused and is not presented as a general international journalism grant open to journalists worldwide. Project Distribution and Publication Requirements Applicants must demonstrate that their proposed reporting project has a credible distribution plan through Chicago or other Midwestern news media. The fellowship expects resulting journalism to reach audiences through one or more of the following platforms: Print newspapers and magazines. Online news publications and digital media platforms. Radio and television broadcasting. Staff journalists should demonstrate editorial or producer interest in publishing or broadcasting their proposed work. Freelance journalists must provide evidence that their project has a realistic publication or broadcast pathway. Previous working relationships with relevant news outlets can strengthen the credibility of the distribution plan. Letters from editors or producers who have previously worked with the applicant and are interested in collaborating again are encouraged. Generic letters expressing a willingness to consider a future project are not recommended. Required Application Documents Applicants must submit a complete application containing the following materials: Project proposal: A summary describing the proposed international reporting project and its timeline, limited to 250 words. Preliminary budget: An estimated project budget with a basic breakdown of anticipated expenses. Distribution plan: A credible strategy for publishing or broadcasting the resulting journalism through Chicago or Midwestern media outlets. Published work samples: Three examples of previously published journalism, either print or broadcast. Professional references: Three professional references, provided as contact information or recommendation letters. Letters from interested editors or producers are encouraged. Curriculum vitae: A copy of the applicant’s CV outlining professional experience and qualifications. Applicants may submit a more detailed project description as an optional supplement. However, the fellowship emphasises that the 250-word project summary is the most important component of the application. How to Prepare a Competitive Application Journalists interested in the 2027 Richard C. Longworth Media Fellowships should develop a focused proposal that clearly demonstrates the importance of the proposed international reporting project. A competitive application should: Identify a significant international issue and explain its relevance to Chicago or Midwestern audiences. Present a clear reporting objective and realistic project timeline. Demonstrate the feasibility of conducting field reporting in the proposed international location. Provide a transparent and realistic budget covering travel, accommodation, transportation, meals, visas, and local reporting assistance. Establish a credible publication or broadcast plan with interested editors or producers. Include strong published work samples demonstrating reporting ability, professional experience, and journalistic quality. Applicants should ensure that their project summary communicates the reporting idea, its significance, and the intended outcome within the required 250-word limit. Application Deadline and Official Application Link The application deadline for the 2027 Richard C. Longworth Media Fellowships is February 1, 2027 . Eligible Chicago and Midwestern journalists, including staff and freelance reporters, are encouraged to prepare their applications and supporting documents before the deadline. VISIT OFFICIAL WEBSITE TO APPLY For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations Tags Chicago Journalism Fellowships Foreign Correspondence Fellowships Freelance Journalist Grants International Journalism Funding International Reporting Grants journalism funding opportunities Journalism Opportunities 2027 Journalism Project Funding Media Fellowships USA Midwest Journalists Grants Pulitzer Center Fellowships GSO Plug 2 Send an email 2 days ago 4 minutes read GSO Plug 2 G-Research Graduate Machine Learning Engineer 2027 in London, UK | Graduate Engineering Opportunity in Quantitative Finance G-Research Graduate Machine Learning Engineer 2027 in London, UK | Graduate Engineering Opportunity in Quantitative Finance EU Intra-Africa Academic Mobility Scheme 2026: €24.75 Million in Funding for African Universities and Academic Partnerships EU Intra-Africa Academic Mobility Scheme 2026: €24.75 Million in Funding for African Universities and Academic Partnerships Related Articles Dallas Fed PhD Dissertation Fellowship 2027 in the USA: Paid Research Opportunity for International Economics PhD Students – Apply for 4 Positions 11 hours ago Girls Who Consult 2027 Mentorship Program: Applications Open for Undergraduate Women 14 hours ago University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master’s and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants 14 hours ago ASEAN Future Catalyst Fellowship 2027: Fully Funded-Style Online International Fellowship for Young People Aged 16–35 17 hours ago . Enter your Email address Recent Posts University of Michigan Junior Professional Researcher Program 2027: Two-Year Paid Research Opportunity for Recent Graduates 9 hours ago Dallas Fed PhD Dissertation Fellowship 2027 in the USA: Paid Research Opportunity for International Economics PhD Students – Apply for 4 Positions 11 hours ago CIVICUS Is Hiring: Programme and Experience Design Coordinator for International Civil Society Week 2027 – Apply Before 22 December 13 hours ago Girls Who Consult 2027 Mentorship Program: Applications Open for Undergraduate Women 14 hours ago University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master’s and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants 14 hours ago By GSO Plug 2 University of Michigan Junior Professional Researcher Program 2027: Two-Year Paid Research Opportunity for Recent Graduates 9 hours ago Dallas Fed PhD Dissertation Fellowship 2027 in the USA: Paid Research Opportunity for International Economics PhD Students – Apply for 4 Positions 11 hours ago CIVICUS Is Hiring: Programme and Experience Design Coordinator for International Civil Society Week 2027 – Apply Before 22 December 13 hours ago Girls Who Consult 2027 Mentorship Program: Applications Open for Undergraduate Women 14 hours ago University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master’s and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants 14 hours ago All (8001) Categories Jobs 5,873 fellowships 3,255 Scholarships 1,743 Internships 1,400 Funding 1,071 GSO 159 Opinion Articles 14 Facebook X LinkedIn WhatsApp Telegram Viber Back to top button Close Search for: Facebook X LinkedIn YouTube Instagram Telegram TikTok WhatsApp Close Search for Close Log In Forget? Remember me Log In",
         "structuredData": [
           {
-            "@type": "WebPage",
-            "name": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
-            "description": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy.",
-            "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-            "datePublished": "2026-01-31T11:00:18+00:00",
-            "dateModified": "2026-10-30T13:34:22+00:00"
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Global South Opportunities"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com"
           },
           {
             "@type": "ImageObject",
-            "url": "https://www.poynter.org/wp-content/uploads/2025/04/WWFI-April-2024-1.jpg",
-            "contentUrl": "https://www.poynter.org/wp-content/uploads/2025/04/WWFI-April-2024-1.jpg"
+            "url": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/12/pulitzer-1.jpg"
+          },
+          {
+            "@type": "WebPage",
+            "name": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
+            "datePublished": "2026-12-10T04:44:11+00:00",
+            "dateModified": "2026-12-10T04:44:14+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "GSO Plug 2",
+            "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest",
+            "description": "The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships, a journalism funding programme supporting international",
+            "author": {
+              "name": "GSO Plug 2"
+            },
+            "datePublished": "2026-12-10T04:44:11+00:00",
+            "dateModified": "2026-12-10T04:44:14+00:00"
           },
           {
             "@type": "BreadcrumbList"
           },
           {
-            "@type": "WebSite",
-            "name": "Poynter",
-            "description": "A global leader in journalism. Strengthening democracy.",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Organization",
-            "name": "The Poynter Institute",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Product",
-            "name": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
-            "description": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy. ",
-            "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-            "offers": [
-              {
-                "@type": "Offer",
-                "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
-              }
-            ]
+            "@type": "Article",
+            "name": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists",
+            "description": "The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships, a journalism funding programme supporting international reporting by journalists based in Chicago and t",
+            "url": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Global South Opportunities"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "GSO Plug 2",
+              "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
+            },
+            "datePublished": "2026-12-10T04:44:11+00:00",
+            "dateModified": "2026-12-10T04:44:14+00:00"
           }
         ],
         "tabularData": [],
         "resourceLinks": []
       },
       "recordDraft": {
-        "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
-        "org": "The Poynter Institute",
-        "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
-        "summary": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy.",
-        "type": "Training",
-        "scope": "journalists develop tangible, practical investigative skills they can bring back to their newsrooms",
+        "id": "a38c26796d67c883d1b06da5657d39be917c7a24cf3473bbe510977403573025",
+        "org": "Global South Opportunities",
+        "title": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists",
+        "summary": "The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships , a journalism funding programme supporting international reporting by journalists based in Chicago and the American Midwest.",
+        "type": "Fellowship",
+        "scope": "Criteria The Richard C",
         "themes": [
-          "Jornalismo investigativo",
           "Jornalismo"
         ],
-        "fit": 7,
-        "deadline": "2027-01-22",
+        "fit": 6,
+        "deadline": "2027-02-01",
         "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
         "eligibility": "parcial",
         "status": "aberta",
-        "rules": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-        "apply": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
+        "rules": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
+        "apply": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
