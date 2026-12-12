@@ -22,28 +22,7 @@ window.RADAR_PARTS.datasets=[
   "url": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
   "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Global Partnership for Education (CF and EPDF) ao setor de educação em Tajikistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
 }, 
-{
-  "id": "auto-2b830c2aa8a798c5",
-  "name": "Ajuda à educação — KfW · Guiné",
-  "org": "World Bank",
-  "territoryTier": "Outros",
-  "kind": "dataset",
-  "themes": [
-    "Dados abertos"
-  ],
-  "coverage": "Amostra de observações da API para Guiné; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-  "frequency": "Não informado pela fonte oficial",
-  "format": "application/json",
-  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/GIN/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-  "lastChecked": "2026-12-11",
-  "url": "https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de KfW ao setor de educação em Guiné, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-},
+
 {
   "id": "auto-9ab76409e70984d0",
   "name": "Ajuda à educação — UNICEF",

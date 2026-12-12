@@ -19,7 +19,7 @@ const spec={
 const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const name of [...Object.keys(spec).map(x=>spec[x].path),'data/changelog.js'])vm.runInContext(fs.readFileSync(name,'utf8'),ctx,{filename:name});
 if(fs.existsSync('data/sources.js'))vm.runInContext(fs.readFileSync('data/sources.js','utf8'),ctx,{filename:'data/sources.js'});
-const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],refreshedOpportunityIds=new Set();
+const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],refreshedOpportunityIds=new Set(),renewedOpportunityIds=new Set(),renewals=[];
 const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const today=[dateParts.year,dateParts.month,dateParts.day].join('-');
 const safeUrl=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!!u.hostname}catch{return false}};
@@ -121,6 +121,18 @@ for(const entry of source.approved){
  if(!old)existingUrls.set(canonical,record.id);
  if(old){
   if(old[rule.field]!==record[rule.field])throw Error('Existing record requires explicit update workflow: '+record.id);
+  if(category==='opportunities'&&proof.renewal&&old.deadline===proof.renewal.previousDeadline){
+   const newDeadline=String(record.deadline||'');
+   if(!machineValid||!machinePolicy||Date.now()-Date.parse(proof.checkedAt)>86400000||proof.renewal.previousTitle!==old.title
+    ||proof.evidenceChecks?.deadline!==newDeadline||!/^\d{4}-\d{2}-\d{2}$/.test(newDeadline)
+    ||newDeadline<=old.deadline||newDeadline<today||record.status!=='aberta'
+    ||!['elegível','parcial','inelegível','restrita'].includes(record.eligibility))throw Error('Opportunity renewal lacks verified new edition and deadline: '+record.id);
+   assertPublicationContent(category,record,{requireCompleteSummary:true});
+   const previousDeadline=old.deadline;
+   for(const field of ['title','org','summary','desc','type','themes','scope','deadline','deadlineStatus','deadlineSource','status','rules','apply','value','funder','region','restrictions','duration','modality','opens','documents','verified'])if(Object.hasOwn(record,field))old[field]=record[field];
+   renewedOpportunityIds.add(old.id);renewals.push({id:old.id,title:old.title,previousDeadline,deadline:newDeadline});
+   continue;
+  }
   // Refresh only source-derived eligibility fields, with fresh hashed evidence
   // on the identical source URL. This is a correction, never a new publication.
   const evidenceScope=eligibilityScope(proof.evidence);
@@ -176,6 +188,7 @@ if(toolNamesRepaired){
  fs.writeFileSync(spec.tools.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.tools='+JSON.stringify(D.tools,null,2)+';\n');
  fs.writeFileSync('data/changelog.js','window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.changelog='+JSON.stringify(D.changelog,null,2)+';\n');
 }
+if(renewals.length)fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
 function aggregator(record){try{return /(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com)$/.test(new URL(record.rules).hostname)}catch{return false}}
 function editionKey(record){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(record.deadline||''))return null;
@@ -239,6 +252,7 @@ if(fs.existsSync(publicOpportunitiesPath)){
  const current=new Map(D.opportunities.map(x=>[x.id,x]));
  const kept=existing.filter(x=>!duplicateAliases.has(x.id)).map(x=>{
   const next={...x};
+  if(renewedOpportunityIds.has(x.id)&&current.has(x.id))Object.assign(next,sanitize(current.get(x.id)));
   if(refreshedOpportunityIds.has(x.id)&&current.has(x.id))next.scope=current.get(x.id).scope;
   if(archivedIds.has(x.id))next.status='encerrada';
   return next;
@@ -258,5 +272,6 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
  detail:'Registros aprovados individualmente com documentação oficial e evidência editorial: '+items.map(x=>x.title).join('; ')+'.'
 }));
 prepend('data/changelog.js','changelog',updates);
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+prepend('data/changelog.js','changelog',renewals.length?[{date:today,type:'retificacao-oportunidade',title:'Oportunidades renovadas — '+today,items:renewals.map(x=>({id:x.id,title:x.title,previousDeadline:x.previousDeadline,deadline:x.deadline})),detail:'Novas edições confirmadas na fonte oficial: '+renewals.map(x=>x.title+' ('+x.previousDeadline+' → '+x.deadline+')').join('; ')+'.'}]:[]);
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length-renewals.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 

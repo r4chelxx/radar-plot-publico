@@ -2,29 +2,41 @@
 // Audits persisted candidate URLs in bounded batches. Reachability is not editorial approval.
 const fs=require('node:fs');
 const path=require('node:path');
+const {findCatalogMatch,loadCatalogIndex}=require('./public-catalog-index');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
-const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
+const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
-const {inspectionUrl,isStaticEditorialAsset}=require('./lead-identity');
+const {identity,inspectionUrl,isStaticEditorialAsset}=require('./lead-identity');
 const {explicitPageFacts}=require('./primary-page-facts');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const reportPath=process.argv[3]||'intake/editorial-queue-audit.json';
-const maxItems=Math.min(250,Math.max(1,Number(process.env.RADAR_QUEUE_AUDIT_LIMIT||150)));
+const defaultAuditLimit=150;
 const maxAgeDays=Math.max(1,Number(process.env.RADAR_QUEUE_AUDIT_MAX_AGE_DAYS||1));
 const now=new Date();
 const dayMs=86400000;
 
 function auditDue(item,nowMs,maxAgeDays){
+ if(Date.parse(item.audit?.retryAfterAt||'')>nowMs)return false;
  const checked=Date.parse(item.audit?.checkedAt||'');
  if(!Number.isFinite(checked))return true;
  const status=item.audit?.httpStatus;
  const cooldown=[404,410].includes(status)?14:item.audit?.result==='inconclusive'?3:1;
  return nowMs-checked>=Math.max(maxAgeDays,cooldown)*dayMs;
 }
-function selectAuditBatch(items,limit=maxItems,priorityIds=new Set()){
+function auditBatchLimit(readyCount,override=process.env.RADAR_QUEUE_AUDIT_LIMIT){
+ const configured=Number(override);
+ if(override&&Number.isFinite(configured)&&configured>0)return Math.min(360,Math.floor(configured));
+ return readyCount>=500?320:readyCount>=250?240:defaultAuditLimit;
+}
+function selectAuditBatch(items,limit=defaultAuditLimit,priorityIds=new Set(),asOf=now){
  const lastService=item=>Date.parse(item.audit?.checkedAt||'')||Date.parse(item.firstSeen||'')||0;
  const ordered=[...items].sort((a,b)=>lastService(a)-lastService(b));
+ const today=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).format(asOf);
+ const soon=new Date(Date.parse(today)+14*dayMs).toISOString().slice(0,10);
+ const recent=item=>{const age=asOf.getTime()-Date.parse(item.firstSeen||'');return age>=0&&age<=7*dayMs&&!item.audit?.checkedAt;};
+ const deadline=item=>item.audit?.structuredEvidence?.deadline||'';
+ const upcoming=item=>item.audit?.httpStatus===200&&/^\d{4}-\d{2}-\d{2}$/.test(deadline(item))&&deadline(item)>=today&&deadline(item)<=soon;
  const selected=[],seen=new Set(),categories=['opportunities','datasets','tools'];
  function take(pool,count){
   for(const item of pool){
@@ -43,8 +55,12 @@ function selectAuditBatch(items,limit=maxItems,priorityIds=new Set()){
   const prioritized=pool.filter(item=>priorityIds.has(item.id));
   const before=selected.length;
   take(prioritized,Math.ceil(reserve*0.2));
+  const timely=category==='opportunities'?pool.filter(upcoming).sort((a,b)=>deadline(a).localeCompare(deadline(b))):[];
+  take(timely,Math.floor(reserve/4));
+  take(pool.filter(recent),Math.floor(reserve/4));
   take(pool,reserve-(selected.length-before));
  }
+ take(ordered.filter(item=>categories.includes(item.category)),limit-selected.length);
  take(ordered,limit-selected.length);
  return selected;
 }
@@ -97,24 +113,34 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
    try{await res.body?.cancel();}catch{/* Preserve the HTTP result. */}
    const transient=[401,403,408,429].includes(res.status)||res.status>=500;
    return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,
-    finalUrl:res.url||item.url,contentType:type,evidenceText:'',structuredData:[],resourceLinks:[],
+    finalUrl:res.url||item.url,contentType:type,retryAfterAt:retryAfterAt(res,now),evidenceText:'',structuredData:[],resourceLinks:[],
     result:transient?'inconclusive':'unavailable',reason:'Fonte retornou HTTP '+res.status+'.'}};
   }
-  const body=await res.text(),html=body.slice(0,500000);
+  const htmlType=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type);
+  const jsonType=/^application\/(?:json|ld\+json)\b/i.test(type);
+  if(!htmlType&&!jsonType){
+   try{await res.body?.cancel();}catch{}
+   const downloadable=/^(?:text\/csv|application\/(?:zip|octet-stream))\b/i.test(type);
+   return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url||item.url,contentType:type,
+    evidenceText:'',structuredData:[],resourceLinks:[],result:downloadable?'data_resource_candidate':'non_html_resource_candidate',
+    reason:'URL acessível com tipo '+type+'; validar função e categoria.'}};
+  }
+  const html=await readBoundedEvidence(res);
   const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
   const hasCallFacts=structuredEvidence?.deadline&&structuredEvidence.eligibilityExplicit;
-  const primary=followPrimary&&item.category==='opportunities'&&!hasCallFacts?primaryCallUrl(html,res.url):null;
+  const finalUrl=res.url||item.url;
+  const primary=followPrimary&&item.category==='opportunities'&&!hasCallFacts?primaryCallUrl(html,finalUrl):null;
   if(primary&&item.category==='opportunities'){
    const resolved=await inspect({...item,url:primary,sourceEvidence:'',resourceLinks:[]},false,fetcher);
-   return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};
+   if(resolved.audit.httpStatus===200)return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};
   }
-  const metadata=metadataForLink(extractStructuredMetadata(html,res.url),res.url);
+  const metadata=metadataForLink(extractStructuredMetadata(html,finalUrl),finalUrl);
   const title=(metadata?.title||/<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1]||meta(html,'og:title')||item.title||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim().slice(0,240);
   const description=(meta(html,'description')||meta(html,'og:description')).slice(0,800);
-  const pageEvidence=extractEvidence(html,res.url);
+  const pageEvidence=extractEvidence(html,finalUrl);
   const normalized=(title+' '+description+' '+item.url).toLowerCase();
   let result='needs_editorial_review',reason='Página acessível; categoria e recurso ainda exigem confirmação específica.';
-  if(excludedPath.test(new URL(res.url).pathname)||badTitle.test(title)){result='likely_non_resource';reason='Página parece artigo, evento, perfil, navegação ou página genérica.'}
+  if(excludedPath.test(new URL(finalUrl).pathname)||badTitle.test(title)){result='likely_non_resource';reason='Página parece artigo, evento, perfil, navegação ou página genérica.'}
   else if(/text\/html/i.test(type)){
    const category=item.category||'uncategorized';
    const signals={
@@ -135,7 +161,7 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
    reason='Recurso confirmado na API oficial; revisar o escopo editorial.';
   }
 
-  return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl:res.url,contentType:type,
+  return {...item,audit:{checkedAt:now.toISOString(),httpStatus:res.status,finalUrl,contentType:type,
    pageTitle:atlas?.title||indicator?.title||title,pageDescription:atlas?.description||indicator?.description||description,evidenceText:pageEvidence.evidenceText,
    structuredData:pageEvidence.structuredData,structuredEvidence,tabularData:pageEvidence.tabularData,
    resourceLinks:pageEvidence.resourceLinks,evidenceOrigin:'primary-page',result,reason}}
@@ -150,15 +176,32 @@ async function main(){
  const skippedStaticAssets=allPending.length-pending.length;
  const dueCandidates=pending.filter(item=>auditDue(item,now.getTime(),maxAgeDays));
  const auditTargets=new Map(dueCandidates.map(item=>[item.id,auditTarget(item)]));
- const readyCandidates=dueCandidates.filter(item=>auditTargets.get(item.id));
+ const catalog=loadCatalogIndex(process.env.RADAR_CATALOG_DIR||'data');
+ const alreadyInCatalog=new Set();
+ const readyCandidates=dueCandidates.filter(item=>{
+  const target=auditTargets.get(item.id);
+  const candidate={...item,structuredEvidence:item.audit?.structuredEvidence};
+  const hit=findCatalogMatch(catalog,candidate,now)||(target?findCatalogMatch(catalog,{...candidate,url:target},now):null);
+  if(hit&&!hit.editionNeedsReview&&item.catalogRenewalHint!==true){alreadyInCatalog.add(item.id);return false;}
+  return Boolean(target);
+ });
  const draftsPath=path.join(path.dirname(queuePath),'publication-drafts.json');
  const previousDrafts=fs.existsSync(draftsPath)?JSON.parse(fs.readFileSync(draftsPath,'utf8')).drafts||[]:[];
+ const indexPath='state/review-retry-index.json';
+ const retryItems=fs.existsSync(indexPath)?JSON.parse(fs.readFileSync(indexPath,'utf8')).items||[]:[];
+ const retryIds=new Set(retryItems.map(item=>item.id));
  const priorityIds=new Set([...previousDrafts.map(x=>x.id),...pending.filter(x=>x.verificationStatus==='official-program-source').map(x=>x.id)]);
+ for(const item of pending){
+  const urls=[item.url,item.audit?.finalUrl,item.sourceResolution?.primaryUrl];
+  if(retryIds.has(item.id)||urls.some(url=>{try{return retryIds.has(identity(url).id)}catch{return false}}))priorityIds.add(item.id);
+ }
+ const maxItems=auditBatchLimit(readyCandidates.length);
  const due=selectAuditBatch(readyCandidates,maxItems,priorityIds);
+ const cutoff=Date.now()+7*60*1000;
  let cursor=0;
  const positions=new Map(queue.candidates.map((item,index)=>[item.id,index]));
- const workers=Array.from({length:8},async()=>{
-  while(cursor<due.length){
+ const workers=Array.from({length:12},async()=>{
+  while(cursor<due.length&&Date.now()<cutoff){
    const item=due[cursor++],target=auditTargets.get(item.id);
    const result=await inspect({...item,url:target});
    const primaryUrl=result.sourceResolution?.primaryUrl||(target!==item.url?target:null);
@@ -169,13 +212,13 @@ async function main(){
   }
  });
  await Promise.all(workers);
- const audited=due.map(x=>queue.candidates.find(y=>y.id===x.id));
+ const audited=due.slice(0,cursor).map(item=>queue.candidates[positions.get(item.id)]);
  const counts={};for(const x of audited)counts[x.audit.result]=(counts[x.audit.result]||0)+1;
  queue.updatedAt=now.toISOString();
  fs.writeFileSync(queuePath,JSON.stringify(queue,null,2)+'\n');
- const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,skippedStaticAssets,remainingDue:readyCandidates.length-due.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length,priorityDraftsChecked:due.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
+ const report={checkedAt:now.toISOString(),batchLimit:maxItems,intervalDays:maxAgeDays,due:due.length,pending:pending.length,skippedStaticAssets,alreadyInCatalog:alreadyInCatalog.size,checked:audited.length,remainingDue:readyCandidates.length-audited.length,deferredPublisherResolution:dueCandidates.length-readyCandidates.length-alreadyInCatalog.size,priorityDraftsChecked:audited.filter(x=>priorityIds.has(x.id)).length,counts,results:audited.map(({id,title,url,category,audit})=>({id,title,url,category,...audit}))};
  fs.mkdirSync(path.dirname(reportPath),{recursive:true});fs.writeFileSync(reportPath,JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({checked:due.length,pending:pending.length,skippedStaticAssets,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
+ console.log(JSON.stringify({checked:audited.length,selected:due.length,batchLimit:maxItems,pending:pending.length,skippedStaticAssets,alreadyInCatalog:report.alreadyInCatalog,remainingDue:report.remainingDue,deferredPublisherResolution:report.deferredPublisherResolution,counts}));
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={auditDue,selectAuditBatch,primaryCallUrl,auditTarget,inspect};
+module.exports={auditBatchLimit,auditDue,selectAuditBatch,primaryCallUrl,auditTarget,inspect};

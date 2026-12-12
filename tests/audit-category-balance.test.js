@@ -35,3 +35,42 @@ test('inconclusive official search leads and missing pages get a cooldown',()=>{
  assert.equal(auditDue({audit:{...blocked.audit,httpStatus:404}},now+2*86400000,1),false);
  assert.equal(auditDue({audit:{checkedAt:'bad date'}},now,1),true);
 });
+
+test('dated rate limits defer inspection without downloading an unrelated binary resource',async()=>{
+ const {auditDue,inspect}=require('../scripts/audit-editorial-queue');
+ const url='https://example.org/resource';
+ const limited=new Response('limit',{status:429,headers:{'retry-after':'432000'}});
+ const blocked=await inspect({url,category:'tools'},true,async()=>limited);
+ assert.equal(auditDue(blocked,Date.now()+4*86400000,1),false);
+ assert.equal(auditDue(blocked,Date.now()+6*86400000,1),true);
+ let downloaded=false;
+ const resource={ok:true,status:200,url,headers:new Headers({'content-type':'image/png'}),text:async()=>{downloaded=true;return ''}};
+ const item=await inspect({url,category:'tools'},true,async()=>resource);
+ assert.equal(item.audit.result,'non_html_resource_candidate');
+ assert.equal(downloaded,false);
+});
+
+test('pressure expands the audit and reserves turns for recent leads, imminent calls and older work',()=>{
+ const {auditBatchLimit,selectAuditBatch}=require('../scripts/audit-editorial-queue');
+ const asOf=new Date('2026-12-10T11:00:00Z');
+ assert.equal(auditBatchLimit(1300,''),320);
+ assert.equal(auditBatchLimit(50,''),150);
+ assert.equal(auditBatchLimit(1300,'999'),360);
+ const older=Array.from({length:80},(_,i)=>({id:'old-'+i,category:'opportunities',firstSeen:'2026-02-01'}));
+ const urgent={id:'call',category:'opportunities',firstSeen:'2026-12-01',audit:{httpStatus:200,checkedAt:'2026-12-09T06:00:00Z',structuredEvidence:{deadline:'2026-12-12'}}};
+ const recent={id:'recent',category:'opportunities',firstSeen:'2026-12-10'};
+ const result=selectAuditBatch([...older,urgent,recent],40,new Set(),asOf);
+ assert(result.slice(0,8).includes(urgent));
+ assert(result.slice(0,8).includes(recent));
+ assert(result.slice(0,8).some(x=>x.id.startsWith('old-')));
+ assert.equal(result.length,40);
+});
+
+test('classified resources fill the audit batch ahead of uncategorized links',()=>{
+ const items=[];
+ for(let i=0;i<20;i++)items.push({id:'unclassified-'+i,category:'uncategorized',firstSeen:'2026-01-01'});
+ for(const category of ['opportunities','datasets','tools'])for(let i=0;i<10;i++)items.push({id:category+i,category,firstSeen:'2026-09-01'});
+ const batch=selectAuditBatch(items,20);
+ assert.equal(batch.filter(x=>x.category==='uncategorized').length,0);
+ assert.equal(batch.length,20);
+});

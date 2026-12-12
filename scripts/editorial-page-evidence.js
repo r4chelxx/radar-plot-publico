@@ -90,4 +90,28 @@ async function enrichAtlasEvidence(pageUrl,html,evidence,fetcher,signal){
   return {title,description};
  }catch{return null;}
 }
-module.exports={extractEvidence,rollingApplicationEvidence,enrichAtlasEvidence};
+async function readBoundedEvidence(response,maxBytes=500000){
+ if(!response.body?.getReader)return (await response.text()).slice(0,maxBytes);
+ const reader=response.body.getReader(),decoder=new TextDecoder();
+ let remaining=maxBytes,text='';
+ try{
+  while(remaining>0){
+   const {done,value}=await reader.read();
+   if(done)return text+decoder.decode();
+   text+=decoder.decode(value.subarray(0,remaining),{stream:true});
+   remaining-=value.byteLength;
+  }
+  return text+decoder.decode();
+ }finally{
+  if(remaining<=0)await reader.cancel().catch(()=>{});
+  reader.releaseLock();
+ }
+}
+function retryAfterAt(response,now=new Date()){
+ if(![429,503].includes(response.status))return null;
+ const header=response.headers?.get?.('retry-after');
+ if(!header)return null;
+ const from=now.getTime(),time=/^\d+$/.test(header)?from+Number(header)*1000:Date.parse(header);
+ return Number.isFinite(time)&&time>from&&time<8640000000000000?new Date(time).toISOString():null;
+}
+module.exports={readBoundedEvidence,retryAfterAt,extractEvidence,rollingApplicationEvidence,enrichAtlasEvidence};

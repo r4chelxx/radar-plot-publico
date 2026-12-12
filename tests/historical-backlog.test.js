@@ -180,3 +180,13 @@ test('spare capacity never bypasses the recheck interval for successfully inspec
  assert.equal(result.eligibleReady,0);
  assert.deepEqual(result.selected,[]);
 });
+
+test('expanded indirect resolution still protects direct leads and gives recent calls a turn',()=>{
+ const wrappers=Array.from({length:35},(_,i)=>lead('old-rss-'+i,{url:'https://news.google.com/rss/articles/older-'+i,firstSeen:'2026-01-01'}));
+ const current=lead('new-rss',{url:'https://news.google.com/rss/articles/newest',firstSeen:now.toISOString()});
+ const direct=Array.from({length:55},(_,i)=>lead('direct-'+i));
+ const result=selectBacklog(state([...wrappers,...direct]),[current],60,now,{googleNewsResolveLimit:18});
+ assert.equal(result.selected.filter(x=>x.url.includes('news.google.com')).length,18);
+ assert(result.selected.some(x=>x.url===current.url));
+ assert.equal(result.selected.length,60);
+});

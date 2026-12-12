@@ -33,11 +33,15 @@ on:
       - 'scripts/google-news-link.js'
       - 'tests/google-news-link.test.js'
       - 'scripts/discover-gmail-newsletters.js'
+      - 'scripts/reconcile-gmail-checkpoint.js'
+      - 'tests/gmail-checkpoint-recovery.test.js'
       - 'scripts/require-gmail-health.js'
       - 'scripts/discover-linkedin-indexed.js'
       - 'tests/daily-external-discovery.test.js'
       - 'scripts/unify-discovery.js'
       - 'scripts/quality-gate-discovery.js'
+      - 'scripts/public-catalog-index.js'
+      - 'tests/public-catalog-reuse.test.js'
       - 'scripts/sample-editorial-review.js'
       - 'scripts/export-editorial-review.js'
       - 'scripts/lead-category.js'
@@ -62,6 +66,7 @@ on:
       - 'scripts/publish-approved.js'
       - 'scripts/build-automated-publications.js'
       - 'tests/automated-publication.test.js'
+      - 'tests/opportunity-renewal-publication.test.js'
       - 'scripts/verify-published-records.js'
       - 'scripts/validate-approved-manifest.js'
       - 'intake/approved-publications.json'
@@ -136,9 +141,9 @@ jobs:
       - name: Test evidence-based publication record drafts
         run: node --test tests/publication-drafts.test.js
       - name: Test daily Gmail and LinkedIn collector safeguards
-        run: node --test tests/daily-external-discovery.test.js
+        run: node --test tests/daily-external-discovery.test.js tests/gmail-checkpoint-recovery.test.js
       - name: Test targeted opportunity discovery
-        run: node --test tests/opportunity-web-discovery.test.js
+        run: node --test tests/opportunity-web-discovery.test.js tests/public-catalog-reuse.test.js
       - name: Test public funding page discovery
         run: node --test tests/public-funding-pages.test.js
       - name: Test automated public dataset discovery
@@ -228,6 +233,14 @@ jobs:
           if gh api "repos/${GITHUB_REPOSITORY}/contents/state/gmail-backfill-cursor.json?ref=radar-state" --jq .content > /tmp/radar-gmail-cursor-base64 2>/dev/null; then
             base64 --decode /tmp/radar-gmail-cursor-base64 > intake/gmail-backfill-cursor.json
           fi
+      - name: Reconcile pre-reset Gmail checkpoint
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/contents/state/gmail-backfill-cursor.json?ref=9c54822e6e0f181fb4d909c99b3327f5bf8a0be5" --jq .content > /tmp/radar-gmail-legacy-base64
+          base64 --decode /tmp/radar-gmail-legacy-base64 > /tmp/radar-gmail-legacy-cursor.json
+          node scripts/reconcile-gmail-checkpoint.js intake/gmail-backfill-cursor.json /tmp/radar-gmail-legacy-cursor.json
       - name: Preflight public-repository Gmail secret presence
         if: github.event_name != 'pull_request'
         env:
@@ -266,7 +279,7 @@ jobs:
           const p='intake/gmail-health.json';
           if(!fs.existsSync(p)){console.log('Gmail health artifact not generated');process.exit(0)}
           const item=JSON.parse(fs.readFileSync(p,'utf8')).health?.[0]||{};
-          const line=['### Gmail source diagnosis',`- Status: ${item.status||'unknown'}`,`- Items: ${Number(item.items)||0}`,`- Scanned: ${Number(item.scanned)||0}`,`- Coverage: ${item.coverageStatus||'unknown'}`];
+          const line=['### Gmail source diagnosis',`- Status: ${item.status||'unknown'}`,`- Items: ${Number(item.items)||0}`,`- Scanned: ${Number(item.scanned)||0}`,`- Full bodies read: ${Number(item.fullBodiesRead)||0}`,`- Checkpoint under current extractor: ${Number(item.checkpointIds)||0}`,`- Archived hashes from older extractors: ${Number(item.historicalCheckpointIds)||0}`,`- Coverage: ${item.coverageStatus||'unknown'}`];
           if(item.errorCode)line.push(`- Error code: ${item.errorCode}`,`- Failure class: ${item.failureClass||'unknown'}`,`- Recommended action: ${item.recommendedAction||'review the OAuth configuration'}`);
           if(item.operation)line.push(`- Gmail API operation: ${item.operation}`);
           if(item.reason)line.push(`- Reason: ${String(item.reason).replace(/[\r\n]/g,' ')}`);
@@ -301,11 +314,11 @@ jobs:
           node - <<'NODE'
           const fs=require('node:fs');
           const q=JSON.parse(fs.readFileSync('intake/discovery-quality.json','utf8'));
-          const leads=(q.review||[]).filter(x=>x.classification==='needs-editorial-review').map(x=>({id:x.id,url:x.url,title:x.title,category:x.category,classification:x.classification,providers:x.providers,resourceLinks:x.resourceLinks,sourceEvidence:x.sourceEvidence,verificationStatus:x.verificationStatus}));
+          const leads=(q.review||[]).filter(x=>x.classification==='needs-editorial-review').map(x=>({id:x.id,url:x.url,title:x.title,category:x.category,classification:x.classification,providers:x.providers,resourceLinks:x.resourceLinks,sourceEvidence:x.sourceEvidence,verificationStatus:x.verificationStatus,catalogRenewalHint:x.catalogRenewalHint,catalogUrlAmbiguous:x.catalogUrlAmbiguous}));
           fs.writeFileSync('intake/candidate-triage.json',JSON.stringify({generatedAt:new Date().toISOString(),leads},null,2)+'\n');
           console.log(JSON.stringify({candidateTriage:leads.length}));
           NODE
-          LEAD_PAGE_LIMIT=240 LEAD_INSPECTION_CONCURRENCY=12 node scripts/inspect-lead-pages.js
+          LEAD_PAGE_LIMIT=360 LEAD_INSPECTION_CONCURRENCY=12 node scripts/inspect-lead-pages.js
           node scripts/require-inspection-health.js intake/lead-evidence.json
       - name: Prepare editorial review sample
         if: github.event_name != 'pull_request'
@@ -334,10 +347,11 @@ jobs:
           cp intake/lead-evidence.json /tmp/radar-lead-evidence.json
           cp scripts/merge-editorial-queue.js /tmp/radar-merge-editorial-queue.js
           mkdir -p /tmp/radar-public-catalog
-          cp data/opportunities.js data/datasets.js data/tools.js /tmp/radar-public-catalog/
+          cp data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js /tmp/radar-public-catalog/
           cp scripts/lead-identity.js /tmp/lead-identity.js
           cp scripts/lead-category.js /tmp/lead-category.js
           cp scripts/audit-editorial-queue.js /tmp/audit-editorial-queue.js
+          cp scripts/public-catalog-index.js /tmp/public-catalog-index.js
           cp scripts/google-news-link.js /tmp/google-news-link.js
           cp scripts/editorial-page-evidence.js /tmp/editorial-page-evidence.js
           cp scripts/primary-page-facts.js /tmp/primary-page-facts.js
@@ -360,7 +374,7 @@ jobs:
           fi
           cp /tmp/radar-lead-evidence.json intake/lead-evidence.json
           RADAR_CATALOG_DIR=/tmp/radar-public-catalog RADAR_LEAD_EVIDENCE_PATH=intake/lead-evidence.json node /tmp/radar-merge-editorial-queue.js /tmp/radar-discovery-quality.json intake/editorial-queue.json state/lead-history.json /tmp/radar-historical-decisions.json
-          node /tmp/audit-editorial-queue.js intake/editorial-queue.json intake/editorial-queue-audit.json
+          RADAR_CATALOG_DIR=/tmp/radar-public-catalog node /tmp/audit-editorial-queue.js intake/editorial-queue.json intake/editorial-queue-audit.json
           node /tmp/review-editorial-evidence.js intake/editorial-queue.json intake/editorial-evidence-review.json
           node /tmp/build-editorial-record-drafts.js intake/editorial-queue.json intake/editorial-evidence-review.json intake/publication-drafts.json
           node /tmp/validate-editorial-record-drafts.js intake/editorial-queue.json intake/editorial-evidence-review.json intake/publication-drafts.json
@@ -386,7 +400,24 @@ jobs:
           if [ -f state/gmail-backfill-cursor.json ]; then git add state/gmail-backfill-cursor.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Editorial: persist pending public candidates [skip ci]"
-            git push origin radar-state
+            pushed=false
+            for attempt in 1 2 3; do
+              if git push origin HEAD:refs/heads/radar-state; then
+                pushed=true
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then break; fi
+              git fetch --no-tags origin radar-state
+              if ! git rebase FETCH_HEAD; then
+                git rebase --abort || true
+                echo "::error::Concurrent editorial queue update changed the same state. Saved the remote state; this run did not advance the Gmail checkpoint."
+                exit 1
+              fi
+            done
+            if [ "$pushed" != true ]; then
+              echo "::error::Cannot persist the editorial queue and Gmail checkpoint"
+              exit 1
+            fi
           fi
           git switch -
       - name: Reload current persisted editorial queue for reporting

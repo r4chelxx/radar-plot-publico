@@ -91,13 +91,13 @@ function editorialFit(title,text){
 }
 function evidenceSummary(text,description){
  const signal=/grant|fellowship|funding|award|scholarship|prize|contest|competition|application|journalis|reporting|bolsa|edital|jornalismo/i;
- const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©/i;
+ const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©|Facebook\s+X\s+LinkedIn|Share via Email\s+Print/i;
  const complete=[];
  for(const source of [description,text]){
   if(!source)continue;
   for(const part of new Intl.Segmenter('en',{granularity:'sentence'}).segment(clean(source))){
    const candidate=part.segment.trim();
-   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
+   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||/Facebook\s+X\s+LinkedIn|Share via Email\s+Print/i.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
    if(!complete.includes(candidate))complete.push(candidate);
   }
   if(complete.join(' ').length>=100)break;
@@ -312,7 +312,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   });
   return {
    schemaVersion:1,id,category:result.category,status:'draft_only',publicationReady:false,
-   source:{url,discoveryProviders:(candidate.providers||[]).map(clean).filter(Boolean),pageTitle,checkedAt:audit.checkedAt||null,httpStatus:audit.httpStatus??null,contentType:audit.contentType||null},
+   source:{url,...(candidate.url&&candidate.url!==url?{discoveryUrl:candidate.url}:{}),discoveryProviders:(candidate.providers||[]).map(clean).filter(Boolean),pageTitle,checkedAt:audit.checkedAt||null,httpStatus:audit.httpStatus??null,contentType:audit.contentType||null},
    evidence:{checks:result.checks||{},sourceExcerpt:rawText,structuredData:audit.structuredData||[],tabularData:audit.tabularData||[],resourceLinks:audit.resourceLinks||[]},
    recordDraft:record,missingFields,reviewDecision:result.decision,
    note:'Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação.'

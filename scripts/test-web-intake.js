@@ -14,8 +14,8 @@ try{
  assert(data.leads.some(x=>x.title==='Historical call'));
  // Functional end-to-end regression in an isolated working directory.
  const work=path.join(tmp,'work');fs.mkdirSync(path.join(work,'scripts'),{recursive:true});fs.mkdirSync(path.join(work,'intake'),{recursive:true});fs.mkdirSync(path.join(work,'data'),{recursive:true});
- for(const name of ['unify-discovery.js','lead-identity.js','quality-gate-discovery.js','sample-editorial-review.js','export-editorial-review.js'])fs.copyFileSync(path.join('scripts',name),path.join(work,'scripts',name));
- for(const name of ['opportunities.js','datasets.js','tools.js'])fs.copyFileSync(path.join('data',name),path.join(work,'data',name));
+ for(const name of ['unify-discovery.js','lead-identity.js','public-catalog-index.js','quality-gate-discovery.js','sample-editorial-review.js','export-editorial-review.js'])fs.copyFileSync(path.join('scripts',name),path.join(work,'scripts',name));
+ for(const name of ['opportunities.js','public-opportunities.js','datasets.js','tools.js'])fs.copyFileSync(path.join('data',name),path.join(work,'data',name));
  const leads=[
   {url:'https://example.org/a',title:'Research dataset A',sourceName:'Feed A'},
   {url:'https://example.org/b',title:'Research dataset B',sourceName:'Feed A'},

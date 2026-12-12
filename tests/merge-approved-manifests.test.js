@@ -27,3 +27,10 @@ test('drops a cross-ID approval when its official URL is already approved throug
  const result=mergeApprovedManifests({approved:[current]},{approved:[incoming]});
  assert.deepEqual(result.approved.map(x=>x.record.id),['canonical']);
 });
+
+test('the same source may hold distinct verified resources in different categories',()=>{
+ const current=entry('software','https://example.org/project');
+ const dataset={category:'datasets',record:{id:'table',url:'https://example.org/project'},review:{decision:'approved',officialUrl:'https://example.org/project',evidence:'Dataset verified independently.'}};
+ const result=mergeApprovedManifests({approved:[current]},{approved:[dataset]});
+ assert.deepEqual(result.approved.map(x=>x.category),['tools','datasets']);
+});

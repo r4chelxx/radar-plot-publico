@@ -1,3 +1,4 @@
+const {loadCatalogIndex,findCatalogMatch}=require('./public-catalog-index');
 // Evidence gathering only: NEVER confirms a deadline, eligibility or publication.
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {cleanText,cleanTitle}=require('./editorial-text');
@@ -8,11 +9,12 @@ const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
-const {extractEvidence,enrichAtlasEvidence}=require('./editorial-page-evidence');
+const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
-const googleNewsResolveLimit=Math.max(0,Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT||6));
+const configuredResolverLimit=Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT??30);
+const googleNewsResolveLimit=Number.isFinite(configuredResolverLimit)?Math.min(30,Math.max(0,Math.floor(configuredResolverLimit))):30;
 let googleNewsResolutionAttempts=0,googleNewsResolutionSuccesses=0,googleNewsResolutionFailures=0;
 function decode(value){return String(value||'').replace(/&(?:amp|and);/gi,'&').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&nbsp;/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();}
 function visibleText(html){return cleanText(String(html||'')).slice(0,1200);}
@@ -79,16 +81,37 @@ function primaryResourceTarget(html,baseUrl,category){
  return null;
 }
 
+function existingRecord(lead,index){
+ if(!index||lead.editorialStatus==='archived'||lead.catalogRenewalHint===true)return null;
+ const match=findCatalogMatch(index,lead)||(lead.catalogTargetUrl?findCatalogMatch(index,{...lead,url:lead.catalogTargetUrl}):null);
+ return match&&!match.editionNeedsReview?match:null;
+}
+function catalogResult(lead,match){
+ return {...lead,pageStatus:'catalog-match',finalUrl:match.finalUrl||lead.url,catalogMatch:match.record,catalogMatchReason:match.reason,editoriallyVerified:false};
+}
 async function inspect(lead,options={}){
  if(!allowed(lead.url))return {...lead,pageStatus:'blocked-url',editoriallyVerified:false};
+ const match=existingRecord(lead,options.catalogIndex);
+ if(match)return catalogResult(lead,match);
  const googleNewsUrl=Boolean(articleIdFromGoogleNewsUrl(lead.url));
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),googleNewsUrl?22000:9000);
  try{
   const fetcher=options.fetcher||fetch;
   const response=await fetcher(inspectionUrl(lead.url),{signal:controller.signal,redirect:'follow',headers:{'user-agent':googleNewsUrl?'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36':'RadarPLOT-monitor/1.0','accept-language':'en-US,en;q=0.9','accept':'text/html,application/xhtml+xml;q=0.9,*/*;q=0.8',...(googleNewsUrl?{cookie:GOOGLE_NEWS_COOKIE}:{})}});
+  const finalUrl=response.url||lead.url;
+  if(finalUrl!==lead.url){
+   const redirected=existingRecord({...lead,url:finalUrl},options.catalogIndex);
+   if(redirected){
+    try{await response.body?.cancel();}catch{}
+    return catalogResult(lead,{...redirected,finalUrl});
+   }
+  }
   const contentType=response.headers.get('content-type')||'';
-  if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType))return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,editoriallyVerified:false};
-  const html=(await response.text()).slice(0,500000);
+  if(!response.ok||!/(text\/html|application\/xhtml\+xml)/i.test(contentType)){
+  await response.body?.cancel().catch(()=>{});
+  return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,retryAfterAt:retryAfterAt(response),editoriallyVerified:false};
+ }
+  const html=await readBoundedEvidence(response);
   const structuredMetadata=extractStructuredMetadata(html,response.url||lead.url);
   const pageEvidence=extractEvidence(html,response.url||lead.url);
   const metadata=metadataForLink(structuredMetadata,response.url||lead.url,lead.category)||metadataForLink(structuredMetadata,lead.url,lead.category)||null;
@@ -140,7 +163,7 @@ async function inspect(lead,options={}){
   const primaryUrl=lead.category==='opportunities' ? officialOpportunityTarget(html,response.url||lead.url) : primaryResourceTarget(html,response.url||lead.url,lead.category);
   if(primaryUrl){
    const primary=await inspect({...lead,url:primaryUrl},{...options,followed:true});
-   if(primary.pageStatus==='html-fetched'){
+   if(['html-fetched','catalog-match'].includes(primary.pageStatus)){
     return {...primary,discoveryUrl:lead.url,sourceResolution:{discoveryUrl:lead.url,primaryUrl,primaryFinalUrl:primary.finalUrl||primaryUrl,kind:lead.category},sourceEvidence:lead.sourceEvidence||'',providers:lead.providers};
    }
   }
@@ -161,7 +184,8 @@ async function main(){
  const retryCategories=new Map(retryIndex.items.map(x=>[x.id,x.category]));
  const matchedRetryIds=new Set(Object.keys(previous?.leads||{}).filter(id=>retryIds.has(id)));
  for(const item of input.leads||[]){try{const id=require('./lead-identity').identity(item.url).id;if(retryIds.has(id))matchedRetryIds.add(id)}catch{}}
- const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{retryIds,retryCategories});
+ const catalogIndex=loadCatalogIndex();
+ const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{retryIds,retryCategories,googleNewsResolveLimit,knownCatalog:item=>existingRecord(item,catalogIndex)});
  const selected=backlog.selected;
  const results=[];
  const concurrency=Math.min(12,Math.max(1,Number(process.env.LEAD_INSPECTION_CONCURRENCY||12)));
@@ -171,20 +195,21 @@ async function main(){
    const index=cursor++;
    if(index>=selected.length)return;
    const item=selected[index];
-   results[index]={...await inspect(item),historicalId:item.id,historyAtSelection:item.origin,archivedRecheck:item.editorialStatus==='archived',requiresReopeningReview:item.editorialStatus==='archived'};
+   results[index]={...await inspect(item,{catalogIndex}),historicalId:item.id,historyAtSelection:item.origin,archivedRecheck:item.editorialStatus==='archived',requiresReopeningReview:item.editorialStatus==='archived'};
   }
  }
  await Promise.all(Array.from({length:Math.min(concurrency,selected.length)},()=>worker()));
  const statusCounts=results.reduce((a,x)=>(a[x.pageStatus]=(a[x.pageStatus]||0)+1,a),{});
  const httpStatusCounts=results.reduce((a,x)=>(x.httpStatus&&(a[x.httpStatus]=(a[x.httpStatus]||0)+1),a),{});
- const health=inspectionHealth(statusCounts,results.length);
+ const catalogRediscoveries=statusCounts['catalog-match']||0;
+ const health=inspectionHealth(statusCounts,results.length-catalogRediscoveries);
  const htmlFetched=health.htmlFetched;
- const out={statusCounts,httpStatusCounts,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},results};
+ const out={statusCounts,httpStatusCounts,catalogRediscoveries,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,alreadyInCatalog:backlog.alreadyInCatalog,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},results};
  fs.writeFileSync('intake/lead-evidence.json',JSON.stringify(out,null,2)+'\n');
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`### Fila de retomada\n- Índices: ${retryIds.size}\n- Encontrados no histórico ou na fila: ${matchedRetryIds.size}\n- Sem correspondência: ${retryIds.size-matchedRetryIds.size}\n- Selecionados para nova inspeção: ${out.selection.retrySelected}\n`);
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);
  const resolutionHosts=resolutions.reduce((a,x)=>{try{const h=new URL(x.sourceResolution.primaryUrl).hostname;a[h]=(a[h]||0)+1}catch{}return a},{});
- console.log(JSON.stringify({inspected:results.length,htmlFetched,statusCounts,httpStatusCounts,degraded:out.degraded,inspectionStatus:health.status,successRate:health.successRate,officialResolutions:resolutions.length,resolutionHosts,googleNewsResolution:{attempted:googleNewsResolutionAttempts,resolved:googleNewsResolutionSuccesses,failed:googleNewsResolutionFailures,limit:googleNewsResolveLimit}}));
+ console.log(JSON.stringify({inspected:results.length,catalogRediscoveries,alreadyInCatalog:backlog.alreadyInCatalog,htmlFetched,statusCounts,httpStatusCounts,degraded:out.degraded,inspectionStatus:health.status,successRate:health.successRate,officialResolutions:resolutions.length,resolutionHosts,googleNewsResolution:{attempted:googleNewsResolutionAttempts,resolved:googleNewsResolutionSuccesses,failed:googleNewsResolutionFailures,limit:googleNewsResolveLimit}}));
 }
 
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});

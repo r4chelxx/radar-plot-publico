@@ -31,3 +31,16 @@ test('retains a hashed pointer when the application link is the only source avai
  const url='https://example.org/apply',result=collect({records:[{reason:'translation required',entry:{category:'opportunities',record:{apply:url}}}]});
  assert.equal(result.index.items[0].id,identity(url).id);assert.doesNotMatch(JSON.stringify(result.index),/example\.org/);
 });
+
+test('retry pointers preserve a discovery alias and remove only resolved queue entries',()=>{
+ const {identity}=require('../scripts/lead-identity');
+ const {collect}=require('../scripts/review-retry-index');
+ const origin='https://example.org/newsletter-link',primary='https://source.example/official';
+ const retained={records:[{reason:'incomplete draft fields',entry:{category:'tools',record:{url:primary},source:{discoveryUrl:origin}}}]};
+ const now=new Date('2026-12-10T12:00:00Z'),ids=[origin,primary].map(x=>identity(x).id);
+ const first=collect(retained,undefined,now);
+ assert.deepEqual(first.index.items.map(x=>x.id),ids);
+ const next=collect(retained,first.index,now,[{id:ids[1],status:'published'}]);
+ assert.equal(next.removedResolved,1);
+ assert.deepEqual(next.index.items.map(x=>x.id),[ids[0]]);
+});

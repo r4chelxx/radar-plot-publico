@@ -2,34 +2,34 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
     "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
-    "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
-    "org": "Global South Opportunities",
-    "summary": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print A Global Investigative Journalism Network (GIJN) está convidando jornalistas profissionais a se candidatarem à Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . O programa destina-se aos jornalistas que trabalham em países em desenvolvimento ou em transição, dando prioridade aos candidatos do Sul Global e aos grupos historicamente sub-representados. A bolsa oferece aos jornalistas elegíveis uma oportunidade de participar de uma conferência internacional de jornalismo investigativo, desenvolver seus conhecimentos profissionais e fortalecer sua capacidade de produzir jornalismo impactante.",
+    "title": "Bolsa GIJC27 para jornalistas investigativos",
+    "org": "Global Investigative Journalism Network",
+    "summary": "A GIJN oferece bolsas para jornalistas participarem da conferência de jornalismo investigativo GIJC27, em Roterdã. A modalidade integral cobre passagem aérea, hotel por quatro noites e inscrição; despesas com visto e transporte até o aeroporto de origem ficam por conta da pessoa selecionada.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo investigativo",
       "Jornalismo"
     ],
-    "scope": "Os jornalistas que trabalham em formatos impressos, em linha, televisão, vídeo, rádio, documentário e multimédia podem candidatar-se",
+    "scope": "Jornalistas profissionais, inclusive freelancers, de países em desenvolvimento ou em transição. A GIJN prioriza candidaturas do Sul Global e de grupos historicamente sub-representados; exige inglês para acompanhar a conferência e preencher a inscrição.",
     "deadline": "2027-01-31",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "status": "aberta",
-    "rules": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
-    "apply": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/"
+    "rules": "https://gijn.org/stories/gijc2027-fellowship-application/",
+    "apply": "https://docs.google.com/forms/d/1BFw81_Kv0nZ94FjNi_0VuQziRLLYyTACK0IKbYbeqV0/viewform"
   },
   {
     "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
     "title": "NCS Award for Best Commentary",
     "org": "New Competition School",
-    "summary": "Nova Escola de Competição e Política de Tecnologia Imprensa: Prêmio de Melhor Comentário É estudante universitário, candidato a doutoramento ou recém-graduado com interesse em direito da concorrência, economia ou política?",
+    "summary": "Prêmio de artigo de opinião sobre direito da concorrência, economia e concentração do poder empresarial, promovido pela New Competition School em parceria com a Tech Policy Press. A proposta vencedora e até três finalistas podem ser editadas e publicadas pela parceira.",
     "type": "Award",
     "themes": [
       "Oportunidades editoriais"
     ],
-    "scope": "As inscrições devem ser escritas em inglês e submetidas antes do dia 14 de dezembro Os participantes devem ser matriculados em um diploma universitário, ou ter concluído esse diploma nos últimos três anos (não incluindo pausas de carreira para cuidar responsabilidades etc",
-    "deadline": "2026-12-14",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-    "status": "aberta",
+    "scope": "Estudantes universitários, doutorandos e pessoas formadas nos últimos três anos em áreas relacionadas. O texto deve ser em inglês, ter de 800 a 1.500 palavras e abordar um dos temas do edital.",
+    "deadline": null,
+    "deadlineStatus": "Inscrições encerradas. A divulgação da Tech Policy Press indicava prazo em 30/11/2026; não encontrei confirmação da prorrogação para 14/12.",
+    "status": "encerrada",
     "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
     "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
   },
@@ -710,8 +710,8 @@ window.RADAR_PARTS.opportunities=[
       "Cinco categorias: Distinguished Reporting, Innovation, Investigative Reporting, Public Discourse e Migration Journalism",
       "Verificar regras de tradução, autoria e formatos na inscrição"
     ],
-    "rules": "https://www.europeanpressprize.com/before-you-enter/",
-    "apply": "https://www.europeanpressprize.com/before-you-enter/",
+    "rules": "https://www.europeanpressprize.com/",
+    "apply": "https://www.europeanpressprize.com/",
     "verified": "2026-11-01",
     "desc": "A organização confirma inscrições abertas até 10/12/2026 às 12h CET e elegibilidade europeia por combinação de dois critérios. Não é bolsa de produção; é premiação de trabalhos publicados.",
     "discoveryUrl": "https://www.europeanpressprize.com/judging/submission-rules/",
@@ -719,7 +719,7 @@ window.RADAR_PARTS.opportunities=[
       {
         "date": "2026-11-01",
         "status": "aberta",
-        "source": "https://www.europeanpressprize.com/before-you-enter/"
+        "source": "https://www.europeanpressprize.com/"
       }
     ]
   },
