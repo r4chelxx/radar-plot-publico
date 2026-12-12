@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+  "name": "London Transport Data Platform",
+  "kind": "getredportfolio/london-transport-data-platform",
+  "url": "https://github.com/getredportfolio/london-transport-data-platform",
+  "linkCheckedAt": "2026-12-12",
+  "linkCheckStatus": "ok",
+  "desc": "Contribuir para o desenvolvimento do getredportfolio/london-transport-data-plataforma criando uma conta no GitHub. Limitações atuais e próximos passos Trata-se de uma plataforma de desenvolvimento e não de uma implantação de produção."
+}, 
+{
   "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
   "name": "SpiderFoot",
   "kind": "Online OSINT Tools for Asset Recon",

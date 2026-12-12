@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-12",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+      "title": "London Transport Data Platform"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: London Transport Data Platform."
+}, 
+{
+  "date": "2026-12-12",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-12",
   "items": [
