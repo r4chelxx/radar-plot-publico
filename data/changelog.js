@@ -1,6 +1,150 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-12",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+      "title": "The Michael Elliott Award for Excellence in African Storytelling"
+    },
+    {
+      "id": "auto-3e1beb68bd77b2f1",
+      "title": "Deadlines Approaching"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Michael Elliott Award for Excellence in African Storytelling; Deadlines Approaching."
+},
+{
+  "date": "2026-12-12",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "auto-ec4fb6c7d60ac7c7",
+      "title": "Ajuda à educação — UNICEF · Geórgia"
+    },
+    {
+      "id": "auto-c8edffb844e0c9ee",
+      "title": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique"
+    },
+    {
+      "id": "auto-e14c628b4d6e9e57",
+      "title": "Ajuda à educação — Parceria Global para a Educação · Malawi"
+    },
+    {
+      "id": "auto-edbf5f189707fffb",
+      "title": "Ajuda à educação — Países Baixos · Burkina Faso"
+    },
+    {
+      "id": "auto-087fce7c5d454de8",
+      "title": "Ajuda à educação — USAID · Rwanda"
+    },
+    {
+      "id": "auto-0ccfe4628b7c9c42",
+      "title": "Ajuda à educação — Belgium · Niger"
+    },
+    {
+      "id": "auto-1edfe8d7bd4152b6",
+      "title": "Ajuda à educação — IsDB · Djibuti"
+    },
+    {
+      "id": "auto-56e3609456e44d84",
+      "title": "Ajuda à educação — Italy · Senegal"
+    },
+    {
+      "id": "auto-73093f11060b777b",
+      "title": "Ajuda à educação — Japan · Zambia"
+    },
+    {
+      "id": "auto-7771ef79afc1b381",
+      "title": "Ajuda à educação — DFID · Moçambique"
+    },
+    {
+      "id": "auto-c3d55c7d2513ecb1",
+      "title": "Ajuda à educação — USAID"
+    },
+    {
+      "id": "auto-ea14b7f0e952949e",
+      "title": "Ajuda à educação — JICA"
+    },
+    {
+      "id": "auto-1a27d3987d083d89",
+      "title": "Ajuda à educação — WFP · Niger"
+    },
+    {
+      "id": "auto-278dad338efb2f32",
+      "title": "Ajuda à educação — UNICEF"
+    },
+    {
+      "id": "auto-45c8b7f5ce86139d",
+      "title": "Ajuda à educação — WFP"
+    },
+    {
+      "id": "auto-a3a1c19bb11cf1b4",
+      "title": "Ajuda à educação — Países Baixos · Zambia"
+    },
+    {
+      "id": "auto-c328f40b553c2d78",
+      "title": "Ajuda à educação — World Bank · Rwanda"
+    },
+    {
+      "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
+      "title": "Access to electricity (% of total population)"
+    },
+    {
+      "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
+      "title": "Middle Class ($10-50 a day) Headcount-Rural"
+    },
+    {
+      "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
+      "title": "Vulnerable ($4-10 a day) Headcount-Rural"
+    },
+    {
+      "id": "auto-06fe11fa64b7e1e2",
+      "title": "International aid disbursed to basic education, DFID to Djibouti (USD million)"
+    },
+    {
+      "id": "auto-03fca8f1a52ccc2c",
+      "title": "Poverty Gap ($1.90 a day)-Rural"
+    },
+    {
+      "id": "auto-8990e7e2ac0791cd",
+      "title": "International aid disbursed to total education, WFP to Mauritania (USD million)"
+    },
+    {
+      "id": "auto-4d83faf28056465e",
+      "title": "Poverty Gap ($4 a day)-Rural"
+    },
+    {
+      "id": "auto-a6596747da814fd4",
+      "title": "International aid disbursed to basic education, ADPP (European Union) to Guinea Bissau (USD million)"
+    },
+    {
+      "id": "auto-b4be84e3a3764133",
+      "title": "International aid disbursed to basic education, ADB to Ethiopia (USD million)"
+    },
+    {
+      "id": "auto-b8d3bab2521df184",
+      "title": "International aid disbursed to basic education, European Commission to Georgia (USD million)"
+    },
+    {
+      "id": "auto-bedd754bc8114b92",
+      "title": "International aid disbursed to basic education, ADB to Laos (USD million)"
+    },
+    {
+      "id": "auto-758fcffd91512d00",
+      "title": "Poverty Gap ($4 a day)"
+    },
+    {
+      "id": "auto-d0a797af962f89ce",
+      "title": "Middle Class ($10-50 a day) Headcount"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Países Baixos · Burkina Faso; Ajuda à educação — USAID · Rwanda; Ajuda à educação — Belgium · Niger; Ajuda à educação — IsDB · Djibuti; Ajuda à educação — Italy · Senegal; Ajuda à educação — Japan · Zambia; Ajuda à educação — DFID · Moçambique; Ajuda à educação — USAID; Ajuda à educação — JICA; Ajuda à educação — WFP · Niger; Ajuda à educação — UNICEF; Ajuda à educação — WFP; Ajuda à educação — Países Baixos · Zambia; Ajuda à educação — World Bank · Rwanda; Access to electricity (% of total population); Middle Class ($10-50 a day) Headcount-Rural; Vulnerable ($4-10 a day) Headcount-Rural; International aid disbursed to basic education, DFID to Djibouti (USD million); Poverty Gap ($1.90 a day)-Rural; International aid disbursed to total education, WFP to Mauritania (USD million); Poverty Gap ($4 a day)-Rural; International aid disbursed to basic education, ADPP (European Union) to Guinea Bissau (USD million); International aid disbursed to basic education, ADB to Ethiopia (USD million); International aid disbursed to basic education, European Commission to Georgia (USD million); International aid disbursed to basic education, ADB to Laos (USD million); Poverty Gap ($4 a day); Middle Class ($10-50 a day) Headcount."
+}, 
+{
   "date": "2026-12-11",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-11",

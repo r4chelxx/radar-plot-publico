@@ -1,6 +1,42 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+  "org": "International Center for Journalists",
+  "title": "The Michael Elliott Award for Excellence in African Storytelling",
+  "summary": "O Prêmio Michael Elliott de Excelência em Contação de Histórias Africanas, uma colaboração entre o Centro Internacional de Jornalistas (ICFJ), ONE, e a família Elliott, homenageia jornalistas em África que se esforçam para fortalecer as vozes das pessoas e melhorar seu bem-estar.",
+  "type": "Award",
+  "scope": "O concurso está aberto a jornalistas de língua inglesa que trabalham na África para imprensa impressa, transmitida e online. Os candidatos não devem ter mais de 10 anos de experiência em jornalismo",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-01-08",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+  "apply": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling"
+},
+{
+  "id": "auto-3e1beb68bd77b2f1",
+  "org": "Opportunity Desk",
+  "title": "Deadlines Approaching",
+  "summary": "Desafio de Impacto OD 2026 para Jovens Changemakers (Ganhe prêmios em dinheiro & more) Jude Ogar 13 de novembro de 2026 África, América, Ásia, Austrália e Oceania, Concursos, Europa Prazo: 10 de dezembro de 2026 Temos o prazer de anunciar que o Opportunity Desk Impact Challenge (OMIC) 2026 está oficialmente aberto.",
+  "type": "Training",
+  "scope": "Aberto a qualquer área do campo da obstetrícia, sistemas de saúde ou pesquisa política, esta bolsa tem como objetivo apoiar projetos de pesquisa focados na prevenção de todos os IHS AI Workforce Programa de Auxílio à Pesquisa da Faculdade 2027 (até $20.000) Jude Ogar 26 de setembro de 2026 África, América, Ásia, Austrália e Oceania, Europa, Bolsas D",
+  "themes": [
+    "Oportunidades editoriais"
+  ],
+  "fit": 7,
+  "deadline": "2026-12-13",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://opportunitydesk.org/deadlines-approaching-2/",
+  "apply": "https://opportunitydesk.org/deadlines-approaching-2/"
+}, 
+{
   "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
   "org": "Global South Opportunities",
   "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
@@ -51,7 +87,7 @@ window.RADAR_PARTS.opportunities=[
   "deadline": "2026-12-11",
   "deadlineStatus": "Inscrições prorrogadas até 11 de dezembro de 2026, conforme a chamada oficial.",
   "eligibility": "restrita",
-  "status": "aberta",
+  "status": "encerrada",
   "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
   "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
 }, 
@@ -651,7 +687,7 @@ window.RADAR_PARTS.opportunities=[
     "deadline": "2026-12-11",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
     "eligibility": "parcial",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/contest",
     "apply": "https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/contest"
   },
@@ -2703,7 +2739,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "confirmado",
     "eligibility": "elegível",
     "fit": 9,
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://www.tarbellcenter.org/institutional-grants",
     "apply": "https://www.tarbellcenter.org/institutional-grants",
     "verified": "2026-10-10",
