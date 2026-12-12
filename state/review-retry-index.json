@@ -23,7 +23,7 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-12T04:18:26.988Z",
+      "lastSeen": "2026-12-12T04:20:13.857Z",
       "kinds": [
         "evidence"
       ]
@@ -981,7 +981,7 @@
       "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
       "category": "opportunities",
       "firstSeen": "2026-12-11T07:53:17.589Z",
-      "lastSeen": "2026-12-11T12:20:53.813Z",
+      "lastSeen": "2026-12-12T04:20:13.857Z",
       "kinds": [
         "evidence"
       ]
@@ -1119,6 +1119,15 @@
       "lastSeen": "2026-12-12T04:18:26.988Z",
       "kinds": [
         "translation"
+      ]
+    },
+    {
+      "id": "b7030154c7ccf1205c33423d2d024cc4ee33e0ef653943b1edb4e3749c0504c1",
+      "category": "opportunities",
+      "firstSeen": "2026-12-12T04:20:13.857Z",
+      "lastSeen": "2026-12-12T04:20:13.857Z",
+      "kinds": [
+        "evidence"
       ]
     }
   ]
