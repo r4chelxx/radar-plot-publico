@@ -11,7 +11,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SpiderFoot."
-}, 
+},
 {
   "date": "2026-12-11",
   "type": "nova-oportunidade",
@@ -35,7 +35,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan."
-}, 
+},
 {
   "date": "2026-12-11",
   "type": "nova-oportunidade",
@@ -53,10 +53,7 @@ window.RADAR_PARTS.changelog=[
   "type": "dados",
   "title": "Publicação editorial verificada — 2026-12-11",
   "items": [
-    {
-      "id": "auto-2b830c2aa8a798c5",
-      "title": "Ajuda à educação — KfW · Guiné"
-    },
+
     {
       "id": "auto-9ab76409e70984d0",
       "title": "Ajuda à educação — UNICEF"
@@ -74,8 +71,8 @@ window.RADAR_PARTS.changelog=[
       "title": "Atlas da Notícia — veículos on-line verificados"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — KfW · Guiné; Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
-}, 
+  "detail": "Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
+},
 {
   "date": "2026-12-10",
   "type": "nova-oportunidade",
@@ -87,7 +84,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Bolsa JAWS 2027 de Jornalismo de Saúde."
-}, 
+},
 {
   "date": "2026-12-10",
   "type": "nova-oportunidade",
@@ -103,7 +100,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Iron Viz 2027 — classificatória do Tableau; Alicia C. Shepard Legacy Fellowship."
-}, 
+},
 {
   "date": "2026-12-10",
   "type": "dados",
@@ -139,7 +136,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — KfW · Guiné; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau; Ajuda à educação — JICA · Malawi; Ajuda à educação — Países Baixos · Burkina Faso."
-}, 
+},
 {
   "date": "2026-12-10",
   "type": "dados",
@@ -151,7 +148,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — JICA · Laos."
-}, 
+},
 {
   "date": "2026-12-09",
   "type": "nova-oportunidade",
@@ -495,7 +492,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Ferramenta aprovada individualmente com documentação oficial e evidência editorial: BikeNetKit."
-}, 
+},
 {
   "date": "2026-12-09",
   "type": "dados",
@@ -507,7 +504,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Descobertas científicas com IA — AI Science Tracker."
-}, 
+},
 {
   "date": "2026-12-09",
   "type": "dados",
@@ -519,7 +516,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação."
-}, 
+},
 {
   "date": "2026-12-09",
   "type": "nova-oportunidade",
@@ -583,7 +580,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação em Camboja — Parceria Global para a Educação; Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento; Ajuda à educação em Camarões — AFD e Embaixada da França; Ajuda à educação em Madagascar — AFD e Embaixada da França; Ajuda à educação em Maláui — DFID do Reino Unido; Ajuda à educação em Guiné — Parceria Global para a Educação; Ajuda à educação em Afeganistão — Alemanha; Ajuda à educação em Geórgia — Banco Mundial; Ajuda à educação em Camboja — Comissão Europeia; Ajuda à educação em Mauritânia — Cooperação Espanhola; Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento."
-}, 
+},
 {
   "date": "2026-12-09",
   "type": "ferramentas",
@@ -599,7 +596,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente: DNSlytics e MW Geofind. Correção de 9/12: removemos a ficha How the UK public data tools work, que descrevia quatro produtos em uma página de documentação, e atualizamos os nomes e a descrição das ferramentas mantidas."
-}, 
+},
 {
   "date": "2026-12-08",
   "type": "nova-oportunidade",
@@ -623,7 +620,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Documentation."
-}, 
+},
 {
   "date": "2026-12-08",
   "type": "dados",
@@ -635,7 +632,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations."
-}, 
+},
 {
   "date": "2026-12-08",
   "type": "ferramentas",
@@ -647,7 +644,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: spaCy · Industrial-strength Natural Language Processing in Python."
-}, 
+},
   {
     "date": "2026-12-05",
     "type": "nova-oportunidade",
