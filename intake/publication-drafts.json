@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:52:24.179Z",
-  "sourceQueueUpdatedAt": "2026-12-12T07:52:05.944Z",
+  "generatedAt": "2026-12-12T10:13:12.761Z",
+  "sourceQueueUpdatedAt": "2026-12-12T10:12:59.435Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 10,
-    "drafts": 10,
+    "eligibleForDrafting": 8,
+    "drafts": 8,
     "byCategory": {
-      "opportunities": 6,
+      "opportunities": 5,
       "datasets": 1,
-      "tools": 3
+      "tools": 2
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -84,56 +84,6 @@
         "status": "aberta",
         "rules": "https://www.tableau.com/community/iron-viz",
         "apply": "https://www.tableau.com/community/iron-viz"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "ab7d0cc353dbb340267eee15f2ab4844aaaf46380f797baf26f4f738f7ec9d16",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
-        "discoveryProviders": [
-          "Opportunity Desk"
-        ],
-        "pageTitle": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists",
-        "checkedAt": "2026-12-11T09:49:00.902Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2026-12-15",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. Please apply online starting November 15th, 2026 until December 15th, 2026. Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program. The RSF Fellowship Program is designed to provide a safe space for journalists: Fellows will be able to take time off from their daily obligations and recover from their difficult working conditions, whilst learning new skills to better protect themselves by taking part in comprehensive safety trainings program on digital security. THE FELLOWSHIP PROGRAM The 2027 RSF Fellowship Program runs from May until October and encompasses: A comprehensive, hands-on training program in digital security, including individual risk assessments and mentoring in risk mitigation strategies. Workshops on safety and resilience-building for journalists covering sensitive issues. Peer-to-peer exchange with colleagues from different regions and professional backgrounds. Insights into the activities of Reporters Without Borders, a human rights organisation active around the world. Networking opportunities with German media professionals and newsrooms. Opportunities to meet with relevant stakeholders in German civil society and policy fields. Holistic support for individual psychosocial needs. We expect fellows to be available for all program activities. Please plan to spend up to approximately 20 to 25 hours per week on training, workshops and activities. Although there will be breaks in the programme that can be individually used for travel or work purposes, it will not be possible to keep to a full-time editorial schedule while taking part in the fellowship. The fellowship aims to empower journalists to promote digital self-defence among their colleagues and networks of media professionals. After completing the fellowship, participants are expected to conduct at least one workshop or training session in their country of residence. WHAT RSF GERMANY PROPOSES In addition to the program outlined above, RSF will cover: Visa and travel expenses Assistance with all visa-related matters A furnished studio apartment in Berlin for the duration of the fellowship A monthly stipend Travel and health insurance Public transportation costs within Germany Travel to networking events and/or journalism conferences A co-working space in a Berlin media hub Touristic and social activities PERIOD OF STAY IN BERLIN The Fellowship runs from May to October 2027. The exact travel dates to and from Berlin will be coordinated with the selected participants. RSF will assist with obtaining the necessary visa. However, being selected for the program does not automatically guarantee a positive or timely visa outcome. WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. This includes both full-time staff and freelancers working in any type of medium. We actively promote diversity and encourage applicants from a range of backgrounds to apply. Expectations include: Fellows are expected to openly discuss their experiences and challenges as working journalists with a group of peers from diverse backgrounds. They should also share the knowledge they acquire during the programme with their colleagues back home. After completing the fellowship, participants are expected to return to their home region or country of residence (including third countries of permanent residence). The program will be conducted entirely in English, so fluency in speaking, reading and writing English is required in order to participate fully. Please be aware that: The RSF Fellowship is open to applicants from any country who are at significant risk due to their journalistic work. However, applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa application purposes. RSF can only support journalists working in independent media; those working in government or politically affiliated media workers will not be considered. Applicants working as investigative journalists on topics related to human rights, such as climate change, corruption, labour rights or migration, will be given positive consideration in the selection process. To apply, candidates will be asked to address the following: Their experiences of threats or persecution, and how these relate directly to their journalistic activity. Concrete ideas demonstrating how the fellowship will positively impact their current work situation. They should also describe the type of digital threats they encounter and explain how digital security training would impact their personal safety, as well as that of their colleagues and sources. THE TRAINING PROGRAM FOR DIGITAL SELF-DEFENSE A main goal of the program will be to improve the participants’ digital security. Fellows should demonstrate a strong interest in developing an in-depth understanding of digital safety for journalists. However, a high level of existing proficiency in digital security is not required.The application is open to anyone who is familiar with using computers and smartphones. Topics covered in the workshops include: Operational security, including risk assessments and security planning Online identity management for investigative journalists, including the technical background and practical use of anonymization tools Secure online communication concepts, technology and tools, including secure online conferencing for interviews Password and account security and data protection for social media and other online accounts used for media work Device security for the computers and mobile phones of journalists at risk Website security for media websites under attack Secure online and offline data storage including encryption for media files Open Source Intelligence (OSINT) Concepts against digital violence, including online gender-based violence, doxxing, impersonation and trolling Safe use of AI for media professionals, including the protection of sensitive data and the use of AI assistants as tools for developing security concepts HOW TO APPLY If you match the eligibility criteria outlined above, you can apply for the RSF Fellowship Program until December 15th, 2026. Please register and fill out the online application form and upload the required documents here .Please be prepared to submit the following: A completed online application form A scan of your passport CV Contact information for two professional references The deadline for applications is Tuesday, December 15th, 2026 at 12:00 PM (CET). PARTNERS & COOPERATIONS The RSF BERLIN FELLOWSHIP PROGRAM is funded by the Berlin Senate Department for Economic Affairs, Energy and Public Enterprises , as well as the generous support of Reporters without Borders Germany’s members and donors. Latest Posts What to do when your device is seized Online content takedowns in India: dealing with legal pressure and self-censorship Online content takedowns: 10 practical recommendations for journalists The Propaganda Monitor Toolkit: resources for journalists How the Kremlin uses disinformation to push its narrative Navigating Interrogations in China (Part 2): 20 Practical Rules for Journalists Interrogated in China Navigating Interrogations in China (Part 1): Key insights about the interrogation system RSF Berlin Fellowship 2027: Applications Now Open",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "ab7d0cc353dbb340267eee15f2ab4844aaaf46380f797baf26f4f738f7ec9d16",
-        "org": "The Berlin Senate Department",
-        "title": "RSF Berlin Fellowship 2027: Applications Now Open | RSF Resources for Journalists",
-        "summary": "Reporters Without Borders (RSF) Germany will once again invite journalists from countries with restricted freedom of press and information to Berlin for our annual fellowship program.",
-        "type": "Fellowship",
-        "scope": "WHO CAN APPLY: ELIGIBILITY & REQUIREMENTS The RSF Fellowship is open to working journalists with at least three years’ professional experience. applicants must be able to demonstrate that they could return to their country of residence at the end of the fellowship period for visa ap",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 5,
-        "deadline": "2026-12-15",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
-        "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -278,57 +228,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://github.com/getredportfolio/london-transport-data-platform",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "GitHub - getredportfolio/london-transport-data-platform",
-        "checkedAt": "2026-12-12T07:52:05.944Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "GitHub - getredportfolio/london-transport-data-platform · GitHub Skip to content You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert main Branches Tags Go to file Code Open more actions menu Latest commit History 39 Commits 39 Commits Folders and files Name Name Last commit message Last commit date .github/ workflows .github/ workflows airflow airflow dbt dbt sql sql src/ tfl_pipeline src/ tfl_pipeline tests tests .env.example .env.example .gitignore .gitignore README.md README.md docker-compose.yml docker-compose.yml pyproject.toml pyproject.toml View all files Repository files navigation London Transport Data Platform A data engineering platform that ingests live London Underground data from the Transport for London API, validates and persists recurring snapshots in PostgreSQL, transforms them with dbt, and orchestrates the end-to-end workflow with Apache Airflow. The project turns a real-time API into a historical analytical dataset that can be used to measure service performance and disruption over time. Architecture flowchart LR A[TfL API] --> B[Python Ingestion] B --> C[Pydantic Validation] C --> D[(PostgreSQL)] D --> E[dbt Staging Models] E --> F[Line Reliability Mart] F --> G[dbt Data Tests] H[Apache Airflow] --> B H --> E H --> G I[GitHub Actions] --> J[Ruff] I --> K[Pytest] Loading The scheduled Airflow workflow is: ingest_tfl ↓ dbt_run ↓ dbt_test It runs hourly with catch-up disabled so historical observations are collected from the point the pipeline is running rather than creating artificial historical snapshots. What the Project Does The pipeline retrieves current Tube line and status data from TfL, validates the payloads using Pydantic, and loads the results into PostgreSQL. Two different persistence strategies are used: Tube lines are upserted because each Underground line represents a stable entity identified by line_id . Status observations are appended because repeated observations are the historical data the platform is intended to preserve. This converts TfL's real-time status API into an accumulating historical dataset. dbt then transforms the persisted data into staging models and an analytics-ready reliability mart. Data Flow TfL API │ ▼ fetch_tube_lines() fetch_tube_status() │ ▼ Pydantic validation │ ▼ PostgreSQL ├── tube_lines └── tube_status_snapshots │ ▼ dbt staging ├── stg_tube_lines └── stg_tube_status_snapshots │ ▼ mart_line_reliability Analytical Model The mart_line_reliability model has a grain of: one row per London Underground line It calculates: total status observations Good Service observations disrupted observations percentage of collected observations reporting Good Service The reliability percentage is calculated as: Good Service observations ------------------------- × 100 Total observations TfL status severity 10 is treated as Good Service . Other observed status severities are treated as disrupted observations. This metric represents the percentage of snapshots collected by this pipeline in which TfL reported Good Service. It should not be interpreted as an official TfL availability or SLA metric. Tech Stack Area Technology Language Python 3.13 API ingestion Requests Validation Pydantic Database PostgreSQL 17 Database client psycopg Transformation dbt Core / dbt-postgres Orchestration Apache Airflow 3.4 Containers Docker / Docker Compose Testing pytest Linting Ruff CI GitHub Actions Repository Structure . ├── .github/ │ └── workflows/ │ └── ci.yml │ ├── airflow/ │ ├── dags/ │ │ └── tfl_pipeline_dag.py │ └── Dockerfile │ ├── dbt/ │ ├── models/ │ │ ├── mart_line_reliability.sql │ │ ├── schema.yml │ │ ├── sources.yml │ │ ├── stg_tube_lines.sql │ │ └── stg_tube_status_snapshots.sql │ ├── tests/ │ │ └── assert_reliability_percentage_range.sql │ ├── dbt_project.yml │ └── profiles.airflow.yml │ ├── sql/ │ ├── 001_create_tube_lines.sql │ └── 002_create_tube_status_snapshots.sql │ ├── src/ │ └── tfl_pipeline/ │ ├── __main__.py │ ├── api.py │ ├── database.py │ ├── pipeline.py │ └── validation.py │ ├── tests/ │ ├── test_api.py │ ├── test_database.py │ ├── test_database_integration.py │ ├── test_pipeline.py │ ├── test_smoke.py │ └── test_validation.py │ ├── .env.example ├── docker-compose.yml └── pyproject.toml Database Design tube_lines Stores one row per Underground line. Key fields include: line_id line_name ingested_at line_id is the primary key. Repeated pipeline runs use an upsert so line metadata can be updated without generating duplicate line records. tube_status_snapshots Stores the historical observations collected by the pipeline. Key fields include: snapshot_id line_id observed_at status_severity status_description Each ingestion run appends new observations. observed_at represents when this platform observed the status rather than a historical timestamp supplied by TfL. Data Validation Incoming API payloads are validated before persistence using Pydantic models. Validation covers fields including: TubeLine ├── id └── name TubeStatusSnapshot ├── line_id ├── status_severity └── status_description Invalid records raise validation errors rather than silently entering the database. dbt Models Staging stg_tube_lines Provides the dbt representation of the persisted Tube line data. stg_tube_status_snapshots Provides the dbt representation of historical status observations. Mart mart_line_reliability Joins line metadata to historical observations and produces one analytical record per Tube line. A left join is deliberately used so lines can remain represented even when they currently have no observations. Data Quality Tests dbt tests enforce: unique line_id values in staged Tube lines non-null line_id unique status snapshot IDs non-null snapshot IDs non-null snapshot line IDs valid relationships between snapshots and Tube lines unique and non-null line IDs in the reliability mart reliability percentages between 0 and 100 The custom reliability test returns failing rows outside the valid percentage range; zero returned rows represents a passing test. Python Tests The Python test suite covers multiple layers of the application. API Tests HTTP requests are mocked to test: correct TfL endpoints request timeout behaviour returned payloads HTTP error propagation Validation Tests Tests cover valid and invalid API payloads, including nested TfL status structures and missing required data. Database Tests Database behaviour is tested at two levels: mocked unit tests for SQL execution and transaction behaviour integration tests against a real PostgreSQL instance The integration tests verify both Tube line upserts and append-only historical snapshot behaviour. Pipeline Tests The orchestration logic inside the Python ingestion pipeline is tested independently from Airflow. Tests verify the expected sequence: fetch → validate → persist Failure-path tests also ensure downstream operations are not called when an earlier stage fails. Airflow Orchestration The Airflow DAG is defined in: airflow/dags/tfl_pipeline_dag.py Airflow does not duplicate the ingestion implementation. Instead, the DAG calls the existing Python pipeline: from tfl_pipeline . pipeline import run_ingestion This keeps responsibilities separated: Python pipeline → how data is fetched, validated and persisted Airflow → when tasks execute and in what order After ingestion succeeds, Airflow executes: dbt run followed by: dbt test A failure at any stage prevents downstream tasks from being treated as successful. Local Setup Prerequisites Install: Git Python 3.13+ Docker Desktop or Docker Engine with Docker Compose Clone the repository: git clone https://github.com/getredportfolio/london-transport-data-platform.git cd london-transport-data-platform 1. Configure Environment Variables Copy the example environment file: cp .env.example .env On PowerShell: Copy-Item .env.example .env Update the password in .env if required. Example: POSTGRES_HOST = 127.0.0.1 POSTGRES_DB = tfl POSTGRES_USER = tfl_user POSTGRES_PASSWORD = change_me POSTGRES_PORT = 5433 Port 5433 is exposed on the host so it does not conflict with an existing local PostgreSQL installation using 5432 . Inside Docker, Airflow communicates with the PostgreSQL service using: postgres:5432 2. Create the Python Environment python -m venv .venv Activate it. PowerShell: .\\.venv\\Scripts\\Activate.ps1 macOS/Linux: source .venv/bin/activate Install the project and development dependencies: pip install -e \" .[dev] \" 3. Start PostgreSQL docker compose up -d postgres Check its status: docker compose ps 4. Initialise the Database Schema Run: python -c \" from pathlib import Path; from tfl_pipeline.database import get_connection; conn = get_connection(); conn.execute(Path('sql/001_create_tube_lines.sql').read_text()); conn.execute(Path('sql/002_create_tube_status_snapshots.sql').read_text()); conn.commit(); conn.close() \" 5. Start Airflow Build and start the Airflow container: docker compose up -d --build airflow Check the services: docker compose ps Airflow is exposed at: http://localhost:8080 For the development-only standalone Airflow environment, the generated admin password can be found in the logs: docker compose logs airflow 6. Run the Pipeline The DAG is named: tfl_data_pipeline Triggering it executes: ingest_tfl ↓ dbt_run ↓ dbt_test The DAG is configured with an hourly schedule once enabled. Running the Python Pipeline Directly The ingestion layer can also be executed independently of Airflow: python -m tfl_pipeline This is useful for development and debugging because the core ingestion code does not depend on the Airflow scheduler. Running dbt Manually dbt can be executed from inside the Airflow container using the same project and profile used by the DAG. Run the models: docker compose exec airflow dbt run \\ --project-dir /opt/airflow/app/dbt \\ --profiles-dir /opt/airflow/app/dbt Run the data tests: docker compose exec airflow dbt test \\ --project-dir /opt/airflow/app/dbt \\ --profiles-dir /opt/airflow/app/dbt Running Tests Locally Run the Python test suite: pytest Run Ruff: ruff check . Continuous Integration GitHub Actions runs on pushes and pull requests targeting main . The current CI pipeline: checkout ↓ Python 3.13 ↓ install dependencies ↓ start PostgreSQL 17 ↓ create database schema ↓ Ruff ↓ pytest The PostgreSQL integration tests therefore run against a real database service in CI rather than relying exclusively on mocked database behaviour. Engineering Decisions Persist Snapshots Instead of Only Storing the Current Status The TfL endpoint exposes current status data. Persisting each observation creates the historical dataset required for later reliability and disruption analysis. Upsert Entities, Append Observations Tube lines and status snapshots have different data semantics. A line represents an entity, so duplicate identifiers should be prevented. A status snapshot represents an observation at a particular point in time, so repeated observations are intentional. Validate Before Persistence Pydantic validation creates a boundary between external API data and trusted application data. Malformed payloads fail before reaching PostgreSQL. Keep Orchestration Separate From Business Logic Airflow calls the existing Python ingestion function instead of reimplementing API and database logic inside the DAG. This keeps the ingestion layer independently testable and executable. Separate Raw, Staging and Analytical Layers PostgreSQL stores the persisted operational data, while dbt creates staging models and purpose-built analytical datasets. This separates ingestion concerns from analytics logic. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment. Potential extensions include: run dbt models and dbt tests directly in GitHub Actions persist Airflow metadata across container recreation replace Airflow Standalone and its development authentication with a production deployment model add richer disruption and time-window analytics collect a longer observation history for more meaningful reliability analysis add monitoring and alerting for failed scheduled runs introduce additional TfL datasets and transport modes add analytical dashboards on top of the dbt marts Project Goal The project demonstrates an end-to-end data engineering workflow rather than only an API script: API ingestion + validation + relational persistence + historical data modelling + SQL transformation + data-quality testing + orchestration + containerisation + integration testing + continuous integration The result is a reproducible platform that continuously converts live transport data into tested, analytics-ready historical datasets. About No description, website, or topics provided. Resources Readme Activity Stars 3 stars Watchers 0 watching Forks 0 forks Report repository Releases Packages Contributors Languages You can’t perform that action at this time.",
-        "structuredData": [],
-        "tabularData": [
-          {
-            "rows": 13,
-            "columns": 4
-          },
-          {
-            "rows": 12,
-            "columns": 2
-          }
-        ],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
-        "name": "London Transport Data Platform",
-        "kind": "getredportfolio/london-transport-data-platform",
-        "url": "https://github.com/getredportfolio/london-transport-data-platform",
-        "linkCheckedAt": "2026-12-12",
-        "linkCheckStatus": "ok",
-        "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "9c7cfb70e47bf53417e073e81e5375b91a63578cf42371679c06d7ea3d4f7b70",
       "category": "tools",
       "status": "draft_only",
@@ -388,7 +287,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-12T07:51:58.857Z",
+        "checkedAt": "2026-12-12T10:12:55.122Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -420,6 +319,114 @@
     },
     {
       "schemaVersion": 1,
+      "id": "07dee6a6396a971d32cba6d23bbbd908178d58e4fe9b1389f066cfd21f91b50d",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+        "discoveryProviders": [
+          "Opportunity Desk"
+        ],
+        "pageTitle": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk",
+        "checkedAt": "2026-12-12T10:12:59.435Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-22",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Saturday, December 12 Facebook X (Twitter) LinkedIn Instagram Telegram CJF Black Journalism Fellowships 2027 (up to $35,000) Jude Ogar December 10, 2026 2 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: January 22, 2027 Applications are invited for the Canadian Journalism Foundation (CJF) Black Journalism Fellowships 2027 . The fellowships aim to amplify Black voices, improve coverage of Black issues in the news and cultivate future Black media leaders. Each fellowship provides a unique opportunity for an early-career Black journalist—with one-to-five years’ experience—to be hosted for six months at a CBC/Radio-Canada (English and French), Globe and Mail or CTV News newsroom. The fellowship categories are: CJF-Globe and Mail Black Business Journalism Fellowship CJF-CBC/Radio-Canada Black Journalism Fellowship CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship CJF-CTV News Black Journalism Fellowship Benefits All fellows receive a stipend for this period of $35,000, paid in instalments on the 15th and last day of every month. Eligibility The CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship opportunity is available to Black Canadian women. Full-time CBC News/Radio-Canada, CTV News or The Globe and Mail employees are not eligible to apply. Casual or contract employees of CBC News/Radio-Canada, CTV News or The Globe and Mail are eligible to apply. The successful applicants must be able to relocate. Application Successful Fellows will be asked to complete a post-Fellowship report highlighting their work and experience to be published on the CJF website and in CJF communications. Click here to apply For more information, visit CJF Black Journalism Fellowships . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article Allbritton Journalism Institute (AJI) Fellowship 2027-2029 (up to $60,000) Next Article CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts FCDO Senior Research Fellowships 2027 December 12, 2026 Closes in 37 days Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 December 12, 2026 Closes in 30 days Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) December 12, 2026 Closes in 19 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 FCDO Senior Research Fellowships 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
+        "structuredData": [
+          {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Opportunity Desk"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunity Desk",
+            "url": "https://opportunitydesk.org"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/CJF-Black-Journalism-Fellowships-2027.png"
+          },
+          {
+            "@type": "WebPage",
+            "name": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk",
+            "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+            "datePublished": "2026-12-10T04:23:40+00:00",
+            "dateModified": "2026-12-10T04:23:42+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "Jude Ogar",
+            "url": "https://opportunitydesk.org/author/judeogar/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk",
+            "description": "Deadline: January 22, 2027",
+            "author": {
+              "name": "Jude Ogar"
+            },
+            "datePublished": "2026-12-10T04:23:40+00:00",
+            "dateModified": "2026-12-10T04:23:42+00:00"
+          },
+          {
+            "@type": "Article",
+            "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Opportunity Desk"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jude Ogar",
+              "url": "https://opportunitydesk.org/author/judeogar/"
+            },
+            "datePublished": "2026-12-10T04:23:40+00:00",
+            "dateModified": "2026-12-10T04:23:42+00:00"
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "07dee6a6396a971d32cba6d23bbbd908178d58e4fe9b1389f066cfd21f91b50d",
+        "org": "Opportunity Desk",
+        "title": "CJF Black Journalism Fellowships 2027 (up to $35,000)",
+        "summary": "The fellowships aim to amplify Black voices, improve coverage of Black issues in the news and cultivate future Black media leaders. Each fellowship provides a unique opportunity for an early-career Black journalist—with one-to-five years’ experience—to be hosted for six months at a CBC/Radio-Canada (English and French), Globe and Mail or CTV News newsroom. The fellowship categories are: CJF-Globe and Mail Black Business Journalism Fellowship CJF-CBC/Radio-Canada Black Journalism Fellowship CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship CJF-CTV News Black Journalism Fellowship Benefits All fellows receive a stipend for this period of $35,000, paid in instalments on the 15th and last day of every month.",
+        "type": "Fellowship",
+        "scope": "The CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship opportunity is available to Black Canadian women. applicants must be able to relocate",
+        "themes": [
+          "Gênero",
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-22",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
+        "apply": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -428,7 +435,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-12T07:51:55.050Z",
+        "checkedAt": "2026-12-12T10:12:53.995Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -478,7 +485,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "checkedAt": "2026-12-11T07:50:56.415Z",
+        "checkedAt": "2026-12-12T07:53:46.793Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -515,115 +522,6 @@
       "missingFields": [
         "org"
       ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "a38c26796d67c883d1b06da5657d39be917c7a24cf3473bbe510977403573025",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
-        "discoveryProviders": [
-          "Targeted public web search — Global South Opportunities"
-        ],
-        "pageTitle": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities",
-        "checkedAt": "2026-12-12T07:51:55.070Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-02-01",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships , a journalism funding programme supporting international reporting by journalists based in Chicago and the American Midwest. The fellowship offers financial assistance to journalists developing investigative and international reporting projects that explore global issues affecting local communities. The 2027 Richard C. Longworth Media Fellowships will award one or two grants ranging from $8,000 to $15,000 to support reporting projects examining international developments and their implications for Chicago and Midwestern audiences. The application deadline is February 1, 2027 . The programme seeks to strengthen international journalism, expand foreign reporting in regional news media, and help audiences understand how developments around the world influence their communities, economies, and everyday lives. About the Richard C. Longworth Media Fellowships The Richard C. Longworth Media Fellowships are administered by the Pulitzer Center and supported through a grant from The Clinton Family Fund. The initiative honours Richard C. Longworth, a former foreign correspondent for the Chicago Tribune who advocated for stronger international reporting in regional journalism. The fellowship responds to the declining availability of foreign correspondence in local and regional news organisations. As international developments increasingly influence local economies, politics, public policy, and communities, the programme seeks to restore meaningful connections between global events and regional audiences. Supported journalists are expected to produce timely, credible, and engaging international reporting that demonstrates why global developments matter to people living in Chicago and the broader Midwest. The fellowship provides an opportunity for journalists to pursue international reporting projects that might otherwise face financial limitations due to shrinking newsroom budgets. Fellowship Benefits and Funding The 2027 Richard C. Longworth Media Fellowships provide financial support for selected journalism projects. Successful applicants can receive: Fellowship grants ranging from $8,000 to $15,000. Funding for proposed international reporting projects. Financial support for reporting-related travel and logistical expenses. An opportunity to investigate international issues with direct relevance to Chicago and Midwestern communities. A platform for distributing international journalism through regional print, online, and broadcast media. The programme expects to award one or two fellowships, depending on the selection process and available funding. Applicants should prepare a realistic project budget demonstrating how the proposed grant will support the reporting process and contribute to the successful completion of the project. Eligibility Criteria The Richard C. Longworth Media Fellowships are designed for professional journalists based in Chicago or elsewhere in the American Midwest. Eligible applicants include: Print journalists working for newspapers, magazines, or other publications. Broadcast journalists working in radio or television. Online journalists producing digital news and reporting. Staff journalists employed by news organisations. Freelance journalists with established professional reporting experience. Applicants must propose international reporting projects involving field reporting from international locations. Projects should focus on timely global issues with clear relevance, significance, and interest to audiences in Chicago and other Midwestern communities. The fellowship is geographically focused and is not presented as a general international journalism grant open to journalists worldwide. Project Distribution and Publication Requirements Applicants must demonstrate that their proposed reporting project has a credible distribution plan through Chicago or other Midwestern news media. The fellowship expects resulting journalism to reach audiences through one or more of the following platforms: Print newspapers and magazines. Online news publications and digital media platforms. Radio and television broadcasting. Staff journalists should demonstrate editorial or producer interest in publishing or broadcasting their proposed work. Freelance journalists must provide evidence that their project has a realistic publication or broadcast pathway. Previous working relationships with relevant news outlets can strengthen the credibility of the distribution plan. Letters from editors or producers who have previously worked with the applicant and are interested in collaborating again are encouraged. Generic letters expressing a willingness to consider a future project are not recommended. Required Application Documents Applicants must submit a complete application containing the following materials: Project proposal: A summary describing the proposed international reporting project and its timeline, limited to 250 words. Preliminary budget: An estimated project budget with a basic breakdown of anticipated expenses. Distribution plan: A credible strategy for publishing or broadcasting the resulting journalism through Chicago or Midwestern media outlets. Published work samples: Three examples of previously published journalism, either print or broadcast. Professional references: Three professional references, provided as contact information or recommendation letters. Letters from interested editors or producers are encouraged. Curriculum vitae: A copy of the applicant’s CV outlining professional experience and qualifications. Applicants may submit a more detailed project description as an optional supplement. However, the fellowship emphasises that the 250-word project summary is the most important component of the application. How to Prepare a Competitive Application Journalists interested in the 2027 Richard C. Longworth Media Fellowships should develop a focused proposal that clearly demonstrates the importance of the proposed international reporting project. A competitive application should: Identify a significant international issue and explain its relevance to Chicago or Midwestern audiences. Present a clear reporting objective and realistic project timeline. Demonstrate the feasibility of conducting field reporting in the proposed international location. Provide a transparent and realistic budget covering travel, accommodation, transportation, meals, visas, and local reporting assistance. Establish a credible publication or broadcast plan with interested editors or producers. Include strong published work samples demonstrating reporting ability, professional experience, and journalistic quality. Applicants should ensure that their project summary communicates the reporting idea, its significance, and the intended outcome within the required 250-word limit. Application Deadline and Official Application Link The application deadline for the 2027 Richard C. Longworth Media Fellowships is February 1, 2027 . Eligible Chicago and Midwestern journalists, including staff and freelance reporters, are encouraged to prepare their applications and supporting documents before the deadline. VISIT OFFICIAL WEBSITE TO APPLY For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations Tags Chicago Journalism Fellowships Foreign Correspondence Fellowships Freelance Journalist Grants International Journalism Funding International Reporting Grants journalism funding opportunities Journalism Opportunities 2027 Journalism Project Funding Media Fellowships USA Midwest Journalists Grants Pulitzer Center Fellowships GSO Plug 2 Send an email 2 days ago 4 minutes read GSO Plug 2 G-Research Graduate Machine Learning Engineer 2027 in London, UK | Graduate Engineering Opportunity in Quantitative Finance G-Research Graduate Machine Learning Engineer 2027 in London, UK | Graduate Engineering Opportunity in Quantitative Finance EU Intra-Africa Academic Mobility Scheme 2026: €24.75 Million in Funding for African Universities and Academic Partnerships EU Intra-Africa Academic Mobility Scheme 2026: €24.75 Million in Funding for African Universities and Academic Partnerships Related Articles Dallas Fed PhD Dissertation Fellowship 2027 in the USA: Paid Research Opportunity for International Economics PhD Students – Apply for 4 Positions 11 hours ago Girls Who Consult 2027 Mentorship Program: Applications Open for Undergraduate Women 14 hours ago University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master’s and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants 14 hours ago ASEAN Future Catalyst Fellowship 2027: Fully Funded-Style Online International Fellowship for Young People Aged 16–35 17 hours ago . Enter your Email address Recent Posts University of Michigan Junior Professional Researcher Program 2027: Two-Year Paid Research Opportunity for Recent Graduates 9 hours ago Dallas Fed PhD Dissertation Fellowship 2027 in the USA: Paid Research Opportunity for International Economics PhD Students – Apply for 4 Positions 11 hours ago CIVICUS Is Hiring: Programme and Experience Design Coordinator for International Civil Society Week 2027 – Apply Before 22 December 13 hours ago Girls Who Consult 2027 Mentorship Program: Applications Open for Undergraduate Women 14 hours ago University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master’s and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants 14 hours ago By GSO Plug 2 University of Michigan Junior Professional Researcher Program 2027: Two-Year Paid Research Opportunity for Recent Graduates 9 hours ago Dallas Fed PhD Dissertation Fellowship 2027 in the USA: Paid Research Opportunity for International Economics PhD Students – Apply for 4 Positions 11 hours ago CIVICUS Is Hiring: Programme and Experience Design Coordinator for International Civil Society Week 2027 – Apply Before 22 December 13 hours ago Girls Who Consult 2027 Mentorship Program: Applications Open for Undergraduate Women 14 hours ago University of Manitoba Graduate Fellowship 2027 in Canada: Fully Funded Master’s and PhD Scholarships Worth Up to CAD $100,000 – Open to International Applicants 14 hours ago All (8001) Categories Jobs 5,873 fellowships 3,255 Scholarships 1,743 Internships 1,400 Funding 1,071 GSO 159 Opinion Articles 14 Facebook X LinkedIn WhatsApp Telegram Viber Back to top button Close Search for: Facebook X LinkedIn YouTube Instagram Telegram TikTok WhatsApp Close Search for Close Log In Forget? Remember me Log In",
-        "structuredData": [
-          {
-            "@type": [
-              "Person",
-              "Organization"
-            ],
-            "name": "Global South Opportunities"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Global South Opportunities",
-            "url": "https://www.globalsouthopportunities.com"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/12/pulitzer-1.jpg"
-          },
-          {
-            "@type": "WebPage",
-            "name": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities",
-            "url": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
-            "datePublished": "2026-12-10T04:44:11+00:00",
-            "dateModified": "2026-12-10T04:44:14+00:00"
-          },
-          {
-            "@type": "Person",
-            "name": "GSO Plug 2",
-            "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
-          },
-          {
-            "@type": "BlogPosting",
-            "name": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest",
-            "description": "The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships, a journalism funding programme supporting international",
-            "author": {
-              "name": "GSO Plug 2"
-            },
-            "datePublished": "2026-12-10T04:44:11+00:00",
-            "dateModified": "2026-12-10T04:44:14+00:00"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "Article",
-            "name": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists",
-            "description": "The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships, a journalism funding programme supporting international reporting by journalists based in Chicago and t",
-            "url": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Global South Opportunities"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "GSO Plug 2",
-              "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
-            },
-            "datePublished": "2026-12-10T04:44:11+00:00",
-            "dateModified": "2026-12-10T04:44:14+00:00"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "a38c26796d67c883d1b06da5657d39be917c7a24cf3473bbe510977403573025",
-        "org": "Global South Opportunities",
-        "title": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists",
-        "summary": "The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists - Global South Opportunities The Pulitzer Center has opened applications for the 2027 Richard C. Longworth Media Fellowships , a journalism funding programme supporting international reporting by journalists based in Chicago and the American Midwest.",
-        "type": "Fellowship",
-        "scope": "Criteria The Richard C",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-02-01",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/",
-        "apply": "https://www.globalsouthopportunities.com/2026/12/10/fellowship-351/"
-      },
-      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
