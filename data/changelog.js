@@ -492,13 +492,9 @@ window.RADAR_PARTS.changelog=[
     {
       "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
       "title": "BikeNetKit"
-    },
-    {
-      "id": "auto-aa91f4899886ba3e",
-      "title": "Platform Extractivism by Julian Posada"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: BikeNetKit; Platform Extractivism by Julian Posada."
+  "detail": "Ferramenta aprovada individualmente com documentação oficial e evidência editorial: BikeNetKit."
 }, 
 {
   "date": "2026-12-09",

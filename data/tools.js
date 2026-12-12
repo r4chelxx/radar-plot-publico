@@ -8,7 +8,7 @@ window.RADAR_PARTS.tools=[
   "linkCheckedAt": "2026-12-11",
   "linkCheckStatus": "ok",
   "desc": "Serviço independente para consultar sinais públicos relacionados a nomes de usuário, emails e endereços IP no navegador. Não é operado nem endossado pelo projeto SpiderFoot de código aberto; confira os resultados nas fontes originais."
-}, 
+},
 {
   "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
   "name": "BikeNetKit",
@@ -18,15 +18,7 @@ window.RADAR_PARTS.tools=[
   "linkCheckStatus": "ok",
   "desc": "Ferramentas Python livres e de código aberto para projetar infraestrutura de bicicletas bem conectadas, com visualizações interativas para cidades em todo o mundo."
 },
-{
-  "id": "auto-aa91f4899886ba3e",
-  "name": "Platform Extractivism by Julian Posada",
-  "kind": "Paper",
-  "url": "https://www.ucpress.edu/books/platform-extractivism/paper",
-  "linkCheckedAt": "2026-12-09",
-  "linkCheckStatus": "ok",
-  "desc": "A bolsa de estudos é uma ferramenta poderosa para mudar como as pessoas pensam, planejam e governam. Ao dar voz a mentes brilhantes e ideias ousadas, procuramos promover a compreensão e impulsionar a mudança progressiva."
-}, 
+
 {
   "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
   "name": "DNSlytics",
@@ -44,7 +36,7 @@ window.RADAR_PARTS.tools=[
   "linkCheckedAt": "2026-12-09",
   "linkCheckStatus": "ok",
   "desc": "Recebe links de canais, playlists ou vídeos do YouTube e mostra em um mapa os resultados que têm marcação geográfica. O mantenedor informa que a exportação foi removida."
-}, 
+},
 {
   "id": "auto-7f7d6e8f4b9df18b",
   "name": "Datasette Charts",
@@ -53,7 +45,7 @@ window.RADAR_PARTS.tools=[
   "linkCheckedAt": "2026-12-09",
   "linkCheckStatus": "ok",
   "desc": "Sugere gráficos para qualquer tabela de Datasette, visualização ou consulta SQL, e permite que você construa o seu próprio."
-}, 
+},
 {
   "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
   "name": "spaCy · Industrial-strength Natural Language Processing in Python",
@@ -62,7 +54,7 @@ window.RADAR_PARTS.tools=[
   "desc": "spaCy é uma biblioteca gratuita de código aberto para processamento de linguagem natural em Python. Possui NER, marcação POS, análise de dependência, vetores de palavras e muito mais.",
     "linkCheckedAt": "2026-12-08",
     "linkCheckStatus": "ok"
-}, 
+},
 {
   "id": "auto-200093c156771796",
   "name": "TouchDesigner",
