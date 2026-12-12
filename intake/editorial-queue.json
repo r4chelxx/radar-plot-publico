@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:12:59.435Z",
+  "updatedAt": "2026-12-12T10:15:19.784Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -67844,18 +67844,41 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: Columbia Daily Spectator (https://www.columbiaspectator.com). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-09T04:10:49.507Z",
+        "checkedAt": "2026-12-12T10:14:30.801Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTFGUFBnVGtScWdPMEhXMHdKYlFBQTB1NHFmZlNhNFFyMU5JZUR2QU42a2U1X0RpaUJhNnNnRHM2ZVRyOGtyQk1DSUg0YUZLemRQZks3UE5vMnJVWk9BTEFrbDJXV3dJZXlJOEV3NDVjQTdyRUF2aXppekxEUU53QkJNdXVPQzdranJYVjluQmVrenR6N21hYXVmODhpZWpEUHN2eHMzR0NUS3JXNHAxR0V6WDJBb3kyRkE?hl=en-US&gl=US&ceid=US:en",
+        "finalUrl": "https://www.columbiaspectator.com/news/2026/11/11/journalism-school-shuts-down-postgraduate-investigations-fellowship/",
         "contentType": "text/html; charset=utf-8",
-        "pageTitle": "Journalism School shuts down postgraduate investigations fellowship - Columbia Daily Spectator",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: Columbia Daily Spectator (https://www.columbiaspectator.com). The exact article URL was not resolved; this is not verification.",
+        "pageTitle": "Journalism School shuts down postgraduate investigations fellowship",
+        "pageDescription": "For years, a postgraduate fellowship at the Journalism School paid students a salary to investigate some of the world’s biggest problems and publish them in prestigious newspapers.",
+        "evidenceText": "Journalism School shuts down postgraduate investigations fellowship News | Academics Journalism School shuts down postgraduate investigations fellowship The Journalism School shut down the fellowship amid worries that its development office was stretched too thin to raise money for the program. By Zohar Ford / Senior Staff Photographer The shutdown comes as the Journalism School weathers deep financial challenges. By Spencer Davis and Light Dohrn • November 11, 2026 at 5:47 AM Share Write with us: Submit an op-ed > Have a tip? Send it to us here > More In News Student Life Over 70 demonstrators rally outside Amsterdam gate, protest board of trustees BY Ushoshi Das, Franka Etkin, Simon Leton, and Celine Chien · DEC 11 Student Life Student library advisory committee plans to ease overcrowding at Butler Library as University expands BY Yadira Ros · DEC 11 Academics Barnard to eliminate P.E. requirement beginning fall 2027 BY Mutashma Shaaf · DEC 11 Student Life 5 students arrested after around 180 demonstrators form human chain to protest Columbia’s closed gates BY Franka Etkin, Ushoshi Das, and Theresa Cullen · DEC 10 Editor's Picks Politics Out-of-state donors funneled money into congressional and state races in West Harlem BY Katharine Lee and Sita Vemuri · NOV 7 Administration Mnookin confronts campus access, Trump administration, transparency in first Spectator interview BY Manuela Moreyra, Spencer Davis, and Emily Pickering · SEP 14 Academics Columbia to expand Middle East coursework with fall rollout of SIPA undergraduate major, confidential proposals show BY Matt Luo and Celine Chien · JUL 7 Administration A dental school administrator helped Epstein’s girlfriend get into Columbia twice. As others depart, he remains. BY Ushoshi Das · MAY 1 Student Life Shrouded in secrecy, Columbia scales back undergraduate expansion plans as backlash mounts BY Matt Luo · MAR 7 Spectator announces 150th managing board BY Shea Vance, Heather Chen, and Albert Tsai · DEC 10, 2025",
         "structuredData": [],
+        "structuredEvidence": {
+          "url": "https://www.columbiaspectator.com/news/2026/11/11/journalism-school-shuts-down-postgraduate-investigations-fellowship/",
+          "title": "Journalism School shuts down postgraduate investigations fellowship",
+          "description": "For years, a postgraduate fellowship at the Journalism School paid students a salary to investigate some of the world’s biggest problems and publish them in prestigious newspapers.",
+          "organization": "Columbia Daily Spectator",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTFGUFBnVGtScWdPMEhXMHdKYlFBQTB1NHFmZlNhNFFyMU5JZUR2QU42a2U1X0RpaUJhNnNnRHM2ZVRyOGtyQk1DSUg0YUZLemRQZks3UE5vMnJVWk9BTEFrbDJXV3dJZXlJOEV3NDVjQTdyRUF2aXppekxEUU53QkJNdXVPQzdranJYVjluQmVrenR6N21hYXVmODhpZWpEUHN2eHMzR0NUS3JXNHAxR0V6WDJBb3kyRkE",
+          "primaryUrl": "https://www.columbiaspectator.com/news/2026/11/11/journalism-school-shuts-down-postgraduate-investigations-fellowship/",
+          "primaryFinalUrl": "https://www.columbiaspectator.com/news/2026/11/11/journalism-school-shuts-down-postgraduate-investigations-fellowship/",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-11-11T18:42:47.746Z",
       "lastSeen": "2026-12-12T10:12:59.014Z",
@@ -81614,7 +81637,7 @@
       "sourceEvidence": "",
       "verificationStatus": "official-program-source",
       "audit": {
-        "checkedAt": "2026-12-12T07:53:47.355Z",
+        "checkedAt": "2026-12-12T10:14:30.642Z",
         "httpStatus": 200,
         "finalUrl": "https://oneworldmedia.org.uk/latest/5-reasons-to-apply-to-the-one-world-media-fellowship/",
         "contentType": "text/html; charset=UTF-8",
@@ -86171,18 +86194,107 @@
       "sourceEvidence": "",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T00:56:25.060Z",
+        "checkedAt": "2026-12-12T10:14:30.331Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnpDZW0zRWdOVnRFbnVlQ2xKcGdfUnJ5NnczR05MMW5oaEVsUzZaZkxHdWpMTkpDZmg2YkFaWEFhQXNxR2tPbnJyWEdFY3lzZmlRclFLOWtuQVEwZnBueURrQWR3UkF0TC1ucXFtUGVsdWdqQjY4VEs3YTZJckk5M1F3VklxQXJKRDN5UFQ2dTAyX3hQZF84c3RpUm9IdlJqSENpTEptWjNHWTZX?hl=en-US&gl=US&ceid=US:en",
-        "contentType": "text/html; charset=utf-8",
-        "pageTitle": "DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) - Opportunities For Africans",
-        "pageDescription": "",
-        "evidenceText": "",
-        "structuredData": [],
+        "finalUrl": "https://www.opportunitiesforafricans.com/dw-akademie-fellowship-for-investigative-journalism-in-east-africa/",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) | Opportunities For Africans",
+        "pageDescription": "Application Deadline: May 12, 2024 The DW Akademie investigative fellowship program aims to support the research and reporting project on digital challenges as well as on concrete solution-based approaches, and…",
+        "evidenceText": "DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) | Opportunities For Africans Home Call for Applications Scholarships Fellowships Internships Contests Contact Us Home » Fellowships » DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) Fellowships DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) by OFA April 24, 2024 written by OFA April 24, 2024 0 comments 0 Facebook Twitter Linkedin Whatsapp Email 4.5K Application Deadline: May 12, 2024 The DW Akademie investigative fellowship program aims to support the research and reporting project on digital challenges as well as on concrete solution-based approaches, and therefore offers financial support for implementing relevant in-depth stories. Journalists will have the opportunity to learn more about current digital threats and foster professional media networks in the East African region with reporters, editors, data experts and scientists pursuing similar thematic projects. Applicant Profile The applicant should have proven qualification as an investigative journalist, in-depth knowledge of publishing about digital threats and at least five years of professional experience as a media practitioner. Furthermore, he/she should have excellent analytical skills, mastering attention to detail and have effective communication skills, both written and oral. He/she should be willing to work closely together with the mentor and speak fluent English. In addition, the applicant should have a valid passport and can travel to Kenya. Travel and accommodation costs will be covered by DW Akademie. Program Details 15 investigative journalists from East African countries (including Kenya, Uganda, Tanzania, Ethiopia, Somalia, Sudan, South Sudan), and journalists from the region living in exile in East African countries, will be selected from applicants who offer the best pitches for an in-depth journalistic media product on digital threats. After the selection process has been finalized, the research fellows will be invited to the kick-off event in Nairobi/Kenya at the end of June 2024. The duration of the fellowship will be from July to middle of November 2024. In total, each fellow will receive 4.000 EUR for producing one investigative story by the end of the scholarship period. The fellows will publish the stories in the media they work for. Throughout the programme, mentors will guide them during the planning -, research – and production phase of their media work. In addition, they will have access to the knowledge and the analyses of social media data provided by a group of digital experts who belong to an interdisciplinary network on combating disinformation in East Africa. All research fellows are invited to the online closing event in November 2024. Some of the final in-depth stories will be published in Deutsche Welle channels for international exposure. Application Procedure  Qualified candidates are kindly requested to submit:  (1) ONE PDF file with: (a) up-to-date Curriculum Vitae , and  (b) motivation letter (max. 500 words), and  (c) one reference letter, and  (2) completed online survey , incl. story pitch and links to selected investigative work samples , see link here: https://forms.office.com/e/0BpR0vqemF?origin=lprLink.  DW Akademie promotes diversity and equal opportunities. We strive for gender parity and particularly encourage women to apply.  Applications should be addressed to Almuth Schellpeper at the following email address: [email protected] with the subject line “Fellowship ”.  The submission deadline is 12 May 2024. Only complete applications will be considered.  For More Information: Visit the Official Webpage of the DW Akademie Fellowship for Investigative Journalism 0 Facebook Twitter Linkedin Whatsapp Email OFA Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected] previous post The University of Gondar Mastercard Foundation Graduate Scholars Program (MCFSP) 2024/2025 for young East Africans (Fully Funded) next post Sterling Bank OneWoman Mentorship Program 2024 for Professional Women. You may also like Kofi Annan Global Health Leadership Programme 2021 for emerging public... November 23, 2020 ARNOVA/AROCSA 2020 NGO Leadership Transition Fellowship Program (LTFP) In Africa... February 23, 2020 Institute for the Study of Human Rights (ISHR) Alliance for... December 4, 2017 One Young World Art Fellowship 2019 (Fully Funded to OYW... June 27, 2019 The MIT Kuo Sharper Center for Prosperity and Entrepreneurship Foundry... June 19, 2025 Africa-CDC/Kofi Annan Fellowship in Global Health Leadership Programme 2022 for... November 17, 2021 German Chancellor Fellowship Programme 2023 for emerging Leaders (Fully Funded... April 3, 2023 Google Africa PhD Fellowship Program 2023 for African Graduate Students... March 13, 2023 The Barbro Klein Fellowship Programme 2022/2023 for senior and early-career... June 4, 2021 The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers... December 7, 2026 Leave a Comment Save my name, email, and website in this browser for the next time I comment. Δ This site uses Akismet to reduce spam. Learn how your comment data is processed. Keep in touch Facebook Twitter Linkedin Instagram Email Search Search Follow Us on Facebook Follow Us on Facebook Categories Call for Applications (8,422) Scholarships (4,202) Fellowships (3,765) Internships (3,168) Contests (2,506) South Africa (2,250) Nigeria (2,177) Kenya (1,085) Ghana (725) Uganda (657) Read also x Kwame Karikari Fact-Checking and Research Fellowship... April 26, 2021 Iso Lomso Fellowships 2026 for Early... January 13, 2026 Camargo Foundation Core Fellowship Program 2018/2019... July 11, 2017 We use cookies on this site to enhance your user experience. By clicking any link on this page you are giving your consent for us to set cookies. Accept More Info Privacy & Cookies Policy",
+        "structuredData": [
+          {
+            "@type": "Article",
+            "author": {
+              "name": "OFA"
+            },
+            "datePublished": "2024-04-24T02:48:00+00:00",
+            "dateModified": "2024-04-24T14:48:57+00:00"
+          },
+          {
+            "@type": "WebPage",
+            "name": "DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) | Opportunities For Africans",
+            "url": "https://www.opportunitiesforafricans.com/dw-akademie-fellowship-for-investigative-journalism-in-east-africa/",
+            "datePublished": "2024-04-24T02:48:00+00:00",
+            "dateModified": "2024-04-24T14:48:57+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://www.opportunitiesforafricans.com/wp-content/uploads/2014/02/dw-akademie.jpg",
+            "contentUrl": "https://www.opportunitiesforafricans.com/wp-content/uploads/2014/02/dw-akademie.jpg"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunities For Africans",
+            "description": "Connecting Africans to the Latest Life Changing Opportunities",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Opportunities For Africans",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "Person",
+            "name": "OFA",
+            "description": "Connecting Africans to the latest life changing Opportunities around the Globe. opportunitiesforafricans@gmail.com | info@opportunitiesforafricans.com",
+            "url": "https://www.opportunitiesforafricans.com/author/ofa/"
+          },
+          {
+            "@type": "organization",
+            "name": "Opportunities For Africans",
+            "description": "Connecting Africans to the Latest Life Changing Opportunities",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunities For Africans",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "BlogPosting",
+            "description": "Application Deadline: May 12, 2024 The DW Akademie investigative fellowship program aims to support the research and reporting project on digital challenges as well as on concrete solution-based approaches, and&hellip;",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Opportunities For Africans"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "OFA",
+              "url": "https://www.opportunitiesforafricans.com/author/ofa/"
+            },
+            "datePublished": "2024-04-24T03:48:00+01:00"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://www.opportunitiesforafricans.com/dw-akademie-fellowship-for-investigative-journalism-in-east-africa/",
+          "title": "DW Akademie Fellowship for Investigative Journalism in East Africa (4.000 EUR grant) | Opportunities For Africans",
+          "description": "Application Deadline: May 12, 2024 The DW Akademie investigative fellowship program aims to support the research and reporting project on digital challenges as well as on concrete solution-based approaches, and…",
+          "organization": "",
+          "deadline": "2024-05-12",
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": "encerrada"
+        },
         "tabularData": [],
         "resourceLinks": [],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnpDZW0zRWdOVnRFbnVlQ2xKcGdfUnJ5NnczR05MMW5oaEVsUzZaZkxHdWpMTkpDZmg2YkFaWEFhQXNxR2tPbnJyWEdFY3lzZmlRclFLOWtuQVEwZnBueURrQWR3UkF0TC1ucXFtUGVsdWdqQjY4VEs3YTZJckk5M1F3VklxQXJKRDN5UFQ2dTAyX3hQZF84c3RpUm9IdlJqSENpTEptWjNHWTZX",
+          "primaryUrl": "https://www.opportunitiesforafricans.com/dw-akademie-fellowship-for-investigative-journalism-in-east-africa/",
+          "primaryFinalUrl": "https://www.opportunitiesforafricans.com/dw-akademie-fellowship-for-investigative-journalism-in-east-africa/",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-11-27T19:59:03.372Z",
       "lastSeen": "2026-12-01T09:00:48.309Z",
@@ -89031,18 +89143,50 @@
       "sourceEvidence": "Google News RSS discovery only; publisher-listed source: European External Action Service (EEAS) (https://www.eeas.europa.eu). The exact article URL was not resolved; this is not verification.",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-03T02:15:35.285Z",
+        "checkedAt": "2026-12-12T10:14:30.937Z",
         "httpStatus": 200,
-        "finalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnFPSzRreUJqV3hIUFZFNEhhZHBPcjJrSkJzeWdleGlyeEEzeEQydndiXzZ0YlVBVUdJTGxobElvdmx0RXNrRXpqOVpfcGZELWFPZXg4cXNhNE9yTFRkSjZ6LVI3QW1SaTBhb3RvQnh0cXI4a3ZfUHM1QzVTTDdaME51M1VEdDZMQnAzUmkwaU1kMEhHbG1QbV94TWhfSVFSYThfbXRxUnhrRTQ?hl=en-US&gl=US&ceid=US:en",
+        "finalUrl": "https://www.eeas.europa.eu/delegations/lesotho/third-au-media-fellowship-are-officially-open-submissions_en",
         "contentType": "text/html; charset=utf-8",
-        "pageTitle": "The Third AU Media Fellowship are officially OPEN for submissions - European External Action Service (EEAS)",
-        "pageDescription": "",
-        "evidenceText": "Google News RSS discovery only; publisher-listed source: European External Action Service (EEAS) (https://www.eeas.europa.eu). The exact article URL was not resolved; this is not verification.",
+        "pageTitle": "The Third AU Media Fellowship are officially OPEN for submissions",
+        "pageDescription": "The third AU Media Fellowship is officially OPEN! The Fellowship empowers African journalists and content creators to lead the narrative, ensuring Africa's true voices, hopes, and realities shine through. Apply by 14 August 2025.",
+        "evidenceText": "The Third AU Media Fellowship are officially OPEN for submissions | EEAS Skip to main content PRINT The Third AU Media Fellowship are officially OPEN for submissions 22.07.2025 Press and information team of the Delegation to LESOTHO The third AU Media Fellowship is officially OPEN!  The Fellowship empowers African journalists and content creators to lead the narrative, ensuring Africa's true voices, hopes, and realities shine through.  Apply by 14 August 2025 . © EU Delegation to African Union, 2025   Applications for the AU Media Fellowship are now officially open.  The Fellowship empowers African journalists and content creators to lead the narrative, ensuring Africa's true voices, hopes, and realities shine through. You'll gain training, practical exposure, and unparalleled professional development, all thanks to the support of the EU Delegation to the African Union, the German Government (via GIZ), and UNESCO. It's open to all African journalists and creators including bloggers, podcasters, and digital creators, especially those with newsroom experience. Thematic Tracks include: Economic Development & Regional Integration Emerging Economic Sectors (Sports & Creative Industries) Agricultural Development & Environment Management Promoting Good Governance Promoting Africa’s Public Health Systems (5 fellows sponsored by Africa CDC) Infrastructure, Technology & Digital Innovation APPLY HERE by 14 August 2025 to tell Africa's story. For more information and for updates, follow us on Facebook @EUinLesotho , X (former Twitter) @EUinLesotho and LinkedIn . Media contact Mookho Makhetha Press & Information Officer, European Union Delegation to Lesotho Tel: +266 22272200, Email: Mookho.MAKHETHA@eeas.europa.eu MORE STORIES STORY Ukraine's Independence Day - 24 August 2026 24.08.2026 STORY From ballots to reform: the EU's election work in Lesotho 19.08.2026 STORY 2025 Annual Report on Human Rights and Democracy in the World 12.08.2026 STORY EU partnership brings community care closer to Lesotho’s rural areas 29.07.2026 STORY Applications for the France-South Africa scholarship are now open 27.07.2026 See more",
         "structuredData": [],
+        "structuredEvidence": {
+          "url": "https://www.eeas.europa.eu/delegations/lesotho/third-au-media-fellowship-are-officially-open-submissions_en",
+          "title": "The Third AU Media Fellowship are officially OPEN for submissions",
+          "description": "The third AU Media Fellowship is officially OPEN! The Fellowship empowers African journalists and content creators to lead the narrative, ensuring Africa's true voices, hopes, and realities shine through. Apply by 14 August 2025.",
+          "organization": "EEAS",
+          "deadline": "2025-08-14",
+          "eligibility": "open to all African journalists and creators including bloggers, podcasters, and digital creators, especially those with newsroom experience",
+          "eligibilityExplicit": true,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": "encerrada"
+        },
         "tabularData": [],
-        "resourceLinks": [],
+        "resourceLinks": [
+          {
+            "url": "https://international-partnerships.ec.europa.eu/document/download/e6c7b8f5-e3e6-4458-ae7e-9cc313a338b8_en?filename=Communicating%20and%20raising%20EU%20visibility%20-%20Guidance%20for%20external%20actions%20-%20July%202022_0.pdf",
+            "label": "Communication and Visibility Guidance for EU External Actions - 2022"
+          },
+          {
+            "url": "https://european-union.europa.eu/principles-countries-history/symbols/european-flag_en#download",
+            "label": "Download the EU emblem"
+          }
+        ],
+        "sourceResolution": {
+          "discoveryUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnFPSzRreUJqV3hIUFZFNEhhZHBPcjJrSkJzeWdleGlyeEEzeEQydndiXzZ0YlVBVUdJTGxobElvdmx0RXNrRXpqOVpfcGZELWFPZXg4cXNhNE9yTFRkSjZ6LVI3QW1SaTBhb3RvQnh0cXI4a3ZfUHM1QzVTTDdaME51M1VEdDZMQnAzUmkwaU1kMEhHbG1QbV94TWhfSVFSYThfbXRxUnhrRTQ",
+          "primaryUrl": "https://www.eeas.europa.eu/delegations/lesotho/third-au-media-fellowship-are-officially-open-submissions_en",
+          "primaryFinalUrl": "https://www.eeas.europa.eu/delegations/lesotho/third-au-media-fellowship-are-officially-open-submissions_en",
+          "kind": "google-news-url-resolution"
+        },
+        "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-03T00:56:24.674Z",
       "lastSeen": "2026-12-06T01:02:51.601Z",
@@ -129664,7 +129808,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.150Z",
+        "checkedAt": "2026-12-12T10:14:31.427Z",
         "httpStatus": 200,
         "finalUrl": "https://www.cjr.org/feature/how-to-develop-ai-guidelines-newsroom-leaders-policy-experts-rules-journalists.php",
         "contentType": "text/html; charset=UTF-8",
@@ -136210,7 +136354,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.503Z",
+        "checkedAt": "2026-12-12T10:14:30.183Z",
         "httpStatus": 200,
         "finalUrl": "https://www.poynter.org/member/tom-huang/",
         "contentType": "text/html; charset=UTF-8",
@@ -142312,7 +142456,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:54.911Z",
+        "checkedAt": "2026-12-12T10:14:31.089Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/privacidade/",
         "contentType": "text/html; charset=utf-8",
@@ -142516,13 +142660,13 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.132Z",
+        "checkedAt": "2026-12-12T10:14:33.542Z",
         "httpStatus": 200,
         "finalUrl": "https://g1.globo.com/tecnologia/noticia/2026/08/11/eca-digital-redes-sociais-deverao-abrir-dados-sobre-denuncias-de-violacoes-contra-menores.ghtml",
         "contentType": "text/html; charset=UTF-8",
         "pageTitle": "Redes sociais deverão abrir dados sobre violações contra menores",
         "pageDescription": "Lei exige que plataformas com mais de 1 milhão de usuários menores de 18 anos apresentem, a cada semestre, relatórios de transparência sobre proteção de crianças e adolescentes.",
-        "evidenceText": "Redes sociais deverão abrir dados sobre violações contra menores | G1 ECA Digital: redes sociais deverão abrir dados sobre denúncias de violações contra menores Lei exige que plataformas com mais de 1 milhão de usuários menores de 18 anos apresentem, a cada semestre, relatórios de transparência sobre proteção de crianças e adolescentes. Por Victor Hugo Silva , g1 — São Paulo 11/08/2026 07h36 Atualizado 11/08/2026 Adicionar a Fontes Preferidas Plataformas com mais de 1 milhão de usuários menores de idade devem publicar relatórios de transparência até 17 de setembro sobre a proteção desse público. A medida atende ao Estatuto Digital da Criança e do Adolescente, conhecido como Lei Felca. Os documentos detalharão canais de denúncias, notificações recebidas e decisões tomadas. A Agência Nacional de Proteção de Dados analisará os materiais. O órgão usará as informações para definir futuras regulamentações e monitorar a aplicação da lei. O 1º relatório terá dados do 1º semestre de 2026 e deve ser publicado até 17 de setembro. Os seguintes coincidirão com os semestres civis. 1 de 1\rJovem usa o celular em Sidney, na Austrália; país aprovou lei que proíbe acesso de menores de 16 anos às redes sociais — Foto: Hollie Adams/Reuters Jovem usa o celular em Sidney, na Austrália; país aprovou lei que proíbe acesso de menores de 16 anos às redes sociais — Foto: Hollie Adams/Reuters Adicione o g1 como Fonte Preferida no Google Adicionar Plataformas com mais de 1 milhão de crianças e adolescentes como usuários deverão publicar até 17 de setembro relatórios de transparência para informar o que fazem para proteger menores de idade em seus serviços , conforme despacho da Agência Nacional de Proteção de Dados (ANPD) publicado no Diário Oficial da União (DOU) nesta terça-feira (11). Estes serão os primeiros de uma série de relatórios que deverão ser divulgados a cada semestre no site das empresas. A publicação é exigida pelo Estatuto Digital da Criança e do Adolescente (ECA Digital) , lei que completa um ano da publicação também em 17 de setembro. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 O ECA Digital também ficou conhecido como Lei Felca porque a aprovação aconteceu depois da publicação de vídeo viral que tratou da adultização . A lei determina que plataformas devem apresentar nos relatórios quais são os canais para receber denúncias de infrações contra menores de idade, quantas notificações receberam e quais foram as decisões tomadas. Entenda nova regra que exige confirmação de idade de usuários por sites e aplicativos As empresas também deverão informar quais medidas tomaram para identificar atos ilícitos e contas infantis em seus serviços, bem como quais melhorias fizeram com foco na proteção dos mais jovens. O documento deverá detalhar ainda os métodos usados para chegar aos dados divulgados. Os materiais serão analisados pela Agência Nacional de Proteção de Dados (ANPD), responsável por monitorar a aplicação e regulamentar trechos da lei de proteção online de crianças e adolescentes. Segundo a ANPD, os relatórios funcionarão como uma prestação de contas à sociedade e ao poder público sobre as ações tomadas por cada serviço . Com os relatórios, o órgão espera ter mais informações sobre as práticas de mercado com canais de denúncia, moderação de conteúdo, identificação de contas infantis e gestão de riscos, o que deverá ajudar a definir futuras regulamentações do ECA Digital. Para o primeiro relatório, o período de referência será de 1º de janeiro a 30 de junho de 2026 . Como as obrigações previstas no ECA Digital só entraram em vigor em 17 de março, porém, empresas que não tiverem informações relativas a janeiro e fevereiro poderão limitar o documento ao período de 17 de março a 30 de junho. Independentemente do período considerado, o primeiro relatório deverá ser publicado até 17 de setembro. A partir do segundo relatório, os períodos passarão a coincidir com os semestres civis: de 1º de janeiro a 30 de junho, com publicação até 1º de agosto; de 1º de julho a 31 de dezembro, com publicação até 1º de fevereiro do ano seguinte. A ANPD também recomendou que as plataformas obrigadas enviem uma cópia do relatório ao órgão no momento em que o documento for publicado em seus sites. Resumo do dia De segunda a sábado, as notícias que você não pode perder diretamente no seu e-mail. Inscreva-se e receba a newsletter Para se inscrever, entre ou crie uma conta Globo gratuita. Ops! Ok Veja também Em alta na Jornalismo 5 sobreviventes de naufrágio no RS estão com rabdomiólise, diz diretor de hospital Rio Grande do Sul · g1 Esporte Flamengo contrata o técnico Joaquín Papa e o coordenador Eduardo Barroca Flamengo · ge Entretenimento Susana Werner mostra evolução corporal após um mês sem doce: 'Projeto 50 com saúde' Famosos · gshow Encontre mais assuntos Mais do G1 MDB pode ganhar dois cargos-chave no governo Lula e desagradar PT; entenda Há 3 horas Política Natuza Nery: Kassab aceita convite de Lula para ser novo ministro das Cidades Há 3 horas Governadores eleitos indicam familiares para cargos enquanto STF discute nepotismo Há 3 horas Política Tensão entre países Ação militar dos EUA em Cuba aguarda aprovação de Trump, diz revista Há 9 horas Mundo Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal Há 9 horas Fim da escala 6x1 PGR vê prazo insuficiente e pede ao STF que adie o início da escala 5x2 Há 3 horas Política Portaria define regras para manter salários e compensar folgas Há 3 horas Exclusivo g1 PF acha bactérias e fungos em canetas emagrecedoras do Paraguai Há 49 minutos Saúde Saúde do coração Nova diretriz médica alerta: vinho não protege e maconha eleva risco cardíaco Há 37 minutos Saúde Projeto aprovado no Rio Taxa de turismo: veja como cidades do Brasil e do mundo cobram visitantes Há 4 minutos Rio de Janeiro Copacabana lidera registros de roubos e furtos na orla Há 4 minutos Preço dos alimentos Ceia de Natal fica mais cara, mas carne de porco e azeite ajudam a aliviar a conta Há 10 horas Jornal Nacional Mostrar mais",
+        "evidenceText": "Redes sociais deverão abrir dados sobre violações contra menores | G1 ECA Digital: redes sociais deverão abrir dados sobre denúncias de violações contra menores Lei exige que plataformas com mais de 1 milhão de usuários menores de 18 anos apresentem, a cada semestre, relatórios de transparência sobre proteção de crianças e adolescentes. Por Victor Hugo Silva , g1 — São Paulo 11/08/2026 07h36 Atualizado 11/08/2026 Adicionar a Fontes Preferidas Plataformas com mais de 1 milhão de usuários menores de idade devem publicar relatórios de transparência até 17 de setembro sobre a proteção desse público. A medida atende ao Estatuto Digital da Criança e do Adolescente, conhecido como Lei Felca. Os documentos detalharão canais de denúncias, notificações recebidas e decisões tomadas. A Agência Nacional de Proteção de Dados analisará os materiais. O órgão usará as informações para definir futuras regulamentações e monitorar a aplicação da lei. O 1º relatório terá dados do 1º semestre de 2026 e deve ser publicado até 17 de setembro. Os seguintes coincidirão com os semestres civis. 1 de 1\rJovem usa o celular em Sidney, na Austrália; país aprovou lei que proíbe acesso de menores de 16 anos às redes sociais — Foto: Hollie Adams/Reuters Jovem usa o celular em Sidney, na Austrália; país aprovou lei que proíbe acesso de menores de 16 anos às redes sociais — Foto: Hollie Adams/Reuters Adicione o g1 como Fonte Preferida no Google Adicionar Plataformas com mais de 1 milhão de crianças e adolescentes como usuários deverão publicar até 17 de setembro relatórios de transparência para informar o que fazem para proteger menores de idade em seus serviços , conforme despacho da Agência Nacional de Proteção de Dados (ANPD) publicado no Diário Oficial da União (DOU) nesta terça-feira (11). Estes serão os primeiros de uma série de relatórios que deverão ser divulgados a cada semestre no site das empresas. A publicação é exigida pelo Estatuto Digital da Criança e do Adolescente (ECA Digital) , lei que completa um ano da publicação também em 17 de setembro. 🗒️ Tem alguma sugestão de reportagem? Envie para o g1 O ECA Digital também ficou conhecido como Lei Felca porque a aprovação aconteceu depois da publicação de vídeo viral que tratou da adultização . A lei determina que plataformas devem apresentar nos relatórios quais são os canais para receber denúncias de infrações contra menores de idade, quantas notificações receberam e quais foram as decisões tomadas. Entenda nova regra que exige confirmação de idade de usuários por sites e aplicativos As empresas também deverão informar quais medidas tomaram para identificar atos ilícitos e contas infantis em seus serviços, bem como quais melhorias fizeram com foco na proteção dos mais jovens. O documento deverá detalhar ainda os métodos usados para chegar aos dados divulgados. Os materiais serão analisados pela Agência Nacional de Proteção de Dados (ANPD), responsável por monitorar a aplicação e regulamentar trechos da lei de proteção online de crianças e adolescentes. Segundo a ANPD, os relatórios funcionarão como uma prestação de contas à sociedade e ao poder público sobre as ações tomadas por cada serviço . Com os relatórios, o órgão espera ter mais informações sobre as práticas de mercado com canais de denúncia, moderação de conteúdo, identificação de contas infantis e gestão de riscos, o que deverá ajudar a definir futuras regulamentações do ECA Digital. Para o primeiro relatório, o período de referência será de 1º de janeiro a 30 de junho de 2026 . Como as obrigações previstas no ECA Digital só entraram em vigor em 17 de março, porém, empresas que não tiverem informações relativas a janeiro e fevereiro poderão limitar o documento ao período de 17 de março a 30 de junho. Independentemente do período considerado, o primeiro relatório deverá ser publicado até 17 de setembro. A partir do segundo relatório, os períodos passarão a coincidir com os semestres civis: de 1º de janeiro a 30 de junho, com publicação até 1º de agosto; de 1º de julho a 31 de dezembro, com publicação até 1º de fevereiro do ano seguinte. A ANPD também recomendou que as plataformas obrigadas enviem uma cópia do relatório ao órgão no momento em que o documento for publicado em seus sites. Resumo do dia De segunda a sábado, as notícias que você não pode perder diretamente no seu e-mail. Inscreva-se e receba a newsletter Para se inscrever, entre ou crie uma conta Globo gratuita. Ops! Ok Veja também Em alta na Jornalismo 5 sobreviventes de naufrágio no RS estão com rabdomiólise, diz diretor de hospital Rio Grande do Sul · g1 Esporte Boston Celtics vence San Antonio Spurs e conquista a Copa da NBA pela 1ª vez NBA · ge Entretenimento Grávida, Renata Saldanha vai até o chão ao som de 'Bate Coxa' em sua despedida de solteira Depois do BBB · gshow Encontre mais assuntos Mais do G1 MDB pode ganhar dois cargos-chave no governo Lula e desagradar PT; entenda Há 3 horas Política Natuza Nery: Kassab aceita convite de Lula para ser novo ministro das Cidades Há 3 horas Governadores eleitos indicam familiares para cargos enquanto STF discute nepotismo Há 3 horas Política Tensão entre países Ação militar dos EUA em Cuba aguarda aprovação de Trump, diz revista Há 9 horas Mundo Governo Trump pressiona líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal Há 9 horas Fim da escala 6x1 PGR vê prazo insuficiente e pede ao STF que adie o início da escala 5x2 Há 3 horas Política Portaria define regras para manter salários e compensar folgas Há 3 horas Exclusivo g1 PF acha bactérias e fungos em canetas emagrecedoras do Paraguai Há 51 minutos Saúde Saúde do coração Nova diretriz médica alerta: vinho não protege e maconha eleva risco cardíaco Há 38 minutos Saúde Projeto aprovado no Rio Taxa de turismo: veja como cidades do Brasil e do mundo cobram visitantes Há 5 minutos Rio de Janeiro Copacabana lidera registros de roubos e furtos na orla Há 5 minutos Preço dos alimentos Ceia de Natal fica mais cara, mas carne de porco e azeite ajudam a aliviar a conta Há 10 horas Jornal Nacional Mostrar mais",
         "structuredData": [
           {
             "@type": "Organization",
@@ -142585,7 +142729,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.310Z",
+        "checkedAt": "2026-12-12T10:14:31.530Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/linhafina/2026/08/13/a-seguranca-de-criancas-vale-mais-do-que-sua-opiniao/?ref=despacho-nuclear-newsletter&attribution_id=6a7e3754fc70700001dab557&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -142698,7 +142842,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:54.946Z",
+        "checkedAt": "2026-12-12T10:14:30.846Z",
         "httpStatus": 200,
         "finalUrl": "https://www.jstor.org/stable/10.7591/j.ctvj7wkpfa",
         "contentType": "text/html; charset=utf-8",
@@ -142865,7 +143009,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.665Z",
+        "checkedAt": "2026-12-12T10:14:32.164Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/garimpo/sorrizo-ronaldo/?gift=shA801XMv9ORNgPwVbhCCRrxBn-lo002&ref=despacho-nuclear-newsletter&attribution_id=6a7c801ffc70700001d93a8c&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -143026,7 +143170,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.933Z",
+        "checkedAt": "2026-12-12T10:14:32.358Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/institucional/2026/08/13/monitora-2026-projeto-amplia-monitoramento-de-plataformas-nas-eleicoes-com-nova-metodologia/?ref=despacho-nuclear-newsletter&attribution_id=6a7e139dfc70700001da697b&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -143187,7 +143331,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:53.928Z",
+        "checkedAt": "2026-12-12T10:14:30.342Z",
         "httpStatus": 200,
         "finalUrl": "https://www.rtdna.org/2026-national-edward-r-murrow-award-winners",
         "contentType": "text/html; charset=utf-8",
@@ -143242,7 +143386,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.223Z",
+        "checkedAt": "2026-12-12T10:14:31.365Z",
         "httpStatus": 200,
         "finalUrl": "https://epoch.ai/MirrorCode",
         "contentType": "text/html",
@@ -143603,7 +143747,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.923Z",
+        "checkedAt": "2026-12-12T10:14:31.896Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/?ref=despacho-nuclear-newsletter&attribution_id=6a7c838efc70700001d93ad7&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -143683,7 +143827,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.104Z",
+        "checkedAt": "2026-12-12T10:14:31.652Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/appetrecho/2026/08/13/ferramentaria-gourmet-13/?ref=despacho-nuclear-newsletter&attribution_id=6a7e3754fc70700001dab557&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -143972,7 +144116,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.674Z",
+        "checkedAt": "2026-12-12T10:14:31.751Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/institucional/2026/08/13/monitora-2026-projeto-amplia-monitoramento-de-plataformas-nas-eleicoes-com-nova-metodologia/?ref=despacho-nuclear-newsletter&attribution_id=6a7e139dfc70700001da697b&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -144493,7 +144637,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.940Z",
+        "checkedAt": "2026-12-12T10:14:31.918Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/linhafina/2026/08/13/a-seguranca-de-criancas-vale-mais-do-que-sua-opiniao/",
         "contentType": "text/html; charset=utf-8",
@@ -144855,7 +144999,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.024Z",
+        "checkedAt": "2026-12-12T10:14:32.384Z",
         "httpStatus": 200,
         "finalUrl": "https://www.techpolicy.press/europes-summer-of-digital-services-act-enforcement-targets-platform-design/",
         "contentType": "text/html; charset=utf-8",
@@ -144993,7 +145137,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:53.838Z",
+        "checkedAt": "2026-12-12T10:14:31.226Z",
         "httpStatus": 200,
         "finalUrl": "https://cpj.org/2026/08/cpj-to-recognize-journalists-from-6-countries-with-2026-international-press-freedom-awards/",
         "contentType": "text/html; charset=UTF-8",
@@ -145269,7 +145413,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.176Z",
+        "checkedAt": "2026-12-12T10:14:32.068Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/linhafina/2026/08/13/a-seguranca-de-criancas-vale-mais-do-que-sua-opiniao/",
         "contentType": "text/html; charset=utf-8",
@@ -145398,7 +145542,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.230Z",
+        "checkedAt": "2026-12-12T10:14:31.317Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/privacidade/",
         "contentType": "text/html; charset=utf-8",
@@ -145602,7 +145746,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.965Z",
+        "checkedAt": "2026-12-12T10:14:31.857Z",
         "httpStatus": 200,
         "finalUrl": "https://www.poynter.org/commentary/2026/aaron-rodgers-pat-mcafee-espn-fauci-platform/",
         "contentType": "text/html; charset=UTF-8",
@@ -145719,7 +145863,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:55.164Z",
+        "checkedAt": "2026-12-12T10:14:30.524Z",
         "httpStatus": 200,
         "finalUrl": "https://www.poynter.org/news-release/2026/award-winning-broadcast-journalist-scott-pelley-to-receive-poynter-medal-for-lifetime-achievement-in-journalism/",
         "contentType": "text/html; charset=UTF-8",
@@ -145870,7 +146014,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.784Z",
+        "checkedAt": "2026-12-12T10:14:32.422Z",
         "httpStatus": 200,
         "finalUrl": "https://mashable.com/tech/sam-altman-suggests-parents-generate-ai-podcasts-about-kids?ref=nucleo.jor.br",
         "contentType": "text/html; charset=UTF-8",
@@ -146009,7 +146153,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.902Z",
+        "checkedAt": "2026-12-12T10:14:32.343Z",
         "httpStatus": 200,
         "finalUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-08/agu-se-reune-com-discord-e-cobra-protecao-de-criancas-na-plataformas?ref=nucleo.jor.br",
         "contentType": "text/html; charset=utf-8",
@@ -146136,7 +146280,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.526Z",
+        "checkedAt": "2026-12-12T10:14:33.188Z",
         "httpStatus": 200,
         "finalUrl": "https://fulbright.org/2016/05/06/ellick-pulitzer/",
         "contentType": "text/html; charset=UTF-8",
@@ -146294,7 +146438,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.190Z",
+        "checkedAt": "2026-12-12T10:14:32.597Z",
         "httpStatus": 200,
         "finalUrl": "https://www.techpolicy.press/does-the-eus-special-panel-succeed-in-charting-a-third-path-for-child-safety/",
         "contentType": "text/html; charset=utf-8",
@@ -146625,7 +146769,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.571Z",
+        "checkedAt": "2026-12-12T10:14:32.321Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/appetrecho/2026/08/06/ter-blog-em-2026-e-rebeldia/?ref=distribuicao-newsletter&attribution_id=6a763bce555ab70001ceeaac&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -146800,7 +146944,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.855Z",
+        "checkedAt": "2026-12-12T10:14:33.097Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/curtas/2023/10/27/x-twitter-musk-deixa-abuso-infantil-solto/?ref=despacho-nuclear-newsletter&attribution_id=6a7e3754fc70700001dab557&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -146865,7 +147009,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.705Z",
+        "checkedAt": "2026-12-12T10:14:32.749Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/garimpo/a-maior-declaracao-de-amor-do-mundo/?ref=garimpo-newsletter&attribution_id=6a734055555ab70001ce0b72&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -146946,7 +147090,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.678Z",
+        "checkedAt": "2026-12-12T10:14:32.798Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/institucional/2026/08/13/monitora-2026-projeto-amplia-monitoramento-de-plataformas-nas-eleicoes-com-nova-metodologia/",
         "contentType": "text/html; charset=utf-8",
@@ -147667,7 +147811,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:57.304Z",
+        "checkedAt": "2026-12-12T10:14:32.987Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/curtas/2026/08/18/um-estudo-pra-quem-achou-que-chabots-de-ia-iriam-se-comportar-nas-eleicoes-de-2026/?ref=distribuicao-newsletter&attribution_id=6a84dc0d8ba7d3000112963c&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -147732,7 +147876,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:57.110Z",
+        "checkedAt": "2026-12-12T10:14:33.105Z",
         "httpStatus": 200,
         "finalUrl": "https://epoch.ai/MirrorCode",
         "contentType": "text/html",
@@ -148035,7 +148179,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:57.622Z",
+        "checkedAt": "2026-12-12T10:14:33.517Z",
         "httpStatus": 200,
         "finalUrl": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-de-fiscalizacao-contra-o-discord-para-apurar-falhas-na-protecao-de-criancas-e-adolescentes?ref=nucleo.jor.br",
         "contentType": "text/html; charset=utf-8",
@@ -148081,7 +148225,7 @@
       "id": "ca9abfcb67c4591245218d69c035ab1e54a1fa205371e8b6dc958f5a34baa6ac",
       "title": "VÁ MAIS FUNDO:",
       "url": "https://www.techtransparencyproject.org/articles/meta-approves-harmful-teen-ads-with-images-from-its-own-ai-tool",
-      "category": "uncategorized",
+      "category": "tools",
       "providers": [
         "Gmail Radar PLOT newsletter"
       ],
@@ -148205,7 +148349,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:56.973Z",
+        "checkedAt": "2026-12-12T10:14:32.995Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/institucional/2026/08/13/monitora-2026-projeto-amplia-monitoramento-de-plataformas-nas-eleicoes-com-nova-metodologia/?ref=despacho-nuclear-newsletter&attribution_id=6a7e139dfc70700001da697b&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -148444,7 +148588,95 @@
       "firstSeen": "2026-12-12T10:12:59.014Z",
       "lastSeen": "2026-12-12T10:12:59.014Z",
       "status": "pending",
-      "reviewPriority": "high"
+      "reviewPriority": "high",
+      "audit": {
+        "checkedAt": "2026-12-12T10:14:31.381Z",
+        "httpStatus": 200,
+        "finalUrl": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+        "contentType": "text/html; charset=UTF-8",
+        "pageTitle": "L'Oréal Paris Women for Worth Awards 2027",
+        "pageDescription": "Deadline: December 31, 2026",
+        "evidenceText": "L'Oréal Paris Women for Worth Awards 2027 - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Saturday, December 12 Facebook X (Twitter) LinkedIn Instagram Telegram L’Oréal Paris Women for Worth Awards 2027 Jude Ogar December 12, 2026 2 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: December 31, 2026 Applications are open for the L’Oréal Paris Women for Worth Awards 2027 . The awards bring L’Oréal Paris commitment to women’s self-worth to life by recognising and supporting women and men who lead non-profit organisations or initiatives that empower women, elevate their role in society and drive lasting social progress. They recognise leaders addressing one or more of four transversal challenges affecting women’s self-worth and place in society; security, equal pay, financial independence, and access to employment. These priorities were identified by women through L’Oréal Paris’ Self-Worth Tracker. The program is structured around four communities (Women & Art/Culture, Women & Sport, Women & Tech, and Men for Worth). These reflect the spaces in which candidates create change and reflect the role men can play in building a more equal future for women. Awards Each year, four individuals across Australia and New Zealand will be recognised as Women for Worth honourees. Each will receive an AU$32,000 charitable grant, mentorship through the L’Oréal Paris network and a national and global platform to share their story, scale their impact and amplify their impact on women’s lives. Eligibility Open to individuals across Australia and New Zealand. They should be addressing one or more of four transversal challenges affecting women’s self-worth and place in society; security, equal pay, financial independence, and access to employment. Application Each application must include the following: Completed application form: containing accurate and verifiable information; Candidate profile: personal and professional background of the candidate; Program/Organisation presentation: mission, actions, beneficiaries and measurable outcomes of the not-for-profit program or organisation; Identification of the transversal challenge addressed: detail which one or more of the four transversal challenges listed in Article 2 are being addressed alongside justification of the impact backed by concrete data; Identification of the selected community: detail which one of the four communities listed in Article 2 aligns with the not-for-profit program or organisation; Supporting documents: including constitution or articles of association, proof of legal registration and evidence of leadership position; and A photograph of the candidate to be used in the event of selection. Click here to apply For more information, visit L’Oréal Paris Women for Worth Awards . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) December 12, 2026 Closes in 34 days International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) December 11, 2026 Closes in 79 days United Nations OHCHR Third Youth Human Rights Challenge 2026 December 11, 2026 Closes in 19 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
+        "structuredData": [
+          {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Opportunity Desk"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunity Desk",
+            "url": "https://opportunitydesk.org"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/LOreal-Paris-Women-for-Worth-Awards-2027.webp"
+          },
+          {
+            "@type": "WebPage",
+            "name": "L'Oréal Paris Women for Worth Awards 2027 - Opportunity Desk",
+            "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+            "datePublished": "2026-12-12T08:43:59+00:00",
+            "dateModified": "2026-12-12T08:44:01+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "Jude Ogar",
+            "url": "https://opportunitydesk.org/author/judeogar/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "L'Oréal Paris Women for Worth Awards 2027 - Opportunity Desk",
+            "description": "Deadline: December 31, 2026",
+            "author": {
+              "name": "Jude Ogar"
+            },
+            "datePublished": "2026-12-12T08:43:59+00:00",
+            "dateModified": "2026-12-12T08:44:01+00:00"
+          },
+          {
+            "@type": "Article",
+            "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Opportunity Desk"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jude Ogar",
+              "url": "https://opportunitydesk.org/author/judeogar/"
+            },
+            "datePublished": "2026-12-12T08:43:59+00:00",
+            "dateModified": "2026-12-12T08:44:01+00:00"
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027/",
+          "title": "L'Oréal Paris Women for Worth Awards 2027",
+          "description": "Deadline: December 31, 2026",
+          "organization": "",
+          "deadline": "2026-12-31",
+          "eligibility": "Open to individuals across Australia and New Zealand",
+          "eligibilityExplicit": true,
+          "sourceType": "WebPage",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": "aberta"
+        },
+        "tabularData": [],
+        "resourceLinks": [],
+        "evidenceOrigin": "primary-page",
+        "result": "needs_editorial_review",
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
+      }
     },
     {
       "id": "e0fcfff481dea7d261073bf2ad206da0653d2fddc5ed4530c517305a1cfd9b1a",
@@ -148462,7 +148694,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:57.104Z",
+        "checkedAt": "2026-12-12T10:14:32.834Z",
         "httpStatus": 200,
         "finalUrl": "https://www.thewrap.com/media-platforms/journalism/madeleine-carlisle-the-atlantic-60-minutes-stephen-colbert/",
         "contentType": "text/html; charset=UTF-8",
@@ -148729,7 +148961,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:57.081Z",
+        "checkedAt": "2026-12-12T10:14:33.168Z",
         "httpStatus": 200,
         "finalUrl": "https://nucleo.jor.br/linhafina/2026/08/13/a-seguranca-de-criancas-vale-mais-do-que-sua-opiniao/?ref=despacho-nuclear-newsletter&attribution_id=6a7e3754fc70700001dab557&attribution_type=post",
         "contentType": "text/html; charset=utf-8",
@@ -149002,13 +149234,13 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-12T10:12:57.026Z",
+        "checkedAt": "2026-12-12T10:14:33.371Z",
         "httpStatus": 200,
         "finalUrl": "https://www.cnnbrasil.com.br/economia/money/tecnologia/tribunal-dos-eua-autoriza-3-mil-processos-contra-redes-sociais-por-vicio/",
         "contentType": "text/html; charset=utf-8",
         "pageTitle": "Tribunal dos EUA autoriza 3 mil processos contra redes sociais por vício",
         "pageDescription": "Corte sediada em São Francisco rejeitou a tentativa das empresas de reverter decisão de instância inferior",
-        "evidenceText": "Tribunal dos EUA autoriza 3 mil processos contra redes sociais por vício | CNN Brasil Um tribunal federal de apelações dos Estados Unidos decidiu nesta segunda-feira (10) permitir o prosseguimento de milhares de ações judiciais contra a Meta Platforms, o Google, da Alphabet, o TikTok, da ByteDance, e outras empresas de redes sociais, alegando que elas projetaram seus produtos para criar dependência entre usuários jovens. A 9ª Corte de Apelações dos EUA, sediada em São Francisco, rejeitou a tentativa das empresas de reverter uma decisão de instância inferior que as obriga a responder a mais de 3.000 processos apresentados em tribunal federal. O colegiado concluiu que o recurso foi apresentado prematuramente, antes de a ação avançar suficientemente na Justiça. Leia mais Meta lança modelo de IA e Zuckerberg defende \"open weight\" Óculos da Meta são proibidos em bares e restaurantes no Reino Unido Meta enfrenta julgamento nos EUA por alegações de vício no Instagram As rés — grupo no qual também está incluído o Snapchat, da Snap Inc. — argumentaram que a Seção 230 da Lei de Decência nas Comunicações de 1996, que em geral protege plataformas online contra reivindicações relacionadas a conteúdos publicados por usuários, também impediria ações alegando que elas deixaram de alertar o público sobre o potencial viciante de suas plataformas . A maioria dos recursos é apresentada apenas após a conclusão de um caso por meio de decisão ou veredicto. A Meta sustentava que a Seção 230 lhe conferia ampla imunidade e que, por isso, poderia recorrer imediatamente da decisão de primeira instância. A 9ª Corte, porém, afirmou que a Seção 230 oferece uma defesa contra responsabilização, e não imunidade contra processos judiciais, tornando o recurso prematuro. O tribunal também rejeitou o pedido da Meta para adiar um julgamento com início previsto para quarta-feira em uma ação movida por 29 procuradores-gerais estaduais, que acusam a empresa de coletar e utilizar ilegalmente dados de crianças, projetar suas plataformas para manter usuários jovens constantemente engajados e induzir consumidores ao erro sobre a segurança dos serviços. A companhia alegava que o julgamento não poderia prosseguir enquanto o recurso estivesse pendente. Representantes da Meta e dos advogados que lideram o recurso não responderam imediatamente a pedidos de comentário. Milhares de processos Movidas por estados, municípios, distritos escolares e indivíduos, as ações alegam que as empresas de redes sociais intencionalmente tornaram jovens usuários dependentes de suas plataformas, contribuindo para o aumento de casos de depressão, ansiedade e problemas de imagem corporal, além de uma crise mais ampla de saúde mental entre jovens norte-americanos nos últimos anos. Pais, distritos escolares, Estados e outros autores argumentaram que a decisão da instância inferior não era definitiva e, portanto, não poderia ser objeto de recurso. Eles também contestaram a interpretação das empresas sobre a Seção 230, sustentando que a proteção não abrange alegações relacionadas à forma como as plataformas operam e são projetadas. Os casos, centralizados perante a juíza distrital Yvonne Gonzalez Rogers, em Oakland, Califórnia, buscam indenizações, multas e restituições. As empresas recorreram de decisões emitidas por Rogers em 2023 e 2024, que, em sua maior parte, permitiram o prosseguimento dos processos. As empresas também enfrentam centenas de ações semelhantes em tribunais estaduais, incluindo cerca de 3.300 processos reunidos em um procedimento consolidado na Justiça da Califórnia. No primeiro caso da ação coletiva californiana a chegar a julgamento, considerado um importante teste sobre como jurados podem reagir a alegações semelhantes, um júri de Los Angeles concluiu em março que Meta e Google agiram com negligência ao projetar plataformas de redes sociais que prejudicam jovens. O júri concedeu US$ 6 milhões a uma mulher hoje, com 20 anos, que afirma ter desenvolvido dependência do Instagram e do YouTube quando era criança. Além disso, a Meta perdeu as duas fases de um processo considerado histórico movido pelo Estado do Novo México. Em março, um júri determinou o pagamento de US$ 375 milhões após concluir que a empresa enganou consumidores sobre a segurança de suas plataformas. Na quinta-feira, um juiz concluiu que a Meta criou uma perturbação da ordem pública, determinando o pagamento adicional de US$ 567 milhões e a adoção de medidas de proteção para usuários jovens. Tanto a Meta quanto o Google, que negam as acusações nesses casos, afirmaram que irão recorrer. Acompanhe Economia nas Redes Sociais Siga no Siga no Forum Inter Siga no Forum Inter Tópicos ByteDance Google Meta Processo Redes sociais TikTok Mais Lidas Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez Dino pede que plenário do STF avalie possibilidade de investigar Mendonça \"A Praça é Nossa\" chega ao fim após decisão de Carlos Alberto de Nóbrega Paraná registra ventos de até 180 km/h em 20° tornado de 2026 Gigantes europeus devem inaugurar maior estádio do mundo, de R$ 200 bilhões Conteúdo de Parceiros Canaltech Uma capa para cada pessoa: YouTube libera thumbnails dinâmicas para seus vídeos Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Novo OnePlus pode surpreender com resfriamento inédito para evitar superaquecimento Buscar Buscar",
+        "evidenceText": "Tribunal dos EUA autoriza 3 mil processos contra redes sociais por vício | CNN Brasil Um tribunal federal de apelações dos Estados Unidos decidiu nesta segunda-feira (10) permitir o prosseguimento de milhares de ações judiciais contra a Meta Platforms, o Google, da Alphabet, o TikTok, da ByteDance, e outras empresas de redes sociais, alegando que elas projetaram seus produtos para criar dependência entre usuários jovens. A 9ª Corte de Apelações dos EUA, sediada em São Francisco, rejeitou a tentativa das empresas de reverter uma decisão de instância inferior que as obriga a responder a mais de 3.000 processos apresentados em tribunal federal. O colegiado concluiu que o recurso foi apresentado prematuramente, antes de a ação avançar suficientemente na Justiça. Leia mais Meta lança modelo de IA e Zuckerberg defende \"open weight\" Óculos da Meta são proibidos em bares e restaurantes no Reino Unido Meta enfrenta julgamento nos EUA por alegações de vício no Instagram As rés — grupo no qual também está incluído o Snapchat, da Snap Inc. — argumentaram que a Seção 230 da Lei de Decência nas Comunicações de 1996, que em geral protege plataformas online contra reivindicações relacionadas a conteúdos publicados por usuários, também impediria ações alegando que elas deixaram de alertar o público sobre o potencial viciante de suas plataformas . A maioria dos recursos é apresentada apenas após a conclusão de um caso por meio de decisão ou veredicto. A Meta sustentava que a Seção 230 lhe conferia ampla imunidade e que, por isso, poderia recorrer imediatamente da decisão de primeira instância. A 9ª Corte, porém, afirmou que a Seção 230 oferece uma defesa contra responsabilização, e não imunidade contra processos judiciais, tornando o recurso prematuro. O tribunal também rejeitou o pedido da Meta para adiar um julgamento com início previsto para quarta-feira em uma ação movida por 29 procuradores-gerais estaduais, que acusam a empresa de coletar e utilizar ilegalmente dados de crianças, projetar suas plataformas para manter usuários jovens constantemente engajados e induzir consumidores ao erro sobre a segurança dos serviços. A companhia alegava que o julgamento não poderia prosseguir enquanto o recurso estivesse pendente. Representantes da Meta e dos advogados que lideram o recurso não responderam imediatamente a pedidos de comentário. Milhares de processos Movidas por estados, municípios, distritos escolares e indivíduos, as ações alegam que as empresas de redes sociais intencionalmente tornaram jovens usuários dependentes de suas plataformas, contribuindo para o aumento de casos de depressão, ansiedade e problemas de imagem corporal, além de uma crise mais ampla de saúde mental entre jovens norte-americanos nos últimos anos. Pais, distritos escolares, Estados e outros autores argumentaram que a decisão da instância inferior não era definitiva e, portanto, não poderia ser objeto de recurso. Eles também contestaram a interpretação das empresas sobre a Seção 230, sustentando que a proteção não abrange alegações relacionadas à forma como as plataformas operam e são projetadas. Os casos, centralizados perante a juíza distrital Yvonne Gonzalez Rogers, em Oakland, Califórnia, buscam indenizações, multas e restituições. As empresas recorreram de decisões emitidas por Rogers em 2023 e 2024, que, em sua maior parte, permitiram o prosseguimento dos processos. As empresas também enfrentam centenas de ações semelhantes em tribunais estaduais, incluindo cerca de 3.300 processos reunidos em um procedimento consolidado na Justiça da Califórnia. No primeiro caso da ação coletiva californiana a chegar a julgamento, considerado um importante teste sobre como jurados podem reagir a alegações semelhantes, um júri de Los Angeles concluiu em março que Meta e Google agiram com negligência ao projetar plataformas de redes sociais que prejudicam jovens. O júri concedeu US$ 6 milhões a uma mulher hoje, com 20 anos, que afirma ter desenvolvido dependência do Instagram e do YouTube quando era criança. Além disso, a Meta perdeu as duas fases de um processo considerado histórico movido pelo Estado do Novo México. Em março, um júri determinou o pagamento de US$ 375 milhões após concluir que a empresa enganou consumidores sobre a segurança de suas plataformas. Na quinta-feira, um juiz concluiu que a Meta criou uma perturbação da ordem pública, determinando o pagamento adicional de US$ 567 milhões e a adoção de medidas de proteção para usuários jovens. Tanto a Meta quanto o Google, que negam as acusações nesses casos, afirmaram que irão recorrer. Acompanhe Economia nas Redes Sociais Siga no Siga no Forum Inter Siga no Forum Inter Tópicos ByteDance Google Meta Processo Redes sociais TikTok Mais Lidas Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez Dino pede que plenário do STF avalie possibilidade de investigar Mendonça Nasa identifica nova estrutura na borda protetora do Sistema Solar durante missão espacial \"A Praça é Nossa\" chega ao fim após decisão de Carlos Alberto de Nóbrega Gigantes europeus devem inaugurar maior estádio do mundo, de R$ 200 bilhões WebStories Americanos Hall e Woodford ganham Nobel de Economia de 2026 Petróleo ainda é termômetro da economia? Entenda influência Funcionários de big techs pedem que avanço de IA desacelere Buscar Buscar",
         "structuredData": [
           {
             "@type": "NewsMediaOrganization",
