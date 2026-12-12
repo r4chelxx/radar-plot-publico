@@ -4880,6 +4880,805 @@
           "licenseStatus": "not stated in captured source"
         }
       }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-ec4fb6c7d60ac7c7",
+        "name": "Ajuda à educação — UNICEF · Geórgia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Geórgia; períodos observados: 2010, 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/GEO/indicator/5.1.2_GEO.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Geórgia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF",
+        "checkedAt": "2026-12-12T04:16:50.026Z",
+        "evidence": "International aid disbursed to total education, UNICEF to Georgia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Georgia; períodos observados: 2010, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "fb2ee587283992f7f23b9788a40b38dd59e85b4e1d5abb3c8052afb99f95521f",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-c8edffb844e0c9ee",
+        "name": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Moçambique; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/MOZ/indicator/5.1.6_MOZ.TOTA.AID.DEU?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Alemanha (GIZ e KfW) ao setor de educação em Moçambique, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU",
+        "checkedAt": "2026-12-12T04:16:50.039Z",
+        "evidence": "International aid disbursed to total education, Germany (GIZ and KfW) to Mozambique (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Mozambique; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "ac8ff0f8bf22530f86fd89ce96c1afe80680282ebc7c22583ca958c583c57b76",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-e14c628b4d6e9e57",
+        "name": "Ajuda à educação — Parceria Global para a Educação · Malawi",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.5_MWI.TOTA.AID.GPE?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Parceria Global para a Educação ao setor de educação em Malawi, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE",
+        "checkedAt": "2026-12-12T04:16:52.914Z",
+        "evidence": "International aid disbursed to total education, Global Partnership for Education to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "2dfa97c5cf586a10cb7663858c5afaa8120c469d3a9d11d454ca22798141648a",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-edbf5f189707fffb",
+        "name": "Ajuda à educação — Países Baixos · Burkina Faso",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Burkina Faso; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/BFA/indicator/5.1.6_BFA.TOTA.AID.NLD?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Países Baixos ao setor de educação em Burkina Faso, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD",
+        "checkedAt": "2026-12-12T04:16:50.415Z",
+        "evidence": "International aid disbursed to total education, Netherlands to Burkina Faso (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Burkina Faso; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "1d4ffd1993d4b8b7739205185a008b4b375805ead3cdf897da698cc39120050d",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-087fce7c5d454de8",
+        "name": "Ajuda à educação — USAID · Rwanda",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Rwanda; períodos observados: 2012, 2011, 2010, 2009, 2008, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2012, 2011, 2010, 2009, 2008, 2013 (meta), 2012 (meta), 2011 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/RWA/indicator/5.1.4_RWA.TOTA.AID.USAID?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_RWA.TOTA.AID.USAID",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.4_RWA.TOTA.AID.USAID",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de USAID ao setor de educação em Rwanda, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.4_RWA.TOTA.AID.USAID",
+        "checkedAt": "2026-12-12T04:17:00.188Z",
+        "evidence": "International aid disbursed to total education, USAID to Rwanda (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Rwanda; períodos observados: 2012, 2011, 2010, 2009, 2008, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "5b9ff1e745560820fdca5148f97e6f4918d21202b050023e3ede558e1c11045b",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-0ccfe4628b7c9c42",
+        "name": "Ajuda à educação — Belgium · Niger",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Belgium ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+        "checkedAt": "2026-12-12T04:16:55.828Z",
+        "evidence": "International aid disbursed to total education, Belgium to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "dfdfa9bcac683f326ba4f9b8e5be13a6a7b7daf85ca80dbdbf9307442c1aeb3a",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-1edfe8d7bd4152b6",
+        "name": "Ajuda à educação — IsDB · Djibuti",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Djibuti; períodos observados: 2012, 2011, 2010, 2009, 2008. Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2012, 2011, 2010, 2009, 2008",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/DJI/indicator/5.1.5_DJI.TOTA.AID.ISDB?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.5_DJI.TOTA.AID.ISDB",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.5_DJI.TOTA.AID.ISDB",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de IsDB ao setor de educação em Djibuti, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.5_DJI.TOTA.AID.ISDB",
+        "checkedAt": "2026-12-12T04:17:04.473Z",
+        "evidence": "International aid disbursed to total education, IsDB to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Djibouti; períodos observados: 2012, 2011, 2010, 2009, 2008. Confira a cobertura completa na fonte.",
+        "evidenceHash": "35d4b7b3dfa03999187ac7f6de6fd0afe20f9042634dca44c7af5d32a4676433",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-56e3609456e44d84",
+        "name": "Ajuda à educação — Italy · Senegal",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Senegal; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/SEN/indicator/5.1.4_SEN.TOTA.AID.IT?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_SEN.TOTA.AID.IT",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.4_SEN.TOTA.AID.IT",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Italy ao setor de educação em Senegal, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.4_SEN.TOTA.AID.IT",
+        "checkedAt": "2026-12-12T04:17:15.888Z",
+        "evidence": "International aid disbursed to total education, Italy to Senegal (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Senegal; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "be2571b788c72d380b4fca6ac8f4bcb90c971042ba8690ec89ad471c89488f11",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-73093f11060b777b",
+        "name": "Ajuda à educação — Japan · Zambia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Zambia; períodos observados: 2010, 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Japan ao setor de educação em Zambia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+        "checkedAt": "2026-12-12T04:17:13.835Z",
+        "evidence": "International aid disbursed to total education, Japan to Zambia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Zambia; períodos observados: 2010, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "197c7425026cb77c36d1f2f2aaa87001175e228ce2c7abb69667595f27594fc5",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-7771ef79afc1b381",
+        "name": "Ajuda à educação — DFID · Moçambique",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Moçambique; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/MOZ/indicator/5.1.3_MOZ.TOTA.AID.DFID?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.3_MOZ.TOTA.AID.DFID",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.3_MOZ.TOTA.AID.DFID",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de DFID ao setor de educação em Moçambique, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.3_MOZ.TOTA.AID.DFID",
+        "checkedAt": "2026-12-12T04:17:16.871Z",
+        "evidence": "International aid disbursed to total education, DFID to Mozambique (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Mozambique; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "bbc3c3a5f3e25c56f9d9c6a3dda1bc2602bc26df89909b931ab95d52a841f2b2",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-c3d55c7d2513ecb1",
+        "name": "Ajuda à educação — USAID",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.5_GHA.TOTA.AID.USAID?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.5_GHA.TOTA.AID.USAID",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.5_GHA.TOTA.AID.USAID",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de USAID ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.5_GHA.TOTA.AID.USAID",
+        "checkedAt": "2026-12-12T04:17:26.730Z",
+        "evidence": "International aid disbursed to total education, USAID to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ghana; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "08d24bc3d1b5c5c76961e5b1f19f2ccd2cfbad9d178b0db7948f150645595457",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-ea14b7f0e952949e",
+        "name": "Ajuda à educação — JICA",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2011, 2009, 2011 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2011, 2009, 2011 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/CMR/indicator/5.1.4_CMR.TOTA.AID.JICA?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_CMR.TOTA.AID.JICA",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Cameroun e a amostra da API identifica Cameroon. Confirme a atribuição geográfica antes de usar a série.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.4_CMR.TOTA.AID.JICA",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de JICA ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.4_CMR.TOTA.AID.JICA",
+        "checkedAt": "2026-12-12T04:17:28.195Z",
+        "evidence": "International aid disbursed to total education, JICA to Cameroun (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cameroon; períodos observados: 2011, 2009, 2011 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "c7c4119569b9a0f8f67e4a72580bdd9060ba11a364e31efbbfea683c66c7d441",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-1a27d3987d083d89",
+        "name": "Ajuda à educação — WFP · Niger",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.6_NER.TOTA.AID.WFP?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de WFP ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
+        "checkedAt": "2026-12-12T04:17:31.464Z",
+        "evidence": "International aid disbursed to total education, WFP to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "826444a266f55d4b06e4aef17ad7541c661bd5e7f3d414985198da6c5391e956",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-278dad338efb2f32",
+        "name": "Ajuda à educação — UNICEF",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2010, 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/CMR/indicator/5.1.6_CMR.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_CMR.TOTA.AID.UNICEF",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Cameroun e a amostra da API identifica Cameroon. Confirme a atribuição geográfica antes de usar a série.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.6_CMR.TOTA.AID.UNICEF",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_CMR.TOTA.AID.UNICEF",
+        "checkedAt": "2026-12-12T04:17:31.041Z",
+        "evidence": "International aid disbursed to total education, UNICEF to Cameroun (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cameroon; períodos observados: 2010, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "ce21626781d5792e5c742e4810ff28f4ef685a948a159df1e332144e37f04f1c",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-45c8b7f5ce86139d",
+        "name": "Ajuda à educação — WFP",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.6_GHA.TOTA.AID.WFP?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.6_GHA.TOTA.AID.WFP",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.6_GHA.TOTA.AID.WFP",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de WFP ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_GHA.TOTA.AID.WFP",
+        "checkedAt": "2026-12-12T04:17:31.755Z",
+        "evidence": "International aid disbursed to total education, WFP to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ghana; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "7bcae2c0a29ce9a468afff4c83fd6d1159a10172f1cdaafcda2502c8ede22cc4",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-a3a1c19bb11cf1b4",
+        "name": "Ajuda à educação — Países Baixos · Zambia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Zambia; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.5_ZMB.TOTA.AID.ZMB?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Países Baixos ao setor de educação em Zambia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
+        "checkedAt": "2026-12-12T04:17:36.492Z",
+        "evidence": "International aid disbursed to total education, Netherlands to Zambia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Zambia; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "e8b3ef9393108a77ee57728a7129dcce3d9ce90d14db7bb12ac716865963b3ac",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
+    },
+    {
+      "category": "datasets",
+      "record": {
+        "id": "auto-c328f40b553c2d78",
+        "name": "Ajuda à educação — World Bank · Rwanda",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Rwanda; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/RWA/indicator/5.1.5_RWA.TOTA.AID.WB?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-12",
+        "url": "https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de World Bank ao setor de educação em Rwanda, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-12",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB",
+        "checkedAt": "2026-12-12T04:17:38.398Z",
+        "evidence": "International aid disbursed to total education, World Bank to Rwanda (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Rwanda; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "evidenceHash": "15cd88b7f7b9bb80bb59e9f8e752ce2ad2453a272487054588a125fea01eb617",
+        "sourceStatus": 200,
+        "contentType": "text/html; charset=utf-8",
+        "evidenceChecks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        }
+      }
     }
   ],
   "pending": [
