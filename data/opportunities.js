@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "auto-ef615deea382fafb",
+  "org": "The Open Notebook",
+  "title": "Retraction Watch Research Accountability Reporting Fellowship",
+  "summary": "Retraction Watch e The Open Notebook oferecem um programa de bolsas pagas para editoras locais investigando questões de integridade científica que se desdobram em universidades ou instituições de pesquisa em suas áreas.",
+  "type": "Fellowship",
+  "scope": "Requisitos Qualquer U",
+  "themes": [
+    "Oportunidades editoriais"
+  ],
+  "fit": 5,
+  "deadline": null,
+  "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://www.theopennotebook.com/retraction-watch-research-accountability-reporting-fellowship/",
+  "apply": "https://www.theopennotebook.com/retraction-watch-research-accountability-reporting-fellowship/"
+}, 
+{
   "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
   "org": "International Center for Journalists",
   "title": "The Michael Elliott Award for Excellence in African Storytelling",
