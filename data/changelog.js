@@ -6,6 +6,34 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-12",
   "items": [
     {
+      "id": "auto-ef615deea382fafb",
+      "title": "Retraction Watch Research Accountability Reporting Fellowship"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Retraction Watch Research Accountability Reporting Fellowship."
+},
+{
+  "date": "2026-12-12",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "auto-7e79d74a769c4eba",
+      "title": "International aid disbursed to total education from WFP to Sierra Leone (USD million)"
+    },
+    {
+      "id": "auto-eb7c3022db4e1663",
+      "title": "Annualized Mean Income Growth Bottom 40 Percent (2004-2009)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education from WFP to Sierra Leone (USD million); Annualized Mean Income Growth Bottom 40 Percent (2004-2009)."
+}, 
+{
+  "date": "2026-12-12",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
       "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
       "title": "The Michael Elliott Award for Excellence in African Storytelling"
     },

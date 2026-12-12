@@ -1,6 +1,50 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "auto-7e79d74a769c4eba",
+  "name": "International aid disbursed to total education from WFP to Sierra Leone (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Sierra Leone; períodos observados: 2010, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2011 Target, 2010 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/SLE/indicator/5.1.8_SLE.TOTA.AID.WFP?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_SLE.TOTA.AID.WFP",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.8_SLE.TOTA.AID.WFP",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "auto-eb7c3022db4e1663",
+  "name": "Annualized Mean Income Growth Bottom 40 Percent (2004-2009)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador; períodos observados: 2009. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2009",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.AMeanIncGr.B40?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40",
+  "description": "O indicador para monitorar a prosperidade compartilhada é o crescimento da renda real per capita (ou consumo) dos 40 por cento inferiores da distribuição de renda (ou consumo) em um país."
+}, 
+{
   "id": "auto-ec4fb6c7d60ac7c7",
   "name": "Ajuda à educação — UNICEF · Geórgia",
   "org": "World Bank",
