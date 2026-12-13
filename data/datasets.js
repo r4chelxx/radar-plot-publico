@@ -1,6 +1,28 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
+  "name": "Ajuda à educação — GIZ · Malawi",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-13",
+  "url": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de GIZ ao setor de educação em Malawi, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+}, 
+{
   "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
   "name": "Poverty Headcount ($1.90 a day)-Rural",
   "org": "World Bank",

@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+  "name": "Google Play Store Reviews Scraper API",
+  "kind": "BrowserApplication",
+  "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
+  "linkCheckedAt": "2026-12-13",
+  "linkCheckStatus": "ok",
+  "desc": "Automatize o Google Play comentário raspando com nossa poderosa API. Exportar feedback do usuário, avaliações de estrelas e respostas de desenvolvedores diretamente para seu banco de dados em JSON ou CSV. Perfeito para análise de sentimentos, pesquisa de concorrentes e monitoramento de desempenho de aplicativos Android em escala. Experimente de graça hoje! Camada livre : Comece com o plano gratuito da Apify e raspe até 500 avaliações grátis todos os meses."
+}, 
+{
   "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
   "name": "London Transport Data Platform",
   "kind": "getredportfolio/london-transport-data-platform",
