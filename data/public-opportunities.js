@@ -1,6 +1,22 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "auto-3e8cf5e94e464282",
+    "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)",
+    "org": "Opportunities For Africans",
+    "summary": "Prazo de inscrição: 9 de janeiro de 2027. As candidaturas estão agora abertas para a bolsa de estudos de 2027/2028 Knight Science Journalism.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "aberto aos jornalistas está a multiplicar-se, e queremos que os nossos companheiros regressem à força de trabalho com mais competências técnicas do que tinham vindo",
+    "deadline": "2027-01-09",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.opportunitiesforafricans.com/knight-science-journalism-academic-year-fellowship-2027-2028/",
+    "apply": "https://www.opportunitiesforafricans.com/knight-science-journalism-academic-year-fellowship-2027-2028/"
+  },
+  {
     "id": "auto-ef615deea382fafb",
     "title": "Retraction Watch Research Accountability Reporting Fellowship",
     "org": "The Open Notebook",
