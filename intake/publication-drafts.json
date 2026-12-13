@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T02:58:19.205Z",
-  "sourceQueueUpdatedAt": "2026-12-13T02:58:03.835Z",
+  "generatedAt": "2026-12-13T06:06:56.248Z",
+  "sourceQueueUpdatedAt": "2026-12-13T06:06:32.982Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 13,
-    "drafts": 13,
+    "eligibleForDrafting": 14,
+    "drafts": 14,
     "byCategory": {
-      "opportunities": 5,
-      "datasets": 4,
+      "opportunities": 8,
+      "datasets": 2,
       "tools": 4
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 1,
+      "opportunities": 2,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 1
+        "org": 2
       },
       "datasets": {},
       "tools": {}
@@ -38,7 +38,7 @@
           "Data Visualization Society"
         ],
         "pageTitle": "Geoawesome - Blog & Geospatial Community Platform",
-        "checkedAt": "2026-12-13T02:58:00.684Z",
+        "checkedAt": "2026-12-13T02:59:34.466Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -154,17 +154,17 @@
     },
     {
       "schemaVersion": 1,
-      "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
+      "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
       "category": "datasets",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
+        "url": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
         "discoveryProviders": [
           "World Bank Open Data"
         ],
-        "pageTitle": "Poverty Headcount ($1.90 a day)-Rural",
-        "checkedAt": "2026-12-13T02:58:03.835Z",
+        "pageTitle": "International aid disbursed to total education, GIZ to Malawi (USD million)",
+        "checkedAt": "2026-12-13T06:06:32.982Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -179,19 +179,19 @@
           "license": false,
           "licenseStatus": "not stated in captured source"
         },
-        "sourceExcerpt": "Poverty Headcount ($1.90 a day)-Rural The poverty headcount index measures the proportion of the population with daily per capita income (in 2011 PPP) below the poverty line. Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+        "sourceExcerpt": "International aid disbursed to total education, GIZ to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
         "structuredData": [
           {
             "@type": "Dataset",
-            "name": "Poverty Headcount ($1.90 a day)-Rural",
+            "name": "International aid disbursed to total education, GIZ to Malawi (USD million)",
             "publisher": {
               "name": "World Bank"
             },
-            "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2011 PPP) below the poverty line.",
-            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
             "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.1.90usd?source=37&format=json",
+              "contentUrl": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
               "encodingFormat": "application/json"
             }
           }
@@ -199,7 +199,7 @@
         "tabularData": [],
         "resourceLinks": [
           {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.1.90usd?source=37&format=json",
+            "url": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
             "label": "World Bank API"
           },
           {
@@ -207,204 +207,32 @@
             "label": "Data Portals and Tools"
           },
           {
-            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.HCount.1.90usd%22?downloadformat=csv",
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_MWI.TOTA.AID.GIZ%22?downloadformat=csv",
             "label": "CSV"
           }
         ]
       },
       "recordDraft": {
-        "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
-        "name": "Poverty Headcount ($1.90 a day)-Rural",
+        "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
+        "name": "Ajuda à educação — GIZ · Malawi",
         "org": "World Bank",
         "territoryTier": "Outros",
         "kind": "dataset",
         "themes": [
           "Dados abertos"
         ],
-        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
         "frequency": "Não informado pela fonte oficial",
         "format": "application/json",
-        "period": "Períodos na amostra da API: 2014, 2013, 2012",
+        "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
         "granularity": "Não informado pela fonte oficial",
         "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.1.90usd?source=37&format=json",
-        "docs": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
-        "description": "The poverty headcount index measures the proportion of the population with daily per capita income (in 2011 PPP) below the poverty line."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "Poverty Severity ($1.90 a day)-Rural",
-        "checkedAt": "2026-12-13T02:58:03.835Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Poverty Severity ($1.90 a day)-Rural The poverty severity index combines information on both poverty and inequality among the poor by averaging the squares of the poverty gaps relative the poverty line Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "Poverty Severity ($1.90 a day)-Rural",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "The poverty severity index combines information on both poverty and inequality among the poor by averaging the squares of the poverty gaps relative the poverty line",
-            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.PSev.1.90usd?source=37&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.PSev.1.90usd?source=37&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.PSev.1.90usd%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
-        "name": "Poverty Severity ($1.90 a day)-Rural",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014, 2013, 2012",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PSev.1.90usd?source=37&format=json",
-        "docs": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
-        "description": "The poverty severity index combines information on both poverty and inequality among the poor by averaging the squares of the poverty gaps relative the poverty line"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "Poverty Gap ($2.50 a day)-Rural",
-        "checkedAt": "2026-12-13T02:58:03.835Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Poverty Gap ($2.50 a day)-Rural The poverty gap captures the mean aggregate income or consumption shortfall relative to the poverty line across the entire population. It measures the total resources needed to bring all the poor to the level of the poverty line (averaged over the total population). Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "Poverty Gap ($2.50 a day)-Rural",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "The poverty gap captures the mean aggregate income or consumption shortfall relative to the poverty line across the entire population. It measures the total resources needed to bring all the poor to the level of the poverty line (averaged over the total population).",
-            "coverageSample": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2014, 2013, 2012",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.2.5usd?source=37&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.2.5usd?source=37&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%221.1.PGap.2.5usd%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
-        "name": "Poverty Gap ($2.50 a day)-Rural",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2014, 2013, 2012",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.2.5usd?source=37&format=json",
-        "docs": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
-        "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
-        "description": "The poverty gap captures the mean aggregate income or consumption shortfall relative to the poverty line across the entire population. It measures the total resources needed to bring all the poor to the level of the poverty line (averaged over the total population)."
+        "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-13",
+        "url": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de GIZ ao setor de educação em Malawi, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -473,7 +301,7 @@
           "World Bank Open Data"
         ],
         "pageTitle": "International aid disbursed to total education, Finland to Ethiopia (USD million)",
-        "checkedAt": "2026-12-12T04:17:36.384Z",
+        "checkedAt": "2026-12-13T05:21:11.097Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -539,7 +367,7 @@
         "api": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
         "docs": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
         "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-12",
+        "lastChecked": "2026-12-13",
         "url": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
         "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Finland ao setor de educação em Ethiopia, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
       },
@@ -608,7 +436,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-13T02:57:57.868Z",
+        "checkedAt": "2026-12-13T06:06:26.052Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -630,9 +458,186 @@
         "name": "Percentage Change Calculator",
         "kind": "Calculadora de variação percentual",
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
-        "linkCheckedAt": "2026-12-12",
+        "linkCheckedAt": "2026-12-13",
         "linkCheckStatus": "ok",
         "desc": "Use this calculator to work out the percentage increase or decrease from one number to another"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Google Play Store Reviews Scraper API | App Review Extraction",
+        "checkedAt": "2026-12-13T06:06:32.982Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Google Play Store Reviews Scraper API | App Review Extraction · Apify Google Play Store Reviews Scraper API | App Review Extraction Pricing from $0.30 / 1,000 results Try for free Go to Apify Store Google Play Store Reviews Scraper API | App Review Extraction code-node-tools/google-play-reviews-scraper Try for free Copy setup for AI Copied Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competitor research, and tracking Android app performance at scale. Try it free today! Pricing from $0.30 / 1,000 results Rating 0.0 ( 0 ) Developer CodeNodeTools Maintained by Community Actor stats 1 Bookmarked 559 Total users 112 Monthly active users 2 months ago Last modified Categories Automation Developer tools Other Features Limited permissions Share README Input Pricing API Issues Google Play Reviews Scraper Extract Google Play Store reviews at scale with this powerful scraper API. Download app reviews in JSON, CSV, or Excel format for sentiment analysis, competitor research, and automated monitoring. The Google Play Reviews Scraper is a reliable tool to scrape Google Play reviews from any Android app without coding. Extract thousands of reviews with ratings, user feedback, developer replies, and metadata. Perfect for app developers, marketers, and data analysts who need to automate app store review scraping and track competitor app reviews. ✨ What can Google Play Reviews Scraper do? 🎯 Scrape multiple apps - Extract reviews from unlimited Google Play apps in a single run 🔄 Automated pagination - Automatically fetch thousands of reviews with smart pagination 🌍 Multi-language support - Scrape reviews in any language and from any country 🎚️ Advanced filtering - Filter by star rating, date range, keywords, developer replies, and more 📊 Export to any format - Download data as JSON, CSV, Excel, HTML, or RSS feed ⚡ Fast and reliable - Built-in rate limiting and proxy rotation to avoid blocks 🔗 API & webhooks - Integrate with n8n, Zapier, Make, or any tool via REST API ⏰ Schedule runs - Set up automated daily, weekly, or monthly review monitoring 📈 No coding required - Simple point-and-click interface for non-technical users 📊 What data can you extract from Google Play Store? Field Description Review Text Full review content written by users Rating Star rating (1-5) given by the reviewer User Name Name of the reviewer Date When the review was posted Thumbs Up Number of helpful votes the review received Developer Reply Response from the app developer (if any) Reply Date When the developer responded App Title Name of the application App ID Unique Google Play identifier Developer App developer/publisher name App Score Overall app rating Total Ratings Total number of ratings received 🚀 How to scrape Google Play reviews Add app IDs - Enter one or more Google Play app IDs (e.g., com.whatsapp ) Configure filters - Set maximum reviews, date range, rating filters, or keywords Run the scraper - Click \"Start\" and let the scraper collect reviews Export data - Download results as JSON, CSV, Excel, or connect via API How to find the app ID The app ID is in the Google Play Store URL. For example: URL: https://play.google.com/store/apps/details?id=com.spotify.music App ID: com.spotify.music 💰 How much does it cost to scrape Google Play reviews? Google Play Reviews Scraper uses consumption-based pricing - you only pay for what you use. The cost depends on the number of reviews scraped and filters applied. Free tier : Get started with Apify's free plan and scrape up to 500 reviews for free every month. Typical costs : 1,000 reviews ≈ $0.50 - $1.00 10,000 reviews ≈ $5.00 - $10.00 100,000 reviews ≈ $50.00 - $100.00 The scraper is optimized for efficiency with smart pagination and rate limiting to minimize compute unit consumption while maximizing results. 📥 Input Configure the scraper through an intuitive interface or JSON input: { \"appIds\" : [ \"com.whatsapp\" , \"com.spotify.music\" ] , \"maxReviews\" : 1000 , \"sort\" : \"NEWEST\" , \"lang\" : \"en\" , \"country\" : \"us\" , \"minScore\" : 1 , \"maxScore\" : 3 , \"keywords\" : [ \"bug\" , \"crash\" ] , \"dateFrom\" : \"2024-01-01\" } Input parameters appIds (required) - Array of Google Play app IDs to scrape maxReviews - Maximum reviews per app (default: 500) sort - Sort by NEWEST, RATING, or HELPFULNESS lang - Two-letter language code (default: \"en\") country - Two-letter country code (default: \"us\") minScore - Filter by minimum star rating (1-5) maxScore - Filter by maximum star rating (1-5) minThumbsUp - Minimum helpful votes required hasReply - Filter by developer reply status keywords - Array of keywords to search in reviews minReviewLength - Minimum review text length dateFrom - Start date (YYYY-MM-DD) dateTo - End date (YYYY-MM-DD) 📤 Output The scraper stores results in a dataset that you can export to CSV, JSON, Excel, HTML, or RSS . Each review includes complete metadata and app information. Output example { \"id\" : \"gp:AOqpTOFmAVORqfWGcaqfF39ftwFjGkjecjvjXnC3g\" , \"userName\" : \"John Smith\" , \"userImage\" : \"https://lh3.googleusercontent.com/...\" , \"date\" : \"2024-02-15T10:30:00.000Z\" , \"score\" : 5 , \"scoreText\" : \"5\" , \"text\" : \"Amazing app! Works perfectly and the support is great.\" , \"title\" : \"Best app ever\" , \"replyDate\" : \"2024-02-16T09:00:00.000Z\" , \"replyText\" : \"Thank you for your feedback!\" , \"thumbsUp\" : 42 , \"url\" : \"https://play.google.com/store/apps/details?id=com.example.app\" , \"version\" : \"2.1.0\" } 🔗 Google Play scraper API and integrations How to use the Google Play scraper Python API Access scraped reviews programmatically using the Apify API: from apify_client import ApifyClient client = ApifyClient ( 'YOUR_API_TOKEN' ) # Start the scraper run = client . actor ( 'YOUR_ACTOR_ID' ) . call ( run_input = { 'appIds' : [ 'com.whatsapp' ] , 'maxReviews' : 1000 } ) # Fetch results dataset = client . dataset ( run [ 'defaultDatasetId' ] ) reviews = dataset . list_items ( ) . items How to automate Google Play review alerts in Slack Set up automated notifications when new reviews are posted: Run the scraper on a schedule (daily/hourly) Use Apify webhooks to trigger on run completion Connect webhook to Slack via Zapier or n8n Filter for negative reviews (1-3 stars) to get instant alerts How to connect Google Play reviews to n8n Integrate with n8n for powerful automation workflows: Use the Apify node in n8n Configure the Google Play Reviews Scraper Process results with n8n's data transformation Send to Google Sheets, databases, or notification services Example workflow : Scrape reviews → Filter negative feedback → Create Jira tickets → Notify team in Slack How to track competitor app reviews automatically Monitor competitor apps and stay ahead: Add competitor app IDs to the input Schedule the scraper to run daily or weekly Set up webhooks to trigger on new negative reviews Export data to your analytics dashboard or CRM 📊 How to export Google Play reviews to CSV The scraper automatically formats data for easy export: Run the scraper with your target apps Go to the Storage tab after the run completes Click Export and select CSV format Download or send directly to Google Drive, Dropbox, or S3 You can also use the API to bulk download Android app reviews programmatically. 📈 How to visualize app store reviews in Looker Studio Connect scraped data to Looker Studio for visual analytics: Export reviews to Google Sheets using Apify integration Connect Google Sheets to Looker Studio as a data source Create dashboards with sentiment trends, rating distribution, and keyword analysis Set up automated refresh to update dashboards daily 🎯 Use cases for Google Play reviews data App store competitor review analysis Track competitor ratings and sentiment trends Identify feature requests users are asking for Monitor competitor app updates and user reactions Benchmark your app performance against competitors Sentiment analysis and product insights Analyze user sentiment with NLP tools Extract common complaints and feature requests Identify bugs and technical issues from reviews Track sentiment changes over time after updates Customer support and engagement Find unanswered negative reviews that need responses Monitor brand mentions and user feedback Identify power users and brand advocates Track customer satisfaction metrics (NPS, CSAT) Market research and ASO Research keywords users mention in reviews Understand user language for app store optimization Identify market gaps and opportunities Analyze seasonal trends in user feedback 🔧 Advanced tips and tricks How to scrape Play Store reviews without coding This scraper requires zero coding knowledge: Simply enter app IDs in the input form Configure filters using dropdown menus Click \"Start\" and wait for results Download data in your preferred format How to bypass rate limits when scraping Google Play The scraper includes built-in protections: Automatic rate limiting with delays between requests Proxy rotation to avoid IP blocks Smart retry logic for failed requests Pagination handling to fetch large datasets Filter reviews for specific insights Find bugs and crashes : { \"maxScore\" : 2 , \"keywords\" : [ \"bug\" , \"crash\" , \"broken\" , \"not working\" ] } Track unanswered complaints : { \"maxScore\" : 3 , \"hasReply\" : \"withoutReply\" } Get popular positive reviews for marketing : { \"minScore\" : 5 , \"minThumbsUp\" : 50 , \"minReviewLength\" : 100 } ❓ Frequently Asked Questions Is it legal to scrape Google Play reviews? Yes, scraping publicly available Google Play reviews is legal. The scraper only extracts public data that users have chosen to share. It does not access private information, user accounts, or any data behind authentication. However, always review Google's Terms of Service and consult legal counsel for your specific use case. What is the best tool to scrape app store reviews? The Google Play Reviews Scraper on Apify is one of the most reliable tools for extracting app reviews. It offers: No coding required Advanced filtering options Automatic pagination and rate limiting Multiple export formats API access and webhook integrations Scheduled runs for automation How to scrape Google Play reviews without getting blocked? This scraper includes anti-blocking measures: Built-in delays between requests Proxy rotation (when using Apify proxies) Realistic request patterns Automatic retry logic Can I scrape reviews from multiple apps at once? Yes! Simply add multiple app IDs to the appIds array. The scraper will process each app sequentially with proper rate limiting between apps. How often can I run the scraper? You can run the scraper as often as needed. For automated monitoring, we recommend: Popular apps: Daily or hourly Medium apps: 2-3 times per week Small apps: Weekly Use Apify's scheduling feature to automate runs. Can I integrate this with my existing tools? Absolutely! The scraper supports: REST API for programmatic access Webhooks for real-time notifications Zapier, Make, n8n for no-code automation Direct exports to Google Sheets, S3, Dropbox What's the difference between this and the official Google Play API? The official Google Play Developer API only provides access to reviews for apps you own. This scraper allows you to: Extract reviews from any public app Scrape competitor app reviews Get more detailed filtering options Export data in multiple formats No API key or app ownership required 🆚 Apify Google Play Reviews Scraper alternative Looking for alternatives? This scraper stands out because: ✅ No coding required - Simple interface for everyone ✅ Advanced filters - More options than most alternatives ✅ Bulk scraping - Process multiple apps simultaneously ✅ Reliable infrastructure - Built on Apify's proven platform ✅ Fair pricing - Pay only for what you use ✅ Great support - Active maintenance and updates 🐛 Troubleshooting and known issues No reviews returned Check that the app ID is correct Try different language/country combinations Some apps may have reviews disabled Verify the app has public reviews on Google Play Fewer reviews than expected Filters may be too restrictive Some reviews may not match your criteria The app may have fewer reviews in the selected language/country Try increasing maxReviews or adjusting filters Rate limiting errors The scraper includes automatic rate limiting If you encounter issues, try reducing the number of apps Use Apify's residential proxies for better reliability 💬 Feedback and support Found a bug or have a feature request? We'd love to hear from you! 🐛 Report issues in the Issues tab 💡 Request features via the Issues tab 📧 Contact us for custom solutions or enterprise needs ⭐ Rate the Actor if you find it useful 🔗 Related Actors App Store Reviews Scraper - Scrape iOS app reviews from Apple App Store Google Play App Details Scraper - Extract app metadata, screenshots, and descriptions Review Sentiment Analyzer - Analyze sentiment of scraped reviews with AI Made with ❤️ by the Apify community. This Actor is not affiliated with Google or Google Play Store. You might also like App Store Reviews Scraper API | $0.10/1K Reviews thewolves / appstore-reviews-scraper App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves. The Wolves 3.9K 5.0 (10) Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, developer replies, feature ratings and app versions by package ID or URL. Filter by country and language, sort by relevance or date. The Wolves 3.1K 5.0 (7) App Store Scraper: Reviews, App Details, Search & Charts wulfcare / app-store-scraper Scrape Apple App Store reviews with no 500 cap (any country, newest/helpful/critical sort, star and date filters, developer replies), full app details with rating histogram, version history and App Privacy labels, search results, top charts, developer apps and similar apps. Wulfcare Data 384 Reddit Scraper: Posts, Comments, Subreddits & Search automation-lab / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles and Reddit search results. Several keywords per run, comment order, date range and NSFW filters. No login or API key. From $1.15 per 1,000 posts and $0.75 per 1,000 comments; empty runs are free. Export JSON, CSV, Excel or AI/RAG. Automation Lab 21K 4.7 (5) Google Play Store Reviews Scraper neatrat / google-play-store-reviews-scraper 🌟 Scrape thousands of Google Play Store reviews with advanced filters. Fast, clean, and customizable. Neatrat 4K 4.9 (9) Reddit Scraper - Posts, Comments, Search & Subreddits harshmaur / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles, and keyword search results - no API key, no rate limits, no login or session cookies, no RSS. Full comment threads, 60+ fields per post, media and galleries. Works with all AI Agents, MCP, n8n, Make, Zapier and more. Harsh Maur 26K 4.7 (43) App Reviews Scraper: Google Play & App Store Review Extractor code-node-tools / app-reviews-scraper Scrape and filter reviews from Google Play and the App Store by rating, keyword, date, and developer reply status. Find competitor complaints, feature requests, and sentiment trends in minutes. Supports keyword-based app discovery and multi-country data collection. CodeNodeTools 294 YouTube Scraper - Search, Videos, Channels & Playlists code-node-tools / youtube-scraper YouTube scraper to extract video metadata from channels, playlists & search. Scrape YouTube videos without API limits - get titles, views, likes, thumbnails, transcripts & more. Fast YouTube channel scraper & playlist scraper. No YouTube API key required. Export to CSV/JSON. CodeNodeTools 22 Web Fetch apify / web-fetch Download any web page by URL and convert it to clean Markdown, plain text, HTML, and other formats. Automatically renders JavaScript and works around bot blocking. The Actor provides a real-time API for quick response times. Apify 95K Google Play Store Reviews Scraper solidcode / google-play-store-reviews-scraper [💰 $0.2 / 1K] Extract reviews from any app on Google Play — reviewer, rating, text, date, helpful votes, app version, device, and developer replies. Accepts app package names or full Play Store URLs. SolidCode 151",
+        "structuredData": [
+          {
+            "@type": "Organization",
+            "name": "Apify",
+            "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+            "url": "https://apify.com/"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Play Store Reviews Scraper API | App Review Extraction",
+            "description": "Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competitor research, and tracking Android app performance at scale. Try it free today!",
+            "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
+            "applicationCategory": "BrowserApplication",
+            "offers": {
+              "@type": "Offer",
+              "description": "from $0.30 / 1,000 results"
+            }
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [
+          {
+            "rows": 13,
+            "columns": 2
+          }
+        ],
+        "resourceLinks": [
+          {
+            "url": "https://apify.com/partners",
+            "label": "Apify Partners"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Apify Store Actors for any job on the web"
+          },
+          {
+            "url": "https://crawlee.dev/",
+            "label": "Crawlee Web scraping and crawling library"
+          },
+          {
+            "url": "https://docs.apify.com/",
+            "label": "Documentation Full reference for the Apify platform"
+          },
+          {
+            "url": "https://docs.apify.com/academy",
+            "label": "Web scraping academy Courses for beginners and experts"
+          },
+          {
+            "url": "https://docs.apify.com/api",
+            "label": "API reference"
+          },
+          {
+            "url": "https://help.apify.com/en/",
+            "label": "Help and support Advice and answers about Apify"
+          },
+          {
+            "url": "https://apify.com/change-log",
+            "label": "Changelog See what’s new on Apify"
+          },
+          {
+            "url": "https://apify.com/success-stories",
+            "label": "Customer stories Find out how others use Apify"
+          },
+          {
+            "url": "https://apify.com/about",
+            "label": "About Apify"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Go to Apify Store"
+          },
+          {
+            "url": "https://apify.com/code-node-tools/google-play-reviews-scraper/api/python",
+            "label": "API"
+          },
+          {
+            "url": "https://apify.com/thewolves/appstore-reviews-scraper",
+            "label": "App Store Reviews Scraper API | $0.10/1K Reviews thewolves / appstore-reviews-scraper App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, versio"
+          },
+          {
+            "url": "https://apify.com/thewolves/google-play-reviews-scraper",
+            "label": "Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, develop"
+          },
+          {
+            "url": "https://apify.com/harshmaur/reddit-scraper",
+            "label": "Reddit Scraper - Posts, Comments, Search & Subreddits harshmaur / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles, and keyword search results - no API key, no rate limits, no l"
+          },
+          {
+            "url": "https://apify.com/code-node-tools/youtube-scraper",
+            "label": "YouTube Scraper - Search, Videos, Channels & Playlists code-node-tools / youtube-scraper YouTube scraper to extract video metadata from channels, playlists & search. Scrape YouTube videos without API "
+          },
+          {
+            "url": "https://apify.com/apify/web-fetch",
+            "label": "Web Fetch apify / web-fetch Download any web page by URL and convert it to clean Markdown, plain text, HTML, and other formats. Automatically renders JavaScript and works around bot blocking. The Acto"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Apify Store"
+          },
+          {
+            "url": "https://docs.apify.com/api",
+            "label": "API reference"
+          },
+          {
+            "url": "https://apify.com/partners/actor-developers",
+            "label": "Get paid on Apify"
+          },
+          {
+            "url": "https://apify.com/partners",
+            "label": "Apify Partners"
+          },
+          {
+            "url": "https://apify.com/api",
+            "label": "APIs"
+          },
+          {
+            "url": "https://blog.apify.com/what-is-web-scraping/",
+            "label": "What is web scraping?"
+          },
+          {
+            "url": "https://blog.apify.com/best-web-scraping-tools/",
+            "label": "Best web scraping tools"
+          },
+          {
+            "url": "https://blog.apify.com/what-are-the-best-python-web-scraping-libraries/",
+            "label": "Python web scraping libraries"
+          },
+          {
+            "url": "https://apify.com/about",
+            "label": "About Apify"
+          },
+          {
+            "url": "https://docs.apify.com/legal",
+            "label": "© 2026 Apify"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+        "name": "Google Play Store Reviews Scraper API",
+        "kind": "BrowserApplication",
+        "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
+        "linkCheckedAt": "2026-12-13",
+        "linkCheckStatus": "ok",
+        "desc": "Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competitor research, and tracking Android app performance at scale. Try it free today! Free tier : Get started with Apify's free plan and scrape up to 500 reviews for free every month."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -748,6 +753,277 @@
     },
     {
       "schemaVersion": 1,
+      "id": "19f3fd4a9a265175d9bda17cfb2e45097656a3b2a9ca632f0c3bc48529f002fe",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "NCS Award for Best Commentary",
+        "checkedAt": "2026-12-13T06:06:32.982Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2026-12-14",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "NCS Award for Best Commentary – New Competition School Skip to content New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy? Are you concerned about the dangers of concentrated economic power? Do you have views on how it could, or should, be countered? If so, consider entering the inaugural New Competition School Award for Best Commentary. The New Competition School (NCS) is a community of academics, members of civil society, practitioners and journalists seeking to address rising concentrations of private corporate power and the economic, political and societal dangers that flow from it. We take no corporate funding. The NCS Award for Best Commentary aims to recognise and platform outstanding work by students interested in competition law, economics and policy. We are looking for lively, practical contributions with a touch of ingenuity, which have the potential to shift the Overton window within competition law and policy. This year, we have teamed up with Tech Policy Press , a nonprofit publication read by policymakers, academics, journalists and technologists across the world. The winning entry and up to three runners-up will be edited and published there. For intellectually ambitious students and early career researchers, a publication in TPP is prestigious, and a great way to get your ideas out there alongside those of former ministers and regulators. Topic Europe’s economy is increasingly dominated by big business. Recent technological revolutions – particularly digitisation, platformisation, and the development of generative artificial intelligence – have opened up a plethora of new possibilities. Among them, has been an enhanced potential for the businesses that create and build these technologies to use them as an instrument to coerce and extract from other businesses that depend on them: a phenomenon that economist Cecilia Rikap calls “ control beyond ownership ”. A collective dependence on a small number of companies, whether in technology, pharma, agriculture or other sectors, leads to economic domination, where powerful businesses arbitrarily interfere with less powerful actors that depend on them. This situation is inherently anti-democratic , and fundamentally inimical to Europe’s socio-economic model . The abuse of economic power by large companies to harm smaller competitors or customers is often overlooked, and its pathological economic and social effects underacknowledged. Where instances of abuse have been detected and documented, competition authorities have been slow to react, and largely ineffective when they have. This neutering of the law has been the product of many factors, but a key contributor has been the rise of the “ more economic approach ” that has dramatically reduced the conceptual range of the law, and the scope for intervention. Among its prescriptions is that structural remedies, including but not limited to breakups, should only be used as a last resort. As Regulation 1/2003 prescribes , behavioural remedies have been used instead, in almost every instance. Yet the systemic concentration of market power we observe today is structural in nature, and must be addressed with a response that seeks to alter that structure. In that light, entries to the New Competition School Award for Best Commentary should be on one of the following topics: Choose one competition law decision in which behavioural remedies were preferred over structural remedies, and propose an alternate outcome and timeline where a spinoff or breakup was used instead. Describe and analyse an act (or acts) of aggression by an economically powerful business towards smaller competitors, suppliers, customers or other stakeholders from a perspective of an impacted company or an impacted person. Submission details Contributions should be complete drafts of a short article between 800 and 1500 words, themed around one of the two topics above. It must be drafted in line with the TPP contributor guidelines , and should be accessible to a policy-literate, but non-specialist audience. Submissions should include the names and affiliations of all authors, be in .docx or .odt format, and emailed to: newcompetitionschool@rebalance-now.de with the subject line “NCS Award for Best Commentary Submission”. Any conflicts of interest and corporate financing must be disclosed. If you have questions, please get in touch via the above email address. Eligibility Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc.: please get in touch if you are unsure). Co-authorship is encouraged, especially where it facilitates interdisciplinarity, providing all authors are eligible. Generative AI use should be declared, and is permitted for spell-checking, proof-reading, translation and general research purposes only. AI slop will not be considered. The entry must be unpublished and not under consideration elsewhere. Timeline Submissions close 14 December 2026 at 23:59 CET. Entrants will be notified on or before 31 January 2027. Jury and evaluation criteria Submissions will be evaluated according to their structure of thought, evidence base, practicality to inform enforcement and state intervention, awareness of the dangers of corporate power, and their relevance to current news and recent developments in competition policy. Entries will be pre-screened by New Competition School members Spencer Cohen (Geradin Partners), Todd Davies (University College London), Justine Haekens (KU Leuven) and Brianna Rock (Rebalance Now). The independent jury consists of scholars, practitioners, enforcers and policymakers: Barry Lynn (Executive Director, Open Markets Institute), Kati Cseres (Professor, University of Amsterdam), Alberto Alemanno (Professor, HEC Paris) and Ramsha Jahangir (Deputy Editor at Tech Policy Press).",
+        "structuredData": [
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "19f3fd4a9a265175d9bda17cfb2e45097656a3b2a9ca632f0c3bc48529f002fe",
+        "org": null,
+        "title": "NCS Award for Best Commentary",
+        "summary": "New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy?",
+        "type": "Award",
+        "scope": "Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc",
+        "themes": [
+          "Oportunidades editoriais"
+        ],
+        "fit": 5,
+        "deadline": "2026-12-14",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+        "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
+      },
+      "missingFields": [
+        "org"
+      ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "c3a45c28554757a17fcd99f71728d03a9b0a9fed76474df08a7b366a62d7c733",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+        "discoveryProviders": [
+          "Opportunity Desk"
+        ],
+        "pageTitle": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk",
+        "checkedAt": "2026-12-13T06:06:32.982Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-22",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Sunday, December 13 Facebook X (Twitter) LinkedIn Instagram Telegram CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) Jude Ogar December 10, 2026 3 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027 . The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Fellows and their national media partners will collaborate to produce impactful stories in one or more of the following media: broadcast documentary series, podcast, series of published articles by the end of 2028. Indigenous health encompasses a wide variety of topics, such as access to healthcare for marginalized communities, systemic biases, the impacts of social determinants of health for Indigenous Peoples, mental health disparities, the effects of systemic racism in healthcare, genocide, intergenerational trauma, and equitable access to trauma informed care for all. Benefits This prestigious Fellowship provides a one-year research stipend of $100,000 for a mid-career Indigenous journalist with at least five years’ experience, and $50,000 publishing partner support. Eligibility Open to Indigenous (First Nations, Inuit, and Métis) journalists working with a publishing partner to support editorial, production and multimedia capacity. They should have at least five years experience. Application Your application must include the following: Updated curriculum vitae Statement about your connection or ties to the Indigenous (First Nations, Inuit and Métis) community. A tightly-focused story pitch of no more than 1,000 words on a Indigenous health topic that demonstrates command of and insight into the proposed subject area, and that explains the story’s interest to a Canadian audience. Applicants are also encouraged to highlight any potential impacts on public policy, if applicable. The pitch should address a single topic, reveal research into the subject matter, and offer insight into possible storylines and interviewees. Applicants should clearly indicate as part of their application whether they have applied for any other grants, fellowships or related funding, or whether there are any current or potential institutional partners associated with the proposal. They should also indicate the media format(s) they intend to use for their project. A reporting plan (no more than 500 words) outlining the logistics of how and when the work will be researched, produced and distributed/published within the 2028 calendar year and the names/roles of all currently confirmed publishing team members. A completed letter of support form from an established and reputable Canadian media outlet with national reach, recognized for its journalistic integrity and high editorial standards, including a commitment to publish or broadcast the finished project to a Canadian audience in English or French. Links to three examples of your work displaying the range of the skills needed to deliver on the story pitch. Any work behind a paywall should include a working username and password to access the story, or should be saved in a downloadable format (eg. PDF) and uploaded to a file sharing service with a functioning link. Click here to apply For more information, visit CJF Indigenous Health Journalism Fellowship . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article CJF Black Journalism Fellowships 2027 (up to $35,000) Next Article Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers! Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts FCDO Senior Research Fellowships 2027 December 12, 2026 Closes in 36 days Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 December 12, 2026 Closes in 29 days Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) December 12, 2026 Closes in 18 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 FCDO Senior Research Fellowships 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
+        "structuredData": [
+          {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Opportunity Desk"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunity Desk",
+            "url": "https://opportunitydesk.org"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/CJF-Indigenous-Health-Journalism-Fellowship-2027.png"
+          },
+          {
+            "@type": "WebPage",
+            "name": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk",
+            "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+            "datePublished": "2026-12-10T04:45:10+00:00",
+            "dateModified": "2026-12-10T04:45:12+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "Jude Ogar",
+            "url": "https://opportunitydesk.org/author/judeogar/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk",
+            "description": "Deadline: January 22, 2027",
+            "author": {
+              "name": "Jude Ogar"
+            },
+            "datePublished": "2026-12-10T04:45:10+00:00",
+            "dateModified": "2026-12-10T04:45:12+00:00"
+          },
+          {
+            "@type": "Article",
+            "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Opportunity Desk"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jude Ogar",
+              "url": "https://opportunitydesk.org/author/judeogar/"
+            },
+            "datePublished": "2026-12-10T04:45:10+00:00",
+            "dateModified": "2026-12-10T04:45:12+00:00"
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "c3a45c28554757a17fcd99f71728d03a9b0a9fed76474df08a7b366a62d7c733",
+        "org": "Opportunity Desk",
+        "title": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
+        "summary": "The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Benefits This prestigious Fellowship provides a one-year research stipend of $100,000 for a mid-career Indigenous journalist with at least five years’ experience, and $50,000 publishing partner support. Eligibility Open to Indigenous (First Nations, Inuit, and Métis) journalists working with a publishing partner to support editorial, production and multimedia capacity.",
+        "type": "Fellowship",
+        "scope": "Open to Indigenous (First Nations, Inuit, and Métis) journalists working with a publishing partner to support editorial, production and multimedia capacity",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-22",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
+        "apply": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
+        "discoveryProviders": [
+          "Opportunity Desk"
+        ],
+        "pageTitle": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk",
+        "checkedAt": "2026-12-13T06:06:32.982Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-14",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Sunday, December 13 Facebook X (Twitter) LinkedIn Instagram Telegram Kamaran Awards 2026 for Photojournalists Jude Ogar December 10, 2026 2 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: January 14, 2027 Applications are open for the Kamaran Awards 2026 . The awards are presented by Metrography and carry the name of its co-founder Kamaran Najm. Najm was captured near Kirkuk on 12 June 2014 while photographing fighting between Islamic State militants and Kurdish Peshmerga forces. He has been missing since. The awards are given across three categories: Story of the Year — For a photo story completed in 2026. Any subject, any country. Entries are judged on the effect the work had after publication. Young Photojournalist of the Year — For photojournalists aged 24 or under, judged against the same standard as every other entry. Kurdistan Region and Iraq Grant — For a photojournalist or journalist from Iraq or the Kurdistan Region. Unlike the other two categories, the grant funds work that has not been made yet: a course, a workshop, a masterclass, or a project the applicant has not been able to begin. Benefits Story of the Year — $10,000. Young Photojournalist of the Year — $5,000. Kurdistan Region and Iraq Grant — $5,000. Eligibility Open to photojournalists of any nationality, The photojournalists may be working anywhere in the world. Application Entry is free. Entries close on 14 January 2027 at 23:59 UTC. There are two forms: one for Story of the Year and Young Photojournalist of the Year , and a separate one for the Kurdistan and Iraq Grant . For more information, visit Kamaran Awards . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article World Press Photo Contest 2027 (€10,000 prize) Next Article American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded) Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts L’Oréal Paris Women for Worth Awards 2027 December 12, 2026 Closes in 18 days FCDO Senior Research Fellowships 2027 December 12, 2026 Closes in 36 days Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 December 12, 2026 Closes in 29 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 FCDO Senior Research Fellowships 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
+        "structuredData": [
+          {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Opportunity Desk"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunity Desk",
+            "url": "https://opportunitydesk.org"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/Kamaran-Awards-2026.png"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk",
+            "url": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
+            "datePublished": "2026-12-10T02:50:25+00:00",
+            "dateModified": "2026-12-10T02:50:29+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "Jude Ogar",
+            "url": "https://opportunitydesk.org/author/judeogar/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk",
+            "description": "Deadline: January 14, 2027",
+            "author": {
+              "name": "Jude Ogar"
+            },
+            "datePublished": "2026-12-10T02:50:25+00:00",
+            "dateModified": "2026-12-10T02:50:29+00:00"
+          },
+          {
+            "@type": "Article",
+            "url": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Opportunity Desk"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jude Ogar",
+              "url": "https://opportunitydesk.org/author/judeogar/"
+            },
+            "datePublished": "2026-12-10T02:50:25+00:00",
+            "dateModified": "2026-12-10T02:50:29+00:00"
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+        "org": "Opportunity Desk",
+        "title": "Kamaran Awards 2026 for Photojournalists",
+        "summary": "The awards are presented by Metrography and carry the name of its co-founder Kamaran Najm. The awards are given across three categories: Story of the Year — For a photo story completed in 2026. Young Photojournalist of the Year — For photojournalists aged 24 or under, judged against the same standard as every other entry.",
+        "type": "Award",
+        "scope": "Open to photojournalists of any nationality, The photojournalists may be working anywhere in the world",
+        "themes": [
+          "Fotografia",
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-14",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
+        "apply": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -756,7 +1032,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-13T02:57:53.281Z",
+        "checkedAt": "2026-12-13T06:06:23.946Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -843,86 +1119,6 @@
       "missingFields": [
         "org"
       ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "ec473f1464829ccc781473f5918744a2af2278665845687721a0965277653af2",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.poynter.org/commentary/2026/why-ideas-outlast-technology-in-journalism/",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "PolitiFact's new platform is a reminder that ideas outlast technology - Poynter",
-        "checkedAt": "2026-12-13T02:58:00.349Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "PolitiFact's new platform is a reminder that ideas outlast technology - Poynter PolitiFact's new platform is a reminder that ideas outlast technology - Poynter DONATE What do you want to search? Submit Sign In | Membership News Training Ethics Fact-Checking Media Literacy AI Events Future of Public Media Newmark Ethics Center IFCN MediaWise PolitiFact Contest Donate About Us Press Freedom Watch The Poynter 50 Podcasts Artificial Intelligence Business & Work Reporting & Editing Fact-Checking Ethics & Trust Local News Journalism, Media & Communication Training Poynter Membership Categories Consulting & Coaching For ACES Members For Local News Funders All Categories Broadcast & Visual Journalism Business & Work Ethics Fact-Checking & Media Literacy Leadership Reporting & Editing Writing Poynter ACES Introductory Certificate in Editing Poynter ACES Intermediate Certificate in Editing Poynter ACES Advanced Certificate in Editing Workshops and Coaching Tools for Funders Ethics Ethics Training Ethics Articles AI Ethics Public Editor Project Get Ethics Advice Fact-Checking Articles IFCN IFCN Grants International Fact-Checking Day Teen Creator Network PolitiFact MediaWise Media Literacy Resources AI Literacy Ambassadors Teen Creator Network Research & News International en Español MediaWise Training All Events The 2026 Poynter Journalism Prizes The Markoff Family National Prize for Investigative Reporting on Misinformation and Disinformation Poynter Journalism Prizes Winners Commentary Tech & Tools The PolitiFact homepage is shown on Aug. 29, 2007, shortly after the fact-checking site launched. The original publishing platform powered the site for nearly 19 years. (Internet Archive/Wayback Machine) By: Matt Waite July 22, 2026 I got a text message last week that frankly I had expected a long, long time ago: PolitiFact was getting a new content management system. Online news organizations get new CMSes all the time, so why do I care about this one? It meant the CMS I started in June 2007 was officially going to be retired. Funny enough, that text came from Bill Adair , the same Bill Adair who called me about making a fact-checking website in late May 2007 when we both worked for the Tampa Bay Times. The project launched in June. And by “project” and “launch” I mean I ran django-admin startproject on a computer I rescued from the trash and put Linux on it. No manager gave me permission for any of it. I just did it. We told them about it when it was working and they could see a page and click on it. We launched in August 2007, just about two months after that first conversation. In April 2009, PolitiFact became the first website to win a Pulitzer Prize, a staff award for national reporting. The award citation praised the site because it “used probing reporters and the power of the World Wide Web to examine more than 750 political claims, separating rhetoric from truth to enlighten voters.” It’s insane to realize you’ve had functioning code on the internet for 19 years. The last time I touched it was 2011 when I joined the faculty at the University of Nebraska-Lincoln. It was patched, maintained and modernized along the way since, but the core functionality and the original guiding idea were fully intact. I honestly thought I’d be more emotional about it, but as I said, I expected this to happen years ago. To put it into context, we were still counting the months since my son was born when PolitiFact started. He’s starting his sophomore year of college next month. It’s been that long. But given the state of things, it’s a chance to reflect. What lessons are there to learn? What, if anything, should we take from this? I’ve got three. 1. It’s not about the code. It never was. So many people over the years have asked me about how I learned to write all the code and what about the code. And I’ve said for nearly 20 years now, the code is unimportant. It was always the idea and the architecture. I could have started this in any language and any framework, and it would have worked. The real magic was the idea of breaking a unit of journalism — the fact check — into its atomic elements and then using those connections to create new things. To treat journalism like data, and use that data to make journalism. The custom CMS was really just a way to make all the connections needed for one fact check: who said it, what did they say, when did they say it, where, what was it about and most importantly, is it true or not? Sure, there’s a headline and a place for body copy. But that was just the start. Fast forward to the year of our lord two thousand and twenty-six and the code means even less today than it did back then. Back then, a human — me — had to write the code. Now, anyone with a $20-a-month Anthropic account can vibecode their way into a simple and functioning CMS. We used Django then, and Django has continually gotten better and more sophisticated since 2007, so it stands to reason you could say “hey claude make me a cms using django for a fact-checking website that rates things politicians say on a scale of factuality” and in minutes to hours, you’ll have something functioning. But will it be the same thing? No (on many levels). And that has nothing to do with the code — it’s the idea. It’s a philosophy, expressed one human decision at a time. Journalism needs more ideas that take the essence of what we do and put it into new and different containers for new and different ways of consuming information and reaching audiences. You can vibecode your way into a demo, but if the idea sucks, it doesn’t matter how good of a coding model you used. So many people are learning this now. You can make something with AI in minutes, but a crap idea is still a crap idea. 2. The cost of demos is now cheap Something I wrote in 2009 after PolitiFact won the Pulitzer still gets brought up from time to time from … ahem … more experienced people in this space: Demos, not memos . The short version is this: It’s a hell of a lot easier to sell your idea when it isn’t in a two-page memo. Don’t write the memo: Build the demo instead. We built the demo for PolitiFact in weeks and launched in months. That’s breathtaking speed for a newspaper at the time. Most people in a news organization now don’t even have that kind of time. Good news: You don’t need it. Demos can be done in hours, not weeks. You could say the 2026 version of my post is now “slop demos, not slop memos,” but honestly, which would you rather have? Reading slop memos is its own circle of hell. Slop demos at least give you something to work with. And, sometimes the slop demo tells you considerably more about the idea than writing it out. Earlier this year, I had an idea for a project — what it was doesn’t matter — and when I described it to people, they said ooh, that’s cool. And so I sat down with Claude to build it. After four different sessions where I used up my quota of tokens multiple times, I had it. A complete demo. All of the functionality. The proof of concept. A start to the infrastructure that would be needed to run it. It worked. And holy crap did it suck. The water-cooler version sounded great. The actual version? So insufferably boring and nerdy that no audience would ever want to use it. I would have never known that had I not spent six whole hours building a demo that would have taken me weeks at the peak of my powers back in the late 2000s. The demo is not the finished product — the lesson vibecoders everywhere are learning — but good lord has AI removed the excuse to not make the demo. The cost of trying ideas, testing them out and tossing them out is so small now. We should take advantage. 3. More punk rock, less music class This is as much a note to my students as it is to anyone: The world needs more punk rock, less follow-the-book lessons. Did I know how to do any of this when I started? Not really. PolitiFact was the second Django project I built, and the first to ever see the light of day. I was learning how to do this on the fly, pre-LLM, pre-Stack Overflow. I learned by making scores of mistakes, reading documentation, pestering friends over instant messaging, begging a lifetime of favors from people. We started without asking permission. Forgiveness never came up after everyone saw the demo. We kept grinding — iterating, trying things, bouncing ideas off of each other — too stupid to know what we didn’t know. We didn’t know what the next problem was until we got to it. And even after we launched, we started solving the problems we didn’t know we had. We didn’t have a sheet of music to play from, and couldn’t read it if we did. We had an idea, some power chords and some amplifiers. It was punk rock. No one taught us how to do this. We just did it. The current generation of student, broadly speaking, does not function well without very specific instructions. They don’t handle ambiguity well. They handle confrontation and failure even worse. The ones I work with seem to be completely allergic to trying the things they’ve learned in class outside of it. From what I’m told, the reason why comes back to the same thing: What if I fail? Doing exactly what you tell me is safe. Making up something new and unproven is not. No great thing ever happened by Doing Things The Way We’ve Always Done Them. And students, I am begging you, go to class, learn the thing, and then realize that what you do in class will never be enough. I’m telling you this as someone who teaches classes. What you do in class is just practice. What you do outside of it — on your own, with only your grit and guts — is the whole game. Have ideas of your own. Have the courage to try them. You don’t need permission. You just need to try. And who knows, maybe you too will create something that lasts, even when you yourself don’t believe it will. This kind of journalism doesn’t fund itself. Poynter helps you understand what’s happening in the media industry and how it shapes the news you read every day. Donations power our nonprofit newsroom and keep stories like these free for everyone. DONATE Tags: AI , Anthropic , Artificial Intelligence , Bill Adair , Claude , CMS , content management systems , digital journalism , Fact Checking , journalism innovation , journalism technology , PolitiFact , product development , product thinking , Pulitzer Prize , startup culture , vibecoding Matt Waite Matt Waite is a professor of practice in journalism at the University of Nebraska-Lincoln, teaching courses in data journalism, sports data analysis and visualization, reporting… Matt Waite Opinion | Time’s interesting choice for Person of the Year Past notable people were generally of the political, entertainment or media spaces. But this year’s direction is different. December 11, 2026 Tom Jones Opinion | Trump’s next press secretary once called him unfit to lead CNN unearthed Fox News interviews and a political ad from 2016 in which Mike Waltz sharply criticized Trump December 10, 2026 Tom Jones Professional wrestling has found an unlikely home on public television Suplexes and body slams are helping PBS stations in Missouri and Tennessee reach new audiences and rethink what it means to serve their communities December 10, 2026 Gregory Wakeman Poynter awards $50,000 in reporting grants to explore the impact of incarceration on families Five reporting projects will examine the challenges faced by incarcerated people, their families and communities December 10, 2026 Lisa Geiger Poynter Journalism Prizes to serve as host for part of new $1 million national investigative reporting award program The Markoff Family National Prize for Investigative Reporting on Misinformation and Disinformation is one of 5 new awards December 9, 2026 Jennifer Orsi Back to News Become a Poynter Member Don't miss out on a year of learning. JOIN TODAY Already a Member? Log in Start your day informed and inspired. Subscribe Get the Poynter newsletter that's right for you. Media Jobs News Director Assistant Managing Editor Newsroom Fellow EXECUTIVE DIRECTOR Professor and Chair, Department of Journalism Video Editor Audience Editor Dean, Hussman School of Journalism and Media Enterprise Reporter — Washington D.C. Managing Producer for National News Search Media Jobs Advertise a job &times; This kind of journalism doesn’t fund itself. Poynter helps you understand what’s happening in the media industry and how it shapes the news you read every day. Donations power our nonprofit newsroom and keep stories like these free for everyone. DONATE",
-        "structuredData": [
-          {
-            "@type": "Article",
-            "author": [],
-            "datePublished": "2026-07-22T11:00:15+00:00"
-          },
-          {
-            "@type": "WebPage",
-            "name": "PolitiFact's new platform is a reminder that ideas outlast technology - Poynter",
-            "description": "As PolitiFact retires the platform that powered its first 19 years, its original developer argues ideas matter more than tools",
-            "url": "https://www.poynter.org/commentary/2026/why-ideas-outlast-technology-in-journalism/",
-            "datePublished": "2026-07-22T11:00:15+00:00"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://www.poynter.org/wp-content/uploads/2026/07/PolitiFact-old-homepage.png",
-            "contentUrl": "https://www.poynter.org/wp-content/uploads/2026/07/PolitiFact-old-homepage.png"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Poynter",
-            "description": "A global leader in journalism. Strengthening democracy.",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Organization",
-            "name": "The Poynter Institute",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Person",
-            "name": "Matt Waite",
-            "description": "Matt Waite is a professor of practice in journalism at the University of Nebraska-Lincoln, teaching courses in data journalism, sports data analysis and visualization, reporting and a variety of technology related courses involving drones and AI. He joined the faculty in 2011. For nearly 15 years, Waite worked in daily newspapers in Arkansas and Florida, winning numerous awards in both states for his work. At the Tampa Bay Times in Florida, he won awards for a series of stories he co-authored exposing state and federal efforts to protect wetlands as being stacked toward developers seeking to d",
-            "url": "https://www.poynter.org/author/mattwaite/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "ec473f1464829ccc781473f5918744a2af2278665845687721a0965277653af2",
-        "name": "PolitiFact's new platform is a reminder that ideas outlast technology",
-        "kind": "Poynter",
-        "url": "https://www.poynter.org/commentary/2026/why-ideas-outlast-technology-in-journalism/",
-        "linkCheckedAt": "2026-12-12",
-        "linkCheckStatus": "ok",
-        "desc": "As PolitiFact retires the platform that powered its first 19 years, its original developer argues ideas matter more than tools"
-      },
-      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
