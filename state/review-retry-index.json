@@ -23,7 +23,7 @@
       "id": "f4230a4dc0f52a739146e2a80b37b18860583a74fc53e52fabd2b31dafe90a48",
       "category": "opportunities",
       "firstSeen": "2026-12-08T19:22:28.285Z",
-      "lastSeen": "2026-12-13T06:51:50.751Z",
+      "lastSeen": "2026-12-13T08:04:29.920Z",
       "kinds": [
         "evidence"
       ]
@@ -68,7 +68,7 @@
       "id": "9fd7b7776d77b4853045561dd51955c38f967fdd3d54188631fe0a77d43c51c3",
       "category": "opportunities",
       "firstSeen": "2026-12-09T00:18:07.629Z",
-      "lastSeen": "2026-12-12T06:45:31.925Z",
+      "lastSeen": "2026-12-13T08:04:29.920Z",
       "kinds": [
         "translation"
       ]
@@ -161,7 +161,7 @@
       "id": "4d757df7a9827e2250568684170bacf369315c9109e6c8e0ce7662b2541a184b",
       "category": "opportunities",
       "firstSeen": "2026-12-09T19:23:16.955Z",
-      "lastSeen": "2026-12-12T06:45:31.925Z",
+      "lastSeen": "2026-12-13T08:04:29.920Z",
       "kinds": [
         "translation"
       ]
@@ -1189,6 +1189,15 @@
       "category": "opportunities",
       "firstSeen": "2026-12-13T06:10:42.159Z",
       "lastSeen": "2026-12-13T06:51:50.751Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "93a39a5c2ae65cf50b4dcb4e850ae4f872c274e4c5ae9b6d0796920e7dc65189",
+      "category": "tools",
+      "firstSeen": "2026-12-13T08:04:29.920Z",
+      "lastSeen": "2026-12-13T08:04:29.920Z",
       "kinds": [
         "translation"
       ]
