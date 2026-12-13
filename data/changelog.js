@@ -1,6 +1,26 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-13",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
+      "title": "Poverty Headcount ($1.90 a day)-Rural"
+    },
+    {
+      "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
+      "title": "Poverty Severity ($1.90 a day)-Rural"
+    },
+    {
+      "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
+      "title": "Poverty Gap ($2.50 a day)-Rural"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Poverty Headcount ($1.90 a day)-Rural; Poverty Severity ($1.90 a day)-Rural; Poverty Gap ($2.50 a day)-Rural."
+}, 
+{
   "date": "2026-12-12",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-12",
