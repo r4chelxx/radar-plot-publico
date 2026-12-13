@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T06:06:56.248Z",
-  "sourceQueueUpdatedAt": "2026-12-13T06:06:32.982Z",
+  "generatedAt": "2026-12-13T08:02:04.332Z",
+  "sourceQueueUpdatedAt": "2026-12-13T08:01:42.313Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 14,
-    "drafts": 14,
+    "eligibleForDrafting": 13,
+    "drafts": 13,
     "byCategory": {
-      "opportunities": 8,
-      "datasets": 2,
-      "tools": 4
+      "opportunities": 7,
+      "datasets": 1,
+      "tools": 5
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -101,7 +101,7 @@
           "Data Visualization Society"
         ],
         "pageTitle": "Iron Viz | 2027 Qualifiers Now Open",
-        "checkedAt": "2026-12-12T07:52:05.944Z",
+        "checkedAt": "2026-12-13T08:01:42.313Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -154,92 +154,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, GIZ to Malawi (USD million)",
-        "checkedAt": "2026-12-13T06:06:32.982Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, GIZ to Malawi (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Malawi; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, GIZ to Malawi (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_MWI.TOTA.AID.GIZ%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
-        "name": "Ajuda à educação — GIZ · Malawi",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-13",
-        "url": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de GIZ ao setor de educação em Malawi, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
       "category": "opportunities",
       "status": "draft_only",
@@ -250,7 +164,7 @@
           "Opportunity Desk"
         ],
         "pageTitle": "Alicia C. Shepard Legacy Fellowship - IWMF",
-        "checkedAt": "2026-12-12T07:52:05.944Z",
+        "checkedAt": "2026-12-13T08:01:42.313Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -387,7 +301,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "GitHub - getredportfolio/london-transport-data-platform",
-        "checkedAt": "2026-12-12T07:52:05.944Z",
+        "checkedAt": "2026-12-13T08:01:42.313Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -418,7 +332,7 @@
         "name": "London Transport Data Platform",
         "kind": "getredportfolio/london-transport-data-platform",
         "url": "https://github.com/getredportfolio/london-transport-data-platform",
-        "linkCheckedAt": "2026-12-12",
+        "linkCheckedAt": "2026-12-13",
         "linkCheckStatus": "ok",
         "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
       },
@@ -436,7 +350,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-13T06:06:26.052Z",
+        "checkedAt": "2026-12-13T08:01:32.642Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -461,183 +375,6 @@
         "linkCheckedAt": "2026-12-13",
         "linkCheckStatus": "ok",
         "desc": "Use this calculator to work out the percentage increase or decrease from one number to another"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "Google Play Store Reviews Scraper API | App Review Extraction",
-        "checkedAt": "2026-12-13T06:06:32.982Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Google Play Store Reviews Scraper API | App Review Extraction · Apify Google Play Store Reviews Scraper API | App Review Extraction Pricing from $0.30 / 1,000 results Try for free Go to Apify Store Google Play Store Reviews Scraper API | App Review Extraction code-node-tools/google-play-reviews-scraper Try for free Copy setup for AI Copied Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competitor research, and tracking Android app performance at scale. Try it free today! Pricing from $0.30 / 1,000 results Rating 0.0 ( 0 ) Developer CodeNodeTools Maintained by Community Actor stats 1 Bookmarked 559 Total users 112 Monthly active users 2 months ago Last modified Categories Automation Developer tools Other Features Limited permissions Share README Input Pricing API Issues Google Play Reviews Scraper Extract Google Play Store reviews at scale with this powerful scraper API. Download app reviews in JSON, CSV, or Excel format for sentiment analysis, competitor research, and automated monitoring. The Google Play Reviews Scraper is a reliable tool to scrape Google Play reviews from any Android app without coding. Extract thousands of reviews with ratings, user feedback, developer replies, and metadata. Perfect for app developers, marketers, and data analysts who need to automate app store review scraping and track competitor app reviews. ✨ What can Google Play Reviews Scraper do? 🎯 Scrape multiple apps - Extract reviews from unlimited Google Play apps in a single run 🔄 Automated pagination - Automatically fetch thousands of reviews with smart pagination 🌍 Multi-language support - Scrape reviews in any language and from any country 🎚️ Advanced filtering - Filter by star rating, date range, keywords, developer replies, and more 📊 Export to any format - Download data as JSON, CSV, Excel, HTML, or RSS feed ⚡ Fast and reliable - Built-in rate limiting and proxy rotation to avoid blocks 🔗 API & webhooks - Integrate with n8n, Zapier, Make, or any tool via REST API ⏰ Schedule runs - Set up automated daily, weekly, or monthly review monitoring 📈 No coding required - Simple point-and-click interface for non-technical users 📊 What data can you extract from Google Play Store? Field Description Review Text Full review content written by users Rating Star rating (1-5) given by the reviewer User Name Name of the reviewer Date When the review was posted Thumbs Up Number of helpful votes the review received Developer Reply Response from the app developer (if any) Reply Date When the developer responded App Title Name of the application App ID Unique Google Play identifier Developer App developer/publisher name App Score Overall app rating Total Ratings Total number of ratings received 🚀 How to scrape Google Play reviews Add app IDs - Enter one or more Google Play app IDs (e.g., com.whatsapp ) Configure filters - Set maximum reviews, date range, rating filters, or keywords Run the scraper - Click \"Start\" and let the scraper collect reviews Export data - Download results as JSON, CSV, Excel, or connect via API How to find the app ID The app ID is in the Google Play Store URL. For example: URL: https://play.google.com/store/apps/details?id=com.spotify.music App ID: com.spotify.music 💰 How much does it cost to scrape Google Play reviews? Google Play Reviews Scraper uses consumption-based pricing - you only pay for what you use. The cost depends on the number of reviews scraped and filters applied. Free tier : Get started with Apify's free plan and scrape up to 500 reviews for free every month. Typical costs : 1,000 reviews ≈ $0.50 - $1.00 10,000 reviews ≈ $5.00 - $10.00 100,000 reviews ≈ $50.00 - $100.00 The scraper is optimized for efficiency with smart pagination and rate limiting to minimize compute unit consumption while maximizing results. 📥 Input Configure the scraper through an intuitive interface or JSON input: { \"appIds\" : [ \"com.whatsapp\" , \"com.spotify.music\" ] , \"maxReviews\" : 1000 , \"sort\" : \"NEWEST\" , \"lang\" : \"en\" , \"country\" : \"us\" , \"minScore\" : 1 , \"maxScore\" : 3 , \"keywords\" : [ \"bug\" , \"crash\" ] , \"dateFrom\" : \"2024-01-01\" } Input parameters appIds (required) - Array of Google Play app IDs to scrape maxReviews - Maximum reviews per app (default: 500) sort - Sort by NEWEST, RATING, or HELPFULNESS lang - Two-letter language code (default: \"en\") country - Two-letter country code (default: \"us\") minScore - Filter by minimum star rating (1-5) maxScore - Filter by maximum star rating (1-5) minThumbsUp - Minimum helpful votes required hasReply - Filter by developer reply status keywords - Array of keywords to search in reviews minReviewLength - Minimum review text length dateFrom - Start date (YYYY-MM-DD) dateTo - End date (YYYY-MM-DD) 📤 Output The scraper stores results in a dataset that you can export to CSV, JSON, Excel, HTML, or RSS . Each review includes complete metadata and app information. Output example { \"id\" : \"gp:AOqpTOFmAVORqfWGcaqfF39ftwFjGkjecjvjXnC3g\" , \"userName\" : \"John Smith\" , \"userImage\" : \"https://lh3.googleusercontent.com/...\" , \"date\" : \"2024-02-15T10:30:00.000Z\" , \"score\" : 5 , \"scoreText\" : \"5\" , \"text\" : \"Amazing app! Works perfectly and the support is great.\" , \"title\" : \"Best app ever\" , \"replyDate\" : \"2024-02-16T09:00:00.000Z\" , \"replyText\" : \"Thank you for your feedback!\" , \"thumbsUp\" : 42 , \"url\" : \"https://play.google.com/store/apps/details?id=com.example.app\" , \"version\" : \"2.1.0\" } 🔗 Google Play scraper API and integrations How to use the Google Play scraper Python API Access scraped reviews programmatically using the Apify API: from apify_client import ApifyClient client = ApifyClient ( 'YOUR_API_TOKEN' ) # Start the scraper run = client . actor ( 'YOUR_ACTOR_ID' ) . call ( run_input = { 'appIds' : [ 'com.whatsapp' ] , 'maxReviews' : 1000 } ) # Fetch results dataset = client . dataset ( run [ 'defaultDatasetId' ] ) reviews = dataset . list_items ( ) . items How to automate Google Play review alerts in Slack Set up automated notifications when new reviews are posted: Run the scraper on a schedule (daily/hourly) Use Apify webhooks to trigger on run completion Connect webhook to Slack via Zapier or n8n Filter for negative reviews (1-3 stars) to get instant alerts How to connect Google Play reviews to n8n Integrate with n8n for powerful automation workflows: Use the Apify node in n8n Configure the Google Play Reviews Scraper Process results with n8n's data transformation Send to Google Sheets, databases, or notification services Example workflow : Scrape reviews → Filter negative feedback → Create Jira tickets → Notify team in Slack How to track competitor app reviews automatically Monitor competitor apps and stay ahead: Add competitor app IDs to the input Schedule the scraper to run daily or weekly Set up webhooks to trigger on new negative reviews Export data to your analytics dashboard or CRM 📊 How to export Google Play reviews to CSV The scraper automatically formats data for easy export: Run the scraper with your target apps Go to the Storage tab after the run completes Click Export and select CSV format Download or send directly to Google Drive, Dropbox, or S3 You can also use the API to bulk download Android app reviews programmatically. 📈 How to visualize app store reviews in Looker Studio Connect scraped data to Looker Studio for visual analytics: Export reviews to Google Sheets using Apify integration Connect Google Sheets to Looker Studio as a data source Create dashboards with sentiment trends, rating distribution, and keyword analysis Set up automated refresh to update dashboards daily 🎯 Use cases for Google Play reviews data App store competitor review analysis Track competitor ratings and sentiment trends Identify feature requests users are asking for Monitor competitor app updates and user reactions Benchmark your app performance against competitors Sentiment analysis and product insights Analyze user sentiment with NLP tools Extract common complaints and feature requests Identify bugs and technical issues from reviews Track sentiment changes over time after updates Customer support and engagement Find unanswered negative reviews that need responses Monitor brand mentions and user feedback Identify power users and brand advocates Track customer satisfaction metrics (NPS, CSAT) Market research and ASO Research keywords users mention in reviews Understand user language for app store optimization Identify market gaps and opportunities Analyze seasonal trends in user feedback 🔧 Advanced tips and tricks How to scrape Play Store reviews without coding This scraper requires zero coding knowledge: Simply enter app IDs in the input form Configure filters using dropdown menus Click \"Start\" and wait for results Download data in your preferred format How to bypass rate limits when scraping Google Play The scraper includes built-in protections: Automatic rate limiting with delays between requests Proxy rotation to avoid IP blocks Smart retry logic for failed requests Pagination handling to fetch large datasets Filter reviews for specific insights Find bugs and crashes : { \"maxScore\" : 2 , \"keywords\" : [ \"bug\" , \"crash\" , \"broken\" , \"not working\" ] } Track unanswered complaints : { \"maxScore\" : 3 , \"hasReply\" : \"withoutReply\" } Get popular positive reviews for marketing : { \"minScore\" : 5 , \"minThumbsUp\" : 50 , \"minReviewLength\" : 100 } ❓ Frequently Asked Questions Is it legal to scrape Google Play reviews? Yes, scraping publicly available Google Play reviews is legal. The scraper only extracts public data that users have chosen to share. It does not access private information, user accounts, or any data behind authentication. However, always review Google's Terms of Service and consult legal counsel for your specific use case. What is the best tool to scrape app store reviews? The Google Play Reviews Scraper on Apify is one of the most reliable tools for extracting app reviews. It offers: No coding required Advanced filtering options Automatic pagination and rate limiting Multiple export formats API access and webhook integrations Scheduled runs for automation How to scrape Google Play reviews without getting blocked? This scraper includes anti-blocking measures: Built-in delays between requests Proxy rotation (when using Apify proxies) Realistic request patterns Automatic retry logic Can I scrape reviews from multiple apps at once? Yes! Simply add multiple app IDs to the appIds array. The scraper will process each app sequentially with proper rate limiting between apps. How often can I run the scraper? You can run the scraper as often as needed. For automated monitoring, we recommend: Popular apps: Daily or hourly Medium apps: 2-3 times per week Small apps: Weekly Use Apify's scheduling feature to automate runs. Can I integrate this with my existing tools? Absolutely! The scraper supports: REST API for programmatic access Webhooks for real-time notifications Zapier, Make, n8n for no-code automation Direct exports to Google Sheets, S3, Dropbox What's the difference between this and the official Google Play API? The official Google Play Developer API only provides access to reviews for apps you own. This scraper allows you to: Extract reviews from any public app Scrape competitor app reviews Get more detailed filtering options Export data in multiple formats No API key or app ownership required 🆚 Apify Google Play Reviews Scraper alternative Looking for alternatives? This scraper stands out because: ✅ No coding required - Simple interface for everyone ✅ Advanced filters - More options than most alternatives ✅ Bulk scraping - Process multiple apps simultaneously ✅ Reliable infrastructure - Built on Apify's proven platform ✅ Fair pricing - Pay only for what you use ✅ Great support - Active maintenance and updates 🐛 Troubleshooting and known issues No reviews returned Check that the app ID is correct Try different language/country combinations Some apps may have reviews disabled Verify the app has public reviews on Google Play Fewer reviews than expected Filters may be too restrictive Some reviews may not match your criteria The app may have fewer reviews in the selected language/country Try increasing maxReviews or adjusting filters Rate limiting errors The scraper includes automatic rate limiting If you encounter issues, try reducing the number of apps Use Apify's residential proxies for better reliability 💬 Feedback and support Found a bug or have a feature request? We'd love to hear from you! 🐛 Report issues in the Issues tab 💡 Request features via the Issues tab 📧 Contact us for custom solutions or enterprise needs ⭐ Rate the Actor if you find it useful 🔗 Related Actors App Store Reviews Scraper - Scrape iOS app reviews from Apple App Store Google Play App Details Scraper - Extract app metadata, screenshots, and descriptions Review Sentiment Analyzer - Analyze sentiment of scraped reviews with AI Made with ❤️ by the Apify community. This Actor is not affiliated with Google or Google Play Store. You might also like App Store Reviews Scraper API | $0.10/1K Reviews thewolves / appstore-reviews-scraper App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves. The Wolves 3.9K 5.0 (10) Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, developer replies, feature ratings and app versions by package ID or URL. Filter by country and language, sort by relevance or date. The Wolves 3.1K 5.0 (7) App Store Scraper: Reviews, App Details, Search & Charts wulfcare / app-store-scraper Scrape Apple App Store reviews with no 500 cap (any country, newest/helpful/critical sort, star and date filters, developer replies), full app details with rating histogram, version history and App Privacy labels, search results, top charts, developer apps and similar apps. Wulfcare Data 384 Reddit Scraper: Posts, Comments, Subreddits & Search automation-lab / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles and Reddit search results. Several keywords per run, comment order, date range and NSFW filters. No login or API key. From $1.15 per 1,000 posts and $0.75 per 1,000 comments; empty runs are free. Export JSON, CSV, Excel or AI/RAG. Automation Lab 21K 4.7 (5) Google Play Store Reviews Scraper neatrat / google-play-store-reviews-scraper 🌟 Scrape thousands of Google Play Store reviews with advanced filters. Fast, clean, and customizable. Neatrat 4K 4.9 (9) Reddit Scraper - Posts, Comments, Search & Subreddits harshmaur / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles, and keyword search results - no API key, no rate limits, no login or session cookies, no RSS. Full comment threads, 60+ fields per post, media and galleries. Works with all AI Agents, MCP, n8n, Make, Zapier and more. Harsh Maur 26K 4.7 (43) App Reviews Scraper: Google Play & App Store Review Extractor code-node-tools / app-reviews-scraper Scrape and filter reviews from Google Play and the App Store by rating, keyword, date, and developer reply status. Find competitor complaints, feature requests, and sentiment trends in minutes. Supports keyword-based app discovery and multi-country data collection. CodeNodeTools 294 YouTube Scraper - Search, Videos, Channels & Playlists code-node-tools / youtube-scraper YouTube scraper to extract video metadata from channels, playlists & search. Scrape YouTube videos without API limits - get titles, views, likes, thumbnails, transcripts & more. Fast YouTube channel scraper & playlist scraper. No YouTube API key required. Export to CSV/JSON. CodeNodeTools 22 Web Fetch apify / web-fetch Download any web page by URL and convert it to clean Markdown, plain text, HTML, and other formats. Automatically renders JavaScript and works around bot blocking. The Actor provides a real-time API for quick response times. Apify 95K Google Play Store Reviews Scraper solidcode / google-play-store-reviews-scraper [💰 $0.2 / 1K] Extract reviews from any app on Google Play — reviewer, rating, text, date, helpful votes, app version, device, and developer replies. Accepts app package names or full Play Store URLs. SolidCode 151",
-        "structuredData": [
-          {
-            "@type": "Organization",
-            "name": "Apify",
-            "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
-            "url": "https://apify.com/"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "name": "Google Play Store Reviews Scraper API | App Review Extraction",
-            "description": "Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competitor research, and tracking Android app performance at scale. Try it free today!",
-            "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
-            "applicationCategory": "BrowserApplication",
-            "offers": {
-              "@type": "Offer",
-              "description": "from $0.30 / 1,000 results"
-            }
-          },
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [
-          {
-            "rows": 13,
-            "columns": 2
-          }
-        ],
-        "resourceLinks": [
-          {
-            "url": "https://apify.com/partners",
-            "label": "Apify Partners"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Apify Store Actors for any job on the web"
-          },
-          {
-            "url": "https://crawlee.dev/",
-            "label": "Crawlee Web scraping and crawling library"
-          },
-          {
-            "url": "https://docs.apify.com/",
-            "label": "Documentation Full reference for the Apify platform"
-          },
-          {
-            "url": "https://docs.apify.com/academy",
-            "label": "Web scraping academy Courses for beginners and experts"
-          },
-          {
-            "url": "https://docs.apify.com/api",
-            "label": "API reference"
-          },
-          {
-            "url": "https://help.apify.com/en/",
-            "label": "Help and support Advice and answers about Apify"
-          },
-          {
-            "url": "https://apify.com/change-log",
-            "label": "Changelog See what’s new on Apify"
-          },
-          {
-            "url": "https://apify.com/success-stories",
-            "label": "Customer stories Find out how others use Apify"
-          },
-          {
-            "url": "https://apify.com/about",
-            "label": "About Apify"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Go to Apify Store"
-          },
-          {
-            "url": "https://apify.com/code-node-tools/google-play-reviews-scraper/api/python",
-            "label": "API"
-          },
-          {
-            "url": "https://apify.com/thewolves/appstore-reviews-scraper",
-            "label": "App Store Reviews Scraper API | $0.10/1K Reviews thewolves / appstore-reviews-scraper App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, versio"
-          },
-          {
-            "url": "https://apify.com/thewolves/google-play-reviews-scraper",
-            "label": "Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, develop"
-          },
-          {
-            "url": "https://apify.com/harshmaur/reddit-scraper",
-            "label": "Reddit Scraper - Posts, Comments, Search & Subreddits harshmaur / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles, and keyword search results - no API key, no rate limits, no l"
-          },
-          {
-            "url": "https://apify.com/code-node-tools/youtube-scraper",
-            "label": "YouTube Scraper - Search, Videos, Channels & Playlists code-node-tools / youtube-scraper YouTube scraper to extract video metadata from channels, playlists & search. Scrape YouTube videos without API "
-          },
-          {
-            "url": "https://apify.com/apify/web-fetch",
-            "label": "Web Fetch apify / web-fetch Download any web page by URL and convert it to clean Markdown, plain text, HTML, and other formats. Automatically renders JavaScript and works around bot blocking. The Acto"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Apify Store"
-          },
-          {
-            "url": "https://docs.apify.com/api",
-            "label": "API reference"
-          },
-          {
-            "url": "https://apify.com/partners/actor-developers",
-            "label": "Get paid on Apify"
-          },
-          {
-            "url": "https://apify.com/partners",
-            "label": "Apify Partners"
-          },
-          {
-            "url": "https://apify.com/api",
-            "label": "APIs"
-          },
-          {
-            "url": "https://blog.apify.com/what-is-web-scraping/",
-            "label": "What is web scraping?"
-          },
-          {
-            "url": "https://blog.apify.com/best-web-scraping-tools/",
-            "label": "Best web scraping tools"
-          },
-          {
-            "url": "https://blog.apify.com/what-are-the-best-python-web-scraping-libraries/",
-            "label": "Python web scraping libraries"
-          },
-          {
-            "url": "https://apify.com/about",
-            "label": "About Apify"
-          },
-          {
-            "url": "https://docs.apify.com/legal",
-            "label": "© 2026 Apify"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
-        "name": "Google Play Store Reviews Scraper API",
-        "kind": "BrowserApplication",
-        "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
-        "linkCheckedAt": "2026-12-13",
-        "linkCheckStatus": "ok",
-        "desc": "Automate Google Play review scraping with our powerful API. Export user feedback, star ratings, and developer replies directly to your database in JSON or CSV. Perfect for sentiment analysis, competitor research, and tracking Android app performance at scale. Try it free today! Free tier : Get started with Apify's free plan and scrape up to 500 reviews for free every month."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -916,114 +653,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
-        "discoveryProviders": [
-          "Opportunity Desk"
-        ],
-        "pageTitle": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk",
-        "checkedAt": "2026-12-13T06:06:32.982Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-14",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Sunday, December 13 Facebook X (Twitter) LinkedIn Instagram Telegram Kamaran Awards 2026 for Photojournalists Jude Ogar December 10, 2026 2 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: January 14, 2027 Applications are open for the Kamaran Awards 2026 . The awards are presented by Metrography and carry the name of its co-founder Kamaran Najm. Najm was captured near Kirkuk on 12 June 2014 while photographing fighting between Islamic State militants and Kurdish Peshmerga forces. He has been missing since. The awards are given across three categories: Story of the Year — For a photo story completed in 2026. Any subject, any country. Entries are judged on the effect the work had after publication. Young Photojournalist of the Year — For photojournalists aged 24 or under, judged against the same standard as every other entry. Kurdistan Region and Iraq Grant — For a photojournalist or journalist from Iraq or the Kurdistan Region. Unlike the other two categories, the grant funds work that has not been made yet: a course, a workshop, a masterclass, or a project the applicant has not been able to begin. Benefits Story of the Year — $10,000. Young Photojournalist of the Year — $5,000. Kurdistan Region and Iraq Grant — $5,000. Eligibility Open to photojournalists of any nationality, The photojournalists may be working anywhere in the world. Application Entry is free. Entries close on 14 January 2027 at 23:59 UTC. There are two forms: one for Story of the Year and Young Photojournalist of the Year , and a separate one for the Kurdistan and Iraq Grant . For more information, visit Kamaran Awards . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article World Press Photo Contest 2027 (€10,000 prize) Next Article American Innovation Project (AIP) Policy Innovation Fellowship 2027-2028 (Funded) Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts L’Oréal Paris Women for Worth Awards 2027 December 12, 2026 Closes in 18 days FCDO Senior Research Fellowships 2027 December 12, 2026 Closes in 36 days Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 December 12, 2026 Closes in 29 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 FCDO Senior Research Fellowships 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
-        "structuredData": [
-          {
-            "@type": [
-              "Person",
-              "Organization"
-            ],
-            "name": "Opportunity Desk"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Opportunity Desk",
-            "url": "https://opportunitydesk.org"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/Kamaran-Awards-2026.png"
-          },
-          {
-            "@type": "WebPage",
-            "name": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk",
-            "url": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
-            "datePublished": "2026-12-10T02:50:25+00:00",
-            "dateModified": "2026-12-10T02:50:29+00:00"
-          },
-          {
-            "@type": "Person",
-            "name": "Jude Ogar",
-            "url": "https://opportunitydesk.org/author/judeogar/"
-          },
-          {
-            "@type": "BlogPosting",
-            "name": "Kamaran Awards 2026 for Photojournalists - Opportunity Desk",
-            "description": "Deadline: January 14, 2027",
-            "author": {
-              "name": "Jude Ogar"
-            },
-            "datePublished": "2026-12-10T02:50:25+00:00",
-            "dateModified": "2026-12-10T02:50:29+00:00"
-          },
-          {
-            "@type": "Article",
-            "url": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Opportunity Desk"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Jude Ogar",
-              "url": "https://opportunitydesk.org/author/judeogar/"
-            },
-            "datePublished": "2026-12-10T02:50:25+00:00",
-            "dateModified": "2026-12-10T02:50:29+00:00"
-          },
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
-        "org": "Opportunity Desk",
-        "title": "Kamaran Awards 2026 for Photojournalists",
-        "summary": "The awards are presented by Metrography and carry the name of its co-founder Kamaran Najm. The awards are given across three categories: Story of the Year — For a photo story completed in 2026. Young Photojournalist of the Year — For photojournalists aged 24 or under, judged against the same standard as every other entry.",
-        "type": "Award",
-        "scope": "Open to photojournalists of any nationality, The photojournalists may be working anywhere in the world",
-        "themes": [
-          "Fotografia",
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-01-14",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
-        "apply": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -1032,7 +661,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-13T06:06:23.946Z",
+        "checkedAt": "2026-12-13T08:01:26.661Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1119,6 +748,234 @@
       "missingFields": [
         "org"
       ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "1f573762b3bc8e5d84c5c8696e452c4de146c7af8a704a2b01dda3dda78c6e25",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/?ref=garimpo.news",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Almost every Discord voice and video call now enjoys end-to-end encryption",
+        "checkedAt": "2026-12-13T08:01:33.332Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
+        "structuredData": [
+          {
+            "@type": "NewsArticle",
+            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
+            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jess Kinghorn",
+              "description": "Jess has been writing about games for over ten years, spending a significant chunk of that time working on print publications PLAY and Official PlayStation Magazine. When she’s not investigating all things hardware here, she's either constructing a passionate defence of a 7/10 game, daydreaming about her debut novel, or feeling wistful about the last time she chased some nerds around a field with an oversized foam sword. ",
+              "url": "https://www.pcgamer.com/author/jess-kinghorn/"
+            },
+            "datePublished": "2026-05-19T15:11:24+00:00",
+            "dateModified": "2026-05-19T15:11:24+00:00"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
+            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "ImageObject",
+            "description": "Discord logo displayed on a phone screen and Discord website displayed on a screen in the background are seen in this illustration photo taken in Krakow, Poland on November 5, 2022.",
+            "url": "https://cdn.mos.cms.futurecdn.net/bK4uZhxvRgcb85EAubQrc.jpg"
+          },
+          {
+            "@type": "ImageObject",
+            "description": "Linus Torvalds holds a small PC onto the screen of which Discord has been photoshopped clumsily.",
+            "url": "https://cdn.mos.cms.futurecdn.net/id4wHipjYPcsESTxAdLoj3.jpg"
+          },
+          {
+            "@type": "ImageObject",
+            "description": "Discord hackers distribute malware that can stay persistent for months",
+            "url": "https://cdn.mos.cms.futurecdn.net/cQky3vgcKgB2hQgKLThUsn.jpg"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "GTA 6",
+            "url": "https://www.pcgamer.com/grand-theft-auto-6/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Nvidia",
+            "url": "https://www.pcgamer.com/tag/jensen-huang/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Top 100 ",
+            "url": "https://www.pcgamer.com/games/the-top-100-pc-games-2026/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Clips",
+            "url": "https://www.pcgamer.com/clips/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Giveaways",
+            "url": "https://www.pcgamer.com/giveaways/"
+          },
+          {
+            "@type": "ItemList",
+            "name": "Main Navigation",
+            "description": "Site navigation"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "1f573762b3bc8e5d84c5c8696e452c4de146c7af8a704a2b01dda3dda78c6e25",
+        "name": "Almost every Discord voice and video call now enjoys end-to-end encryption",
+        "kind": "software para análise de dados",
+        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/?ref=garimpo.news",
+        "linkCheckedAt": "2026-12-13",
+        "linkCheckStatus": "ok",
+        "desc": "Likely one of the internet’s most platform-diverse E2EE voice and video implementations."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "abfc18c640950aec78e6a39a783031adf6dbae118351de7f896209137b35be8b",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
+        "checkedAt": "2026-12-13T08:01:33.926Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
+        "structuredData": [
+          {
+            "@type": "NewsArticle",
+            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
+            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "Jess Kinghorn",
+              "description": "Jess has been writing about games for over ten years, spending a significant chunk of that time working on print publications PLAY and Official PlayStation Magazine. When she’s not investigating all things hardware here, she's either constructing a passionate defence of a 7/10 game, daydreaming about her debut novel, or feeling wistful about the last time she chased some nerds around a field with an oversized foam sword. ",
+              "url": "https://www.pcgamer.com/author/jess-kinghorn/"
+            },
+            "datePublished": "2026-05-19T15:11:24+00:00",
+            "dateModified": "2026-05-19T15:11:24+00:00"
+          },
+          {
+            "@type": "WebPage",
+            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
+            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "ImageObject",
+            "description": "Discord logo displayed on a phone screen and Discord website displayed on a screen in the background are seen in this illustration photo taken in Krakow, Poland on November 5, 2022.",
+            "url": "https://cdn.mos.cms.futurecdn.net/bK4uZhxvRgcb85EAubQrc.jpg"
+          },
+          {
+            "@type": "ImageObject",
+            "description": "Linus Torvalds holds a small PC onto the screen of which Discord has been photoshopped clumsily.",
+            "url": "https://cdn.mos.cms.futurecdn.net/id4wHipjYPcsESTxAdLoj3.jpg"
+          },
+          {
+            "@type": "ImageObject",
+            "description": "Discord hackers distribute malware that can stay persistent for months",
+            "url": "https://cdn.mos.cms.futurecdn.net/cQky3vgcKgB2hQgKLThUsn.jpg"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "GTA 6",
+            "url": "https://www.pcgamer.com/grand-theft-auto-6/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Nvidia",
+            "url": "https://www.pcgamer.com/tag/jensen-huang/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Top 100 ",
+            "url": "https://www.pcgamer.com/games/the-top-100-pc-games-2026/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Clips",
+            "url": "https://www.pcgamer.com/clips/"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "name": "Giveaways",
+            "url": "https://www.pcgamer.com/giveaways/"
+          },
+          {
+            "@type": "ItemList",
+            "name": "Main Navigation",
+            "description": "Site navigation"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "abfc18c640950aec78e6a39a783031adf6dbae118351de7f896209137b35be8b",
+        "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
+        "kind": "software para análise de dados",
+        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
+        "linkCheckedAt": "2026-12-13",
+        "linkCheckStatus": "ok",
+        "desc": "Likely one of the internet’s most platform-diverse E2EE voice and video implementations."
+      },
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
