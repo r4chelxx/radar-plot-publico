@@ -1,6 +1,72 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
+  "name": "Poverty Headcount ($1.90 a day)-Rural",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.1.90usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
+  "description": "O índice de cotação da pobreza mede a proporção da população com renda per capita diária (em PPP 2011) abaixo da linha de pobreza."
+},
+{
+  "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
+  "name": "Poverty Severity ($1.90 a day)-Rural",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PSev.1.90usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
+  "description": "O índice de gravidade da pobreza combina informação sobre a pobreza e a desigualdade entre os pobres através da média dos quadrados das lacunas de pobreza relativas à linha de pobreza"
+},
+{
+  "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
+  "name": "Poverty Gap ($2.50 a day)-Rural",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.2.5usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
+  "description": "A diferença de pobreza capta o déficit médio agregado de renda ou consumo em relação à linha de pobreza em toda a população. Mede os recursos totais necessários para levar todos os pobres ao nível da linha de pobreza (média sobre a população total)."
+}, 
+{
   "id": "auto-7e79d74a769c4eba",
   "name": "International aid disbursed to total education from WFP to Sierra Leone (USD million)",
   "org": "World Bank",
