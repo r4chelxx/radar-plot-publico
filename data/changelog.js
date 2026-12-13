@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-13",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "auto-3e8cf5e94e464282",
+      "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)."
+}, 
+{
+  "date": "2026-12-13",
   "type": "dados",
   "title": "Publicação editorial verificada — 2026-12-13",
   "items": [
