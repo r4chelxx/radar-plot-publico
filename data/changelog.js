@@ -6,6 +6,42 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-13",
   "items": [
     {
+      "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+      "title": "Kamaran Awards 2026 for Photojournalists"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Kamaran Awards 2026 for Photojournalists."
+},
+{
+  "date": "2026-12-13",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
+      "title": "Ajuda à educação — GIZ · Malawi"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — GIZ · Malawi."
+},
+{
+  "date": "2026-12-13",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+      "title": "Google Play Store Reviews Scraper API"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google Play Store Reviews Scraper API."
+}, 
+{
+  "date": "2026-12-13",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
       "id": "auto-3e8cf5e94e464282",
       "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)"
     }

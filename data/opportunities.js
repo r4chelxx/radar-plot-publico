@@ -1,6 +1,25 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+  "org": "Opportunity Desk",
+  "title": "Kamaran Awards 2026 for Photojournalists",
+  "summary": "Os prêmios são apresentados pela Metrografia e levam o nome de seu co-fundador Kamaran Najm. Os prêmios são dados em três categorias: História do Ano — Para uma história fotográfica concluída em 2026. Jovem Fotojornalista do Ano — Para fotojornalistas de 24 anos ou menos, julgados contra o mesmo padrão que qualquer outra entrada.",
+  "type": "Award",
+  "scope": "Aberto a fotojornalistas de qualquer nacionalidade, os fotojornalistas podem estar trabalhando em qualquer lugar do mundo",
+  "themes": [
+    "Fotografia",
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-01-14",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
+  "apply": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/"
+}, 
+{
   "id": "auto-3e8cf5e94e464282",
   "org": "Opportunities For Africans",
   "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)",
