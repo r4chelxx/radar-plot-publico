@@ -1,5 +1,17 @@
 const test=require('node:test'),assert=require('node:assert/strict');
 const {mergeApprovedManifests}=require('../scripts/merge-approved-manifests');
+test('CLI persists the merged manifest and reports its count',()=>{
+ const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-manifest-merge-'));
+ try{
+  const current=path.join(dir,'current.json'),incoming=path.join(dir,'incoming.json'),output=path.join(dir,'merged.json');
+  fs.writeFileSync(current,JSON.stringify({approved:[]}));
+  fs.writeFileSync(incoming,JSON.stringify({approved:[]}));
+  const result=JSON.parse(cp.execFileSync(process.execPath,['scripts/merge-approved-manifests.js',current,incoming,output],{encoding:'utf8'}));
+  assert.deepEqual(result,{current:0,incoming:0,merged:0,renewed:0});
+  assert.deepEqual(JSON.parse(fs.readFileSync(output)),{approved:[]});
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
 const entry=(id,url)=>({category:'tools',record:{id,url},review:{decision:'approved',officialUrl:url,evidence:'Fonte oficial verificada com evidência editorial suficiente.'}});
 test('preserves concurrent current approvals and adds incoming approval',()=>{
  const r=mergeApprovedManifests({approved:[entry('current','https://a.example/tool')]},{approved:[entry('incoming','https://b.example/tool')]});
