@@ -1,6 +1,648 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
+  "name": "Ajuda à educação total — GIZ → Malawi",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.4_MWI.TOTA.AID.GIZ, referente a Malawi; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-13",
+  "url": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
+  "description": "Série histórica de ajuda internacional total à educação de GIZ para Malawi, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+}, 
+{
+  "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
+  "name": "Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011)",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.1.90usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
+  "description": "Proporção da população rural que vivia com menos de US$ 1,90 por dia, em dólares de paridade de poder de compra de 2011. É uma linha internacional histórica, não a referência atual de pobreza extrema."
+},
+{
+  "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
+  "name": "Severidade da pobreza rural — linha histórica de US$ 1,90/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PSev.1.90usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
+  "description": "Índice de severidade da pobreza para a população rural, calculado como a média dos quadrados das lacunas relativas à linha de US$ 1,90/dia (PPP 2011). Valores maiores indicam pobreza mais profunda e desigualdade maior entre pessoas pobres; a linha é histórica."
+},
+{
+  "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
+  "name": "Lacuna de pobreza rural — linha de US$ 2,50/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.2.5usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
+  "description": "Lacuna média de renda ou consumo da população rural em relação à linha histórica de US$ 2,50 por dia. O indicador agrega também quem não é pobre e expressa a distância até a linha; consulte a metodologia da fonte para a base de paridade de poder de compra."
+}, 
+{
+  "id": "auto-7e79d74a769c4eba",
+  "name": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.8_SLE.TOTA.AID.WFP, referente a Serra Leoa; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/SLE/indicator/5.1.8_SLE.TOTA.AID.WFP?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_SLE.TOTA.AID.WFP",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.8_SLE.TOTA.AID.WFP",
+  "description": "Série histórica de ajuda internacional total à educação de Programa Mundial de Alimentos (WFP) para Serra Leoa, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-eb7c3022db4e1663",
+  "name": "Crescimento da renda dos 40% de menor renda — 2004–2009",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Argentina, Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador; períodos observados: 2009. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2009",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.AMeanIncGr.B40?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40",
+  "description": "Crescimento anualizado da renda ou do consumo real per capita entre os 40% de menor renda, no período de 2004 a 2009. A série da LAC Equity Lab é compilada a partir da SEDLAC, produzida pelo CEDLAS e pelo Banco Mundial."
+}, 
+
+
+
+
+{
+  "id": "auto-087fce7c5d454de8",
+  "name": "Ajuda à educação total — USAID → Ruanda",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.4_RWA.TOTA.AID.USAID, referente a Ruanda; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/RWA/indicator/5.1.4_RWA.TOTA.AID.USAID?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_RWA.TOTA.AID.USAID",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.4_RWA.TOTA.AID.USAID",
+  "description": "Série histórica de ajuda internacional total à educação de USAID para Ruanda, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-0ccfe4628b7c9c42",
+  "name": "Ajuda à educação total — Bélgica → Níger",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.2_NER.TOTA.AID.BEL, referente a Níger; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
+  "description": "Série histórica de ajuda internacional total à educação de Bélgica para Níger, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-1edfe8d7bd4152b6",
+  "name": "Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.5_DJI.TOTA.AID.ISDB, referente a Djibuti; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/DJI/indicator/5.1.5_DJI.TOTA.AID.ISDB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.5_DJI.TOTA.AID.ISDB",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.5_DJI.TOTA.AID.ISDB",
+  "description": "Série histórica de ajuda internacional total à educação de Banco Islâmico de Desenvolvimento (IsDB) para Djibuti, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-56e3609456e44d84",
+  "name": "Ajuda à educação total — Itália → Senegal",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.4_SEN.TOTA.AID.IT, referente a Senegal; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/SEN/indicator/5.1.4_SEN.TOTA.AID.IT?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_SEN.TOTA.AID.IT",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.4_SEN.TOTA.AID.IT",
+  "description": "Série histórica de ajuda internacional total à educação de Itália para Senegal, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-73093f11060b777b",
+  "name": "Ajuda à educação total — Japão → Zâmbia",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.4_ZMB.TOTA.AID.JPN, referente a Zâmbia; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
+  "description": "Série histórica de ajuda internacional total à educação de Japão para Zâmbia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-7771ef79afc1b381",
+  "name": "Ajuda à educação total — DFID → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.3_MOZ.TOTA.AID.DFID, referente a Moçambique; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/MOZ/indicator/5.1.3_MOZ.TOTA.AID.DFID?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.3_MOZ.TOTA.AID.DFID",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.3_MOZ.TOTA.AID.DFID",
+  "description": "Série histórica de ajuda internacional total à educação de DFID para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-ea14b7f0e952949e",
+  "name": "Ajuda à educação total — JICA → Camarões",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.4_CMR.TOTA.AID.JICA, referente a Camarões; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/CMR/indicator/5.1.4_CMR.TOTA.AID.JICA?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.4_CMR.TOTA.AID.JICA",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.4_CMR.TOTA.AID.JICA",
+  "description": "Série histórica de ajuda internacional total à educação de JICA para Camarões, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-1a27d3987d083d89",
+  "name": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.6_NER.TOTA.AID.WFP, referente a Níger; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.6_NER.TOTA.AID.WFP?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
+  "description": "Série histórica de ajuda internacional total à educação de Programa Mundial de Alimentos (WFP) para Níger, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-278dad338efb2f32",
+  "name": "Ajuda à educação total — UNICEF → Camarões",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.6_CMR.TOTA.AID.UNICEF, referente a Camarões; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/CMR/indicator/5.1.6_CMR.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.6_CMR.TOTA.AID.UNICEF",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.6_CMR.TOTA.AID.UNICEF",
+  "description": "Série histórica de ajuda internacional total à educação de UNICEF para Camarões, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-a3a1c19bb11cf1b4",
+  "name": "Ajuda à educação total — Países Baixos → Zâmbia",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.5_ZMB.TOTA.AID.ZMB, referente a Zâmbia; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.5_ZMB.TOTA.AID.ZMB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
+  "description": "Série histórica de ajuda internacional total à educação de Países Baixos para Zâmbia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-c328f40b553c2d78",
+  "name": "Ajuda à educação total — Banco Mundial → Ruanda",
+  "org": "Global Partnership for Education (GPE)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.1.5_RWA.TOTA.AID.WB, referente a Ruanda; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/RWA/indicator/5.1.5_RWA.TOTA.AID.WB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB",
+  "description": "Série histórica de ajuda internacional total à educação de Banco Mundial para Ruanda, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
+  "name": "Access to electricity (% of total population)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Nauru, Afghanistan, Albania, Algeria, Andorra; períodos observados: 2016, 2015, 2014. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2016, 2015, 2014",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
+  "description": "O acesso à eletricidade é a porcentagem da população com acesso à eletricidade."
+},
+{
+  "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
+  "name": "População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
+  "description": "Proporção da população rural classificada como classe média segundo a faixa histórica de renda diária de US$ 10 a US$ 50 (PPP 2005). Não representa uma linha de pobreza atual; a classificação e a base de preços devem ser consideradas na comparação."
+},
+{
+  "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
+  "name": "População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005)",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
+  "description": "Proporção da população rural na faixa de renda diária de US$ 4 a US$ 10, usada pela série histórica para caracterizar grupos vulneráveis (PPP 2005). Essa faixa não equivale à linha atual de pobreza extrema."
+},
+{
+  "id": "auto-03fca8f1a52ccc2c",
+  "name": "Lacuna de pobreza rural — linha histórica de US$ 1,90/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.1.90usd?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.PGap.1.90usd",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.PGap.1.90usd",
+  "description": "Lacuna média de renda ou consumo da população rural em relação à linha histórica de US$ 1,90/dia (PPP 2011), incluindo pessoas acima da linha. A medida expressa a profundidade agregada da pobreza e depende da metodologia histórica adotada."
+},
+{
+  "id": "auto-8990e7e2ac0791cd",
+  "name": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia",
+  "org": "World Bank / Global Partnership for Education",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.2.1_MRT.TOTA.AID.WFP, referente a Mauritânia; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_MRT.TOTA.AID.WFP?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_MRT.TOTA.AID.WFP",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.2.1_MRT.TOTA.AID.WFP",
+  "description": "Série histórica de ajuda internacional total à educação de Programa Mundial de Alimentos (WFP) para Mauritânia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-4d83faf28056465e",
+  "name": "Lacuna de pobreza rural — linha de US$ 4/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Bolivia, Brazil, Chile, Colombia, Costa Rica, Dominican Republic, Ecuador, El Salvador; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.Poor4uds?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.1.PGap.Poor4uds",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.1.PGap.Poor4uds",
+  "description": "Lacuna média da renda ou do consumo da população rural em relação à linha histórica de US$ 4 por dia. O indicador considera a distância até a linha para toda a população; consulte a documentação para interpretar a referência de preços usada pela série."
+},
+{
+  "id": "auto-a6596747da814fd4",
+  "name": "Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau",
+  "org": "World Bank / Global Partnership for Education",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.2.1_GNB.BAS.AID.ADPP.EU, referente a Guiné-Bissau; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_GNB.BAS.AID.ADPP.EU?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_GNB.BAS.AID.ADPP.EU",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.2.1_GNB.BAS.AID.ADPP.EU",
+  "description": "Série histórica de ajuda internacional básica à educação de ADPP (União Europeia) para Guiné-Bissau, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-b4be84e3a3764133",
+  "name": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia",
+  "org": "World Bank / Global Partnership for Education",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.2.1_ETH.BAS.AID.ADB, referente a Etiópia; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_ETH.BAS.AID.ADB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_ETH.BAS.AID.ADB",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.2.1_ETH.BAS.AID.ADB",
+  "description": "Série histórica de ajuda internacional básica à educação de Banco Asiático de Desenvolvimento (ADB) para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-b8d3bab2521df184",
+  "name": "Ajuda à educação básica — Comissão Europeia → Geórgia",
+  "org": "World Bank / Global Partnership for Education",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.2.1_GEO.BAS.AID.EC, referente a Geórgia; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_GEO.BAS.AID.EC?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_GEO.BAS.AID.EC",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.2.1_GEO.BAS.AID.EC",
+  "description": "Série histórica de ajuda internacional básica à educação de Comissão Europeia para Geórgia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-bedd754bc8114b92",
+  "name": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos",
+  "org": "World Bank / Global Partnership for Education",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Indicador da série 5.2.1_LAO.BAS.AID.ADB, referente a Laos; consulte as observações anuais na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_LAO.BAS.AID.ADB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_LAO.BAS.AID.ADB",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/5.2.1_LAO.BAS.AID.ADB",
+  "description": "Série histórica de ajuda internacional básica à educação de Banco Asiático de Desenvolvimento (ADB) para Laos, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
+},
+{
+  "id": "auto-758fcffd91512d00",
+  "name": "Lacuna de pobreza — linha histórica de US$ 4/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Andean Region, Argentina, Bolivia, Brazil, Central America, Chile, Colombia, Costa Rica; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.0.PGap.Poor4uds?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.0.PGap.Poor4uds",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.0.PGap.Poor4uds",
+  "description": "Lacuna média da renda ou do consumo de toda a população em relação à linha histórica de US$ 4 por dia. Inclui a população acima da linha no cálculo e mede a profundidade agregada da pobreza segundo a metodologia e os preços da série."
+},
+{
+  "id": "auto-d0a797af962f89ce",
+  "name": "População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Andean Region, Argentina, Bolivia, Brazil, Central America, Chile, Colombia, Costa Rica; períodos observados: 2014, 2013, 2012. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2014, 2013, 2012",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/1.0.HCount.Mid10to50?source=37&format=json",
+  "docs": "https://data.worldbank.org/indicator/1.0.HCount.Mid10to50",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-12",
+  "url": "https://data.worldbank.org/indicator/1.0.HCount.Mid10to50",
+  "description": "Proporção da população na faixa de renda diária de US$ 10 a US$ 50, classificação histórica de classe média em paridade de poder de compra de 2005. Não deve ser interpretada como linha de pobreza atual."
+}, 
+{
   "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
   "name": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan",
   "org": "World Bank",
@@ -23,28 +665,7 @@ window.RADAR_PARTS.datasets=[
   "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Global Partnership for Education (CF and EPDF) ao setor de educação em Tajikistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
 }, 
 
-{
-  "id": "auto-9ab76409e70984d0",
-  "name": "Ajuda à educação — UNICEF",
-  "org": "World Bank",
-  "territoryTier": "Outros",
-  "kind": "dataset",
-  "themes": [
-    "Dados abertos"
-  ],
-  "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-  "frequency": "Não informado pela fonte oficial",
-  "format": "application/json",
-  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-  "granularity": "Não informado pela fonte oficial",
-  "geoUnit": "Não informado pela fonte oficial",
-  "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.4_GHA.TOTA.AID.UNICEF?source=34&format=json",
-  "docs": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
-  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
-  "lastChecked": "2026-12-11",
-  "url": "https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF",
-  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-},
+
 {
   "id": "auto-12166c30cc062af8",
   "name": "Ajuda à educação — UNICEF · Cambodia",
@@ -297,8 +918,8 @@ window.RADAR_PARTS.datasets=[
 }, 
 {
   "id": "4bcacca6f73e6a833e292349549232d3b05b1852522805b8c7c2c8903abc8527",
-  "name": "Poverty Headcount ($2.50 a day)-Rural",
-  "org": "World Bank",
+  "name": "População rural abaixo da linha histórica de US$ 2,50/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -315,12 +936,12 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.1.HCount.2.5usd",
-  "description": "O índice de pobreza mede a proporção da população com renda per capita diária (em 2005 PPP) abaixo da linha de pobreza."
+  "description": "Proporção da população rural abaixo da linha histórica de US$ 2,50 por dia, conforme a série e a base de paridade de poder de compra indicadas pelo Banco Mundial. Consulte a metodologia para comparar períodos e países."
 },
 {
   "id": "77444ec999cfcabda28f5ae06facbe6d100445485b0f6a1c45f30fa0ad088f19",
-  "name": "Poverty Severity ($1.90 a day)",
-  "org": "World Bank",
+  "name": "Severidade da pobreza — linha histórica de US$ 1,90/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -337,95 +958,95 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.PSev.1.90usd",
-  "description": "O índice de gravidade da pobreza combina informação sobre a pobreza e a desigualdade entre os pobres através da média dos quadrados das lacunas de pobreza relativas à linha de pobreza"
+  "description": "Índice de severidade da pobreza: média dos quadrados das lacunas de renda ou consumo em relação à linha histórica de US$ 1,90/dia (PPP 2011). Valores maiores indicam maior profundidade da pobreza."
 },
 {
   "id": "1265954bca9fc4c657da4a7f3c26f9379b2864e3e754a87c76d8c00eb974757a",
-  "name": "International aid disbursed to total education, USAID to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — USAID → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2015 Target, 2014 Target, 2013 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.16_ETH.TOTA.AID.USAID, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2015 Target, 2014 Target, 2013 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.16_ETH.TOTA.AID.USAID?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.16_ETH.TOTA.AID.USAID",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.16_ETH.TOTA.AID.USAID",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de USAID para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "21071e997cdb1cb47933a1599adcfc72a1b991b949ade3df171393db6d24d39d",
-  "name": "International aid disbursed to total education, World Bank to Cameroun (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Banco Mundial → Camarões",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_CMR.TOTA.AID.WB, referente a Camarões; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_CMR.TOTA.AID.WB?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_CMR.TOTA.AID.WB",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_CMR.TOTA.AID.WB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Banco Mundial para Camarões, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "28cced212c95108ede214371df4d01d66a224cc236957a29257c97b59751f958",
-  "name": "International aid disbursed to total education, World Bank to Mozambique (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Banco Mundial → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.16_MOZ.TOTA.AID.WB, referente a Moçambique; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.16_MOZ.TOTA.AID.WB?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.16_MOZ.TOTA.AID.WB",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.16_MOZ.TOTA.AID.WB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Banco Mundial para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "2b93dd9d7697149223d687899b569322e17420a576f0227df14ec49d43282a0a",
-  "name": "International aid disbursed to total education, UNICEF to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — UNICEF → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.15_ETH.TOTA.AID.UNICEF, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.15_ETH.TOTA.AID.UNICEF?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.15_ETH.TOTA.AID.UNICEF",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.15_ETH.TOTA.AID.UNICEF",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de UNICEF para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "2c98a5c753b781b6be83fba728772a9f993e7c182442bce470e7e18c0123baea",
@@ -451,69 +1072,69 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "2fa105f91a9ed2f05c6d7b8a9c1b6443cfd26eefc6ff0e6ec694cbab5a8d20ed",
-  "name": "International aid disbursed to total education, Netherlands to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — NLD → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.13_ETH.TOTA.AID.NLD, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.13_ETH.TOTA.AID.NLD?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.13_ETH.TOTA.AID.NLD",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.13_ETH.TOTA.AID.NLD",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de NLD para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "4973f90c6e7e4a3b6054634be050d5f26ccb1de831300c720f55aec27c999961",
-  "name": "International aid disbursed to total education, UNICEF to Mozambique (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — UNICEF → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.14_MOZ.TOTA.AID.UNICEF, referente a Moçambique; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.14_MOZ.TOTA.AID.UNICEF?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.14_MOZ.TOTA.AID.UNICEF",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.14_MOZ.TOTA.AID.UNICEF",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de UNICEF para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "5289d5b81ab0c1d37a35047a36025aac7673dc3e02e80482e2bbb9435864c505",
-  "name": "International aid disbursed to total education, AusAID to Laos (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — AUS → Laos",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Lao PDR; períodos observados: 2012 Target, 2011 Target, 2011. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_LAO.TOTA.AID.AUS, referente a Laos; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2011",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_LAO.TOTA.AID.AUS?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_LAO.TOTA.AID.AUS",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_LAO.TOTA.AID.AUS",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de AUS para Laos, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "55cec0eacf06daa76cd218e9ec5366b7423b24c9cf0a9ef48c0ea8f943cfd213",
@@ -561,25 +1182,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "691e69db9cc912dd75dbac3fe9b73c3ddbf971bdbe35c62a804ed0df39637300",
-  "name": "International aid disbursed to total education, USAID to Mozambique (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — USAID → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.15_MOZ.TOTA.AID.USAID, referente a Moçambique; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.15_MOZ.TOTA.AID.USAID?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.15_MOZ.TOTA.AID.USAID",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.15_MOZ.TOTA.AID.USAID",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de USAID para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "6a75a8e51bd626a60da9b92e05395ff52320d99ecec42b99016f817adac9cdd0",
@@ -605,91 +1226,91 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "73f222ef40d2d30e0d9e3d70a07cd64c961f4d44e68be12a92d4aa67a1e9ca12",
-  "name": "International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — ADPP.HUM → Guiné-Bissau",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_GNB.TOTA.AID.ADPP.HUM, referente a Guiné-Bissau; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_GNB.TOTA.AID.ADPP.HUM?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_GNB.TOTA.AID.ADPP.HUM",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_GNB.TOTA.AID.ADPP.HUM",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de ADPP.HUM para Guiné-Bissau, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "798d7f97f2ba5392a58815606e67f952a0df30c85f20fbd0bd55e20839ed0574",
-  "name": "International aid disbursed to total education, Sida to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — SIDA → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.14_ETH.TOTA.AID.SIDA, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.14_ETH.TOTA.AID.SIDA?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.14_ETH.TOTA.AID.SIDA",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.14_ETH.TOTA.AID.SIDA",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de SIDA para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "8a60ebf618072d95e9d84d521c027d6b1d8e0958092d2af292aaffc44e989804",
-  "name": "International aid disbursed to total education, World Bank to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Banco Mundial → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.18_ETH.TOTA.AID.WB, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.18_ETH.TOTA.AID.WB?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.18_ETH.TOTA.AID.WB",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.18_ETH.TOTA.AID.WB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Banco Mundial para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "2ef84124db1b6ecc8f4b5887cf83901a84fa00e0bd16b84605efad3e42e9ea2f",
-  "name": "International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — ADPP.OTH → Guiné-Bissau",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.3_GNB.TOTA.AID.ADPP.OTH, referente a Guiné-Bissau; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_GNB.TOTA.AID.ADPP.OTH?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.3_GNB.TOTA.AID.ADPP.OTH",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.3_GNB.TOTA.AID.ADPP.OTH",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de ADPP.OTH para Guiné-Bissau, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "3fed4a37e43fe3dbd950e0d4f35b3bd73b6669fabe2601e981fac1d12a60acb2",
@@ -715,25 +1336,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "c3e6a0f40898ba448c82d7e138a4b291f426d7755d4a9bbe4d51d11c6fe3170e",
-  "name": "International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — FR → Guiné-Bissau",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.5_GNB.TOTA.AID.FR, referente a Guiné-Bissau; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_GNB.TOTA.AID.FR?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.5_GNB.TOTA.AID.FR",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.5_GNB.TOTA.AID.FR",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de FR para Guiné-Bissau, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "d664ac5e8942d6d34839644d323cabff8866bacab52c2ac02575da4a33655ca3",
@@ -781,25 +1402,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "e15a2cb9a7996ee053f823708a20f4632a0652e9b9b5adf0ef15cdc72ae528a5",
-  "name": "International aid disbursed to total education, Flanders to Mozambique (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — FLAND → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.5_MOZ.TOTA.AID.FLAND, referente a Moçambique; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_MOZ.TOTA.AID.FLAND?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.5_MOZ.TOTA.AID.FLAND",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.5_MOZ.TOTA.AID.FLAND",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de FLAND para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "ea6d09ffcfcb7863262f6c9088eaf449b7c9c9d41109dfcb208d214e3f53e394",
@@ -825,25 +1446,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "f244bcc079257f56bda820c0adf21adbf946de2b68a6efa1e9330cb6997e24ad",
-  "name": "International aid disbursed to total education, UNESCO to Cameroun (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — UNESCO → Camarões",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Cameroon; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.5_CMR.TOTA.AID.UNESCO, referente a Camarões; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.5_CMR.TOTA.AID.UNESCO?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.5_CMR.TOTA.AID.UNESCO",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.5_CMR.TOTA.AID.UNESCO",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de UNESCO para Camarões, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "f759991a4539826878a3d9bbbcc80fc9623b79374a5ca0ab334ea84b4c32afb9",
@@ -891,25 +1512,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "0471479fed04921d84d43f40373fb4c4bd71e23ed7e0d215ae3dcecc7166c303",
-  "name": "International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — UNICEF → Guiné-Bissau",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.7_GNB.TOTA.AID.UNICEF, referente a Guiné-Bissau; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.7_GNB.TOTA.AID.UNICEF?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.7_GNB.TOTA.AID.UNICEF",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.7_GNB.TOTA.AID.UNICEF",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de UNICEF para Guiné-Bissau, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "0bc4d441f6bd6ad580d34df4e8095b6e7d66ac150a942e0621b5f31f2227038a",
@@ -957,25 +1578,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "355d76da8a64da05d5778ab1b491c320640ba5ad8a724ed152818390b26ceb58",
-  "name": "International aid disbursed to total education, KfW to Malawi (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — KFW → Malawi",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.7_MWI.TOTA.AID.KFW, referente a Malawi; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.7_MWI.TOTA.AID.KFW?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.7_MWI.TOTA.AID.KFW",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.7_MWI.TOTA.AID.KFW",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de KFW para Malawi, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "3eb07f614562bc56ecb90d2f5ae0f47680af28db3b563f9883167dd8d9755dd4",
@@ -1067,25 +1688,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "7daffb0b67b3c1d946d34393ec00d4a5274d4c40090a57adb8a563f357710dee",
-  "name": "International aid disbursed to total education, GPE to Mozambique (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — GPE → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.7_MOZ.TOTA.AID.GPE, referente a Moçambique; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.7_MOZ.TOTA.AID.GPE?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.7_MOZ.TOTA.AID.GPE",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.7_MOZ.TOTA.AID.GPE",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de GPE para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "810777bd4c5b58ae5592f0de5905d54ce81bd0b799f065ce20d58c54aa136e27",
@@ -1133,25 +1754,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "90654ad21194f1267add57325a5c5a0a43e8d9c37923fb4688f73c236ba2ff7f",
-  "name": "International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — GPE → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.8_ETH.TOTA.AID.GPE, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.8_ETH.TOTA.AID.GPE?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.8_ETH.TOTA.AID.GPE",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.8_ETH.TOTA.AID.GPE",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de GPE para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-9be519274d37ec6e",
@@ -1177,47 +1798,47 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-c36d3558ef3bce6b",
-  "name": "International aid disbursed to total education, UNESCO to Laos (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — UNESCO → Laos",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Lao PDR; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.7_LAO.TOTA.AID.UNESCO, referente a Laos; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.7_LAO.TOTA.AID.UNESCO?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.7_LAO.TOTA.AID.UNESCO",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.7_LAO.TOTA.AID.UNESCO",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de UNESCO para Laos, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-d1cd24cbc2f21d34",
-  "name": "International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — GIZ → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.7_ETH.TOTA.AID.GIZ, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.7_ETH.TOTA.AID.GIZ?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.7_ETH.TOTA.AID.GIZ",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.7_ETH.TOTA.AID.GIZ",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de GIZ para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-02e895bd471bd5d7",
@@ -1243,8 +1864,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-097c804e9fb3b663",
-  "name": "Vulnerable ($4-10 a day) Headcount",
-  "org": "World Bank",
+  "name": "População vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005)",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1261,29 +1882,29 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.HCount.Vul4to10",
-  "description": "O índice de pobreza mede a proporção da população com renda per capita diária (em 2005 PPP) abaixo da linha de pobreza."
+  "description": "Proporção da população na faixa de renda diária de US$ 4 a US$ 10, classificada pela série histórica como vulnerável (PPP 2005). A faixa não é uma medida atual de pobreza extrema."
 },
 {
   "id": "auto-14781539f3dd5f97",
-  "name": "International aid disbursed to total education, CIDA to Malawi (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — CIDA → Malawi",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2014 Target, 2013 Target, 2012 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_MWI.TOTA.AID.CIDA, referente a Malawi; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2014 Target, 2013 Target, 2012 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_MWI.TOTA.AID.CIDA?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_MWI.TOTA.AID.CIDA",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_MWI.TOTA.AID.CIDA",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de CIDA para Malawi, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-14d304c6894bd0aa",
@@ -1309,8 +1930,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-177e49e413fca7dc",
-  "name": "Poverty Headcount ($4 a day)",
-  "org": "World Bank",
+  "name": "População abaixo da linha histórica de US$ 4/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1327,12 +1948,12 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.HCount.Poor4uds",
-  "description": "O índice de pobreza mede a proporção da população com renda per capita diária (em 2005 PPP) abaixo da linha de pobreza."
+  "description": "Proporção da população abaixo da linha histórica de US$ 4 por dia, conforme a metodologia e a referência de preços da série do Banco Mundial. O limiar não corresponde automaticamente a padrões atuais de pobreza."
 },
 {
   "id": "auto-1e537e478e9f2748",
-  "name": "Poverty Severity ($4 a day)",
-  "org": "World Bank",
+  "name": "Severidade da pobreza — linha histórica de US$ 4/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1349,12 +1970,12 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.PSev.Poor4uds",
-  "description": "O índice de gravidade da pobreza combina informação sobre a pobreza e a desigualdade entre os pobres através da média dos quadrados das lacunas de pobreza relativas à linha de pobreza"
+  "description": "Índice de severidade da pobreza que calcula a média dos quadrados das lacunas de renda ou consumo em relação à linha histórica de US$ 4 por dia. Valores maiores indicam pobreza mais profunda; a interpretação depende da metodologia da série."
 },
 {
   "id": "auto-4eba945084a27d3b",
-  "name": "Poverty Headcount ($4 a day)-Rural",
-  "org": "World Bank",
+  "name": "População rural abaixo da linha histórica de US$ 4/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1371,7 +1992,7 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.1.HCount.Poor4uds",
-  "description": "O índice de pobreza mede a proporção da população com renda per capita diária (em 2005 PPP) abaixo da linha de pobreza."
+  "description": "Proporção da população rural abaixo da linha histórica de US$ 4 por dia, segundo a metodologia e a referência de preços da série do Banco Mundial. O valor não é diretamente comparável a limiares atuais sem harmonização."
 },
 {
   "id": "auto-6dad12369b188654",
@@ -1441,52 +2062,52 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-77c8f0f89b881218",
-  "name": "International aid disbursed to total education, AfDB to Djibouti (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — AFDB → Djibuti",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Djibouti; períodos observados: 2013 Target, 2012, 2011. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.4_DJI.TOTA.AID.AFDB, referente a Djibuti; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012, 2011",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_DJI.TOTA.AID.AFDB?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.4_DJI.TOTA.AID.AFDB",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.4_DJI.TOTA.AID.AFDB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de AFDB para Djibuti, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-77d1c75abc2c7c53",
-  "name": "International aid disbursed to total education, European Commission to Laos (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Comissão Europeia → Laos",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Lao PDR; períodos observados: 2011, 2010 Target, 2010. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.3_LAO.TOTA.AID.EC, referente a Laos; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2011, 2010 Target, 2010",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_LAO.TOTA.AID.EC?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.3_LAO.TOTA.AID.EC",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.3_LAO.TOTA.AID.EC",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Comissão Europeia para Laos, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-7ec944b0ff90dc27",
-  "name": "Official Moderate Poverty Rate-National",
-  "org": "World Bank",
+  "name": "População abaixo da linha oficial nacional de pobreza",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1503,7 +2124,7 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.HCount.Ofcl",
-  "description": "O índice de pobreza mede a proporção da população com renda diária per capita abaixo da linha oficial de pobreza desenvolvida por cada país."
+  "description": "Proporção da população abaixo da linha oficial de pobreza definida por cada país. Como o limiar é nacional, diferenças entre países não são diretamente comparáveis sem harmonização metodológica."
 },
 {
   "id": "auto-8bf0d513f4e54f34",
@@ -1529,8 +2150,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-94f40904e9554cb0",
-  "name": "Poverty Severity ($2.50 a day)",
-  "org": "World Bank",
+  "name": "Severidade da pobreza — linha histórica de US$ 2,50/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1547,12 +2168,12 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.PSev.2.5usd",
-  "description": "O índice de gravidade da pobreza combina informação sobre a pobreza e a desigualdade entre os pobres através da média dos quadrados das lacunas de pobreza relativas à linha de pobreza"
+  "description": "Índice de severidade da pobreza: média dos quadrados das lacunas de renda ou consumo em relação à linha histórica de US$ 2,50 por dia. Valores maiores indicam maior profundidade da pobreza; consulte a documentação para a referência de preços usada."
 },
 {
   "id": "auto-96bb3ec7d9dcc6a4",
-  "name": "Poverty Headcount ($2.50 a day)",
-  "org": "World Bank",
+  "name": "População abaixo da linha histórica de US$ 2,50/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1569,7 +2190,7 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.HCount.2.5usd",
-  "description": "O índice de pobreza mede a proporção da população com renda per capita diária (em 2005 PPP) abaixo da linha de pobreza."
+  "description": "Proporção da população abaixo da linha histórica de US$ 2,50 por dia, conforme a série do Banco Mundial. A interpretação e a comparação exigem atenção à base de paridade de poder de compra adotada pela metodologia."
 },
 {
   "id": "auto-998f1861ac36fc98",
@@ -1617,25 +2238,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-a22eb4dd8bb28b3f",
-  "name": "International aid disbursed to total education, DVV international to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — DVV → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2015 Target, 2014 Target, 2013 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.4_ETH.TOTA.AID.DVV, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2015 Target, 2014 Target, 2013 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_ETH.TOTA.AID.DVV?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.4_ETH.TOTA.AID.DVV",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.4_ETH.TOTA.AID.DVV",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de DVV para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-a9412447f6c86300",
@@ -1705,47 +2326,47 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-b4ba6324643d0da3",
-  "name": "International aid disbursed to total education, DFID to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — DFID → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2015 Target, 2014 Target, 2013 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.3_ETH.TOTA.AID.DFID, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2015 Target, 2014 Target, 2013 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_ETH.TOTA.AID.DFID?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.3_ETH.TOTA.AID.DFID",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.3_ETH.TOTA.AID.DFID",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de DFID para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-b9d234f6073ebbba",
-  "name": "International aid disbursed to total education, IsDB to Mauritania (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Mauritânia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mauritania; períodos observados: 2011, 2010. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_MRT.TOTA.AID.ISDB, referente a Mauritânia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2011, 2010",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_MRT.TOTA.AID.ISDB?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_MRT.TOTA.AID.ISDB",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_MRT.TOTA.AID.ISDB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Banco Islâmico de Desenvolvimento (IsDB) para Mauritânia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-bbcc816afa5168fd",
@@ -1771,8 +2392,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-bed673f3c3698b36",
-  "name": "Poverty Gap ($2.50 a day)",
-  "org": "World Bank",
+  "name": "Lacuna de pobreza — linha histórica de US$ 2,50/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -1789,7 +2410,7 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.PGap.2.5usd",
-  "description": "A diferença de pobreza capta o déficit médio agregado de renda ou consumo em relação à linha de pobreza em toda a população. Mede os recursos totais necessários para levar todos os pobres ao nível da linha de pobreza (média sobre a população total)."
+  "description": "Lacuna média de renda ou consumo de toda a população em relação à linha histórica de US$ 2,50 por dia. A medida expressa os recursos necessários para elevar as pessoas pobres até a linha, em média sobre a população total."
 },
 {
   "id": "auto-bfe2bd52548e46e0",
@@ -1815,25 +2436,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-c4b0f142a8e858eb",
-  "name": "International aid disbursed to total education, USAID to Georgia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — USAID → Geórgia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Georgia; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.3_GEO.TOTA.AID.USAID, referente a Geórgia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.3_GEO.TOTA.AID.USAID?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.3_GEO.TOTA.AID.USAID",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.3_GEO.TOTA.AID.USAID",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de USAID para Geórgia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-c7a0201fceb92336",
@@ -1859,25 +2480,25 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-d409e00ba5027e9e",
-  "name": "International aid disbursed to total education, WFP to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2015 Target, 2014 Target, 2013 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.17_ETH.TOTA.AID.WFP, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2015 Target, 2014 Target, 2013 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.17_ETH.TOTA.AID.WFP?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.17_ETH.TOTA.AID.WFP",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.17_ETH.TOTA.AID.WFP",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Programa Mundial de Alimentos (WFP) para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-d7d82b95727817e8",
@@ -1903,96 +2524,96 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-da5d7604a9ceb3e9",
-  "name": "International aid disbursed to total education, European Commission to Guinea Bissau (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — EU → Guiné-Bissau",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Guinea-Bissau; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.4_GNB.TOTA.AID.EU, referente a Guiné-Bissau; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.4_GNB.TOTA.AID.EU?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.4_GNB.TOTA.AID.EU",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.4_GNB.TOTA.AID.EU",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de EU para Guiné-Bissau, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-e20762c5517a4bbd",
-  "name": "International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — Bélgica → Etiópia",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2015 Target, 2014 Target, 2013 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_ETH.TOTA.AID.BEL, referente a Etiópia; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2015 Target, 2014 Target, 2013 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_ETH.TOTA.AID.BEL?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_ETH.TOTA.AID.BEL",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_ETH.TOTA.AID.BEL",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de Bélgica para Etiópia, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-f7186792c86b6325",
-  "name": "International aid disbursed to total education, Spain to Mozambique (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — ESP → Moçambique",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Mozambique; períodos observados: 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.13_MOZ.TOTA.AID.ESP, referente a Moçambique; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2012 Target, 2011 Target, 2010 Target",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.13_MOZ.TOTA.AID.ESP?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.13_MOZ.TOTA.AID.ESP",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.13_MOZ.TOTA.AID.ESP",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de ESP para Moçambique, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-fa29ccc6c37d3fba",
-  "name": "International aid disbursed to total education, FSD to Djibouti (USD million)",
-  "org": "World Bank",
+  "name": "Ajuda à educação total — FSD → Djibuti",
+  "org": "Global Partnership for Education (GPE)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
     "Dados abertos"
   ],
-  "coverage": "Amostra de observações da API para Djibouti; períodos observados: 2013 Target, 2012, 2011. Confira a cobertura completa na fonte.",
+  "coverage": "Indicador da série 5.1.2_DJI.TOTA.AID.FSD, referente a Djibuti; consulte as observações anuais na fonte.",
   "frequency": "Não informado pela fonte oficial",
   "format": "application/json",
-  "period": "Períodos na amostra da API: 2013 Target, 2012, 2011",
+  "period": "Série histórica; consultar anos disponíveis na fonte",
   "granularity": "Não informado pela fonte oficial",
   "geoUnit": "Não informado pela fonte oficial",
   "api": "https://api.worldbank.org/v2/country/all/indicator/5.1.2_DJI.TOTA.AID.FSD?source=34&format=json",
   "docs": "https://data.worldbank.org/indicator/5.1.2_DJI.TOTA.AID.FSD",
-  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "limitations": "A série pode conter lacunas e valores planejados além de desembolsos. A cobertura temporal e a metodologia variam por indicador; confira as notas e os metadados da fonte antes de comparar países ou períodos.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/5.1.2_DJI.TOTA.AID.FSD",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação total no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série histórica de ajuda internacional total à educação de FSD para Djibuti, em milhões de dólares dos EUA. O código do indicador e a página de dados identificam a série e o país destinatário. Valores marcados como meta são planejados, não desembolsos realizados."
 },
 {
   "id": "auto-ffeba8d2c67c5e33",
-  "name": "Poverty Gap ($1.90 a day)",
-  "org": "World Bank",
+  "name": "Lacuna de pobreza — linha histórica de US$ 1,90/dia",
+  "org": "LAC Equity Lab (tabulações da SEDLAC, CEDLAS e Banco Mundial)",
   "territoryTier": "Outros",
   "kind": "dataset",
   "themes": [
@@ -2009,7 +2630,7 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-09",
   "url": "https://data.worldbank.org/indicator/1.0.PGap.1.90usd",
-  "description": "A diferença de pobreza capta o déficit médio agregado de renda ou consumo em relação à linha de pobreza em toda a população. Mede os recursos totais necessários para levar todos os pobres ao nível da linha de pobreza (média sobre a população total)."
+  "description": "Lacuna média de renda ou consumo de toda a população em relação à linha histórica de US$ 1,90 por dia (PPP 2011). A medida expressa a profundidade agregada da pobreza; não é uma estimativa de custo fiscal observado."
 }, 
 {
   "id": "auto-2b6f9c2f163470ff",

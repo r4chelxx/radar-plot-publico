@@ -1,6 +1,226 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-13",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "auto-f13f0756e33e030b",
+      "title": "Google I/O 2024: Um I/O para uma nova geração"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google I/O 2024: Um I/O para uma nova geração."
+}, 
+{
+  "date": "2026-12-13",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+      "title": "Kamaran Awards 2026 — fotojornalismo"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Kamaran Awards 2026 — fotojornalismo."
+},
+{
+  "date": "2026-12-13",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
+      "title": "Ajuda à educação total — GIZ → Malawi"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — GIZ → Malawi."
+},
+{
+  "date": "2026-12-13",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+      "title": "Google Play Store Reviews Scraper API"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google Play Store Reviews Scraper API."
+},
+{
+  "date": "2026-12-13",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
+      "title": "Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011)"
+    },
+    {
+      "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
+      "title": "Severidade da pobreza rural — linha histórica de US$ 1,90/dia"
+    },
+    {
+      "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
+      "title": "Lacuna de pobreza rural — linha de US$ 2,50/dia"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011); Severidade da pobreza rural — linha histórica de US$ 1,90/dia; Lacuna de pobreza rural — linha de US$ 2,50/dia."
+},
+{
+  "date": "2026-12-12",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+      "title": "London Transport Data Platform"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: London Transport Data Platform."
+},
+{
+  "date": "2026-12-12",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "auto-ef615deea382fafb",
+      "title": "Retraction Watch Research Accountability Reporting Fellowship"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Retraction Watch Research Accountability Reporting Fellowship."
+},
+{
+  "date": "2026-12-12",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "auto-7e79d74a769c4eba",
+      "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa"
+    },
+    {
+      "id": "auto-eb7c3022db4e1663",
+      "title": "Crescimento da renda dos 40% de menor renda — 2004–2009"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa; Crescimento da renda dos 40% de menor renda — 2004–2009."
+},
+{
+  "date": "2026-12-12",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+      "title": "The Michael Elliott Award for Excellence in African Storytelling"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Michael Elliott Award for Excellence in African Storytelling."
+},
+{
+  "date": "2026-12-12",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-12",
+  "items": [
+    {
+      "id": "auto-087fce7c5d454de8",
+      "title": "Ajuda à educação total — USAID → Ruanda"
+    },
+    {
+      "id": "auto-0ccfe4628b7c9c42",
+      "title": "Ajuda à educação total — Bélgica → Níger"
+    },
+    {
+      "id": "auto-1edfe8d7bd4152b6",
+      "title": "Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti"
+    },
+    {
+      "id": "auto-56e3609456e44d84",
+      "title": "Ajuda à educação total — Itália → Senegal"
+    },
+    {
+      "id": "auto-73093f11060b777b",
+      "title": "Ajuda à educação total — Japão → Zâmbia"
+    },
+    {
+      "id": "auto-7771ef79afc1b381",
+      "title": "Ajuda à educação total — DFID → Moçambique"
+    },
+    {
+      "id": "auto-ea14b7f0e952949e",
+      "title": "Ajuda à educação total — JICA → Camarões"
+    },
+    {
+      "id": "auto-1a27d3987d083d89",
+      "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger"
+    },
+    {
+      "id": "auto-278dad338efb2f32",
+      "title": "Ajuda à educação total — UNICEF → Camarões"
+    },
+    {
+      "id": "auto-a3a1c19bb11cf1b4",
+      "title": "Ajuda à educação total — Países Baixos → Zâmbia"
+    },
+    {
+      "id": "auto-c328f40b553c2d78",
+      "title": "Ajuda à educação total — Banco Mundial → Ruanda"
+    },
+    {
+      "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
+      "title": "Access to electricity (% of total population)"
+    },
+    {
+      "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
+      "title": "População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)"
+    },
+    {
+      "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
+      "title": "População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005)"
+    },
+    {
+      "id": "auto-03fca8f1a52ccc2c",
+      "title": "Lacuna de pobreza rural — linha histórica de US$ 1,90/dia"
+    },
+    {
+      "id": "auto-8990e7e2ac0791cd",
+      "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia"
+    },
+    {
+      "id": "auto-4d83faf28056465e",
+      "title": "Lacuna de pobreza rural — linha de US$ 4/dia"
+    },
+    {
+      "id": "auto-a6596747da814fd4",
+      "title": "Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau"
+    },
+    {
+      "id": "auto-b4be84e3a3764133",
+      "title": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia"
+    },
+    {
+      "id": "auto-b8d3bab2521df184",
+      "title": "Ajuda à educação básica — Comissão Europeia → Geórgia"
+    },
+    {
+      "id": "auto-bedd754bc8114b92",
+      "title": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos"
+    },
+    {
+      "id": "auto-758fcffd91512d00",
+      "title": "Lacuna de pobreza — linha histórica de US$ 4/dia"
+    },
+    {
+      "id": "auto-d0a797af962f89ce",
+      "title": "População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — USAID → Ruanda; Ajuda à educação total — Bélgica → Níger; Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti; Ajuda à educação total — Itália → Senegal; Ajuda à educação total — Japão → Zâmbia; Ajuda à educação total — DFID → Moçambique; Ajuda à educação total — JICA → Camarões; Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger; Ajuda à educação total — UNICEF → Camarões; Ajuda à educação total — Países Baixos → Zâmbia; Ajuda à educação total — Banco Mundial → Ruanda; Access to electricity (% of total population); População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005); População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005); Lacuna de pobreza rural — linha histórica de US$ 1,90/dia; Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia; Lacuna de pobreza rural — linha de US$ 4/dia; Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau; Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia; Ajuda à educação básica — Comissão Europeia → Geórgia; Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos; Lacuna de pobreza — linha histórica de US$ 4/dia; População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)."
+},
+{
   "date": "2026-12-11",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-11",
@@ -54,10 +274,7 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-11",
   "items": [
 
-    {
-      "id": "auto-9ab76409e70984d0",
-      "title": "Ajuda à educação — UNICEF"
-    },
+
     {
       "id": "auto-12166c30cc062af8",
       "title": "Ajuda à educação — UNICEF · Cambodia"
@@ -673,19 +890,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas TouchDesigner e Datylon: nomes e descrições revisados."
   },
-  {
-    "date": "2026-12-04",
-    "type": "produto",
-    "title": "Seis bases do Sisagua revisadas",
-    "detail": "Descrições e limites de seis conjuntos do Sisagua foram conferidos no portal oficial. A língua da fonte não bloqueia o item; a geração de rascunhos de ferramenta não preenche lacunas com texto genérico."
-  },
-  {
-    "date": "2026-12-04",
-    "type": "produto",
-    "title": "Descrições de bases exibidas e publicação textual reforçada",
-    "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente e sem aviso genérico no lugar de limitações. O idioma da fonte não restringe a publicação."
-  },
-  {
+{
     "date": "2026-12-04",
     "type": "ferramentas",
     "title": "Três ferramentas de pesquisa digital incluídas",
@@ -893,13 +1098,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos. A ficha InVID-WeVerify foi atualizada para apontar ao plugin mantido atualmente; a do Copernicus Browser reflete a sucessão do EO Browser."
   },
-  {
-    "date": "2026-12-02",
-    "type": "produto",
-    "title": "Filtros combináveis e revisão dos textos públicos",
-    "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
-  },
-  {
+{
     "date": "2026-12-02",
     "type": "ferramentas",
     "title": "Ferramentas e recursos incluídos — 2026-12-02",
@@ -1683,19 +1882,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: National Press Club Scholarship Opportunities - Journalism Institute."
   },
-  {
-    "date": "2026-11-20",
-    "type": "nova-oportunidade",
-    "title": "Publicação editorial verificada — 2026-11-20",
-    "items": [
-      {
-        "id": "auto-af617f7cd9e07ba7",
-        "title": "RSF Berlin Fellowship Program"
-      }
-    ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: RSF Berlin Fellowship Program."
-  },
-  {
+{
     "date": "2026-11-20",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-20",

@@ -47,6 +47,14 @@ test('daily update cards show each verified record description, not a repeated b
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
  }
 });
+
+test('overview deadline cards keep complete sentences instead of cutting text mid-summary',()=>{
+ const app=fs.readFileSync('app.js','utf8'),start=app.indexOf('function shortDesc('),end=app.indexOf('function orow(',start);
+ const context={};vm.createContext(context);vm.runInContext(app.slice(start,end),context);
+ const result=vm.runInContext('shortDesc({summary:"A bolsa apoia uma reportagem. O prazo termina em 15 de dezembro. O restante fica na ficha."})',context);
+ assert.equal(result,'A bolsa apoia uma reportagem. O prazo termina em 15 de dezembro.');
+ assert.doesNotMatch(result,/…|\.\.\.$/);
+});
 test('overview excerpts end cleanly and do not copy an entire long ficha',()=>{
  const app=fs.readFileSync('app.js','utf8');
  const functionText=app.slice(app.indexOf('function updateExcerpt('),app.indexOf('function dailyUpdatePanel('));
