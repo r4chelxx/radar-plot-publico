@@ -305,6 +305,12 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    }
    const limitation=sentence(text,/\b(?:limitations?|restrictions?|rate limit|free tier|subscription|requires? an? account|limitações|restrições|requer cadastro)\b/i);
    record.desc=sourceDescription?[sourceDescription,limitation&&!sourceDescription.includes(limitation)?limitation:null].filter(Boolean).join(' ').slice(0,1600):null;
+   // Some official meta descriptions are complete imperative sentences without
+   // final punctuation. Restore punctuation only when the statement is intact;
+   // short labels, clipped text and navigation fragments still require review.
+   if(record.desc&&record.desc.length>=70&&!/[.!?]["”']?$/.test(record.desc)
+     &&!/(?:…|\.\.\.|[,;:]$)/.test(record.desc)
+     &&/^(?:use|calculate|create|compare|search|explore|generate|analy[sz]e|visuali[sz]e)\b/i.test(record.desc))record.desc+='.';
   }
   const missingFields=(categoryFields[result.category]||[]).filter(field=>{
    if(field==='deadline'&&result.category==='opportunities'&&result.checks.rolling)return false;
