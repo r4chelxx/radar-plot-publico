@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-13",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-13",
+  "items": [
+    {
+      "id": "auto-f13f0756e33e030b",
+      "title": "Google I/O 2024: Um I/O para uma nova geração"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google I/O 2024: Um I/O para uma nova geração."
+}, 
+{
+  "date": "2026-12-13",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-13",
   "items": [
