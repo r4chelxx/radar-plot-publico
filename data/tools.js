@@ -1,5 +1,14 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
+{
+  "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
+  "name": "Percentage Change Calculator",
+  "kind": "Calculadora de variação percentual",
+  "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
+  "linkCheckedAt": "2026-12-14",
+  "linkCheckStatus": "ok",
+  "desc": "Use esta calculadora para calcular o aumento ou diminuição percentual de um número para outro."
+}, 
   {
     "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
     "name": "Google Play Store Reviews Scraper — Apify",

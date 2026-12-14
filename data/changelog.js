@@ -1,5 +1,37 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
+{
+  "date": "2026-12-14",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-14",
+  "items": [
+    {
+      "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
+      "title": "Ajuda à educação — Switzerland · Niger"
+    },
+    {
+      "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
+      "title": "Ajuda à educação — World Bank · Vietnam"
+    },
+    {
+      "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
+      "title": "Ajuda à educação — Italian Cooperation · Ethiopia"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Switzerland · Niger; Ajuda à educação — World Bank · Vietnam; Ajuda à educação — Italian Cooperation · Ethiopia."
+},
+{
+  "date": "2026-12-14",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-14",
+  "items": [
+    {
+      "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
+      "title": "Percentage Change Calculator"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Percentage Change Calculator."
+}, 
   {
     "date": "2026-12-14",
     "type": "nova-oportunidade",
