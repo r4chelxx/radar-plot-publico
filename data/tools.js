@@ -1,6 +1,33 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "auto-f13f0756e33e030b",
+  "name": "Google I/O 2024: Um I/O para uma nova geração",
+  "kind": "software para análise de dados",
+  "url": "https://blog.google/intl/pt-br/novidades/iniciativas/google-io-2024-um-io-para-uma-nova-geracao/?ref=nucleo.jor.br",
+  "linkCheckedAt": "2026-12-13",
+  "linkCheckStatus": "ok",
+  "desc": "Leia nesta publicação uma transcrição editada dos comentários de Sundar Pichai no I/O 2024, adaptada para incluir mais informações sobre o que foi anunciado no palco. Veja todos os anúncios em nossa coleção.O Google está totalmente na era Gemini.Antes de qualquer coisa, gostaria de refletir sobre o momento em que estamos. Estamos investindo em inteligência artificial (IA) há mais de uma década - e inovando em todas as camadas: pesquisa, produto e infraestrutura. Vamos falar sobre tudo isso hoje.Ainda assim, estamos nos primeiros dias da transformação da IA. Vemos muitas oportunidades à frente, para criadores, desenvolvedores, startups e para todas as pessoas. Ajudar a impulsionar essas oport"
+}, 
+{
+  "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+  "name": "Google Play Store Reviews Scraper API",
+  "kind": "BrowserApplication",
+  "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
+  "linkCheckedAt": "2026-12-13",
+  "linkCheckStatus": "ok",
+  "desc": "Automatize o Google Play comentário raspando com nossa poderosa API. Exportar feedback do usuário, avaliações de estrelas e respostas de desenvolvedores diretamente para seu banco de dados em JSON ou CSV. Perfeito para análise de sentimentos, pesquisa de concorrentes e monitoramento de desempenho de aplicativos Android em escala. Experimente de graça hoje! Camada livre : Comece com o plano gratuito da Apify e raspe até 500 avaliações grátis todos os meses."
+}, 
+{
+  "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+  "name": "London Transport Data Platform",
+  "kind": "getredportfolio/london-transport-data-platform",
+  "url": "https://github.com/getredportfolio/london-transport-data-platform",
+  "linkCheckedAt": "2026-12-12",
+  "linkCheckStatus": "ok",
+  "desc": "Contribuir para o desenvolvimento do getredportfolio/london-transport-data-plataforma criando uma conta no GitHub. Limitações atuais e próximos passos Trata-se de uma plataforma de desenvolvimento e não de uma implantação de produção."
+}, 
+{
   "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
   "name": "SpiderFoot.tools (serviço independente)",
   "kind": "Consultas OSINT no navegador",
