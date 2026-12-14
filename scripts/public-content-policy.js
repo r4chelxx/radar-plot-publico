@@ -83,7 +83,7 @@ function assertPublicationContent(category,record,{requireCompleteSummary=false}
 
   const main=category==='opportunities'?record?.summary:category==='datasets'?record?.description:record?.desc;
   if(category==='opportunities'&&requireCompleteSummary&&(!/[.!?]["”']?$/.test(String(main||'').trim())||/(?:\.{3}|…)/.test(String(main||''))||/Consulte a página oficial para verificar prazo, elegibilidade/i.test(String(main||''))))blocking.push('summary: resumo incompleto ou genérico');
-  if(category==='opportunities'&&record?.scope&&/(?:\betc\s*$|\b(?:antes do dia|at[ée] o dia)\s+\d{1,2}\s+de\s+\w+\s*$)/i.test(record.scope))blocking.push('scope: requisito truncado');
+  if(category==='opportunities'&&record?.scope&&/(?:\b(?:qualquer|any|all|todos?)\s+[A-Z]\s*$|\betc\s*$|\b(?:antes do dia|at[ée] o dia)\s+\d{1,2}\s+de\s+\w+\s*$)/i.test(record.scope))blocking.push('scope: requisito truncado');
   if(category==='datasets'&&!String(main||'').trim())blocking.push('description: descrição editorial ausente');
   if(category==='tools'&&/A página do produto não detalha todos os limites de uso, preços, retenção ou licença/i.test(String(main||'')))blocking.push('desc: aviso genérico em vez de limite documentado');
   if(blocking.length)throw new Error(`Public content policy rejected ${record?.id||'record'}: ${blocking.join('; ')}`);

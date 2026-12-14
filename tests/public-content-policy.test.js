@@ -39,3 +39,8 @@ test('cleans remuneration and promotional suffixes at extraction without changin
  assert.equal(cleanTitle('Prêmio 100 Anos de Jornalismo (2027)'), 'Prêmio 100 Anos de Jornalismo (2027)');
  assert.equal(cleanTitle('Fellowship (Latin America)'), 'Fellowship (Latin America)');
 });
+
+test('prevents an abbreviated eligibility fragment from reaching the public catalog',()=>{
+ const {assertPublicationContent}=require('../scripts/public-content-policy');
+ assert.throws(()=>assertPublicationContent('opportunities',{id:'test',title:'Bolsa de reportagem',summary:'A bolsa oferece apoio financeiro e mentoria para a produção de reportagens investigativas.',scope:'Requisitos Qualquer U'}),/requisito truncado/);
+});

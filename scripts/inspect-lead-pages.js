@@ -52,7 +52,7 @@ function structuredPageFacts(html){
  const eligibility=first(['eligibility','eligibilityCriteria','eligibleApplicants','applicantType','audience']);
  const rawStatus=first(['applicationStatus','availability','status']);
  const status=/closed|ended|expired|encerrad/i.test(String(rawStatus||''))?'encerrada':/open|active|available|aberta/i.test(String(rawStatus||''))?'aberta':null;
- return {deadline:deadline||null,eligibility:eligibility?decode(eligibility).slice(0,320):null,eligibilityExplicit:Boolean(eligibility),status};
+ return {deadline:deadline||null,eligibility:eligibility?decode(eligibility):null,eligibilityExplicit:Boolean(eligibility),status};
 }
 function allowed(raw){
  try{
@@ -125,7 +125,7 @@ async function inspect(lead,options={}){
  const description=cleanText(atlas?.description||indicator?.description||metadata?.description||metaDescription||editorialText(html),1200);
  const pageFacts=explicitPageFacts(html);
  const structuredFacts=structuredPageFacts(html);
- const facts={deadline:pageFacts.deadline||structuredFacts.deadline||null,eligibility:pageFacts.eligibility||structuredFacts.eligibility||null,eligibilityExplicit:Boolean(pageFacts.eligibility||structuredFacts.eligibility),organization:structuredFacts.organization||pageFacts.organization||metadata?.organization||null,status:pageFacts.status||structuredFacts.status||null};
+ const facts={deadline:pageFacts.deadline||structuredFacts.deadline||null,eligibility:pageFacts.eligibility||structuredFacts.eligibility||null,eligibilityExplicit:Boolean(pageFacts.eligibility||structuredFacts.eligibility),organization:lead.category==='opportunities'?(pageFacts.organization||structuredFacts.organization||metadata?.organization||null):(structuredFacts.organization||pageFacts.organization||metadata?.organization||null),status:pageFacts.status||structuredFacts.status||null};
  const structuredEvidence={...(metadata||{}),...structuredFacts,title:atlas?.title||indicator?.title||cleanTitle(metadata?.title||title,metadata?.organization||lead.source||''),description,...(facts.deadline?{deadline:facts.deadline}:{}),...(facts.eligibility?{eligibility:facts.eligibility,eligibilityExplicit:true}:{}),...(facts.organization?{organization:facts.organization}:{}),...(facts.status?{status:facts.status}:{})};
  // Google News RSS links point to opaque wrappers. Resolve only a small,
  // run-limited sample, then inspect the publisher page under the same evidence gate.
