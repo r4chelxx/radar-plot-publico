@@ -9,6 +9,9 @@ on:
       - 'index.html'
       - 'app.js'
       - 'data/changelog.js'
+      - 'data/public-opportunities.js'
+      - 'data/tools.js'
+      - 'data/datasets.js'
       - 'scripts/check-publication.js'
       - '.github/workflows/daily-publication-monitor.yml'
 permissions:

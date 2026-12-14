@@ -68,7 +68,7 @@ async function main() {
     if (!process.env.RADAR_URL) throw new Error('Configure RADAR_URL for this deployment');
     const {sources, paths, ...live} = await readDeployed(process.env.RADAR_URL, day);
     const differences = Object.entries(paths).filter(([key, path]) => sources[key] !== fs.readFileSync(path, 'utf8')).map(([, path]) => path);
-    report = {...live, status:Object.values(live.categories).some(category => category.missing.length) ? 'inconsistent' : 'confirmed', differences};
+    report = {...live, status:differences.length || Object.values(live.categories).some(category => category.missing.length) ? 'inconsistent' : 'confirmed', differences};
     const age = (Date.parse(day) - Date.parse(live.latestChangelogDate)) / 86400000;
     if (differences.length || report.status === 'inconsistent') process.exitCode = 1;
     if (age > 1 && process.env.FAIL_ON_EDITORIAL_STALE === 'true') process.exitCode = 2;

@@ -1,113 +1,95 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
-{
-  "id": "auto-f13f0756e33e030b",
-  "name": "Google I/O 2024: Um I/O para uma nova geração",
-  "kind": "software para análise de dados",
-  "url": "https://blog.google/intl/pt-br/novidades/iniciativas/google-io-2024-um-io-para-uma-nova-geracao/?ref=nucleo.jor.br",
-  "linkCheckedAt": "2026-12-13",
-  "linkCheckStatus": "ok",
-  "desc": "Leia nesta publicação uma transcrição editada dos comentários de Sundar Pichai no I/O 2024, adaptada para incluir mais informações sobre o que foi anunciado no palco. Veja todos os anúncios em nossa coleção.O Google está totalmente na era Gemini.Antes de qualquer coisa, gostaria de refletir sobre o momento em que estamos. Estamos investindo em inteligência artificial (IA) há mais de uma década - e inovando em todas as camadas: pesquisa, produto e infraestrutura. Vamos falar sobre tudo isso hoje.Ainda assim, estamos nos primeiros dias da transformação da IA. Vemos muitas oportunidades à frente, para criadores, desenvolvedores, startups e para todas as pessoas. Ajudar a impulsionar essas oport"
-}, 
-{
-  "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
-  "name": "Google Play Store Reviews Scraper API",
-  "kind": "BrowserApplication",
-  "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
-  "linkCheckedAt": "2026-12-13",
-  "linkCheckStatus": "ok",
-  "desc": "Automatize o Google Play comentário raspando com nossa poderosa API. Exportar feedback do usuário, avaliações de estrelas e respostas de desenvolvedores diretamente para seu banco de dados em JSON ou CSV. Perfeito para análise de sentimentos, pesquisa de concorrentes e monitoramento de desempenho de aplicativos Android em escala. Experimente de graça hoje! Camada livre : Comece com o plano gratuito da Apify e raspe até 500 avaliações grátis todos os meses."
-}, 
-{
-  "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
-  "name": "London Transport Data Platform",
-  "kind": "getredportfolio/london-transport-data-platform",
-  "url": "https://github.com/getredportfolio/london-transport-data-platform",
-  "linkCheckedAt": "2026-12-12",
-  "linkCheckStatus": "ok",
-  "desc": "Contribuir para o desenvolvimento do getredportfolio/london-transport-data-plataforma criando uma conta no GitHub. Limitações atuais e próximos passos Trata-se de uma plataforma de desenvolvimento e não de uma implantação de produção."
-}, 
-{
-  "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
-  "name": "SpiderFoot",
-  "kind": "Online OSINT Tools for Asset Recon",
-  "url": "https://spiderfoot.tools/",
-  "linkCheckedAt": "2026-12-11",
-  "linkCheckStatus": "ok",
-  "desc": "Procurando por SpiderFoot online? Ignorar a configuração do GitHub SpiderFoot. Acesse nossas ferramentas gratuitas do OSINT diretamente em seu navegador para reconhecimento de ameaças instantâneas."
-}, 
-{
-  "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
-  "name": "BikeNetKit",
-  "kind": "software para análise de dados",
-  "url": "https://bikenetkit.org/",
-  "linkCheckedAt": "2026-12-09",
-  "linkCheckStatus": "ok",
-  "desc": "Ferramentas Python livres e de código aberto para projetar infraestrutura de bicicletas bem conectadas, com visualizações interativas para cidades em todo o mundo."
-},
-{
-  "id": "auto-aa91f4899886ba3e",
-  "name": "Platform Extractivism by Julian Posada",
-  "kind": "Paper",
-  "url": "https://www.ucpress.edu/books/platform-extractivism/paper",
-  "linkCheckedAt": "2026-12-09",
-  "linkCheckStatus": "ok",
-  "desc": "A bolsa de estudos é uma ferramenta poderosa para mudar como as pessoas pensam, planejam e governam. Ao dar voz a mentes brilhantes e ideias ousadas, procuramos promover a compreensão e impulsionar a mudança progressiva."
-}, 
-{
-  "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
-  "name": "DNSlytics",
-  "kind": "Consulta de domínios e DNS",
-  "url": "https://dnslytics.com/",
-  "linkCheckedAt": "2026-12-09",
-  "linkCheckStatus": "ok",
-  "desc": "Consulte informações atuais e históricas sobre domínios, endereços IP e provedores. O serviço oferece consultas abertas e recursos adicionais e API por assinatura."
-},
-{
-  "id": "auto-1533fbcba72b54d5",
-  "name": "MW Geofind — Channel Search",
-  "kind": "Busca de vídeos georreferenciados",
-  "url": "https://mattw.io/youtube-geofind/",
-  "linkCheckedAt": "2026-12-09",
-  "linkCheckStatus": "ok",
-  "desc": "Recebe links de canais, playlists ou vídeos do YouTube e mostra em um mapa os resultados que têm marcação geográfica. O mantenedor informa que a exportação foi removida."
-}, 
-{
-  "id": "auto-7f7d6e8f4b9df18b",
-  "name": "Datasette Charts",
-  "kind": "Plugin de visualização para Datasette",
-  "url": "https://github.com/datasette/datasette-charts",
-  "linkCheckedAt": "2026-12-09",
-  "linkCheckStatus": "ok",
-  "desc": "Sugere gráficos para qualquer tabela de Datasette, visualização ou consulta SQL, e permite que você construa o seu próprio."
-}, 
-{
-  "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
-  "name": "spaCy · Industrial-strength Natural Language Processing in Python",
-  "kind": "strength Natural Language Processing in Python",
-  "url": "https://spacy.io/",
-  "desc": "spaCy é uma biblioteca gratuita de código aberto para processamento de linguagem natural em Python. Possui NER, marcação POS, análise de dependência, vetores de palavras e muito mais.",
+  {
+    "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+    "name": "Google Play Store Reviews Scraper — Apify",
+    "kind": "Coleta de avaliações de aplicativos Android",
+    "url": "https://apify.com/code-node-tools/google-play-reviews-scraper",
+    "linkCheckedAt": "2026-12-13",
+    "linkCheckStatus": "ok",
+    "desc": "Actor da Apify que coleta avaliações públicas de aplicativos Android no Google Play e as exporta em formato estruturado para análise. A execução exige conta na plataforma; consulte a página do Actor para verificar preço, limites, campos disponíveis e condições vigentes antes da coleta."
+  },
+  {
+    "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+    "name": "London Transport Data Platform",
+    "kind": "getredportfolio/london-transport-data-platform",
+    "url": "https://github.com/getredportfolio/london-transport-data-platform",
+    "linkCheckedAt": "2026-12-12",
+    "linkCheckStatus": "ok",
+    "desc": "Contribuir para o desenvolvimento do getredportfolio/london-transport-data-plataforma criando uma conta no GitHub. Limitações atuais e próximos passos Trata-se de uma plataforma de desenvolvimento e não de uma implantação de produção."
+  },
+  {
+    "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+    "name": "SpiderFoot.tools (serviço independente)",
+    "kind": "Consultas OSINT no navegador",
+    "url": "https://spiderfoot.tools/",
+    "linkCheckedAt": "2026-12-11",
+    "linkCheckStatus": "ok",
+    "desc": "Serviço independente para consultar sinais públicos relacionados a nomes de usuário, emails e endereços IP no navegador. Não é operado nem endossado pelo projeto SpiderFoot de código aberto; confira os resultados nas fontes originais."
+  },
+  {
+    "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
+    "name": "BikeNetKit",
+    "kind": "software para análise de dados",
+    "url": "https://bikenetkit.org/",
+    "linkCheckedAt": "2026-12-09",
+    "linkCheckStatus": "ok",
+    "desc": "Ferramentas Python livres e de código aberto para projetar infraestrutura de bicicletas bem conectadas, com visualizações interativas para cidades em todo o mundo."
+  },
+  {
+    "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
+    "name": "DNSlytics",
+    "kind": "Consulta de domínios e DNS",
+    "url": "https://dnslytics.com/",
+    "linkCheckedAt": "2026-12-09",
+    "linkCheckStatus": "ok",
+    "desc": "Consulte informações atuais e históricas sobre domínios, endereços IP e provedores. O serviço oferece consultas abertas e recursos adicionais e API por assinatura."
+  },
+  {
+    "id": "auto-1533fbcba72b54d5",
+    "name": "MW Geofind — Channel Search",
+    "kind": "Busca de vídeos georreferenciados",
+    "url": "https://mattw.io/youtube-geofind/",
+    "linkCheckedAt": "2026-12-09",
+    "linkCheckStatus": "ok",
+    "desc": "Recebe links de canais, playlists ou vídeos do YouTube e mostra em um mapa os resultados que têm marcação geográfica. O mantenedor informa que a exportação foi removida."
+  },
+  {
+    "id": "auto-7f7d6e8f4b9df18b",
+    "name": "Datasette Charts",
+    "kind": "Plugin de visualização para Datasette",
+    "url": "https://github.com/datasette/datasette-charts",
+    "linkCheckedAt": "2026-12-09",
+    "linkCheckStatus": "ok",
+    "desc": "Sugere gráficos para qualquer tabela de Datasette, visualização ou consulta SQL, e permite que você construa o seu próprio."
+  },
+  {
+    "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+    "name": "spaCy · Industrial-strength Natural Language Processing in Python",
+    "kind": "strength Natural Language Processing in Python",
+    "url": "https://spacy.io/",
+    "desc": "spaCy é uma biblioteca gratuita de código aberto para processamento de linguagem natural em Python. Possui NER, marcação POS, análise de dependência, vetores de palavras e muito mais.",
     "linkCheckedAt": "2026-12-08",
     "linkCheckStatus": "ok"
-}, 
-{
-  "id": "auto-200093c156771796",
-  "name": "TouchDesigner",
-  "kind": "visualização de dados",
-  "url": "https://derivative.ca/",
-  "desc": "TouchDesigner é uma plataforma de programação visual para criar conteúdos interativos e gráficos em tempo real.",
-  "linkCheckedAt": "2026-12-05",
-  "linkCheckStatus": "ok"
-},
-{
-  "id": "auto-53f6a5ac478d71b1",
-  "name": "Datylon",
-  "kind": "visualização de dados",
-  "url": "https://www.datylon.com/",
-  "desc": "Datylon reúne ferramentas para criar gráficos e modelos de relatórios, atualizar visualizações com novos dados e automatizar sua produção.",
-  "linkCheckedAt": "2026-12-05",
-  "linkCheckStatus": "ok"
-}, 
+  },
+  {
+    "id": "auto-200093c156771796",
+    "name": "TouchDesigner",
+    "kind": "visualização de dados",
+    "url": "https://derivative.ca/",
+    "desc": "TouchDesigner é uma plataforma de programação visual para criar conteúdos interativos e gráficos em tempo real.",
+    "linkCheckedAt": "2026-12-05",
+    "linkCheckStatus": "ok"
+  },
+  {
+    "id": "auto-53f6a5ac478d71b1",
+    "name": "Datylon",
+    "kind": "visualização de dados",
+    "url": "https://www.datylon.com/",
+    "desc": "Datylon reúne ferramentas para criar gráficos e modelos de relatórios, atualizar visualizações com novos dados e automatizar sua produção.",
+    "linkCheckedAt": "2026-12-05",
+    "linkCheckStatus": "ok"
+  },
   {
     "id": "auto-26bf7fe0b4f71e85",
     "name": "ClimateSET",
@@ -3276,7 +3258,9 @@ window.RADAR_PARTS.tools=[
     "kind": "mapa e análise de atividade de embarcações",
     "url": "https://globalfishingwatch.org/map/",
     "desc": "Mapa aberto para explorar atividade de pesca aparente, presença de embarcações, encontros e detecções por satélite. Parte dos sinais é modelada a partir de AIS e sensores; ausência ou presença no mapa não prova, isoladamente, pesca ilegal nem a identidade real de uma embarcação.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/global-fishing-watch-map",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
@@ -3289,7 +3273,9 @@ window.RADAR_PARTS.tools=[
     "kind": "mapa de eventos noticiosos por região",
     "url": "https://liveuamap.com/",
     "desc": "Mapa que agrega notícias e eventos geolocalizados em temas e regiões cobertos pelo serviço. Use os links para verificar cada ocorrência na fonte original; a seleção editorial, a cobertura e a localização podem ser incompletas ou imprecisas.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/liveuamap",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
@@ -3302,7 +3288,9 @@ window.RADAR_PARTS.tools=[
     "kind": "visualização temporal de imagens e camadas de satélite",
     "url": "https://worldview.earthdata.nasa.gov/",
     "desc": "Permite visualizar imagens e camadas de observação da Terra em mapas, comparar datas e explorar eventos como incêndios, enchentes e nuvens. A data, resolução e frequência variam por camada; a visualização não substitui o download e a análise dos dados do sensor.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/nasa-worldview",
     "lastChecked": "2026-12-02",
     "linkCheckedAt": "2026-12-02",
@@ -3315,7 +3303,9 @@ window.RADAR_PARTS.tools=[
     "kind": "captura de publicações de redes sociais no navegador",
     "url": "https://github.com/digitalmethodsinitiative/zeeschuimer",
     "desc": "Extensão Firefox de código aberto que registra publicações carregadas enquanto a pessoa navega em plataformas sociais e exporta os itens visíveis em CSV ou JSON para análise. A coleta representa o que foi carregado na sessão e o acesso disponível à conta; não é uma captura completa da plataforma. O projeto publicou versões 1.14.x em 2026.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/zeeschuimer",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3328,7 +3318,9 @@ window.RADAR_PARTS.tools=[
     "kind": "mapa diário de possíveis interferências GNSS",
     "url": "https://gpsjam.org/",
     "desc": "Agrega por dia relatos de precisão de navegação enviados por aeronaves via ADS-B e os mostra em uma grade no mapa. Sinaliza áreas com possíveis interferências GNSS; não mede o sinal no solo, não identifica a causa e não comprova que um aparelho local sofreu interferência.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/gpsjam",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3341,7 +3333,9 @@ window.RADAR_PARTS.tools=[
     "kind": "mapa colaborativo de imagens de rua geolocalizadas",
     "url": "https://kartaview.org/map",
     "desc": "Mapa colaborativo de imagens de rua e sequências de fotos enviadas por pessoas usuárias, com datas de captura e coordenadas disponíveis. A cobertura é desigual e a qualidade depende de quem contribuiu; a data da foto pode diferir da data de envio.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/kartaview",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3354,7 +3348,9 @@ window.RADAR_PARTS.tools=[
     "kind": "montagem e visualização de panoramas fotográficos",
     "url": "https://hugin.sourceforge.io/",
     "desc": "Programa gratuito e de código aberto para unir fotografias sobrepostas em panoramas e mosaicos, com correções de lente e exposição. A montagem pode gerar distorções ou ocultar diferenças entre quadros; mantenha os arquivos originais e não use o panorama como prova isolada.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/hugin",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3367,7 +3363,9 @@ window.RADAR_PARTS.tools=[
     "kind": "monitoramento de alterações em páginas e documentos",
     "url": "https://distill.io/",
     "desc": "Monitora páginas e documentos e registra alterações, com checagens locais pelo navegador ou aplicativo e checagens em nuvem. O plano gratuito limita o número de monitores e as checagens em nuvem; alertas não substituem a preservação da página nem o registro da fonte original.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/distill",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3380,7 +3378,9 @@ window.RADAR_PARTS.tools=[
     "kind": "mapa público de previsões e dados de enchentes",
     "url": "https://sites.research.google/floods/",
     "desc": "Mapa público de previsões de enchentes, tendências de nível da água e áreas potencialmente inundadas, atualizado diariamente e com previsões de até sete dias onde há cobertura. Os resultados vêm de modelos e não substituem alertas oficiais, observações locais ou confirmação de uma inundação.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/google-flood-hub",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3465,7 +3465,9 @@ window.RADAR_PARTS.tools=[
     "kind": "rastreamento de aeronaves por sinais ADS-B",
     "url": "https://www.flightradar24.com/",
     "desc": "Mapa de tráfego aéreo ao vivo e histórico de voos, com filtros por aeronave, rota e período e exportação de trajetos em KML ou CSV em voos elegíveis. Combina ADS-B, MLAT, radar e outras fontes; cobertura, histórico e detalhes variam por região e plano, e voos podem ser ocultados ou parcialmente identificados.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/flightradar24",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3478,7 +3480,9 @@ window.RADAR_PARTS.tools=[
     "kind": "rastreamento de aeronaves por sinais ADS-B",
     "url": "https://www.flightaware.com/",
     "desc": "Consulta posições e trajetos de voos, horários de partida e chegada e histórico disponível por aeronave ou voo. A cobertura depende dos receptores e fontes da plataforma; alguns dados e períodos históricos exigem plano pago, e voos podem ser ocultados a pedido de operadores.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/flightaware",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3491,7 +3495,9 @@ window.RADAR_PARTS.tools=[
     "kind": "investigação de publicidade digital",
     "url": "https://publicwww.com/",
     "desc": "Busca trechos de HTML, JavaScript e CSS indexados em páginas públicas para localizar sites que compartilham códigos de rastreamento, widgets, bibliotecas ou outros elementos. O índice cobre apenas páginas rastreáveis e não inclui, em geral, conteúdo atrás de login, paywall ou CAPTCHA; consultas e exportações têm limites conforme o plano.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/publicwww",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3504,7 +3510,9 @@ window.RADAR_PARTS.tools=[
     "kind": "modelagem e animação 3D",
     "url": "https://www.blender.org/",
     "desc": "Software gratuito e de código aberto para modelagem, animação e renderização 3D, usado em narrativas visuais e reconstruções explicativas. Exige aprendizado e trabalho de produção; modelos e animações são representações e precisam identificar dados, premissas e elementos reconstruídos.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/blender",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3517,7 +3525,9 @@ window.RADAR_PARTS.tools=[
     "kind": "painel territorial de desmatamento, degradação, mineração e fogo",
     "url": "https://www.globalforestwatch.org/map/",
     "desc": "Mapa e painéis para explorar perda de cobertura arbórea, alertas de distúrbio, incêndios e camadas sobre áreas protegidas e uso do solo. Cada camada tem resolução, cobertura e data de atualização próprias; alertas e perda de árvores não comprovam, por si, desmatamento ilegal ou sua causa.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/global-forest-watch",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3578,7 +3588,9 @@ window.RADAR_PARTS.tools=[
     "kind": "busca reversa e rastreamento de origem de imagens",
     "url": "https://lens.google/",
     "desc": "Pesquisa na web a partir de uma imagem ou de uma região recortada, ajudando a localizar versões semelhantes, reconhecer objetos e encontrar possíveis lugares ou fontes. Os resultados dependem do índice e do recorte; identificação visual é uma pista, não confirmação de local, autoria ou contexto.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/google-lens",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3591,7 +3603,9 @@ window.RADAR_PARTS.tools=[
     "kind": "pesquisa e análise de dados de plataformas online",
     "url": "https://transparency.meta.com/researchtools/meta-content-library/",
     "desc": "Ferramenta de pesquisa e filtros para conteúdo público de Facebook e Instagram, com tendências de publicações e, após aprovação, exportação de parte dos resultados. O acesso depende de aprovação para pesquisadores vinculados a instituição acadêmica qualificada ou organização sem fins lucrativos de pesquisa científica ou de interesse público; a candidatura exige projeto e revisão. A API funciona em ambiente seguro de pesquisa, e limites de cobertura variam por plataforma.",
-    "discoveredVia": ["Bellingcat"],
+    "discoveredVia": [
+      "Bellingcat"
+    ],
     "discoveryUrl": "https://bellingcat.gitbook.io/toolkit/more/all-tools/meta-content-library",
     "lastChecked": "2026-12-03",
     "linkCheckedAt": "2026-12-03",
@@ -3854,4 +3868,3 @@ window.RADAR_PARTS.tools=[
     "addedAt": "2026-12-04"
   }
 ];
-

@@ -13,7 +13,12 @@ for attempt in 1 2 3; do
   else
     printf '{"schemaVersion":1,"items":[]}' > /tmp/radar-retry-current.json
   fi
-  node scripts/review-retry-index.js /tmp/radar-retry-current.json "$retained_path" /tmp/radar-retry-next.json
+  retry_queue_snapshot=$(mktemp)
+  if ! git show FETCH_HEAD:intake/editorial-queue.json > "$retry_queue_snapshot" 2>/dev/null || ! node -e 'const q=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));if(!Array.isArray(q.candidates))process.exit(1)' "$retry_queue_snapshot" 2>/dev/null; then
+    printf '{"candidates":[]}' > "$retry_queue_snapshot"
+  fi
+  node scripts/review-retry-index.js /tmp/radar-retry-current.json "$retained_path" /tmp/radar-retry-next.json "$retry_queue_snapshot"
+  rm -f "$retry_queue_snapshot"
   if cmp -s /tmp/radar-retry-current.json /tmp/radar-retry-next.json; then echo 'Retry index unchanged'; exit 0; fi
   RETRY_SHA="$retry_sha" node - <<'NODE'
 const fs=require('node:fs');

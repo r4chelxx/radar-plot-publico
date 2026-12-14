@@ -49,9 +49,9 @@ function explicitOrganization(text){
   if(/^(?:That|Which|Who|This|These|Those)\b/i.test(candidate)||/\b(?:will assume|must assume|can apply|should apply|is open to|are open to)\b/i.test(candidate))return null;
   return candidate;
  };
- const labeled=source.match(/(?:organisation|organization|organiza(?:tion|ção)|organización|entidad|institution|instituição|institución|organisme|organismo|organizer|organiser|funder|provider)(?:\s+(?:respons[aá]vel|responsable|responsible))?\s*:\s*([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply)\s*:|[.!?]|$)/i);
+ const labeled=source.match(/(?:organisation|organization|organiza(?:tion|ção)|organización|entidad|institution|instituição|institución|organisme|organismo|organizer|organiser|provider)(?:\s+(?:respons[aá]vel|responsable|responsible))?\s*:\s*([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply)\s*:|[.!?]|$)/i);
  if(labeled?.[1]){const value=safe(labeled[1]);if(value)return value;}
- const unlabeled=source.match(/(?:organisation|organization|organizer|organiser|funder|provider)\s+([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply|focus area|subject area|award size|career stage|editor'?s note|apply here|location|funding type)\b|[.!?]|$)/i);
+ const unlabeled=source.match(/(?:organisation|organization|organizer|organiser|provider)\s+([^.!?]{2,160}?)(?=\s+(?:status|type|theme|deadline|eligibility|target region|application language|funding size|how to apply|focus area|subject area|award size|career stage|editor'?s note|apply here|location|funding type)\b|[.!?]|$)/i);
  if(unlabeled?.[1]){const value=safe(unlabeled[1]);if(value)return value;}
  const host=source.match(/\b(?:[Bb]ased at|[Hh]osted by|[Aa]dministered by|[Oo]rganized by|[Oo]rganised by|[Ss]ediad[ao] (?:na|no)|[Rr]ealizad[ao] pel[ao])\s+([A-Z][\w.’'&-]*(?:\s+[A-Z][\w’'&-]*){0,7})/);
  if(host?.[1])return safe(host[1]);
@@ -91,13 +91,13 @@ function editorialFit(title,text){
 }
 function evidenceSummary(text,description){
  const signal=/grant|fellowship|funding|award|scholarship|prize|contest|competition|application|journalis|reporting|bolsa|edital|jornalismo/i;
- const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©/i;
+ const skip=/^(?:skip to|primary navigation|close menu|view full list|apply now|learn more|log in|share this)|©|Facebook\s+X\s+LinkedIn|Share via Email\s+Print/i;
  const complete=[];
  for(const source of [description,text]){
   if(!source)continue;
   for(const part of new Intl.Segmenter('en',{granularity:'sentence'}).segment(clean(source))){
    const candidate=part.segment.trim();
-   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
+   if(candidate.length<35||candidate.length>650||!signal.test(candidate)||skip.test(candidate)||/Facebook\s+X\s+LinkedIn|Share via Email\s+Print/i.test(candidate)||!/[.!?]["”']?$/.test(candidate)||/(?:\.{3}|…)/.test(candidate))continue;
    if(!complete.includes(candidate))complete.push(candidate);
   }
   if(complete.join(' ').length>=100)break;
@@ -212,17 +212,18 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   const id=slug(candidate.id||url);
   const record={id};
   if(result.category==='opportunities'){
-   record.org=org||explicitOrganization(text)||verifiedMetadataOrganization||knownOrganizationForUrl(url);
+   record.org=explicitOrganization(text)||verifiedMetadataOrganization||org||knownOrganizationForUrl(url);
    record.title=cleanTitle(pageTitle,record.org);
    if(record.org&&record.title.toLowerCase().startsWith(record.org.toLowerCase()+' | '))record.title=record.title.slice(record.org.length+3).trim();
    record.summary=evidenceSummary(text,audit.pageDescription);
    const typeMatch=/(fellowship|grant|scholarship|award|prize|contest|competition|bolsa|edital|premia[cç][aã]o|mentorship|mentoria|training|workshop|internship|residency|pitches|pitch)/i.exec(pageTitle+' '+text);
    record.type=typeMatch?typeMatch[0]:'Chamada editorial com financiamento ou prêmio';
    const topicMap=[[/climate|environment|clima|ambiental/i,'Meio ambiente'],[/data journalism|data visualization|dados|visualiza[cç][aã]o/i,'Jornalismo de dados'],[/investigativ|investiga[cç][aã]o/i,'Jornalismo investigativo'],[/gender|women|gênero|mulheres/i,'Gênero'],[/photo|fotografia/i,'Fotografia'],[/journalism|journalist|jornalismo|jornalista/i,'Jornalismo']];
-   const extractedScope=audit.structuredEvidence?.eligibilityExplicit?clean(audit.structuredEvidence.eligibility).slice(0,320):null;
+   const extractedScope=audit.structuredEvidence?.eligibilityExplicit?clean(audit.structuredEvidence.eligibility):null;
+   const scopeFragment=extractedScope&&(/(?:^|\s)[A-Z]$/.test(extractedScope)||/^(?:eligibility(?: requirements)?|requisitos(?: de elegibilidade)?)\s*:?\s*(?:any|all|qualquer|todos)?\s*$/i.test(extractedScope));
    const abbreviatedScope=extractedScope?.match(/\bwithin the U$/);
    const completeScope=abbreviatedScope&&text.match(/\bopen to applicants within the U\.S\.(?:\s+only)?/i)?.[0];
-   record.scope=completeScope||extractedScope||eligibilityScope(text);
+   record.scope=completeScope||(!scopeFragment&&extractedScope)||eligibilityScope(text);
    // Themes come from the call title and verified eligibility scope; page-wide descriptions
    // can mention unrelated topics (for example, an organization's work environment).
    const topicalEvidence=[pageTitle,record.scope].filter(Boolean).join(' ');
@@ -231,7 +232,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    record.fit=editorialFit(pageTitle,text+' '+record.scope);
    record.deadline=result.checks.deadline||null;
    record.deadlineStatus=record.deadline?'Prazo confirmado na fonte consultada; conferir horário e fuso no edital.':result.checks.rolling?'Fluxo contínuo confirmado na chamada; sem data final anunciada.':null;
-   record.eligibility=record.scope?(/must (?:also )?be US citizens?|green card holders|\b(?:limited|restricted) to\b|\bonly\b|reservad[ao]s? a|r[eé]serv[eé]es? aux|\bselect\b.{0,100}\bcountries\b/i.test(record.scope)?'restrita':'parcial'):null;
+   record.eligibility=record.scope?(/must (?:also )?be US citizens?|green card holders|\b(?:US|U\.S\.|United States)[- ]based\b|\b(?:limited|restricted) to\b|\bonly\b|reservad[ao]s? a|r[eé]serv[eé]es? aux|\bselect\b.{0,100}\bcountries\b/i.test(record.scope)?'restrita':'parcial'):null;
    record.status=(record.deadline&&record.deadline>=todayBahia(new Date(generatedAt))||result.checks.rolling)&&result.checks.callSignal?'aberta':null;
    record.rules=url;record.apply=url;
   }else if(result.category==='datasets'){
@@ -240,7 +241,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const formats=[data.encodingFormat,...distributions.filter(item=>item.url).flatMap(item=>item.format)]
     .flat().filter(value=>typeof value==='string'&&datasetFormatPattern.test(value));
    const spatial=[].concat(data.spatialCoverage||[]).map(x=>typeof x==='string'?x:x?.name||x?.description||'').filter(Boolean).join('; ');
-   record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=org||explicitOrganization(text)||verifiedMetadataOrganization||knownOrganizationForUrl(url);
+   record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=explicitOrganization(text)||verifiedMetadataOrganization||org||knownOrganizationForUrl(url);
    // An institutional suffix is attributable only when structured organization
    // identity points to this official site's own section, not a discovery feed.
    if(!record.org&&organization.url){
@@ -312,7 +313,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   });
   return {
    schemaVersion:1,id,category:result.category,status:'draft_only',publicationReady:false,
-   source:{url,discoveryProviders:(candidate.providers||[]).map(clean).filter(Boolean),pageTitle,checkedAt:audit.checkedAt||null,httpStatus:audit.httpStatus??null,contentType:audit.contentType||null},
+   source:{url,...(candidate.url&&candidate.url!==url?{discoveryUrl:candidate.url}:{}),discoveryProviders:(candidate.providers||[]).map(clean).filter(Boolean),pageTitle,checkedAt:audit.checkedAt||null,httpStatus:audit.httpStatus??null,contentType:audit.contentType||null},
    evidence:{checks:result.checks||{},sourceExcerpt:rawText,structuredData:audit.structuredData||[],tabularData:audit.tabularData||[],resourceLinks:audit.resourceLinks||[]},
    recordDraft:record,missingFields,reviewDecision:result.decision,
    note:'Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação.'

@@ -75,3 +75,14 @@ test('does not fill an unannounced deadline with a date in the next sentence',()
  const facts=explicitPageFacts('<main><p>Application deadline: to be announced. The programme begins February 4, 2099.</p></main>');
  assert.equal(facts.deadline,null);
 });
+
+test('recognizes US-based local reporters after eligibility heading without truncating at periods',()=>{
+ const facts=explicitPageFacts('<main><h2>Eligibility Requirements</h2><p>Any U.S.-based local or regional journalist working on staff or freelancing for a U.S. media outlet that has a research university in their coverage area is invited to apply.</p></main>');
+ assert.match(facts.eligibility,/US-based local or regional journalist/);
+ assert.match(facts.eligibility,/research university/);
+});
+test('distinguishes the organizer from a financial sponsor',()=>{
+ const facts=explicitPageFacts('<main><p>Reporters Without Borders (RSF) Germany will once again invite journalists to Berlin for our fellowship.</p><p>The program is funded by the Berlin Senate Department.</p></main>');
+ assert.equal(facts.organization,'Reporters Without Borders (RSF) Germany');
+ assert.equal(explicitPageFacts('<main><p>The program is funded by the Berlin Senate Department.</p></main>').organization,null);
+});

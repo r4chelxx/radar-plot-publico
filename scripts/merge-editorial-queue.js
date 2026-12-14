@@ -3,6 +3,7 @@
 const fs=require('node:fs');
 const {identity,isStaticEditorialAsset}=require('./lead-identity');
 const {classifyLead}=require('./lead-category');
+const {loadCatalogIndex,findCatalogMatch}=require('./public-catalog-index');
 const current=JSON.parse(fs.readFileSync(process.argv[2]||'intake/discovery-quality.json','utf8'));
 const dest=process.argv[3]||'intake/editorial-queue.json';
 let previous={candidates:[]};
@@ -32,15 +33,12 @@ for(const item of evidenceResults){
 }
 // Public catalog membership is authoritative for publication status; reconcile the
 // exact canonical URLs so published records are not audited and drafted again.
-const vm=require('node:vm');
-const catalogContext={window:{RADAR_PARTS:{}}};vm.createContext(catalogContext);
-const catalogDir=process.env.RADAR_CATALOG_DIR||'data';
-for(const name of ['opportunities.js','datasets.js','tools.js']){const file=require('node:path').join(catalogDir,name);vm.runInContext(fs.readFileSync(file,'utf8'),catalogContext,{filename:file});}
-const publishedLinkIds=new Set();
-for(const [category,records] of Object.entries(catalogContext.window.RADAR_PARTS)){
- const keys=category==='opportunities'?['rules','apply']:category==='datasets'?['url','api','docs']:['url'];
- for(const record of records||[])for(const key of keys){if(!record[key])continue;try{publishedLinkIds.add(identity(record[key]).id)}catch{}}
-}
+const catalog=loadCatalogIndex(process.env.RADAR_CATALOG_DIR||'data');
+const catalogMatch=item=>findCatalogMatch(catalog,item);
+const alreadyPublished=item=>{
+ const hit=catalogMatch(item);
+ return Boolean(hit&&!hit.editionNeedsReview);
+};
 const byUrl=new Map();
 for(const d of decisions){try{byUrl.set(identity(d.url).id,d.status)}catch{}}
 const terminal=new Set(['published','rejected','duplicate','archived']);
@@ -88,7 +86,9 @@ function historicalCategoryFor(item){
 function resolvedStatus(candidate){
  const hist=history[candidate.id]||history[identity(candidate.url).id];
  const decision=byUrl.get(candidate.id)||byUrl.get(identity(candidate.url).id);
+ if(candidate.catalogRenewalHint===true&&hist?.editorialStatus==='published')return 'pending';
  if(terminal.has(hist?.editorialStatus))return hist.editorialStatus;
+ if(candidate.catalogRenewalHint===true&&decision==='published')return 'pending';
  if(terminal.has(decision))return decision;
  if(decision==='approved'||hist?.editorialStatus==='approved')return 'in-review';
  return null;
@@ -103,18 +103,18 @@ for(const candidate of current.review||[]){
  if(isStaticEditorialAsset(candidate.url))continue;
  if(!candidate.id||!/^https:\/\//.test(candidate.url||''))continue;
  const old=queue.get(candidate.id);
- if(old&&terminal.has(old.status)){
+ if(old&&terminal.has(old.status)&&!(old.status==='published'&&candidate.catalogRenewalHint===true)){
   if((!old.category||old.category==='uncategorized')&&categoryFor(candidate)!=='uncategorized')queue.set(candidate.id,{...old,category:categoryFor(candidate)});
   continue;
  }
  const providers=[...new Set([...(old?.providers||[]),...(candidate.providers||[])])].slice(0,30);
  const incomingLinks=Array.isArray(candidate.resourceLinks)?candidate.resourceLinks:[];
  const previousLinks=Array.isArray(old?.resourceLinks)?old.resourceLinks:[];
- const metadataChanged=JSON.stringify(incomingLinks)!==JSON.stringify(previousLinks)||String(candidate.sourceEvidence||'')!==String(old?.sourceEvidence||'')||String(candidate.verificationStatus||'')!==String(old?.verificationStatus||'');
+ const metadataChanged=JSON.stringify(incomingLinks)!==JSON.stringify(previousLinks)||String(candidate.sourceEvidence||'')!==String(old?.sourceEvidence||'')||String(candidate.verificationStatus||'')!==String(old?.verificationStatus||'')||String(candidate.title||'')!==String(old?.title||'');
  const sameLink=old&&old.url===candidate.url;
  const proposedCategory=categoryFor(candidate);
  const category=proposedCategory!=='uncategorized'?proposedCategory:(historicalCategoryFor(candidate)||old?.category||'uncategorized');
- queue.set(candidate.id,{id:candidate.id,title:candidate.title,url:candidate.url,category,providers,resourceLinks:candidate.resourceLinks||old?.resourceLinks||[],sourceEvidence:String(candidate.sourceEvidence||old?.sourceEvidence||'').slice(0,1200),verificationStatus:candidate.verificationStatus||old?.verificationStatus||null,...(sameLink&&old.sourceResolution?{sourceResolution:old.sourceResolution}:{}),...(sameLink&&old.audit&&(!metadataChanged||old.audit.evidenceOrigin==='primary-page')?{audit:old.audit}:{}),firstSeen:old?.firstSeen||now,lastSeen:now,status:resolvedStatus(candidate)||old?.status||'pending',reviewPriority:candidate.reviewPriority||'normal'});
+ queue.set(candidate.id,{id:candidate.id,title:candidate.title,url:candidate.url,category,providers,resourceLinks:candidate.resourceLinks||old?.resourceLinks||[],sourceEvidence:String(candidate.sourceEvidence||old?.sourceEvidence||'').slice(0,1200),verificationStatus:candidate.verificationStatus||old?.verificationStatus||null,...(candidate.catalogRenewalHint===true?{catalogRenewalHint:true}:{}),...(candidate.catalogUrlAmbiguous===true?{catalogUrlAmbiguous:true}:{}),...(sameLink&&old.sourceResolution?{sourceResolution:old.sourceResolution}:{}),...(sameLink&&old.audit&&(!metadataChanged||old.audit.evidenceOrigin==='primary-page')?{audit:old.audit}:{}),firstSeen:old?.firstSeen||now,lastSeen:now,status:candidate.catalogRenewalHint===true&&old?.status==='published'?'pending':resolvedStatus(candidate)||old?.status||'pending',reviewPriority:candidate.reviewPriority||'normal'});
 }
 for(const [id,item] of queue){
  if(item.status==='pending'&&item.category==='opportunities'&&categoryFor(item)==='uncategorized')queue.set(id,{...item,category:'uncategorized'});
@@ -142,7 +142,7 @@ for(const [id,item] of queue){
 // otherwise terminal editorial decisions.
 for(const [id,item] of queue){
  if(!['pending','in-review'].includes(item.status))continue;
- try{if(publishedLinkIds.has(identity(item.url).id))queue.set(id,{...item,status:'published'})}catch{}
+ if(alreadyPublished(item)&&item.catalogRenewalHint!==true)queue.set(id,{...item,status:'published'});
 }
 // A queue entry is operationally valid only while it has a matching historical
 // lead, a live catalog record, or fresh evidence in this discovery run. Older
@@ -152,7 +152,7 @@ const orphaned=[];
 for(const [id,item] of queue){
  let canonicalId=id;try{canonicalId=identity(item.url).id}catch{}
  const hasHistory=Boolean(history[id]||history[canonicalId]);
- const isPublished=publishedLinkIds.has(canonicalId);
+ const isPublished=alreadyPublished(item);
  if(!hasHistory&&!isPublished&&!incomingReviewIds.has(id)){
   orphaned.push(id);queue.delete(id);
  }

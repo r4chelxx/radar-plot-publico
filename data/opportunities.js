@@ -1,261 +1,358 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
-{
-  "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
-  "org": "Opportunity Desk",
-  "title": "Kamaran Awards 2026 for Photojournalists",
-  "summary": "Os prêmios são apresentados pela Metrografia e levam o nome de seu co-fundador Kamaran Najm. Os prêmios são dados em três categorias: História do Ano — Para uma história fotográfica concluída em 2026. Jovem Fotojornalista do Ano — Para fotojornalistas de 24 anos ou menos, julgados contra o mesmo padrão que qualquer outra entrada.",
-  "type": "Award",
-  "scope": "Aberto a fotojornalistas de qualquer nacionalidade, os fotojornalistas podem estar trabalhando em qualquer lugar do mundo",
-  "themes": [
-    "Fotografia",
-    "Jornalismo"
-  ],
-  "fit": 6,
-  "deadline": "2027-01-14",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/",
-  "apply": "https://opportunitydesk.org/2026/12/10/kamaran-awards-2026/"
-}, 
-{
-  "id": "auto-3e8cf5e94e464282",
-  "org": "Opportunities For Africans",
-  "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)",
-  "summary": "Prazo de inscrição: 9 de janeiro de 2027. As candidaturas estão agora abertas para a bolsa de estudos de 2027/2028 Knight Science Journalism.",
-  "type": "Fellowship",
-  "scope": "aberto aos jornalistas está a multiplicar-se, e queremos que os nossos companheiros regressem à força de trabalho com mais competências técnicas do que tinham vindo",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 7,
-  "deadline": "2027-01-09",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.opportunitiesforafricans.com/knight-science-journalism-academic-year-fellowship-2027-2028/",
-  "apply": "https://www.opportunitiesforafricans.com/knight-science-journalism-academic-year-fellowship-2027-2028/"
-}, 
-{
-  "id": "auto-ef615deea382fafb",
-  "org": "The Open Notebook",
-  "title": "Retraction Watch Research Accountability Reporting Fellowship",
-  "summary": "Retraction Watch e The Open Notebook oferecem um programa de bolsas pagas para editoras locais investigando questões de integridade científica que se desdobram em universidades ou instituições de pesquisa em suas áreas.",
-  "type": "Fellowship",
-  "scope": "Requisitos Qualquer U",
-  "themes": [
-    "Oportunidades editoriais"
-  ],
-  "fit": 5,
-  "deadline": null,
-  "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.theopennotebook.com/retraction-watch-research-accountability-reporting-fellowship/",
-  "apply": "https://www.theopennotebook.com/retraction-watch-research-accountability-reporting-fellowship/"
-}, 
-{
-  "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
-  "org": "International Center for Journalists",
-  "title": "The Michael Elliott Award for Excellence in African Storytelling",
-  "summary": "O Prêmio Michael Elliott de Excelência em Contação de Histórias Africanas, uma colaboração entre o Centro Internacional de Jornalistas (ICFJ), ONE, e a família Elliott, homenageia jornalistas em África que se esforçam para fortalecer as vozes das pessoas e melhorar seu bem-estar.",
-  "type": "Award",
-  "scope": "O concurso está aberto a jornalistas de língua inglesa que trabalham na África para imprensa impressa, transmitida e online. Os candidatos não devem ter mais de 10 anos de experiência em jornalismo",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 6,
-  "deadline": "2027-01-08",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
-  "apply": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling"
-},
-{
-  "id": "auto-3e1beb68bd77b2f1",
-  "org": "Opportunity Desk",
-  "title": "Deadlines Approaching",
-  "summary": "Desafio de Impacto OD 2026 para Jovens Changemakers (Ganhe prêmios em dinheiro & more) Jude Ogar 13 de novembro de 2026 África, América, Ásia, Austrália e Oceania, Concursos, Europa Prazo: 10 de dezembro de 2026 Temos o prazer de anunciar que o Opportunity Desk Impact Challenge (OMIC) 2026 está oficialmente aberto.",
-  "type": "Training",
-  "scope": "Aberto a qualquer área do campo da obstetrícia, sistemas de saúde ou pesquisa política, esta bolsa tem como objetivo apoiar projetos de pesquisa focados na prevenção de todos os IHS AI Workforce Programa de Auxílio à Pesquisa da Faculdade 2027 (até $20.000) Jude Ogar 26 de setembro de 2026 África, América, Ásia, Austrália e Oceania, Europa, Bolsas D",
-  "themes": [
-    "Oportunidades editoriais"
-  ],
-  "fit": 7,
-  "deadline": "2026-12-13",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "encerrada",
-  "rules": "https://opportunitydesk.org/deadlines-approaching-2/",
-  "apply": "https://opportunitydesk.org/deadlines-approaching-2/"
-}, 
-{
-  "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
-  "org": "Global South Opportunities",
-  "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South",
-  "summary": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print A Global Investigative Journalism Network (GIJN) está convidando jornalistas profissionais a se candidatarem à Global Investigative Journalism Conference 2027 (GIJC27) Fellowship . O programa destina-se aos jornalistas que trabalham em países em desenvolvimento ou em transição, dando prioridade aos candidatos do Sul Global e aos grupos historicamente sub-representados. A bolsa oferece aos jornalistas elegíveis uma oportunidade de participar de uma conferência internacional de jornalismo investigativo, desenvolver seus conhecimentos profissionais e fortalecer sua capacidade de produzir jornalismo impactante.",
-  "type": "Fellowship",
-  "scope": "Os jornalistas que trabalham em formatos impressos, em linha, televisão, vídeo, rádio, documentário e multimédia podem candidatar-se",
-  "themes": [
-    "Jornalismo investigativo",
-    "Jornalismo"
-  ],
-  "fit": 7,
-  "deadline": "2027-01-31",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/",
-  "apply": "https://www.globalsouthopportunities.com/2026/10/14/investigative-2/"
-}, 
-{
-  "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
-  "org": "New Competition School",
-  "title": "NCS Award for Best Commentary",
-  "summary": "Nova Escola de Competição e Política de Tecnologia Imprensa: Prêmio de Melhor Comentário É estudante universitário, candidato a doutoramento ou recém-graduado com interesse em direito da concorrência, economia ou política?",
-  "type": "Award",
-  "scope": "As inscrições devem ser escritas em inglês e submetidas antes do dia 14 de dezembro Os participantes devem ser matriculados em um diploma universitário, ou ter concluído esse diploma nos últimos três anos (não incluindo pausas de carreira para cuidar responsabilidades etc",
-  "themes": [
-    "Oportunidades editoriais"
-  ],
-  "fit": 5,
-  "deadline": "2026-12-14",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
-  "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
-}, 
-{
-  "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-  "org": "Journalism & Women Symposium",
-  "title": "Bolsa JAWS 2027 de Jornalismo de Saúde",
-  "summary": "A JAWS oferece US$ 4 mil, oficinas e mentoria para produzir uma reportagem aprofundada sobre saúde. As participantes apresentam o trabalho no JAWS CAMP 2027.",
-  "type": "Fellowship",
-  "scope": "Mulheres e pessoas que se identificam como mulheres, nos Estados Unidos, com dois a sete anos de experiência profissional em jornalismo. Podem concorrer profissionais de redação e independentes.",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 5,
-  "deadline": "2026-12-11",
-  "deadlineStatus": "Inscrições prorrogadas até 11 de dezembro de 2026, conforme a chamada oficial.",
-  "eligibility": "restrita",
-  "status": "encerrada",
-  "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
-  "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
-}, 
-{
-  "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
-  "org": "Tableau",
-  "title": "Iron Viz 2027 — classificatória do Tableau",
-  "summary": "A classificatória do Iron Viz 2027 pede uma visualização de dados sobre o tema tempo. O projeto deve ser criado no Tableau e publicado no Tableau Public.",
-  "type": "contest",
-  "scope": "As regras da classificatória listam países elegíveis e critérios para a inscrição. A proposta precisa ser entregue como uma pasta de trabalho do Tableau publicada no perfil público da pessoa participante.",
-  "themes": [
-    "Oportunidades editoriais"
-  ],
-  "fit": 7,
-  "deadline": "2027-01-18",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.tableau.com/community/iron-viz",
-  "apply": "https://www.tableau.com/community/iron-viz"
-},
-{
-  "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
-  "org": "International Women’s Media Foundation",
-  "title": "Alicia C. Shepard Legacy Fellowship",
-  "summary": "A bolsa da IWMF apoia projetos de reportagem que desafiem narrativas convencionais e promove o desenvolvimento profissional e a diversidade no jornalismo.",
-  "type": "Fellowship",
-  "scope": "Mulheres e pessoas não binárias que trabalham com jornalismo podem se candidatar, independentemente da nacionalidade.",
-  "themes": [
-    "Gênero",
-    "Jornalismo"
-  ],
-  "fit": 5,
-  "deadline": "2027-01-11",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
-  "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
-}, 
-{
-  "id": "auto-0dd712861ed75c7a",
-  "title": "SEJ Awards: FAQs",
-  "org": "SEJ",
-  "summary": "Critérios de Elegibilidade e Entrada Quais são os prazos? Quem pode entrar? Sou elegível para a categoria de estudante? Estou na categoria Grande ou Pequena Sala de Notícias? Quais são as datas de publicação elegíveis? Posso entrar mais de uma vez? Aceita entradas não inglesas e internacionais? Processo de submissão Como submeto minha entrada? O que deve incluir a minha entrada? Posso enviar uma carta de apresentação? Como",
-  "type": "Award",
-  "scope": "Prêmios SEJ: Perguntas frequentes (Perguntas Frequentes) Quais são os prazos? As inscrições, incluindo todos os formulários em linha, devem ser preenchidas até ao prazo aplicável. Sim, mas cada entrada deve ser única. Todas as entradas devem ser enviadas online através do portal Submittable da SEJ. Sim, todas as entradas não inglesas devem ser enviadas com uma tradução completa e precisa do inglês. As questões técnicas devem ser imediatamente comunicadas para garantir a elegibilidade.",
-  "themes": [
-    "Oportunidades editoriais"
-  ],
-  "fit": 6,
-  "deadline": "2026-12-21",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.sej.org/sej-awards-faqs",
-  "apply": "https://www.sej.org/sej-awards-faqs"
-}, 
-{
-  "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
-  "title": "Sustainable Media for Democracy (SM4D)",
-  "org": "Global Forum for Media Development",
-  "summary": "O Programa de Subsídio de Mídia Sustentável para a Democracia, lançado pelo Journalismfund Europe ao lado do Apoio Internacional à Mídia e dos Repórteres Sem Fronteiras, procura reforçar um panorama mediático diversificado e vibrante em toda a Europa. O programa oferece apoio financeiro aos meios de comunicação locais, regionais, comunitários e investigativos que operam em “desércios de notícias” ou áreas onde o pluralismo dos meios de comunicação social está sob [...]",
-  "type": "Grant",
-  "scope": "Elegibilidade As entidades jurídicas com sede registada nos países da UE27, Islândia, Noruega, Liechtenstein, Albânia, Bósnia e Herzegovina, Montenegro, Macedónia do Norte e Sérvia são elegíveis. Os meios de comunicação social devem ser entidades jurídicas de pequena dimensão constituídas oficialmente pelo menos um ano antes do prazo de apresentação da candidatura.",
-  "themes": [
-    "Oportunidades editoriais"
-  ],
-  "fit": 7,
-  "deadline": "2027-02-11",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
-  "apply": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/"
-}, 
-{
-  "id": "auto-c16c21f90bf1589c",
-  "title": "The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK",
-  "org": "Global South Opportunities",
-  "summary": "The Guardian está convidando candidaturas para suas Bolsas de Meio-Carreira 2027, uma oportunidade emocionante para jornalistas experientes de sub-representados",
-  "type": "Fellowship",
-  "scope": "Link de Aplicação Oficial Jornalistas interessados e elegíveis podem acessar a vaga completa e enviar suas candidaturas através do site de recrutamento do Guardian. Compromisso com o Programa Os candidatos bem sucedidos devem estar disponíveis para a bolsa de dois anos completa e comprometer-se com as suas necessidades residenciais, incluindo o programa de 10 semanas em Oxford. Todos os documentos comprovativos devem ser combinados em um PDF ou documento antes da submissão.",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 6,
-  "deadline": "2027-01-03",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://www.globalsouthopportunities.com/2026/12/08/fellowship-349/",
-  "apply": "https://www.globalsouthopportunities.com/2026/12/08/fellowship-349/"
-}, 
+  {
+    "id": "nppf-alan-hagman-2026",
+    "title": "Alan Hagman Photojournalism Grant 2026",
+    "org": "National Press Photographers Foundation",
+    "summary": "Bolsa para projetos de fotojornalismo documental sobre temas de interesse público, incluindo direitos humanos e meio ambiente. O financiamento apoia a produção e a entrega de uma narrativa visual original.",
+    "type": "Bolsa de reportagem",
+    "themes": [
+      "Fotografia",
+      "Jornalismo"
+    ],
+    "scope": "Fotojornalistas profissionais autorizados legalmente a trabalhar nos Estados Unidos, Porto Rico ou ilhas menores dos EUA; exige formulário fiscal W-9.",
+    "deadline": "2026-12-14",
+    "deadlineStatus": "Prazo confirmado na página oficial: 14/12/2026, às 11h59 de Nova York (13h59 na Bahia).",
+    "status": "aberta",
+    "eligibility": "restrita",
+    "fit": 6,
+    "value": "US$ 6.000",
+    "rules": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
+    "apply": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "aaja-voices-2027",
+    "title": "AAJA — VOICES Fellowship 2027",
+    "org": "Asian American Journalists Association",
+    "summary": "Programa de formação em jornalismo multimídia com oficinas, mentoria de editores e produção colaborativa de reportagens. A turma apresenta seus trabalhos na convenção da AAJA em São Francisco, em julho de 2027.",
+    "type": "Fellowship de formação",
+    "themes": [
+      "Jornalismo",
+      "Desenvolvimento profissional",
+      "Multimídia"
+    ],
+    "scope": "Estudantes de graduação ou pós-graduação em tempo integral e recém-formados há até um ano, com pelo menos 18 anos, sem participação anterior no VOICES ou em projetos estudantis semelhantes.",
+    "deadline": "2026-12-16",
+    "deadlineStatus": "Prazo confirmado na página oficial.",
+    "status": "aberta",
+    "eligibility": "restrita",
+    "fit": 6,
+    "rules": "https://voices.aaja.org/apply/",
+    "apply": "https://aaja.submittable.com/submit/f81153d8-6e16-486b-8eb6-aff0d6e657cc/2027-voices-fellowship-application",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "ire-nicar-conference-fellowships-2027",
+    "title": "NICAR 2027 — Fellowships e Scholarships",
+    "org": "Investigative Reporters & Editors",
+    "summary": "Bolsas para participação na conferência de jornalismo de dados NICAR 2027. Incluem inscrição, auxílio de viagem, quatro diárias de hospedagem e um ano de associação à IRE.",
+    "type": "Bolsa para conferência",
+    "themes": [
+      "Jornalismo de dados",
+      "Jornalismo investigativo",
+      "Desenvolvimento profissional"
+    ],
+    "scope": "Jornalistas, estudantes e docentes conforme a modalidade; há bolsas para diversidade, início de carreira e ensino de jornalismo de dados, com restrições geográficas em algumas modalidades.",
+    "deadline": "2027-01-04",
+    "deadlineStatus": "Prazo confirmado na página oficial.",
+    "status": "aberta",
+    "eligibility": "restrita",
+    "fit": 6,
+    "value": "Auxílio de viagem de até US$ 500, inscrição, quatro diárias e associação anual",
+    "rules": "https://www.ire.org/training/conferences/nicar-2027/nicar-2027-fellowships-scholarships/",
+    "apply": "https://www.ire.org/training/conferences/nicar-2027/nicar-2027-fellowships-scholarships/",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "wallace-livingston-awards-2027",
+    "title": "Livingston Awards 2027",
+    "org": "Wallace House Center for Journalists — University of Michigan",
+    "summary": "Premiação de reportagens locais, nacionais e internacionais publicadas em 2026. Aceita trabalhos em texto, vídeo, áudio e visualização de dados, com três prêmios individuais ou de equipe.",
+    "type": "Prêmio de jornalismo",
+    "themes": [
+      "Jornalismo",
+      "Jornalismo de dados"
+    ],
+    "scope": "Jornalistas com até 34 anos em 31/12/2026, com trabalhos publicados em veículos sob controle dos EUA; cidadania estadunidense não é obrigatória.",
+    "deadline": "2027-02-01",
+    "deadlineStatus": "Prazo confirmado na página oficial.",
+    "status": "aberta",
+    "eligibility": "restrita",
+    "fit": 6,
+    "value": "US$ 10.000 por categoria",
+    "rules": "https://wallacehouse.umich.edu/livingston-awards/enter/",
+    "apply": "https://wallacehouse.umich.edu/livingston-awards/enter/",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "cfi-agile-community-journalism-kazakhstan-2027",
+    "title": "AGILE — Jornalismo comunitário no Cazaquistão 2027",
+    "org": "Canal France International (CFI)",
+    "summary": "Financiamento e apoio editorial para projetos de jornalismo comunitário que ampliem o acesso a informações confiáveis e a representação de grupos marginalizados no Cazaquistão.",
+    "type": "Edital de financiamento",
+    "themes": [
+      "Jornalismo",
+      "Direitos humanos",
+      "Jornalismo comunitário"
+    ],
+    "scope": "Organizações legalmente registradas no Cazaquistão, com capacidade administrativa e financeira e pelo menos um integrante aprovado na formação AGILE antes da assinatura do contrato.",
+    "deadline": "2027-02-28",
+    "deadlineStatus": "Prazo confirmado na página oficial.",
+    "status": "aberta",
+    "eligibility": "restrita",
+    "fit": 6,
+    "value": "Até € 15.000 por projeto",
+    "rules": "https://ac.cfi.fr/en/ads/call-for-proposals-agile-community-journalism-projects/",
+    "apply": "https://ac.cfi.fr/en/ads/call-for-proposals-agile-community-journalism-projects/",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "mdif-western-balkans-fund",
+    "title": "MDIF — Western Balkans Fund",
+    "org": "Media Development Investment Fund",
+    "summary": "Fundo de investimento para fortalecer a sustentabilidade de meios de comunicação independentes nos Bálcãs Ocidentais. Oferece empréstimos, participação societária e instrumentos híbridos, além de apoio especializado em negócios de mídia.",
+    "type": "Investimento em mídia",
+    "themes": [
+      "Sustentabilidade da mídia",
+      "Jornalismo",
+      "Inovação jornalística"
+    ],
+    "scope": "Empresas de mídia independentes e serviços que atendam públicos da Albânia, Bósnia e Herzegovina, Kosovo, Montenegro, Macedônia do Norte ou Sérvia, comprometidos com notícias de interesse público.",
+    "deadline": null,
+    "deadlineStatus": "Fluxo contínuo; página oficial aceita propostas sem data final anunciada.",
+    "status": "aberta",
+    "eligibility": "restrita",
+    "fit": 6,
+    "value": "Investimento definido conforme estágio e necessidade da empresa",
+    "rules": "https://www.mdif.org/our-work/initiatives-and-programs/mdif-western-balkans-fund/",
+    "apply": "https://www.mdif.org/our-work/initiatives-and-programs/mdif-western-balkans-fund/",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+    "org": "Metrography",
+    "title": "Kamaran Awards 2026 — fotojornalismo",
+    "summary": "Concurso internacional de fotojornalismo com três categorias: História do Ano (US$ 10 mil), Jovem Fotojornalista do Ano (US$ 5 mil; até 24 anos) e Kurdistan Region and Iraq Grant (US$ 5 mil). As duas primeiras aceitam trabalhos de qualquer país; a terceira é restrita a participantes do Curdistão e do Iraque. A inscrição é gratuita e o prazo termina em 14 de janeiro de 2027.",
+    "type": "Prêmio",
+    "scope": "As categorias História do Ano e Jovem Fotojornalista do Ano aceitam inscrições internacionais. A categoria Kurdistan Region and Iraq Grant é voltada a participantes do Curdistão e do Iraque. Consulte o edital para regras de autoria, publicação e envio.",
+    "themes": [
+      "Fotografia",
+      "Jornalismo"
+    ],
+    "fit": 6,
+    "deadline": "2027-01-14",
+    "deadlineStatus": "Prazo informado no edital: 14 de janeiro de 2027.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://metrography.org/kamaran-awards-2026-open-for-entries/",
+    "apply": "https://metrography.org/kamaran-awards-2026/entry/"
+  },
+  {
+    "id": "auto-ef615deea382fafb",
+    "org": "Retraction Watch / The Open Notebook",
+    "title": "Retraction Watch Research Accountability Reporting Fellowship",
+    "summary": "Programa de seis meses para investigar problemas de integridade científica em instituições de pesquisa locais. Oferece US$ 7.500 ao veículo jornalístico para custear a reportagem, mentoria individual e formação especializada.",
+    "type": "Fellowship",
+    "scope": "Jornalistas locais ou regionais sediados nos Estados Unidos, contratados ou freelancers vinculados a um veículo dos EUA que cubra uma universidade ou instituição de pesquisa da região. Exige carta de apoio de editor do veículo.",
+    "themes": [
+      "Jornalismo investigativo",
+      "Ciência",
+      "Jornalismo"
+    ],
+    "fit": 5,
+    "deadline": null,
+    "deadlineStatus": "Fluxo contínuo confirmado na página oficial; sem prazo final anunciado.",
+    "eligibility": "restrita",
+    "status": "aberta",
+    "rules": "https://www.theopennotebook.com/retraction-watch-research-accountability-reporting-fellowship/",
+    "apply": "https://www.theopennotebook.com/retraction-watch-research-accountability-reporting-fellowship/",
+    "value": "US$ 7.500 destinados ao veículo jornalístico",
+    "duration": "Seis meses",
+    "verified": "2026-12-14"
+  },
+  {
+    "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+    "org": "International Center for Journalists",
+    "title": "The Michael Elliott Award for Excellence in African Storytelling",
+    "summary": "O prêmio reconhece uma reportagem publicada em inglês sobre uma questão africana, por jornalista que trabalhe em país africano e tenha até dez anos de experiência profissional. A matéria deve ter sido publicada entre 1º de dezembro de 2025 e 1º de dezembro de 2026; trabalhos em outros idiomas precisam de tradução. Prazo: 8 de janeiro de 2027.",
+    "type": "Award",
+    "scope": "O concurso está aberto a jornalistas de língua inglesa que trabalham na África para imprensa impressa, transmitida e online. Os candidatos não devem ter mais de 10 anos de experiência em jornalismo",
+    "themes": [
+      "Jornalismo"
+    ],
+    "fit": 6,
+    "deadline": "2027-01-08",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+    "apply": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling"
+  },
+  {
+    "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
+    "org": "Global Investigative Journalism Network",
+    "title": "Bolsa GIJC27 para jornalistas investigativos",
+    "summary": "A GIJN oferece bolsas para jornalistas participarem da conferência de jornalismo investigativo GIJC27, em Roterdã. A modalidade integral cobre passagem aérea, hotel por quatro noites e inscrição; despesas com visto e transporte até o aeroporto de origem ficam por conta da pessoa selecionada.",
+    "type": "Fellowship",
+    "scope": "Jornalistas profissionais, inclusive freelancers, de países em desenvolvimento ou em transição. A GIJN prioriza candidaturas do Sul Global e de grupos historicamente sub-representados; exige inglês para acompanhar a conferência e preencher a inscrição.",
+    "themes": [
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "fit": 7,
+    "deadline": "2027-01-31",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://gijn.org/stories/gijc2027-fellowship-application/",
+    "apply": "https://docs.google.com/forms/d/1BFw81_Kv0nZ94FjNi_0VuQziRLLYyTACK0IKbYbeqV0/viewform"
+  },
+  {
+    "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+    "org": "New Competition School",
+    "title": "NCS Award for Best Commentary",
+    "summary": "Prêmio de artigo de opinião sobre direito da concorrência, economia e concentração do poder empresarial, promovido pela New Competition School em parceria com a Tech Policy Press. A proposta vencedora e até três finalistas podem ser editadas e publicadas pela parceira.",
+    "type": "Award",
+    "scope": "Estudantes universitários, doutorandos e pessoas formadas nos últimos três anos em áreas relacionadas. O texto deve ser em inglês, ter de 800 a 1.500 palavras e abordar um dos temas do edital.",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "fit": 5,
+    "deadline": null,
+    "deadlineStatus": "Inscrições encerradas. A divulgação da Tech Policy Press indicava prazo em 30/11/2026; não encontrei confirmação da prorrogação para 14/12.",
+    "eligibility": "parcial",
+    "status": "encerrada",
+    "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+    "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
+  },
+  {
+    "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
+    "org": "Journalism & Women Symposium",
+    "title": "Bolsa JAWS 2027 de Jornalismo de Saúde",
+    "summary": "A JAWS oferece US$ 4 mil, oficinas e mentoria para produzir uma reportagem aprofundada sobre saúde. As participantes apresentam o trabalho no JAWS CAMP 2027.",
+    "type": "Fellowship",
+    "scope": "Mulheres e pessoas que se identificam como mulheres, nos Estados Unidos, com dois a sete anos de experiência profissional em jornalismo. Podem concorrer profissionais de redação e independentes.",
+    "themes": [
+      "Jornalismo"
+    ],
+    "fit": 5,
+    "deadline": "2026-12-11",
+    "deadlineStatus": "Inscrições prorrogadas até 11 de dezembro de 2026, conforme a chamada oficial.",
+    "eligibility": "restrita",
+    "status": "encerrada",
+    "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
+    "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
+  },
+  {
+    "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+    "org": "Tableau",
+    "title": "Iron Viz 2027 — classificatória do Tableau",
+    "summary": "A classificatória do Iron Viz 2027 pede uma visualização de dados sobre o tema tempo. O projeto deve ser criado no Tableau e publicado no Tableau Public.",
+    "type": "contest",
+    "scope": "As regras da classificatória listam países elegíveis e critérios para a inscrição. A proposta precisa ser entregue como uma pasta de trabalho do Tableau publicada no perfil público da pessoa participante.",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "fit": 7,
+    "deadline": "2027-01-18",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.tableau.com/community/iron-viz",
+    "apply": "https://www.tableau.com/community/iron-viz"
+  },
+  {
+    "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+    "org": "International Women’s Media Foundation",
+    "title": "Alicia C. Shepard Legacy Fellowship",
+    "summary": "A bolsa da IWMF oferece até US$ 3.500 a mulheres e pessoas não binárias no jornalismo para uma reportagem ou atividade de desenvolvimento profissional. A chamada aceita candidaturas de qualquer nacionalidade até 11 de janeiro de 2027.",
+    "type": "Fellowship",
+    "scope": "Mulheres e pessoas não binárias que trabalham com jornalismo podem se candidatar, independentemente da nacionalidade.",
+    "themes": [
+      "Gênero",
+      "Jornalismo"
+    ],
+    "fit": 5,
+    "deadline": "2027-01-11",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+    "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
+  },
+  {
+    "id": "auto-0dd712861ed75c7a",
+    "title": "SEJ Environment Book Award 2026",
+    "org": "Society of Environmental Journalists (SEJ)",
+    "summary": "A Society of Environmental Journalists premia livros de não ficção sobre meio ambiente com direitos autorais de 2025 ou 2026. O prazo regular é 21 de dezembro de 2026, às 23h59 no horário do Pacífico; inscrições tardias são aceitas até 4 de janeiro de 2027 mediante taxa adicional.",
+    "type": "Prêmio",
+    "scope": "Livro de não ficção sobre tema ambiental, com primeira publicação e copyright em 2025 ou 2026 e disponibilidade pública. Aceita versão digital ou PDF de prova para livro ainda não lançado; confira as demais regras e taxas da categoria.",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "fit": 6,
+    "deadline": "2026-12-21",
+    "deadlineStatus": "Prazo regular: 21 de dezembro de 2026, às 23h59 PT; prazo tardio: 4 de janeiro de 2027, com taxa adicional.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://www.sej.org/25th-annual-sej-awards-rules",
+    "apply": "https://www.sej.org/25th-annual-sej-awards-how-enter-sejs-rachel-carson-environment-book-contest"
+  },
+  {
+    "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
+    "title": "Sustainable Media for Democracy (SM4D)",
+    "org": "Global Forum for Media Development",
+    "summary": "Programa de subsídios do Journalismfund Europe, International Media Support e Repórteres Sem Fronteiras para fortalecer a sustentabilidade de veículos locais, regionais, comunitários e de jornalismo de interesse público na Europa. Podem se candidatar pequenas entidades de mídia registradas há pelo menos um ano em países elegíveis; os projetos podem durar até nove meses. Primeira chamada até 11 de fevereiro de 2027, às 13h CET.",
+    "type": "Grant",
+    "scope": "Elegibilidade As entidades jurídicas com sede registada nos países da UE27, Islândia, Noruega, Liechtenstein, Albânia, Bósnia e Herzegovina, Montenegro, Macedónia do Norte e Sérvia são elegíveis. Os meios de comunicação social devem ser entidades jurídicas de pequena dimensão constituídas oficialmente pelo menos um ano antes do prazo de apresentação da candidatura.",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "fit": 7,
+    "deadline": "2027-02-11",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
+    "apply": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/"
+  },
+  {
+    "id": "auto-c16c21f90bf1589c",
+    "title": "Guardian Mid-Career Fellowship 2027",
+    "org": "The Guardian",
+    "summary": "Programa de dois anos para jornalistas com pelo menos oito anos de experiência e de grupos sub-representados na mídia. Combina períodos de trabalho no Guardian, em Londres, com um programa de dez semanas no Reuters Institute, em Oxford, dedicado a projeto jornalístico sobre justiça racial ou legados contemporâneos da escravidão transatlântica. Exige direito de trabalho no Reino Unido; salário de £ 50 mil a £ 80 mil, conforme experiência. Candidaturas até 3 de janeiro de 2027, às 23h59 GMT.",
+    "type": "Fellowship",
+    "scope": "Jornalistas com ao menos oito anos de experiência, pertencentes a grupos sub-representados na mídia e com direito de trabalho no Reino Unido. Exige participação presencial em Oxford e proposta de até 500 palavras sobre justiça racial e/ou legados atuais da escravidão transatlântica.",
+    "themes": [
+      "Jornalismo"
+    ],
+    "fit": 6,
+    "deadline": "2027-01-03",
+    "deadlineStatus": "Prazo oficial: 3 de janeiro de 2027, às 23h59 GMT.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://workwithus.theguardian.com/uk-programmes/mid-career-fellowship",
+    "apply": "https://workwithus.theguardian.com/uk-programmes/mid-career-fellowship"
+  },
   {
     "id": "auto-f69a2b7213eec40e",
-    "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls",
-    "org": "Global South Opportunities",
-    "summary": "The Pulitzer Center is accepting applications for its Gender Equality Grant, a funding opportunity supporting investigative, data-driven journalism focused on",
+    "title": "Gender Equality Grant — Pulitzer Center",
+    "org": "Pulitzer Center",
+    "summary": "Financiamento para reportagens investigativas e baseadas em dados sobre questões que afetam mulheres e meninas. Podem se candidatar jornalistas freelancers ou contratados e organizações de mídia de qualquer país. A proposta deve apresentar a investigação, o orçamento e o plano de publicação. O Pulitzer Center recebe propostas em fluxo contínuo; não há prazo fixo nem valor único garantido.",
     "type": "Grant",
-    "scope": "The opportunity is open to journalists worldwide, including: Freelance journalists Staff reporters Independent newsrooms Collaborative newsroom partnerships Cross-border investigative reporting teams The Pulitzer Center strongly encourages applications from journalists and media organizations representing diverse social, racial, ethnic, economic, and underrepresented communities. International applicants",
+    "scope": "Jornalistas freelancers ou contratados e organizações de mídia em qualquer país. A proposta deve explicar a investigação, o orçamento e o plano de distribuição/publicação. O apoio e o valor são definidos conforme o projeto.",
     "themes": [
       "Jornalismo investigativo",
       "Gênero",
       "Jornalismo"
     ],
     "fit": 7,
-    "deadline": "2026-12-15",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "deadlineStatus": "Fluxo contínuo; a página oficial não informa prazo fixo.",
     "eligibility": "parcial",
     "status": "aberta",
-    "rules": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/",
-    "apply": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/"
+    "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant",
+    "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant"
   },
   {
     "id": "auto-e47e7b91e10d58a9",
@@ -279,7 +376,7 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "auto-16657c34a2c8492d",
-    "title": "RSF Berlin Fellowship 2027: Applications Now Open",
+    "title": "RSF Berlin Fellowship 2027",
     "org": "Reporters Without Borders (RSF) Germany",
     "summary": "Programa de seis meses em Berlim, de maio a outubro de 2027, para jornalistas de países com restrições à liberdade de imprensa e informação, com foco em segurança digital. Inclui treinamento, moradia, auxílio mensal, seguro, transporte local e apoio psicossocial. Inscrições até 15 de dezembro de 2026, às 12h CET.",
     "type": "Fellowship",
@@ -317,12 +414,12 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-83e4332c60dac292",
     "title": "John S. Knight Journalism Fellowships",
     "org": "John S. Knight Journalism Fellowships",
-    "summary": "Thinking about applying to the JSK Fellowships? Our updated FAQ answers the questions applicants ask most: stipend, tuition, health insurance, family, application checklist… it’s all in there.",
+    "summary": "O programa John S. Knight, da Universidade Stanford, oferece um período de nove meses para jornalistas e profissionais que atuam em inovação, estratégia ou apoio ao jornalismo desenvolverem respostas a desafios da área. A candidatura para a turma de 2027–28 encerrou em 2 de dezembro de 2026; o registro permanece no catálogo como referência, sem chamada aberta.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
     ],
-    "scope": "US and international journalists, those working in operations or strategy roles in news organizations and those working with organizations that support or collaborate directly with journalists (sometimes described as journalism support organizations). It does not matter whether you are doing the work as an employee or as an independent contractor. But if you are an independent contractor or freelancer, the majority of your work needs to be within the journalism sector. (This means, at minimum, more than 50 percent of your professional work.) You need to have at least five years of professional experience. While student work and internships are valuable, they don’t count toward the five-year requirement. A college degree or experience inside a traditional newsroom isn’t required.",
+    "scope": "Jornalistas dos Estados Unidos ou de outros países; profissionais de operações ou estratégia em veículos de notícias; e pessoas de organizações que apoiam diretamente jornalistas. Freelancers podem se candidatar se mais da metade do trabalho profissional for ligado ao jornalismo. É exigida experiência profissional de pelo menos cinco anos; diploma universitário e passagem por redação tradicional não são obrigatórios.",
     "fit": 6,
     "deadline": "2026-12-02",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
@@ -370,30 +467,10 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/"
   },
   {
-    "id": "auto-af617f7cd9e07ba7",
-    "title": "RSF Berlin Fellowship Program",
-    "org": "Reporters Without Borders",
-    "summary": "Recebe jornalistas de países com restrições à liberdade de imprensa para uma residência anual em Berlim. A página oficial detalha duração, apoio oferecido e critérios da edição vigente.",
-    "type": "Fellowship",
-    "themes": [
-      "Meio ambiente",
-      "Jornalismo investigativo",
-      "Jornalismo"
-    ],
-    "scope": "Journalists operating in dangerous areas",
-    "fit": 6,
-    "deadline": "2026-12-15",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-    "eligibility": "parcial",
-    "status": "aberta",
-    "rules": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
-    "apply": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/"
-  },
-  {
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",
     "org": "Pulitzer Center",
-    "summary": "Financia projetos de jornalistas profissionais sobre florestas tropicais, com apoio vinculado à produção da reportagem. Consulte a chamada oficial para valores, formatos aceitos e requisitos da rodada vigente.",
+    "summary": "O Pulitzer Center recebe propostas em fluxo contínuo para reportagens sobre florestas tropicais na Amazônia, na África Central e no Sudeste Asiático. Jornalistas freelancers ou contratados podem propor pautas sobre desmatamento, direitos indígenas, mineração, biodiversidade e governança florestal; a candidatura exige projeto, orçamento preliminar e plano de distribuição. O programa aceita propostas em português, inglês, espanhol, francês e indonésio.",
     "type": "Grant",
     "themes": [
       "Meio ambiente",
@@ -407,20 +484,20 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
     "eligibility": "parcial",
     "status": "aberta",
-    "rules": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/",
-    "apply": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/"
+    "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant",
+    "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant"
   },
   {
     "id": "auto-4e15f03a4129d1d8",
     "title": "Fellowship for Advancing Science Journalism in Africa and the Middle East",
     "org": "The Knight Science Journalism Program @MIT",
-    "summary": "Fellowship de um semestre do Knight Science Journalism Program, criada em homenagem ao jornalista científico egípcio Mohammed Yahia. A chamada oficial informa público elegível, apoio e calendário da edição.",
+    "summary": "Fellowship de um semestre no MIT para jornalistas baseados na África ou no Oriente Médio, com pelo menos três anos de experiência em reportagens sobre ciência, saúde ou meio ambiente na região. A pessoa selecionada recebe US$ 40 mil, seguro de saúde e US$ 5 mil para viagem e moradia; é necessário falar e escrever em inglês. Prazo: 9 de janeiro de 2027.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
       "Jornalismo"
     ],
-    "scope": "Journalists based in Africa and the Middle East with at least three years’ experience reporting on science, health or environmental issues in the region; applicants must be able to secure a US visa for the fellowship period.",
+    "scope": "Jornalistas baseados na África ou no Oriente Médio, com pelo menos três anos de experiência em cobertura de ciência, saúde ou meio ambiente na região. A candidatura exige domínio oral e escrito do inglês e disponibilidade para residir em Boston/Cambridge durante o semestre.",
     "fit": 6,
     "deadline": "2027-01-09",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
@@ -431,15 +508,15 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "4f8d53a2e6da3256e22435b61f80122508e27a9d28bcdfdc7f06d59bc794afad",
-    "title": "Pulitzer Center Ocean and Fisheries Reporting Grants",
+    "title": "Pulitzer Center — bolsa para reportagens sobre oceanos e pesca",
     "org": "Pulitzer Center",
-    "summary": "Financia propostas de jornalistas freelancers ou contratados sobre oceanos e pesca. A chamada oficial informa os temas prioritários, despesas cobertas e condições da rodada.",
+    "summary": "O Pulitzer Center recebe, em fluxo contínuo, propostas de jornalistas freelancers ou contratados de qualquer país para reportagens sobre saúde dos oceanos, pesca e temas relacionados ainda pouco cobertos. A proposta deve explicar a pauta e o plano de reportagem; o apoio é destinado aos custos de produção e depende do projeto. A página não informa um valor fixo nem um prazo final.",
     "type": "Grant",
     "themes": [
       "Meio ambiente",
       "Jornalismo"
     ],
-    "scope": "All freelance and staff journalists from around the world",
+    "scope": "Jornalistas freelancers ou contratados, de qualquer país. A candidatura deve apresentar uma proposta de reportagem sobre oceanos ou pesca e um plano de publicação.",
     "fit": 6,
     "deadline": null,
     "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
@@ -450,9 +527,9 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "fd84e850b51d43d439eea917135e10b90b79fedd62c5f808a56248c50fb77c50",
-    "title": "SA|AJP Investigative Journalism Grants (Southern Africa Accountability Journalism Project)",
+    "title": "SA|AJP — chamadas de reportagem investigativa",
     "org": "Henry Nxumalo Foundation",
-    "summary": "O Southern Africa Accountability Journalism Project concede bolsas para reportagens investigativas e oferece acompanhamento editorial a jornalistas da região. Consulte a chamada oficial para países elegíveis, valores e prazos.",
+    "summary": "O Southern Africa Accountability Journalism Project apoia reportagens investigativas de prestação de contas na África Austral. A fundação informa que novas chamadas temáticas serão anunciadas, mas não há chamada aberta nem prazo de candidatura neste momento; acompanhe a página oficial antes de preparar uma proposta.",
     "type": "Grant",
     "themes": [
       "Jornalismo investigativo",
@@ -462,11 +539,11 @@ window.RADAR_PARTS.opportunities=[
     "scope": "journalists and newsrooms in select Southern African Development Community (SADC) countries",
     "fit": 6,
     "deadline": null,
-    "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
+    "deadlineStatus": "Não há chamada aberta no momento; novas chamadas temáticas serão anunciadas.",
     "eligibility": "restrita",
-    "status": "aberta",
-    "rules": "https://gfmd.info/fundings/saajp-investigative-journalism-grants-southern-africa-accountability-journalism-project/",
-    "apply": "https://gfmd.info/fundings/saajp-investigative-journalism-grants-southern-africa-accountability-journalism-project/"
+    "status": "monitorar",
+    "rules": "https://henrynxumalofoundation.co.za/sa-ajp/",
+    "apply": "https://henrynxumalofoundation.co.za/sa-ajp/"
   },
   {
     "id": "56c9f54211495a3c7d4e6a24422c89255fef3865246e9683380ac2a22bd3e35b",
@@ -477,7 +554,7 @@ window.RADAR_PARTS.opportunities=[
     "themes": [
       "Jornalismo"
     ],
-    "scope": "The Spencer Fellowship for Education Reporting is open to journalists and educators who want to develop and publish an ambitious long-form journalism project that advances public understanding of education. Eligibility: All US citizens and green card holders are eligible, including working journalists, freelancers and education professionals.",
+    "scope": "Jornalistas e educadores que queiram desenvolver e publicar um projeto jornalístico de longo formato para ampliar a compreensão pública sobre educação. A seleção considera a experiência profissional, a proposta e a viabilidade do projeto.",
     "fit": 5,
     "deadline": "2027-02-04",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
@@ -490,7 +567,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "auto-dd02e3a4796ccaa2",
     "title": "California Health Equity Fellowship",
     "org": "USC Center for Health Journalism",
-    "summary": "Fellowship para jornalistas que investiguem desigualdades de saúde na Califórnia. A edição de 2027 prevê atividades entre março e julho e uma semana presencial de treinamento em Los Angeles.",
+    "summary": "A edição de 2027 selecionará jornalistas que cobrem desigualdades de saúde na Califórnia para um programa de março a julho, com uma semana de treinamento presencial em Los Angeles. Os participantes desenvolvem reportagens com orientação e podem solicitar bolsas de US$ 2 mil a US$ 10 mil para custos de produção.",
     "type": "Oportunidade editorial",
     "themes": [
       "Oportunidade editorial"
@@ -530,7 +607,7 @@ window.RADAR_PARTS.opportunities=[
       "Gênero",
       "Jornalismo"
     ],
-    "scope": "Eligibility: journalists or communicators resident in Brazil, women cis/trans/travestis, trans men, transmasculine and non-binary people, with proven experience covering reproductive justice; individual or duo projects; active MEI or ME required for invoicing.",
+    "scope": "Jornalistas e comunicadores residentes no Brasil, incluindo mulheres cis e trans, travestis, homens trans, pessoas transmasculinas e não binárias, com experiência comprovada em justiça reprodutiva. São aceitos projetos individuais ou em dupla.",
     "fit": 6,
     "deadline": "2026-11-27",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -588,7 +665,7 @@ window.RADAR_PARTS.opportunities=[
       "Jornalismo investigativo",
       "Jornalismo"
     ],
-    "scope": "Fund for Investigative Journalism seed and regular grants - GFMD « Back to all Fundings Fund for Investigative Journalism seed and regular grants Organisation: Fund for Investigative Journalism Status: Open Type: Grant Theme: Investigative journalism Funding Size: $1,000 - $10,000 Deadline: 30/01/2027 Eligibility: Freelance journalists, staff reporters and media outlets in the United States are eligible for grants, and their investigations can be for print, online or broadcast stories, books, documentaries or podcasts.",
+    "scope": "Para candidaturas fora dos Estados Unidos, a pauta precisa ter um vínculo forte com os EUA e plano de publicação em veículo norte-americano. As propostas devem ser investigativas, apartidárias e de interesse público; valores e prazos dependem da modalidade vigente.",
     "fit": 6,
     "deadline": "2027-01-30",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -606,7 +683,7 @@ window.RADAR_PARTS.opportunities=[
     "themes": [
       "Jornalismo"
     ],
-    "scope": "Fisher / Journalists for Human Rights Fellowship Organisation: Journalists for Human Rights Status: Open Type: Fellowship Theme: Media support Funding Size: $4,900 per month Deadline: 01/12/2026 Eligibility: One journalist from Sub-Saharan Africa or the Middle East Target Region: Sub-Saharan Africa and the Middle East Application Language: English The Gordon N.",
+    "scope": "Jornalistas que atuem em um dos países elegíveis indicados na chamada da Journalists for Human Rights. O programa exige experiência jornalística e candidatura em inglês; confira a chamada vigente para saber se ainda há inscrições abertas.",
     "fit": 5,
     "deadline": "2026-12-01",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -637,14 +714,14 @@ window.RADAR_PARTS.opportunities=[
     "id": "2de5afaa39131e7ff861db2ee421b0f89093fb184f5519095b2b4da940402015",
     "title": "Equality Fund Global Journalism Fellowship 2026–2027",
     "org": "Equality Fund",
-    "summary": "Programa global de fellowship criado pelo Equality Fund em parceria com CJFE e African Women in Media. A chamada oficial informa público elegível, apoio oferecido e atividades previstas.",
+    "summary": "Fellowship do Equality Fund, em parceria com a Canadian Journalists for Free Expression e a African Women in Media, para jornalistas de países elegíveis à assistência oficial ao desenvolvimento. A edição 2026–27 selecionou cinco participantes e ofereceu CAD 4 mil; as inscrições encerraram em 11 de novembro de 2026.",
     "type": "Fellowship",
     "themes": [
       "Meio ambiente",
       "Gênero",
       "Jornalismo"
     ],
-    "scope": "Equality Fund Global Journalism Fellowship 2026–2027 - GFMD « Back to all Fundings Equality Fund Global Journalism Fellowship 2026–2027 Organisation: Equality Fund Status: Open Type: Fellowship Theme: Gender equality in media Funding Size: CAD 4,000 Deadline: 11/11/2026 Eligibility: five journalists located in ODA-recipient countries Target Region: ODA-eligible countries Application Language: English The Equality Fund has launched its inaugural Global Journalism Fellowship, developed in partnership with Canadian Journalists for Free Expression (CJFE) and African Women in Media (AWiM).",
+    "scope": "Jornalistas em países elegíveis à assistência oficial ao desenvolvimento. A edição 2026–27 selecionou cinco fellows e encerrou as inscrições em 11 de novembro de 2026.",
     "fit": 6,
     "deadline": "2026-11-11",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -655,14 +732,14 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "2f8dbafd33f988df9c4c2792e6eafc2e4e67f6786c175432f1171eadfa3dc793",
-    "title": "Call for Proposals - Cross-border Media Literacy (2027)",
+    "title": "Creative Europe — projetos transfronteiriços de educação midiática 2027",
     "org": "European Commission",
-    "summary": "Chamada do Creative Europe com orçamento total informado de € 3,5 milhões para projetos transfronteiriços de educação midiática contra desinformação e manipulação informacional. A página oficial detalha consórcios elegíveis, duração e despesas aceitas.",
+    "summary": "A chamada do Creative Europe apoia consórcios internacionais que desenvolvam projetos de educação midiática e resiliência a riscos de integridade da informação na Europa, com atenção a públicos fora do sistema educacional. O consórcio deve reunir pelo menos três entidades de três países participantes; o apoio máximo é de € 500 mil por projeto. Prazo: 20 de janeiro de 2027.",
     "type": "Grant",
     "themes": [
       "Oportunidades editoriais"
     ],
-    "scope": "Call for Proposals - Cross-border Media Literacy (2027) - GFMD « Back to all Fundings Call for Proposals – Cross-border Media Literacy (2027) Organisation: European Commission Status: Open Type: Grant Theme: Media literacy Funding Size: Maximum EUR 500 000 Deadline: 20/01/2027 Eligibility: Consortia composed of at least three entities from a minimum of three different countries participating in the Creative Europe programme Target Region: Europe Application language: English Commission launches Creative Europe Call (EUR 3.5 M) for innovative cross-border media literacy projects, aiming to boost societal resilience against disinformation and information manipulation.",
+    "scope": "Consórcios com pelo menos três entidades de três países participantes do Creative Europe. Podem participar organizações de mídia, educação, pesquisa, tecnologia, autoridades públicas e entidades de integridade da informação; o foco são projetos transfronteiriços de educação midiática na Europa.",
     "fit": 4,
     "deadline": "2027-01-20",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -681,7 +758,7 @@ window.RADAR_PARTS.opportunities=[
       "Jornalismo investigativo",
       "Jornalismo"
     ],
-    "scope": "Call for Proposals: Journalism Partnerships - Pluralism (2027) - GFMD « Back to all Fundings Call for Proposals: Journalism Partnerships – Pluralism (2027) Organisation: European Commission Status: Open Type: Grant Theme: Media support Funding Size: Maximum EUR 2.5 million Deadline: 04/02/2027 Eligibility: European intermediary organisations that set up and distribute funds Target Region: Europe Application language: English This call supports intermediary organisations that set up and distribute funds to news media in sectors of particular relevance to democracy, such as local and regional media, community media, investigative journalism, and public interest news.",
+    "scope": "Organizações intermediárias que possam criar e administrar esquemas de financiamento para mídia local, regional ou comunitária, jornalismo investigativo e notícias de interesse público em países participantes do Creative Europe.",
     "fit": 7,
     "deadline": "2027-02-04",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -700,7 +777,7 @@ window.RADAR_PARTS.opportunities=[
       "Jornalismo de dados",
       "Jornalismo"
     ],
-    "scope": "Call for Proposals: Journalism Partnerships - Collaborations (2027) - GFMD « Back to all Fundings Call for Proposals: Journalism Partnerships – Collaborations (2027) Organisation: European Commission Status: Open Type: Grant Theme: Media Innovation Funding Size: maximum EUR 2 million Deadline: 04/02/2027 Eligibility: European news media Target Region: Europe Application language: English This 7th annual call supports cross-border, collaborative proposals between news media organisations focusing on innovative business models and/or journalistic projects across Europe.",
+    "scope": "Consórcios transfronteiriços de organizações de mídia dos países participantes do Creative Europe, para colaboração jornalística ou inovação de modelos de negócio; projetos selecionados têm duração de 24 meses.",
     "fit": 7,
     "deadline": "2027-02-04",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -718,7 +795,7 @@ window.RADAR_PARTS.opportunities=[
     "themes": [
       "Meio ambiente"
     ],
-    "scope": "Human-Scale AI: Call for Proposals - GFMD « Back to all Fundings Human-Scale AI: Call for Proposals Organisation: Mozilla Foundation Status: Open Type: Grant Theme: Artificial Intelligence (AI) Funding Size: $300,000 USD (potential maximum of $500,000) Deadline: 20/11/2026 Eligibility: Teams able to receive funding from a U.S.-based organisation Target region: Global Application language: English Mozilla Foundation is seeking seven projects that put Human-Scale AI into practice: bespoke, fit-for-purpose technology designed at the scale of the problem it’s meant to solve.",
+    "scope": "A chamada aceita organizações que desenvolvam propostas de tecnologia de interesse público; consulte os requisitos, países e categorias de apoio na página oficial antes de se candidatar.",
     "fit": 5,
     "deadline": "2026-11-20",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -737,7 +814,7 @@ window.RADAR_PARTS.opportunities=[
     "themes": [
       "Meio ambiente"
     ],
-    "scope": "Requirements Applicants 18 years and older globally may enter the competition once in one of four categories: Seeing What Others Missed Refusing the Status Quo Designing a Better Future Acting with Clarity in Complexity Each category will include a student track.",
+    "scope": "Pessoas com 18 anos ou mais podem inscrever uma proposta em uma das quatro categorias da competição. Consulte as regras oficiais para os temas, limites e condições de elegibilidade.",
     "fit": 6,
     "deadline": "2026-12-11",
     "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
@@ -895,7 +972,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "scope": "Europa ou vínculo editorial/temático europeu: cumprir pelo menos dois de três critérios oficiais",
     "deadline": "2026-12-10",
-    "deadlineStatus": "Confirmado na página oficial: 10/12/2026, 12h CET",
+    "deadlineStatus": "Encerrada em 10/12/2026, às 13h CET, após prorrogação oficial.",
     "eligibility": "restrita",
     "fit": 6,
     "status": "encerrada",
@@ -911,16 +988,16 @@ window.RADAR_PARTS.opportunities=[
       "Cinco categorias: Distinguished Reporting, Innovation, Investigative Reporting, Public Discourse e Migration Journalism",
       "Verificar regras de tradução, autoria e formatos na inscrição"
     ],
-    "rules": "https://www.europeanpressprize.com/before-you-enter/",
-    "apply": "https://www.europeanpressprize.com/before-you-enter/",
-    "verified": "2026-11-01",
-    "desc": "A organização confirma inscrições abertas até 10/12/2026 às 12h CET e elegibilidade europeia por combinação de dois critérios. Não é bolsa de produção; é premiação de trabalhos publicados.",
+    "rules": "https://www.europeanpressprize.com/judging/submission-rules/",
+    "apply": null,
+    "verified": "2026-12-14",
+    "desc": "Premiação de trabalhos jornalísticos com vínculo europeu. A edição de 2027 encerrou as inscrições em 10 de dezembro de 2026, após prorrogação.",
     "discoveryUrl": "https://www.europeanpressprize.com/judging/submission-rules/",
     "verificationHistory": [
       {
         "date": "2026-11-01",
         "status": "aberta",
-        "source": "https://www.europeanpressprize.com/before-you-enter/"
+        "source": "https://www.europeanpressprize.com/"
       }
     ]
   },
@@ -1210,7 +1287,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "mozilla-foundation-fellowships-2027-28",
     "title": "Mozilla Foundation — Fellowships 2027–28",
     "org": "Mozilla Foundation",
-    "summary": "Dez bolsas internacionais de 12 meses para desenvolver tecnologia de interesse público, com até US$ 125 mil por pessoa; carta de intenção até 17 de dezembro de 2026.",
+    "summary": "A Mozilla selecionará dez fellows para um programa de 12 meses em tecnologia de interesse público, em duas modalidades: Embedded e Independent. Ambas preveem US$ 25 mil para o projeto, além de bolsa de US$ 75 mil ou US$ 100 mil, respectivamente; a carta de intenção vence em 17 de dezembro de 2026 e a candidatura completa é por convite.",
     "type": "Fellowship de tecnologia e inovação de interesse público",
     "themes": [
       "Tecnologia cívica",
@@ -1775,7 +1852,7 @@ window.RADAR_PARTS.opportunities=[
     "id": "lse-atlantic-fellows-afsee-2027-28",
     "title": "Atlantic Fellows for Social and Economic Equity (AFSEE) 2027–2028",
     "org": "London School of Economics and Political Science (LSE) / Atlantic Fellows",
-    "summary": "Fellowship integralmente financiada para lideranças em meio de carreira que enfrentam desigualdades sociais e econômicas. Trilhas residencial (mestrado em Londres) e não residencial (projeto aplicado, módulos online e presenciais). Não é grant de produção de reportagem.",
+    "summary": "Fellowship financiada da London School of Economics para pessoas com pelo menos sete anos de atuação no enfrentamento das desigualdades sociais e econômicas. Há uma trilha residencial com mestrado em Londres e outra não residencial, com projeto aplicado e módulos online e presenciais; exige inglês. Prazo: 11 de janeiro de 2027, às 17h no Reino Unido.",
     "type": "Fellowship",
     "themes": [
       "Desigualdade social",
@@ -2407,7 +2484,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "faspe-journalism-fellowship-2027",
-    "summary": "Fellowship integralmente financiado sobre ética profissional e história, com seminários na Alemanha e na Polônia para jornalistas em início de carreira.",
+    "summary": "O programa de jornalismo da FASPE reúne jornalistas em início de carreira para estudar ética profissional e a história do Holocausto e da Segunda Guerra Mundial em seminários na Alemanha e na Polônia. A edição de 2027 ocorre de 18 de junho a 2 de julho; candidaturas até 3 de janeiro.",
     "title": "FASPE Journalism Fellowship 2027",
     "org": "FASPE",
     "type": "Fellowship de formação",
@@ -2561,7 +2638,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "type-investigations-springboard-2027",
-    "summary": "Apoio editorial, financeiro e de capacitação para redações locais que atendem comunidades historicamente marginalizadas.",
+    "summary": "O Springboard apoia redações locais dos Estados Unidos que atendem comunidades historicamente marginalizadas e planejam um projeto de reportagem investigativa. A seleção oferece US$ 10 mil, desenvolvimento profissional e apoio editorial por até 24 meses; a candidatura deve envolver uma dupla de editor e repórter, além das equipes de audiência e captação.",
     "title": "Springboard Project 2027",
     "org": "Type Investigations",
     "type": "Grant",
@@ -4170,7 +4247,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "jf-crossborder",
-    "summary": "Grant para investigações transfronteiriças lideradas por equipes de ao menos dois países europeus.",
+    "summary": "O Journalismfund Europe financia investigações transfronteiriças feitas por equipes de pelo menos dois países europeus. A rodada anunciada tem prazo em 7 de janeiro de 2027, às 13h CET, e exige que ao menos 80% do orçamento beneficie jornalistas ou veículos da União Europeia; colaboradores de outros países podem participar quando forem relevantes para a investigação.",
     "title": "European Cross-border Grants",
     "org": "Journalismfund Europe",
     "type": "Grant",
@@ -4797,7 +4874,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "mcgraw-fall26",
-    "summary": "Programa restrito a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos. Consulte a chamada oficial para confirmar as condições de participação.",
+    "summary": "A bolsa McGraw de jornalismo de negócios apoia projetos aprofundados de reportagem para publicação. A edição de outono de 2026 está encerrada; naquela chamada, a candidatura era restrita a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos.",
     "title": "McGraw Fellowship for Business Journalism — Fall 2026",
     "org": "McGraw Center / CUNY",
     "type": "Grant",
@@ -5105,7 +5182,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "rji27-individual",
-    "summary": "Fellowship remota para criar uma ferramenta, recurso ou produto gratuito de inovação jornalística.",
+    "summary": "Fellowship individual de oito meses, remota, para criar e lançar um recurso jornalístico gratuito e de código aberto. O programa aceita jornalistas, consultores, pesquisadores e outras pessoas de qualquer país; oferece bolsa de US$ 75 mil e começa em 28 de junho de 2027.",
     "title": "RJI Professional Innovation Fellowship — Individual",
     "org": "Reynolds Journalism Institute",
     "type": "Fellowship",
@@ -5155,7 +5232,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "rji27-emerging",
-    "summary": "Fellowship remota para desenvolver aplicações de tecnologias emergentes úteis ao jornalismo.",
+    "summary": "Fellowship de oito meses para desenvolver uma ferramenta jornalística gratuita baseada em tecnologia emergente, como inteligência artificial ou realidade aumentada. A pessoa selecionada recebe US$ 100 mil, trabalha remotamente com algumas visitas presenciais e deve lançar um recurso de código aberto para uso no jornalismo.",
     "title": "RJI Professional Innovation Fellowship — Emerging Technology",
     "org": "Reynolds Journalism Institute",
     "type": "Fellowship",
