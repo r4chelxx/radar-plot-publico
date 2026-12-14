@@ -1,6 +1,72 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
+  "name": "Ajuda à educação — Switzerland · Niger",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Switzerland ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
+  "name": "Ajuda à educação — World Bank · Vietnam",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de World Bank ao setor de educação em Vietnam, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
+  "name": "Ajuda à educação — Italian Cooperation · Ethiopia",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2008, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Italian Cooperation ao setor de educação em Ethiopia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+}, 
+{
   "id": "auto-3ab294d0fb34b6f7",
   "name": "Ajuda à educação — WFP · Tajikistan",
   "org": "World Bank",
