@@ -1,6 +1,116 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "auto-3ab294d0fb34b6f7",
+  "name": "Ajuda à educação — WFP · Tajikistan",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Tajikistan; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.9_TJK.TOTA.AID.WFP?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.9_TJK.TOTA.AID.WFP",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.9_TJK.TOTA.AID.WFP",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de WFP ao setor de educação em Tajikistan, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "auto-5b54275262df866e",
+  "name": "Ajuda à educação — Japan (via UNICEF) · Guiné-Bissau",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Guiné-Bissau; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/GNB/indicator/5.1.8_GNB.TOTA.AID.JAP?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_GNB.TOTA.AID.JAP",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.8_GNB.TOTA.AID.JAP",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Japan (via UNICEF) ao setor de educação em Guiné-Bissau, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "auto-6087ccff14c7081b",
+  "name": "Ajuda à educação — UNICEF · Malawi",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Malawi; períodos observados: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2010, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.8_MWI.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_MWI.TOTA.AID.UNICEF",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.8_MWI.TOTA.AID.UNICEF",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Malawi, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+},
+{
+  "id": "auto-533b84778b189271",
+  "name": "International aid disbursed to basic education, World Bank to Albania (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Albania; períodos observados: 2012 Target, 2012, 2011 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2012 Target, 2012, 2011 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_ALB.BAS.AID.WB?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_ALB.BAS.AID.WB",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.2.1_ALB.BAS.AID.WB",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação básica no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+},
+{
+  "id": "auto-acf98be3c32a65ae",
+  "name": "International aid disbursed to basic education, CIDA to Afghanistan (USD million)",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Afghanistan; períodos observados: 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_AFG.BAS.AID.CIDA?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.2.1_AFG.BAS.AID.CIDA",
+  "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.2.1_AFG.BAS.AID.CIDA",
+  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação básica no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+}, 
+{
   "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
   "name": "Ajuda à educação — GIZ · Malawi",
   "org": "World Bank",

@@ -1,6 +1,34 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-14",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-14",
+  "items": [
+    {
+      "id": "auto-3ab294d0fb34b6f7",
+      "title": "Ajuda à educação — WFP · Tajikistan"
+    },
+    {
+      "id": "auto-5b54275262df866e",
+      "title": "Ajuda à educação — Japan (via UNICEF) · Guiné-Bissau"
+    },
+    {
+      "id": "auto-6087ccff14c7081b",
+      "title": "Ajuda à educação — UNICEF · Malawi"
+    },
+    {
+      "id": "auto-533b84778b189271",
+      "title": "International aid disbursed to basic education, World Bank to Albania (USD million)"
+    },
+    {
+      "id": "auto-acf98be3c32a65ae",
+      "title": "International aid disbursed to basic education, CIDA to Afghanistan (USD million)"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — WFP · Tajikistan; Ajuda à educação — Japan (via UNICEF) · Guiné-Bissau; Ajuda à educação — UNICEF · Malawi; International aid disbursed to basic education, World Bank to Albania (USD million); International aid disbursed to basic education, CIDA to Afghanistan (USD million)."
+}, 
+{
   "date": "2026-12-13",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-13",
