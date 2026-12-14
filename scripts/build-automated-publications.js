@@ -94,6 +94,10 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   const rolling=category==='opportunities'&&checks.rolling===true&&rollingApplicationEvidence(excerpt)&&!record.deadline;
   const webAccess=category==='datasets'&&checks.webAccess===true&&/^HTML\b/i.test(record.format||'')&&draft.evidence?.tabularData?.some(x=>x.rows>=3&&x.columns>=2);
   if((draft.missingFields||[]).length||requiredFields[category].some(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess))){skipped.missingFields++;retain(draft,'incomplete draft fields: '+requiredFields[category].filter(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess)).join(', '));continue}
+  // Keep drafts that the final public prose gate would reject in the retry
+  // queue, instead of reporting them as approved and silently publishing zero.
+  if(category==='tools'&&!/[.!?]/.test(String(record.desc||''))){failEvidence(draft,'tool-description-incomplete',true);continue}
+  if(category==='opportunities'&&/(?:\.{3}|…)/.test(String(record.summary||''))){failEvidence(draft,'opportunity-summary-truncated',true);continue}
   if(['opportunities','datasets'].includes(category)&&!safeOrganization(record.org)){skipped.invalidOrganization=(skipped.invalidOrganization||0)+1;retain(draft,'invalid draft organization; attribution requires source review');continue}
   if(!requiredChecks[category].every(key=>checks[key]===true)){failEvidence(draft,'category-evidence-checks',true);continue}
   if(category==='opportunities'){
