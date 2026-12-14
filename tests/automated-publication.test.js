@@ -162,3 +162,11 @@ test('duplicate check reads the opportunity catalog actually served to the publi
   assert.deepEqual(Array.from(readPublishedOpportunityCatalogs(dir),x=>x.id),['internal-only']);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('a tool with unfinished public prose stays in review rather than counting as approved',()=>{
+ const draft={...complete,recordDraft:{...complete.recordDraft,id:'unfinished-tool',desc:'Official product page describes the data analysis tool and how journalists can use it without a complete ending'}};
+ const result=buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date());
+ assert.equal(result.summary.automaticallyApproved,0);
+ assert.equal(result.summary.evidenceFailures['tool-description-incomplete'],1);
+ assert.equal(result.reviewNeeded.records[0].reason,'tool-description-incomplete');
+});
