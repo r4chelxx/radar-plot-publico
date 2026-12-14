@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T02:31:45.960Z",
-  "sourceQueueUpdatedAt": "2026-12-14T02:31:23.583Z",
+  "generatedAt": "2026-12-14T16:56:37.845Z",
+  "sourceQueueUpdatedAt": "2026-12-14T16:55:50.269Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 10,
-    "drafts": 10,
+    "eligibleForDrafting": 11,
+    "drafts": 11,
     "byCategory": {
       "opportunities": 6,
-      "datasets": 1,
-      "tools": 3
+      "datasets": 3,
+      "tools": 2
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -28,80 +28,18 @@
   "drafts": [
     {
       "schemaVersion": 1,
-      "id": "983a4e6c4c0f7cb8007e1b900144a6868407463f1b51fa259caef87c4f40ba31",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://geoawesome.com/",
-        "discoveryProviders": [
-          "Data Visualization Society"
-        ],
-        "pageTitle": "Geoawesome - Blog & Geospatial Community Platform",
-        "checkedAt": "2026-12-13T02:59:34.466Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Geoawesome - Blog & Geospatial Community Platform #Featured #Insights Global Top 100 Geospatial Companies – 2026 Edition Discover the #Geoawesome100 organizations driving geospatial into the future. For the very first time, this year’s list was driven entirely by the global geospatial community, with nominations and vot… Muthu Kumar 07.22.2026 AWESOME 7 #Events #GeoAI Why GISTC International should be on your October 2027 radar Aleks Buczkowski 11.3.2026 AWESOME 3 #Featured #Fun #Ideas Top 20 Maps and Charts That Explain Thanksgiving (2026 Edition) Aleks Buczkowski 11.21.2026 AWESOME 3 Videos Spy Satellite Expert Explains How to Analyze Satellite Imagery | WIRED From Aerial Image to AI-Enabled Product | The Next Geo by Geoawesome Dual use EO trend necessity or new normal | The Next Geo by Geoawesome Geo4Good Teaching Drones in Africa | The Next Geo by Geoawesome The End of Blurry Point Clouds: 3D Gaussian Splatting Explained Expert Reviews MOVIE MAPS All Videos The latest Read later #Contributing Writers #Space The Living Library: Where Historical and Current Satellite Imagery Comes Alive Sponsored Article 07.22.2026 AWESOME 6 Read later #Business Hexagon’s Geopraevent Sale Shows Where the Value in Hazard Monitoring Lies Aleks Buczkowski 12.11.2026 AWESOME 0 Read later #GeoAI Can an LLM Understand an Unseen Place, or Is It Just Remembering the Map? Aleks Buczkowski 12.10.2026 AWESOME 0 Read later #Business Community Review: 2027 Global Top 100 Geospatial Companies Muthu Kumar 12.3.2026 AWESOME 2 Read later #Business #Featured #Space [Report] Scaling Earth Observation Across the Enterprise: A New Practical Guide from Geoawesome and UP42 Muthu Kumar 12.2.2026 AWESOME 2 Stay updated with Geoawesome Newsletter We promise to send you only interesting stuff. Sending an email address means you accept privacy policy and terms of service included on the GDPR subpage. Leave this field empty if you're human: Events Next Event 07.18.2027 33rd International Cartographic Conference More Register Podcasts Meet the man trying to build a 20cm 3D map of the world: Andrew Peterson Jason Boone: Animating Maps for a Living, Working with Johnny Harris & Joining a Tech Startup Accelerating New Space with Affordable Satellite Systems – A Satellogic Story The Overture Maps Foundation: Do We Need a New Open Mapping Project? All Podcasts Today’s Featured Read later #Business Beyond the instrument: Topcon’s bet on the future of geomatics Muthu Kumar 12.1.2026 AWESOME 1 Read later #GeoDev #Space Key Insights from New Earth Observation Research on Data Processing Challenges Sponsored Article 05.20.2025 AWESOME 3 Read later #Featured #Fun Top 20 Maps and Charts That Explain Iran and the Road to the 2026 Conflict Aleks Buczkowski 03.13.2026 AWESOME 5 Read later #Science Can Google Maps Help Update Income Maps Between Censuses? Aleks Buczkowski 11.4.2026 AWESOME 1 Read later #Space Satellite-Derived Bathymetry: Mapping the Unseen Seafloor from Space Aleks Buczkowski 04.24.2026 AWESOME 4 Read later #Deep Tech #Featured #Insights #Space Seeing the Earth from the Stratosphere Agnieszka Zareba 03.3.2026 AWESOME 8 More Stories Read later #Space Pléiades Neo Next: Redefining what’s possible in Earth observation GeoawesomeTeam 12.1.2026 AWESOME 1 Read later #GeoAI The GeoAI Leaderboard May Be Measuring the Wrong Thing Aleks Buczkowski 12.1.2026 AWESOME 0 Read later #Business SkySense Raises ¥150M to Build a Persistent Earth Observation Layer in the Stratosphere Aleks Buczkowski 11.25.2026 AWESOME 1 Read later #Business SE3 Raises $30M to Make Spatial Intelligence the Operating Layer for Drone Fleets Aleks Buczkowski 11.23.2026 AWESOME 1 Read later #Business Q-CTRL Raises $290M as Quantum Navigation Becomes the Near-Term Business Aleks Buczkowski 11.22.2026 AWESOME 1 Read later #GeoAI Snowflake Makes Maps a Native Output of the Enterprise AI Agent Aleks Buczkowski 11.21.2026 AWESOME 1 More Latest Search Load More Don't miss it! We'll send you this article to read later. This is only visualisation of title of article you choosed. Type your e-mail to save it. Read it Your email Leave this field empty if you're human: Send Manage Cookie Consent To provide the best experiences, we use technologies like cookies to store and/or access device information. Consenting to these technologies will allow us to process data such as browsing behavior or unique IDs on this site. Not consenting or withdrawing consent, may adversely affect certain features and functions. Functional Functional Always active The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistics Statistics The technical storage or access that is used exclusively for statistical purposes. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes. Manage options Manage services Manage {vendor_count} vendors Read more about these purposes Accept Deny View preferences Save preferences View preferences {title} {title} {title} Manage consent",
-        "structuredData": [
-          {
-            "@type": "CollectionPage",
-            "name": "Geoawesome - Blog & Geospatial Community Platform",
-            "description": "Blog & Geospatial Community Platform",
-            "url": "https://geoawesome.com/"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Geoawesome",
-            "description": "Blog & Geospatial Community Platform",
-            "url": "https://geoawesome.com/"
-          },
-          {
-            "@type": "Organization",
-            "name": "Geoawesome",
-            "url": "https://geoawesome.com/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "983a4e6c4c0f7cb8007e1b900144a6868407463f1b51fa259caef87c4f40ba31",
-        "name": "Geoawesome",
-        "kind": "Blog & Geospatial Community Platform",
-        "url": "https://geoawesome.com/",
-        "linkCheckedAt": "2026-12-12",
-        "linkCheckStatus": "ok",
-        "desc": "Blog & Geospatial Community Platform"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
         "url": "https://www.tableau.com/community/iron-viz",
+        "discoveryUrl": "https://www.tableau.com/iron-viz",
         "discoveryProviders": [
           "Data Visualization Society"
         ],
         "pageTitle": "Iron Viz | 2027 Qualifiers Now Open",
-        "checkedAt": "2026-12-13T08:01:42.313Z",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -154,12 +92,125 @@
     },
     {
       "schemaVersion": 1,
+      "id": "b63b3cb8c8532fee724e29ddfbad5370c147cae7e268ea611766349f8f2898fc",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.globalsouthopportunities.com/2026/09/03/faspe-2/",
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfcjNKMElDM1BjOEExSkt1alBnZHlaWjgxU1pyWDM0ODVMdTJrYUhsXzRlSzNBaUtESGlGMnhvcTBZMy1HdDBmcm13OFN2cFI0d1NQX2dHVHlVUGdqLThtSW8zY0lqVXBKVGowZw",
+        "discoveryProviders": [
+          "Targeted public web search",
+          "Targeted public web search — Global South Opportunities"
+        ],
+        "pageTitle": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists - Global South Opportunities",
+        "checkedAt": "2026-12-14T16:55:38.415Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-03",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print The FASPE Journalism Fellowship 2027 is now open for applications, offering journalism students and early-career journalists an exceptional opportunity to participate in an intensive, fully funded international program focused on professional ethics and ethical leadership. Organised by FASPE, the Fellowship at Auschwitz for the Study of Professional Ethics, the program will bring selected Journalism Fellows together for two weeks of intensive learning, discussion and reflection in Berlin and Poland . The 2027 FASPE Journalism Program is scheduled to take place from June 18 to July 2, 2027 . Selected participants will join a small international cohort and take part in seminars, site visits and interdisciplinary discussions examining some of the most important ethical questions facing journalism and the media. Importantly, the FASPE Fellowships are fully funded, helping ensure that financial circumstances do not prevent talented and qualified applicants from participating. The application deadline is January 3, 2027, at 11:59 PM Eastern Time . What Is the FASPE Journalism Fellowship? FASPE is an intensive study program designed to encourage emerging professionals to critically examine ethics, leadership, responsibility and decision-making within their respective professions. The program is not primarily a Holocaust studies course or a genocide prevention program. Instead, it uses historical examples and the power of place to encourage participants to examine ethical challenges relevant to their professions today. For Journalism Fellows, the program explores the role played by German and international journalists during the Nazi era, including questions surrounding inadequate reporting, misrepresentation and the failure of journalism to adequately confront crimes being committed. These historical examples provide an important foundation for examining contemporary challenges facing journalists and media institutions. Participants are encouraged to consider the responsibilities that come with influence, the consequences of professional decisions and the ethical challenges journalists may encounter while reporting in complex political, social and technological environments. A Fully Funded International Opportunity for Journalists One of the major attractions of the FASPE Journalism Fellowship is that it is fully funded . FASPE states that financial ability should not determine who is able to participate in its Fellowship programs. This makes the opportunity particularly valuable for eligible journalism students and early-career media professionals who may otherwise struggle to finance international professional development opportunities. Each year, FASPE Journalism selects approximately 13 to 16 Fellows . The relatively small cohort allows participants to engage closely with specialised faculty and fellow journalists while creating opportunities for meaningful discussion and exchange. Fellows spend two weeks in Berlin and Poland, visiting significant sites connected to Nazi history and participating in daily seminars. The program combines academic learning with experiential education, allowing participants to reflect on ethical issues in an environment connected directly to the historical events being studied. Who Can Apply for the FASPE Journalism Fellowship 2027? FASPE is seeking Journalism applicants who are preparing for journalism careers or are in the early stages of their professional careers. Eligible candidates generally fall into one of three categories. Applicants may be eligible if they: Have some journalistic experience, including experience in a college newsroom or other relevant settings, and are enrolled in a graduate program while planning to work as journalists. Have completed an undergraduate degree and are currently working as journalists. Have completed a graduate degree and are currently working as journalists. FASPE gives preference to candidates whose journalistic work has been published or aired by a recognised news organisation. The Fellowship is particularly aimed at individuals at the beginning of their professional journeys. Applicants generally should not have more than 10 years of total professional experience . Aspiring applicants should carefully review the official eligibility guidelines before submitting an application to ensure they meet all requirements. What Will FASPE Journalism Fellows Study? The Fellowship addresses a wide range of ethical questions relevant to modern journalism. Participants examine historical and contemporary issues while considering how journalists can respond responsibly to challenges within their profession. Topics explored by FASPE Journalism Fellows include: The complicity of German and foreign journalists in Nazi policies through inadequate reporting or misrepresentation. The impact of technology on journalism. The role of journalists in electoral politics. The responsibility of journalism in holding power accountable. The nature and ethical boundaries of advocacy journalism. The risks of normalising unacceptable behaviour through media coverage. Reporting in an era shaped by misinformation, disinformation and accusations of “fake news.” Ethical questions surrounding access tactics and relationships between journalists, institutions and powerful individuals. The responsibilities of journalists and media organisations in responding to professional ethical challenges. These discussions are especially relevant at a time when journalism is being transformed by digital platforms, artificial intelligence, rapidly changing technology and increasingly complex information environments. Learning Beyond the Classroom The FASPE Fellowship experience extends beyond traditional classroom learning. Journalism Fellows participate in daily seminars led by specialised faculty while visiting historically significant locations in Berlin and Poland. The program also creates opportunities for informal conversations, reflection and creative exchange among participants. Journalism Fellows travel alongside participants from other FASPE professional programs, including Medical and Clergy Fellows. This interdisciplinary approach allows participants to engage with people from different professional backgrounds and consider how ethical questions can affect multiple sectors. Shared activities and interdisciplinary seminars provide additional opportunities for Fellows to exchange perspectives and develop a broader understanding of professional responsibility. Building an International Professional Network The value of a Fellowship can continue long after the official program has ended. FASPE Journalism Fellows go on to work in a variety of media and communications roles, including as editors, reporters, nonfiction writers, photojournalists and broadcasters. The Fellowship experience also helps participants develop professional and personal relationships with others in the FASPE community. These networks can provide opportunities for future collaboration, mentorship and professional support. For early-career journalists, connecting with professionals from diverse backgrounds can be an important part of long-term career development. The program therefore offers more than a short-term international experience. It can provide participants with new perspectives, lasting professional connections and a stronger foundation for navigating ethical questions throughout their careers. Why This Opportunity Matters for Emerging Journalists Journalists operate in environments where professional decisions can have significant consequences. Questions about truth, accuracy, independence, fairness, access, advocacy, technology and accountability continue to shape the profession. The FASPE Journalism Fellowship gives emerging journalists dedicated time and space to think critically about these issues. By connecting historical examples with contemporary professional challenges, the program encourages Fellows to examine their individual responsibilities and the broader role of journalism in society. For journalism students and early-career journalists seeking a fully funded international professional development opportunity, the FASPE Journalism Fellowship 2027 could be a highly competitive and valuable opportunity. How to Apply for the FASPE Journalism Fellowship 2027 The application for the 2027 FASPE Fellowship is currently open . Interested applicants should review the official eligibility requirements and application guidance carefully before applying. Key Dates and Information Program: FASPE Journalism Fellowship 2027 Program Dates: June 18, 2027 to July 2, 2027 Location: Berlin, Germany and Poland Funding: Fully funded Target Group: Journalism students and early-career journalists Number of Fellows: Approximately 13 to 16 Professional Experience: Generally not more than 10 years Application Deadline: January 3, 2027, at 11:59 PM ET Applicants should always confirm the latest application requirements, eligibility criteria and Fellowship details directly through the official FASPE website before submitting their applications. LEARN MORE HERE Applicants can access the official application portal and further information through FASPE’s Fellowship application page. Stay Connected With Global South Opportunities Stay connected with Global South Opportunities for the latest scholarships, fellowships, internships, jobs, grants and career opportunities from around the world. Follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Important: Global South Opportunities is not the organisation offering this Fellowship. Applicants are strongly encouraged to use official sources, carefully verify all information and review the complete eligibility requirements before submitting an application. JOIN GSO WHATSAPP CHANNEL NOW Tags Berlin and Poland fellowship early career journalist fellowship ethical leadership program for journalists FASPE Fellowship application FASPE Journalism Fellowship 2027 fully funded journalism fellowship fully funded opportunities for journalists How to Apply for FASPE Fellowship 2027 international journalism fellowship journalism ethics fellowship journalism fellowship 2027 journalism students opportunities media ethics program GSO Plug 2 Send an email September 3, 2026 5 minutes read Facebook X LinkedIn WhatsApp Telegram Share via Email Print Share Facebook X LinkedIn WhatsApp Telegram Share via Email GSO Plug 2 UNEP Copenhagen Climate Centre Seeks Communications and Policy Writing Specialist for Article 6 Climate Project: Remote/Part-Time Climate Consultancy Opportunity UNEP Copenhagen Climate Centre Seeks Communications and Policy Writing Specialist for Article 6 Climate Project: Remote/Part-Time Climate Consultancy Opportunity Apply for the WWF-Amano Fellowship 2027 in Zimbabwe: Young Conservation Leaders Can Join a Fully Virtual 9-Month Leadership and Mentorship Programme Apply for the WWF-Amano Fellowship 2027 in Zimbabwe: Young Conservation Leaders Can Join a Fully Virtual 9-Month Leadership and Mentorship Programme Related Articles World Press Institute Fellowship 2027 in the USA: Fully Funded Journalism Programme for International Journalists 35 minutes ago Tor Community Fellowship 2027: Applications Open for Human Rights Defenders, Journalists, Technologists and Researchers 4 hours ago Xi’an Jiaotong-Liverpool University Visiting Fellowship 2027 in China – RMB 20,000 Support for International Researchers 5 hours ago Apply Now for the Claude Corps Fellowship 2027: How to Earn $85,000 While Building AI Solutions for Nonprofits 7 hours ago Check Also Close fellowships Apply Now for the Claude Corps Fellowship 2027: How to Earn $85,000 While Building AI Solutions for Nonprofits 7 hours ago . Enter your Email address Recent Posts World Press Institute Fellowship 2027 in the USA: Fully Funded Journalism Programme for International Journalists 35 minutes ago ISHR Human Rights Defender Advocacy Programme 2027: Apply for International Human Rights Training in Geneva 58 minutes ago William T. Grant Scholars Program 2027: US$425,000 Research Career Development Award 1 hour ago Dublin City University Empower PhD Scholarships 2027: Funded Doctoral Research Opportunities in Ireland 3 hours ago Tor Community Fellowship 2027: Applications Open for Human Rights Defenders, Journalists, Technologists and Researchers 4 hours ago By GSO Plug 2 International Organization Internships 2027: OECD, Green Climate Fund and SEI Africa Opportunities for Graduates and Students 6 hours ago David Sainsbury International MSc Scholarship 2027 in the UK: Fully Funded Master’s at the University of East Anglia 7 hours ago Apply for this Fully Funded PhD Position in Climate Science at Helmholtz Centre for Environmental Research (UFZ), Germany – 2027 7 hours ago Carboun Institute Seeks a Communications Assistant: Fully Remote Opportunity in Climate and Energy Communications 7 hours ago Free Risk-Informed Urban Development Course 2026: GIZ and African Union Offering Free Online Training With Certificate (free participation & self-paced) 7 hours ago All (8021) Categories Jobs 5,880 fellowships 3,264 Scholarships 1,749 Internships 1,402 Funding 1,073 GSO 168 Opinion Articles 14 Facebook X LinkedIn WhatsApp Telegram Viber Back to top button Close Search for: Facebook X LinkedIn YouTube Instagram Telegram TikTok WhatsApp Most Commented February 9, 2026 Understanding pathogen loads from food handlers’ speech: Implications for foodborne illness risks January 6, 2023 RELOCATE & WORK IN THE UK AS A HEALTHCARE ASSISTANT January 6, 2023 ATTENDING FUNDED INTERNATIONAL CONFERENCES IS A NECESSITY: HERE IS WHY February 12, 2023 FROM GOKWE TO OXFORD: THE STORY OF A GIRL WHO DARED TO DREAM February 20, 2023 Global South Indaba: Inviting Opinion Articles February 24, 2023 A DEDICATED LIFE OF GIVING BACK TO COMMUNITY: THE STIRRING STORY OF ERIC NGANG (UNIVERSITY OF BIRMINGHAM) Popular Posts fellowships World Press Institute Fellowship 2027 in the USA: Fully Funded Journalism Programme for International Journalists 35 minutes ago ISHR Human Rights Defender Advocacy Programme 2027: Apply for International Human Rights Training in Geneva 58 minutes ago William T. Grant Scholars Program 2027: US$425,000 Research Career Development Award 1 hour ago Dublin City University Empower PhD Scholarships 2027: Funded Doctoral Research Opportunities in Ireland 3 hours ago Tor Community Fellowship 2027: Applications Open for Human Rights Defenders, Journalists, Technologists and Researchers 4 hours ago Recent Close Search for Close Log In Forget? Remember me Log In",
+        "structuredData": [
+          {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Global South Opportunities"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/09/Fellowships-Fellowships-for-the-Study-of-Professional-Ethics-FASPE-logo.jpg"
+          },
+          {
+            "@type": "WebPage",
+            "name": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists - Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com/2026/09/03/faspe-2/",
+            "datePublished": "2026-09-03T21:08:40+00:00",
+            "dateModified": "2026-09-03T21:08:43+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "GSO Plug 2",
+            "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program",
+            "description": "The FASPE Journalism Fellowship 2027 is now open for applications, offering journalism students and early-career journalists an exceptional opportunity to",
+            "author": {
+              "name": "GSO Plug 2"
+            },
+            "datePublished": "2026-09-03T21:08:40+00:00",
+            "dateModified": "2026-09-03T21:08:43+00:00"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "Article",
+            "name": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists",
+            "description": "The FASPE Journalism Fellowship 2027 is now open for applications, offering journalism students and early-career journalists an exceptional opportunity to participate in an intensive, fully funded int",
+            "url": "https://www.globalsouthopportunities.com/2026/09/03/faspe-2/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Global South Opportunities"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "GSO Plug 2",
+              "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
+            },
+            "datePublished": "2026-09-03T21:08:40+00:00",
+            "dateModified": "2026-09-03T21:08:43+00:00"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "b63b3cb8c8532fee724e29ddfbad5370c147cae7e268ea611766349f8f2898fc",
+        "org": "FASPE",
+        "title": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists - Global South Opportunities",
+        "summary": "Organised by FASPE, the Fellowship at Auschwitz for the Study of Professional Ethics, the program will bring selected Journalism Fellows together for two weeks of intensive learning, discussion and reflection in Berlin and Poland . The 2027 FASPE Journalism Program is scheduled to take place from June 18 to July 2, 2027 . Selected participants will join a small international cohort and take part in seminars, site visits and interdisciplinary discussions examining some of the most important ethical questions facing journalism and the media.",
+        "type": "Fellowship",
+        "scope": "journalists may encounter while reporting in complex political, social and technological environments",
+        "themes": [
+          "Meio ambiente",
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-03",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.globalsouthopportunities.com/2026/09/03/faspe-2/",
+        "apply": "https://www.globalsouthopportunities.com/2026/09/03/faspe-2/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
         "url": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+        "discoveryUrl": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027",
         "discoveryProviders": [
           "Opportunity Desk"
         ],
@@ -205,103 +256,18 @@
     },
     {
       "schemaVersion": 1,
-      "id": "a93058814ac037f19c400996635c2585543643a97856f4beb85995944e8c538a",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Finland to Ethiopia (USD million)",
-        "checkedAt": "2026-12-13T05:21:11.097Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Finland to Ethiopia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Finland to Ethiopia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Ethiopia; períodos observados: 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2013 Target, 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.6_ETH.TOTA.AID.FIN%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "a93058814ac037f19c400996635c2585543643a97856f4beb85995944e8c538a",
-        "name": "Ajuda à educação — Finland · Ethiopia",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.6_ETH.TOTA.AID.FIN?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-13",
-        "url": "https://data.worldbank.org/indicator/5.1.6_ETH.TOTA.AID.FIN",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Finland ao setor de educação em Ethiopia, em milhões de dólares dos EUA. Os períodos da amostra correspondem a metas."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "9c7cfb70e47bf53417e073e81e5375b91a63578cf42371679c06d7ea3d4f7b70",
       "category": "tools",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
         "url": "https://github.com/getredportfolio/london-transport-data-platform",
+        "discoveryUrl": "https://buttondown-0009.com/c/YmFhZDgwNDQtMzUxNi00NWQyLWFiZTktY2UxODFhYzk3NDcxfGEzZDBmZTk4LWM1OTEtNGY4ZC04NjQzLTM5MTg1N2RjYzhlOHxodHRwczovL2dpdGh1Yi5jb20vZ2V0cmVkcG9ydGZvbGlvL2xvbmRvbi10cmFuc3BvcnQtZGF0YS1wbGF0Zm9ybXxlbWFpbA==",
         "discoveryProviders": [
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "GitHub - getredportfolio/london-transport-data-platform",
-        "checkedAt": "2026-12-13T08:01:42.313Z",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -332,7 +298,7 @@
         "name": "London Transport Data Platform",
         "kind": "getredportfolio/london-transport-data-platform",
         "url": "https://github.com/getredportfolio/london-transport-data-platform",
-        "linkCheckedAt": "2026-12-13",
+        "linkCheckedAt": "2026-12-14",
         "linkCheckStatus": "ok",
         "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
       },
@@ -350,7 +316,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-14T02:31:12.196Z",
+        "checkedAt": "2026-12-14T16:55:39.768Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -372,9 +338,9 @@
         "name": "Percentage Change Calculator",
         "kind": "Calculadora de variação percentual",
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
-        "linkCheckedAt": "2026-12-13",
+        "linkCheckedAt": "2026-12-14",
         "linkCheckStatus": "ok",
-        "desc": "Use this calculator to work out the percentage increase or decrease from one number to another"
+        "desc": "Use this calculator to work out the percentage increase or decrease from one number to another."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -388,11 +354,12 @@
       "publicationReady": false,
       "source": {
         "url": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
+        "discoveryUrl": "https://click.mlsend.com/link/c/YT0zMTQzMTM4NzE5NTc0MjY3MzUyJmM9YzdlNiZlPTE5MjgmYj0xNTgxNDMwOTIwJmQ9ZzZ0OGwwdQ==.IzCW-wR4tLWr_SOw4iOLDKNDXtDKmgM0vGsxTn2_wAs",
         "discoveryProviders": [
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "NCS Award for Best Commentary",
-        "checkedAt": "2026-12-13T06:06:32.982Z",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -438,113 +405,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "c3a45c28554757a17fcd99f71728d03a9b0a9fed76474df08a7b366a62d7c733",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
-        "discoveryProviders": [
-          "Opportunity Desk"
-        ],
-        "pageTitle": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk",
-        "checkedAt": "2026-12-13T06:06:32.982Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-22",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Sunday, December 13 Facebook X (Twitter) LinkedIn Instagram Telegram CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) Jude Ogar December 10, 2026 3 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: January 22, 2027 Applications are open for the CJF Indigenous Health Journalism Fellowship 2027 . The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Fellows and their national media partners will collaborate to produce impactful stories in one or more of the following media: broadcast documentary series, podcast, series of published articles by the end of 2028. Indigenous health encompasses a wide variety of topics, such as access to healthcare for marginalized communities, systemic biases, the impacts of social determinants of health for Indigenous Peoples, mental health disparities, the effects of systemic racism in healthcare, genocide, intergenerational trauma, and equitable access to trauma informed care for all. Benefits This prestigious Fellowship provides a one-year research stipend of $100,000 for a mid-career Indigenous journalist with at least five years’ experience, and $50,000 publishing partner support. Eligibility Open to Indigenous (First Nations, Inuit, and Métis) journalists working with a publishing partner to support editorial, production and multimedia capacity. They should have at least five years experience. Application Your application must include the following: Updated curriculum vitae Statement about your connection or ties to the Indigenous (First Nations, Inuit and Métis) community. A tightly-focused story pitch of no more than 1,000 words on a Indigenous health topic that demonstrates command of and insight into the proposed subject area, and that explains the story’s interest to a Canadian audience. Applicants are also encouraged to highlight any potential impacts on public policy, if applicable. The pitch should address a single topic, reveal research into the subject matter, and offer insight into possible storylines and interviewees. Applicants should clearly indicate as part of their application whether they have applied for any other grants, fellowships or related funding, or whether there are any current or potential institutional partners associated with the proposal. They should also indicate the media format(s) they intend to use for their project. A reporting plan (no more than 500 words) outlining the logistics of how and when the work will be researched, produced and distributed/published within the 2028 calendar year and the names/roles of all currently confirmed publishing team members. A completed letter of support form from an established and reputable Canadian media outlet with national reach, recognized for its journalistic integrity and high editorial standards, including a commitment to publish or broadcast the finished project to a Canadian audience in English or French. Links to three examples of your work displaying the range of the skills needed to deliver on the story pitch. Any work behind a paywall should include a working username and password to access the story, or should be saved in a downloadable format (eg. PDF) and uploaded to a file sharing service with a functioning link. Click here to apply For more information, visit CJF Indigenous Health Journalism Fellowship . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article CJF Black Journalism Fellowships 2027 (up to $35,000) Next Article Just a Few Hours Left to Apply for the OD Impact Challenge 2026 for Young Changemakers! Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts FCDO Senior Research Fellowships 2027 December 12, 2026 Closes in 36 days Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 December 12, 2026 Closes in 29 days Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) December 12, 2026 Closes in 18 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 FCDO Senior Research Fellowships 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
-        "structuredData": [
-          {
-            "@type": [
-              "Person",
-              "Organization"
-            ],
-            "name": "Opportunity Desk"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Opportunity Desk",
-            "url": "https://opportunitydesk.org"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/CJF-Indigenous-Health-Journalism-Fellowship-2027.png"
-          },
-          {
-            "@type": "WebPage",
-            "name": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk",
-            "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
-            "datePublished": "2026-12-10T04:45:10+00:00",
-            "dateModified": "2026-12-10T04:45:12+00:00"
-          },
-          {
-            "@type": "Person",
-            "name": "Jude Ogar",
-            "url": "https://opportunitydesk.org/author/judeogar/"
-          },
-          {
-            "@type": "BlogPosting",
-            "name": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) - Opportunity Desk",
-            "description": "Deadline: January 22, 2027",
-            "author": {
-              "name": "Jude Ogar"
-            },
-            "datePublished": "2026-12-10T04:45:10+00:00",
-            "dateModified": "2026-12-10T04:45:12+00:00"
-          },
-          {
-            "@type": "Article",
-            "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Opportunity Desk"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Jude Ogar",
-              "url": "https://opportunitydesk.org/author/judeogar/"
-            },
-            "datePublished": "2026-12-10T04:45:10+00:00",
-            "dateModified": "2026-12-10T04:45:12+00:00"
-          },
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "c3a45c28554757a17fcd99f71728d03a9b0a9fed76474df08a7b366a62d7c733",
-        "org": "Opportunity Desk",
-        "title": "CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend)",
-        "summary": "The CJF Indigenous Health Journalism Fellowship, in partnership with CMA, is aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada. Benefits This prestigious Fellowship provides a one-year research stipend of $100,000 for a mid-career Indigenous journalist with at least five years’ experience, and $50,000 publishing partner support. Eligibility Open to Indigenous (First Nations, Inuit, and Métis) journalists working with a publishing partner to support editorial, production and multimedia capacity.",
-        "type": "Fellowship",
-        "scope": "Open to Indigenous (First Nations, Inuit, and Métis) journalists working with a publishing partner to support editorial, production and multimedia capacity",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-01-22",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/",
-        "apply": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -553,7 +413,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-14T02:31:08.685Z",
+        "checkedAt": "2026-12-14T16:55:37.614Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -593,49 +453,320 @@
     },
     {
       "schemaVersion": 1,
-      "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
+      "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Switzerland to Niger (USD million)",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Switzerland to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total  education, Switzerland to Niger (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.8_NER.TOTA.AID.CHE%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
+        "name": "Ajuda à educação — Switzerland · Niger",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-14",
+        "url": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Switzerland ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, World Bank to Vietnam (USD million)",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, World Bank to Vietnam (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, World Bank to Vietnam (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.8_VNM.TOTA.AID.WB%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
+        "name": "Ajuda à educação — World Bank · Vietnam",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-14",
+        "url": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de World Bank ao setor de educação em Vietnam, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million)",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2008, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.9_ETH.TOTA.AID.ITA%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
+        "name": "Ajuda à educação — Italian Cooperation · Ethiopia",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2008, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-14",
+        "url": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Italian Cooperation ao setor de educação em Ethiopia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/",
+        "url": "https://www.journalismfund.eu/invisible-life-grant-programme",
         "discoveryProviders": [
           "Gmail Radar PLOT newsletter"
         ],
-        "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "checkedAt": "2026-12-13T08:03:28.709Z",
+        "pageTitle": "The Invisible Life Grant Programme | Journalismfund Europe",
+        "checkedAt": "2026-12-14T16:55:50.269Z",
         "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
+        "contentType": "text/html; charset=utf-8"
       },
       "evidence": {
         "checks": {
           "callSignal": true,
-          "deadline": "2027-01-22",
+          "deadline": "2027-01-14",
           "eligibility": true,
           "rolling": false
         },
-        "sourceExcerpt": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. Eric Jackman Award for Excellence in Journalism Jury CJF Award for Climate Solutions Reporting Jury CJF Edward Burtynsky Award for Climate Photojournalism Jury CJF Hinton Award for Excellence in AI Safety Reporting CJF-Hinton Award for Excellence in AI Safety Reporting – Jury The Landsberg Award Jury 2027 2026 2025 2024 2023 2022 2021 2020 2019 Fellowships CJF Indigenous Health Journalism Fellowship Selection Committee CJF Black Journalism Fellowships Jury Black Journalism Fellowship Recipients 2025 Black Journalism Fellows Amarachi Amadike – 2025 Myrialine Catule – 2025 Amal Mohamud – 2025 Adriel Smiley – 2025 Bianca Thompson – 2025 Kayla Thompson – 2025 2024 Black Journalism Fellows Démar Grant – 2024 Dominique Gené – 2024 Zuhra Jibril – 2024 Daysha Loppie – 2024 Aajah Sauter – 2024 2023 Black Journalism Fellows Leïla Ahouman – 2023 Serena Lopez – 2023 Mzwandile Poncana – 2023 Daniel Reale-Chin – 2023 Rahma Shafi – 2023 2022 Black Journalism Fellows Wendy-Ann Clarke 2022 Ashleigh-Rae Thomas – 2022 Kiernan Green – 2022 Dorcas Marfo 2022 2021 Black Journalism Fellows Josie Fomé – 2021 Tiffany Mboyo Mongu – 2021 Dannielle Piper – 2021 CJF-CBC Indigenous Journalism Fellowship Jury CJF-CBC Indigenous Journalism Recipients 2025 CJF-CBC Indigenous Journalism Fellow Joy SpearChief-Morris – 2025 CJF-CBC Indigenous Journalism Fellow 2024 CJF-CBC Indigenous Journalism Fellows Savannah Ridley – 2024 CJF-CBC Indigenous Journalism Fellow Cory Bilyea – 2023-24 CJF-CBC Indigenous Journalism Fellow Jaclyn Hall – 2024 CJF-CBC Indigenous Journalism Fellow 2023 CJF-CBC Indigenous Journalism Fellows Sara Kae (Kanutski) – 2023-24 Tchadas Leo – 2023-24 Tanner Isaac – 2023-24 2022 CJF-CBC Indigenous Journalism Fellows Erin Blondeau – 2022-23 Renée Lilley – 2022-23 2021 CJF-CBC Indigenous Journalism Fellows Riley Yesno – 2021 2020 CJF-CBC Indigenous Journalism Fellows Karl Dockstader – 2020 2019 CJF-CBC Indigenous Journalism Fellows Charnel Anderson – 2019 2018 CJF-CBC Indigenous Journalism Fellows Jasmine Kabatay – 2018 Ntawnis Piapot – 2018 2017 CJF-CBC Indigenous Journalism Fellows Julian Brave NoiseCat – 2017 Lenard Monkman – 2017 2016 CJF-CBC Indigenous Journalism Fellows Stephanie Cram – 2016 Trevor Jang – 2016 2015 CJF-CBC Indigenous Journalism Fellows Nikki Wiart – 2015 2014 CJF-CBC Indigenous Journalism Fellows Chantelle Bellrichard – 2014 Tom Hanson Photojournalism Criteria Sammy Kogan – 2025 Evan Buhler – 2021 Marissa Tiel – 2020 Andrew Lahodynskyj – 2019 Tijana Martin – 2018 Chris Donovan – 2017 Eduardo Lima – 2016 Marta Iwanek – 2015 Hannah Yoon -2014 Galit Rodan – 2013 Michelle Siu – 2012 Aaron Vincent Elkaim – 2011 Adrien Veczan – 2010 Research and Education CJF Emerging News Voices Program CJF Emerging News Voices Program Frequently Asked Questions CJF NextGen Creator-Journalists Training Program CJF NextGen Creator-Journalists Training Program Frequently Asked Questions Research CJF Distinguished Research Fellow — John Wright Divided on facts and pessimistic about the world, Canadians still trust journalists Canadians want more local news on the issues that matter most Independent news impactful, but not replacing traditional journalism Digital deception now a ‘daily reality’ for nearly half of Canadians, new survey reveals Canadians want transparent media AI policy, poll says CJF & Maru Public Opinion: Media Literacy in the Age of AI Poisoned Well: Industry Roundtable on Journalists and Online Hate Canadians on Misinformation and Coronavirus Canadians on Vaccine Knowledge and Trust in News Quebecers on Vaccine Knowledge and Trust in News Media Literacy NewsWise Trust Wisely Keep Truth Human Keep Truth Well Doubt It? Check It. Challenge It. The Shattered Mirror Supporters DONATE NOW About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. Eric Jackman Award for Excellence in Journalism Jury CJF Award for Climate Solutions Reporting Jury CJF Edward Burtynsky Award for Climate Photojournalism Jury CJF Hinton Award for Excellence in AI Safety Reporting CJF-Hinton Award for Excellence in AI Safety Reporting – Jury The Landsberg Award Jury 2027 2026 2025 2024 2023 2022 2021 2020 2019 Fellowships CJF Indigenous Health Journalism Fellowship Selection Committee CJF Black Journalism Fellowships Jury Black Journalism Fellowship Recipients 2025 Black Journalism Fellows Amarachi Amadike – 2025 Myrialine Catule – 2025 Amal Mohamud – 2025 Adriel Smiley – 2025 Bianca Thompson – 2025 Kayla Thompson – 2025 2024 Black Journalism Fellows Démar Grant – 2024 Dominique Gené – 2024 Zuhra Jibril – 2024 Daysha Loppie – 2024 Aajah Sauter – 2024 2023 Black Journalism Fellows Leïla Ahouman – 2023 Serena Lopez – 2023 Mzwandile Poncana – 2023 Daniel Reale-Chin – 2023 Rahma Shafi – 2023 2022 Black Journalism Fellows Wendy-Ann Clarke 2022 Ashleigh-Rae Thomas – 2022 Kiernan Green – 2022 Dorcas Marfo 2022 2021 Black Journalism Fellows Josie Fomé – 2021 Tiffany Mboyo Mongu – 2021 Dannielle Piper – 2021 CJF-CBC Indigenous Journalism Fellowship Jury CJF-CBC Indigenous Journalism Recipients 2025 CJF-CBC Indigenous Journalism Fellow Joy SpearChief-Morris – 2025 CJF-CBC Indigenous Journalism Fellow 2024 CJF-CBC Indigenous Journalism Fellows Savannah Ridley – 2024 CJF-CBC Indigenous Journalism Fellow Cory Bilyea – 2023-24 CJF-CBC Indigenous Journalism Fellow Jaclyn Hall – 2024 CJF-CBC Indigenous Journalism Fellow 2023 CJF-CBC Indigenous Journalism Fellows Sara Kae (Kanutski) – 2023-24 Tchadas Leo – 2023-24 Tanner Isaac – 2023-24 2022 CJF-CBC Indigenous Journalism Fellows Erin Blondeau – 2022-23 Renée Lilley – 2022-23 2021 CJF-CBC Indigenous Journalism Fellows Riley Yesno – 2021 2020 CJF-CBC Indigenous Journalism Fellows Karl Dockstader – 2020 2019 CJF-CBC Indigenous Journalism Fellows Charnel Anderson – 2019 2018 CJF-CBC Indigenous Journalism Fellows Jasmine Kabatay – 2018 Ntawnis Piapot – 2018 2017 CJF-CBC Indigenous Journalism Fellows Julian Brave NoiseCat – 2017 Lenard Monkman – 2017 2016 CJF-CBC Indigenous Journalism Fellows Stephanie Cram – 2016 Trevor Jang – 2016 2015 CJF-CBC Indigenous Journalism Fellows Nikki Wiart – 2015 2014 CJF-CBC Indigenous Journalism Fellows Chantelle Bellrichard – 2014 Tom Hanson Photojournalism Criteria Sammy Kogan – 2025 Evan Buhler – 2021 Marissa Tiel – 2020 Andrew Lahodynskyj – 2019 Tijana Martin – 2018 Chris Donovan – 2017 Eduardo Lima – 2016 Marta Iwanek – 2015 Hannah Yoon -2014 Galit Rodan – 2013 Michelle Siu – 2012 Aaron Vincent Elkaim – 2011 Adrien Veczan – 2010 Research and Education CJF Emerging News Voices Program CJF Emerging News Voices Program Frequently Asked Questions CJF NextGen Creator-Journalists Training Program CJF NextGen Creator-Journalists Training Program Frequently Asked Questions Research CJF Distinguished Research Fellow — John Wright Divided on facts and pessimistic about the world, Canadians still trust journalists Canadians want more local news on the issues that matter most Independent news impactful, but not replacing traditional journalism Digital deception now a ‘daily reality’ for nearly half of Canadians, new survey reveals Canadians want transparent media AI policy, poll says CJF & Maru Public Opinion: Media Literacy in the Age of AI Poisoned Well: Industry Roundtable on Journalists and Online Hate Canadians on Misinformation and Coronavirus Canadians on Vaccine Knowledge and Trust in News Quebecers on Vaccine Knowledge and Trust in News Media Literacy NewsWise Trust Wisely Keep Truth Human Keep Truth Well Doubt It? Check It. Challenge It. The Shattered Mirror Supporters DONATE NOW CJF Hinton Award for Excellence in AI Safety Reporting The CJF Hinton Award for Excellence in AI Safety Reporting This annual award recognizes exceptional journalism that critically examines the safety implications of artificial intelligence (AI)—a transformative technology with far-reaching societal impacts. While AI offers tremendous potential for positive change, responsible development and implementation requires careful attention to safety considerations. The goal of this award is to promote thoughtful, evidence-based reporting that raises awareness of catastrophic risks * associated with AI, fosters public understanding, and encourages dialogue on creating a safer future for humanity. The Award is named for Nobel laureate Dr.Geoffrey Hinton, one of the pioneers of modern artificial deep learning, who is also one of its most prominent critics and cautionary voices. The CJF Hinton Award for Excellence in AI Safety Reporting also seeks to highlight journalism that not only identifies challenges but also explores innovative solutions and pathways to mitigate risks – advancing public conversation on how AI technologies can be developed and applied responsibly. Submit an application Award Details Prize: $10,000 Eligibility: Open to Canadian journalists or teams whose work is published on a national media platform. Media Formats Accepted: Long-form Investigative Reporting or Series Digital Media / Multimedia Storytelling Podcast Audio Reporting (eg. Radio Features Documentary (Audio or Video) Submissions will be evaluated on how the story/series accomplishes the following: Provides nuanced, evidence-based reporting on AI safety challenges Explores ethical dilemmas, societal risks, and the potential catastrophic risks of AI technologies Investigates and highlights solutions that aim to mitigate risks and enhance AI safety Highlights the necessary safeguards of AI to ensure a secure and safe future Demonstrates scientific accuracy and upholds journalistic integrity Promotes public understanding of complex AI safety issues The deadline for submissions is January 22, 2027. Submit an application *Catastrophic Risks According to the AI Safety Foundation and leading researchers, “catastrophic risks” include, but are not limited to: Bioterrorism Automated warfare Cyberwarfare Accidental release of dangerous AI Uncontrollable AI: systems that acquire power to pursue their own goals Disinformation Submit an application Previous Recipients The 2026 CJF Hinton Award for Excellence in AI Safety Reporting Winner, Craig Silverman and Alexios Mantzarlis, Indicator This award is supported by the AI Safety Foundation , and by a generous gift by Richard Wernham and Julia West . About the AI Safety Foundation The AI Safety Foundation increases awareness and scientific understanding of the catastrophic risks of artificial intelligence by advancing education and research in order to ensure a safer future for humanity. One of the flagship initiatives of the Foundation is “The Hinton Lectures”, named after Nobel Laureate Geoffrey Hinton, an AISF board member. The lectures are held annually on the topic of AI Safety, delivered by world-leading experts in artificial intelligence. The Foundation is a registered charitable organization. About Geoffrey Hinton Geoffrey Hinton, 2024 Nobel Laureate in Physics and the “Godfather of AI,” is internationally renowned as a pioneer in the field of deep learning as a mode of artificial intelligence. With John J. Hopfield, he received the Nobel Prize in Physics “for foundational discoveries and inventions that enable machine learning with artificial neural networks,” including his invention of the Boltzmann machine using statistical physics techniques. In 2018, he received the Association for Computing Machinery’s A.M. Turing Award , often called the “Nobel Prize in Computing,” alongside Yoshua Bengio and Yann LeCun “for conceptual and engineering breakthroughs that have made deep neural networks a critical component of computing.” He is a board member of the AI Safety Foundation. CJF names shortlist for inaugural CJF-Hinton Award for Excellence in AI Safety Reporting Toronto, April 8, 2026 – The Canadian Journalism Foundation (CJF) is proud to announce its shortlist for the inaugural CJF Hinton Award for Excellence in AI Safety Reporting . Launched in October 2025 in partnership with the AI Safety Foundation, the award is named for Nobel laureate Dr. Geoffrey Hinton, a pioneer of modern deep learning and a prominent voice alerting governments and the public to artificial intelligence’s (AI’s) potential threat to humankind. It recognizes exceptional journalism that critically examines the safety implications of AI, a transformative technology with far-reaching societal impacts. It also honours reporting that not only identifies challenges but explores innovative solutions and pathways to mitigate risks, advancing public conversation on how AI can be developed and applied responsibly. The goal of this award is to promote thoughtful, evidence-based reporting that raises awareness of catastrophic risks associated with AI, fosters public understanding, and encourages dialogue on creating a safer future for humanity. The winner receives $10,000. “AI’s risks are no longer theoretical. They are immediate, complex and deeply consequential. This year’s shortlisted entries confront some of the most urgent safety challenges of our time, including non-consensual deepfakes and coordinated disinformation, with rigour, originality and real-world impact. This is exactly the kind of reporting this award was created to recognize,” says Natalie Turvey, CJF president and executive director. The three finalists for this year’s award and the stories or series shortlisted are: Nam Kiwanuka and the team at TVO’s The Thread with Nam Kiwanuka (Chantale Dahmer, Ali Zaidi and Diego A. Garcia) for How AI is turning your image into an explicit deepfake . The episode examines non-consensual deepfakes targeting girls, featuring Toronto students’ experiences, expert insights, legal gaps, policing challenges and advocacy for protections and digital rights reform. “The terrorization of women at scale with near-zero accountability was palpable. The situation it presented felt like a civilizational step backwards from the progress we have made towards gender equality,” remarks jury member Matthew Lee. “The piece made clear that the proliferation of AI tools capable of generating nonconsensual intimate imagery cannot be adequately addressed through legal prohibition or platform moderation alone.” Craig Silverman , co-founder of Indicator , with co-founder Alexios Mantzarlis , and co-authors Santiago Lakatos and Benjamin Shultz for three articles from Indicator’s body of reporting on AI nudifiers . These tools of abuse allow anyone to turn a single photo of a person into a realistic pornographic image or video without the subject’s consent, and are used by millions of people around the world to abuse women and girls . Jury member Cillian Crosson calls the series “impressive accountability journalism,” noting “Their reporting has already produced concrete results — Google revoked SSO for 23 sites and Meta removed thousands of ads promoting nudifying sites.” Rory White , of Canada’s National Observer , with additional contributions from Managing Editor David McKie for a three part investigative series, uncovering a group that used artificial intelligence to create persuasive climate disinformation targeting local politicians across Canada , exploring cross-governmental knowledge sharing as a solution and introducing a purpose-built tool that makes coordinated messaging detectable across over 500 local governments , which enabled a real-time intervention in Cochrane, Alberta, where councillors voted to remain in the program. Jury chair Nikita Roy calls the series “A strong solutions-oriented investigation that not only exposes but demonstrates a real-world intervention.” This award is supported by the AI Safety Foundation and by a generous gift from philanthropists Richard Wernham and Julia West. info@cjf-fjc.ca 77 Bloor St. West, Suite 600, Toronto, ON M5S 1M2 (437) 783-5826 Charitable Registration No. 132489212RR0001 ABOUT US Founded in 1990, The Canadian Journalism Foundation promotes, celebrates and facilitates excellence in journalism. The foundation runs a prestigious awards and fellowships program featuring an industry gala where news leaders… READ MORE Ⓒ2025 The Canadian Journalism Foundation. All Rights Reserved. English Français",
-        "structuredData": [],
+        "sourceExcerpt": "The Invisible Life Grant Programme | Journalismfund Europe Skip to main content The Invisible Life Grant Programme This programme supports cross-border teams of professional journalists and/or news outlets investigating issues related to farm animal welfare and European interests, both within and beyond Europe. Overview and key criteria The Invisible Life grant programme supports cross-border teams of professional journalists and/or news outlets with the aim to raise awareness, increase transparency and promote well-informed public debate on food and sustainability. The focus is on the lives and welfare of farmed animals . The programme is not intended to promote activism or a single point of view; rather, it seeks to bring together facts, context and diverse perspectives to enrich and better inform public debate. Supported investigations must result in publications in at least two media outlets based in different countries. At least one of these outlets must be European and target European audiences. Your proposal should include a hypothesis and proposed methodology for a journalistic investigation , as well as a detailed budget. Financial assistance provided under this programme may cover costs related to working time and a range of expenses , including logistics, insurance, legal support, as well as access to technology and data sets. In addition to funding, teams can get support from a mentor . Grant rules Please read in full before starting your application: The Invisible Life grant rules and eligibility criteria . Journalismfund Europe's General Grant Rules . The Invisible Life grant programme is part of Journalismfund's Environmental Investigative Journalism Grant programme , which aims to give journalists the time, resources and independence they need to shine a light on under-exposed issues related to farm animal welfare, which is supported by Coefficient Giving . Thematic focus Many of the animals raised for food — including chickens, pigs, cattle, and farmed fish such as salmon, tilapia and sturgeon — remain largely hidden from public view. How t hese animals live, and how their production is organised, is rarely examined in detail, nor are the wider social consequences. Yet despite its close links to human health, the environment, food security and sustainability, this area attracts relatively little research funding or philanthropic support. The applications should focus on the welfare and living conditions of farmed animals, particularly in intensive livestock and commercial fish farming , with related topics including supply chain regulation and transparency and the links between animal welfare and public health. Stories examining economic pressures on producers, alternative production models, or trade flows are eligible where they connect clearly to animal welfare . In particular, investigations into chickens (broilers and laying hens), farmed fish, and pigs — species that are numerically significant but frequently underreported are highly encouraged. Although animal welfare is not a distinct UN sustainability objective, it intersects with goals on health, responsible consumption, climate and biodiversity in which journalism can broaden the conversation about how food are produced and consumed, on land and water . Building a team and a successful collaboration We have some tips on how to find investigative journalists in other countries to team up with, as well as some advice from our grantees and other experts on making this collaboration work. Find them here . Application process To see all the details about the eligibility and assessment criteria, timing, jury and grant conditions, visit our application portal . Please be advised that if any details (such as full addresses) or documents (IDs, CVs, articles of incorporation) are missing when your application is submitted, it will be considered ineligible. Need help? We are interested to hear your ideas and to assist you with any questions. Please do not hesitate to contact us via: Telephone: +32 2 304 73 66 Mail: invisiblelife@journalismfund.eu Or schedule a videocall If you missed the Webinar, click below: @ Journalismfund Europe Click here for more info! @ Journalismfund Europe Apply here For who Freelance journalists and media outlets Cross-border teams : at least two professional journalists and/or news outlets concerning animal farm welfare. Applicants must be legally residing in at least two different countries, must concern cross-border investigative journalism on European affairs, in or outside Europe. How much €300,000 The total available amount for this current call to be distributed among all supported investigations is €225,000 . There will be 2 calls in 2026. There will be 2 calls in 2027. The total budget for 2026 is €300,000. The total budget for 2027 is €300,000. The programme is supported by Coefficient Giving . Next deadline 14 January 2027, 13:00 CET Two application rounds are scheduled for this grant programme in 2026. Thursday 27 August 2026 at 1 pm CET (Brussels time) ( Closed ) Thursday 29 October 2026 at 1 pm CET (Brussels time) ( Closed ) Thursday 14 January 2027 at 1 pm CET (Brussels time) Thursday 18 March 2027 at 1 pm CET (Brussels time) Subscribe to our newsletter Be the first to get informed about our grant deadlines. Catch up on our most recent supported projects. Stay up-to-date with the latest developments in investigative journalism. Subscribe",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "description": "This programme supports cross-border teams of professional journalists and/or news outlets investigating issues related to farm animal welfare and European interests, both within and beyond Europe.",
+            "datePublished": "2026-05-22T10:26:25+0200",
+            "dateModified": "2026-10-30T16:46:33+0100"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Journalismfund Europe",
+            "url": "https://www.journalismfund.eu"
+          }
+        ],
         "tabularData": [],
         "resourceLinks": []
       },
       "recordDraft": {
-        "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
+        "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
         "org": null,
-        "title": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "summary": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr.",
-        "type": "Award",
-        "scope": "Open to Canadian journalists or teams whose work is published on a national media platform",
+        "title": "The Invisible Life Grant Programme | Journalismfund Europe",
+        "summary": "This programme supports cross-border teams of professional journalists and/or news outlets investigating issues related to farm animal welfare and European interests, both within and beyond Europe.",
+        "type": "Grant",
+        "scope": "criteria. Applicants must be legally residing in at least two different countries, must concern cross-border investigative journalism on European aff",
         "themes": [
+          "Jornalismo investigativo",
           "Jornalismo"
         ],
         "fit": 6,
-        "deadline": "2027-01-22",
+        "deadline": "2027-01-14",
         "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
         "eligibility": "parcial",
         "status": "aberta",
-        "rules": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/",
-        "apply": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/"
+        "rules": "https://www.journalismfund.eu/invisible-life-grant-programme",
+        "apply": "https://www.journalismfund.eu/invisible-life-grant-programme"
       },
       "missingFields": [
         "org"
