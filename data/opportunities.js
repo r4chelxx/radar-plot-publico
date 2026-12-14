@@ -1,6 +1,135 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "nppf-alan-hagman-2026",
+  "title": "Alan Hagman Photojournalism Grant 2026",
+  "org": "National Press Photographers Foundation",
+  "summary": "Bolsa para projetos de fotojornalismo documental sobre temas de interesse público, incluindo direitos humanos e meio ambiente. O financiamento apoia a produção e a entrega de uma narrativa visual original.",
+  "type": "Bolsa de reportagem",
+  "themes": [
+    "Fotografia",
+    "Jornalismo"
+  ],
+  "scope": "Fotojornalistas profissionais autorizados legalmente a trabalhar nos Estados Unidos, Porto Rico ou ilhas menores dos EUA; exige formulário fiscal W-9.",
+  "deadline": "2026-12-14",
+  "deadlineStatus": "Prazo confirmado na página oficial.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 6,
+  "value": "US$ 6.000",
+  "rules": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
+  "apply": "https://site.picter.com/2026-alan-hagman-grant",
+  "verified": "2026-12-14"
+},
+{
+  "id": "aaja-voices-2027",
+  "title": "AAJA — VOICES Fellowship 2027",
+  "org": "Asian American Journalists Association",
+  "summary": "Programa de formação em jornalismo multimídia com oficinas, mentoria de editores e produção colaborativa de reportagens. A turma apresenta seus trabalhos na convenção da AAJA em São Francisco, em julho de 2027.",
+  "type": "Fellowship de formação",
+  "themes": [
+    "Jornalismo",
+    "Desenvolvimento profissional",
+    "Multimídia"
+  ],
+  "scope": "Estudantes de graduação ou pós-graduação em tempo integral e recém-formados há até um ano, com pelo menos 18 anos, sem participação anterior no VOICES ou em projetos estudantis semelhantes.",
+  "deadline": "2026-12-16",
+  "deadlineStatus": "Prazo confirmado na página oficial.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 6,
+  "rules": "https://voices.aaja.org/apply/",
+  "apply": "https://aaja.submittable.com/submit/f81153d8-6e16-486b-8eb6-aff0d6e657cc/2027-voices-fellowship-application",
+  "verified": "2026-12-14"
+},
+{
+  "id": "ire-nicar-conference-fellowships-2027",
+  "title": "NICAR 2027 — Fellowships e Scholarships",
+  "org": "Investigative Reporters & Editors",
+  "summary": "Bolsas para participação na conferência de jornalismo de dados NICAR 2027. Incluem inscrição, auxílio de viagem, quatro diárias de hospedagem e um ano de associação à IRE.",
+  "type": "Bolsa para conferência",
+  "themes": [
+    "Jornalismo de dados",
+    "Jornalismo investigativo",
+    "Desenvolvimento profissional"
+  ],
+  "scope": "Jornalistas, estudantes e docentes conforme a modalidade; há bolsas para diversidade, início de carreira e ensino de jornalismo de dados, com restrições geográficas em algumas modalidades.",
+  "deadline": "2027-01-04",
+  "deadlineStatus": "Prazo confirmado na página oficial.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 6,
+  "value": "Auxílio de viagem de até US$ 500, inscrição, quatro diárias e associação anual",
+  "rules": "https://www.ire.org/training/conferences/nicar-2027/nicar-2027-fellowships-scholarships/",
+  "apply": "https://www.ire.org/training/conferences/nicar-2027/nicar-2027-fellowships-scholarships/",
+  "verified": "2026-12-14"
+},
+{
+  "id": "wallace-livingston-awards-2027",
+  "title": "Livingston Awards 2027",
+  "org": "Wallace House Center for Journalists — University of Michigan",
+  "summary": "Premiação de reportagens locais, nacionais e internacionais publicadas em 2026. Aceita trabalhos em texto, vídeo, áudio e visualização de dados, com três prêmios individuais ou de equipe.",
+  "type": "Prêmio de jornalismo",
+  "themes": [
+    "Jornalismo",
+    "Jornalismo de dados"
+  ],
+  "scope": "Jornalistas com até 34 anos em 31/12/2026, com trabalhos publicados em veículos sob controle dos EUA; cidadania estadunidense não é obrigatória.",
+  "deadline": "2027-02-01",
+  "deadlineStatus": "Prazo confirmado na página oficial.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 6,
+  "value": "US$ 10.000 por categoria",
+  "rules": "https://wallacehouse.umich.edu/livingston-awards/enter/",
+  "apply": "https://wallacehouse.umich.edu/livingston-awards/enter/",
+  "verified": "2026-12-14"
+},
+{
+  "id": "cfi-agile-community-journalism-kazakhstan-2027",
+  "title": "AGILE — Jornalismo comunitário no Cazaquistão 2027",
+  "org": "Canal France International (CFI)",
+  "summary": "Financiamento e apoio editorial para projetos de jornalismo comunitário que ampliem o acesso a informações confiáveis e a representação de grupos marginalizados no Cazaquistão.",
+  "type": "Edital de financiamento",
+  "themes": [
+    "Jornalismo",
+    "Direitos humanos",
+    "Jornalismo comunitário"
+  ],
+  "scope": "Organizações legalmente registradas no Cazaquistão, com capacidade administrativa e financeira e pelo menos um integrante aprovado na formação AGILE antes da assinatura do contrato.",
+  "deadline": "2027-02-28",
+  "deadlineStatus": "Prazo confirmado na página oficial.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 6,
+  "value": "Até € 15.000 por projeto",
+  "rules": "https://ac.cfi.fr/en/ads/call-for-proposals-agile-community-journalism-projects/",
+  "apply": "https://ac.cfi.fr/en/ads/call-for-proposals-agile-community-journalism-projects/",
+  "verified": "2026-12-14"
+},
+{
+  "id": "mdif-western-balkans-fund",
+  "title": "MDIF — Western Balkans Fund",
+  "org": "Media Development Investment Fund",
+  "summary": "Fundo de investimento para fortalecer a sustentabilidade de meios de comunicação independentes nos Bálcãs Ocidentais. Oferece empréstimos, participação societária e instrumentos híbridos, além de apoio especializado em negócios de mídia.",
+  "type": "Investimento em mídia",
+  "themes": [
+    "Sustentabilidade da mídia",
+    "Jornalismo",
+    "Inovação jornalística"
+  ],
+  "scope": "Empresas de mídia independentes e serviços que atendam públicos da Albânia, Bósnia e Herzegovina, Kosovo, Montenegro, Macedônia do Norte ou Sérvia, comprometidos com notícias de interesse público.",
+  "deadline": null,
+  "deadlineStatus": "Fluxo contínuo; página oficial aceita propostas sem data final anunciada.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 6,
+  "value": "Investimento definido conforme estágio e necessidade da empresa",
+  "rules": "https://www.mdif.org/our-work/initiatives-and-programs/mdif-western-balkans-fund/",
+  "apply": "https://www.mdif.org/our-work/initiatives-and-programs/mdif-western-balkans-fund/",
+  "verified": "2026-12-14"
+},
+{
   "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
   "org": "Opportunity Desk",
   "title": "Kamaran Awards 2026 for Photojournalists",
