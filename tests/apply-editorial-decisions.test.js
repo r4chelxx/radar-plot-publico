@@ -56,6 +56,25 @@ test('reapplying a decision already present in the approved manifest is idempote
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 
+test('legacy approval without category reuses only its unique existing manifest record',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-legacy-approval-'));
+ try{
+  for(const name of ['scripts','data','intake'])fs.mkdirSync(path.join(dir,name));
+  for(const name of ['apply-editorial-decisions.js','lead-identity.js'])fs.copyFileSync(path.join('scripts',name),path.join(dir,'scripts',name));
+  for(const name of ['opportunities.js','datasets.js','tools.js'])fs.copyFileSync(path.join('data',name),path.join(dir,'data',name));
+  const url='https://example.org/old-path',officialUrl='https://example.org/tool',id=identity(url).id;
+  fs.writeFileSync(path.join(dir,'intake/lead-history-next.json'),JSON.stringify({leads:{[id]:{id,url}}}));
+  fs.writeFileSync(path.join(dir,'intake/approved-publications.json'),JSON.stringify({approved:[{category:'tools',record:{id:'known-tool',url:officialUrl},review:{decision:'approved',officialUrl}}]}));
+  fs.writeFileSync(path.join(dir,'intake/historical-decisions.json'),JSON.stringify({decisions:[{url,status:'approved',officialUrl,reviewedBy:'Editor',reviewedAt:'2026-10-23',reason:'O registro oficial já tem uma ficha aprovada no manifesto e sua fonte foi conferida.'}]}));
+  cp.execFileSync(process.execPath,['scripts/apply-editorial-decisions.js'],{cwd:dir});
+  const manifest=JSON.parse(fs.readFileSync(path.join(dir,'intake/approved-publications-next.json')));
+  assert.equal(manifest.approved.length,1);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(dir,'intake/lead-history-next.json'))).leads[id].editorialStatus,'approved');
+  fs.writeFileSync(path.join(dir,'intake/approved-publications.json'),JSON.stringify({approved:[]}));
+  assert.throws(()=>cp.execFileSync(process.execPath,['scripts/apply-editorial-decisions.js'],{cwd:dir,stdio:'pipe'}),/Command failed/);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
+
 
 test('source-resolved automatic decisions update the original historical lead ID',()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-resolved-approval-'));

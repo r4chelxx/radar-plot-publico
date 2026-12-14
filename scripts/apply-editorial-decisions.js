@@ -30,13 +30,16 @@ for(const d of decisions.decisions){
  if(!lead)throw Error('Editorial decision references unknown lead: '+d.url);
  if(['approved','published','duplicate','rejected','archived'].includes(d.status)&&(!d.officialUrl||!/^https:\/\//.test(d.officialUrl)))throw Error('Missing official evidence: '+d.url);
  let duplicateApproval=null;
+ const existingOfficialApprovals=approved.filter(x=>x.review?.decision==='approved'&&x.review?.officialUrl===d.officialUrl);
+ const inferredCategory=d.category||d.record?.category||d.publicationRecord?.category||(
+  new Set(existingOfficialApprovals.map(x=>x.category)).size===1?existingOfficialApprovals[0].category:null);
  if(d.status==='approved'){
-  const baselineApproval=approved.find(x=>x.category===d.category&&x.review?.decision==='approved'&&x.review?.officialUrl===d.officialUrl);
+  const baselineApproval=approved.find(x=>x.category===inferredCategory&&x.review?.decision==='approved'&&x.review?.officialUrl===d.officialUrl);
   if(baselineApproval){
-   if(d.category&&baselineApproval.category!==d.category)throw Error('Conflicting existing approval category: '+d.officialUrl);
-
+   // Historical decisions may predate category fields. Reuse only a unique,
+   // already approved record; never synthesize a new approval from a bare URL.
   }else{
-   const category=d.category||d.record?.category;
+   const category=inferredCategory;
    const record=d.record||d.publicationRecord;
    if(!['opportunities','datasets','tools'].includes(category)||!record||typeof record!=='object'||!record.id)throw Error('New approval requires category and complete publication record: '+d.url);
    const target=category==='opportunities'?record.rules:record.url;
@@ -49,8 +52,8 @@ for(const d of decisions.decisions){
   }
  }
  if(d.status==='archived'&&d.archiveKind!=='closed-opportunity')throw Error('Archived opportunity must identify archiveKind: '+d.url);
- if(d.status==='published'&&!isPublished(d.category,d.officialUrl))throw Error('Publication not present in public catalog: '+d.url);
- const effectiveStatus=d.status==='approved'?(isPublished(d.category,d.officialUrl)?'published':duplicateApproval?'duplicate':'approved'):d.status;
+ if(d.status==='published'&&!isPublished(inferredCategory,d.officialUrl))throw Error('Publication not present in public catalog: '+d.url);
+ const effectiveStatus=d.status==='approved'?(isPublished(inferredCategory,d.officialUrl)?'published':duplicateApproval?'duplicate':'approved'):d.status;
  const decisionReason=duplicateApproval?'Duplicata da ficha '+(duplicateApproval.record?.id||'já aprovada')+'; mantido o registro já existente no manifesto.':d.reason;
  input.leads[id]={...lead,editorialStatus:effectiveStatus,reviewedAt:d.reviewedAt,reviewedBy:d.reviewedBy,decisionReason,editorialEvidence:d.officialUrl||null,...(duplicateApproval?{duplicateOf:duplicateApproval.record?.id||null}:{}),
   ...(d.status==='archived'?{archiveKind:d.archiveKind||'closed-opportunity',deadline:d.deadline||null,archiveVerifiedAt:d.reviewedAt,archiveSource:d.officialUrl}:{} )};
