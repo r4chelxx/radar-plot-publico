@@ -8,6 +8,7 @@ const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=req
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
 const {identity,inspectionUrl,isStaticEditorialAsset}=require('./lead-identity');
 const {explicitPageFacts}=require('./primary-page-facts');
+const {officialOpportunityTarget,isOpportunityAggregator}=require('./opportunity-primary-target');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const queuePath=process.argv[2]||'intake/editorial-queue.json';
 const reportPath=process.argv[3]||'intake/editorial-queue-audit.json';
@@ -71,7 +72,7 @@ function directCallTarget(value,base){
  try{
   const url=new URL(value,base);
   if(url.protocol!=='https:'||url.username||url.password||url.port||url.hostname===base.hostname
-   ||aggregatorHost.test(url.hostname)||excludedSourceHost.test(url.hostname)||!url.hostname.includes('.')
+   ||isOpportunityAggregator(url.href)||excludedSourceHost.test(url.hostname)||!url.hostname.includes('.')
    ||/\.(?:local|internal)$/i.test(url.hostname)||/^\d|:/.test(url.hostname))return null;
   return url.href;
  }catch{return null;}
@@ -81,7 +82,7 @@ function auditTarget(item){
   storedPublisherUrl({...item,sourceResolution:item.audit?.sourceResolution});
  let base;
  try{base=new URL(item.url);}catch{return item.url;}
- if(item.category!=='opportunities'||!aggregatorHost.test(base.hostname)||[404,410].includes(item.audit?.httpStatus))return item.url;
+ if(item.category!=='opportunities'||!isOpportunityAggregator(base.href)||[404,410].includes(item.audit?.httpStatus))return item.url;
  for(const resolution of [item.sourceResolution,item.audit?.sourceResolution]){
   if(resolution?.discoveryUrl!==item.url)continue;
   const target=directCallTarget(resolution.primaryUrl,base);
@@ -93,16 +94,8 @@ const excludedPath=/\/(?:blog|news|press|events?|conference|people|team|authors?
 const badTitle=/^(?:home|inicio|in[ií]cio|events?|eventos?|news|notícias|about|sobre|contact|contato|menu|blog|resources?)$/i;
 function meta(html,key){for(const tag of html.match(/<meta[^>]*>/gi)||[]){const n=/name=["']([^"']+)["']/i.exec(tag)||/property=["']([^"']+)["']/i.exec(tag),v=/content=["']([^"']*)["']/i.exec(tag);if(n&&v&&n[1].toLowerCase()===key.toLowerCase())return v[1].replace(/&amp;/g,'&').trim()}return ''}
 function primaryCallUrl(html,source){
- const base=new URL(source);
- if(!aggregatorHost.test(base.hostname))return null;
- for(const link of html.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)){
-  const context=html.slice(Math.max(0,link.index-180),link.index).replace(/<[^>]+>/g,' ');
-  const label=link[2].replace(/<[^>]+>/g,' ');
-  if(!/official (?:website|page|call)|for more information.{0,140}(?:visit|see)?\s*$/i.test(label+' '+context))continue;
-  const target=directCallTarget(link[1].replace(/&amp;/g,'&'),base);
-  if(target)return target;
- }
- return null;
+ if(!isOpportunityAggregator(source))return null;
+ return officialOpportunityTarget(html,source,{externalOnly:true});
 }
 async function inspect(item,followPrimary=true,fetcher=fetch){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),12000);
@@ -129,7 +122,7 @@ async function inspect(item,followPrimary=true,fetcher=fetch){
   const structuredEvidence=/^(?:text\/html|application\/xhtml\+xml)\b/i.test(type)?explicitPageFacts(html,now):null;
   const hasCallFacts=structuredEvidence?.deadline&&structuredEvidence.eligibilityExplicit;
   const finalUrl=res.url||item.url;
-  const primary=followPrimary&&item.category==='opportunities'&&!hasCallFacts?primaryCallUrl(html,finalUrl):null;
+  const primary=followPrimary&&item.category==='opportunities'&&(!hasCallFacts||isOpportunityAggregator(finalUrl))?primaryCallUrl(html,finalUrl):null;
   if(primary&&item.category==='opportunities'){
    const resolved=await inspect({...item,url:primary,sourceEvidence:'',resourceLinks:[]},false,fetcher);
    if(resolved.audit.httpStatus===200)return {...item,audit:resolved.audit,sourceResolution:{discoveryUrl:item.url,primaryUrl:primary}};

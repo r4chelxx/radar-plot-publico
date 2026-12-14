@@ -1,5 +1,7 @@
 'use strict';
-function officialOpportunityTarget(html,baseUrl){
+const aggregatorHost=/(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com|opportunitiesforafricans\.com|globalsouthopportunities\.com|deadlinedesk\.org)$/i;
+function isOpportunityAggregator(value){try{return aggregatorHost.test(new URL(value).hostname)}catch{return false}}
+function officialOpportunityTarget(html,baseUrl,{externalOnly=false}={}){
  // Site-wide navigation often links to a generic eligibility FAQ. Such links
  // can outrank the call's own application page and send evidence gathering to
  // a page unrelated to this specific opportunity. Ignore common chrome before
@@ -24,7 +26,9 @@ function officialOpportunityTarget(html,baseUrl){
    if(/^(?:mailto:|javascript:|#)/i.test(raw))continue;
    const u=new URL(raw,base),normalized=u.href.replace(/#.*$/,'').replace(/\/$/,'');
    if(u.protocol!=='https:'||normalized===samePage||social.test(u.hostname)||/\.(?:pdf|docx?|xlsx?|zip)(?:$|[?#])/i.test(u.pathname))continue;
-   const sameHost=u.hostname.toLowerCase()===base.hostname.toLowerCase();
+   const sameHost=u.hostname.toLowerCase().replace(/^www\./,'')===base.hostname.toLowerCase().replace(/^www\./,'');
+   if(u.username||u.password||u.port||!u.hostname.includes('.')||/^\d|:/.test(u.hostname)||/\.(?:local|internal)$/i.test(u.hostname))continue;
+   if(externalOnly&&(sameHost||isOpportunityAggregator(u.href)||social.test(u.hostname.replace(/^www\./,''))||/(^|\.)(?:google\.com|bit\.ly|t\.co)$/i.test(u.hostname)))continue;
    const evidence=evidenceLabel.test(label+' '+u.pathname);
    const official=officialLabel.test(label);
    const general=generalLabel.test(label);
@@ -37,4 +41,4 @@ function officialOpportunityTarget(html,baseUrl){
  candidates.sort((a,b)=>b.score-a.score);
  return candidates[0]?.url||null;
 }
-module.exports={officialOpportunityTarget};
+module.exports={officialOpportunityTarget,isOpportunityAggregator};

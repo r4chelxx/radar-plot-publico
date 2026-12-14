@@ -74,3 +74,19 @@ test('classified resources fill the audit batch ahead of uncategorized links',()
  assert.equal(batch.filter(x=>x.category==='uncategorized').length,0);
  assert.equal(batch.length,20);
 });
+
+test('queue audit follows an official call even when the aggregator states a deadline and eligibility',async()=>{
+ const {inspect}=require('../scripts/audit-editorial-queue');
+ const url='https://opportunitydesk.org/example-call/';
+ const official='https://foundation.example.org/grants';
+ const requests=[];
+ const result=await inspect({url,category:'opportunities'},true,async target=>{
+  requests.push(target);
+  const body=target===url?'<main><p>Deadline: January 31, 2099.</p><p>Journalists worldwide can apply for this grant.</p><a href="'+official+'">Official website</a></main>':'<main><h1>Reporting grant</h1><p>Deadline: January 30, 2099.</p><p>Journalists worldwide can apply for this grant.</p></main>';
+  return {ok:true,status:200,url:target,headers:new Headers({'content-type':'text/html'}),text:async()=>body};
+ });
+ assert.deepEqual(requests,[url,official]);
+ assert.equal(result.audit.finalUrl,official);
+ assert.equal(result.audit.structuredEvidence.deadline,'2099-01-30');
+ assert.equal(result.sourceResolution.primaryUrl,official);
+});

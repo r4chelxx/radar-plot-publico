@@ -3,7 +3,7 @@ const {loadCatalogIndex,findCatalogMatch}=require('./public-catalog-index');
 const fs=require('node:fs'),crypto=require('node:crypto');
 const {cleanText,cleanTitle}=require('./editorial-text');
 const {hasDocumentedToolFunction,isEditorialPage}=require('./tool-publication-evidence');
-const {officialOpportunityTarget}=require('./opportunity-primary-target');
+const {officialOpportunityTarget,isOpportunityAggregator}=require('./opportunity-primary-target');
 const {inspectionUrl}=require('./lead-identity');
 const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
@@ -159,8 +159,9 @@ async function inspect(lead,options={}){
  const hasToolFacts=lead.category==='tools'&&software?.name&&hasDocumentedToolFunction([software.description,description].join(' '))
   &&(software.offers||software.operatingSystem||/download|browser|online|free|open source/i.test(description))
   &&!isEditorialPage({name:title,url:response.url||lead.url,desc:description});
- if(['opportunities','datasets','tools'].includes(lead.category)&&!options.followed&&!indicatorCode&&!hasCallFacts&&!hasToolFacts&&!atlas){
-  const primaryUrl=lead.category==='opportunities' ? officialOpportunityTarget(html,response.url||lead.url) : primaryResourceTarget(html,response.url||lead.url,lead.category);
+ const fromAggregator=lead.category==='opportunities'&&isOpportunityAggregator(finalUrl);
+ if(['opportunities','datasets','tools'].includes(lead.category)&&!options.followed&&!indicatorCode&&(!hasCallFacts||fromAggregator)&&!hasToolFacts&&!atlas){
+  const primaryUrl=lead.category==='opportunities' ? officialOpportunityTarget(html,response.url||lead.url,{externalOnly:fromAggregator}) : primaryResourceTarget(html,response.url||lead.url,lead.category);
   if(primaryUrl){
    const primary=await inspect({...lead,url:primaryUrl},{...options,followed:true});
    if(['html-fetched','catalog-match'].includes(primary.pageStatus)){
