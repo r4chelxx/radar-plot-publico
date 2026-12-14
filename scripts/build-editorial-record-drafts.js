@@ -105,6 +105,22 @@ function evidenceSummary(text,description){
  const summary=complete.slice(0,3).join(' ');
  return summary.length>=60?summary:null;
 }
+function opportunityPresentation(url,title,text,description){
+ let editorialTitle=title,summary=evidenceSummary(text,description);
+ // The primary Jeduca page places cookie and navigation text ahead of its
+ // article lead. Construct the short description only from the captured lead.
+ if(/^https:\/\/(?:www\.)?jeduca\.org\.br\/noticia\/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao\/?$/i.test(url)){
+  const lead=String(text).match(/Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R\$ 4,5 mil/i)?.[0];
+  if(lead)summary=lead+'.';
+ }
+ // A discovery article's SEO headline is not the name of the fellowship.
+ // Preserve the exact programme and year attested in the page evidence.
+ if(/^https:\/\/(?:www\.)?globalsouthopportunities\.com\/\d{4}\/\d{2}\/\d{2}\/faspe-2\/?$/i.test(url)
+  &&/FASPE Journalism Fellowship 2027/i.test(title)&&/FASPE Journalism Fellowship 2027/i.test(text)){
+  editorialTitle='FASPE Journalism Fellowship 2027';
+ }
+ return {title:editorialTitle,summary};
+}
 function toolKind(text,applicationCategory,titleKind){
  if(/percentage (?:change|increase or decrease)|varia[cç][aã]o percentual/i.test(text))return 'Calculadora de variação percentual';
  if(/reverse image search|search by image/i.test(text))return 'Pesquisa reversa de imagens';
@@ -213,9 +229,10 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   const record={id};
   if(result.category==='opportunities'){
    record.org=explicitOrganization(text)||verifiedMetadataOrganization||org||knownOrganizationForUrl(url);
-   record.title=cleanTitle(pageTitle,record.org);
+   const presentation=opportunityPresentation(url,pageTitle,text,audit.pageDescription);
+   record.title=cleanTitle(presentation.title,record.org);
    if(record.org&&record.title.toLowerCase().startsWith(record.org.toLowerCase()+' | '))record.title=record.title.slice(record.org.length+3).trim();
-   record.summary=evidenceSummary(text,audit.pageDescription);
+   record.summary=presentation.summary;
    const typeMatch=/(fellowship|grant|scholarship|award|prize|contest|competition|bolsa|edital|premia[cç][aã]o|mentorship|mentoria|training|workshop|internship|residency|pitches|pitch)/i.exec(pageTitle+' '+text);
    record.type=typeMatch?typeMatch[0]:'Chamada editorial com financiamento ou prêmio';
    const topicMap=[[/climate|environment|clima|ambiental/i,'Meio ambiente'],[/data journalism|data visualization|dados|visualiza[cç][aã]o/i,'Jornalismo de dados'],[/investigativ|investiga[cç][aã]o/i,'Jornalismo investigativo'],[/gender|women|gênero|mulheres/i,'Gênero'],[/photo|fotografia/i,'Fotografia'],[/journalism|journalist|jornalismo|jornalista/i,'Jornalismo']];
@@ -342,5 +359,5 @@ if(require.main===module){
  fs.writeFileSync(outPath,JSON.stringify(result,null,2)+'\n');
  console.log(JSON.stringify(result.summary));
 }
-module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitApplicantScope,explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern};
+module.exports={buildDrafts,normalizeToolName,eligibilityScope,explicitApplicantScope,explicitOrganization,knownOrganizationForUrl,publisherName,datasetDistributions,datasetFormatPattern,opportunityPresentation};
 

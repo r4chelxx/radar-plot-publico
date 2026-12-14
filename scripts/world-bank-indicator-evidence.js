@@ -46,8 +46,8 @@ async function enrichWorldBankIndicator(code,title,pageEvidence,fetcher,signal){
  }catch{return null;}
 }
 
-const educationPlaces={Georgia:'Geórgia',Guinea:'Guiné',Mozambique:'Moçambique',Malawi:'Malawi','Guinea Bissau':'Guiné-Bissau','Guinea-Bissau':'Guiné-Bissau','Burkina Faso':'Burkina Faso',Laos:'Laos','Lao PDR':'Laos',Ghana:'Gana',Djibouti:'Djibuti'};
-const educationDonors={'Germany (GIZ and KfW)':'Alemanha (GIZ e KfW)','Global Partnership for Education':'Parceria Global para a Educação','Portuguese Cooperation':'Cooperação Portuguesa',Netherlands:'Países Baixos'};
+const educationPlaces={Georgia:'Geórgia',Guinea:'Guiné',Mozambique:'Moçambique',Malawi:'Malawi','Guinea Bissau':'Guiné-Bissau','Guinea-Bissau':'Guiné-Bissau','Burkina Faso':'Burkina Faso',Laos:'Laos','Lao PDR':'Laos',Ghana:'Gana',Djibouti:'Djibuti',Niger:'Níger',Vietnam:'Vietnã',Ethiopia:'Etiópia'};
+const educationDonors={'Germany (GIZ and KfW)':'Alemanha (GIZ e KfW)','Global Partnership for Education':'Parceria Global para a Educação','Portuguese Cooperation':'Cooperação Portuguesa',Netherlands:'Países Baixos',Switzerland:'Suíça','World Bank':'Banco Mundial','Italian Cooperation':'Cooperação Italiana'};
 
 function educationAidCollection(record){
  return /^https:\/\/api\.worldbank\.org\/v2\/country\/(?:all|[A-Z]{3})\/indicator\/5\.1\.\d+_[A-Z]{3}\.TOTA\.AID\.[A-Z0-9_.-]+\?source=34&format=json(?:&|$)/.test(String(record?.api||''))

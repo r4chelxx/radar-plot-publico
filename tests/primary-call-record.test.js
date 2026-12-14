@@ -231,6 +231,12 @@ test('education aid cards distinguish target figures and genuine location confli
  const conflicting=localizeEducationAid({...series,coverage:series.coverage.replace('Lao PDR','Ghana')});
  assert.equal(conflicting.name,'Ajuda à educação — JICA');
  assert.match(conflicting.limitations,/fonte indica Laos e a amostra da API identifica Gana/);
+ const swiss=localizeEducationAid({...series,
+  name:'International aid disbursed to total education, Switzerland to Niger (USD million)',
+  coverage:'Amostra de observações da API para Niger; períodos observados: 2010.',
+  api:'https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json'});
+ assert.equal(swiss.name,'Ajuda à educação — Suíça · Níger');
+ assert.match(swiss.description,/Suíça.*Níger/);
 });
 
 test('education aid reads the recipient series without limiting the result to recent targets',async()=>{
