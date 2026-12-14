@@ -1,6 +1,38 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-14",
+  "type": "nova-oportunidade",
+  "title": "Inclusões editoriais manuais — auditoria de 13/12",
+  "items": [
+    {
+      "id": "nppf-alan-hagman-2026",
+      "title": "Alan Hagman Photojournalism Grant 2026"
+    },
+    {
+      "id": "aaja-voices-2027",
+      "title": "AAJA — VOICES Fellowship 2027"
+    },
+    {
+      "id": "ire-nicar-conference-fellowships-2027",
+      "title": "NICAR 2027 — Fellowships e Scholarships"
+    },
+    {
+      "id": "wallace-livingston-awards-2027",
+      "title": "Livingston Awards 2027"
+    },
+    {
+      "id": "cfi-agile-community-journalism-kazakhstan-2027",
+      "title": "AGILE — Jornalismo comunitário no Cazaquistão 2027"
+    },
+    {
+      "id": "mdif-western-balkans-fund",
+      "title": "MDIF — Western Balkans Fund"
+    }
+  ],
+  "detail": "Seis oportunidades verificadas individualmente nas páginas dos organizadores e incluídas manualmente após a auditoria de 13/12/2026; não são resultados da coleta autônoma."
+},
+{
   "date": "2026-12-13",
   "type": "ferramentas",
   "title": "Publicação editorial verificada — 2026-12-13",
