@@ -83,3 +83,12 @@ test('mobile sticky header is opaque and scripts have a fresh cache version',()=
  assert(index.includes('data/changelog.js?v='+appVersion),'homepage updates and catalog assets should share a cache version');
 });
 
+
+test('overview excerpt never slices a long first sentence or a decimal',()=>{
+ const app=fs.readFileSync('app.js','utf8');
+ const context={};vm.createContext(context);vm.runInContext(app.slice(app.indexOf('function updateExcerpt('),app.indexOf('function dailyUpdatePanel(')),context);
+ const sentence='O programa oferece suporte de US$ 10.000 para jornalistas que trabalham com investigações de interesse público em colaboração com organizações de diferentes regiões, durante um período de desenvolvimento editorial e acompanhamento individual.';
+ const result=vm.runInContext('updateExcerpt('+JSON.stringify(sentence+' A segunda frase explica os prazos.')+')',context);
+ assert.equal(result,sentence);
+ assert.doesNotMatch(result,/…$/);
+});

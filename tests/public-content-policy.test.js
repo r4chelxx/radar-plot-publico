@@ -30,3 +30,12 @@ test('blocks truncated summaries, generic verification placeholders and raw indi
   assert(publicContentIssues('opportunities',{title:'5.1.AMeanIncGr.B40 — oportunidade',summary:'Programa de apoio a jornalistas que desenvolvam reportagens de interesse público, com candidatura individual e orientação editorial.'}).some(x=>x.includes('código técnico')));
   assert.deepEqual(publicContentIssues('opportunities',{title:'Ajuda à educação — UNICEF · Gana',summary:'Série histórica sobre desembolsos de ajuda à educação, publicada com cobertura por país e ano.'}),[]);
 });
+
+test('cleans remuneration and promotional suffixes at extraction without changing the opportunity identity',()=>{
+ const {cleanTitle}=require('../scripts/editorial-text');
+ assert.equal(cleanTitle('Knight Science Journalism Fellowship 2027 ($87,500 Stipend)'), 'Knight Science Journalism Fellowship 2027');
+ assert.equal(cleanTitle('Bolsa de reportagem 2027 — apoio de R$ 10.000'), 'Bolsa de reportagem 2027');
+ assert.equal(cleanTitle('Fellowship 2027 — Apply now'), 'Fellowship 2027');
+ assert.equal(cleanTitle('Prêmio 100 Anos de Jornalismo (2027)'), 'Prêmio 100 Anos de Jornalismo (2027)');
+ assert.equal(cleanTitle('Fellowship (Latin America)'), 'Fellowship (Latin America)');
+});

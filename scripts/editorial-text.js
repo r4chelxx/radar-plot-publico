@@ -47,6 +47,13 @@ function cleanTitle(value,organization=''){
   title=title.replace(new RegExp('\\s+[-–—|:]\\s*'+escapedOrg+'\\s*$','i'),'').trim();
  }
  title=title.replace(/\s*(?:[-–—|:]\s*)?(?:GFMD|Opportunity Desk|Arcmira|Arcimra)\s*$/i,'').trim();
+ // Strip explicit remuneration/promotional suffixes without altering
+ // the name, edition year, or numbers that belong to the official title.
+ const money=/(?:US\s*\$|R\s*\$|USD\b|EUR\b|GBP\b|BRL\b|[$€£])\s*[\d.,]+|\b[\d.,]+\s*(?:USD|EUR|GBP|BRL|dollars?|euros?|reais)\b/i;
+ const benefit=/\b(?:stipend|funding|award amount|prize money|bolsa de|apoio de|financiamento de|pr[eê]mio de|up to|at[eé])\b/i;
+ title=title.replace(/\s*\(([^()]*)\)\s*$/,(match,tail)=>money.test(tail)&&benefit.test(tail)?'':match).trim();
+ title=title.replace(/\s+[-–—|:]\s*([^–—|]+)$/,(match,tail)=>money.test(tail)&&benefit.test(tail)?'':match).trim();
+ title=title.replace(/\s*(?:[-–—|:]\s*)?(?:applications? now open|apply now|inscri[cç][oõ]es abertas)\s*$/i,'').trim();
  return title.replace(/\s+[-–—|:]\s*$/,'').trim();
 }
 
