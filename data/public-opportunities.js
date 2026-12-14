@@ -77,7 +77,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Aberto a qualquer área do campo da obstetrícia, sistemas de saúde ou pesquisa política, esta bolsa tem como objetivo apoiar projetos de pesquisa focados na prevenção de todos os IHS AI Workforce Programa de Auxílio à Pesquisa da Faculdade 2027 (até $20.000) Jude Ogar 26 de setembro de 2026 África, América, Ásia, Austrália e Oceania, Europa, Bolsas D",
     "deadline": "2026-12-13",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://opportunitydesk.org/deadlines-approaching-2/",
     "apply": "https://opportunitydesk.org/deadlines-approaching-2/"
   },

@@ -87,7 +87,7 @@ window.RADAR_PARTS.opportunities=[
   "deadline": "2026-12-13",
   "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
   "eligibility": "parcial",
-  "status": "aberta",
+  "status": "encerrada",
   "rules": "https://opportunitydesk.org/deadlines-approaching-2/",
   "apply": "https://opportunitydesk.org/deadlines-approaching-2/"
 }, 
