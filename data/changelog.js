@@ -51,14 +51,14 @@ window.RADAR_PARTS.changelog=[
       },
       {
         "id": "auto-533b84778b189271",
-        "title": "International aid disbursed to basic education, World Bank to Albania (USD million)"
+        "title": "Ajuda à educação básica — Banco Mundial → Albânia (US$ milhões)"
       },
       {
         "id": "auto-acf98be3c32a65ae",
-        "title": "International aid disbursed to basic education, CIDA to Afghanistan (USD million)"
+        "title": "Ajuda à educação básica — CIDA → Afeganistão (US$ milhões)"
       }
     ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — WFP · Tajikistan; Ajuda à educação — Japan (via UNICEF) · Guiné-Bissau; Ajuda à educação — UNICEF · Malawi; International aid disbursed to basic education, World Bank to Albania (USD million); International aid disbursed to basic education, CIDA to Afghanistan (USD million)."
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — WFP · Tajikistan; Ajuda à educação — Japan (via UNICEF) · Guiné-Bissau; Ajuda à educação — UNICEF · Malawi; Ajuda à educação básica — Banco Mundial → Albânia (US$ milhões); Ajuda à educação básica — CIDA → Afeganistão (US$ milhões)."
   },
   {
     "date": "2026-12-13",

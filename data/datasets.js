@@ -68,7 +68,7 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "auto-533b84778b189271",
-  "name": "International aid disbursed to basic education, World Bank to Albania (USD million)",
+  "name": "Ajuda à educação básica — Banco Mundial → Albânia (US$ milhões)",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
@@ -86,11 +86,11 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-14",
   "url": "https://data.worldbank.org/indicator/5.2.1_ALB.BAS.AID.WB",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação básica no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série de ajuda internacional destinada à educação básica na Albânia, com o Banco Mundial identificado como parceiro financiador. A API reúne valores e metas em milhões de dólares; a amostra verificada inclui registros de 2011 e 2012. Metas não devem ser interpretadas como desembolsos realizados."
 },
 {
   "id": "auto-acf98be3c32a65ae",
-  "name": "International aid disbursed to basic education, CIDA to Afghanistan (USD million)",
+  "name": "Ajuda à educação básica — CIDA → Afeganistão (US$ milhões)",
   "org": "World Bank",
   "territoryTier": "Outros",
   "kind": "dataset",
@@ -108,7 +108,7 @@ window.RADAR_PARTS.datasets=[
   "limitations": "No trecho capturado da página oficial consultada, não há descrição de limitações específicas deste recurso. Confira a metodologia e a cobertura antes de usar os dados.",
   "lastChecked": "2026-12-14",
   "url": "https://data.worldbank.org/indicator/5.2.1_AFG.BAS.AID.CIDA",
-  "description": "Ajuda concessional internacional desembolsada pelo parceiro de desenvolvimento inquirido ao sector da educação básica no país em desenvolvimento específico. Os objectivos indicam auxílios programados ou projectados. A ajuda contabilizada inclui atividades, projetos, cooperação técnica e setor e apoio orçamentário (20%), conforme relatado pelo doador à Parceria Global para a Educação."
+  "description": "Série de ajuda internacional destinada à educação básica no Afeganistão, com a CIDA identificada como parceira financiadora. A API reúne valores e metas em milhões de dólares; a amostra verificada inclui metas de 2011 a 2013. Metas não devem ser interpretadas como desembolsos realizados."
 }, 
 {
   "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
