@@ -67,7 +67,8 @@ if(require.main===module){
  const current=JSON.parse(fs.readFileSync(process.argv[2]||'intake/approved-publications-current.json','utf8'));
  const incoming=JSON.parse(fs.readFileSync(process.argv[3]||'intake/approved-publications-next.json','utf8'));
  const output=process.argv[4]||'intake/approved-publications-merged.json';
- fs.writeFileSync(output,JSON.stringify(mergeApprovedManifests(current,incoming),null,2)+'\n');
+ const merged=mergeApprovedManifests(current,incoming);
+ fs.writeFileSync(output,JSON.stringify(merged,null,2)+'\n');
  const renewed=(incoming.approved||[]).filter(x=>x.category==='opportunities'&&x.review?.renewal&&merged.approved.some(y=>y.category==='opportunities'&&y.record?.id===x.record?.id&&y.record?.deadline===x.record?.deadline)&&(current.approved||[]).some(y=>y.category==='opportunities'&&y.record?.id===x.record?.id&&y.record?.deadline===x.review.renewal.previousDeadline)).length;
  console.log(JSON.stringify({current:(current.approved||[]).length,incoming:(incoming.approved||[]).length,merged:merged.approved.length,renewed}));
 }
