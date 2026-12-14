@@ -5289,10 +5289,10 @@ window.RADAR_PARTS.datasets=[
     "period": "Período disponível não informado de forma estruturada pelo mantenedor.",
     "granularity": "Granularidade não informada de forma estruturada pelo mantenedor.",
     "geoUnit": "Nacional",
-    "docs": "https://www.firjan.com.br/ifgf",
+    "docs": "https://www.firjan.com.br/ifgf/",
     "limitations": "Período, frequência, licença e opções de exportação podem não estar informados pela fonte. Confira esses campos antes de reutilizar ou publicar os dados.",
     "lastChecked": "2026-11-16",
-    "url": "https://www.firjan.com.br/ifgf",
+    "url": "https://www.firjan.com.br/ifgf/",
     "description": "Consulta da nota de gestão fiscal de cada município, com autonomia, gasto com pessoal, investimento e liquidez.",
     "discoveryUrl": "https://govteca.com.br/f/indice-firjan-de-gestao-fiscal-ifgf"
   },
