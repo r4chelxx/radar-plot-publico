@@ -50,7 +50,7 @@
       "id": "9fd7b7776d77b4853045561dd51955c38f967fdd3d54188631fe0a77d43c51c3",
       "category": "opportunities",
       "firstSeen": "2026-12-09T00:18:07.629Z",
-      "lastSeen": "2026-12-13T08:06:51.737Z",
+      "lastSeen": "2026-12-14T17:02:13.832Z",
       "kinds": [
         "translation"
       ]
@@ -124,7 +124,7 @@
       "id": "4d757df7a9827e2250568684170bacf369315c9109e6c8e0ce7662b2541a184b",
       "category": "opportunities",
       "firstSeen": "2026-12-09T19:23:16.955Z",
-      "lastSeen": "2026-12-13T08:06:51.737Z",
+      "lastSeen": "2026-12-14T17:02:13.832Z",
       "kinds": [
         "translation"
       ]
@@ -180,24 +180,6 @@
       "category": "tools",
       "firstSeen": "2026-12-10T04:30:23.473Z",
       "lastSeen": "2026-12-10T04:53:10.026Z",
-      "kinds": [
-        "evidence"
-      ]
-    },
-    {
-      "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
-      "category": "datasets",
-      "firstSeen": "2026-12-10T19:58:36.362Z",
-      "lastSeen": "2026-12-11T08:32:58.405Z",
-      "kinds": [
-        "evidence"
-      ]
-    },
-    {
-      "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
-      "category": "datasets",
-      "firstSeen": "2026-12-10T19:58:36.362Z",
-      "lastSeen": "2026-12-11T08:32:58.405Z",
       "kinds": [
         "evidence"
       ]
@@ -359,24 +341,6 @@
       ]
     },
     {
-      "id": "533b84778b189271930d1a770bdc0991307bc3c3b3840c1f33dc6e9697a54a08",
-      "category": "datasets",
-      "firstSeen": "2026-12-14T04:33:32.634Z",
-      "lastSeen": "2026-12-14T04:33:32.634Z",
-      "kinds": [
-        "translation"
-      ]
-    },
-    {
-      "id": "acf98be3c32a65ae680372d89a4544a46090c0135e6c99ec852451d4a8a3d132",
-      "category": "datasets",
-      "firstSeen": "2026-12-14T04:33:32.634Z",
-      "lastSeen": "2026-12-14T04:33:32.634Z",
-      "kinds": [
-        "translation"
-      ]
-    },
-    {
       "id": "983a4e6c4c0f7cb8007e1b900144a6868407463f1b51fa259caef87c4f40ba31",
       "category": "tools",
       "firstSeen": "2026-12-14T05:50:05.920Z",
@@ -392,6 +356,24 @@
       "lastSeen": "2026-12-14T11:52:49.629Z",
       "kinds": [
         "evidence"
+      ]
+    },
+    {
+      "id": "2eb2e16347fb151faa003397884256cccfe2e061ecd3f83fc92449ce9c499672",
+      "category": "opportunities",
+      "firstSeen": "2026-12-14T17:02:13.832Z",
+      "lastSeen": "2026-12-14T17:02:13.832Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "9b23ed508575659fdb7f2dfd81a47418408ef8895ae3b5a88e2a274e0f0f04ac",
+      "category": "opportunities",
+      "firstSeen": "2026-12-14T17:02:13.832Z",
+      "lastSeen": "2026-12-14T17:02:13.832Z",
+      "kinds": [
+        "translation"
       ]
     }
   ]
