@@ -160,3 +160,15 @@ test('a Poynter directory mixing several calls does not become a complete opport
  assert.equal(r.category,'uncategorized');
  assert.equal(r.decision,'pending_more_evidence');
 });
+
+test('completes a source sentence for a calculator without turning a short label into prose',()=>{
+ const url='https://www.thecalculatorsite.com/math/percentage-change.php';
+ const sentence='Use this calculator to work out the percentage increase or decrease from one number to another';
+ const candidate={id:'calculator-fixture',title:'Percentage Change Calculator',url,category:'tools',audit:{finalUrl:url,pageTitle:'Percentage Change Calculator',pageDescription:sentence,evidenceText:sentence+' Free online calculator with documented inputs and results.',httpStatus:200,checkedAt:new Date().toISOString(),structuredData:[]}};
+ const review={records:[{id:candidate.id,category:'tools',decision:'evidence_complete_for_record_draft',publicationReady:false,checks:{productSignal:true,function:true,access:true}}]};
+ const result=buildDrafts({candidates:[candidate]},review);
+ assert.equal(result.drafts[0].recordDraft.desc,sentence+'.');
+ const label={...candidate,id:'label-fixture',audit:{...candidate.audit,pageDescription:'Online chart maker',evidenceText:'Online chart maker'}};
+ const other=buildDrafts({candidates:[label]},{records:[{...review.records[0],id:label.id}]});
+ assert.equal(other.drafts[0].recordDraft.desc,'Online chart maker');
+});
