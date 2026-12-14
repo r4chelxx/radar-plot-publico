@@ -1,867 +1,853 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
-{
-  "date": "2026-12-13",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-13",
-  "items": [
-    {
-      "id": "auto-f13f0756e33e030b",
-      "title": "Google I/O 2024: Um I/O para uma nova geração"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google I/O 2024: Um I/O para uma nova geração."
-}, 
-{
-  "date": "2026-12-13",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-13",
-  "items": [
-    {
-      "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
-      "title": "Kamaran Awards 2026 — fotojornalismo"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Kamaran Awards 2026 — fotojornalismo."
-},
-{
-  "date": "2026-12-13",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-13",
-  "items": [
-    {
-      "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
-      "title": "Ajuda à educação total — GIZ → Malawi"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — GIZ → Malawi."
-},
-{
-  "date": "2026-12-13",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-13",
-  "items": [
-    {
-      "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
-      "title": "Google Play Store Reviews Scraper API"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google Play Store Reviews Scraper API."
-},
-{
-  "date": "2026-12-13",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-13",
-  "items": [
-    {
-      "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
-      "title": "Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011)"
-    },
-    {
-      "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
-      "title": "Severidade da pobreza rural — linha histórica de US$ 1,90/dia"
-    },
-    {
-      "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
-      "title": "Lacuna de pobreza rural — linha de US$ 2,50/dia"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011); Severidade da pobreza rural — linha histórica de US$ 1,90/dia; Lacuna de pobreza rural — linha de US$ 2,50/dia."
-},
-{
-  "date": "2026-12-12",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-12",
-  "items": [
-    {
-      "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
-      "title": "London Transport Data Platform"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: London Transport Data Platform."
-},
-{
-  "date": "2026-12-12",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-12",
-  "items": [
-    {
-      "id": "auto-ef615deea382fafb",
-      "title": "Retraction Watch Research Accountability Reporting Fellowship"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Retraction Watch Research Accountability Reporting Fellowship."
-},
-{
-  "date": "2026-12-12",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-12",
-  "items": [
-    {
-      "id": "auto-7e79d74a769c4eba",
-      "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa"
-    },
-    {
-      "id": "auto-eb7c3022db4e1663",
-      "title": "Crescimento da renda dos 40% de menor renda — 2004–2009"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa; Crescimento da renda dos 40% de menor renda — 2004–2009."
-},
-{
-  "date": "2026-12-12",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-12",
-  "items": [
-    {
-      "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
-      "title": "The Michael Elliott Award for Excellence in African Storytelling"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Michael Elliott Award for Excellence in African Storytelling."
-},
-{
-  "date": "2026-12-12",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-12",
-  "items": [
-    {
-      "id": "auto-087fce7c5d454de8",
-      "title": "Ajuda à educação total — USAID → Ruanda"
-    },
-    {
-      "id": "auto-0ccfe4628b7c9c42",
-      "title": "Ajuda à educação total — Bélgica → Níger"
-    },
-    {
-      "id": "auto-1edfe8d7bd4152b6",
-      "title": "Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti"
-    },
-    {
-      "id": "auto-56e3609456e44d84",
-      "title": "Ajuda à educação total — Itália → Senegal"
-    },
-    {
-      "id": "auto-73093f11060b777b",
-      "title": "Ajuda à educação total — Japão → Zâmbia"
-    },
-    {
-      "id": "auto-7771ef79afc1b381",
-      "title": "Ajuda à educação total — DFID → Moçambique"
-    },
-    {
-      "id": "auto-ea14b7f0e952949e",
-      "title": "Ajuda à educação total — JICA → Camarões"
-    },
-    {
-      "id": "auto-1a27d3987d083d89",
-      "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger"
-    },
-    {
-      "id": "auto-278dad338efb2f32",
-      "title": "Ajuda à educação total — UNICEF → Camarões"
-    },
-    {
-      "id": "auto-a3a1c19bb11cf1b4",
-      "title": "Ajuda à educação total — Países Baixos → Zâmbia"
-    },
-    {
-      "id": "auto-c328f40b553c2d78",
-      "title": "Ajuda à educação total — Banco Mundial → Ruanda"
-    },
-    {
-      "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
-      "title": "Access to electricity (% of total population)"
-    },
-    {
-      "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
-      "title": "População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)"
-    },
-    {
-      "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
-      "title": "População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005)"
-    },
-    {
-      "id": "auto-03fca8f1a52ccc2c",
-      "title": "Lacuna de pobreza rural — linha histórica de US$ 1,90/dia"
-    },
-    {
-      "id": "auto-8990e7e2ac0791cd",
-      "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia"
-    },
-    {
-      "id": "auto-4d83faf28056465e",
-      "title": "Lacuna de pobreza rural — linha de US$ 4/dia"
-    },
-    {
-      "id": "auto-a6596747da814fd4",
-      "title": "Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau"
-    },
-    {
-      "id": "auto-b4be84e3a3764133",
-      "title": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia"
-    },
-    {
-      "id": "auto-b8d3bab2521df184",
-      "title": "Ajuda à educação básica — Comissão Europeia → Geórgia"
-    },
-    {
-      "id": "auto-bedd754bc8114b92",
-      "title": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos"
-    },
-    {
-      "id": "auto-758fcffd91512d00",
-      "title": "Lacuna de pobreza — linha histórica de US$ 4/dia"
-    },
-    {
-      "id": "auto-d0a797af962f89ce",
-      "title": "População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — USAID → Ruanda; Ajuda à educação total — Bélgica → Níger; Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti; Ajuda à educação total — Itália → Senegal; Ajuda à educação total — Japão → Zâmbia; Ajuda à educação total — DFID → Moçambique; Ajuda à educação total — JICA → Camarões; Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger; Ajuda à educação total — UNICEF → Camarões; Ajuda à educação total — Países Baixos → Zâmbia; Ajuda à educação total — Banco Mundial → Ruanda; Access to electricity (% of total population); População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005); População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005); Lacuna de pobreza rural — linha histórica de US$ 1,90/dia; Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia; Lacuna de pobreza rural — linha de US$ 4/dia; Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau; Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia; Ajuda à educação básica — Comissão Europeia → Geórgia; Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos; Lacuna de pobreza — linha histórica de US$ 4/dia; População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)."
-},
-{
-  "date": "2026-12-11",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-11",
-  "items": [
-    {
-      "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
-      "title": "SpiderFoot"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SpiderFoot."
-},
-{
-  "date": "2026-12-11",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-11",
-  "items": [
-    {
-      "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
-      "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South."
-},
-{
-  "date": "2026-12-11",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-11",
-  "items": [
-    {
-      "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
-      "title": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan."
-},
-{
-  "date": "2026-12-11",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-11",
-  "items": [
-    {
-      "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
-      "title": "NCS Award for Best Commentary"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: NCS Award for Best Commentary."
-},
-{
-  "date": "2026-12-11",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-11",
-  "items": [
-
-
-    {
-      "id": "auto-12166c30cc062af8",
-      "title": "Ajuda à educação — UNICEF · Cambodia"
-    },
-    {
-      "id": "auto-865cae798f80d9bb",
-      "title": "Ajuda à educação — New Zealand · Afghanistan"
-    },
-    {
-      "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
-      "title": "Atlas da Notícia — veículos on-line verificados"
-    }
-  ],
-  "detail": "Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
-},
-{
-  "date": "2026-12-10",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-10",
-  "items": [
-    {
-      "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
-      "title": "Bolsa JAWS 2027 de Jornalismo de Saúde"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Bolsa JAWS 2027 de Jornalismo de Saúde."
-},
-{
-  "date": "2026-12-10",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-10",
-  "items": [
-    {
-      "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
-      "title": "Iron Viz 2027 — classificatória do Tableau"
-    },
-    {
-      "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
-      "title": "Alicia C. Shepard Legacy Fellowship"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Iron Viz 2027 — classificatória do Tableau; Alicia C. Shepard Legacy Fellowship."
-},
-{
-  "date": "2026-12-10",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-10",
-  "items": [
-    {
-      "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
-      "title": "Ajuda à educação — UNICEF · Geórgia"
-    },
-    {
-      "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
-      "title": "Ajuda à educação — KfW · Guiné"
-    },
-    {
-      "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
-      "title": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique"
-    },
-    {
-      "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
-      "title": "Ajuda à educação — Parceria Global para a Educação · Malawi"
-    },
-    {
-      "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
-      "title": "Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau"
-    },
-    {
-      "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
-      "title": "Ajuda à educação — JICA · Malawi"
-    },
-    {
-      "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
-      "title": "Ajuda à educação — Países Baixos · Burkina Faso"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — KfW · Guiné; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau; Ajuda à educação — JICA · Malawi; Ajuda à educação — Países Baixos · Burkina Faso."
-},
-{
-  "date": "2026-12-10",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-10",
-  "items": [
-    {
-      "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
-      "title": "Ajuda à educação — JICA · Laos"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — JICA · Laos."
-},
-{
-  "date": "2026-12-09",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "auto-0dd712861ed75c7a",
-      "title": "SEJ Awards: FAQs"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SEJ Awards: FAQs."
-},
-{
-  "date": "2026-12-09",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "4bcacca6f73e6a833e292349549232d3b05b1852522805b8c7c2c8903abc8527",
-      "title": "Poverty Headcount ($2.50 a day)-Rural"
-    },
-    {
-      "id": "77444ec999cfcabda28f5ae06facbe6d100445485b0f6a1c45f30fa0ad088f19",
-      "title": "Poverty Severity ($1.90 a day)"
-    },
-    {
-      "id": "1265954bca9fc4c657da4a7f3c26f9379b2864e3e754a87c76d8c00eb974757a",
-      "title": "International aid disbursed to total education, USAID to Ethiopia (USD million)"
-    },
-    {
-      "id": "21071e997cdb1cb47933a1599adcfc72a1b991b949ade3df171393db6d24d39d",
-      "title": "International aid disbursed to total education, World Bank to Cameroun (USD million)"
-    },
-    {
-      "id": "28cced212c95108ede214371df4d01d66a224cc236957a29257c97b59751f958",
-      "title": "International aid disbursed to total education, World Bank to Mozambique (USD million)"
-    },
-    {
-      "id": "2b93dd9d7697149223d687899b569322e17420a576f0227df14ec49d43282a0a",
-      "title": "International aid disbursed to total education, UNICEF to Ethiopia (USD million)"
-    },
-    {
-      "id": "2c98a5c753b781b6be83fba728772a9f993e7c182442bce470e7e18c0123baea",
-      "title": "International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million)"
-    },
-    {
-      "id": "2fa105f91a9ed2f05c6d7b8a9c1b6443cfd26eefc6ff0e6ec694cbab5a8d20ed",
-      "title": "International aid disbursed to total education, Netherlands to Ethiopia (USD million)"
-    },
-    {
-      "id": "4973f90c6e7e4a3b6054634be050d5f26ccb1de831300c720f55aec27c999961",
-      "title": "International aid disbursed to total education, UNICEF to Mozambique (USD million)"
-    },
-    {
-      "id": "5289d5b81ab0c1d37a35047a36025aac7673dc3e02e80482e2bbb9435864c505",
-      "title": "International aid disbursed to total education, AusAID to Laos (USD million)"
-    },
-    {
-      "id": "55cec0eacf06daa76cd218e9ec5366b7423b24c9cf0a9ef48c0ea8f943cfd213",
-      "title": "International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million)"
-    },
-    {
-      "id": "660eee876fae832868b0872cbcf24febd01a7905ea4777d137c61a92b6ba15f0",
-      "title": "International aid disbursed to total education, AFD to Burkina Faso (USD million)"
-    },
-    {
-      "id": "691e69db9cc912dd75dbac3fe9b73c3ddbf971bdbe35c62a804ed0df39637300",
-      "title": "International aid disbursed to total education, USAID to Mozambique (USD million)"
-    },
-    {
-      "id": "6a75a8e51bd626a60da9b92e05395ff52320d99ecec42b99016f817adac9cdd0",
-      "title": "International aid disbursed to total education, USAID to Liberia (USD million)"
-    },
-    {
-      "id": "73f222ef40d2d30e0d9e3d70a07cd64c961f4d44e68be12a92d4aa67a1e9ca12",
-      "title": "International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million)"
-    },
-    {
-      "id": "798d7f97f2ba5392a58815606e67f952a0df30c85f20fbd0bd55e20839ed0574",
-      "title": "International aid disbursed to total education, Sida to Ethiopia (USD million)"
-    },
-    {
-      "id": "8a60ebf618072d95e9d84d521c027d6b1d8e0958092d2af292aaffc44e989804",
-      "title": "International aid disbursed to total education, World Bank to Ethiopia (USD million)"
-    },
-    {
-      "id": "2ef84124db1b6ecc8f4b5887cf83901a84fa00e0bd16b84605efad3e42e9ea2f",
-      "title": "International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million)"
-    },
-    {
-      "id": "3fed4a37e43fe3dbd950e0d4f35b3bd73b6669fabe2601e981fac1d12a60acb2",
-      "title": "International aid disbursed to total education, Switzerland to Burkina Faso (USD million)"
-    },
-    {
-      "id": "c3e6a0f40898ba448c82d7e138a4b291f426d7755d4a9bbe4d51d11c6fe3170e",
-      "title": "International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million)"
-    },
-    {
-      "id": "d664ac5e8942d6d34839644d323cabff8866bacab52c2ac02575da4a33655ca3",
-      "title": "International aid disbursed to total education, European Commission to Tajikistan (USD million)"
-    },
-    {
-      "id": "da03391bc364b4e50e989b9491020f458c6248cc06f5fceccec6191463b419f6",
-      "title": "International aid disbursed to total education, Japan to Cambodia (USD million)"
-    },
-    {
-      "id": "e15a2cb9a7996ee053f823708a20f4632a0652e9b9b5adf0ef15cdc72ae528a5",
-      "title": "International aid disbursed to total education, Flanders to Mozambique (USD million)"
-    },
-    {
-      "id": "ea6d09ffcfcb7863262f6c9088eaf449b7c9c9d41109dfcb208d214e3f53e394",
-      "title": "International aid to total education executed by JICA in Madagascar (USD million)"
-    },
-    {
-      "id": "f244bcc079257f56bda820c0adf21adbf946de2b68a6efa1e9330cb6997e24ad",
-      "title": "International aid disbursed to total education, UNESCO to Cameroun (USD million)"
-    },
-    {
-      "id": "f759991a4539826878a3d9bbbcc80fc9623b79374a5ca0ab334ea84b4c32afb9",
-      "title": "International aid disbursed to total education, FSD to Côte d'Ivoire (USD million)"
-    },
-    {
-      "id": "00e60c7758eecb76cb6b92ec223ef0a51d04d26acc5d248d442bb26d53dd71d9",
-      "title": "International aid to total education executed by UNESCO in Madagascar (USD million)"
-    },
-    {
-      "id": "0471479fed04921d84d43f40373fb4c4bd71e23ed7e0d215ae3dcecc7166c303",
-      "title": "International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million)"
-    },
-    {
-      "id": "0bc4d441f6bd6ad580d34df4e8095b6e7d66ac150a942e0621b5f31f2227038a",
-      "title": "International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million)"
-    },
-    {
-      "id": "1d148c0454d80b9c8ad847e08b24f060a082874365bee7b827e53128e2c16e2b",
-      "title": "International aid disbursed to total education, UNICEF to Guinea (USD million)"
-    },
-    {
-      "id": "355d76da8a64da05d5778ab1b491c320640ba5ad8a724ed152818390b26ceb58",
-      "title": "International aid disbursed to total education, KfW to Malawi (USD million)"
-    },
-    {
-      "id": "3eb07f614562bc56ecb90d2f5ae0f47680af28db3b563f9883167dd8d9755dd4",
-      "title": "International aid disbursed to total education, USAID to Côte d'Ivoire (USD million)"
-    },
-    {
-      "id": "41b84e3f88b7ed92534014834544f8e31844b8824808e7342a0808f63c09080b",
-      "title": "International aid disbursed to total education, World Bank to Djibouti (USD million)"
-    },
-    {
-      "id": "44aee4141a889e462545c15ad32c84324c9c1e5b27ac405a59009882a5fc0a7e",
-      "title": "International aid disbursed to total education, European Commission to Burkina Faso (USD million)"
-    },
-    {
-      "id": "788394e613c169c9f150824e675195e135bff017f80d609fee3d235ba809f565",
-      "title": "International aid disbursed to total education, UNICEF to Burkina Faso (USD million)"
-    },
-    {
-      "id": "7daffb0b67b3c1d946d34393ec00d4a5274d4c40090a57adb8a563f357710dee",
-      "title": "International aid disbursed to total education, GPE to Mozambique (USD million)"
-    },
-    {
-      "id": "810777bd4c5b58ae5592f0de5905d54ce81bd0b799f065ce20d58c54aa136e27",
-      "title": "International aid disbursed to total education, UNESCO to Cambodia (USD million)"
-    },
-    {
-      "id": "8bb6e9e73abe1721f73e71aee0da275512f38ad14290266fd7633128711d6183",
-      "title": "International aid disbursed to total education, Netherlands to Afghanistan (USD million)"
-    },
-    {
-      "id": "90654ad21194f1267add57325a5c5a0a43e8d9c37923fb4688f73c236ba2ff7f",
-      "title": "International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million)"
-    },
-    {
-      "id": "auto-9be519274d37ec6e",
-      "title": "International aid disbursed to total education, JICA to Afghanistan (USD million)"
-    },
-    {
-      "id": "auto-c36d3558ef3bce6b",
-      "title": "International aid disbursed to total education, UNESCO to Laos (USD million)"
-    },
-    {
-      "id": "auto-d1cd24cbc2f21d34",
-      "title": "International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million)"
-    },
-    {
-      "id": "auto-02e895bd471bd5d7",
-      "title": "International aid disbursed to total education, DANIDA to Afghanistan (USD million)"
-    },
-    {
-      "id": "auto-097c804e9fb3b663",
-      "title": "Vulnerable ($4-10 a day) Headcount"
-    },
-    {
-      "id": "auto-14781539f3dd5f97",
-      "title": "International aid disbursed to total education, CIDA to Malawi (USD million)"
-    },
-    {
-      "id": "auto-14d304c6894bd0aa",
-      "title": "International aid disbursed to total education, France to Afghanistan (USD million)"
-    },
-    {
-      "id": "auto-177e49e413fca7dc",
-      "title": "Poverty Headcount ($4 a day)"
-    },
-    {
-      "id": "auto-1e537e478e9f2748",
-      "title": "Poverty Severity ($4 a day)"
-    },
-    {
-      "id": "auto-4eba945084a27d3b",
-      "title": "Poverty Headcount ($4 a day)-Rural"
-    },
-    {
-      "id": "auto-6dad12369b188654",
-      "title": "International aid disbursed to total education, World Bank to Kyrgyzstan (USD million)"
-    },
-    {
-      "id": "auto-6ddda12735eb314a",
-      "title": "International aid to total education executed by ILO in Madagascar (USD million)"
-    },
-    {
-      "id": "auto-7789783b80ee542f",
-      "title": "International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million)"
-    },
-    {
-      "id": "auto-77c8f0f89b881218",
-      "title": "International aid disbursed to total education, AfDB to Djibouti (USD million)"
-    },
-    {
-      "id": "auto-77d1c75abc2c7c53",
-      "title": "International aid disbursed to total education, European Commission to Laos (USD million)"
-    },
-    {
-      "id": "auto-7ec944b0ff90dc27",
-      "title": "Official Moderate Poverty Rate-National"
-    },
-    {
-      "id": "auto-8bf0d513f4e54f34",
-      "title": "International aid disbursed to total education, GIZ to Kyrgyzstan (USD million)"
-    },
-    {
-      "id": "auto-94f40904e9554cb0",
-      "title": "Poverty Severity ($2.50 a day)"
-    },
-    {
-      "id": "auto-96bb3ec7d9dcc6a4",
-      "title": "Poverty Headcount ($2.50 a day)"
-    },
-    {
-      "id": "auto-998f1861ac36fc98",
-      "title": "International aid disbursed to total education, JICA to Djibouti (USD million)"
-    },
-    {
-      "id": "auto-a195385e79aa2c91",
-      "title": "International aid disbursed to total education, World Bank to Guinea (USD million)"
-    },
-    {
-      "id": "auto-a22eb4dd8bb28b3f",
-      "title": "International aid disbursed to total education, DVV international to Ethiopia (USD million)"
-    },
-    {
-      "id": "auto-a9412447f6c86300",
-      "title": "International aid disbursed to total education, World Bank to Moldova (USD million)"
-    },
-    {
-      "id": "auto-b13636df9f5eab02",
-      "title": "International aid disbursed to total education, BEI to Albania (USD million)"
-    },
-    {
-      "id": "auto-b2d1bfbf8daed648",
-      "title": "International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million)"
-    },
-    {
-      "id": "auto-b4ba6324643d0da3",
-      "title": "International aid disbursed to total education, DFID to Ethiopia (USD million)"
-    },
-    {
-      "id": "auto-b9d234f6073ebbba",
-      "title": "International aid disbursed to total education, IsDB to Mauritania (USD million)"
-    },
-    {
-      "id": "auto-bbcc816afa5168fd",
-      "title": "International aid disbursed to total education, Denmark to Burkina Faso (USD million)"
-    },
-    {
-      "id": "auto-bed673f3c3698b36",
-      "title": "Poverty Gap ($2.50 a day)"
-    },
-    {
-      "id": "auto-bfe2bd52548e46e0",
-      "title": "International aid disbursed to total education, Belgium to Cambodia (USD million)"
-    },
-    {
-      "id": "auto-c4b0f142a8e858eb",
-      "title": "International aid disbursed to total education, USAID to Georgia (USD million)"
-    },
-    {
-      "id": "auto-c7a0201fceb92336",
-      "title": "International aid disbursed to total education, CEIB to Albania (USD million)"
-    },
-    {
-      "id": "auto-d409e00ba5027e9e",
-      "title": "International aid disbursed to total education, WFP to Ethiopia (USD million)"
-    },
-    {
-      "id": "auto-d7d82b95727817e8",
-      "title": "International aid disbursed to total education, World Bank to Liberia (USD million)"
-    },
-    {
-      "id": "auto-da5d7604a9ceb3e9",
-      "title": "International aid disbursed to total education, European Commission to Guinea Bissau (USD million)"
-    },
-    {
-      "id": "auto-e20762c5517a4bbd",
-      "title": "International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million)"
-    },
-    {
-      "id": "auto-f7186792c86b6325",
-      "title": "International aid disbursed to total education, Spain to Mozambique (USD million)"
-    },
-    {
-      "id": "auto-fa29ccc6c37d3fba",
-      "title": "International aid disbursed to total education, FSD to Djibouti (USD million)"
-    },
-    {
-      "id": "auto-ffeba8d2c67c5e33",
-      "title": "Poverty Gap ($1.90 a day)"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Poverty Headcount ($2.50 a day)-Rural; Poverty Severity ($1.90 a day); International aid disbursed to total education, USAID to Ethiopia (USD million); International aid disbursed to total education, World Bank to Cameroun (USD million); International aid disbursed to total education, World Bank to Mozambique (USD million); International aid disbursed to total education, UNICEF to Ethiopia (USD million); International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million); International aid disbursed to total education, Netherlands to Ethiopia (USD million); International aid disbursed to total education, UNICEF to Mozambique (USD million); International aid disbursed to total education, AusAID to Laos (USD million); International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million); International aid disbursed to total education, AFD to Burkina Faso (USD million); International aid disbursed to total education, USAID to Mozambique (USD million); International aid disbursed to total education, USAID to Liberia (USD million); International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million); International aid disbursed to total education, Sida to Ethiopia (USD million); International aid disbursed to total education, World Bank to Ethiopia (USD million); International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million); International aid disbursed to total education, Switzerland to Burkina Faso (USD million); International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million); International aid disbursed to total education, European Commission to Tajikistan (USD million); International aid disbursed to total education, Japan to Cambodia (USD million); International aid disbursed to total education, Flanders to Mozambique (USD million); International aid to total education executed by JICA in Madagascar (USD million); International aid disbursed to total education, UNESCO to Cameroun (USD million); International aid disbursed to total education, FSD to Côte d'Ivoire (USD million); International aid to total education executed by UNESCO in Madagascar (USD million); International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million); International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million); International aid disbursed to total education, UNICEF to Guinea (USD million); International aid disbursed to total education, KfW to Malawi (USD million); International aid disbursed to total education, USAID to Côte d'Ivoire (USD million); International aid disbursed to total education, World Bank to Djibouti (USD million); International aid disbursed to total education, European Commission to Burkina Faso (USD million); International aid disbursed to total education, UNICEF to Burkina Faso (USD million); International aid disbursed to total education, GPE to Mozambique (USD million); International aid disbursed to total education, UNESCO to Cambodia (USD million); International aid disbursed to total education, Netherlands to Afghanistan (USD million); International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million); International aid disbursed to total education, JICA to Afghanistan (USD million); International aid disbursed to total education, UNESCO to Laos (USD million); International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million); International aid disbursed to total education, DANIDA to Afghanistan (USD million); Vulnerable ($4-10 a day) Headcount; International aid disbursed to total education, CIDA to Malawi (USD million); International aid disbursed to total education, France to Afghanistan (USD million); Poverty Headcount ($4 a day); Poverty Severity ($4 a day); Poverty Headcount ($4 a day)-Rural; International aid disbursed to total education, World Bank to Kyrgyzstan (USD million); International aid to total education executed by ILO in Madagascar (USD million); International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million); International aid disbursed to total education, AfDB to Djibouti (USD million); International aid disbursed to total education, European Commission to Laos (USD million); Official Moderate Poverty Rate-National; International aid disbursed to total education, GIZ to Kyrgyzstan (USD million); Poverty Severity ($2.50 a day); Poverty Headcount ($2.50 a day); International aid disbursed to total education, JICA to Djibouti (USD million); International aid disbursed to total education, World Bank to Guinea (USD million); International aid disbursed to total education, DVV international to Ethiopia (USD million); International aid disbursed to total education, World Bank to Moldova (USD million); International aid disbursed to total education, BEI to Albania (USD million); International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million); International aid disbursed to total education, DFID to Ethiopia (USD million); International aid disbursed to total education, IsDB to Mauritania (USD million); International aid disbursed to total education, Denmark to Burkina Faso (USD million); Poverty Gap ($2.50 a day); International aid disbursed to total education, Belgium to Cambodia (USD million); International aid disbursed to total education, USAID to Georgia (USD million); International aid disbursed to total education, CEIB to Albania (USD million); International aid disbursed to total education, WFP to Ethiopia (USD million); International aid disbursed to total education, World Bank to Liberia (USD million); International aid disbursed to total education, European Commission to Guinea Bissau (USD million); International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million); International aid disbursed to total education, Spain to Mozambique (USD million); International aid disbursed to total education, FSD to Djibouti (USD million); Poverty Gap ($1.90 a day)."
-},
-{
-  "date": "2026-12-09",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
-      "title": "BikeNetKit"
-    }
-  ],
-  "detail": "Ferramenta aprovada individualmente com documentação oficial e evidência editorial: BikeNetKit."
-},
-{
-  "date": "2026-12-09",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "auto-2b6f9c2f163470ff",
-      "title": "Descobertas científicas com IA — AI Science Tracker"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Descobertas científicas com IA — AI Science Tracker."
-},
-{
-  "date": "2026-12-09",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
-      "title": "Ajuda do UNICEF à educação"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação."
-},
-{
-  "date": "2026-12-09",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
-      "title": "Sustainable Media for Democracy (SM4D)"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Sustainable Media for Democracy (SM4D)."
-},
-{
-  "date": "2026-12-09",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
-      "title": "Ajuda à educação em Camboja — Parceria Global para a Educação"
-    },
-    {
-      "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
-      "title": "Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento"
-    },
-    {
-      "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
-      "title": "Ajuda à educação em Camarões — AFD e Embaixada da França"
-    },
-    {
-      "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
-      "title": "Ajuda à educação em Madagascar — AFD e Embaixada da França"
-    },
-    {
-      "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
-      "title": "Ajuda à educação em Maláui — DFID do Reino Unido"
-    },
-    {
-      "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
-      "title": "Ajuda à educação em Guiné — Parceria Global para a Educação"
-    },
-    {
-      "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
-      "title": "Ajuda à educação em Afeganistão — Alemanha"
-    },
-    {
-      "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
-      "title": "Ajuda à educação em Geórgia — Banco Mundial"
-    },
-    {
-      "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
-      "title": "Ajuda à educação em Camboja — Comissão Europeia"
-    },
-    {
-      "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
-      "title": "Ajuda à educação em Mauritânia — Cooperação Espanhola"
-    },
-    {
-      "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
-      "title": "Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação em Camboja — Parceria Global para a Educação; Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento; Ajuda à educação em Camarões — AFD e Embaixada da França; Ajuda à educação em Madagascar — AFD e Embaixada da França; Ajuda à educação em Maláui — DFID do Reino Unido; Ajuda à educação em Guiné — Parceria Global para a Educação; Ajuda à educação em Afeganistão — Alemanha; Ajuda à educação em Geórgia — Banco Mundial; Ajuda à educação em Camboja — Comissão Europeia; Ajuda à educação em Mauritânia — Cooperação Espanhola; Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento."
-},
-{
-  "date": "2026-12-09",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-09",
-  "items": [
-    {
-      "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
-      "title": "DNSlytics"
-    },
-    {
-      "id": "auto-1533fbcba72b54d5",
-      "title": "MW Geofind — Channel Search"
-    }
-  ],
-  "detail": "Registros aprovados individualmente: DNSlytics e MW Geofind. Correção de 9/12: removemos a ficha How the UK public data tools work, que descrevia quatro produtos em uma página de documentação, e atualizamos os nomes e a descrição das ferramentas mantidas."
-},
-{
-  "date": "2026-12-08",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-08",
-  "items": [
-    {
-      "id": "auto-c16c21f90bf1589c",
-      "title": "The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK."
-},
-{
-  "date": "2026-12-08",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-08",
-  "items": [
-    {
-      "id": "auto-7f7d6e8f4b9df18b",
-      "title": "Documentation"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Documentation."
-},
-{
-  "date": "2026-12-08",
-  "type": "dados",
-  "title": "Publicação editorial verificada — 2026-12-08",
-  "items": [
-    {
-      "id": "auto-379648694a727739",
-      "title": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations."
-},
-{
-  "date": "2026-12-08",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-08",
-  "items": [
-    {
-      "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
-      "title": "spaCy · Industrial-strength Natural Language Processing in Python"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: spaCy · Industrial-strength Natural Language Processing in Python."
-},
+  {
+    "date": "2026-12-13",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-13",
+    "items": [
+      {
+        "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
+        "title": "Kamaran Awards 2026 — fotojornalismo"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Kamaran Awards 2026 — fotojornalismo."
+  },
+  {
+    "date": "2026-12-13",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-13",
+    "items": [
+      {
+        "id": "4c990d4d2888f591a07146464ab3020aa9b2f12367a53027a862043f1e3c94ca",
+        "title": "Ajuda à educação total — GIZ → Malawi"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — GIZ → Malawi."
+  },
+  {
+    "date": "2026-12-13",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-13",
+    "items": [
+      {
+        "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
+        "title": "Google Play Store Reviews Scraper API"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google Play Store Reviews Scraper API."
+  },
+  {
+    "date": "2026-12-13",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-13",
+    "items": [
+      {
+        "id": "5c322f3a21e714d113487666ac6980363c58e977ca61c54ffcfe61cb6c6148dd",
+        "title": "Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011)"
+      },
+      {
+        "id": "b2d5d2b985133ba7dbe109fd4dfe6d70350845e971dbcb9a72eff8f4cb5a1493",
+        "title": "Severidade da pobreza rural — linha histórica de US$ 1,90/dia"
+      },
+      {
+        "id": "c4fdd93965d462c8de196fb271d9dd78087a3464c1e552aee8cdc4f797c2ab62",
+        "title": "Lacuna de pobreza rural — linha de US$ 2,50/dia"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pobreza extrema rural — menos de US$ 1,90/dia (PPP 2011); Severidade da pobreza rural — linha histórica de US$ 1,90/dia; Lacuna de pobreza rural — linha de US$ 2,50/dia."
+  },
+  {
+    "date": "2026-12-12",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-12",
+    "items": [
+      {
+        "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
+        "title": "London Transport Data Platform"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: London Transport Data Platform."
+  },
+  {
+    "date": "2026-12-12",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-12",
+    "items": [
+      {
+        "id": "auto-ef615deea382fafb",
+        "title": "Retraction Watch Research Accountability Reporting Fellowship"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Retraction Watch Research Accountability Reporting Fellowship."
+  },
+  {
+    "date": "2026-12-12",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-12",
+    "items": [
+      {
+        "id": "auto-7e79d74a769c4eba",
+        "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa"
+      },
+      {
+        "id": "auto-eb7c3022db4e1663",
+        "title": "Crescimento da renda dos 40% de menor renda — 2004–2009"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Serra Leoa; Crescimento da renda dos 40% de menor renda — 2004–2009."
+  },
+  {
+    "date": "2026-12-12",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-12",
+    "items": [
+      {
+        "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
+        "title": "The Michael Elliott Award for Excellence in African Storytelling"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Michael Elliott Award for Excellence in African Storytelling."
+  },
+  {
+    "date": "2026-12-12",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-12",
+    "items": [
+      {
+        "id": "auto-087fce7c5d454de8",
+        "title": "Ajuda à educação total — USAID → Ruanda"
+      },
+      {
+        "id": "auto-0ccfe4628b7c9c42",
+        "title": "Ajuda à educação total — Bélgica → Níger"
+      },
+      {
+        "id": "auto-1edfe8d7bd4152b6",
+        "title": "Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti"
+      },
+      {
+        "id": "auto-56e3609456e44d84",
+        "title": "Ajuda à educação total — Itália → Senegal"
+      },
+      {
+        "id": "auto-73093f11060b777b",
+        "title": "Ajuda à educação total — Japão → Zâmbia"
+      },
+      {
+        "id": "auto-7771ef79afc1b381",
+        "title": "Ajuda à educação total — DFID → Moçambique"
+      },
+      {
+        "id": "auto-ea14b7f0e952949e",
+        "title": "Ajuda à educação total — JICA → Camarões"
+      },
+      {
+        "id": "auto-1a27d3987d083d89",
+        "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger"
+      },
+      {
+        "id": "auto-278dad338efb2f32",
+        "title": "Ajuda à educação total — UNICEF → Camarões"
+      },
+      {
+        "id": "auto-a3a1c19bb11cf1b4",
+        "title": "Ajuda à educação total — Países Baixos → Zâmbia"
+      },
+      {
+        "id": "auto-c328f40b553c2d78",
+        "title": "Ajuda à educação total — Banco Mundial → Ruanda"
+      },
+      {
+        "id": "17e16590641d28f6c91700e6b5b1a266eef86cf82194261b66dd0435a7de413b",
+        "title": "Access to electricity (% of total population)"
+      },
+      {
+        "id": "55735d815ef8a82d8c8202fb81437b1661b05138d6e280e4b31a8530f89f1288",
+        "title": "População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)"
+      },
+      {
+        "id": "882159be2aed067fbb213786102bfc8b3459375a01a16cc3e4f11df515c86bce",
+        "title": "População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005)"
+      },
+      {
+        "id": "auto-03fca8f1a52ccc2c",
+        "title": "Lacuna de pobreza rural — linha histórica de US$ 1,90/dia"
+      },
+      {
+        "id": "auto-8990e7e2ac0791cd",
+        "title": "Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia"
+      },
+      {
+        "id": "auto-4d83faf28056465e",
+        "title": "Lacuna de pobreza rural — linha de US$ 4/dia"
+      },
+      {
+        "id": "auto-a6596747da814fd4",
+        "title": "Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau"
+      },
+      {
+        "id": "auto-b4be84e3a3764133",
+        "title": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia"
+      },
+      {
+        "id": "auto-b8d3bab2521df184",
+        "title": "Ajuda à educação básica — Comissão Europeia → Geórgia"
+      },
+      {
+        "id": "auto-bedd754bc8114b92",
+        "title": "Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos"
+      },
+      {
+        "id": "auto-758fcffd91512d00",
+        "title": "Lacuna de pobreza — linha histórica de US$ 4/dia"
+      },
+      {
+        "id": "auto-d0a797af962f89ce",
+        "title": "População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação total — USAID → Ruanda; Ajuda à educação total — Bélgica → Níger; Ajuda à educação total — Banco Islâmico de Desenvolvimento (IsDB) → Djibuti; Ajuda à educação total — Itália → Senegal; Ajuda à educação total — Japão → Zâmbia; Ajuda à educação total — DFID → Moçambique; Ajuda à educação total — JICA → Camarões; Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Níger; Ajuda à educação total — UNICEF → Camarões; Ajuda à educação total — Países Baixos → Zâmbia; Ajuda à educação total — Banco Mundial → Ruanda; Access to electricity (% of total population); População rural na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005); População rural vulnerável — faixa de US$ 4 a US$ 10/dia (PPP 2005); Lacuna de pobreza rural — linha histórica de US$ 1,90/dia; Ajuda à educação total — Programa Mundial de Alimentos (WFP) → Mauritânia; Lacuna de pobreza rural — linha de US$ 4/dia; Ajuda à educação básica — ADPP (União Europeia) → Guiné-Bissau; Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Etiópia; Ajuda à educação básica — Comissão Europeia → Geórgia; Ajuda à educação básica — Banco Asiático de Desenvolvimento (ADB) → Laos; Lacuna de pobreza — linha histórica de US$ 4/dia; População na faixa de renda de US$ 10 a US$ 50/dia (PPP 2005)."
+  },
+  {
+    "date": "2026-12-11",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-11",
+    "items": [
+      {
+        "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
+        "title": "SpiderFoot"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SpiderFoot."
+  },
+  {
+    "date": "2026-12-11",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-11",
+    "items": [
+      {
+        "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
+        "title": "GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South."
+  },
+  {
+    "date": "2026-12-11",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-11",
+    "items": [
+      {
+        "id": "43ecd0d7d84a894f201946d42226a9efbd2ff2411edc7e1f4d08c6c5c550512f",
+        "title": "Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan."
+  },
+  {
+    "date": "2026-12-11",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-11",
+    "items": [
+      {
+        "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
+        "title": "NCS Award for Best Commentary"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: NCS Award for Best Commentary."
+  },
+  {
+    "date": "2026-12-11",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-11",
+    "items": [
+      {
+        "id": "auto-12166c30cc062af8",
+        "title": "Ajuda à educação — UNICEF · Cambodia"
+      },
+      {
+        "id": "auto-865cae798f80d9bb",
+        "title": "Ajuda à educação — New Zealand · Afghanistan"
+      },
+      {
+        "id": "1eac061ec7f98db126108f6d686d3c4537f370dfd7807e47c0a276875b2fa118",
+        "title": "Atlas da Notícia — veículos on-line verificados"
+      }
+    ],
+    "detail": "Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-10",
+    "items": [
+      {
+        "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
+        "title": "Bolsa JAWS 2027 de Jornalismo de Saúde"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Bolsa JAWS 2027 de Jornalismo de Saúde."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-10",
+    "items": [
+      {
+        "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
+        "title": "Iron Viz 2027 — classificatória do Tableau"
+      },
+      {
+        "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
+        "title": "Alicia C. Shepard Legacy Fellowship"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Iron Viz 2027 — classificatória do Tableau; Alicia C. Shepard Legacy Fellowship."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-10",
+    "items": [
+      {
+        "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
+        "title": "Ajuda à educação — UNICEF · Geórgia"
+      },
+      {
+        "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
+        "title": "Ajuda à educação — KfW · Guiné"
+      },
+      {
+        "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
+        "title": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique"
+      },
+      {
+        "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
+        "title": "Ajuda à educação — Parceria Global para a Educação · Malawi"
+      },
+      {
+        "id": "e74d80cac84f051ce2fd23120471e4208b59da3b0d9f58a5bd96dc417cafafbe",
+        "title": "Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau"
+      },
+      {
+        "id": "e97c91339cfb0db09293c258fe0fc9b5f1a0dff9042c6c3c0a08878d4ed99e3d",
+        "title": "Ajuda à educação — JICA · Malawi"
+      },
+      {
+        "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
+        "title": "Ajuda à educação — Países Baixos · Burkina Faso"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — KfW · Guiné; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau; Ajuda à educação — JICA · Malawi; Ajuda à educação — Países Baixos · Burkina Faso."
+  },
+  {
+    "date": "2026-12-10",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-10",
+    "items": [
+      {
+        "id": "778bca3f47ce65923d611c606443507e582f16fa55080516b5e6b2975ca8f7b7",
+        "title": "Ajuda à educação — JICA · Laos"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — JICA · Laos."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "auto-0dd712861ed75c7a",
+        "title": "SEJ Awards: FAQs"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SEJ Awards: FAQs."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "4bcacca6f73e6a833e292349549232d3b05b1852522805b8c7c2c8903abc8527",
+        "title": "Poverty Headcount ($2.50 a day)-Rural"
+      },
+      {
+        "id": "77444ec999cfcabda28f5ae06facbe6d100445485b0f6a1c45f30fa0ad088f19",
+        "title": "Poverty Severity ($1.90 a day)"
+      },
+      {
+        "id": "1265954bca9fc4c657da4a7f3c26f9379b2864e3e754a87c76d8c00eb974757a",
+        "title": "International aid disbursed to total education, USAID to Ethiopia (USD million)"
+      },
+      {
+        "id": "21071e997cdb1cb47933a1599adcfc72a1b991b949ade3df171393db6d24d39d",
+        "title": "International aid disbursed to total education, World Bank to Cameroun (USD million)"
+      },
+      {
+        "id": "28cced212c95108ede214371df4d01d66a224cc236957a29257c97b59751f958",
+        "title": "International aid disbursed to total education, World Bank to Mozambique (USD million)"
+      },
+      {
+        "id": "2b93dd9d7697149223d687899b569322e17420a576f0227df14ec49d43282a0a",
+        "title": "International aid disbursed to total education, UNICEF to Ethiopia (USD million)"
+      },
+      {
+        "id": "2c98a5c753b781b6be83fba728772a9f993e7c182442bce470e7e18c0123baea",
+        "title": "International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million)"
+      },
+      {
+        "id": "2fa105f91a9ed2f05c6d7b8a9c1b6443cfd26eefc6ff0e6ec694cbab5a8d20ed",
+        "title": "International aid disbursed to total education, Netherlands to Ethiopia (USD million)"
+      },
+      {
+        "id": "4973f90c6e7e4a3b6054634be050d5f26ccb1de831300c720f55aec27c999961",
+        "title": "International aid disbursed to total education, UNICEF to Mozambique (USD million)"
+      },
+      {
+        "id": "5289d5b81ab0c1d37a35047a36025aac7673dc3e02e80482e2bbb9435864c505",
+        "title": "International aid disbursed to total education, AusAID to Laos (USD million)"
+      },
+      {
+        "id": "55cec0eacf06daa76cd218e9ec5366b7423b24c9cf0a9ef48c0ea8f943cfd213",
+        "title": "International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million)"
+      },
+      {
+        "id": "660eee876fae832868b0872cbcf24febd01a7905ea4777d137c61a92b6ba15f0",
+        "title": "International aid disbursed to total education, AFD to Burkina Faso (USD million)"
+      },
+      {
+        "id": "691e69db9cc912dd75dbac3fe9b73c3ddbf971bdbe35c62a804ed0df39637300",
+        "title": "International aid disbursed to total education, USAID to Mozambique (USD million)"
+      },
+      {
+        "id": "6a75a8e51bd626a60da9b92e05395ff52320d99ecec42b99016f817adac9cdd0",
+        "title": "International aid disbursed to total education, USAID to Liberia (USD million)"
+      },
+      {
+        "id": "73f222ef40d2d30e0d9e3d70a07cd64c961f4d44e68be12a92d4aa67a1e9ca12",
+        "title": "International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million)"
+      },
+      {
+        "id": "798d7f97f2ba5392a58815606e67f952a0df30c85f20fbd0bd55e20839ed0574",
+        "title": "International aid disbursed to total education, Sida to Ethiopia (USD million)"
+      },
+      {
+        "id": "8a60ebf618072d95e9d84d521c027d6b1d8e0958092d2af292aaffc44e989804",
+        "title": "International aid disbursed to total education, World Bank to Ethiopia (USD million)"
+      },
+      {
+        "id": "2ef84124db1b6ecc8f4b5887cf83901a84fa00e0bd16b84605efad3e42e9ea2f",
+        "title": "International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million)"
+      },
+      {
+        "id": "3fed4a37e43fe3dbd950e0d4f35b3bd73b6669fabe2601e981fac1d12a60acb2",
+        "title": "International aid disbursed to total education, Switzerland to Burkina Faso (USD million)"
+      },
+      {
+        "id": "c3e6a0f40898ba448c82d7e138a4b291f426d7755d4a9bbe4d51d11c6fe3170e",
+        "title": "International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million)"
+      },
+      {
+        "id": "d664ac5e8942d6d34839644d323cabff8866bacab52c2ac02575da4a33655ca3",
+        "title": "International aid disbursed to total education, European Commission to Tajikistan (USD million)"
+      },
+      {
+        "id": "da03391bc364b4e50e989b9491020f458c6248cc06f5fceccec6191463b419f6",
+        "title": "International aid disbursed to total education, Japan to Cambodia (USD million)"
+      },
+      {
+        "id": "e15a2cb9a7996ee053f823708a20f4632a0652e9b9b5adf0ef15cdc72ae528a5",
+        "title": "International aid disbursed to total education, Flanders to Mozambique (USD million)"
+      },
+      {
+        "id": "ea6d09ffcfcb7863262f6c9088eaf449b7c9c9d41109dfcb208d214e3f53e394",
+        "title": "International aid to total education executed by JICA in Madagascar (USD million)"
+      },
+      {
+        "id": "f244bcc079257f56bda820c0adf21adbf946de2b68a6efa1e9330cb6997e24ad",
+        "title": "International aid disbursed to total education, UNESCO to Cameroun (USD million)"
+      },
+      {
+        "id": "f759991a4539826878a3d9bbbcc80fc9623b79374a5ca0ab334ea84b4c32afb9",
+        "title": "International aid disbursed to total education, FSD to Côte d'Ivoire (USD million)"
+      },
+      {
+        "id": "00e60c7758eecb76cb6b92ec223ef0a51d04d26acc5d248d442bb26d53dd71d9",
+        "title": "International aid to total education executed by UNESCO in Madagascar (USD million)"
+      },
+      {
+        "id": "0471479fed04921d84d43f40373fb4c4bd71e23ed7e0d215ae3dcecc7166c303",
+        "title": "International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million)"
+      },
+      {
+        "id": "0bc4d441f6bd6ad580d34df4e8095b6e7d66ac150a942e0621b5f31f2227038a",
+        "title": "International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million)"
+      },
+      {
+        "id": "1d148c0454d80b9c8ad847e08b24f060a082874365bee7b827e53128e2c16e2b",
+        "title": "International aid disbursed to total education, UNICEF to Guinea (USD million)"
+      },
+      {
+        "id": "355d76da8a64da05d5778ab1b491c320640ba5ad8a724ed152818390b26ceb58",
+        "title": "International aid disbursed to total education, KfW to Malawi (USD million)"
+      },
+      {
+        "id": "3eb07f614562bc56ecb90d2f5ae0f47680af28db3b563f9883167dd8d9755dd4",
+        "title": "International aid disbursed to total education, USAID to Côte d'Ivoire (USD million)"
+      },
+      {
+        "id": "41b84e3f88b7ed92534014834544f8e31844b8824808e7342a0808f63c09080b",
+        "title": "International aid disbursed to total education, World Bank to Djibouti (USD million)"
+      },
+      {
+        "id": "44aee4141a889e462545c15ad32c84324c9c1e5b27ac405a59009882a5fc0a7e",
+        "title": "International aid disbursed to total education, European Commission to Burkina Faso (USD million)"
+      },
+      {
+        "id": "788394e613c169c9f150824e675195e135bff017f80d609fee3d235ba809f565",
+        "title": "International aid disbursed to total education, UNICEF to Burkina Faso (USD million)"
+      },
+      {
+        "id": "7daffb0b67b3c1d946d34393ec00d4a5274d4c40090a57adb8a563f357710dee",
+        "title": "International aid disbursed to total education, GPE to Mozambique (USD million)"
+      },
+      {
+        "id": "810777bd4c5b58ae5592f0de5905d54ce81bd0b799f065ce20d58c54aa136e27",
+        "title": "International aid disbursed to total education, UNESCO to Cambodia (USD million)"
+      },
+      {
+        "id": "8bb6e9e73abe1721f73e71aee0da275512f38ad14290266fd7633128711d6183",
+        "title": "International aid disbursed to total education, Netherlands to Afghanistan (USD million)"
+      },
+      {
+        "id": "90654ad21194f1267add57325a5c5a0a43e8d9c37923fb4688f73c236ba2ff7f",
+        "title": "International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million)"
+      },
+      {
+        "id": "auto-9be519274d37ec6e",
+        "title": "International aid disbursed to total education, JICA to Afghanistan (USD million)"
+      },
+      {
+        "id": "auto-c36d3558ef3bce6b",
+        "title": "International aid disbursed to total education, UNESCO to Laos (USD million)"
+      },
+      {
+        "id": "auto-d1cd24cbc2f21d34",
+        "title": "International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million)"
+      },
+      {
+        "id": "auto-02e895bd471bd5d7",
+        "title": "International aid disbursed to total education, DANIDA to Afghanistan (USD million)"
+      },
+      {
+        "id": "auto-097c804e9fb3b663",
+        "title": "Vulnerable ($4-10 a day) Headcount"
+      },
+      {
+        "id": "auto-14781539f3dd5f97",
+        "title": "International aid disbursed to total education, CIDA to Malawi (USD million)"
+      },
+      {
+        "id": "auto-14d304c6894bd0aa",
+        "title": "International aid disbursed to total education, France to Afghanistan (USD million)"
+      },
+      {
+        "id": "auto-177e49e413fca7dc",
+        "title": "Poverty Headcount ($4 a day)"
+      },
+      {
+        "id": "auto-1e537e478e9f2748",
+        "title": "Poverty Severity ($4 a day)"
+      },
+      {
+        "id": "auto-4eba945084a27d3b",
+        "title": "Poverty Headcount ($4 a day)-Rural"
+      },
+      {
+        "id": "auto-6dad12369b188654",
+        "title": "International aid disbursed to total education, World Bank to Kyrgyzstan (USD million)"
+      },
+      {
+        "id": "auto-6ddda12735eb314a",
+        "title": "International aid to total education executed by ILO in Madagascar (USD million)"
+      },
+      {
+        "id": "auto-7789783b80ee542f",
+        "title": "International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million)"
+      },
+      {
+        "id": "auto-77c8f0f89b881218",
+        "title": "International aid disbursed to total education, AfDB to Djibouti (USD million)"
+      },
+      {
+        "id": "auto-77d1c75abc2c7c53",
+        "title": "International aid disbursed to total education, European Commission to Laos (USD million)"
+      },
+      {
+        "id": "auto-7ec944b0ff90dc27",
+        "title": "Official Moderate Poverty Rate-National"
+      },
+      {
+        "id": "auto-8bf0d513f4e54f34",
+        "title": "International aid disbursed to total education, GIZ to Kyrgyzstan (USD million)"
+      },
+      {
+        "id": "auto-94f40904e9554cb0",
+        "title": "Poverty Severity ($2.50 a day)"
+      },
+      {
+        "id": "auto-96bb3ec7d9dcc6a4",
+        "title": "Poverty Headcount ($2.50 a day)"
+      },
+      {
+        "id": "auto-998f1861ac36fc98",
+        "title": "International aid disbursed to total education, JICA to Djibouti (USD million)"
+      },
+      {
+        "id": "auto-a195385e79aa2c91",
+        "title": "International aid disbursed to total education, World Bank to Guinea (USD million)"
+      },
+      {
+        "id": "auto-a22eb4dd8bb28b3f",
+        "title": "International aid disbursed to total education, DVV international to Ethiopia (USD million)"
+      },
+      {
+        "id": "auto-a9412447f6c86300",
+        "title": "International aid disbursed to total education, World Bank to Moldova (USD million)"
+      },
+      {
+        "id": "auto-b13636df9f5eab02",
+        "title": "International aid disbursed to total education, BEI to Albania (USD million)"
+      },
+      {
+        "id": "auto-b2d1bfbf8daed648",
+        "title": "International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million)"
+      },
+      {
+        "id": "auto-b4ba6324643d0da3",
+        "title": "International aid disbursed to total education, DFID to Ethiopia (USD million)"
+      },
+      {
+        "id": "auto-b9d234f6073ebbba",
+        "title": "International aid disbursed to total education, IsDB to Mauritania (USD million)"
+      },
+      {
+        "id": "auto-bbcc816afa5168fd",
+        "title": "International aid disbursed to total education, Denmark to Burkina Faso (USD million)"
+      },
+      {
+        "id": "auto-bed673f3c3698b36",
+        "title": "Poverty Gap ($2.50 a day)"
+      },
+      {
+        "id": "auto-bfe2bd52548e46e0",
+        "title": "International aid disbursed to total education, Belgium to Cambodia (USD million)"
+      },
+      {
+        "id": "auto-c4b0f142a8e858eb",
+        "title": "International aid disbursed to total education, USAID to Georgia (USD million)"
+      },
+      {
+        "id": "auto-c7a0201fceb92336",
+        "title": "International aid disbursed to total education, CEIB to Albania (USD million)"
+      },
+      {
+        "id": "auto-d409e00ba5027e9e",
+        "title": "International aid disbursed to total education, WFP to Ethiopia (USD million)"
+      },
+      {
+        "id": "auto-d7d82b95727817e8",
+        "title": "International aid disbursed to total education, World Bank to Liberia (USD million)"
+      },
+      {
+        "id": "auto-da5d7604a9ceb3e9",
+        "title": "International aid disbursed to total education, European Commission to Guinea Bissau (USD million)"
+      },
+      {
+        "id": "auto-e20762c5517a4bbd",
+        "title": "International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million)"
+      },
+      {
+        "id": "auto-f7186792c86b6325",
+        "title": "International aid disbursed to total education, Spain to Mozambique (USD million)"
+      },
+      {
+        "id": "auto-fa29ccc6c37d3fba",
+        "title": "International aid disbursed to total education, FSD to Djibouti (USD million)"
+      },
+      {
+        "id": "auto-ffeba8d2c67c5e33",
+        "title": "Poverty Gap ($1.90 a day)"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Poverty Headcount ($2.50 a day)-Rural; Poverty Severity ($1.90 a day); International aid disbursed to total education, USAID to Ethiopia (USD million); International aid disbursed to total education, World Bank to Cameroun (USD million); International aid disbursed to total education, World Bank to Mozambique (USD million); International aid disbursed to total education, UNICEF to Ethiopia (USD million); International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million); International aid disbursed to total education, Netherlands to Ethiopia (USD million); International aid disbursed to total education, UNICEF to Mozambique (USD million); International aid disbursed to total education, AusAID to Laos (USD million); International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million); International aid disbursed to total education, AFD to Burkina Faso (USD million); International aid disbursed to total education, USAID to Mozambique (USD million); International aid disbursed to total education, USAID to Liberia (USD million); International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million); International aid disbursed to total education, Sida to Ethiopia (USD million); International aid disbursed to total education, World Bank to Ethiopia (USD million); International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million); International aid disbursed to total education, Switzerland to Burkina Faso (USD million); International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million); International aid disbursed to total education, European Commission to Tajikistan (USD million); International aid disbursed to total education, Japan to Cambodia (USD million); International aid disbursed to total education, Flanders to Mozambique (USD million); International aid to total education executed by JICA in Madagascar (USD million); International aid disbursed to total education, UNESCO to Cameroun (USD million); International aid disbursed to total education, FSD to Côte d'Ivoire (USD million); International aid to total education executed by UNESCO in Madagascar (USD million); International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million); International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million); International aid disbursed to total education, UNICEF to Guinea (USD million); International aid disbursed to total education, KfW to Malawi (USD million); International aid disbursed to total education, USAID to Côte d'Ivoire (USD million); International aid disbursed to total education, World Bank to Djibouti (USD million); International aid disbursed to total education, European Commission to Burkina Faso (USD million); International aid disbursed to total education, UNICEF to Burkina Faso (USD million); International aid disbursed to total education, GPE to Mozambique (USD million); International aid disbursed to total education, UNESCO to Cambodia (USD million); International aid disbursed to total education, Netherlands to Afghanistan (USD million); International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million); International aid disbursed to total education, JICA to Afghanistan (USD million); International aid disbursed to total education, UNESCO to Laos (USD million); International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million); International aid disbursed to total education, DANIDA to Afghanistan (USD million); Vulnerable ($4-10 a day) Headcount; International aid disbursed to total education, CIDA to Malawi (USD million); International aid disbursed to total education, France to Afghanistan (USD million); Poverty Headcount ($4 a day); Poverty Severity ($4 a day); Poverty Headcount ($4 a day)-Rural; International aid disbursed to total education, World Bank to Kyrgyzstan (USD million); International aid to total education executed by ILO in Madagascar (USD million); International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million); International aid disbursed to total education, AfDB to Djibouti (USD million); International aid disbursed to total education, European Commission to Laos (USD million); Official Moderate Poverty Rate-National; International aid disbursed to total education, GIZ to Kyrgyzstan (USD million); Poverty Severity ($2.50 a day); Poverty Headcount ($2.50 a day); International aid disbursed to total education, JICA to Djibouti (USD million); International aid disbursed to total education, World Bank to Guinea (USD million); International aid disbursed to total education, DVV international to Ethiopia (USD million); International aid disbursed to total education, World Bank to Moldova (USD million); International aid disbursed to total education, BEI to Albania (USD million); International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million); International aid disbursed to total education, DFID to Ethiopia (USD million); International aid disbursed to total education, IsDB to Mauritania (USD million); International aid disbursed to total education, Denmark to Burkina Faso (USD million); Poverty Gap ($2.50 a day); International aid disbursed to total education, Belgium to Cambodia (USD million); International aid disbursed to total education, USAID to Georgia (USD million); International aid disbursed to total education, CEIB to Albania (USD million); International aid disbursed to total education, WFP to Ethiopia (USD million); International aid disbursed to total education, World Bank to Liberia (USD million); International aid disbursed to total education, European Commission to Guinea Bissau (USD million); International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million); International aid disbursed to total education, Spain to Mozambique (USD million); International aid disbursed to total education, FSD to Djibouti (USD million); Poverty Gap ($1.90 a day)."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
+        "title": "BikeNetKit"
+      }
+    ],
+    "detail": "Ferramenta aprovada individualmente com documentação oficial e evidência editorial: BikeNetKit."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "auto-2b6f9c2f163470ff",
+        "title": "Descobertas científicas com IA — AI Science Tracker"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Descobertas científicas com IA — AI Science Tracker."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
+        "title": "Ajuda do UNICEF à educação"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
+        "title": "Sustainable Media for Democracy (SM4D)"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Sustainable Media for Democracy (SM4D)."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "d672f2160a5c70a3b4221071776d4f0b41fd45ad6e3c561cbb2e613318a7ce5b",
+        "title": "Ajuda à educação em Camboja — Parceria Global para a Educação"
+      },
+      {
+        "id": "ded72f18b9dd7d45e4300c4c1fa9d655fdd288b076ac1773a3729584a0420ee3",
+        "title": "Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento"
+      },
+      {
+        "id": "e81129541ea25e172b240b1fbfc63dec697bd34c09011b724e4bff66bd7d9137",
+        "title": "Ajuda à educação em Camarões — AFD e Embaixada da França"
+      },
+      {
+        "id": "00fc718075cb92d4ac7d54404d408386099b8628674ddd38fb1a8426f546a4e7",
+        "title": "Ajuda à educação em Madagascar — AFD e Embaixada da França"
+      },
+      {
+        "id": "145eae8670c69aadf8da071f755cab0bcd89b0add0c74b0732b91bf5d58391a2",
+        "title": "Ajuda à educação em Maláui — DFID do Reino Unido"
+      },
+      {
+        "id": "199d5847e7ccbec7582a6ea255fa6a089d8c8f38fcb3eb33d71a1a907767e86b",
+        "title": "Ajuda à educação em Guiné — Parceria Global para a Educação"
+      },
+      {
+        "id": "3317b34c7868f9317658924353b45693896741cdabc679fb1ad36c7b777993bf",
+        "title": "Ajuda à educação em Afeganistão — Alemanha"
+      },
+      {
+        "id": "39e3d87dc5cfa0570f68b07446e7f3ee1099d6879379cf88dd3159c0a3d967fa",
+        "title": "Ajuda à educação em Geórgia — Banco Mundial"
+      },
+      {
+        "id": "50744dcfb37369c9170998b1e4c8bb7a51d2deb75d2c3efcaee541befc7a77cd",
+        "title": "Ajuda à educação em Camboja — Comissão Europeia"
+      },
+      {
+        "id": "52167d960c1670fdff34c6ba40bb07d0442b59f367d7bf481ade78e8c1d829ff",
+        "title": "Ajuda à educação em Mauritânia — Cooperação Espanhola"
+      },
+      {
+        "id": "5330a4b038cdf02922517ac437a776fbcc94ad4852e16756d784a75b78b85121",
+        "title": "Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação em Camboja — Parceria Global para a Educação; Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento; Ajuda à educação em Camarões — AFD e Embaixada da França; Ajuda à educação em Madagascar — AFD e Embaixada da França; Ajuda à educação em Maláui — DFID do Reino Unido; Ajuda à educação em Guiné — Parceria Global para a Educação; Ajuda à educação em Afeganistão — Alemanha; Ajuda à educação em Geórgia — Banco Mundial; Ajuda à educação em Camboja — Comissão Europeia; Ajuda à educação em Mauritânia — Cooperação Espanhola; Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento."
+  },
+  {
+    "date": "2026-12-09",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-09",
+    "items": [
+      {
+        "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
+        "title": "DNSlytics"
+      },
+      {
+        "id": "auto-1533fbcba72b54d5",
+        "title": "MW Geofind — Channel Search"
+      }
+    ],
+    "detail": "Registros aprovados individualmente: DNSlytics e MW Geofind. Correção de 9/12: removemos a ficha How the UK public data tools work, que descrevia quatro produtos em uma página de documentação, e atualizamos os nomes e a descrição das ferramentas mantidas."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "nova-oportunidade",
+    "title": "Publicação editorial verificada — 2026-12-08",
+    "items": [
+      {
+        "id": "auto-c16c21f90bf1589c",
+        "title": "The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-08",
+    "items": [
+      {
+        "id": "auto-7f7d6e8f4b9df18b",
+        "title": "Documentation"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Documentation."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "dados",
+    "title": "Publicação editorial verificada — 2026-12-08",
+    "items": [
+      {
+        "id": "auto-379648694a727739",
+        "title": "E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations."
+  },
+  {
+    "date": "2026-12-08",
+    "type": "ferramentas",
+    "title": "Publicação editorial verificada — 2026-12-08",
+    "items": [
+      {
+        "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
+        "title": "spaCy · Industrial-strength Natural Language Processing in Python"
+      }
+    ],
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: spaCy · Industrial-strength Natural Language Processing in Python."
+  },
   {
     "date": "2026-12-05",
     "type": "nova-oportunidade",
@@ -890,7 +876,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas TouchDesigner e Datylon: nomes e descrições revisados."
   },
-{
+  {
     "date": "2026-12-04",
     "type": "ferramentas",
     "title": "Três ferramentas de pesquisa digital incluídas",
@@ -1098,7 +1084,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos. A ficha InVID-WeVerify foi atualizada para apontar ao plugin mantido atualmente; a do Copernicus Browser reflete a sucessão do EO Browser."
   },
-{
+  {
     "date": "2026-12-02",
     "type": "ferramentas",
     "title": "Ferramentas e recursos incluídos — 2026-12-02",
@@ -1882,7 +1868,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: National Press Club Scholarship Opportunities - Journalism Institute."
   },
-{
+  {
     "date": "2026-11-20",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-20",
