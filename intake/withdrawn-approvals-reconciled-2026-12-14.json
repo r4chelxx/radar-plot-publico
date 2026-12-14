@@ -1,0 +1,240 @@
+{
+  "note": "Apenas aprovações históricas retiradas da fila ativa; registros públicos corrigidos permanecem inalterados.",
+  "items": [
+    {
+      "reason": "Atualização do registro já publicado requer fluxo explícito de retificação.",
+      "entry": {
+        "category": "datasets",
+        "record": {
+          "id": "openalex-scholarly-graph",
+          "name": "OpenAlex — catálogo aberto de pesquisa científica",
+          "org": "OurResearch / OpenAlex",
+          "territoryTier": "Outros",
+          "kind": "catalog",
+          "themes": [
+            "Ciência",
+            "Pesquisa acadêmica",
+            "Bibliometria",
+            "Instituições",
+            "Fontes de dados"
+          ],
+          "coverage": "Grafo internacional de trabalhos acadêmicos, autores, instituições, periódicos, financiadores, tópicos e citações, com cobertura variável por idioma, tipo de documento e origem.",
+          "frequency": "API atualizada continuamente; snapshot público gratuito em ciclos periódicos, com defasagem em relação à API.",
+          "format": "API REST JSON e snapshot completo em JSONL comprimido ou Parquet",
+          "period": "Retrospectivo, com registros históricos e atualizações contínuas.",
+          "granularity": "Trabalho, autoria, instituição, fonte e relações bibliográficas",
+          "geoUnit": "Global; vinculações institucionais e países podem conter inferências",
+          "api": "https://api.openalex.org",
+          "docs": "https://help.openalex.org/api/",
+          "limitations": "Metadados, deduplicação de autores, afiliações, citações e cobertura podem conter erros e vieses. API gratuita tem limites e cobrança para uso intensivo; snapshot público é muito grande e não equivale a atualização diária. O catálogo de metadados não garante acesso livre ao texto integral de cada publicação.",
+          "lastChecked": "2026-10-30",
+          "url": "https://explore.openalex.org/",
+          "discoveryUrl": "https://help.openalex.org/access/snapshot/",
+          "description": "Base bibliográfica CC0 para localizar estudos, mapear instituições, financiamentos e redes de pesquisa, com API e snapshot público."
+        },
+        "review": {
+          "decision": "approved",
+          "reviewedBy": "Radar PLOT — revisão editorial assistida",
+          "reviewedAt": "2026-10-30",
+          "officialUrl": "https://explore.openalex.org/",
+          "evidence": "Documentação primária OpenAlex confirma grafo de trabalhos, autores, instituições, API REST, licença CC0, snapshot público e limites de acesso; verificado que não existe no catálogo de 164 bases. Site primário de exploração OpenAlex usado como URL oficial; documentação detalhada em help.openalex.org."
+        }
+      }
+    },
+    {
+      "reason": "A aprovação antiga não comprova a verificação individual exigida pela política atual; ficha pública corrigida preservada.",
+      "entry": {
+        "category": "opportunities",
+        "record": {
+          "id": "auto-573df7014317ef17",
+          "title": "Pulitzer Center Rainforest Reporting Grant",
+          "org": "Pulitzer Center",
+          "summary": "The Pulitzer Center Rainforest Reporting Grant provides project-based funding support to journalists reporting on tropical rainforests.",
+          "type": "Grant",
+          "themes": [
+            "Meio ambiente",
+            "Gênero",
+            "Fotografia",
+            "Jornalismo"
+          ],
+          "scope": "All staff and freelance journalists are eligible to apply",
+          "fit": 5,
+          "deadline": null,
+          "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
+          "eligibility": "parcial",
+          "status": "aberta",
+          "rules": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/",
+          "apply": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/"
+        },
+        "review": {
+          "decision": "approved",
+          "reviewedBy": "Radar evidence gate v1",
+          "reviewedAt": "2026-11-18",
+          "reviewPolicyVersion": "radar-evidence-v1",
+          "officialUrl": "https://gfmd.info/fundings/pulitzer-center-rainforest-reporting-grant/",
+          "checkedAt": "2026-11-18T07:10:10.437Z",
+          "evidence": "Pulitzer Center Rainforest Reporting Grant - GFMD « Back to all Fundings Pulitzer Center Rainforest Reporting Grant Organisation: Pulitzer Center Status: Open Type: Grant Theme: Environmental journalism Funding Size: N/A Deadline: Ongoing Eligibility Criteria : All staff and freelance journalists are eligible to apply. Type of Funding : Grant Region : Amazon, Central Africa, and Southeast Asia Application Language : English, Spanish, Portuguese, French, and bahasa Indonesia. The Pulitzer Center’s Rainforest Reporting Grant provides short-term, project-based funding support to journalists who want to report on tropical rainforests. The Center invites ambitious reporting proposals looking into critical issues including illegal deforestation, Indigenous rights, the extraction industry, biodiversity, and more. Thematics Applicants may explore the following topic ideas: Large-scale agro-industry Indigenous rights and policies Cross-border timber and wildlife trade and supply chain Forest and biodiversity health Chemical pollution Forest fires Palm oil production and regulation Green energy Artisanal mining and agriculture Carbon storage and market schemes Eligibility Grants are open to all journalists: writers, photographers, radio producers, and filmmakers; staff journalists as well as freelancers. The Center supports veteran reporters who have been widely published, but also back younger applicants who are looking for help to jumpstart their careers. A diversity of voices— gender, ethnicities, backgrounds and nationalities—is important. How to apply Applicants must apply using this apply using this application form . The opportunity is now open and there is no specific deadline. Applications are being reviewed on a rolling basis. Applicants will need the following while applying: A description of the proposed project in no more than 250 words; A preliminary budget estimate, including a basic breakdown of costs; A compelling distribution plan Please review the grant application guidelines and apply. If you have specific questions about applying please contact reacheditorial@pulitzercenter.org . For more information, please visit this page. For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter Sign Up Search Search for: This website uses cookies. By continuing to use the website you consent to the use and storage of cookies on your device. You are using an outdated browser which can not show modern web content. We suggest you download Chrome or Firefox .",
+          "evidenceHash": "120af514f396a1583efa94185a0503f9899d419fa24551ef5354b8400e11ffcd",
+          "sourceStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "evidenceChecks": {
+            "callSignal": true,
+            "deadline": null,
+            "eligibility": true,
+            "rolling": true
+          }
+        }
+      }
+    },
+    {
+      "reason": "A aprovação antiga não comprova a verificação individual exigida pela política atual; ficha pública corrigida preservada.",
+      "entry": {
+        "category": "opportunities",
+        "record": {
+          "id": "auto-e47e7b91e10d58a9",
+          "title": "Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation - Global South Opportunities",
+          "org": "Global South Opportunities",
+          "summary": "Journalists, digital media professionals and news organisation leaders seeking to develop innovative solutions for the future of journalism can apply for the",
+          "type": "Fellowship",
+          "scope": "The Nieman-Berkman Klein Fellowship is open to US and international applicants who meet the programme’s professional criteria. Eligible candidates should fall into one of the following broad categories: Working journalists. Professionals employed by news organisations in business, technology or leadership roles. Freelance journalists. Applicants should have a specific research question or project idea related to journalism’s digital transformation. The fellowship is not limited to US citizens.",
+          "themes": [
+            "Jornalismo"
+          ],
+          "fit": 6,
+          "deadline": "2027-01-31",
+          "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+          "eligibility": "restrita",
+          "status": "aberta",
+          "rules": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/",
+          "apply": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/"
+        },
+        "review": {
+          "decision": "approved",
+          "reviewedBy": "Radar evidence gate v1",
+          "reviewedAt": "2026-12-04",
+          "reviewPolicyVersion": "radar-evidence-v1",
+          "officialUrl": "https://www.globalsouthopportunities.com/2026/10/12/journalist-4/",
+          "checkedAt": "2026-12-04T03:28:30.142Z",
+          "evidence": "Harvard Nieman-Berkman Klein Fellowship 2027: International Journalists Can Apply for a Fully Funded Year of Research and Innovation - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print Journalists, digital media professionals and news organisation leaders seeking to develop innovative solutions for the future of journalism can apply for the Nieman-Berkman Klein Fellowship in Journalism Innovation at Harvard University in the United States. The fellowship is a collaboration between the Nieman Foundation for Journalism and the Berkman Klein Center for Internet & Society at Harvard. It brings selected professionals to Harvard to pursue a specific research project or develop an idea addressing the digital transformation of journalism. The programme is open to both US and international applicants, including freelance journalists and professionals working in business, technology or leadership roles within news organisations. The application deadline for international journalists is December 1, 2026 , while US journalists have until January 31, 2027, according to the fellowship’s official webpage. About the Nieman-Berkman Klein Fellowship The Nieman-Berkman Klein Fellowship brings together journalism and technology expertise to explore how digital innovation is changing the media industry. Selected fellows undertake a defined research project or initiative related to journalism innovation while drawing on Harvard’s academic resources and professional networks. The programme offers opportunities to learn from other fellows, exchange ideas and develop projects that may contribute to the future of news and journalism. Fellows are expected to participate fully in both the Nieman and Berkman Klein fellowship programmes, serve as a bridge between the two communities and share their work with fellow participants and through the Nieman Journalism Lab. What Projects Can Applicants Propose? The fellowship welcomes proposals addressing issues related to journalism’s digital transformation. Applicants should explain the problem they want to investigate, the project they intend to pursue and how their work could benefit journalism. Potential areas of interest include: New revenue models for journalism: Exploring sustainable ways for news organisations to generate income and fund reporting. Digital tools for reporting: Developing or researching technologies that improve journalism and news production. News consumption research: Investigating how audiences discover, consume and engage with news. Digital transformation: Examining how technology changes journalism’s practices, business models and relationship with audiences. Journalism innovation: Researching or developing approaches that address emerging challenges facing the media industry. These are examples of possible project areas rather than an exhaustive list. Applicants should ensure that their proposals demonstrate a clear connection to journalism innovation and explain the expected benefits for the profession. Who Is Eligible to Apply? The Nieman-Berkman Klein Fellowship is open to US and international applicants who meet the programme’s professional criteria. Eligible candidates should fall into one of the following broad categories: Working journalists. Professionals employed by news organisations in business, technology or leadership roles. Freelance journalists. Applicants should have a specific research question or project idea related to journalism’s digital transformation. The fellowship is not limited to US citizens. International journalists, including those working in the United States, can apply through the international application route if they are not US citizens. Candidates should review the official application instructions to confirm the relevant requirements and supporting documents. Benefits of the Fellowship The programme offers selected fellows the opportunity to spend a year learning, collaborating and pursuing a journalism innovation project within Harvard’s academic environment. Potential benefits include: Research and project development: Dedicated time to investigate a specific challenge or pursue an innovative journalism project. Harvard academic resources: Opportunities to draw on relevant expertise and institutions across Harvard and the surrounding Cambridge area. Professional collaboration: Engagement with fellows and members of the Nieman Foundation and Berkman Klein Center communities. Interdisciplinary learning: Exposure to perspectives from journalism, technology, business and research. Knowledge sharing: Opportunities to present project findings and share work with other fellows and through the Nieman Journalism Lab. The supplied official webpage does not specify a fellowship stipend or a complete breakdown of financial benefits. Applicants should consult the current application materials for information about financial support, travel, accommodation and other expenses. How to Apply Interested candidates should apply through the appropriate Nieman Fellowship application and indicate that they wish to be considered for the Nieman-Berkman Klein Fellowship in the relevant section. There are separate application routes for international journalists and US journalists. Step 1: Review the application instructions. Visit the official application guidance page to understand the requirements and supporting materials. Step 2: Develop a clear project proposal. Identify a specific challenge or opportunity related to journalism’s digital transformation. Explain the proposed work and how its findings or outcomes could benefit journalism. Step 3: Select the correct application route. International applicants who are not US citizens should use the international journalist application. US citizens should use the US journalist application, including those working outside the United States. Step 4: Indicate interest in the fellowship. Complete the appropriate application and select the option indicating interest in the Nieman-Berkman Klein Fellowship. Official fellowship page here Application instructions: https://nieman.harvard.edu/fellowships/how-to-apply/ Application Deadlines The official fellowship page lists the following annual deadlines: International journalists, including non-US citizens working in the United States: December 1, 2026. US journalists, including US citizens working abroad: January 31, 2027. Applicants should confirm the deadlines and application requirements on the official website before submitting their materials. Who Should Consider This Opportunity? This fellowship may be particularly relevant to journalists and media professionals who want to investigate challenges affecting the news industry, develop digital journalism tools, explore sustainable media business models or research changes in audience behaviour. Applicants with a well-defined project and a clear explanation of how their work could contribute to journalism innovation should review the programme requirements and consider applying. VISIT OFFICIAL WEBSITE HERE For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations. Tags digital journalism research fellowships for journalists freelance journalist fellowships fully funded journalism fellowships Harvard journalism fellowship 2027 Harvard University Fellowships international fellowships 2027 international journalism opportunities journalism innovation fellowship journalism technology media innovation opportunities news media research Nieman-Berkman Klein Fellowship GSO Plug 2 Send an email October 12, 2026 4 minutes read Facebook X LinkedIn WhatsApp Telegram Share via Email Print Share Facebook X LinkedIn WhatsApp Telegram Share via Email GSO Plug 2 Call for Delegates: Join SAEF’s Delegation to the UN Commission on the Status of Women (CSW71) in New York Call for Delegates: Join SAEF’s Delegation to the UN Commission on the Status of Women (CSW71) in New York Enrol for the Free WHO/TDR Online Course in Implementation Research 2026: Earn a F",
+          "evidenceHash": "82ec9aa9256cc06119c302ea8c8b44a13541d2be3d9c20b23cdde771cd4e39a9",
+          "sourceStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "evidenceChecks": {
+            "callSignal": true,
+            "deadline": "2027-01-31",
+            "eligibility": true,
+            "rolling": false
+          }
+        }
+      }
+    },
+    {
+      "reason": "A aprovação antiga identificava a organização Derivative, não o produto TouchDesigner; ficha pública corrigida preservada.",
+      "entry": {
+        "category": "tools",
+        "record": {
+          "id": "auto-200093c156771796",
+          "name": "Derivative",
+          "kind": "mapeamento e cartografia",
+          "url": "https://derivative.ca/",
+          "desc": "Derivative is a software company that offers TouchDesigner, a visual development platform."
+        },
+        "review": {
+          "decision": "approved",
+          "reviewedBy": "Radar evidence gate v1",
+          "reviewedAt": "2026-12-05",
+          "reviewPolicyVersion": "radar-evidence-v1",
+          "officialUrl": "https://derivative.ca/",
+          "checkedAt": "2026-12-05T13:58:38.544Z",
+          "evidence": "Derivative | Skip to main content Close Home TouchDesigner TouchDesigner Features Showcase Community Job Board About Derivative Learn Learn User Guide Curriculum Forum Tutorials Workshops & Events Resources Support Get It Now Privacy policy Terms of use Privacy Follow us https://www.instagram.com/touchdesigner/ https://www.facebook.com/TouchDesigner https://twitter.com/1null1 https://www.youtube.com/TouchDesignerOfficial Frontpage TouchDesigner Features High performance Media Systems Ultra resolution video playback which maximizes your hardware power will let you do more with less. Complete customizability to dream up a media server for any unique requirement. Learn more We are super happy with the HAP codec support. It's a workhorse among other codecs - fast and powerful. Sila Sveta, Moscow, Russia Dmitry Napolnov Interoperability Native support for input devices, web connectivity, video and audio devices, and network-based communication. TouchDesigner is the hub that brings these all together. Learn more Projection mapping Combining built-in 3D to simulate real-world objects, multi-projector outputs, and ultra resolution video engine, TouchDesigner is ready for any projection mapping project. Learn more See all Features Get started Download TouchDesigner, create your account, and start building. Get TouchDesigner Company Post INTRO Derivative: Tell us a bit about the work, ideas, and experiences that influenced you BTD*, especially your design background. Neurotypique: In the year 4 BTD, I started design courses to study graphic design. The Wrong Fool for the Job Working Title Read more isabelle Dec 04th 2026 Company Post Company Post London-based new media artist AMIANGELIKA draws on her background in dance to shape the rhythms and atmospheres of her work. AMIANGELIKA: From Dance to Data in Motion Read more isabelle Dec 02nd 2026 Company Post Company Post Digital Ambiance has spent over a decade building permanent architectural lighting: installations that run continuously for years, operated day to day by facility teams who have never opened a node-based tool. The Handoff Solution: Building a Permanent Architectural Framework on TouchDesigner Read more isabelle Jul 29th 2026 Company Post Company Post British artist and technologist Brendan Dawes has spent over two decades exploring the relationship between people and technology through generative code and data. Becoming Something Else: Brendan Dawes on Play, Systems, and TouchDesigner Read more isabelle Jul 14th 2026 Company Post See all news",
+          "evidenceHash": "4c4cf4ab4f53e57dba6ad2a1a0f900a1b92ea94227c8491a49d048441a049e53",
+          "sourceStatus": 200,
+          "contentType": "text/html; charset=utf-8",
+          "evidenceChecks": {
+            "productSignal": true,
+            "function": true,
+            "access": true,
+            "license": false,
+            "licenseStatus": "not stated in captured source"
+          }
+        }
+      }
+    },
+    {
+      "reason": "A aprovação antiga identificava a página da empresa Datylon, que agrega vários produtos; ficha pública corrigida preservada.",
+      "entry": {
+        "category": "tools",
+        "record": {
+          "id": "auto-53f6a5ac478d71b1",
+          "name": "Data Visualization & Report Automation Software",
+          "kind": "visualização de dados",
+          "url": "https://www.datylon.com/",
+          "desc": "Design pixel-perfect charts and reusable reports, update them with new data, or automate production through Excel, no-code workflows and APIs."
+        },
+        "review": {
+          "decision": "approved",
+          "reviewedBy": "Radar evidence gate v1",
+          "reviewedAt": "2026-12-05",
+          "reviewPolicyVersion": "radar-evidence-v1",
+          "officialUrl": "https://www.datylon.com/",
+          "checkedAt": "2026-12-05T13:58:38.272Z",
+          "evidence": "Data Visualization & Report Automation Software | Datylon Data visualization and report automation software Report automation without compromising design Datylon helps designers, analysts, business users and developers create precisely styled charts and reusable report templates. Free options are available. No credit card is required for the Datylon for Illustrator trial",
+          "evidenceHash": "c86a4b97e8f9ce9c00dcef9259044e53b4230911f5261cb911bceee6b36f240f",
+          "sourceStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "evidenceChecks": {
+            "productSignal": true,
+            "function": true,
+            "access": true,
+            "license": false,
+            "licenseStatus": "not stated in captured source"
+          }
+        }
+      }
+    },
+    {
+      "reason": "A aprovação antiga não comprova a verificação individual exigida pela política atual; ficha pública corrigida preservada.",
+      "entry": {
+        "category": "opportunities",
+        "record": {
+          "id": "auto-f69a2b7213eec40e",
+          "title": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls - Global South Opportunities",
+          "org": "Global South Opportunities",
+          "summary": "The Pulitzer Center is accepting applications for its Gender Equality Grant, a funding opportunity supporting investigative, data-driven journalism focused on",
+          "type": "Grant",
+          "scope": "The opportunity is open to journalists worldwide, including: Freelance journalists Staff reporters Independent newsrooms Collaborative newsroom partnerships Cross-border investigative reporting teams The Pulitzer Center strongly encourages applications from journalists and media organizations representing diverse social, racial, ethnic, economic, and underrepresented communities. International applicants",
+          "themes": [
+            "Jornalismo investigativo",
+            "Gênero",
+            "Jornalismo"
+          ],
+          "fit": 7,
+          "deadline": "2026-12-15",
+          "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+          "eligibility": "parcial",
+          "status": "aberta",
+          "rules": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/",
+          "apply": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/"
+        },
+        "review": {
+          "decision": "approved",
+          "reviewedBy": "Radar evidence gate v1",
+          "reviewedAt": "2026-12-05",
+          "reviewPolicyVersion": "radar-evidence-v1",
+          "officialUrl": "https://www.globalsouthopportunities.com/2026/09/15/pulitzer-5/",
+          "checkedAt": "2026-12-05T22:30:31.605Z",
+          "evidence": "Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print The Pulitzer Center is accepting applications for its Gender Equality Grant , a funding opportunity supporting investigative, data-driven journalism focused on gender equality and the empowerment of women and girls. The grant is open to freelance journalists, staff reporters, independent newsrooms, and collaborative reporting teams from the United States and around the world. Unlike many journalism grants, the Gender Equality Grant operates on a rolling basis, allowing applicants to submit proposals throughout the year. While there is no fixed funding limit, the average Pulitzer Center grant is approximately US$5,000, with larger or smaller awards considered depending on the scope of the project. About the Pulitzer Center Gender Equality Grant The Pulitzer Center is a nonprofit organization dedicated to supporting independent journalism that addresses underreported global issues. The Gender Equality Grant seeks ambitious reporting projects that investigate systemic barriers affecting women and girls while highlighting resilience, leadership, and community-driven solutions. The program particularly values stories that amplify voices often underrepresented in mainstream media and projects that combine investigative reporting with strong data analysis to reveal structural inequalities. Successful projects may examine topics including gender-based violence, economic empowerment, reproductive rights, climate and gender, migration, labour, health, education, political participation, justice systems, and other issues affecting women and girls globally. Who Can Apply? The opportunity is open to journalists worldwide, including: Freelance journalists Staff reporters Independent newsrooms Collaborative newsroom partnerships Cross-border investigative reporting teams The Pulitzer Center strongly encourages applications from journalists and media organizations representing diverse social, racial, ethnic, economic, and underrepresented communities. International applicants are fully eligible to apply. What Types of Projects Are Funded? The Gender Equality Grant supports original journalism, particularly projects that are investigative, evidence-based, and designed for public impact. Competitive proposals should demonstrate: A strong investigative or data-driven approach Clear relevance to gender equality and women’s empowerment Meaningful engagement with affected communities Original reporting rather than routine news coverage A realistic publication and audience distribution strategy Projects may include written investigations, multimedia journalism, photojournalism, short documentaries, audio storytelling, or other editorial formats with strong distribution plans. Funding and Eligible Expenses The Pulitzer Center does not impose a minimum or maximum grant amount. Funding is tailored to each project’s needs, with the average award around US$5,000. Eligible expenses may include: Travel and field reporting Data research and analysis Translation and interpretation Data visualization and illustration Documentary production costs Contractor fees for specialist collaborators Equipment rental where justified The grant does not support books, feature-length films, newsroom staff salaries, equipment purchases, routine breaking news, advocacy campaigns, startup funding, or academic research projects without a journalistic outcome. Application Requirements Applicants will be asked to submit: A project description of no more than 250 words A preliminary budget with a basic cost breakdown A distribution plan explaining where and how the journalism will reach audiences If field reporting is time-sensitive, applicants are encouraged to explain the urgency within the proposal. Review Process Applications are reviewed as they are received, and the Pulitzer Center typically contacts applicants within one month if their proposal is being considered for support. Because the grant operates on a rolling basis, there is no annual application deadline, making it possible for journalists to apply whenever their investigation is ready. How to Strengthen Your Proposal The strongest applications clearly demonstrate why the story matters, how the investigation will uncover new information, and why the reporting team is uniquely positioned to tell it. Applicants should include a realistic reporting methodology, an achievable budget, and a compelling distribution strategy that maximizes public impact. Projects that reflect the communities being reported on and incorporate diverse perspectives are especially encouraged. Why This Grant Is Valuable The Pulitzer Center Gender Equality Grant provides flexible funding for impactful journalism that addresses some of the world’s most pressing gender issues. Beyond financial support, successful projects become part of a global network of Pulitzer Center-supported reporting, helping journalists expand the reach and influence of their investigations. For freelance and independent journalists, the rolling application model also offers valuable flexibility, allowing strong investigative ideas to be submitted throughout the year rather than waiting for a fixed funding cycle. How to Apply Interested journalists and newsrooms should prepare their proposal, budget, and distribution plan before submitting an application through the Pulitzer Center’s official grant portal. VISIT OFFICIAL WEBSITE TO APPLY For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations. Tags DataJournalism FreelanceJournalists GenderEquality GlobalJournalism GlobalSouthOpportunities IndependentJournalism InvestigativeJournalism JournalismGrant MediaFunding PulitzerCenter ReportingGrants WomenAndGirls GSO Plug 3 Send an email September 15, 2026 3 minutes read Facebook X LinkedIn WhatsApp Telegram Share via Email Print Share Facebook X LinkedIn WhatsApp Telegram Share via Email GSO Plug 3 IIT Jodhpur Post-Doctoral Fellowship 2026: ₹80,000 Monthly Fellowship for Indian and International Researchers IIT Jodhpur Post-Doctoral Fellowship 2026: ₹80,000 Monthly Fellowship for Indian and International Researchers The New York Public Library Announces Prestigious Cullman Center Fellowship 2026 for Scholars and Writers: Open to International Applicants The New York Public Library Announces Prestigious Cullman Center Fellowship 2026 for Scholars and Writers: Open to International Applicants Related Articles Erasmus+ 2027 Opportunities for Zimbabwe and Sub-Saharan Africa: New Funding Calls for Organisations and Institutions 19 hours ago Biswas Family Foundation Fast Grants 2026: AI and Health Research Funding up to $100,000 for Innovative Scientists 2 days ago Department of Sport, Arts and Culture (DSAC) Extends Language Bursary Application Deadline to 15 December 2026 3 days ago ACT Foundation 2027 Grant Cycle: Funding for African Nonprofits and Social Enterprises – Applications Close 18 December 3 days ago Check Also Close Funding",
+          "evidenceHash": "422ddb1a08bf876e7f24d8ba7f5196467ca68e40a18c56d6176bb108fd1abc31",
+          "sourceStatus": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "evidenceChecks": {
+            "callSignal": true,
+            "deadline": "2026-12-15",
+            "eligibility": true,
+            "rolling": false
+          }
+        }
+      }
+    }
+  ]
+}

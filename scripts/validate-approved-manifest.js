@@ -13,6 +13,7 @@ try{
  const publisher=path.resolve('scripts/publish-approved.js');
  const run=()=>JSON.parse(cp.execFileSync(process.execPath,[publisher],{cwd:root,encoding:'utf8'}));
  const first=run(),second=run();
+ if(first.rejected?.length)throw Error('Approved manifest contains records rejected by the publication gate: '+first.rejected.map(x=>x.id).join(', '));
  // Validate the generated catalogs with the SAME schema gate used by production publishing.
  // This catches invalid dataset kinds, status values and provenance before a PR is merged.
  cp.execFileSync(process.execPath,[path.resolve('scripts/validate-data.js')],{cwd:root,encoding:'utf8'});
