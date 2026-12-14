@@ -1,8 +1,9 @@
 // Non-publishing operational metrics for persistent public lead backlog.
+const {recheckDays}=require('./select-historical-backlog');
 function summarizeBacklog(leads,now=new Date(),capacity=40){
  const values=Object.values(leads||{}).filter(x=>x.classification==='needs-editorial-review'&&!['published','rejected','duplicate','archived'].includes(x.editorialStatus));
  const days=x=>x.lastInspectedAt?(now.getTime()-Date.parse(x.lastInspectedAt))/86400000:null;
- const overdue=values.filter(x=>{const age=days(x);return age!==null&&Number.isFinite(age)&&age>=(x.pageStatus==='fetch-failed'||x.pageStatus==='http-error'?3:x.category==='opportunities'?7:21)});
+ const overdue=values.filter(x=>{const age=days(x);return age!==null&&Number.isFinite(age)&&!(Date.parse(x.retryAfterAt||'')>now.getTime())&&age>=recheckDays(x)});
  const unseen=values.filter(x=>!x.lastInspectedAt);
  const opportunities=values.filter(x=>x.category==='opportunities');
  const priorityBreakdown=values.reduce((a,x)=>{const key=x.reviewPriority==='high'?'high':'normal';a[key]=(a[key]||0)+1;return a},{high:0,normal:0});

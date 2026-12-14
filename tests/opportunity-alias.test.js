@@ -1,7 +1,7 @@
 'use strict';
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process'),vm=require('node:vm'),crypto=require('node:crypto');
 const publisher=path.resolve('scripts/publish-approved.js');
-const primary={id:'official',title:'Spencer Fellowship for Education Reporting',org:'Columbia Journalism School',summary:'Journalism fellowship for education reporting.',type:'Fellowship',scope:'US citizens or permanent resident/green card holders.',deadline:'2099-02-04',deadlineStatus:'Confirmed on the official call.',eligibility:'restrita',status:'aberta',rules:'https://spencerfellows.org/about-the-fellowship/'};
+const primary={id:'official',title:'Spencer Fellowship for Education Reporting',org:'Columbia Journalism School',summary:'Fellowship para desenvolver uma reportagem aprofundada sobre educação e ampliar a compreensão pública do tema. A chamada informa modalidades presencial e não presencial e exige proposta jornalística de longo formato.',type:'Fellowship',scope:'US citizens or permanent resident/green card holders.',deadline:'2099-02-04',deadlineStatus:'Prazo confirmado na chamada oficial.',eligibility:'restrita',status:'aberta',rules:'https://spencerfellows.org/about-the-fellowship/'};
 const alias={...primary,id:'aggregator',title:'Spencer Fellowship for Education Reporting 2099 (Funded)',org:'Opportunity Desk',eligibility:'parcial',rules:'https://opportunitydesk.org/2098/11/06/spencer-fellowship'};
 function fixture(){
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-alias-'));fs.mkdirSync(path.join(root,'data'));fs.mkdirSync(path.join(root,'intake'));

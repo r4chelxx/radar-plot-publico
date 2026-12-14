@@ -2,6 +2,7 @@
 // Targeted public web search via Google News RSS; news links are leads, never verified grants.
 const fs=require('node:fs');
 const {canonical}=require('./lead-identity');
+const {loadCatalogIndex,findCatalogMatch,urlKey}=require('./public-catalog-index');
 const {articleIdFromGoogleNewsUrl}=require('./google-news-link');
 // Search several Google News editions. The old collector sent even its
 // Portuguese queries to the US-English edition, which narrowed discovery to
@@ -46,7 +47,7 @@ function externalArticleLink(body,publisher){
  try{publisherUrl=new URL(publisher.url);}catch{return '';}
  const hostname=host(publisherUrl.hostname);
  if(!hostname.includes('.')||/(?:^|\.)google\.com$|\.(?:local|internal)$/.test(hostname)||/^\d+\.\d+\.\d+\.\d+$/.test(hostname))return '';
- const articleLinks=new Set();
+ const articleLinks=new Map();
  let description=field(body,'description').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1')
   .replace(/&lt;/gi,'<').replace(/&gt;/gi,'>').replace(/&quot;/gi,'"').replace(/&#39;/gi,"'").replace(/&amp;/g,'&');
  for(const match of description.matchAll(/<a\b[^>]*href\s*=\s*(['"])(.*?)\1/gi)){
@@ -55,10 +56,10 @@ function externalArticleLink(body,publisher){
    if(url.protocol!=='https:'||url.username||url.password||url.port||host(url.hostname)!==hostname)continue;
    const landingPath=url.pathname.replace(/\/$/,'');
    if(!landingPath||landingPath===publisherUrl.pathname.replace(/\/$/,'')||/^\/(?:about|contact|home|privacy|subscribe|newsletter|login)$/i.test(landingPath))continue;
-   articleLinks.add(canonical(url.href));
+   articleLinks.set(urlKey(url.href),url.href);
   }catch{}
  }
- return articleLinks.size===1?[...articleLinks][0]:'';
+ return articleLinks.size===1?[...articleLinks.values()][0]:'';
 }
 function extract(xml){
  const leads=[],seen=new Set();
@@ -69,10 +70,10 @@ function extract(xml){
    const publisher=publisherInfo(body);
    const discoveryUrl=canonical(raw);
    const directUrl=articleIdFromGoogleNewsUrl(discoveryUrl)?externalArticleLink(body,publisher):'';
-   const url=directUrl||discoveryUrl;
+   const url=directUrl?canonical(directUrl):discoveryUrl;
    if(!/^https?:\/\//.test(url)||seen.has(url))continue;
    seen.add(url);
-   const lead={url,title,category:'opportunities',sourceName:publisher.name?'Targeted public web search — '+publisher.name:'Targeted public web search',editorialStatus:'unverified',verificationRequired:true};
+   const lead={url,title,...(urlKey(directUrl||raw)!==urlKey(url)?{catalogUrlAmbiguous:true}:{}),category:'opportunities',sourceName:publisher.name?'Targeted public web search — '+publisher.name:'Targeted public web search',editorialStatus:'unverified',verificationRequired:true};
    if(url!==discoveryUrl){
     lead.discoveryUrl=discoveryUrl;
     lead.sourceEvidence='Google News RSS discovery only; publisher-listed source: '+(publisher.name||'unknown')+(publisher.url?' ('+publisher.url+')':'')+'. Direct article link came from the RSS description and still requires primary-source verification.';
@@ -84,7 +85,7 @@ function extract(xml){
  }
  return leads;
 }
-async function collect(fetcher=fetch){
+async function collect(fetcher=fetch,catalog=null){
  const leads=[],health=[];
  for(const search of queries){
   const params=new URLSearchParams({q:search.text,hl:search.hl,gl:search.gl,ceid:search.ceid});
@@ -92,13 +93,15 @@ async function collect(fetcher=fetch){
   try{
    const response=await fetcher(url,{signal:AbortSignal.timeout(12000),headers:{'user-agent':'Radar-PLOT-Discovery/1.0','accept':'application/rss+xml'}});
    if(!response.ok)throw Error('HTTP '+response.status);
-   const found=extract((await response.text()).slice(0,1000000)).slice(0,30);
-   leads.push(...found);health.push({query:search.text,locale:search.hl,edition:search.ceid,status:'ok',items:found.length});
+   const candidates=extract((await response.text()).slice(0,1000000));
+   const available=catalog?candidates.filter(item=>{const hit=findCatalogMatch(catalog,item);return !hit||hit.editionNeedsReview;}):candidates;
+   const found=available.slice(0,30);
+   leads.push(...found);health.push({query:search.text,locale:search.hl,edition:search.ceid,status:'ok',items:found.length,alreadyInRadar:candidates.length-available.length});
   }catch(e){health.push({query:search.text,locale:search.hl,edition:search.ceid,status:'error',items:0,reason:String(e.message||e).slice(0,120)})}
  }
  return {source:'web',leads:[...new Map(leads.map(x=>[x.url,x])).values()],health};
 }
-if(require.main===module)collect().then(r=>{
+if(require.main===module)collect(fetch,loadCatalogIndex()).then(r=>{
  fs.mkdirSync('intake',{recursive:true});
  fs.writeFileSync('intake/opportunity-web-discovery.json',JSON.stringify({source:r.source,leads:r.leads},null,2)+'\n');
  fs.writeFileSync('intake/opportunity-web-health.json',JSON.stringify({health:r.health,generatedAt:new Date().toISOString()},null,2)+'\n');

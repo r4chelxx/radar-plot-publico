@@ -1,8 +1,16 @@
 const PROCESS_LANGUAGE = /\b(?:nesta (?:ficha|revis[aã]o|leitura)|ficha de descoberta|fonte de descoberta|revis[aã]o assistida|publicad[oa] manualmente|extra[ií]d[oa] de|respondeu http|source note|captured page|(?:n[aã]o )?(?:foi|foram) (?:testad|conferid|verificad|confirmad)|metadados? (?:confirmad|verificad)|fora do pipeline)\b/i;
 const NAVIGATION_NOISE = /\b(?:back to all|jump to content|main menu|navigation|create account|log in|contact us|all rights reserved|page discussion|read edit view history)\b/i;
+const SOCIAL_SHARE_NOISE = /(?:Facebook\s+X\s+LinkedIn\s+WhatsApp|Share via Email\s+Print|Compartilhar (?:no|por) (?:Facebook|WhatsApp))/i;
+const PROMOTIONAL_CTA = /(?:Procurando por .{3,80}\?\s*(?:Ignore|Ignorar|Acesse)|(?:Comece|Experimente|Acesse) agora (?:gr[aá]tis|noss[ao]s?))/i;
 const DATASET_PAGE_NOISE = /(?:Seguidores\s+0|Não há descrição para essa organização|Social\s+Twitter\s+Facebook|Dados e recursos\s+Dicionário de Dados|Explorar\s+Mais informações\s+Ir para recurso|Skip to main content\s+Início\s+Organizações)/i;
 const GENERIC_DATASET_LIMITATION = /A página consultada não detalha todas as limitações, a atualização e a qualidade do recurso/i;
 const TAG_DUMP = /(?:^|\.\s)(?:[A-Z][A-Z0-9-]{2,}\s+){3,}[A-Z][A-Z0-9-]{2,}(?:\.|$)/;
+const OPPORTUNITY_ROUNDUP = /\b(?:deadlines? approaching|upcoming deadlines?|opportunities? (?:this|of the) week|funding roundup|weekly opportunities)\b/i;
+const FAQ_PAGE_TITLE = /\b(?:faq|faqs|frequently asked questions)\b/i;
+const SEO_TITLE_STUFFING = /\b(?:applications? now open|apply now|worldwide\s*\(|earn\s*[£$]|stipend\s*\))/i;
+const SCRAPED_LIST_DUMP = /(?:\b(?:Jude Ogar|Facebook X LinkedIn|Close Menu Home|Skip to content)\b|\b(?:Africa, America, Asia, Australia and Oceania|Europe),?\s*(?:Awards?|Fellowships?|Grants?)\b)/i;
+const SOURCE_PLACEHOLDER = /(?:consulte a (?:chamada|p[aá]gina|fonte) oficial para (?:confirmar|verificar)|a chamada oficial informa|a p[aá]gina oficial detalha|a fonte consultada n[aã]o informa os requisitos)/i;
+const RAW_INDICATOR_CODE = /\b\d+\.\d+\.[A-Za-z][A-Za-z0-9.]+\b/;
 const ENGLISH = /\b(?:the|and|for|with|from|that|this|your|into|using|search|tool|data|free|online|website|information|allows|provides)\b/gi;
 const PORTUGUESE = /\b(?:o|a|os|as|de|do|da|em|para|com|que|por|uma|um|dados|ferramenta|permite|consulta|acesso|fonte|pode|oferece)\b/gi;
 
@@ -24,12 +32,24 @@ function englishDominant(value) {
 
 function publicContentIssues(category,record) {
   const issues=[];
+  if(category==='opportunities') {
+    const title=String(record?.title||'').trim();
+    if(OPPORTUNITY_ROUNDUP.test(title))issues.push('title: página de agregação/agenda não é uma chamada individual');
+    if(FAQ_PAGE_TITLE.test(title))issues.push('title: página de perguntas frequentes não é uma chamada individual');
+    if(title.length>150||SEO_TITLE_STUFFING.test(title))issues.push('title: texto de SEO ou título copiado da fonte');
+    if(RAW_INDICATOR_CODE.test(title))issues.push('title: código técnico da fonte precisa de nome editorial');
+  }
   for(const field of narrativeFields[category]||[]) {
     const value=record?.[field];
     if(typeof value!=='string'||!value.trim())continue;
     if(PROCESS_LANGUAGE.test(value))issues.push(`${field}: linguagem de processo interno`);
     if(NAVIGATION_NOISE.test(value))issues.push(`${field}: texto de navegação ou página copiado`);
+    if(SOCIAL_SHARE_NOISE.test(value))issues.push(`${field}: botões de compartilhamento copiados`);
+    if(PROMOTIONAL_CTA.test(value))issues.push(`${field}: chamada promocional copiada`);
     if(TAG_DUMP.test(value))issues.push(`${field}: sequência de etiquetas copiada`);
+    if(category==='opportunities'&&field==='summary'&&SOURCE_PLACEHOLDER.test(value))issues.push('summary: texto genérico que transfere a verificação para a pessoa leitora');
+    if(category==='opportunities'&&(SCRAPED_LIST_DUMP.test(value)||OPPORTUNITY_ROUNDUP.test(value)))issues.push(`${field}: lista/agregação copiada em vez de descrição de uma chamada`);
+    if(category==='opportunities'&&field==='summary'&&/(?:…|\.\.\.)/.test(value))issues.push('summary: texto truncado');
     if(category==='datasets'&&DATASET_PAGE_NOISE.test(value))issues.push(`${field}: navegação do portal copiada`);
     if(category==='datasets'&&field==='limitations'&&GENERIC_DATASET_LIMITATION.test(value))issues.push('limitations: aviso genérico sem limite documentado');
   }
@@ -63,6 +83,7 @@ function assertPublicationContent(category,record,{requireCompleteSummary=false}
 
   const main=category==='opportunities'?record?.summary:category==='datasets'?record?.description:record?.desc;
   if(category==='opportunities'&&requireCompleteSummary&&(!/[.!?]["”']?$/.test(String(main||'').trim())||/(?:\.{3}|…)/.test(String(main||''))||/Consulte a página oficial para verificar prazo, elegibilidade/i.test(String(main||''))))blocking.push('summary: resumo incompleto ou genérico');
+  if(category==='opportunities'&&record?.scope&&/(?:\b(?:qualquer|any|all|todos?)\s+[A-Z]\s*$|\betc\s*$|\b(?:antes do dia|at[ée] o dia)\s+\d{1,2}\s+de\s+\w+\s*$)/i.test(record.scope))blocking.push('scope: requisito truncado');
   if(category==='datasets'&&!String(main||'').trim())blocking.push('description: descrição editorial ausente');
   if(category==='tools'&&/A página do produto não detalha todos os limites de uso, preços, retenção ou licença/i.test(String(main||'')))blocking.push('desc: aviso genérico em vez de limite documentado');
   if(blocking.length)throw new Error(`Public content policy rejected ${record?.id||'record'}: ${blocking.join('; ')}`);

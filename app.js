@@ -73,12 +73,23 @@ function head(k,t,l){return'<div class="eyebrow">'+k+'</div><h1>'+t+'</h1><p cla
 function freshness(o){let a=age(o);return a==null?"não verificado":a===0?"verificado hoje":a===1?"verificado há 1 dia":"verificado há "+a+" dias"}
 function shortDesc(o){
  const text=(o.summary||o.desc||"").trim().replace(/\s+/g," ");
- if(text.length<=170)return text;
- const cut=text.lastIndexOf(" ",167);
- return text.slice(0,cut>90?cut:167).trimEnd()+"…";
+ // Preserve complete sentences in overview cards. Character slicing used to
+ // publish visibly broken summaries (including in “Próximos prazos”).
+ const sentences=text.split(/(?<=[.!?])\s+/).filter(Boolean);
+ if(sentences.length<2||sentences[0].length>210)return sentences[0]||text;
+ return sentences.slice(0,2).join(" ");
 }
 function orow(o){return'<div class="row clickable" onclick="location.hash=\'oportunidade/'+o.id+'\'"><div><div class="org">'+o.org+'</div><h3>'+o.title+' '+stateMark("opportunity",o.id)+'</h3>'+discoveryLine(o)+'<p class="oppsummary">'+escHTML(shortDesc(o))+'</p>'+(o.themes||[]).map(x=>badge(x)).join("")+quickActions(o)+'</div><div><div class="meta">'+(o.deadline?fmt(o.deadline):o.deadlineStatus==="rolling"?"Fluxo contínuo":"Sem data confirmada")+'</div></div><div>'+(personalReady()?'<span class="score">'+o.fit+'</span><span class="meta"> / 10 · PLOT.</span>':'Requisitos na fonte oficial')+'</div><div>'+(personalReady()?badge(o.eligibility,false):'<a href="'+o.rules+'" target="_blank" rel="noopener">Consultar regras ↗</a>')+'</div></div>'}
 function updateItemHref(type,id){if(type==="nova-oportunidade")return"#oportunidade/"+encodeURIComponent(id);if(type==="dados")return"#base/"+encodeURIComponent(id);return"#ferramentas/"+encodeURIComponent(id)}
+function updateExcerpt(value){
+ const text=String(value||"").replace(/\s+/g," ").trim();
+ if(text.length<=170)return text;
+ // Keep the first full sentence even if it exceeds the preferred preview length.
+ const sentences=typeof Intl.Segmenter==="function"
+  ?Array.from(new Intl.Segmenter("pt-BR",{granularity:"sentence"}).segment(text),part=>part.segment.trim())
+  :text.split(/(?<=[.!?])\s+/);
+ return sentences[0]||text;
+}
 function dailyUpdatePanel(){
  const types=[["nova-oportunidade","Oportunidades"],["dados","Dados & Bases"],["ferramentas","Ferramentas"]];
  const entries=(D.changelog||[]).filter(x=>types.some(([type])=>type===x.type)).sort((a,b)=>b.date.localeCompare(a.date));
@@ -94,8 +105,8 @@ function dailyUpdatePanel(){
     seen.add(key);
     const record=catalogs[type].find(x=>x.id===id);
     if(!id||!record)continue;
-    items.push({id,title:item.title||record?.title||record?.name||entry.title,
-     detail:record?.summary||record?.description||record?.desc||item.detail||"",
+    items.push({id,title:record?.title||record?.name||item.title||entry.title,
+     detail:updateExcerpt(record?.summary||record?.description||record?.desc||item.detail||""),
      series:type==="dados"&&/^https:\/\/api\.worldbank\.org\/v2\/country\/(?:all|[A-Z]{3})\/indicator\/5\.1\.[^?]+\?source=34(?:&|$)/i.test(record.api||"")});
    }
   }

@@ -17,3 +17,11 @@ test('does not follow social or document links as an opportunity evidence page',
  const html='<a href="https://facebook.com/example">Eligibility FAQ</a><a href="/guidelines.pdf">Application requirements</a><a href="/apply">Apply now</a>';
  assert.equal(officialOpportunityTarget(html,'https://example.org/fellowship'),'https://example.org/apply');
 });
+
+test('aggregator metadata does not substitute for an external official call',()=>{
+ const {isOpportunityAggregator}=require('../scripts/opportunity-primary-target');
+ const html='<main><a href="/eligibility">Application FAQ</a><a href="https://gfmd.info/fundings/other">Full details</a><a href="https://www.facebook.com/example">Official website</a><a href="https://foundation.example.org/grants">Official website</a></main>';
+ const base='https://opportunitiesforafricans.com/a-call/';
+ assert.equal(isOpportunityAggregator(base),true);
+ assert.equal(officialOpportunityTarget(html,base,{externalOnly:true}),'https://foundation.example.org/grants');
+});

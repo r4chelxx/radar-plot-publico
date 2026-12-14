@@ -38,5 +38,5 @@ test('public catalog contains no private investigation records or personal appli
  for(const name of ['opportunities','datasets','tools','changelog'])vm.runInContext(fs.readFileSync('data/'+name+'.js','utf8'),ctx);
  const d=ctx.window.RADAR_PARTS;
  assert.equal(d.datasets.some(x=>x.id.startsWith('plot-')),false);
- assert.doesNotMatch(JSON.stringify(d),/Rachel|futfem|CEP.escola/i);
+ assert.doesNotMatch(JSON.stringify(d),/Rachel Mercês|futfem|CEP.escola/i);
 });

@@ -69,3 +69,20 @@ test('rediscovery preserves category, archive metadata and HTTP status until rei
   assert.equal(run().httpStatus,200);
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('history remembers a public catalog redirect without treating it as a failed request or approving it',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-catalog-history-'));
+ try{
+  fs.mkdirSync(path.join(dir,'intake'));
+  const url='https://example.org/shortcut';
+  const id=identity(url).id;
+  fs.writeFileSync(path.join(dir,'intake/candidate-triage.json'),JSON.stringify({leads:[{url,title:'Grant',category:'opportunities',classification:'needs-editorial-review'}]}));
+  fs.writeFileSync(path.join(dir,'intake/lead-evidence.json'),JSON.stringify({results:[{url,historicalId:id,pageStatus:'catalog-match',finalUrl:'https://example.org/grant?utm_source=mail'}]}));
+  cp.execFileSync(process.execPath,[script],{cwd:dir});
+  const history=JSON.parse(fs.readFileSync(path.join(dir,'intake/lead-history-next.json')));
+  const delta=JSON.parse(fs.readFileSync(path.join(dir,'intake/lead-history-delta.json')));
+  assert.equal(history.leads[id].catalogTargetUrl,'https://example.org/grant');
+  assert.equal(history.leads[id].editorialStatus,'unverified');
+  assert.equal(delta.summary.unreachable,0);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});

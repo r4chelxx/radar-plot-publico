@@ -14,28 +14,33 @@ function retryKind(reason){
  return null;
 }
 
-function collect(retained,previous={schemaVersion:1,items:[]},now=new Date()){
+function collect(retained,previous={schemaVersion:1,items:[]},now=new Date(),queue=[]){
  if(previous.schemaVersion!==1||!Array.isArray(previous.items))throw Error('Invalid retry index');
- const items=new Map(previous.items.map(x=>[x.id,x]));let matched=0,unmatched=0;
+ const terminal=new Set(['published','duplicate','rejected','archived']);
+ const resolved=new Set(queue.filter(item=>terminal.has(item.status)).map(item=>item.id));
+ const items=new Map(previous.items.filter(x=>!resolved.has(x.id)).map(x=>[x.id,x]));
+ const removedResolved=previous.items.length-items.size;
+ let matched=0,unmatched=0;
  for(const row of retained.records||[]){
   const kind=retryKind(row.reason);if(!kind)continue;
   const entry=row.entry||{},r=entry.record||{},category=entry.category;
   if(!categories.has(category)){unmatched++;continue;}
   let found=false;
-  for(const value of [r.discoveryUrl,r.url,r.rules,r.apply,entry.officialUrl,entry.review?.officialUrl]){
+  for(const value of [entry.source?.discoveryUrl,entry.review?.discoveryUrl,r.discoveryUrl,r.url,r.rules,r.apply,entry.officialUrl,entry.review?.officialUrl]){
    if(!value)continue;
-   try{const {id}=identity(value),old=items.get(id);items.set(id,{id,category,firstSeen:old?.firstSeen||now.toISOString(),lastSeen:now.toISOString(),kinds:[...new Set([...(old?.kinds||[]),kind])].sort()});found=true}catch{}
+   try{const {id}=identity(value),old=items.get(id);if(resolved.has(id))continue;items.set(id,{id,category,firstSeen:old?.firstSeen||now.toISOString(),lastSeen:now.toISOString(),kinds:[...new Set([...(old?.kinds||[]),kind])].sort()});found=true}catch{}
   }
   if(found)matched++;else unmatched++;
  }
- return {index:{schemaVersion:1,items:[...items.values()]},matched,unmatched};
+ return {index:{schemaVersion:1,items:[...items.values()]},matched,unmatched,removedResolved};
 }
 function validate(index){if(index.schemaVersion!==1||!Array.isArray(index.items))throw Error('Invalid retry index');for(const x of index.items){if(!/^[a-f0-9]{64}$/.test(x.id)||!categories.has(x.category)||Object.keys(x).some(k=>!['id','category','firstSeen','lastSeen','kinds'].includes(k)))throw Error('Unsafe retry item');if(x.kinds&&(!Array.isArray(x.kinds)||x.kinds.some(k=>!['translation','evidence'].includes(k))))throw Error('Invalid retry kind');}return index;}
 if(require.main===module){
- const [before,retained,out]=process.argv.slice(2);if(!before||!retained||!out)throw Error('Usage: review-retry-index.js CURRENT RETAINED OUTPUT');
+ const [before,retained,out,queuePath]=process.argv.slice(2);if(!before||!retained||!out)throw Error('Usage: review-retry-index.js CURRENT RETAINED OUTPUT');
  const current=fs.existsSync(before)?JSON.parse(fs.readFileSync(before,'utf8')):{schemaVersion:1,items:[]};
  const rows=fs.existsSync(retained)?JSON.parse(fs.readFileSync(retained,'utf8')):{records:[]};
- const result=collect(rows,validate(current));validate(result.index);fs.writeFileSync(out,JSON.stringify(result.index,null,2)+'\n');
- console.log(JSON.stringify({total:result.index.items.length,matched:result.matched,unmatched:result.unmatched}));
+ const queue=queuePath&&fs.existsSync(queuePath)?JSON.parse(fs.readFileSync(queuePath,'utf8')).candidates||[]:[];
+ const result=collect(rows,validate(current),new Date(),queue);validate(result.index);fs.writeFileSync(out,JSON.stringify(result.index,null,2)+'\n');
+ console.log(JSON.stringify({total:result.index.items.length,matched:result.matched,unmatched:result.unmatched,removedResolved:result.removedResolved}));
 }
 module.exports={collect,validate,retryKind};

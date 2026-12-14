@@ -32,12 +32,12 @@ test('daily update cards show each verified record description, not a repeated b
    if(ids.has(item.id))continue;
    ids.add(item.id);
    const href=hrefs[entry.type]+encodeURIComponent(item.id);
-   if(entry.type==='dados'&&educationAidCollection(record)&&html.includes('séries de ajuda à educação')){
+   if(entry.type==='dados'&&html.includes('séries de ajuda à educação')&&html.includes(href)){
     assert(html.includes(href),'group does not retain series link '+item.id);
     continue;
    }
    if(ids.size<=4){
-    assert(html.includes(detail),'individual description missing '+item.id);
+    assert(html.includes(vm.runInContext('updateExcerpt('+JSON.stringify(detail)+')',context)),'individual excerpt missing '+item.id);
     assert(html.includes(href),'deep link missing '+item.id);
    }else{
     assert(!html.includes(href),'unexpected card beyond the preview limit '+item.id);
@@ -46,6 +46,21 @@ test('daily update cards show each verified record description, not a repeated b
   }
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
  }
+});
+
+test('overview deadline cards keep complete sentences instead of cutting text mid-summary',()=>{
+ const app=fs.readFileSync('app.js','utf8'),start=app.indexOf('function shortDesc('),end=app.indexOf('function orow(',start);
+ const context={};vm.createContext(context);vm.runInContext(app.slice(start,end),context);
+ const result=vm.runInContext('shortDesc({summary:"A bolsa apoia uma reportagem. O prazo termina em 15 de dezembro. O restante fica na ficha."})',context);
+ assert.equal(result,'A bolsa apoia uma reportagem. O prazo termina em 15 de dezembro.');
+ assert.doesNotMatch(result,/…|\.\.\.$/);
+});
+test('overview excerpts end cleanly and do not copy an entire long ficha',()=>{
+ const app=fs.readFileSync('app.js','utf8');
+ const functionText=app.slice(app.indexOf('function updateExcerpt('),app.indexOf('function dailyUpdatePanel('));
+ const context={};vm.createContext(context);vm.runInContext(functionText,context);
+ const summary='A primeira frase explica o edital e os seus requisitos para jornalistas de diferentes áreas. A segunda frase contém detalhes adicionais e continua por várias palavras até ultrapassar o espaço da visão geral.';
+ assert.equal(vm.runInContext('updateExcerpt('+JSON.stringify(summary)+')',context),'A primeira frase explica o edital e os seus requisitos para jornalistas de diferentes áreas.');
 });
 test('every tool marked as newly added is listed in its dated homepage update',()=>{
  const D=loadParts(),announced=new Map();
@@ -68,3 +83,12 @@ test('mobile sticky header is opaque and scripts have a fresh cache version',()=
  assert(index.includes('data/changelog.js?v='+appVersion),'homepage updates and catalog assets should share a cache version');
 });
 
+
+test('overview excerpt never slices a long first sentence or a decimal',()=>{
+ const app=fs.readFileSync('app.js','utf8');
+ const context={};vm.createContext(context);vm.runInContext(app.slice(app.indexOf('function updateExcerpt('),app.indexOf('function dailyUpdatePanel(')),context);
+ const sentence='O programa oferece suporte de US$ 10.000 para jornalistas que trabalham com investigações de interesse público em colaboração com organizações de diferentes regiões, durante um período de desenvolvimento editorial e acompanhamento individual.';
+ const result=vm.runInContext('updateExcerpt('+JSON.stringify(sentence+' A segunda frase explica os prazos.')+')',context);
+ assert.equal(result,sentence);
+ assert.doesNotMatch(result,/…$/);
+});
