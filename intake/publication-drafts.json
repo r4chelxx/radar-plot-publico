@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T08:02:04.332Z",
-  "sourceQueueUpdatedAt": "2026-12-13T08:01:42.313Z",
+  "generatedAt": "2026-12-14T02:31:45.960Z",
+  "sourceQueueUpdatedAt": "2026-12-14T02:31:23.583Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 13,
-    "drafts": 13,
+    "eligibleForDrafting": 10,
+    "drafts": 10,
     "byCategory": {
-      "opportunities": 7,
+      "opportunities": 6,
       "datasets": 1,
-      "tools": 5
+      "tools": 3
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -350,7 +350,7 @@
         "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
         "discoveryProviders": [],
         "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-13T08:01:32.642Z",
+        "checkedAt": "2026-12-14T02:31:12.196Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -375,114 +375,6 @@
         "linkCheckedAt": "2026-12-13",
         "linkCheckStatus": "ok",
         "desc": "Use this calculator to work out the percentage increase or decrease from one number to another"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "07dee6a6396a971d32cba6d23bbbd908178d58e4fe9b1389f066cfd21f91b50d",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
-        "discoveryProviders": [
-          "Opportunity Desk"
-        ],
-        "pageTitle": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk",
-        "checkedAt": "2026-12-12T10:12:59.435Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-22",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk Close Menu Home Conferences Training Scholarships Undergraduate Short Courses Online Courses Masters/Postgraduate PhD Postdoctoral Study Abroad Study in Africa Study in Asia Study in Australia Study in Europe Study in USA Competitions Awards Grants Fellowships Jobs Internships Volunteering Blog OD Specials OD Live Series Young Person of the Month Mentorship OD Mentors Success Stories How-To General Tips ODIC 2026 ODIC 2026 Application ODIC Judges ODIC 2025 Winners ODIC 2023 Winners ODIC 2022 Winners ODIC 2021 Winners ODIC 2019 Winners ODIC 2018 Winners ODIC 2017 Winners ODIC 2016 Winners Search Asia Africa Australia and Oceania America Europe Deadlines Approaching Facebook X (Twitter) Instagram Saturday, December 12 Facebook X (Twitter) LinkedIn Instagram Telegram CJF Black Journalism Fellowships 2027 (up to $35,000) Jude Ogar December 10, 2026 2 Mins Read Facebook Twitter WhatsApp Pinterest LinkedIn Tumblr Email Telegram Deadline: January 22, 2027 Applications are invited for the Canadian Journalism Foundation (CJF) Black Journalism Fellowships 2027 . The fellowships aim to amplify Black voices, improve coverage of Black issues in the news and cultivate future Black media leaders. Each fellowship provides a unique opportunity for an early-career Black journalist—with one-to-five years’ experience—to be hosted for six months at a CBC/Radio-Canada (English and French), Globe and Mail or CTV News newsroom. The fellowship categories are: CJF-Globe and Mail Black Business Journalism Fellowship CJF-CBC/Radio-Canada Black Journalism Fellowship CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship CJF-CTV News Black Journalism Fellowship Benefits All fellows receive a stipend for this period of $35,000, paid in instalments on the 15th and last day of every month. Eligibility The CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship opportunity is available to Black Canadian women. Full-time CBC News/Radio-Canada, CTV News or The Globe and Mail employees are not eligible to apply. Casual or contract employees of CBC News/Radio-Canada, CTV News or The Globe and Mail are eligible to apply. The successful applicants must be able to relocate. Application Successful Fellows will be asked to complete a post-Fellowship report highlighting their work and experience to be published on the CJF website and in CJF communications. Click here to apply For more information, visit CJF Black Journalism Fellowships . Share. Facebook Twitter WhatsApp LinkedIn Email Pinterest Telegram Previous Article Allbritton Journalism Institute (AJI) Fellowship 2027-2029 (up to $60,000) Next Article CJF Indigenous Health Journalism Fellowship 2027 ($100,000 stipend) Jude Ogar Website Jude Ogar is an educator and youth development practitioner with years of experience working in the education and youth development space. He is passionate about the development of youth in Africa. Related Posts FCDO Senior Research Fellowships 2027 December 12, 2026 Closes in 37 days Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 December 12, 2026 Closes in 30 days Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) December 12, 2026 Closes in 19 days Search for: Receive Opportunity Alerts! Join over 100,000 email subscribers to receive weekly summary of opportunities. Sign up here . OD YPOM – Ilu Jane Ilu Jane from Nigeria is OD Young Person of the Month – December 2026. Read more . Latest Posts L’Oréal Paris Women for Worth Awards 2027 FCDO Senior Research Fellowships 2027 Vienna BioCenter Summer School & the Boehringer Ingelheim Stiftung Talents for Future Program 2027 Stanford AI Governance Lab Policy Fellows Program 2027 (up to $115,000) CREATE Regional Journalist Resilience Training 2027 United Nations Convention to Combat Desertification (UNCCD) Land Hero 2027-2028 ($1,000 grant) International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize) United Nations OHCHR Third Youth Human Rights Challenge 2026 Follow on Twitter Tweets by @OpportunityDesk Follow Us on Social Media Submit Type above and press Enter to search. Press Esc to cancel. Ad Blocker Enabled! Our website is made possible by displaying online advertisements to our visitors. Please support us by disabling your Ad Blocker.",
-        "structuredData": [
-          {
-            "@type": [
-              "Person",
-              "Organization"
-            ],
-            "name": "Opportunity Desk"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Opportunity Desk",
-            "url": "https://opportunitydesk.org"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://opportunitydesk.org/wp-content/uploads/2026/12/CJF-Black-Journalism-Fellowships-2027.png"
-          },
-          {
-            "@type": "WebPage",
-            "name": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk",
-            "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
-            "datePublished": "2026-12-10T04:23:40+00:00",
-            "dateModified": "2026-12-10T04:23:42+00:00"
-          },
-          {
-            "@type": "Person",
-            "name": "Jude Ogar",
-            "url": "https://opportunitydesk.org/author/judeogar/"
-          },
-          {
-            "@type": "BlogPosting",
-            "name": "CJF Black Journalism Fellowships 2027 (up to $35,000) - Opportunity Desk",
-            "description": "Deadline: January 22, 2027",
-            "author": {
-              "name": "Jude Ogar"
-            },
-            "datePublished": "2026-12-10T04:23:40+00:00",
-            "dateModified": "2026-12-10T04:23:42+00:00"
-          },
-          {
-            "@type": "Article",
-            "url": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "Opportunity Desk"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Jude Ogar",
-              "url": "https://opportunitydesk.org/author/judeogar/"
-            },
-            "datePublished": "2026-12-10T04:23:40+00:00",
-            "dateModified": "2026-12-10T04:23:42+00:00"
-          },
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "07dee6a6396a971d32cba6d23bbbd908178d58e4fe9b1389f066cfd21f91b50d",
-        "org": "Opportunity Desk",
-        "title": "CJF Black Journalism Fellowships 2027 (up to $35,000)",
-        "summary": "The fellowships aim to amplify Black voices, improve coverage of Black issues in the news and cultivate future Black media leaders. Each fellowship provides a unique opportunity for an early-career Black journalist—with one-to-five years’ experience—to be hosted for six months at a CBC/Radio-Canada (English and French), Globe and Mail or CTV News newsroom. The fellowship categories are: CJF-Globe and Mail Black Business Journalism Fellowship CJF-CBC/Radio-Canada Black Journalism Fellowship CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship CJF-CTV News Black Journalism Fellowship Benefits All fellows receive a stipend for this period of $35,000, paid in instalments on the 15th and last day of every month.",
-        "type": "Fellowship",
-        "scope": "The CJF-CBC/Radio-Canada Black Women’s Journalism Fellowship opportunity is available to Black Canadian women. applicants must be able to relocate",
-        "themes": [
-          "Gênero",
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-01-22",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/",
-        "apply": "https://opportunitydesk.org/2026/12/10/cjf-black-journalism-fellowships-2027/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -661,7 +553,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-13T08:01:26.661Z",
+        "checkedAt": "2026-12-14T02:31:08.685Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -711,7 +603,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "checkedAt": "2026-12-12T07:53:46.793Z",
+        "checkedAt": "2026-12-13T08:03:28.709Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -748,234 +640,6 @@
       "missingFields": [
         "org"
       ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "1f573762b3bc8e5d84c5c8696e452c4de146c7af8a704a2b01dda3dda78c6e25",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/?ref=garimpo.news",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "Almost every Discord voice and video call now enjoys end-to-end encryption",
-        "checkedAt": "2026-12-13T08:01:33.332Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
-        "structuredData": [
-          {
-            "@type": "NewsArticle",
-            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
-            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "PC Gamer",
-              "url": "https://www.pcgamer.com"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Jess Kinghorn",
-              "description": "Jess has been writing about games for over ten years, spending a significant chunk of that time working on print publications PLAY and Official PlayStation Magazine. When she’s not investigating all things hardware here, she's either constructing a passionate defence of a 7/10 game, daydreaming about her debut novel, or feeling wistful about the last time she chased some nerds around a field with an oversized foam sword. ",
-              "url": "https://www.pcgamer.com/author/jess-kinghorn/"
-            },
-            "datePublished": "2026-05-19T15:11:24+00:00",
-            "dateModified": "2026-05-19T15:11:24+00:00"
-          },
-          {
-            "@type": "WebPage",
-            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
-            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "ImageObject",
-            "description": "Discord logo displayed on a phone screen and Discord website displayed on a screen in the background are seen in this illustration photo taken in Krakow, Poland on November 5, 2022.",
-            "url": "https://cdn.mos.cms.futurecdn.net/bK4uZhxvRgcb85EAubQrc.jpg"
-          },
-          {
-            "@type": "ImageObject",
-            "description": "Linus Torvalds holds a small PC onto the screen of which Discord has been photoshopped clumsily.",
-            "url": "https://cdn.mos.cms.futurecdn.net/id4wHipjYPcsESTxAdLoj3.jpg"
-          },
-          {
-            "@type": "ImageObject",
-            "description": "Discord hackers distribute malware that can stay persistent for months",
-            "url": "https://cdn.mos.cms.futurecdn.net/cQky3vgcKgB2hQgKLThUsn.jpg"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "GTA 6",
-            "url": "https://www.pcgamer.com/grand-theft-auto-6/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Nvidia",
-            "url": "https://www.pcgamer.com/tag/jensen-huang/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Top 100 ",
-            "url": "https://www.pcgamer.com/games/the-top-100-pc-games-2026/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Clips",
-            "url": "https://www.pcgamer.com/clips/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Giveaways",
-            "url": "https://www.pcgamer.com/giveaways/"
-          },
-          {
-            "@type": "ItemList",
-            "name": "Main Navigation",
-            "description": "Site navigation"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "1f573762b3bc8e5d84c5c8696e452c4de146c7af8a704a2b01dda3dda78c6e25",
-        "name": "Almost every Discord voice and video call now enjoys end-to-end encryption",
-        "kind": "software para análise de dados",
-        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/?ref=garimpo.news",
-        "linkCheckedAt": "2026-12-13",
-        "linkCheckStatus": "ok",
-        "desc": "Likely one of the internet’s most platform-diverse E2EE voice and video implementations."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "abfc18c640950aec78e6a39a783031adf6dbae118351de7f896209137b35be8b",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
-        "checkedAt": "2026-12-13T08:01:33.926Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
-        "structuredData": [
-          {
-            "@type": "NewsArticle",
-            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
-            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
-            "publisher": {
-              "@type": "Organization",
-              "name": "PC Gamer",
-              "url": "https://www.pcgamer.com"
-            },
-            "author": {
-              "@type": "Person",
-              "name": "Jess Kinghorn",
-              "description": "Jess has been writing about games for over ten years, spending a significant chunk of that time working on print publications PLAY and Official PlayStation Magazine. When she’s not investigating all things hardware here, she's either constructing a passionate defence of a 7/10 game, daydreaming about her debut novel, or feeling wistful about the last time she chased some nerds around a field with an oversized foam sword. ",
-              "url": "https://www.pcgamer.com/author/jess-kinghorn/"
-            },
-            "datePublished": "2026-05-19T15:11:24+00:00",
-            "dateModified": "2026-05-19T15:11:24+00:00"
-          },
-          {
-            "@type": "WebPage",
-            "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very nearly every voice and video call | PC Gamer",
-            "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "ImageObject",
-            "description": "Discord logo displayed on a phone screen and Discord website displayed on a screen in the background are seen in this illustration photo taken in Krakow, Poland on November 5, 2022.",
-            "url": "https://cdn.mos.cms.futurecdn.net/bK4uZhxvRgcb85EAubQrc.jpg"
-          },
-          {
-            "@type": "ImageObject",
-            "description": "Linus Torvalds holds a small PC onto the screen of which Discord has been photoshopped clumsily.",
-            "url": "https://cdn.mos.cms.futurecdn.net/id4wHipjYPcsESTxAdLoj3.jpg"
-          },
-          {
-            "@type": "ImageObject",
-            "description": "Discord hackers distribute malware that can stay persistent for months",
-            "url": "https://cdn.mos.cms.futurecdn.net/cQky3vgcKgB2hQgKLThUsn.jpg"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "GTA 6",
-            "url": "https://www.pcgamer.com/grand-theft-auto-6/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Nvidia",
-            "url": "https://www.pcgamer.com/tag/jensen-huang/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Top 100 ",
-            "url": "https://www.pcgamer.com/games/the-top-100-pc-games-2026/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Clips",
-            "url": "https://www.pcgamer.com/clips/"
-          },
-          {
-            "@type": "SiteNavigationElement",
-            "name": "Giveaways",
-            "url": "https://www.pcgamer.com/giveaways/"
-          },
-          {
-            "@type": "ItemList",
-            "name": "Main Navigation",
-            "description": "Site navigation"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "abfc18c640950aec78e6a39a783031adf6dbae118351de7f896209137b35be8b",
-        "name": "Discord just got the privacy feature it probably should have had for years, introducing end-to-end encryption for very…",
-        "kind": "software para análise de dados",
-        "url": "https://www.pcgamer.com/hardware/discord-just-got-the-privacy-feature-it-probably-should-have-had-for-years-introducing-end-to-end-encryption-for-very-nearly-every-voice-and-video-call/",
-        "linkCheckedAt": "2026-12-13",
-        "linkCheckStatus": "ok",
-        "desc": "Likely one of the internet’s most platform-diverse E2EE voice and video implementations."
-      },
-      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
