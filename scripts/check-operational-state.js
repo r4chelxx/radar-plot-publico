@@ -3,13 +3,15 @@
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
 const {identity}=require('./lead-identity');
+const {loadCatalogIndex,findCatalogMatch}=require('./public-catalog-index');
 const vm=require('node:vm');
 const path=require('node:path');
 const terminal=new Set(['published','rejected','duplicate','archived']);
 function catalogPublishedIds(){
  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
  const ids=new Set();
- for(const file of ['opportunities.js','datasets.js','tools.js']){
+ const opportunities=fs.existsSync(path.join(__dirname,'..','data','public-opportunities.js'))?'public-opportunities.js':'opportunities.js';
+ for(const file of [opportunities,'datasets.js','tools.js']){
   const full=path.join(__dirname,'..','data',file);
   try{vm.runInContext(fs.readFileSync(full,'utf8'),context,{filename:full});}catch{continue;}
  }
@@ -22,6 +24,7 @@ function catalogPublishedIds(){
 function audit(queueData,historyData,decisionsData,options={}){
  const candidates=queueData.candidates||[];
  const publishedIds=options.publishedIds||catalogPublishedIds();
+ const catalogIndex=options.catalogIndex||(options.publishedIds?null:loadCatalogIndex());
  const leads=historyData.leads||{};
  const decisions=decisionsData.decisions||[];
  assert(Array.isArray(candidates),'Editorial queue must be an array');
@@ -39,7 +42,10 @@ function audit(queueData,historyData,decisionsData,options={}){
   try{canonicalId=identity(item.url).id}catch(e){errors.push('Unsafe queue URL '+item.id);continue}
   if(item.id!==canonicalId)errors.push('Noncanonical queue ID '+item.id);
   const history=leads[item.id];
-  const catalogPublished=publishedIds.has(item.id);
+  // The queue reconciler also accepts a unique public discovery URL or a
+  // World Bank series alias. Verify against that same public catalog identity.
+  const catalogMatch=catalogIndex&&findCatalogMatch(catalogIndex,item);
+  const catalogPublished=publishedIds.has(item.id)||Boolean(catalogMatch&&!catalogMatch.editionNeedsReview);
   if(!history&&!catalogPublished){errors.push('Missing historical lead '+item.id);continue}
   if(catalogPublished&&!terminal.has(item.status)){errors.push('Catalog-published item incorrectly queued '+item.id+' '+item.status);continue}
   const decision=decisionById.get(item.id);
