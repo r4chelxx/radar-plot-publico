@@ -86,7 +86,7 @@ test('authenticated private records load and are scrubbed on sign-out',async ({p
 test('public home and calendar provide useful information without authentication',async ({page})=>{
  await page.route('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0',route=>route.abort());
  await page.goto('/#visao');
- await expect(page.getByRole('link',{name:'Explorar oportunidades'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Explorar oportunidades',exact:true})).toBeVisible();
  await expect(page.locator('#app .metrics .metric')).toHaveCount(4);
  await expect(page.locator('#nav a[href="#pautas"]')).toBeHidden();
  await page.goto('/#calendario');

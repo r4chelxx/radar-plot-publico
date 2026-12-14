@@ -4,6 +4,8 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const {identity,isStaticEditorialAsset}=require('./lead-identity');
+const {loadCatalogIndex,findCatalogMatch,urlKey}=require('./public-catalog-index');
+const catalog=loadCatalogIndex();
 const allowed=new Set(['web','gmail','linkedin']);
 const categories=new Set(['opportunities','datasets','tools','uncategorized']);
 const inputs=process.argv.slice(2);
@@ -28,6 +30,12 @@ for(const file of inputs){
    // Replace navigation placeholders when another source provides a useful title for the same URL.
    const genericTitle=/^(?:untitled candidate|dataset candidate|home|about|read more|learn more|view details|details|apply|more)$/i;
    if(genericTitle.test(entry.title.trim())&&!genericTitle.test(title.trim())&&title.trim())entry.title=title;
+   const match=findCatalogMatch(catalog,item);
+   if(match?.editionNeedsReview){
+    entry.title=title;
+    entry.catalogRenewalHint=true;
+   }
+   if(item.catalogUrlAmbiguous===true||urlKey(item.url)!==urlKey(key.url))entry.catalogUrlAmbiguous=true;
    if(entry.category==='uncategorized'&&category!=='uncategorized')entry.category=category;
    for(const link of incomingLinks){if(!entry.resourceLinks.some(x=>x.url===link.url))entry.resourceLinks.push({url:link.url,label:String(link.label||'Official resource').slice(0,160)});}
    if(incomingEvidence&&!entry.sourceEvidence)entry.sourceEvidence=incomingEvidence;

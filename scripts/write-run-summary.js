@@ -20,6 +20,8 @@ const visited=historical.filter(x=>x.lastInspectedAt).length;
 const reviewed=historical.filter(x=>x.reviewedAt).length;
 const approved=historical.filter(x=>x.editorialStatus==='approved').length;
 const published=historical.filter(x=>x.editorialStatus==='published').length;
+const generatedManifest=fs.existsSync('intake/approved-publications-next.json')?read('approved-publications-next.json'):{approved:[]};
+const generatedApprovals=generatedManifest.approved||[];
 const persistent=['schedule','workflow_dispatch','workflow_run'].includes(process.env.GITHUB_EVENT_NAME) && process.env.GITHUB_REF==='refs/heads/main';
 const rows=[
  '# Radar PLOT — relatório de descoberta',
@@ -39,6 +41,7 @@ const rows=[
  '| Oportunidades arquivadas reauditoradas (reabertura exige revisão) | '+(evidence.archivedRechecks??0)+' |',
  '| Links com decisão editorial registrada | '+reviewed+' |',
  '| Links aprovados no histórico | '+approved+' |',
+ '| Aprovações novas nesta execução, aguardando publicação | '+generatedApprovals.length+' |',
  '| Links publicados com confirmação no histórico | '+published+' |',
  '| Fontes consultadas nesta rodada | '+(coverage.checked??(intake.results||[]).length)+' |',
  '| Fontes cadastradas | '+(coverage.totalSources??'não informado')+' |',
@@ -72,6 +75,7 @@ const rows=[
  persistent?'**Persistência:** gravação programada em job separado; confirmar sucesso do job persist.':'**Persistência:** não gravada (execução de teste/PR).',
  !s.stateLoaded?'**Atenção:** não foi carregado histórico anterior; “inédito” significa apenas novo para esta execução.':'Histórico anterior carregado para comparação.',
  '',
+ '**Publicações desta execução:** confirmar no catálogo servido após o publicador; aprovações geradas neste workflow não comprovam publicação.',
  '**Verificação editorial:** inspeção técnica não equivale a aprovação. As decisões registradas exigem evidências explícitas.',
  '**Próxima ação:** revisar os candidatos priorizados no artefato editorial-review.json; confirmar fonte primária, escopo, prazo, elegibilidade e duplicatas antes de qualquer inclusão no catálogo.',
  'Menções a datas não equivalem a prazos confirmados. As candidaturas exigem checagem de fonte primária, prazo, elegibilidade e duplicatas.',

@@ -162,3 +162,25 @@ test('a newsletter tool with a corroborating title keeps its priority category',
   assert.equal(item.status,'pending');
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('a new edition on a published URL stays in the queue with its renewal evidence',()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'radar-renewal-queue-'));
+ try{
+  const p=name=>path.join(dir,name),catalog=p('catalog');
+  fs.mkdirSync(catalog);
+  const link=identity('https://example.org/fellowship');
+  fs.writeFileSync(path.join(catalog,'opportunities.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.opportunities=[];');
+  fs.writeFileSync(path.join(catalog,'public-opportunities.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.opportunities='+JSON.stringify([{id:'old',title:'Journalism Fellowship 2026',rules:link.url,deadline:'2026-10-20'}])+';');
+  for(const category of ['datasets','tools'])fs.writeFileSync(path.join(catalog,category+'.js'),'window.RADAR_PARTS.'+category+'=[];');
+  fs.writeFileSync(p('quality.json'),JSON.stringify({review:[{...link,title:'Journalism Fellowship 2027',category:'opportunities',classification:'needs-editorial-review',catalogRenewalHint:true}]}));
+  fs.writeFileSync(p('queue.json'),JSON.stringify({candidates:[{...link,title:'Journalism Fellowship 2026',category:'opportunities',status:'published',firstSeen:'2026-10-20',audit:{checkedAt:'2026-10-20',result:'available'}}]}));
+  fs.writeFileSync(p('history.json'),JSON.stringify({leads:{[link.id]:{editorialStatus:'published'}}}));
+  fs.writeFileSync(p('decisions.json'),JSON.stringify({decisions:[]}));
+  cp.execFileSync(process.execPath,[path.resolve('scripts/merge-editorial-queue.js'),p('quality.json'),p('queue.json'),p('history.json'),p('decisions.json')],{env:{...process.env,RADAR_CATALOG_DIR:catalog}});
+  const [item]=JSON.parse(fs.readFileSync(p('queue.json'))).candidates;
+  assert.equal(item.title,'Journalism Fellowship 2027');
+  assert.equal(item.status,'pending');
+  assert.equal(item.catalogRenewalHint,true);
+  assert.equal(item.audit,undefined);
+ }finally{fs.rmSync(dir,{recursive:true,force:true})}
+});
