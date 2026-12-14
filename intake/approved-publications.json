@@ -5072,53 +5072,6 @@
     {
       "category": "datasets",
       "record": {
-        "id": "auto-c3d55c7d2513ecb1",
-        "name": "Ajuda à educação — USAID",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.5_GHA.TOTA.AID.USAID?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.5_GHA.TOTA.AID.USAID",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/5.1.5_GHA.TOTA.AID.USAID",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de USAID ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "review": {
-        "decision": "approved",
-        "reviewedBy": "Radar evidence gate v1",
-        "reviewedAt": "2026-12-12",
-        "reviewPolicyVersion": "radar-evidence-v1",
-        "officialUrl": "https://data.worldbank.org/indicator/5.1.5_GHA.TOTA.AID.USAID",
-        "checkedAt": "2026-12-12T04:17:26.730Z",
-        "evidence": "International aid disbursed to total education, USAID to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ghana; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "evidenceHash": "08d24bc3d1b5c5c76961e5b1f19f2ccd2cfbad9d178b0db7948f150645595457",
-        "sourceStatus": 200,
-        "contentType": "text/html; charset=utf-8",
-        "evidenceChecks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        }
-      }
-    },
-    {
-      "category": "datasets",
-      "record": {
         "id": "auto-ea14b7f0e952949e",
         "name": "Ajuda à educação — JICA",
         "org": "World Bank",
@@ -5243,53 +5196,6 @@
         "checkedAt": "2026-12-12T04:17:31.041Z",
         "evidence": "International aid disbursed to total education, UNICEF to Cameroun (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Cameroon; períodos observados: 2010, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
         "evidenceHash": "ce21626781d5792e5c742e4810ff28f4ef685a948a159df1e332144e37f04f1c",
-        "sourceStatus": 200,
-        "contentType": "text/html; charset=utf-8",
-        "evidenceChecks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        }
-      }
-    },
-    {
-      "category": "datasets",
-      "record": {
-        "id": "auto-45c8b7f5ce86139d",
-        "name": "Ajuda à educação — WFP",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Gana; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/GHA/indicator/5.1.6_GHA.TOTA.AID.WFP?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.6_GHA.TOTA.AID.WFP",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados. O título da fonte indica Djibuti e a amostra da API identifica Gana. Confirme a atribuição geográfica antes de usar a série.",
-        "lastChecked": "2026-12-12",
-        "url": "https://data.worldbank.org/indicator/5.1.6_GHA.TOTA.AID.WFP",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de WFP ao setor de educação, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "review": {
-        "decision": "approved",
-        "reviewedBy": "Radar evidence gate v1",
-        "reviewedAt": "2026-12-12",
-        "reviewPolicyVersion": "radar-evidence-v1",
-        "officialUrl": "https://data.worldbank.org/indicator/5.1.6_GHA.TOTA.AID.WFP",
-        "checkedAt": "2026-12-12T04:17:31.755Z",
-        "evidence": "International aid disbursed to total education, WFP to Djibouti (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ghana; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "evidenceHash": "7bcae2c0a29ce9a468afff4c83fd6d1159a10172f1cdaafcda2502c8ede22cc4",
         "sourceStatus": 200,
         "contentType": "text/html; charset=utf-8",
         "evidenceChecks": {
