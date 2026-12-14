@@ -1,12 +1,13 @@
 {
-  "checkedAt": "2026-12-14T05:58:52.833Z",
+  "checkedAt": "2026-12-14T06:08:48.018Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "ok": 1790,
+    "ok": 1785,
     "blocked": 88,
-    "network": 155,
-    "server": 10,
-    "suspect": 2,
+    "network": 158,
+    "server": 12,
+    "suspect": 1,
+    "broken": 1,
     "persistentInconclusive": 223
   },
   "diagnostics": {
@@ -701,7 +702,7 @@
         "url": "https://timelinestoryteller.com/",
         "class": "network",
         "streak": 25,
-        "networkCode": "EAI_AGAIN",
+        "networkCode": "UND_ERR_CONNECT_TIMEOUT",
         "status": null
       },
       {
@@ -4835,17 +4836,17 @@
     },
     "byTypeAndClass": {
       "opportunity": {
-        "ok": 181,
+        "ok": 183,
         "blocked": 25,
-        "network": 3,
+        "network": 1,
         "server": 1
       },
       "dataset": {
-        "ok": 1113,
+        "ok": 1107,
         "blocked": 23,
-        "network": 148,
-        "server": 8,
-        "suspect": 2
+        "network": 153,
+        "server": 10,
+        "suspect": 1
       },
       "source": {
         "ok": 119,
@@ -4853,8 +4854,9 @@
         "network": 1
       },
       "tool": {
-        "ok": 377,
+        "ok": 376,
         "blocked": 27,
+        "broken": 1,
         "server": 1,
         "network": 3
       }
@@ -7244,16 +7246,13 @@
           "field": "apply"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://nationalpress.org/training/apply-2026-rare-disease-reporting-fellowship-and-grants/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 13,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9315,13 +9314,15 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.dados.mg.gov.br/pt_BR/dataset/?organization=fundacao-hospitalar-do-estado-de-minas-gerais-fhemig&res_format=JSON",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -10291,13 +10292,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://geocuritiba.ippuc.org.br/mapacadastral/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -12275,6 +12279,7 @@
       "finalUrl": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya",
       "class": "ok",
       "attempts": [
+        503,
         200
       ],
       "streak": 8,
@@ -12315,13 +12320,15 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dados.mg.gov.br/dataset/hanseniase",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -12343,7 +12350,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "TypeError:fetch failed",
+        "AbortError:This operation was aborted",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -12433,7 +12440,6 @@
       "finalUrl": "https://tabnet.datasus.gov.br/cgi/sbucal/sb96.zip",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 2,
@@ -13987,15 +13993,17 @@
           "field": "url"
         }
       ],
-      "status": 404,
-      "finalUrl": "https://plataforma.alerta.mapbiomas.org/",
-      "class": "suspect",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        404,
-        404,
-        404
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
+        "TypeError:fetch failed"
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "network"
     },
@@ -14308,6 +14316,7 @@
       "finalUrl": "https://www.ba.gov.br/ssp/publicacoes",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 7,
@@ -14326,13 +14335,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dadosabertos.aneel.gov.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14519,7 +14531,6 @@
       "class": "ok",
       "attempts": [
         "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 1,
@@ -14590,6 +14601,7 @@
       "finalUrl": "https://sigeduc.educacao.ba.gov.br/sigeduc/public/transparencia/pages/consulta/relatorio_escolas/relEscolasEtapaModalidadeAnalitico.jsf",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 7,
@@ -14659,6 +14671,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "CERT_HAS_EXPIRED",
       "attempts": [
+        "AbortError:This operation was aborted",
         "TypeError:fetch failed"
       ],
       "streak": 53,
@@ -16894,13 +16907,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 404,
       "finalUrl": "https://crt.sh/?q=%25",
-      "class": "ok",
+      "class": "broken",
       "attempts": [
         "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
-        200
+        404,
+        404
       ],
       "streak": 1,
       "persistent": false,
@@ -21504,7 +21517,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcFDK8-nD8y_31BByHkoPHo4Ebg18G0qV-t85SdvwjszDMRepbSSwC_meKSO2kNNdFQaEyeXx0jkQ1FwMlwKN-FTfoS6WBV1vUsz2GkaQqbkGrF7Rob6uyr8h56j375Wae7vxHnycGjskv5DRq_FfuV7RRL3glFpX3jRyyrXt_5fkNV704UP7hajZQuxUpsusgv7PjYI&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S369734085:1797227474439798",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcEzeRHPhzaHYxE9ev_0AaUgaSKCs3gN10mSmcQnUvW_NYNPLWoHFYeBtdzoOemIaU60xCmYAbP7yebGMJSS7JYmtwXb-e756-T9wyaUdPJO30QSIfyfMbB2rV-x9lrdMyXP1gWvkd4trIhU9jA5D1oY-a1TmbBEgQXbcEvQxZ2HDHoUv7yjhf5j5uvARdGjoRuC-ZpO&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1663792078:1797228068329563",
       "class": "ok",
       "attempts": [
         200
@@ -22123,9 +22136,9 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "EAI_AGAIN",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -22347,7 +22360,6 @@
       "finalUrl": "https://cybdetective.com/quickgeolocationsearch.html",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 23,
@@ -23652,16 +23664,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://nationalpress.org/programs/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 13,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -24210,7 +24219,7 @@
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_GNB.TOTA.AID.JAP",
       "class": "server",
       "attempts": [
-        500,
+        "AbortError:This operation was aborted",
         500
       ],
       "streak": 1,
@@ -25044,13 +25053,14 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 502,
       "finalUrl": "https://dados.mg.gov.br/dataset/aids_hiv",
-      "class": "ok",
+      "class": "server",
       "attempts": [
-        200
+        502,
+        502
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -25287,6 +25297,7 @@
       "finalUrl": "https://wid.world/methodology/",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 53,
@@ -28139,6 +28150,7 @@
       "finalUrl": "https://terrabrasilis.dpi.inpe.br/ams/",
       "class": "ok",
       "attempts": [
+        502,
         200
       ],
       "streak": 53,
@@ -28384,6 +28396,7 @@
       "finalUrl": "https://dados.mg.gov.br/dataset/dados-tuberculose",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 2,
@@ -29527,13 +29540,12 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 500,
+      "finalUrl": "https://data.worldbank.org/indicator/5.2.1_ALB.BAS.AID.WB",
+      "class": "server",
       "attempts": [
-        502,
-        "AbortError:This operation was aborted"
+        "AbortError:This operation was aborted",
+        500
       ],
       "streak": 1,
       "persistent": false,
@@ -30813,7 +30825,7 @@
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_AFG.BAS.AID.CIDA",
       "class": "server",
       "attempts": [
-        502,
+        500,
         500
       ],
       "streak": 1,
@@ -37778,7 +37790,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=nZSTcS7T9tDd55Qp",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=mN6HRMrYiJRpBVgM",
       "class": "ok",
       "attempts": [
         200
@@ -38386,14 +38398,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/sangue-tecidos-celulas-e-orgaos/producao-e-avaliacao-de-servicos-de-hemoterapia/dados-brutos-de-producao-hemoterapica-1/hemoprod_nacional.csv/@@download/file",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "ETIMEDOUT",
       "attempts": [
         "TypeError:fetch failed",
-        200
+        "TypeError:fetch failed"
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38661,6 +38675,7 @@
       "finalUrl": "https://www.gov.br/senappen/pt-br/servicos/sisdepen/bases-de-dados/2025/19o-ciclo-base-de-dados-2025-2-semestre.csv/@@download/file",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 2,
@@ -45170,7 +45185,6 @@
       "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/pagina-inicial",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
