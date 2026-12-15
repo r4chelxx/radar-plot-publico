@@ -6,6 +6,7 @@ const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
+const {isOpportunityAggregator}=require('./opportunity-primary-target');
 const sourceFields={
  opportunities:'rules',datasets:'url',tools:'url'
 };
@@ -101,6 +102,10 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if(['opportunities','datasets'].includes(category)&&!safeOrganization(record.org)){skipped.invalidOrganization=(skipped.invalidOrganization||0)+1;retain(draft,'invalid draft organization; attribution requires source review');continue}
   if(!requiredChecks[category].every(key=>checks[key]===true)){failEvidence(draft,'category-evidence-checks',true);continue}
   if(category==='opportunities'){
+   if(isOpportunityAggregator(source.url)){
+    failEvidence(draft,'opportunity-needs-primary-source',true);
+    continue;
+   }
    if(record.status!=='aberta'||(!rolling&&(!validDate(record.deadline)||record.deadline<localDay))||!safeUrl(record.rules)||!record.eligibility){failEvidence(draft,'opportunity-status-or-rules');continue}
   }else if(category==='datasets'){
    if(onlyEducationAidTargets(record)){failEvidence(draft,'education-aid-targets-only',true);continue;}
