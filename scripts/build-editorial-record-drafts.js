@@ -107,6 +107,12 @@ function evidenceSummary(text,description){
 }
 function opportunityPresentation(url,title,text,description){
  let editorialTitle=title,summary=evidenceSummary(text,description);
+ if(/^https:\/\/grants\.journalismfund\.eu\/en\/grant-details-invisible-life\/?$/i.test(url)){
+  if(/animal farm welfare/i.test(text)&&/Cross-border teams/i.test(text)){
+   editorialTitle='The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção';
+   summary='Bolsa para equipes de jornalistas investigarem o bem-estar de animais de produção em projetos transfronteiriços com relevância europeia.';
+  }
+ }
  // The primary Jeduca page places cookie and navigation text ahead of its
  // article lead. Construct the short description only from the captured lead.
  if(/^https:\/\/(?:www\.)?jeduca\.org\.br\/noticia\/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao\/?$/i.test(url)){
@@ -198,6 +204,7 @@ function knownOrganizationForUrl(url){
   // CKAN pages on the CVM's official open-data host identify the agency in the portal brand, not in JSON-LD publisher metadata.
   if(host==='isric.org'||host.endsWith('.isric.org'))return 'ISRIC';
   if(host==='dados.cvm.gov.br')return 'Comissão de Valores Mobiliários (CVM)';
+  if(host==='grants.journalismfund.eu')return 'Journalismfund Europe';
   const path=new URL(url).pathname;
   if(host==='icfj.org'&&path.startsWith('/our-work/'))return 'International Center for Journalists';
   if(host==='jeduca.org.br'&&/^(?:\/edital(?:\/|$)|\/noticia\/abertas-as-inscricoes-para-a-categoria-estudante-do-)/.test(path))return 'Jeduca';
@@ -228,7 +235,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
   const id=slug(candidate.id||url);
   const record={id};
   if(result.category==='opportunities'){
-   record.org=explicitOrganization(text)||verifiedMetadataOrganization||org||knownOrganizationForUrl(url);
+   record.org=knownOrganizationForUrl(url)||explicitOrganization(text)||verifiedMetadataOrganization||org;
    const presentation=opportunityPresentation(url,pageTitle,text,audit.pageDescription);
    record.title=cleanTitle(presentation.title,record.org);
    if(record.org&&record.title.toLowerCase().startsWith(record.org.toLowerCase()+' | '))record.title=record.title.slice(record.org.length+3).trim();

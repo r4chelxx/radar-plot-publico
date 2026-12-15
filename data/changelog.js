@@ -7,10 +7,10 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
-      "title": "Grant details: The Invisible Life"
+      "title": "The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Grant details: The Invisible Life."
+  "detail": "Bolsa The Invisible Life para investigação transfronteiriça sobre bem-estar de animais de produção."
 },
 {
   "date": "2026-12-14",
@@ -24,18 +24,6 @@ window.RADAR_PARTS.changelog=[
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Laos."
 },
-{
-  "date": "2026-12-14",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-14",
-  "items": [
-    {
-      "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
-      "title": "Investigating Platform and AI Safety Failures"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Investigating Platform and AI Safety Failures."
-}, 
 {
   "date": "2026-12-14",
   "type": "nova-oportunidade",

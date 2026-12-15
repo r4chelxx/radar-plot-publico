@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 const assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path'),cp=require('node:child_process');
 const {buildAutomaticPublications}=require('./build-automated-publications');
+const {publicContentIssues}=require('./public-content-policy');
+const {opportunityPresentation,knownOrganizationForUrl}=require('./build-editorial-record-drafts');
 const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-editorial-'));
 const run=(file,...args)=>{const output=cp.execFileSync(process.execPath,[path.resolve('scripts',file),...args],{cwd:root,encoding:'utf8'});if(file==='publish-approved.js'){const result=JSON.parse(output);if(result.rejected?.length)throw Error('Command failed: '+result.rejected.map(x=>x.reason).join('; '));return output;}return output;};
 try{
@@ -87,6 +89,19 @@ try{
  const autoDrafts={drafts:[{status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',category:'tools',source:{url:'https://auto.example.org/tool',httpStatus:200,contentType:'text/html',checkedAt},evidence:{sourceExcerpt:'The official product page describes this research data software and its documented function. Install instructions and access details appear on the official page.',checks:{productSignal:true,function:true,access:true}},missingFields:[],recordDraft:{id:'example-auto-verified-tool',name:'Auto Verified Example',kind:'research data analysis software',url:'https://auto.example.org/tool',desc:'A ferramenta permite analisar dados de pesquisa com funções documentadas na fonte oficial. Consulte a documentação e a licença para conhecer as condições de uso.'}}, {status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',category:'tools',source:{url:'https://www.powerui.com/',httpStatus:200,contentType:'text/html',checkedAt},evidence:{sourceExcerpt:'Power BI Theme Generator. Power UI writes the theme file for reports. Free plan available; no card required.',checks:{productSignal:true,function:true,access:true}},missingFields:[],recordDraft:{id:'power-ui-theme-generator',name:'Power BI Theme Generator',kind:'DesignApplication',url:'https://www.powerui.com/',desc:'O gerador cria arquivos de tema para relatórios no Power BI. Há plano gratuito e a documentação apresenta as condições de uso.'}}]};
  const automatic=buildAutomaticPublications(autoDrafts,{approved:[]});
  assert.equal(automatic.summary.automaticallyApproved,2);
+ const courseDraft=JSON.parse(JSON.stringify(autoDrafts.drafts[0]));
+ courseDraft.recordDraft={...courseDraft.recordDraft,id:'knight-course',name:'Investigating Platform and AI Safety Failures',kind:'Journalism Courses by Knight Center',url:'https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/'};
+ courseDraft.source.url=courseDraft.recordDraft.url;
+ const courseApproval=buildAutomaticPublications({drafts:[courseDraft]},{approved:[]});
+ assert.equal(courseApproval.summary.automaticallyApproved,0,'a course must not enter the tool catalog');
+ assert.equal(courseApproval.summary.evidenceFailures['tool-identity'],1);
+ assert(publicContentIssues('tools',{desc:'Curso de jornalismo $95.00 Carrinho Entrar/Registar Adicionar ao Carrinho'}).some(issue=>issue.includes('navegação')));
+ const grantUrl='https://grants.journalismfund.eu/en/grant-details-invisible-life';
+ const grantPresentation=opportunityPresentation(grantUrl,'Grant details: The Invisible Life','Cross-border teams comprising of at least two journalists can investigate animal farm welfare.','Generic environmental journalism grant');
+ assert.match(grantPresentation.title,/The Invisible Life — bolsa/);
+ assert.match(grantPresentation.summary,/bem-estar de animais de produção/);
+ assert.equal(knownOrganizationForUrl(grantUrl),'Journalismfund Europe');
+ assert(publicContentIssues('opportunities',{title:'Grant details: The Invisible Life'}).some(issue=>issue.includes('title:')));
  fs.writeFileSync(input,JSON.stringify(automatic.manifest));
  const automaticResult=JSON.parse(run('publish-approved.js',input));assert.equal(automaticResult.published,2);
  const invalidAutomatic=JSON.parse(JSON.stringify(automatic.manifest));

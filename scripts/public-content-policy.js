@@ -1,5 +1,5 @@
 const PROCESS_LANGUAGE = /\b(?:nesta (?:ficha|revis[aã]o|leitura)|ficha de descoberta|fonte de descoberta|revis[aã]o assistida|publicad[oa] manualmente|extra[ií]d[oa] de|respondeu http|source note|captured page|(?:n[aã]o )?(?:foi|foram) (?:testad|conferid|verificad|confirmad)|metadados? (?:confirmad|verificad)|fora do pipeline)\b/i;
-const NAVIGATION_NOISE = /\b(?:back to all|jump to content|main menu|navigation|create account|log in|contact us|all rights reserved|page discussion|read edit view history)\b/i;
+const NAVIGATION_NOISE = /\b(?:back to all|jump to content|main menu|navigation|create account|log in|contact us|all rights reserved|page discussion|read edit view history|carrinho|entrar\/registar|adicionar ao carrinho)\b/i;
 const SOCIAL_SHARE_NOISE = /(?:Facebook\s+X\s+LinkedIn\s+WhatsApp|Share via Email\s+Print|Compartilhar (?:no|por) (?:Facebook|WhatsApp))/i;
 const PROMOTIONAL_CTA = /(?:Procurando por .{3,80}\?\s*(?:Ignore|Ignorar|Acesse)|(?:Comece|Experimente|Acesse) agora (?:gr[aá]tis|noss[ao]s?))/i;
 const DATASET_PAGE_NOISE = /(?:Seguidores\s+0|Não há descrição para essa organização|Social\s+Twitter\s+Facebook|Dados e recursos\s+Dicionário de Dados|Explorar\s+Mais informações\s+Ir para recurso|Skip to main content\s+Início\s+Organizações)/i;
@@ -36,7 +36,7 @@ function publicContentIssues(category,record) {
     const title=String(record?.title||'').trim();
     if(OPPORTUNITY_ROUNDUP.test(title))issues.push('title: página de agregação/agenda não é uma chamada individual');
     if(FAQ_PAGE_TITLE.test(title))issues.push('title: página de perguntas frequentes não é uma chamada individual');
-    if(title.length>150||SEO_TITLE_STUFFING.test(title))issues.push('title: texto de SEO ou título copiado da fonte');
+    if(title.length>150||SEO_TITLE_STUFFING.test(title)||/^grant details\s*:/i.test(title))issues.push('title: texto de SEO ou título copiado da fonte');
     if(RAW_INDICATOR_CODE.test(title))issues.push('title: código técnico da fonte precisa de nome editorial');
   }
   for(const field of narrativeFields[category]||[]) {
