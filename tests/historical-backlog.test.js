@@ -59,6 +59,14 @@ test('repeated 403s on a dataset host do not consume the whole dataset inspectio
  assert.equal(result.selected.filter(x=>x.url.startsWith('https://open.example/')).length,25);
  assert.equal(result.deferredDatasetHost,20);
 });
+test('repeated 502s on an opportunity host leave inspection slots for other publishers',()=>{
+ const blocked=Array.from({length:22},(_,i)=>lead('unavailable-'+i,{url:'https://unavailable.example/grants/'+i,pageStatus:i<8?'http-error':undefined,httpStatus:i<8?502:undefined,lastInspectedAt:i<8?'2026-10-01T00:00:00Z':null}));
+ const healthy=Array.from({length:20},(_,i)=>lead('official-'+i,{url:'https://official.example/grants/'+i}));
+ const r=selectBacklog(state([...blocked,...healthy]),[],30,now);
+ assert.equal(r.selected.filter(x=>x.url.startsWith('https://unavailable.example/')).length,5);
+ assert.equal(r.selected.filter(x=>x.url.startsWith('https://official.example/')).length,20);
+ assert.equal(r.deferredFailedHost,17);
+});
 
 test('archived closed opportunities wait 30 days and reenter the existing inspection rotation',()=>{
  const archived=lead('closed',{editorialStatus:'archived',archiveKind:'closed-opportunity',reviewedAt:'2026-10-01',lastInspectedAt:null});
