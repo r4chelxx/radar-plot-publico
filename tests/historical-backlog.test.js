@@ -44,6 +44,14 @@ test('failed pages retry after three days but not after one day',()=>{
  const result=selectBacklog(state([lead('retry',{pageStatus:'http-error',lastInspectedAt:'2026-10-19T13:00:00Z'}),lead('wait',{pageStatus:'fetch-failed',lastInspectedAt:'2026-10-22T13:00:00Z'})]),[],40,now);
  assert.deepEqual(result.selected.map(x=>x.url),[lead('retry').url]);
 });
+test('repeated 403s on a dataset host do not consume the whole dataset inspection batch',()=>{
+ const blocked=Array.from({length:25},(_,i)=>lead('blocked-'+i,{url:'https://blocked.example/dataset/'+i,category:'datasets',pageStatus:'http-error',httpStatus:403,lastInspectedAt:i<8?'2026-10-01T00:00:00Z':null}));
+ const healthy=Array.from({length:25},(_,i)=>lead('healthy-'+i,{url:'https://open.example/dataset/'+i,category:'datasets'}));
+ const result=selectBacklog(state([...blocked,...healthy]),[],30,now);
+ assert.equal(result.selected.filter(x=>x.url.startsWith('https://blocked.example/')).length,5);
+ assert.equal(result.selected.filter(x=>x.url.startsWith('https://open.example/')).length,25);
+ assert.equal(result.deferredDatasetHost,20);
+});
 
 test('archived closed opportunities wait 30 days and reenter the existing inspection rotation',()=>{
  const archived=lead('closed',{editorialStatus:'archived',archiveKind:'closed-opportunity',reviewedAt:'2026-10-01',lastInspectedAt:null});
