@@ -20,6 +20,25 @@ test('run summary counts HTML-fetched pages as accessible inspections',()=>{
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
 
+test('backlog forecast uses inspected throughput instead of nominal capacity and preserves source names',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-run-throughput-'));
+ try{
+  fs.mkdirSync(path.join(root,'intake'));
+  const write=(name,value)=>fs.writeFileSync(path.join(root,'intake',name),JSON.stringify(value));
+  write('source-review.json',{coverage:{},results:[{name:'Funding Opportunities',accessStatus:'http-error',httpStatus:403}]});
+  write('candidate-triage.json',{summary:{}});
+  write('editorial-review.json',{counts:{},historyPrioritization:{},candidates:[]});
+  write('lead-history-delta.json',{summary:{stateLoaded:true,inspectedHistorical:7}});
+  write('lead-evidence.json',{archivedRechecks:0,capacity:{effective:600}});
+  write('lead-history-next.json',{leads:Object.fromEntries(Array.from({length:70},(_,i)=>[String(i),{classification:'needs-editorial-review',editorialStatus:'unverified'}]))});
+  cp.execFileSync(process.execPath,[path.resolve('scripts/write-run-summary.js')],{cwd:root,encoding:'utf8'});
+  const summary=fs.readFileSync(path.join(root,'intake/run-summary.md'),'utf8');
+  assert.match(summary,/Dias estimados para primeira passagem, sem novas entradas \| 10 \|/);
+  assert.match(summary,/baseada nas 7 inspeções desta rodada \(capacidade configurada: 600\)/);
+  assert.match(summary,/Funding Opportunities — http-error HTTP 403/);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
+
 test('workflow_run on main reports persistence through the separate persist job',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-run-summary-workflow-run-'));
  try{
