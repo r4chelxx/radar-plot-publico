@@ -1,15 +1,6 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
-  "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
-  "name": "Investigating Platform and AI Safety Failures",
-  "kind": "Journalism Courses by Knight Center",
-  "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
-  "linkCheckedAt": "2026-12-14",
-  "linkCheckStatus": "ok",
-  "desc": "Plataforma de Investigação e Falhas de Segurança de IA - Cursos de Jornalismo por Knight Center $ 0.00 0 Carrinho English Português Español $ 0.00 0 Carrinho Entrar/Registar Detalhes Data Fevereiro 8 - Março 7, 2027 Idioma Inglês Módulos Alternativos 4 Adicionar ao Carrinho Fevereiro 8 - Março 7, 2027 $ 95.00 Plataforma de Investigação e Falhas de Segurança de IA Visão geral Módulos Ferramentas de Instrutor/Aplicações Requeridas Plataformas sociais e chatbots de IA moldam como as pessoas acessam e trocam informações, mas entendem como esses conteúdos moderados são essenciais para mantê-los responsáveis. Sua assinatura incluirá o acesso aos artigos apresentados no curso, bem como o arquivo completo de investigações, auditorias, guias e oficinas do Indicador."
-}, 
-{
   "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
   "name": "Percentage Change Calculator",
   "kind": "Calculadora de variação percentual",

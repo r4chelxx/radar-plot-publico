@@ -2,14 +2,14 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
     "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
-    "title": "Grant details: The Invisible Life",
-    "org": "Journalismfund Europe Grants Application Platform",
-    "summary": "Detalhes do subsídio Bolsas de Investigação para o Jornalismo Ambiental - Journalismfund.eu Programa de Investigação da Terra.",
+    "title": "The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção",
+    "org": "Journalismfund Europe",
+    "summary": "Bolsa para equipes de jornalistas investigarem o bem-estar de animais de produção em projetos transfronteiriços com relevância europeia.",
     "type": "Grant",
     "themes": [
       "Jornalismo"
     ],
-    "scope": "jornalistas e/ou meios de comunicação social podem apresentar uma proposta para uma investigação jornalística sobre uma questão relativa ao bem-estar da exploração animal. os candidatos devem ser jornalistas profissionais ou empresas de comunicação social registadas",
+    "scope": "Equipes de pelo menos dois jornalistas profissionais e/ou veículos registrados em países diferentes. A investigação deve ter relevância europeia e previsão de publicação em dois países por dois veículos, sendo um sediado na Europa.",
     "deadline": "2027-01-14",
     "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
     "status": "aberta",
