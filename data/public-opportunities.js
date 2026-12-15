@@ -45,7 +45,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Fotojornalistas profissionais autorizados legalmente a trabalhar nos Estados Unidos, Porto Rico ou ilhas menores dos EUA; exige formulário fiscal W-9.",
     "deadline": "2026-12-14",
     "deadlineStatus": "Prazo confirmado na página oficial: 14/12/2026, às 11h59 de Nova York (13h59 na Bahia).",
-    "status": "aberta",
+    "status": "encerrada",
     "value": "US$ 6.000",
     "rules": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
     "apply": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
