@@ -3,6 +3,18 @@ window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-15",
   "type": "nova-oportunidade",
+  "title": "World Press Institute Fellowship 2027",
+  "items": [
+    {
+      "id": "wpi-fellowship-2027",
+      "title": "World Press Institute Fellowship 2027"
+    }
+  ],
+  "detail": "Chamada internacional verificada no site oficial do World Press Institute."
+},
+{
+  "date": "2026-12-15",
+  "type": "nova-oportunidade",
   "title": "6º PraDH — direitos humanos",
   "items": [
     {

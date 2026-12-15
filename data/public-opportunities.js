@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "wpi-fellowship-2027",
+  "title": "World Press Institute Fellowship 2027",
+  "org": "World Press Institute",
+  "summary": "Programa de nove semanas nos Estados Unidos para jornalistas de outros países. Cobre passagens, deslocamentos do programa, hospedagem e ajuda diária para alimentação.",
+  "type": "Fellowship",
+  "themes": [
+    "Jornalismo",
+    "Formação profissional"
+  ],
+  "scope": "Jornalistas empregados fora dos Estados Unidos, sem cidadania norte-americana, com pelo menos cinco anos de trabalho em jornalismo de tempo integral e inglês fluente. Trabalho em relações públicas não é elegível.",
+  "deadline": "2027-02-15",
+  "deadlineStatus": "Candidaturas de 01/12/2026 a 15/02/2027, conforme a página oficial; confira horário de encerramento no formulário.",
+  "status": "aberta",
+  "rules": "https://worldpressinstitute.org/fellowships/",
+  "apply": "https://apply.worldpressinstitute.org/instructions-for-applicants",
+  "verified": "2026-12-15"
+},
+{
   "id": "pradh-direitos-humanos-2026",
   "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)",
   "org": "Instituto Vladimir Herzog e Cedem-Unesp",
