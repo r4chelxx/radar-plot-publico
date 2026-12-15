@@ -1,6 +1,21 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
+    "id": "shaufler-prize-journalism-2026",
+    "title": "Shaufler Prize in Journalism 2026",
+    "org": "Walter Cronkite School of Journalism and Mass Communication",
+    "summary": "Prêmio para reportagens publicadas sobre comunidades LGBTQ+ e outros grupos sub-representados. Recebe trabalhos de profissionais e estudantes de jornalismo.",
+    "type": "Prêmio de jornalismo",
+    "themes": ["Jornalismo", "Direitos humanos"],
+    "scope": "Profissionais em atividade e estudantes matriculados em programas de jornalismo acreditados. Os trabalhos devem ter sido publicados ou veiculados entre 1º de setembro de 2025 e 31 de dezembro de 2026.",
+    "deadline": "2027-01-15",
+    "deadlineStatus": "Prazo confirmado na página oficial; conferir o horário e o fuso antes de enviar.",
+    "status": "aberta",
+    "rules": "https://cronkite.asu.edu/shaufler-prize",
+    "apply": "https://cronkite.asu.edu/shaufler-prize",
+    "verified": "2026-12-15"
+  },
+  {
     "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
     "title": "The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção",
     "org": "Journalismfund Europe",
