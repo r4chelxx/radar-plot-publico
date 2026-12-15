@@ -100,6 +100,10 @@ try{
  const covered=buildAutomaticPublications({drafts:[nextAid]},{approved:[]},new Date(),[],{datasets:[aidRecord]});
  assert.equal(covered.summary.automaticallyApproved,0,'a new country does not count as a new collection');
  assert.equal(covered.summary.skipped.familyCovered,1);
+ const basicAid={...nextAid,recordDraft:{...nextAid.recordDraft,id:'basic-education-aid',url:'https://data.worldbank.org/indicator/5.2.1_NER.BAS.AID.UNICEF',api:'https://api.worldbank.org/v2/country/all/indicator/5.2.1_NER.BAS.AID.UNICEF?source=34&format=json'},source:{...nextAid.source,url:'https://data.worldbank.org/indicator/5.2.1_NER.BAS.AID.UNICEF'}};
+ assert.equal(buildAutomaticPublications({drafts:[basicAid]},{approved:[]},new Date(),[],{datasets:[aidRecord]}).summary.skipped.familyCovered,1,'basic education aid belongs to the same represented family');
+ const otherIndicator={...basicAid,recordDraft:{...basicAid.recordDraft,id:'income-growth-indicator',url:'https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40',api:'https://api.worldbank.org/v2/country/all/indicator/5.1.AMeanIncGr.B40?source=37&format=json'},source:{...basicAid.source,url:'https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40'}};
+ assert.equal(buildAutomaticPublications({drafts:[otherIndicator]},{approved:[]},new Date(),[],{datasets:[aidRecord]}).summary.skipped.familyCovered,0,'unrelated indicators must remain eligible for evidence review');
  fs.writeFileSync(path.join(root,'data','datasets.js'),'window.RADAR_PARTS=window.RADAR_PARTS||{};window.RADAR_PARTS.datasets='+JSON.stringify([validCatalog,aidRecord])+';');
  const pendingAid=buildAutomaticPublications({drafts:[nextAid]},{approved:[]},new Date(),[],{datasets:[]});
  fs.writeFileSync(input,JSON.stringify(pendingAid.manifest));
