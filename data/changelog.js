@@ -7,18 +7,18 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
-      "title": "Ajuda à educação — Switzerland · Niger"
+      "title": "Ajuda à educação — Suíça · Níger"
     },
     {
       "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
-      "title": "Ajuda à educação — World Bank · Vietnam"
+      "title": "Ajuda à educação — Banco Mundial · Vietnã"
     },
     {
       "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
-      "title": "Ajuda à educação — Italian Cooperation · Ethiopia"
+      "title": "Ajuda à educação — Cooperação Italiana · Etiópia"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Switzerland · Niger; Ajuda à educação — World Bank · Vietnam; Ajuda à educação — Italian Cooperation · Ethiopia."
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Suíça · Níger; Ajuda à educação — Banco Mundial · Vietnã; Ajuda à educação — Cooperação Italiana · Etiópia."
 },
 {
   "date": "2026-12-14",

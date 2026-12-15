@@ -1,9 +1,21 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { buildDrafts } = require('../scripts/build-editorial-record-drafts');
+const { buildDrafts, opportunityPresentation } = require('../scripts/build-editorial-record-drafts');
 const { reviewCandidate } = require('../scripts/review-editorial-evidence');
 const { buildAutomaticPublications } = require('../scripts/build-automated-publications');
+
+test('removes source navigation and promotional headline from evidenced opportunity drafts', () => {
+ const jeduca=opportunityPresentation('https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao',
+  'Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação',
+  'Este site usa cookies e dados pessoais. OK ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições. Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca.');
+ assert.match(jeduca.summary,/^Até 29 de janeiro, estudantes/);
+ assert.doesNotMatch(jeduca.summary,/cookies|LOGIN|Redação Jeduca/);
+ const faspe=opportunityPresentation('https://www.globalsouthopportunities.com/2026/09/03/faspe-2/',
+  'How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists - Global South Opportunities',
+  'The FASPE Journalism Fellowship 2027 is now open for applications. The program includes a two-week ethics seminar for journalists.');
+ assert.equal(faspe.title,'FASPE Journalism Fellowship 2027');
+});
 
 test('attributes CVM CKAN dataset pages to the agency and removes the portal suffix', () => {
   const id = 'cvm-dataset-fixture';

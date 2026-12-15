@@ -2,7 +2,7 @@ const {educationAidCollection}=require('../scripts/world-bank-indicator-evidence
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 function loadParts(){
  const context={window:{RADAR_PARTS:{}}};vm.createContext(context);
- for(const type of ['opportunities','datasets','tools','changelog'])vm.runInContext(fs.readFileSync('data/'+type+'.js','utf8'),context);
+ for(const type of ['public-opportunities','datasets','tools','changelog'])vm.runInContext(fs.readFileSync('data/'+type+'.js','utf8'),context);
  return context.window.RADAR_PARTS;
 }
 test('daily update cards show each verified record description, not a repeated batch summary',()=>{
@@ -32,11 +32,7 @@ test('daily update cards show each verified record description, not a repeated b
    if(ids.has(item.id))continue;
    ids.add(item.id);
    const href=hrefs[entry.type]+encodeURIComponent(item.id);
-   if(entry.type==='dados'&&html.includes('séries de ajuda à educação')&&html.includes(href)){
-    assert(html.includes(href),'group does not retain series link '+item.id);
-    continue;
-   }
-   if(ids.size<=4){
+   if(ids.size<=6){
     assert(html.includes(vm.runInContext('updateExcerpt('+JSON.stringify(detail)+')',context)),'individual excerpt missing '+item.id);
     assert(html.includes(href),'deep link missing '+item.id);
    }else{
@@ -46,6 +42,7 @@ test('daily update cards show each verified record description, not a repeated b
   }
   assert.equal(html.split(entry.detail).length-1,0,'batch summary should not repeat on cards');
  }
+ assert(!html.includes('<details class="updateitem">'),'new records must be visible without expanding a group');
 });
 
 test('overview deadline cards keep complete sentences instead of cutting text mid-summary',()=>{
