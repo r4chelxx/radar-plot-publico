@@ -1,6 +1,28 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
+  "name": "Ajuda à educação — UNICEF · Laos",
+  "org": "World Bank",
+  "territoryTier": "Outros",
+  "kind": "dataset",
+  "themes": [
+    "Dados abertos"
+  ],
+  "coverage": "Amostra de observações da API para Laos; períodos observados: 2011, 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+  "frequency": "Não informado pela fonte oficial",
+  "format": "application/json",
+  "period": "Períodos na amostra da API: 2011, 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+  "granularity": "Não informado pela fonte oficial",
+  "geoUnit": "Não informado pela fonte oficial",
+  "api": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
+  "docs": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
+  "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+  "lastChecked": "2026-12-14",
+  "url": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
+  "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Laos, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+}, 
+{
   "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
   "name": "Ajuda à educação — Suíça · Níger",
   "org": "World Bank",

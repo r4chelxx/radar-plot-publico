@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
+  "org": "Journalismfund Europe Grants Application Platform",
+  "title": "Grant details: The Invisible Life",
+  "summary": "Detalhes do subsídio Bolsas de Investigação para o Jornalismo Ambiental - Journalismfund.eu Programa de Investigação da Terra.",
+  "type": "Grant",
+  "scope": "jornalistas e/ou meios de comunicação social podem apresentar uma proposta para uma investigação jornalística sobre uma questão relativa ao bem-estar da exploração animal. os candidatos devem ser jornalistas profissionais ou empresas de comunicação social registadas",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 7,
+  "deadline": "2027-01-14",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://grants.journalismfund.eu/en/grant-details-invisible-life",
+  "apply": "https://grants.journalismfund.eu/en/grant-details-invisible-life"
+}, 
+{
   "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
   "org": "Jeduca",
   "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",

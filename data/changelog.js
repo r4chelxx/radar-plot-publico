@@ -6,6 +6,42 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-14",
   "items": [
     {
+      "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
+      "title": "Grant details: The Invisible Life"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Grant details: The Invisible Life."
+},
+{
+  "date": "2026-12-14",
+  "type": "dados",
+  "title": "Publicação editorial verificada — 2026-12-14",
+  "items": [
+    {
+      "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
+      "title": "Ajuda à educação — UNICEF · Laos"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Laos."
+},
+{
+  "date": "2026-12-14",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-14",
+  "items": [
+    {
+      "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
+      "title": "Investigating Platform and AI Safety Failures"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Investigating Platform and AI Safety Failures."
+}, 
+{
+  "date": "2026-12-14",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-14",
+  "items": [
+    {
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação"
     }
