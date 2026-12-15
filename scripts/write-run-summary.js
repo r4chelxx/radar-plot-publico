@@ -69,7 +69,7 @@ const rows=[
  '',
  '**Pressão da fila:** '+backlog.status+'; estimativa teórica baseada na capacidade configurada de '+dailyCapacity+' inspeções/dia, sem novas entradas e sem garantir prazo.',
  '**Diagnóstico de fontes:** HTTP 200 não confirma extração produtiva; links temáticos ainda não são oportunidades verificadas.',
- ...sourceDiagnostics.slice(0,30).map(x=>'- '+String(x.name||'Fonte sem nome').replace(/[|\\n\\r]/g,' ')+' — '+x.status),
+ ...sourceDiagnostics.slice(0,30).map(x=>'- '+String(x.name||'Fonte sem nome').replace(/[|\n\r]/g,' ')+' — '+x.status),
  sourceDiagnostics.length>30?'- Mais '+(sourceDiagnostics.length-30)+' fontes com lacunas no artefato source-review.json.':'',
  '',
  persistent?'**Persistência:** gravação programada em job separado; confirmar sucesso do job persist.':'**Persistência:** não gravada (execução de teste/PR).',
