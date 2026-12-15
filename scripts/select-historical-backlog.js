@@ -116,7 +116,25 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const reserveIds=new Set(googleNewsReserve.map(x=>x.id));
  // Only the reserved wrappers consume the small resolver budget. The rest stay
  // in history and rotate on later runs without wasting HTML requests or slots.
- const eligibleReady=ready.filter(x=>!isGoogleNewsWrapper(x.url)||x.sourceResolution?.primaryUrl||reserveIds.has(x.id));
+ // A catalog API can supply dozens of leads on a host whose HTML pages all
+ // return 403. Give that host a small daily sample while other hosts rotate.
+ const hostOf=x=>{try{return new URL(x.url).hostname.toLowerCase().replace(/^www\./,'')}catch{return null}};
+ const failedDatasetHosts=new Map();
+ for(const item of classified){
+  if(item.category!=='datasets'||item.pageStatus!=='http-error'||item.httpStatus!==403)continue;
+  const host=hostOf(item);if(host)failedDatasetHosts.set(host,(failedDatasetHosts.get(host)||0)+1);
+ }
+ const datasetHosts=new Map(),datasetHostLimit=Math.max(5,Math.floor(cap/20));
+ const eligibleReady=ready.filter(x=>{
+  if(isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id))return false;
+  if(x.category!=='datasets')return true;
+  const host=hostOf(x);if(!host)return false;
+  if((failedDatasetHosts.get(host)||0)<5)return true;
+  const count=datasetHosts.get(host)||0;
+  if(count>=datasetHostLimit)return false;
+  datasetHosts.set(host,count+1);
+  return true;
+ });
  const translationRetry=balancedTake(eligibleReady.filter(retryDue),Math.min(30,Math.max(1,Math.floor(cap/4))));
  const reservedFirst=cap>=18?[...new Map([...translationRetry,...googleNewsReserve].map(item=>[item.id,item])).values()].slice(0,cap):translationRetry;
  const reservedIds=new Set(reservedFirst.map(item=>item.id));
@@ -141,7 +159,8 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  selected.push(...archived.slice(0,cap-selected.length));
  return {
   selected,total:all.length,alreadyInCatalog,ready:ready.length,waiting:actionable.length-ready.length,
-  eligibleReady:eligibleReady.length,deferredWrappers:ready.length-eligibleReady.length,
+  eligibleReady:eligibleReady.length,deferredWrappers:ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).length,
+  deferredDatasetHost:ready.filter(x=>x.category==='datasets').length-eligibleReady.filter(x=>x.category==='datasets').length,
   excluded:all.length-actionable.length
  };
 }
