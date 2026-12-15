@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-15T18:18:33.748Z",
+  "checkedAt": "2026-12-15T18:25:40.543Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "ok": 1820,
-    "blocked": 91,
-    "network": 146,
+    "ok": 1701,
+    "network": 149,
+    "blocked": 209,
     "server": 3,
-    "persistentInconclusive": 222
+    "persistentInconclusive": 213
   },
   "diagnostics": {
     "persistentInconclusive": [
@@ -106,15 +106,6 @@
         "url": "https://gcjt.org/resources/call-applications-2027-ochberg-fellowships",
         "class": "blocked",
         "streak": 58,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "opportunity",
-        "id": "kw",
-        "url": "https://knightwallacefellowshipapplications.secure-platform.com/",
-        "class": "blocked",
-        "streak": 17,
         "networkCode": null,
         "status": 403
       },
@@ -279,15 +270,6 @@
         "streak": 26,
         "networkCode": "ECONNREFUSED",
         "status": null
-      },
-      {
-        "type": "dataset",
-        "id": "guaraci-inss-cat",
-        "url": "https://dadosabertos.inss.gov.br/dataset/comunicacoes-de-acidente-de-trabalho-cat-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 17,
-        "networkCode": null,
-        "status": 403
       },
       {
         "type": "dataset",
@@ -579,15 +561,6 @@
       },
       {
         "type": "tool",
-        "id": "osint-vault-fotoforensics",
-        "url": "https://fotoforensics.com/",
-        "class": "blocked",
-        "streak": 17,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "tool",
         "id": "osint-vault-tineye",
         "url": "https://tineye.com/",
         "class": "blocked",
@@ -682,7 +655,7 @@
         "url": "https://timelinestoryteller.com/",
         "class": "network",
         "streak": 30,
-        "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+        "networkCode": "EAI_AGAIN",
         "status": null
       },
       {
@@ -831,15 +804,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-concedidos",
-        "url": "https://dadosabertos.inss.gov.br/dataset/beneficios-concedidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 17,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-obitos-sp-ano-corrente",
         "url": "https://repositorio.seade.gov.br/dataset/obitos-estado-de-sp-ano-corrente",
         "class": "network",
@@ -975,15 +939,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-mantidos",
-        "url": "https://dadosabertos.inss.gov.br/dataset/beneficios-mantidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 17,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-nascidos-vivos-sp-serie",
         "url": "https://repositorio.seade.gov.br/dataset/nascidos-vivos-estado-de-sp-serie-historica",
         "class": "network",
@@ -1065,15 +1020,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-indeferidos",
-        "url": "https://dadosabertos.inss.gov.br/dataset/beneficios-indeferidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-        "class": "blocked",
-        "streak": 17,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-nascidos-vivos-sp-ano-corrente",
         "url": "https://repositorio.seade.gov.br/dataset/nascidos-vivos",
         "class": "network",
@@ -1121,15 +1067,6 @@
         "type": "opportunity",
         "id": "ijweek26",
         "url": "https://gijn.org/stories/ij-week-full-program-release/",
-        "class": "blocked",
-        "streak": 58,
-        "networkCode": null,
-        "status": 403
-      },
-      {
-        "type": "opportunity",
-        "id": "pulitzer-ocean-reporting-network",
-        "url": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/apply-join-ocean-reporting-network-orn",
         "class": "blocked",
         "streak": 58,
         "networkCode": null,
@@ -1875,15 +1812,6 @@
       },
       {
         "type": "dataset",
-        "id": "rais",
-        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais",
-        "class": "network",
-        "streak": 3,
-        "networkCode": "ETIMEDOUT",
-        "status": null
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-educacao-saude-sig-residencia-medica",
         "url": "https://apidadosabertos.saude.gov.br/educacao-saude/sig-residencia-medica",
         "class": "network",
@@ -1961,15 +1889,6 @@
         "class": "network",
         "streak": 26,
         "networkCode": "ECONNREFUSED",
-        "status": null
-      },
-      {
-        "type": "source",
-        "id": "ANP — Dados Abertos",
-        "url": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos",
-        "class": "network",
-        "streak": 3,
-        "networkCode": "ETIMEDOUT",
         "status": null
       },
       {
@@ -2139,21 +2058,6 @@
           "blocked": 1
         },
         "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "opportunity",
-        "id": "kw",
-        "urls": [
-          "https://knightwallacefellowshipapplications.secure-platform.com/",
-          "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/"
-        ],
-        "classes": {
-          "blocked": 2
-        },
-        "statuses": [
-          403,
           403
         ]
       },
@@ -2369,19 +2273,6 @@
         },
         "statuses": [
           null
-        ]
-      },
-      {
-        "type": "dataset",
-        "id": "guaraci-inss-cat",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/comunicacoes-de-acidente-de-trabalho-cat-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
         ]
       },
       {
@@ -2804,19 +2695,6 @@
       },
       {
         "type": "tool",
-        "id": "osint-vault-fotoforensics",
-        "urls": [
-          "https://fotoforensics.com/"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "tool",
         "id": "osint-vault-tineye",
         "urls": [
           "https://tineye.com/"
@@ -2965,6 +2843,19 @@
         "id": "bellingcat-telemetrio",
         "urls": [
           "https://telemetr.io/en"
+        ],
+        "classes": {
+          "blocked": 1
+        },
+        "statuses": [
+          403
+        ]
+      },
+      {
+        "type": "opportunity",
+        "id": "kw",
+        "urls": [
+          "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/"
         ],
         "classes": {
           "blocked": 1
@@ -3144,19 +3035,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-concedidos",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/beneficios-concedidos-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-obitos-sp-ano-corrente",
         "urls": [
           "https://repositorio.seade.gov.br/dataset/obitos-estado-de-sp-ano-corrente"
@@ -3326,19 +3204,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-mantidos",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/beneficios-mantidos-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-nascidos-vivos-sp-serie",
         "urls": [
           "https://repositorio.seade.gov.br/dataset/nascidos-vivos-estado-de-sp-serie-historica"
@@ -3456,19 +3321,6 @@
       },
       {
         "type": "dataset",
-        "id": "guaraci-inss-beneficios-indeferidos",
-        "urls": [
-          "https://dadosabertos.inss.gov.br/dataset/beneficios-indeferidos-plano-de-dados-abertos-jun-2023-a-dez-2027"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-seade-nascidos-vivos-sp-ano-corrente",
         "urls": [
           "https://repositorio.seade.gov.br/dataset/nascidos-vivos"
@@ -3537,19 +3389,6 @@
         "id": "ijweek26",
         "urls": [
           "https://gijn.org/stories/ij-week-full-program-release/"
-        ],
-        "classes": {
-          "blocked": 1
-        },
-        "statuses": [
-          403
-        ]
-      },
-      {
-        "type": "opportunity",
-        "id": "pulitzer-ocean-reporting-network",
-        "urls": [
-          "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/apply-join-ocean-reporting-network-orn"
         ],
         "classes": {
           "blocked": 1
@@ -4630,19 +4469,6 @@
       },
       {
         "type": "dataset",
-        "id": "rais",
-        "urls": [
-          "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais"
-        ],
-        "classes": {
-          "network": 1
-        },
-        "statuses": [
-          null
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-educacao-saude-sig-residencia-medica",
         "urls": [
           "https://apidadosabertos.saude.gov.br/educacao-saude/sig-residencia-medica"
@@ -4759,19 +4585,6 @@
         ]
       },
       {
-        "type": "source",
-        "id": "ANP — Dados Abertos",
-        "urls": [
-          "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos"
-        ],
-        "classes": {
-          "network": 1
-        },
-        "statuses": [
-          null
-        ]
-      },
-      {
         "type": "dataset",
         "id": "guaraci-saude-indigena-sesai-doencas-respiratorias",
         "urls": [
@@ -4799,33 +4612,33 @@
       }
     ],
     "byType": {
-      "opportunity": 214,
+      "opportunity": 216,
       "dataset": 1304,
       "source": 133,
       "tool": 409
     },
     "persistentByType": {
-      "opportunity": 26,
-      "dataset": 154,
-      "source": 15,
-      "tool": 27
+      "opportunity": 24,
+      "dataset": 149,
+      "source": 14,
+      "tool": 26
     },
     "byTypeAndClass": {
       "opportunity": {
-        "ok": 185,
-        "blocked": 26,
-        "network": 3
+        "ok": 186,
+        "network": 6,
+        "blocked": 24
       },
       "dataset": {
-        "ok": 1138,
-        "blocked": 25,
-        "network": 138,
+        "ok": 1022,
+        "blocked": 142,
+        "network": 137,
         "server": 3
       },
       "source": {
-        "ok": 117,
-        "blocked": 13,
-        "network": 3
+        "blocked": 16,
+        "ok": 113,
+        "network": 4
       },
       "tool": {
         "ok": 380,
@@ -4835,6 +4648,50 @@
     }
   },
   "results": [
+    {
+      "type": "opportunity",
+      "id": "wpi-fellowship-2027",
+      "field": "rules",
+      "url": "https://worldpressinstitute.org/fellowships/",
+      "references": [
+        {
+          "type": "opportunity",
+          "id": "wpi-fellowship-2027",
+          "field": "rules"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://worldpressinstitute.org/fellowships/",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
+    {
+      "type": "opportunity",
+      "id": "wpi-fellowship-2027",
+      "field": "apply",
+      "url": "https://apply.worldpressinstitute.org/instructions-for-applicants",
+      "references": [
+        {
+          "type": "opportunity",
+          "id": "wpi-fellowship-2027",
+          "field": "apply"
+        }
+      ],
+      "status": 200,
+      "finalUrl": "https://apply.worldpressinstitute.org/instructions-for-applicants",
+      "class": "ok",
+      "attempts": [
+        200
+      ],
+      "streak": 1,
+      "persistent": false,
+      "previousClass": null
+    },
     {
       "type": "opportunity",
       "id": "pradh-direitos-humanos-2026",
@@ -4960,11 +4817,11 @@
           "field": "apply"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 6,
       "persistent": false,
@@ -4982,13 +4839,16 @@
           "field": "rules"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://voices.aaja.org/apply/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -5790,16 +5650,13 @@
           "field": "apply"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas/",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -5923,15 +5780,13 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://ijnet.org/en/opportunity/journalism-innovation-fellowship-current-students",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 58,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -6673,13 +6528,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.premioaridejornalismo.com/pages/regulamento",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -6833,13 +6691,16 @@
           "field": "rules"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://direitoshumanosbr.org.br/home/download/regulamento_por.pdf",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -7518,14 +7379,14 @@
           "field": "apply"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://knightwallacefellowshipapplications.secure-platform.com/",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://knightwallacefellowshipapplications.secure-platform.com/site",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 17,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -8175,13 +8036,13 @@
           "field": "rules"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://www.firenewsroom.org/about-us/fire-frequently-asked-questions",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -8332,13 +8193,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9746,7 +9607,6 @@
       "finalUrl": "https://www.dieese.org.br/cesta/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 58,
@@ -10393,13 +10253,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://geocuritiba.ippuc.org.br/mapacadastral/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 5,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -10723,8 +10586,6 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
       "streak": 54,
@@ -11080,7 +10941,6 @@
       "finalUrl": "https://cpisp.org.br/direitosquilombolas/observatorio-terras-quilombolas/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 40,
@@ -11266,13 +11126,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://mapa-indicadores.agricultura.gov.br/publico/extensions/Zarc/Zarc.html",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11347,13 +11210,15 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://prefeitura.pbh.gov.br/transparencia/mais-transparencia/obras-publicas",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11378,7 +11243,6 @@
       "finalUrl": "https://transparencia.recife.pe.gov.br/codigos/web/geral/home.php",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 41,
@@ -12282,14 +12146,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/comunicacoes-de-acidente-de-trabalho-cat-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 17,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -12348,13 +12212,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dados.agricultura.gov.br/dataset/sistema-de-agrotoxicos-fitossanitarios-agrofit",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -12442,7 +12309,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "TypeError:fetch failed",
+        "AbortError:This operation was aborted",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -13972,13 +13839,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 17,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14353,7 +14220,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "TypeError:fetch failed",
+        "AbortError:This operation was aborted",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -14511,7 +14378,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -14537,7 +14404,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "TypeError:fetch failed",
+        "AbortError:This operation was aborted",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -14563,7 +14430,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "TypeError:fetch failed",
+        "AbortError:This operation was aborted",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -14587,7 +14454,6 @@
       "finalUrl": "https://www.ba.gov.br/saude/suvisa/vigilancia-epidemiologica",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 1,
@@ -14680,7 +14546,6 @@
       "finalUrl": "https://salvador.ba.gov.br/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 1,
@@ -15014,11 +14879,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://j-lab.org/tools/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
       "streak": 1,
       "persistent": false,
@@ -15102,11 +14967,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://oneworldmedia.org.uk/awards/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 58,
       "persistent": false,
@@ -15146,13 +15011,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://institutotalanoa.org/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "ETIMEDOUT",
       "attempts": [
-        200
+        "TypeError:fetch failed",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -15366,11 +15234,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://rorypecktrust.org/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 58,
       "persistent": false,
@@ -15410,11 +15278,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://amadomundo.com/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 58,
       "persistent": false,
@@ -16121,13 +15989,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.agenciatatu.com.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "ETIMEDOUT",
       "attempts": [
-        200
+        "TypeError:fetch failed",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -16209,13 +16080,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://wfsj.org/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -16275,13 +16146,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://redecajueira.com.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "ETIMEDOUT",
       "attempts": [
-        200
+        "TypeError:fetch failed",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -16583,13 +16457,14 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 429,
       "finalUrl": "https://radionovelo.com.br/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        429,
+        429
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -16957,15 +16832,14 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://crt.sh/?q=%25",
+      "class": "ok",
       "attempts": [
-        404,
-        "AbortError:This operation was aborted"
+        "AbortError:This operation was aborted",
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -17267,13 +17141,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://viewdns.info/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 17,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -17972,11 +17846,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://weverify.eu/verification-plugin/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 29,
       "persistent": false,
@@ -18250,14 +18124,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://fotoforensics.com/",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 17,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -20854,13 +20728,13 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://gsap.com/",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -21559,7 +21433,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcGjE-OuPq1XpZjK4ICXUS_b-UTfHT76leLhNnMYubDZFM_mX_yCR7q0dT-1DmZEanb5jZANrFm-EQ5lW2kNP0f026NQ7GJID-RRo05pTChDLJPF9jQ9AjOmrTdUK1RyCHUN9_yMN9BMY9Oipag7y8YlGTIvxaDzInDP5agh3KJV0xqR6lxOeOBhtsLeMhrfgGgYquag&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2079383393:1797358359824423",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcG2IheqzEav6AfrZOzqD48LrU90pKOZ8NoHY38tOrQwzsux0HXFAJQzGEDZL4VO8nMOojH3Ld-UMRXukIzovn_aamOcBcJOMkK9VV75mxz3JFDmCjuP2ElkaCdqRgOzzKfsdSa6qtpQ1xkmiat6LvmKonW9RPu2LuuHdSnkmtuJcmFwTEMs8W120lC4wb5Xn3u369Vy&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1975688795:1797358815463854",
       "class": "ok",
       "attempts": [
         200
@@ -22178,9 +22052,9 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "networkCode": "EAI_AGAIN",
       "attempts": [
-        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -22354,13 +22228,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://exiftool.org/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -23175,15 +23052,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://ijnet.org/en/opportunities",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 58,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -23473,13 +23348,16 @@
           "field": "apply"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.premioaridejornalismo.com/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -23527,13 +23405,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://direitoshumanosbr.org.br/home/index.php",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -24318,13 +24199,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -24344,7 +24225,6 @@
       "finalUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 5,
@@ -24510,16 +24390,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/taxas-de-distorcao-idade-serie",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 4,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -24624,7 +24501,6 @@
       "finalUrl": "https://datasus.saude.gov.br/mortalidade-desde-1996-pela-cid-10/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 24,
@@ -24706,7 +24582,6 @@
       "finalUrl": "https://www.opensanctions.org/datasets/kyb/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 58,
@@ -24729,7 +24604,6 @@
       "finalUrl": "https://data.opensanctions.org/artifacts/kyb/20261118020628-oar/index.json",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 58,
@@ -24748,16 +24622,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://terrabrasilis.dpi.inpe.br/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -24773,16 +24644,14 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://cnes.datasus.gov.br/",
+      "class": "ok",
       "attempts": [
         "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 19,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -24851,7 +24720,6 @@
       "finalUrl": "https://paineis.mds.gov.br/public/extensions/lei-de-incentivo-v2/lei-de-incentivo-v2.html",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 12,
@@ -24874,7 +24742,6 @@
       "finalUrl": "https://datastudio.google.com/overview",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 58,
@@ -25098,14 +24965,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/beneficios-concedidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 17,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -25142,13 +25009,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dados.agricultura.gov.br/dataset/servico-de-inspecao-federal-sif",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -25557,16 +25427,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://dados.pb.gov.br/about",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 3,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -26301,11 +26168,11 @@
           "field": "url"
         }
       ],
-      "status": 200,
+      "status": 202,
       "finalUrl": "https://oneworldmedia.org.uk/fellowship/",
       "class": "ok",
       "attempts": [
-        200
+        202
       ],
       "streak": 58,
       "persistent": false,
@@ -27858,13 +27725,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28036,7 +27903,6 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/adequacao-da-formacao-docente",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 3,
@@ -28454,14 +28320,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/beneficios-mantidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 17,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -28476,13 +28342,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dados.agricultura.gov.br/dataset/sipeagro",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -28881,6 +28750,7 @@
       "finalUrl": "https://dadosabertos.bcb.gov.br/dataset/pix/resource/ad02192b-67c7-47bf-b8c3-c90e2a54c5eb",
       "class": "ok",
       "attempts": [
+        "AbortError:This operation was aborted",
         200
       ],
       "streak": 58,
@@ -29401,13 +29271,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/opportunities/grants-fellowships",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -29636,13 +29506,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -30162,14 +30032,14 @@
           "field": "url"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://dadosabertos.inss.gov.br/dataset/beneficios-indeferidos-plano-de-dados-abertos-jun-2023-a-dez-2027",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 17,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -30803,14 +30673,14 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": 403,
+      "status": 200,
       "finalUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/apply-join-ocean-reporting-network-orn",
-      "class": "blocked",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 58,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "blocked"
     },
     {
@@ -30940,13 +30810,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.9_TJK.TOTA.AID.WFP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -31113,7 +30983,6 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/esforco-docente",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -31892,13 +31761,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_GNB.TOTA.AID.JAP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 5,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -32623,13 +32492,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_MWI.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -33297,13 +33166,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_ALB.BAS.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 5,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -33390,13 +33259,13 @@
           "field": "url"
         }
       ],
-      "status": 403,
-      "finalUrl": "https://theosintvault.io/report-composer.html",
-      "class": "blocked",
+      "status": 200,
+      "finalUrl": "https://theosintvault.io/report-composer",
+      "class": "ok",
       "attempts": [
-        403
+        200
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -33881,13 +33750,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_AFG.BAS.AID.CIDA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -34449,13 +34318,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_MWI.TOTA.AID.GIZ",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -34975,13 +34844,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.HCount.1.90usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -35467,13 +35336,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.PSev.1.90usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -35928,13 +35797,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.PGap.2.5usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -36053,13 +35922,14 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 429,
       "finalUrl": "https://www.gov.br/empresas-e-negocios/pt-br/mapa-de-empresas",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        "TypeError:fetch failed",
+        429
       ],
-      "streak": 1,
+      "streak": 2,
       "persistent": false,
       "previousClass": "blocked"
     },
@@ -36350,13 +36220,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_SLE.TOTA.AID.WFP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 8,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -36772,13 +36642,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.AMeanIncGr.B40",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 8,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37118,13 +36988,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_RWA.TOTA.AID.USAID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37437,13 +37307,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_NER.TOTA.AID.BEL",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37744,13 +37614,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_DJI.TOTA.AID.ISDB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37865,7 +37735,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=U3KmgvyhphgU21BN",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=wpu0.-NOBwXkrJsu",
       "class": "ok",
       "attempts": [
         200
@@ -38051,13 +37921,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_SEN.TOTA.AID.IT",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 8,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38358,13 +38228,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_ZMB.TOTA.AID.JPN",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38650,13 +38520,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_MOZ.TOTA.AID.DFID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38920,13 +38790,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_CMR.TOTA.AID.JICA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -39190,13 +39060,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -39460,13 +39330,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.6_CMR.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -39725,13 +39595,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_ZMB.TOTA.AID.ZMB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40005,13 +39875,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_RWA.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 8,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40249,13 +40119,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1_ACCESS.ELECTRICITY.TOT",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40498,13 +40368,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.HCount.Mid10to50",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40747,13 +40617,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.HCount.Vul4to10",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41006,13 +40876,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.PGap.1.90usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41255,13 +41125,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_MRT.TOTA.AID.WFP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41352,7 +41222,6 @@
       "finalUrl": "https://www.gov.br/compras/pt-br/acesso-a-informacao/manuais/manual-dados-abertos/manual-api-compras.pdf",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 12,
@@ -41500,13 +41369,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.PGap.Poor4uds",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41607,7 +41476,6 @@
       "finalUrl": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/beneficios-e-renuncias-fiscais",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 12,
@@ -41755,13 +41623,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_GNB.BAS.AID.ADPP.EU",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -42004,13 +41872,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_ETH.BAS.AID.ADB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 8,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -42248,13 +42116,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_GEO.BAS.AID.EC",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -42507,13 +42375,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.2.1_LAO.BAS.AID.ADB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -42787,13 +42655,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PGap.Poor4uds",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -43024,13 +42892,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.HCount.Mid10to50",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 7,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -43256,13 +43124,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.6_TJK.TOTA.AID.GPE",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -43358,7 +43226,6 @@
       "finalUrl": "https://www.gov.br/mdh/pt-br/acesso-a-informacao/dados-abertos/disque100",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 12,
@@ -43489,13 +43356,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_KHM.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 9,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -43581,7 +43448,6 @@
       "finalUrl": "https://www.gov.br/mdh/pt-br/ondh/dados-e-estudos/ligue180",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 6,
@@ -43712,13 +43578,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.9_AFG.TOTA.AID.NZL",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 9,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -43922,13 +43788,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.HCount.2.5usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -44029,7 +43895,6 @@
       "finalUrl": "https://www.gov.br/cgu/pt-br/acesso-a-informacao/dados-abertos/arquivos/ouvidoria",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -44138,13 +44003,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PSev.1.90usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -44255,7 +44120,6 @@
       "finalUrl": "https://www.gov.br/acessoainformacao/pt-br/falabr/visao-geral/busca-de-pedidos-e-respostas-download-de-dados",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 4,
@@ -44337,13 +44201,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.16_ETH.TOTA.AID.USAID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -44439,7 +44303,6 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 4,
@@ -44521,13 +44384,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_CMR.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -44709,13 +44572,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.16_MOZ.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -44892,13 +44755,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.15_ETH.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -44962,7 +44825,6 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 6,
@@ -45044,13 +44906,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_GHA.TOTA.AID.GPE",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45110,18 +44972,14 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-2025/rais-2025",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 3,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "network"
     },
     {
@@ -45199,13 +45057,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.13_ETH.TOTA.AID.NLD",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45265,16 +45123,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/pagina-inicial",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 4,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45353,13 +45208,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.14_MOZ.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45423,7 +45278,6 @@
       "finalUrl": "https://www.gov.br/aneel/pt-br",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 4,
@@ -45505,13 +45359,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_LAO.TOTA.AID.AUS",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45656,13 +45510,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_CIV.TOTA.AID.BADEA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45807,13 +45661,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_BFA.TOTA.AID.AFD",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -45877,7 +45731,6 @@
       "finalUrl": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 6,
@@ -45959,13 +45812,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.15_MOZ.TOTA.AID.USAID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46025,16 +45878,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/saude/pt-br/acesso-a-informacao/dados-abertos/pda",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 6,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46113,13 +45963,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_LBR.TOTA.AID.USAID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46183,7 +46033,6 @@
       "finalUrl": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -46265,13 +46114,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_GNB.TOTA.AID.ADPP.HUM",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46350,7 +46199,6 @@
       "finalUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/dados-abertos",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -46432,13 +46280,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.14_ETH.TOTA.AID.SIDA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46498,18 +46346,14 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 3,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "network"
     },
     {
@@ -46587,13 +46431,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.18_ETH.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46716,13 +46560,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_GNB.TOTA.AID.ADPP.OTH",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46840,13 +46684,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_BFA.TOTA.AID.CHE",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -46964,13 +46808,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_GNB.TOTA.AID.FR",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 3,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47062,13 +46906,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_TJK.TOTA.AID.EC",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47160,13 +47004,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_KHM.TOTA.AID.JPN",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47258,13 +47102,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_MOZ.TOTA.AID.FLAND",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47356,13 +47200,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_MDG.TOTA.AID.JICA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47454,13 +47298,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_CMR.TOTA.AID.UNESCO",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47552,13 +47396,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.5_CIV.TOTA.AID.FSD",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 11,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47650,13 +47494,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_MDG.TOTA.AID.UNESCO",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47748,13 +47592,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_GNB.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47846,13 +47690,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_CIV.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -47944,13 +47788,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_GIN.TOTA.AID.ADPP.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48042,13 +47886,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_MWI.TOTA.AID.KFW",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48140,13 +47984,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_CIV.TOTA.AID.USAID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48238,13 +48082,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_GHA.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48336,13 +48180,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_BFA.TOTA.AID.EC",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48434,13 +48278,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_BFA.TOTA.AID.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48532,13 +48376,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_MOZ.TOTA.AID.GPE",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48630,13 +48474,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_KHM.TOTA.AID.UNESCO",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48728,13 +48572,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_AFG.TOTA.AID.NLD",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48826,13 +48670,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.8_ETH.TOTA.AID.GPE",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -48924,13 +48768,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_AFG.TOTA.AID.JICA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49022,13 +48866,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_LAO.TOTA.AID.UNESCO",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49120,13 +48964,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.7_ETH.TOTA.AID.GIZ",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49218,13 +49062,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_AFG.TOTA.AID.DANIDA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49316,13 +49160,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.HCount.Vul4to10",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49414,13 +49258,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_MWI.TOTA.AID.CIDA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49512,13 +49356,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_AFG.TOTA.AID.FRA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49610,13 +49454,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.HCount.Poor4uds",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49708,13 +49552,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PSev.Poor4uds",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49806,13 +49650,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.1.HCount.Poor4uds",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -49904,13 +49748,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_KGZ.TOTA.AID.ADPP.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50007,13 +49851,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_MDG.TOTA.AID.ILO",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50105,13 +49949,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_CIV.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50203,13 +50047,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_DJI.TOTA.AID.AFDB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50301,13 +50145,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_LAO.TOTA.AID.EC",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50399,13 +50243,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.HCount.Ofcl",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50497,13 +50341,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_KGZ.TOTA.AID.ADPP.GIZ",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50595,13 +50439,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PSev.2.5usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50693,13 +50537,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.HCount.2.5usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50769,13 +50613,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_GHA.TOTA.AID.JICA",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50845,13 +50689,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_GIN.TOTA.AID.ADPP.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50921,13 +50765,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_ETH.TOTA.AID.DVV",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -50997,13 +50841,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_MDA.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51073,13 +50917,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_ALB.TOTA.AID.BEI",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51149,13 +50993,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_KGZ.TOTA.AID.ADPP.UNICEF",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51225,13 +51069,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_ETH.TOTA.AID.DFID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51301,13 +51145,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_MRT.TOTA.AID.ISDB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51377,13 +51221,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_BFA.TOTA.AID.DNK",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51453,13 +51297,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PGap.2.5usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51529,13 +51373,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_KHM.TOTA.AID.BEL",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51605,13 +51449,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_GEO.TOTA.AID.USAID",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51681,13 +51525,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_ALB.TOTA.AID.CEIB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51757,13 +51601,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.17_ETH.TOTA.AID.WFP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51833,13 +51677,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_LBR.TOTA.AID.WB",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51909,13 +51753,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.4_GNB.TOTA.AID.EU",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -51985,13 +51829,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_ETH.TOTA.AID.BEL",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -52061,13 +51905,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.13_MOZ.TOTA.AID.ESP",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -52137,13 +51981,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/5.1.2_DJI.TOTA.AID.FSD",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -52213,13 +52057,13 @@
           "field": "docs"
         }
       ],
-      "status": 200,
+      "status": 403,
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PGap.1.90usd",
-      "class": "ok",
+      "class": "blocked",
       "attempts": [
-        200
+        403
       ],
-      "streak": 12,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
