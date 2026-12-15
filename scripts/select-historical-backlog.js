@@ -117,23 +117,28 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const reserveIds=new Set(googleNewsReserve.map(x=>x.id));
  // Only the reserved wrappers consume the small resolver budget. The rest stay
  // in history and rotate on later runs without wasting HTML requests or slots.
- // A catalog API can supply dozens of leads on a host whose HTML pages all
- // return 403. Give that host a small daily sample while other hosts rotate.
+ // Repeated HTTP failures on a host must not consume an entire category's
+ // inspection budget. Keep a bounded sample for recovery checks.
  const hostOf=x=>{try{return new URL(x.url).hostname.toLowerCase().replace(/^www\./,'')}catch{return null}};
- const failedDatasetHosts=new Map();
+ const hostHealth=new Map();
  for(const item of classified){
-  if(item.category!=='datasets'||item.pageStatus!=='http-error'||item.httpStatus!==403)continue;
-  const host=hostOf(item);if(host)failedDatasetHosts.set(host,(failedDatasetHosts.get(host)||0)+1);
+  const host=hostOf(item);if(!host)continue;
+  const key=item.category+'|'+host,health=hostHealth.get(key)||{failures:0,inspected:0};
+  if(item.lastInspectedAt&&item.pageStatus){
+   health.inspected++;
+   if(item.pageStatus==='http-error'&&[403,429,500,502,503,504].includes(Number(item.httpStatus)))health.failures++;
+  }
+  hostHealth.set(key,health);
  }
- const datasetHosts=new Map(),datasetHostLimit=Math.max(5,Math.floor(cap/20));
+ const sampledHosts=new Map(),hostLimit=Math.max(5,Math.floor(cap/20));
  const eligibleReady=ready.filter(x=>{
   if(isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id))return false;
-  if(x.category!=='datasets')return true;
   const host=hostOf(x);if(!host)return false;
-  if((failedDatasetHosts.get(host)||0)<5)return true;
-  const count=datasetHosts.get(host)||0;
-  if(count>=datasetHostLimit)return false;
-  datasetHosts.set(host,count+1);
+  const key=x.category+'|'+host,health=hostHealth.get(key);
+  if(!health||health.failures<5||health.failures/health.inspected<0.75)return true;
+  const count=sampledHosts.get(key)||0;
+  if(count>=hostLimit)return false;
+  sampledHosts.set(key,count+1);
   return true;
  });
  const translationRetry=balancedTake(eligibleReady.filter(retryDue),Math.min(30,Math.max(1,Math.floor(cap/4))));
@@ -162,6 +167,7 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   selected,total:all.length,alreadyInCatalog,ready:ready.length,waiting:actionable.length-ready.length,
   eligibleReady:eligibleReady.length,deferredWrappers:ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).length,
   deferredDatasetHost:ready.filter(x=>x.category==='datasets').length-eligibleReady.filter(x=>x.category==='datasets').length,
+  deferredFailedHost:ready.filter(x=>!isGoogleNewsWrapper(x.url)).length-eligibleReady.filter(x=>!isGoogleNewsWrapper(x.url)).length,
   excluded:all.length-actionable.length
  };
 }
