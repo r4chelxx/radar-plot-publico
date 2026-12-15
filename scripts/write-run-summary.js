@@ -15,7 +15,8 @@ const pageAccessible=x=>['accessible','html-fetched'].includes(x.pageStatus);
 const state=read('lead-history-next.json'),leads=Object.values(state.leads||{});
 const historical=leads.filter(x=>x.classification==='needs-editorial-review');
 const dailyCapacity=Math.min(600,Math.max(1,Number(evidence.capacity?.effective||process.env.LEAD_PAGE_LIMIT||600)));
-const backlog=summarizeBacklog(state.leads,new Date(),dailyCapacity);
+const observedInspections=Number(s.inspectedHistorical||0);
+const backlog=summarizeBacklog(state.leads,new Date(),observedInspections>0?observedInspections:dailyCapacity);
 const visited=historical.filter(x=>x.lastInspectedAt).length;
 const reviewed=historical.filter(x=>x.reviewedAt).length;
 const approved=historical.filter(x=>x.editorialStatus==='approved').length;
@@ -33,7 +34,7 @@ const rows=[
  '| Oportunidades com rechecagem vencida | '+backlog.overdueOpportunities+' |',
  '| Rechecagens vencidas (todas as categorias) | '+backlog.overdueRechecks+' |',
  '| Idade máxima de links sem inspeção (dias) | '+backlog.oldestUninspectedDays+' |',
- '| Dias estimados para primeira passagem, sem novas entradas | '+backlog.estimatedFirstPassDays+' |',
+ '| Dias estimados para primeira passagem, sem novas entradas | '+(observedInspections>0?backlog.estimatedFirstPassDays:'sem estimativa; nenhuma inspeção observada')+' |',
  '| Pendências históricas classificadas para revisão | '+historical.length+' |',
  '| Links históricos com inspeção técnica registrada | '+visited+' |',
  '| Links históricos ainda sem inspeção técnica | '+(historical.length-visited)+' |',
@@ -67,7 +68,7 @@ const rows=[
  '| Links recorrentes | '+(s.returning??0)+' |',
  '| Links com mudanças detectadas | '+(s.changed??0)+' |',
  '',
- '**Pressão da fila:** '+backlog.status+'; estimativa teórica baseada na capacidade configurada de '+dailyCapacity+' inspeções/dia, sem novas entradas e sem garantir prazo.',
+ '**Pressão da fila:** '+backlog.status+'; estimativa teórica baseada nas '+observedInspections+' inspeções desta rodada (capacidade configurada: '+dailyCapacity+'), sem novas entradas e sem garantir prazo.',
  '**Diagnóstico de fontes:** HTTP 200 não confirma extração produtiva; links temáticos ainda não são oportunidades verificadas.',
  ...sourceDiagnostics.slice(0,30).map(x=>'- '+String(x.name||'Fonte sem nome').replace(/[|\n\r]/g,' ')+' — '+x.status),
  sourceDiagnostics.length>30?'- Mais '+(sourceDiagnostics.length-30)+' fontes com lacunas no artefato source-review.json.':'',
