@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T12:13:25.854Z",
-  "sourceQueueUpdatedAt": "2026-12-15T12:13:01.595Z",
+  "generatedAt": "2026-12-15T14:45:16.427Z",
+  "sourceQueueUpdatedAt": "2026-12-15T14:45:01.222Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 11,
-    "drafts": 11,
+    "eligibleForDrafting": 12,
+    "drafts": 12,
     "byCategory": {
-      "opportunities": 9,
+      "opportunities": 10,
       "datasets": 0,
       "tools": 2
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 1,
+      "opportunities": 2,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 1
+        "org": 2
       },
       "datasets": {},
       "tools": {}
@@ -271,7 +271,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-15T12:12:56.648Z",
+        "checkedAt": "2026-12-15T14:44:55.737Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -863,6 +863,58 @@
         "apply": "https://gfmd.info/fundings/pulitzer-center-global-reporting-grants/"
       },
       "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "72726ea4954b98467658dbe6d137d85dab2b7c02926d5fc67c38388a19a06afb",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://cronkite.asu.edu/shaufler-prize",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Shaufler Prize | Walter Cronkite School of Journalism and Mass Communication",
+        "checkedAt": "2026-12-15T14:44:56.137Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-15",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Shaufler Prize | Walter Cronkite School of Journalism and Mass Communication The Shaufler Prize in Journalism The Shaufler Prize in Journalism is the premier contest recognizing the best journalism in the country advancing the understanding of issues related to LGBTQ+ communities and underrepresented people and groups in society, including communities of color, immigrants, and those with disabilities. Ed Shaufler, who died in late 2020, cared deeply about promoting understanding of underrepresented people. Paul B. Anderson, principal and CEO of Workhouse Media, established the prize to honor his late friend. The 2026 Shaufler Prize submission form is NOW OPEN. The application deadline is Friday, January 15, 2027 Enter today To enter, complete the Shaufler Prize submission form. Eligibility Professionals: Any working professional may enter the professional category. Students: Students entering the competition must be enrolled in an accredited journalism program at the time the entry was published or broadcast. Submission criteria Submissions must be made via the Shaufler Prize submission form and meet the following criteria: Entries must consist of work published or aired on print, digital, audio or broadcast platforms between Sept. 1, 2025 and Dec. 31, 2026. Broadcast and video entries are limited to 10 minutes. Audio features are limited to 10 minutes, and podcasts to 30 minutes. Print and online entries are limited to a single story or story package (a main story with sidebars of shorter length or a series of no more than four related stories). Entries may represent the work of one person or multiple individuals. Judging criteria Entries will be judged by journalism professionals and educators. Judges will consider how well submissions: Provide in-depth coverage of the issues affecting LGBTQ+ communities, along with communities of color, immigrants, or those with disabilities. Go beyond the ordinary in conveying the challenges experienced by underserved communities, with an emphasis on narrative story-telling. Tell stories that capture human experiences and build understanding among diverse people and communities. 2025 Shaufler Prize in Journalism Winne rs The 2025 first place prize in the professional category went to a team of NBC News journalists who produced “Dealing the Dead,” an explosive investigation that exposed how a Fort Worth-based medical school made millions of dollars in part by obtaining unclaimed bodies of the poor and vulnerable and leasing out the parts for medical training and research. The second place winner was “Illinois is the last state to unlawfully strip wealth from homeowners caught in tax foreclosure,” produced by Carlose Ballesteros of Injustice Watch and Emeline Posner of the Investigative Project on Race and Equity, with assistance from colleagues Maia McDonald, Tatiana Walk-Morris and Kristen Axtman. The first-of-its kind analysis found that more than 1,000 homeowners in Cook County, Ill. have lost their homes to tax foreclosure since 2019, some over an original tax debt as low as $110. The third place winner was “When Home is the Danger” by Paul Flahive of Texas Public Radio, a series using child fatality data, open records, extensive sourcing and interviews to expose how Texas’ law changes and policy choices are leaving children in abusive and neglectful home. The project was supported by the Pulitzer Center’s StoryReach U.S. fellowship. Judges awarded an honorable mention to “San Franciso is weaponizing parking rules to displace RV communities. Here’s how it started.” by Yesica Prado and Erika Carlos of El Tecolote. The winner in the student category was “ The Colorado Plateau’s Nuclear Legacy ,” by Leo Diven Legay of Northern Arizona University, published in the school’s Lumberjack magazine. Previous winners 2024 Shaufler Prize winners First place, professional: Robin McDowell and Margie Mason, The Associated Press, \"Prison to Plate.\" Second place, professional: Stacy Kranitz and Kavitha Surana, ProPublica, \"The Year After a Denied Abortion.\" Third place, professional: Ronny Rojas, Angela Cantador, Albinson Linares, Brenda Medina and Martha Olivia Lopez, Telemundo, “Traileres, trampa para migrantes’ (‘Cargo trucks: a trap for migrants). Student winner: NYCity News Service at the Craig Newmark Graduate School of Journalism at CUNY, \"The Newest New Yorkers.\" 2023 Shaufler Prize winners First place, professional: Hannah Dreier, The New York Times, “Alone and Exploited.” Second place, professional: Courtney Tanner, Salt Lake Tribune, “Failing the Utes.” Third place, professional: Rommel H. Ojeda and John Upton, “Surviving the Water: New York City’s Flooding Crisis in the Age of Climate Change.” Student winner: Craig Newmark Graduate School of Journalism at the City University of New York “Hard Lessons.” 2022 Shaufler Prize winners First place, professional: Aydali Campa, Inside Climate News, a three-part series titled “ The Superfund Site Next Door : Toxins and Mistrust in Atlanta.” Second place, professional: Jamie Smith Hopkins, Center for Public Integrity; and a podcast team with Transmitter Media, for “ The Wealth Vortex .” Third place, professional: Susan Ferriss and Joe Yerardi, Center for Public Integrity, “ Cheated at Work .” Student winner: Howard Center for Investigative Journalism, University of Maryland; “ Mega Billions: The Great Lottery Wealth Transfer .” 2021 Shaufler Prize winners First place, professional: Toluse Olorunnipa and Griff Witte, along with the staff of The Washington Post, “ Born with Two Strikes: How systemic racism shaped Floyd’s life and hobbled his ambition ,” which was part of the series, “ George Floyd’s America .” Second place, professional: Lizzie Presser, ProPublica, “ Tethered to the Machine .” Third place, professional: Maria Perez, Milwaukee Journal Sentinel, “ The Long Way Home ” Student winner: Cronkite School’s Howard Center for Investigative Journalism, “ Little Victims Everywhere. ” Reporters: Brendon Derr, Rylee Kirk, Anne Mickey, Allison Vaughn, McKenna Leavens and Leilani Fitzpatrick Cash award Professional media category First place: $5,000 Second place: $2,500 Student category Winner receives $2,500",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "72726ea4954b98467658dbe6d137d85dab2b7c02926d5fc67c38388a19a06afb",
+        "org": null,
+        "title": "Shaufler Prize | Walter Cronkite School of Journalism and Mass Communication",
+        "summary": "Shaufler Prize | Walter Cronkite School of Journalism and Mass Communication The Shaufler Prize in Journalism The Shaufler Prize in Journalism is the premier contest recognizing the best journalism in the country advancing the understanding of issues related to LGBTQ+ communities and underrepresented people and groups in society, including communities of color, immigrants, and those with disabilities. Anderson, principal and CEO of Workhouse Media, established the prize to honor his late friend. The 2026 Shaufler Prize submission form is NOW OPEN.",
+        "type": "Prize",
+        "scope": "Professionals: Any working professional may enter the professional category",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-15",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://cronkite.asu.edu/shaufler-prize",
+        "apply": "https://cronkite.asu.edu/shaufler-prize"
+      },
+      "missingFields": [
+        "org"
+      ],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
