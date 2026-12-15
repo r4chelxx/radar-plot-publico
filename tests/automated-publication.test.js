@@ -7,6 +7,14 @@ test('opportunities closing today remain eligible until Bahia midnight rather th
  assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at)).summary.automaticallyApproved,1);
  assert.equal(buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date('2026-11-17T03:01:00Z')).summary.automaticallyApproved,0);
 });
+test('a discovery aggregator cannot stand in for the primary opportunity call',()=>{
+ const at='2026-12-14T17:00:00Z',url='https://www.globalsouthopportunities.com/2026/09/03/faspe-2/';
+ const draft={id:'faspe-2027',category:'opportunities',status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',source:{url,httpStatus:200,contentType:'text/html',checkedAt:at},missingFields:[],evidence:{sourceExcerpt:'FASPE Journalism Fellowship 2027. Applications are open to journalists. Apply by January 3, 2027.',checks:{callSignal:true,eligibility:true,deadline:'2027-01-03'}},recordDraft:{id:'faspe-2027',title:'FASPE Journalism Fellowship 2027',org:'FASPE',summary:'The fellowship supports journalists in a programme on professional ethics.',type:'Fellowship',scope:'Journalists can apply.',deadline:'2027-01-03',deadlineStatus:'Deadline confirmed.',eligibility:'parcial',status:'aberta',rules:url}};
+ const result=buildAutomaticPublications({drafts:[draft]},{approved:[]},new Date(at));
+ assert.equal(result.summary.automaticallyApproved,0);
+ assert.equal(result.summary.evidenceFailures['opportunity-needs-primary-source'],1);
+ assert.equal(result.reviewNeeded.records[0].reason,'opportunity-needs-primary-source');
+});
 const now=new Date(),checkedAt=now.toISOString();
 const complete={id:'complete-tool',category:'tools',status:'draft_only',publicationReady:false,reviewDecision:'evidence_complete_for_record_draft',source:{url:'https://example.org/tool',httpStatus:200,contentType:'text/html',checkedAt},evidence:{sourceExcerpt:'Official product page describes the data analysis tool and access details.',checks:{productSignal:true,function:true,access:true}},missingFields:[],recordDraft:{id:'complete-tool',name:'Research data tool',kind:'data analysis',url:'https://example.org/tool',desc:'Official product page describes the data analysis tool and how journalists can use it. Limitations are not stated; check official docs and license.'}};
 test('J-Lab learning publications cannot be approved as software tools',()=>{
