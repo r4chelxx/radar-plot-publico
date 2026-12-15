@@ -44,6 +44,13 @@ test('failed pages retry after three days but not after one day',()=>{
  const result=selectBacklog(state([lead('retry',{pageStatus:'http-error',lastInspectedAt:'2026-10-19T13:00:00Z'}),lead('wait',{pageStatus:'fetch-failed',lastInspectedAt:'2026-10-22T13:00:00Z'})]),[],40,now);
  assert.deepEqual(result.selected.map(x=>x.url),[lead('retry').url]);
 });
+test('generic submission guide and social profile do not consume opportunity inspection slots',()=>{
+ const guide=lead('guide',{url:'https://fapesp.br/comosubmeterproposta',title:'Como submeter propostas à FAPESP'});
+ const profile=lead('profile',{url:'https://www.linkedin.com/company/grants-for-journalists',title:'Grants for Journalists'});
+ const actual=lead('call',{url:'https://fapesp.br/actual-call',title:'Journalism call'});
+ const r=selectBacklog(state([guide,profile,actual]),[],3,now);
+ assert.deepEqual(r.selected.map(x=>x.url),[actual.url]);
+});
 test('repeated 403s on a dataset host do not consume the whole dataset inspection batch',()=>{
  const blocked=Array.from({length:25},(_,i)=>lead('blocked-'+i,{url:'https://blocked.example/dataset/'+i,category:'datasets',pageStatus:'http-error',httpStatus:403,lastInspectedAt:i<8?'2026-10-01T00:00:00Z':null}));
  const healthy=Array.from({length:25},(_,i)=>lead('healthy-'+i,{url:'https://open.example/dataset/'+i,category:'datasets'}));
