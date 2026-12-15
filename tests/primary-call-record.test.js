@@ -255,3 +255,11 @@ test('education aid reads the recipient series without limiting the result to re
  assert.match(data.temporalCoverage,/2010,/);
  assert.equal(onlyEducationAidTargets({api:data.distribution.contentUrl,period:data.temporalCoverage}),false);
 });
+test('official Shaufler Prize page yields its organizer and an editorial lead despite truncated metadata',()=>{
+ const {opportunityPresentation,knownOrganizationForUrl}=require('../scripts/build-editorial-record-drafts');
+ const url='https://cronkite.asu.edu/shaufler-prize';
+ const result=opportunityPresentation(url,'Shaufler Prize | Walter Cronkite School','The Shaufler Prize in Journalism recognizes coverage of LGBTQ+ and underrepresented communities. The 2026 Shaufler Prize submission form is NOW OPEN. The application deadline is Friday, January 15, 2027.','The Shauf');
+ assert.equal(result.title,'Shaufler Prize in Journalism 2026');
+ assert.match(result.summary,/comunidades LGBTQ\+/);
+ assert.equal(knownOrganizationForUrl(url),'Walter Cronkite School of Journalism and Mass Communication');
+});

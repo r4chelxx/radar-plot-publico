@@ -1,6 +1,13 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-15",
+  "type": "nova-oportunidade",
+  "title": "Inclusão editorial — auditoria de 15/12",
+  "items": [{"id":"shaufler-prize-journalism-2026","title":"Shaufler Prize in Journalism 2026"}],
+  "detail": "Prêmio da Walter Cronkite School para reportagens sobre comunidades sub-representadas; prazo e elegibilidade verificados na chamada oficial."
+},
+{
   "date": "2026-12-14",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-14",

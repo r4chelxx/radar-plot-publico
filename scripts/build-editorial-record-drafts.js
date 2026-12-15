@@ -107,6 +107,10 @@ function evidenceSummary(text,description){
 }
 function opportunityPresentation(url,title,text,description){
  let editorialTitle=title,summary=evidenceSummary(text,description);
+ if(/^https:\/\/cronkite\.asu\.edu\/shaufler-prize\/?$/i.test(url)&&/Shaufler Prize in Journalism/i.test(text)){
+  editorialTitle='Shaufler Prize in Journalism 2026';
+  summary='Prêmio para reportagens publicadas sobre comunidades LGBTQ+ e outros grupos sub-representados. Recebe trabalhos de profissionais e estudantes de jornalismo.';
+ }
  if(/^https:\/\/grants\.journalismfund\.eu\/en\/grant-details-invisible-life\/?$/i.test(url)){
   if(/animal farm welfare/i.test(text)&&/Cross-border teams/i.test(text)){
    editorialTitle='The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção';
@@ -206,6 +210,7 @@ function knownOrganizationForUrl(url){
   if(host==='dados.cvm.gov.br')return 'Comissão de Valores Mobiliários (CVM)';
   if(host==='grants.journalismfund.eu')return 'Journalismfund Europe';
   const path=new URL(url).pathname;
+  if(host==='cronkite.asu.edu'&&path==='/shaufler-prize')return 'Walter Cronkite School of Journalism and Mass Communication';
   if(host==='icfj.org'&&path.startsWith('/our-work/'))return 'International Center for Journalists';
   if(host==='jeduca.org.br'&&/^(?:\/edital(?:\/|$)|\/noticia\/abertas-as-inscricoes-para-a-categoria-estudante-do-)/.test(path))return 'Jeduca';
   if(host==='tableau.com'&&/^\/community\/iron-viz(?:\/|$)/.test(path))return 'Tableau';
