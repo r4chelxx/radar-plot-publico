@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T16:56:37.845Z",
-  "sourceQueueUpdatedAt": "2026-12-14T16:55:50.269Z",
+  "generatedAt": "2026-12-15T00:12:43.034Z",
+  "sourceQueueUpdatedAt": "2026-12-15T00:12:02.321Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 11,
-    "drafts": 11,
+    "eligibleForDrafting": 13,
+    "drafts": 13,
     "byCategory": {
-      "opportunities": 6,
-      "datasets": 3,
+      "opportunities": 10,
+      "datasets": 1,
       "tools": 2
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 2,
+      "opportunities": 3,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 2
+        "org": 3
       },
       "datasets": {},
       "tools": {}
@@ -85,6 +85,293 @@
         "status": "aberta",
         "rules": "https://www.tableau.com/community/iron-viz",
         "apply": "https://www.tableau.com/community/iron-viz"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "3183470a78b42cdef2013943a4a74db451e0c073f840d230464639ca9fc73e4c",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQ2x3MXVxZXNHMTJteHZnQUFiWTE1NmtVTHFyNXpRSS1sUlBpV21pNmNjUENhTE1nY0RpTGhON3FKYkdNS3c2NmpLd3B5TTRVRHZ3TktkUTc5UTA3X09pSUdXWFA0WUtyR2ZLamt0RVhaN2VlSFBjbS1UN2ZiRUdkb1dQRDVLRHRxYk00OEdrUzZkRFNQWEVOaXhMVXY0aGJzZ2NtbQ",
+        "discoveryProviders": [
+          "Targeted public web search",
+          "Targeted public web search — Opportunities For Africans"
+        ],
+        "pageTitle": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
+        "checkedAt": "2026-12-15T00:12:02.321Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-09",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT KSJ@MIT Fact-Checking Project Science Editing Handbook Undark Skip to primary sidebar Skip to content Fellowships Menu Fellowships Academic-Year Fellowship Africa and Middle East Fellowship HBCU Fellowship Current Fellows Alumni Knight Science Journalism Academic-Year Fellowship Applications for 2027-28 Academic-Year Fellowships will be accepted until 11:59 pm Eastern Time, January 9, 2027. For more information and to begin an application, visit our online application form . Nine Months Embedded in a Hub of Innovation Every year, the Knight Science Journalism Program at MIT offers academic-year fellowships to 10 science journalists from around the globe, giving them an opportunity to explore science, technology, and the craft of journalism; to concentrate on a specialty in science; and to learn at some of the top research universities in the world. Time to Pursue a Passion Project While in Cambridge, fellows will pursue a research project that uniquely leverages the resources and connections available to them at MIT and in the surrounding greater Boston area. The research project must be journalism related. Previous fellows have used their time to: conduct research and reporting for a long-form narrative or story series; develop multimedia, video, and audio reporting projects; do research for a book proposal; and build deep knowledge of a new area of science, among other project pursuits. Regular meetings are held to monitor and help with projects. Fellows deliver formal presentations about their projects at the end of the academic year; many projects are published as magazine articles, books, videos or podcasts after the fellowship ends. Rich Variety of Programming The fellowship program is divided between activities arranged by the Knight Science Journalism staff and self-directed activities. Seminars : Fellows’ time in Cambridge is enriched by regular seminars from top researchers and media professionals. Field Trips: KSJ organizes several trips each year to locations of special interest to science and technology writers. Past destinations have included the Woods Hole Oceanographic Institution and the Marine Biological Laboratory in Woods Hole, MA, the Jackson Laboratory in Bar Harbor, ME, and the Harvard Forest in Petersham, MA. Skill-Focused Workshops: The number of storytelling channels open to journalists is multiplying, and we want our Fellows to return to the workforce with more technical skills than they had coming in. Each year we include a few skills-based workshops. Past workshops have centered around narrative writing, data journalism, and using AI. Course of Study: Fellows audit courses at MIT, Harvard, and other colleges and universities in the area. As long as fellows include one science course each semester, they have immense flexibility in choosing the suite of courses they wish to attend. Professors of these classes must approve the fellows’ request to audit. The program also organizes social activities — from welcome parties to holiday celebrations — to help build a sense of community. Fellows often report that life in Cambridge and the sense of collegiality within the fellowship class are among the most rewarding aspects of the year. Benefits A stipend of $87,500 paid out over 9.5 months A $5,000 travel and housing stipend paid near the start of the fellowship Health insurance for each fellow and accompanying family members A childcare subsidy of $500-$750 per month for fellows who qualify Access to free and subsidized public transportation and free and discounted access to museums and other programs Who is Eligible? To be eligible for a KSJ Fellowship, applicants must meet the following criteria: Be full-time journalists, whether on staff or freelance. Part-time journalists are not eligible. Have at least three consecutive years of experience covering science, health, technology, or the environment. Be reporters, writers, editors, producers, illustrators, filmmakers, photojournalists, or book authors. This includes work for newspapers, magazines, television, radio, and digital media. Be able to secure a visa to reside in the U.S. during the fellowship year (typically a J-1 visa). Citizens of countries where the U.S. has suspended the issuance of visas should wait to apply to KSJ until after such restrictions are lifted. Those holding citizenship and a passport from an additional country with no restrictions may apply with that citizenship. Applicants must not have completed a residential fellowship of four months or longer during the two years prior to applying for the Knight Science Journalism Fellowship. The program is designed to recognize journalists from around the world who demonstrate a high level of professional excellence and accomplishment as well as a long-term commitment to their craft. KSJ Policy on Use of AI in Applications As a journalism program, we expect applications, including those for whom English is a second language, to be authored solely by the applicant without support from AI. AI tools may be used only for minor editing, including to identify grammatical or spelling errors. If AI tools are used for editing any part of your application, their use must be disclosed within the application. Applicants who use AI to write their applications will be disqualified. Apply now About the Application Can international candidates apply? International candidates are encouraged to apply. International candidates who are selected for a fellowship must obtain a valid visa from the U.S. State Department. The visa is typically a J-1 visa for the Fellow and J-2 visa(s) for their dependents (legal spouse and children), and both are sponsored by MIT through the International Scholars Office (ISchO). As a J-1 program sponsor, MIT is required to verify English language proficiency of all international fellows. Verification methods include the application interview(s) and/or an English language proficiency test (such as IELTS, TOEFL). Language proficiency tests are not required, but may strengthen applications of candidates whose first/native language is not English. Visa-related documentation is not required as part of your initial application, but the ISchO website may be useful to candidates who want to know more. Can I apply if I recently completed another fellowship? Applicants must not have completed a residential fellowship of four months or longer during the two years prior to applying for the Academic-Year Fellowship. This requirement is related to KSJ’s mission to support working journalists. The guideline primarily refers to academic full-time residency fellowships which remove participants from full-time reporting. Reporting fellowships and grants that provide ongoing supplemental funding to full-time journalists are allowed. When should I submit my application? Applications for 2027-2028 fellowship class will open on November 15, 2026 and close on January 9, 2027. Subscribe to our newsletter for an alerts and reminders. What should I include in my application? Each applicant must submit the following documents: Statement of Purpose: Describe, in 500 words or less, why you want to participate in the Knight Science Journalism Fellowship Program and how it fits with your professional goals. Career Summary: Describe, in 200 words or less, your professional life to date. Video Introduction: Record a 30-second video to introduce yourself and briefly explain why you want to be a KSJ Fellow. Resume or Curriculum Vitae: Provide a brief overview of your education, work history, and professional honors. (Freelancers should include a list of freelance jobs completed in the past 12 months. Include each story, venue, and date of publication or broadcast.) Research Project Proposal: Describe, in 500 words or less, a project you intend to develop during the fellowship year. The goal is for fellows to create a project that uniquely leverages their time and experiences at MIT, using the resources and connections available to them while they are here. The research project must be based in journalism, but it can expand beyond traditional parameters and be created in any format: long-form, story series, multimedia, video, audio, installation, etc. Please note: The research project may be a book proposal, but fellows may not sell the proposal during the fellowship year, nor may they arrive with a contract to write a book during the fellowship year. Five Work Samples: Please provide five relevant work samples. Choose samples that best illustrate your interest and abilities. Please include a translation for any work not produced in English. Three Professional References: Please provide three letters of recommendation. Letters should come from individuals familiar with your work and should comment on your abilities and your commitment to journalism. Applicants will provide the names and contact info for their recommenders in the application form, and letter requests will be sent to the recommenders automatically. Applicants are responsible for ensuring that their recommenders submit letters before the deadline. What can I expect during the application process? The following timeline is an outline of our typical application process, timing is subject to change: Mid-November: Application Opens January 9: Application Closes If you are a repeat applicant or discovered KSJ fellowships from an older link, please note that this deadline is earlier than in previous years. January – March: Applications will be reviewed by a panel of distinguished science journalists, including KSJ Director Usha Lee McFarling, KSJ Associate Director Ashley Smart, and Undark Chief Editor, Tom Zeller Jr. Early March: From the initial pool of applicants, finalists are selected to participate in a round of video interviews. Finalists are typically notified of their status in early March. If you are not selected as a finalist, you will be notified at this time. April: The 10 recipients of Knight Science Journalism fellowships are usually announced in April. About Fellowship Life What is expected of the fellows? If applicants are selected to participate in the KSJ Fellowship at MIT, they must meet the following expectations: Reside full-time in the Boston/Cambridge area for the MIT academic year, which runs from mid-August to May. Produce a well-thought-out research project during the academic year that effectively leverages local resources. Attend field trips, seminars, and required training sessions arranged by the Knight Science Journalism Fellowship Program. Develop a course of study that includes at least one science course per semester. Refrain from outside paid professional work during the Fellowship, unless written permission has been granted by the director. Where can I learn about experiences from past fellows? Our website includes a wide selection of news stories and interviews designed to give a taste of what it’s like to be a fellow in the program. Also, program alumni are often happy to talk with potential applicants about their experiences in Cambridge. What living costs and other expenses should I anticipate if selected? Most fellows’ largest monthly expense during their time in the Cambridge area will be housing. While KSJ staff can provide some support in helping fellows secure housing, it is the fellow’s responsibility to secure a lease for the duration of their fellowship — from August through May. The rental market in the Boston/Cambridge area is competitive: Rents can range from $2,000 to $5,000 depending on the location and apartment size, and new tenants are often expected to provide first months rent, a broker’s fee, and a deposit equal to one month’s rent up front. (See Cambridge’s Rental Housing Cost Tracker Dashboard for up-to-date median rental prices in Cambridge.) Fellows are also expected to cover their moving expenses, including travel to and from Cambridge. To ensure that fellows can cover these costs, KSJ provides each fellow with an $87,500 stipend (approximately $9,200 per month) and a one-time travel and housing stipend paid near the start of the fellowship. Where would I live? We strongly recommend fellows live in Cambridge or nearby communities served by the MBTA Red Line or direct buses to MIT. What are some projects that past fellows have worked on? Previous fellows have used their time to: conduct research and reporting for a long-form narrative or story series; develop multimedia, video, and audio reporting projects; do research for a book proposal; and build deep knowledge of a new area of science, among other project pursuits. Past projects have included research studies on the propagation of misinformation and disinformation, the evolving role of AI in journalism, and the public health impacts of coal ash-pollution in the eastern U.S., to give just a few examples. After their time at KSJ, fellows will often use reporting from their project to create published work such as a podcast, article series, or documentary. Several projects have resulted in books, including critically acclaimed works about infectious disease , female anatomy , and urban ecology . We encourage fellows to take advantage of the resources available at MIT and in the surrounding area. Applicants should consider how MIT/local resources, classes, experts, and skill building opportunities could connect to their project. Above: Watch a recording of a December 2025 informational webinar featuring tips and advice for applying for KSJ’s Academic-Year Fellowships. For further questions, please email knight-info@mit.edu . Primary Sidebar Fellowships Menu Fellowships Academic-Year Fellowship Africa and Middle East Fellowship HBCU Fellowship Current Fellows Alumni Join Our Mailing List Interested in receiving the latest news, updates, and announcements from the Knight Science Journalism Program? Subscribe here. Subscribe Become a Fellow Apply for an opportunity to explore science, technology, and the craft of journalism at MIT. Learn More Fellowship Life Meet fellows past and present, see what our fellows are reporting on, and learn more about fellowship life. Check It Out Loading Comments... You must be logged in to post a comment.",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
+            "url": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
+            "datePublished": "2024-01-24T15:55:00+00:00",
+            "dateModified": "2026-12-01T17:24:51+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://ksj.mit.edu/wp-content/uploads/sites/3/2025/12/54009166560_85008f0f52_o.jpg",
+            "contentUrl": "https://ksj.mit.edu/wp-content/uploads/sites/3/2025/12/54009166560_85008f0f52_o.jpg"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Knight Science Journalism @MIT",
+            "description": "Science Journalism in the Public Interest",
+            "url": "https://ksj.mit.edu/"
+          },
+          {
+            "@type": "Organization",
+            "name": "The Knight Science Journalism Program @MIT",
+            "url": "https://ksj.mit.edu/"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "3183470a78b42cdef2013943a4a74db451e0c073f840d230464639ca9fc73e4c",
+        "org": "The Knight Science Journalism Program @MIT",
+        "title": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
+        "summary": "Applications for 2027-28 Academic-Year Fellowships will be accepted until 11:59 pm Eastern Time, January 9, 2027. For more information and to begin an application, visit our online application form.",
+        "type": "Fellowship",
+        "scope": "available to them at MIT and in the surrounding greater Boston area",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-09",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
+        "apply": "https://ksj.mit.edu/fellowships/academic-year-fellowship/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "8e150b4a04fdad7f7574275a317acfa5e1d58ab4e2d7d28a2f42ede13252f07d",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://fij.org/apply-for-a-grant/",
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TMXNmQUtLa3hjclBZUVdHQlZfVGRROUIzQlcxTXlqSzk4V1pmZHN2ZWRUeUZfajlxSjVXOXhabUR6eFdubjZxQzdoRE1RQkhPSW4tSmx1MDJmSHhUTGtkVlVyb0k0UFR4Y1Q5Sg",
+        "discoveryProviders": [
+          "Targeted public web search",
+          "Targeted public web search — Global South Opportunities"
+        ],
+        "pageTitle": "Apply for a Grant - The Fund for Investigative Journalism",
+        "checkedAt": "2026-12-15T00:12:02.321Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-29",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Apply for a Grant - The Fund for Investigative Journalism 0 Archives December 2026 November 2026 October 2026 September 2026 August 2026 July 2026 June 2026 May 2026 March 2026 February 2026 January 2026 December 2025 November 2025 October 2025 September 2025 August 2025 July 2025 June 2025 May 2025 April 2025 March 2025 February 2025 January 2025 November 2024 October 2024 September 2024 August 2024 April 2024 March 2024 February 2024 January 2024 December 2023 November 2023 October 2023 September 2023 August 2023 July 2023 June 2023 May 2023 April 2023 March 2023 February 2023 January 2023 December 2022 November 2022 October 2022 August 2022 July 2022 June 2022 May 2022 April 2022 March 2022 February 2022 January 2022 December 2021 November 2021 October 2021 September 2021 August 2021 July 2021 June 2021 May 2021 April 2021 March 2021 February 2021 January 2021 December 2020 November 2020 October 2020 September 2020 August 2020 July 2020 June 2020 May 2020 April 2020 March 2020 February 2020 January 2020 December 2019 November 2019 October 2019 September 2019 August 2019 July 2019 June 2019 May 2019 April 2019 March 2019 February 2019 January 2019 December 2018 November 2018 October 2018 September 2018 August 2018 July 2018 June 2018 May 2018 April 2018 March 2018 February 2018 January 2018 December 2017 November 2017 October 2017 September 2017 August 2017 July 2017 June 2017 May 2017 April 2017 March 2017 February 2017 January 2017 December 2016 November 2016 October 2016 September 2016 August 2016 July 2016 June 2016 May 2016 April 2016 March 2016 February 2016 January 2016 December 2015 November 2015 September 2015 August 2015 July 2015 June 2015 May 2015 April 2015 March 2015 February 2015 January 2015 December 2014 October 2014 September 2014 August 2014 July 2014 June 2014 May 2014 April 2014 March 2014 February 2014 January 2014 December 2013 November 2013 October 2013 September 2013 August 2013 July 2013 June 2013 May 2013 April 2013 March 2013 February 2013 January 2013 December 2012 November 2012 October 2012 September 2012 August 2012 July 2012 June 2012 May 2012 April 2012 March 2012 February 2012 January 2012 December 2011 November 2011 October 2011 September 2011 August 2011 July 2011 June 2011 May 2011 April 2011 February 2011 January 2011 October 2010 September 2010 July 2010 May 2010 April 2010 Categories Board FIJ News General Grantees' Stories Impact Meta Log in Entries feed Comments feed WordPress.org The Fund for Investigative Journalism provides grants and other support for reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact. Freelance journalists, staff reporters and media outlets are eligible for grants, and their investigations can be for print, online or broadcast stories, books, documentaries or podcasts. We provide several types of grants: Regular grants : We review proposals three to four times a year for grants up to $10,000. The next deadline is Friday, January 29, 2027. Seed funding: We provide small grants, up to $2,500, for preliminary reporting that can lead to full investigations. These grants cover costs like open-records requests and initial reporting trips. The next deadline is Friday, January 29, 2027 . Follow-up grants : We accept proposals for timely follow-up coverage to original investigations that were produced with grants from the Fund. Grantees can apply for expedited review for follow-up grants up to $2,500. Regular grants for those who have previously received Seed funding: We review proposals for individuals who received Seed funding from FIJ for grants up to $10,000 on a rolling basis. Applicants receive a decision within about two to four weeks. Alicia Patterson Fellowships: Fellows will spend either six or 12 months traveling, researching, reporting and writing stories on specific topics that will be published in news outlets. Fellows are awarded $40,000 for a 12-month grant or $20,000 for a six-month grant. The next deadline is Thursday, October 1, 2026. Regular, Follow-up proposals, Seed funding, and Regular for previous Seed grantees are submitted through separate application forms . Alicia Patterson Fellowships are awarded annually. We do not accept resubmissions of proposals that we’ve declined previously, unless we specifically invite you to resubmit. We do not accept multiple proposals from the same applicant in one grant cycle, except in rare cases. To seek an exception to this guidelines, please email us at [email protected] . More information about our grants is below. Additional resources about applying for grants include: Frequently Asked Questions about applying for a grant. Watch previous webinars on how to best write a grant proposal for FIJ How to contact us to ask questions or get feedback General information about grants 2027 Grant Application Deadlines Regular and Seed Grants Winter: January 29 at 11:59 pm ET Spring: To be announced Summer: To be announced Timeline We review applications for regular grants three or four times a year. Applicants receive a decision about six weeks after the deadline. We review applications for seed funding (small grants for preliminary reporting) a couple of times a year. Grant Amounts The maximum grant is $10,000. Grants cover out-of-pocket expenses such as travel, document collection and equipment rental. Grants can also be used to cover reporting time. Reporters who have already published an investigation with a grant from the Fund can request up to $2,500 for timely follow-up coverage to the original story. Reporters who do not yet have a full investigative proposal, but need support to do initial reporting to develop a story, an apply for seed funding to help cover the expenses of preliminary reporting. These grants range from $1,000 to $2,500. Letter of Commitment For grants for full investigative proposals, the Fund requires applicants to obtain a “Letter of Commitment” from a news outlet agreeing to publish or air the story. The letter states that the news outlet intends to run the story, provided it meets the outlet’s expectations and standards. Proposals for seed funding do not require a Letter of Commitment, but applicants can share a letter of recommendation from an editor, mentor or professor if they choose to. The Letter of Commitment for full proposals should not be thought of as an unqualified pledge. If the work is not satisfactory, the news outlet cannot be expected to publish it. The Fund needs this commitment before we make a grant because we don’t have the capacity to help reporters place stories. The letter must be written on letterhead that includes contact information for the news outlet and the individual signing it. If you are book author applying for a grant, a signed book contract from a publisher serves as the commitment. If you are a documentary filmmaker, a letter of support from a distributor or broadcaster can serve as the commitment. Areas of Interest The Board of Directors looks for: stories that break new ground and expose wrongdoing, such as corruption, malfeasance, or misuse of power – in the public and private sectors. The Fund encourages proposals written for ethnic media and submitted by journalists of color. International Reporting Grants To be considered, foreign-based story proposals must have a very strong U.S. angle, involving American citizens, government or business. All stories must be published in English and have a media outlet in the United States. Budget Guidelines Your estimated budget should show the reporting expenses that would be covered by the grant. Grants are for the expenses of investigative reporting, such as records fees, travel, reporting time, equipment rentals, research, etc. Please use this format for your budget, and attach it in Word or PDF. Each cost item in your budget should have a detailed rationale explaining how you arrived at the estimate for that item. For example, reporting time should include the expected number of hours and an hourly rate of pay, and travel expenses should break down each planned trip, the purpose of the trip and the specific expenses for that trip. Resubmissions & Multiple Proposals We do not accept resubmissions of proposals that we’ve declined previously, unless we specifically invite you to resubmit. We do not accept multiple proposals from the same applicant in one grant cycle, except in rare cases. To seek an exception to this guidelines, please email us at [email protected] . Questions We welcome questions about the application process and requirements by email, [email protected] . Contact us before the application deadline and we will be happy to help. View our FAQ . Review Our staff screens proposals, and our Board of Directors reviews and votes on all eligible proposals. Disclaimer of Liability The Fund for Investigative Journalism’s role in assisting journalists is limited to making grants. The Fund assumes no liability for the legal and/or safety risks undertaken by journalists in the course of their reporting. Confidentiality All information contained in an application is held strictly confidential by the Fund’s board and staff, is shared with no one outside of the organization, and is used solely for the purpose of making a grant decision.",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Apply for a Grant - The Fund for Investigative Journalism",
+            "description": "The Fund provides grants to reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact.",
+            "url": "https://fij.org/apply-for-a-grant/",
+            "datePublished": "2020-10-13T19:10:47+00:00",
+            "dateModified": "2026-10-02T17:25:55+00:00"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "The Fund for Investigative Journalism",
+            "description": "Supporting investigative reporting projects around the world",
+            "url": "https://fij.org/"
+          },
+          {
+            "@type": "Organization",
+            "name": "The Fund for Investigative Journalism",
+            "url": "https://fij.org/"
+          },
+          {
+            "@type": "Organization",
+            "url": "https://fij.org/"
+          },
+          {
+            "@type": "WebSite",
+            "name": "The Fund for Investigative Journalism",
+            "url": "https://fij.org/"
+          },
+          {
+            "@type": "ItemList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "8e150b4a04fdad7f7574275a317acfa5e1d58ab4e2d7d28a2f42ede13252f07d",
+        "org": "The Fund for Investigative Journalism",
+        "title": "Apply for a Grant",
+        "summary": "The Fund provides grants to reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact.",
+        "type": "Grant",
+        "scope": "journalists, staff reporters and media outlets are eligible for grants, and their investigations can be for print, online or broadcast stories, books, documentaries or podcasts",
+        "themes": [
+          "Jornalismo investigativo",
+          "Jornalismo"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-29",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://fij.org/apply-for-a-grant/",
+        "apply": "https://fij.org/apply-for-a-grant/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "a804ec82e2a46ff330aee043fbf71df147fd5dd5d375678f839c10a6f8b1e59f",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.opportunitiesforafricans.com/the-global-investigative-journalism-conference-fellowship-2027-for-journalists-from-the-global-south/",
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzNMZm9vVzFkeXZlWmVoeG9hRmxxR0ZYN2E2aDhUdWdqLW4ycmJqdFZUZ0hRZHR4QmtzZVpXbGxsUTA1aFdTOVNhNElWZ3ZpdHBBUXQtU3QySmNybmhYRS1MN1pvalNCazVzRWtNTUh2ZTBrWmR6Xy1sb3FYME42WkZGSmpVeXQ4UFF4cDdfZkhmOElhUlo1MmhJN0ZkTVJ4ZXpHMTVfc3p4MmNoVXdyWlE5ODZFS004b1otb3BPYmVnR2VTSi1WU05UOHRacmVOVU5zaXVpbHc4dw",
+        "discoveryProviders": [
+          "Targeted public web search",
+          "Targeted public web search — Opportunities For Africans"
+        ],
+        "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
+        "checkedAt": "2026-12-15T00:11:46.535Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-31",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans Home Call for Applications Scholarships Fellowships Internships Contests Contact Us Home » Fellowships » The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) Fellowships The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) by OFA October 12, 2026 written by OFA October 12, 2026 0 comments 0 Facebook Twitter Linkedin Whatsapp Email 861 Application Deadline: January 31, 2027 Applications are now open for the 2027 Global Investigative Journalism Conference Fellowship. The 15th Global Investigative Journalism Conference (GIJC) will be held in Rotterdam, The Netherlands, from October 19 – 23, 2027, and is being co-hosted by GIJN and De Vereniging van Onderzoeksjournalisten (VVOJ) — the Dutch-Flemish Association of Investigative Journalists — which has played an outsized role in promoting quality investigative reporting in the region and across Europe since its founding in 2002. The conference venue will be de Deolen ICC Rotterdam , an iconic concert and congress center located in the heart of the city. FELLOWSHIP ELIGIBILITY CRITERIA Open to professional print, online, television, video, radio, documentary, and multimedia journalists in developing or transitioning countries; Experience in investigative or data journalism a plus Eligible countries FELLOWSHIP REQUIREMENT Following the conference, fellows are required to either produce a story directly related to #GIJC27 or give a presentation based on the knowledge you gained at #GIJC27 to your colleagues or the journalism community at-large. Benefits GIJC27 Full Fellowships include: Round-trip airfare to Rotterdam, The Netherlands (or nearest major airport); Transport between airport and the conference hotel; Hotel accommodation for four nights; Cocktail reception on the evening of October 19th; Breakfast on conference days (October 20 – 23); Lunch on full conference days (October 20 – 23); Award ceremony dinner on the evening of October 22nd; Conference registration fee. For More Information: Visit the Official Webpage of the Global Investigative Journalism Conference Fellowship 0 Facebook Twitter Linkedin Whatsapp Email OFA Connecting Africans to the latest life changing Opportunities around the Globe. [email protected] | [email protected] previous post The UNICEF/Sweden Funding opportunity for femtech solutions (US$100,000) next post The 2027 United Nations Regional Course in International Law for Africa – Addis Ababa, Ethiopia (Fully Funded) You may also like Internet Governance Forum (IGF) Academy Fellowships 2016 (Fully Funded to... May 25, 2016 Kroc IPJ Women PeaceMakers Fellowship Program 2022/2023 for women peacebuilders June 20, 2022 International Mathematical Union (IMU) Breakout Graduate Fellowship Program 2019 for... February 14, 2019 The Center for Effective Global Action (CEGA) 2027/2028 Visiting Fellowship... November 6, 2026 2021 OWSD-Elsevier Foundation Awards for Early-Career Women Scientists in the... July 20, 2020 West African Research Association (WARA) Residency Fellowships 2021 for West... January 22, 2021 Alexander von Humboldt Foundation German Chancellor Fellowship Programme 2021 for... March 25, 2021 International Youth Foundation YouthActionNet’s 2018 Laureate Global Fellowship for Young... February 7, 2018 Halcyon Food & Agtech in Africa Intensive Fellowship 2023 for... March 20, 2023 L’Oreal-UNESCO for Women in Science South African National Programme 2019 March 27, 2019 Leave a Comment Save my name, email, and website in this browser for the next time I comment. Δ This site uses Akismet to reduce spam. Learn how your comment data is processed. Keep in touch Facebook Twitter Linkedin Instagram Email Search Search Follow Us on Facebook Follow Us on Facebook Categories Call for Applications (8,423) Scholarships (4,202) Fellowships (3,765) Internships (3,168) Contests (2,506) South Africa (2,250) Nigeria (2,177) Kenya (1,085) Ghana (725) Uganda (657) Read also x Connected Development (CODE) Digital Mobilization Lab... March 5, 2026 U.S. Department of State Teaching Excellence... March 23, 2017 2016 Dorothy Marchus Senesh Fellowship in... December 18, 2015 We use cookies on this site to enhance your user experience. By clicking any link on this page you are giving your consent for us to set cookies. Accept More Info Privacy & Cookies Policy",
+        "structuredData": [
+          {
+            "@type": "Article",
+            "author": {
+              "name": "OFA"
+            },
+            "datePublished": "2026-10-12T16:16:31+00:00",
+            "dateModified": "2026-10-12T16:16:33+00:00"
+          },
+          {
+            "@type": "WebPage",
+            "name": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
+            "url": "https://www.opportunitiesforafricans.com/the-global-investigative-journalism-conference-fellowship-2027-for-journalists-from-the-global-south/",
+            "datePublished": "2026-10-12T16:16:31+00:00",
+            "dateModified": "2026-10-12T16:16:33+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://www.opportunitiesforafricans.com/wp-content/uploads/2026/10/gijc-fellowships-2027.jpg",
+            "contentUrl": "https://www.opportunitiesforafricans.com/wp-content/uploads/2026/10/gijc-fellowships-2027.jpg"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunities For Africans",
+            "description": "Connecting Africans to the Latest Life Changing Opportunities",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Opportunities For Africans",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "Person",
+            "name": "OFA",
+            "description": "Connecting Africans to the latest life changing Opportunities around the Globe. opportunitiesforafricans@gmail.com | info@opportunitiesforafricans.com",
+            "url": "https://www.opportunitiesforafricans.com/author/ofa/"
+          },
+          {
+            "@type": "organization",
+            "name": "Opportunities For Africans",
+            "description": "Connecting Africans to the Latest Life Changing Opportunities",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Opportunities For Africans",
+            "url": "https://www.opportunitiesforafricans.com/"
+          },
+          {
+            "@type": "BlogPosting",
+            "description": "Application Deadline: January 31, 2027 Applications are now open for the 2027 Global Investigative Journalism Conference Fellowship. The 15th Global Investigative Journalism Conference (GIJC) will be held in Rotterdam, The&hellip;",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Opportunities For Africans"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "OFA",
+              "url": "https://www.opportunitiesforafricans.com/author/ofa/"
+            },
+            "datePublished": "2026-10-12T17:16:31+01:00"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "a804ec82e2a46ff330aee043fbf71df147fd5dd5d375678f839c10a6f8b1e59f",
+        "org": "GIJN",
+        "title": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
+        "summary": "Application Deadline: January 31, 2027 Applications are now open for the 2027 Global Investigative Journalism Conference Fellowship.",
+        "type": "Fellowship",
+        "scope": "CRITERIA Open to professional print, online, television, video, radio, documentary, and multimedia journalists in developing or transitioning countries; Experience in investigative or data journalism a plus Eligible countries FELLOWSHIP REQUIREMENT Following the conference, fellows are required to either produce a sto",
+        "themes": [
+          "Jornalismo de dados",
+          "Jornalismo investigativo",
+          "Jornalismo"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-31",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.opportunitiesforafricans.com/the-global-investigative-journalism-conference-fellowship-2027-for-journalists-from-the-global-south/",
+        "apply": "https://www.opportunitiesforafricans.com/the-global-investigative-journalism-conference-fellowship-2027-for-journalists-from-the-global-south/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -182,7 +469,7 @@
       "recordDraft": {
         "id": "b63b3cb8c8532fee724e29ddfbad5370c147cae7e268ea611766349f8f2898fc",
         "org": "FASPE",
-        "title": "How to Apply for the FASPE Journalism Fellowship 2027: Fully Funded Two-Week Ethics and Leadership Program for Journalists - Global South Opportunities",
+        "title": "FASPE Journalism Fellowship 2027",
         "summary": "Organised by FASPE, the Fellowship at Auschwitz for the Study of Professional Ethics, the program will bring selected Journalism Fellows together for two weeks of intensive learning, discussion and reflection in Berlin and Poland . The 2027 FASPE Journalism Program is scheduled to take place from June 18 to July 2, 2027 . Selected participants will join a small international cohort and take part in seminars, site visits and interdisciplinary discussions examining some of the most important ethical questions facing journalism and the media.",
         "type": "Fellowship",
         "scope": "journalists may encounter while reporting in complex political, social and technological environments",
@@ -256,6 +543,63 @@
     },
     {
       "schemaVersion": 1,
+      "id": "ecad7ae01e6851edb6a812b307adefebff384d221ff3e64f809e7a6c3ffdc304",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://pulitzercenter.org/grants-fellowships/impact-seed-funding",
+        "discoveryProviders": [
+          "Pulitzer Center"
+        ],
+        "pageTitle": "Impact Seed Fund (ISF)",
+        "checkedAt": "2026-12-15T00:12:02.321Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-15",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Impact Seed Fund (ISF) | Pulitzer Center Skip to main content Main Menu Navigation Impact Seed Fund (ISF) The Pulitzer Center Impact Seed Fund (ISF) supports educational and engagement initiatives in Africa, Latin America, and Southeast Asia related to issues highlighted in Pulitzer Center-supported journalism, addressing the most critical challenges confronting our planet's ecosystems and communities. Regional Guidelines Leia em português Leer en español Lire en français Baca dalam bahasa Indonesia GRANT OVERVIEW We invite university educators and researchers in Africa, Latin America, and Southeast Asia to use Pulitzer Center-supported journalism to develop impactful educational initiatives on climate and environmental issues. The Impact Seed Fund (ISF) is a microscale grant to support education and research activities with the aim to enrich the perspectives and knowledge within the university community—specifically students and educators. Central to the program is the intentional use of Pulitzer Center-supported journalism on the climate and the environment as a key resource and reflection in classrooms and beyond. The ISF facilitates a deeper understanding of complex issues by connecting multidisciplinary knowledge, learning activities, and field-based reporting. It encourages critical thinking about systemic issues and constructive approaches that address the most pressing challenges facing the ecosystem and the communities who rely on them. The 2026 ISF focuses on ocean, transparency and governance, and climate change, rainforests, and its interconnection with workers and vulnerable communities. Types of ISF projects we are supporting: Integrate journalism into teaching and learning Supporting the integration of insights from Pulitzer Center-supported reporting—including documentaries, photography, podcasts, infographics, and data visualizations—into teaching syllabi, course materials or lesson plans, and student immersive learning activities. Inform research, scientific panel, and public dialogues Using insights from Pulitzer Center-supported reporting—including findings, datasets, and methodologies—as evidence to inform academic research, comparative studies, scientific dialogues, and decision-making processes. Strengthen cross-sector collaboration Catalyzing Pulitzer Center-supported journalism to foster collaboration among universities, journalists, Indigenous and affected communities, and local institutions. Grounding these partnerships in shared priorities to advance meaningful dialogue, facilitate exchange of ideas across knowledge systems, and support locally relevant responses. REGIONAL GUIDELINES All applicants must visit the Africa , Latin America , and Southeast Asia regional pages for region-specific details, requirements, and guidelines. ISF grants range from USD $2,500 to $4,000, varying by region. Applicants should read through guidelines that are appropriate to their region or countries. We expect projects to be implemented within six-eight months of approval. Image by Robert Carrubba. Africa REGIONAL GRANT Guidelines • English • French focusing on Rainforests & Climate and Labor APPLY NOW Image by Pablo Albarenga. Latin America REGIONAL GRANT Guidelines • português • espanhol focusing on Transparency and Governance APPLY NOW focusing on the Ocean APPLY NOW focusing on Climate and Labor APPLY NOW Image by Alexandra Radu. Southeast Asia REGIONAL GRANT Guidelines • English • bahasa Indonesia focusing on Rainforests, the Ocean, & Transparency and Governance APPLY NOW DAFTAR SEKARANG WHO IS ELIGIBLE TO APPLY? University professors or researchers based in an institution Applicants are welcome to propose a project through a consortia of educators from universities in one or more regions. See our eligibility guidelines in the regional information box at the beginning of the page for Southeast Asia, Latin America, and Africa. REQUIREMENTS Proposals must use at least one story reported by Pulitzer Center-supported journalists. Please see below for reference: For the topic of rainforests : Applicants need to explore stories from the Rainforest Investigations Network and the Rainforest Reporting initiative. For the topic of the ocean : Applicants need to explore stories from the Ocean Reporting Network . For the topic of climate and labor : Applicants need to explore stories from the Our Work/Environment initiative. For the topic of transparency and governance , applicants need to explore curated stories with the issue of transparency and governance . The T&G explores the intersections between rainforest, ocean, and climate & labor issues, with a particular focus on opaque financial schemes, mismanagement, abuse of power, and other systemic forms of exploitation. The project must demonstrate a strong Diversity, Equity, and Inclusion approach. See the Pulitzer Center’s DEI statement for more information. Examples include: collaboration with Pulitzer Center network journalists in the activity design upon proposal approval; utilization of key data/information from the journalists’ reporting in proposal outputs or activities. The proposal must present intended impacts in the academic community (students or faculty/research fellows) and broader civil society that contribute to systemic change, aligned with the following outcomes: Improve the awareness and critical thinking of students and educators about complex issues related to tropical forests, the ocean, and the climate crisis, including their impacts on vulnerable communities, and encourage the exploration of solutions to address these impacts. Equip students and educators to take action and drive changes to foster protection of the social and environment discourse as well as the rights of those most affected by socio-environmental destruction. Projects are encouraged to collaborate meaningfully with affected communities; for example, co-creating projects with Indigenous people, community leaders, or working directly with local communities, in collaboration with universities in the territory. The project must demonstrate a strong Diversity, Equity, and Inclusion approach. See the Pulitzer Center’s DEI statement for more information. TIMELINE PROCESS MILESTONES AFRICA LATIN AMERICA southeast asia Proposal Submission Deadlines April 19 April 19 May 3 Selection Process April 20-May 6 April 20-May 6 May 4-22 Announcement May 7 May 7 May 28 Project Implementation June 1-December 15 June 1-December 15 June 8-December 7 Reporting January 10 January 10 January 15, 2027 For more information, please contact the responsible managers: Grenti Paramitha (Southeast Asia region) | [email protected] Maria Rosa Darrigo (Latin America region) | [email protected] Eric Selemani (Africa region) | [email protected]",
+        "structuredData": [],
+        "tabularData": [
+          {
+            "rows": 7,
+            "columns": 4
+          }
+        ],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "ecad7ae01e6851edb6a812b307adefebff384d221ff3e64f809e7a6c3ffdc304",
+        "org": null,
+        "title": "Impact Seed Fund (ISF)",
+        "summary": "Impact Seed Fund (ISF) | Pulitzer Center Skip to main content Main Menu Navigation Impact Seed Fund (ISF) The Pulitzer Center Impact Seed Fund (ISF) supports educational and engagement initiatives in Africa, Latin America, and Southeast Asia related to issues highlighted in Pulitzer Center-supported journalism, addressing the most critical challenges confronting our planet's ecosystems and communities. Regional Guidelines Leia em português Leer en español Lire en français Baca dalam bahasa Indonesia GRANT OVERVIEW We invite university educators and researchers in Africa, Latin America, and Southeast Asia to use Pulitzer Center-supported journalism to develop impactful educational initiatives on climate and environmental issues. The Impact Seed Fund (ISF) is a microscale grant to support education and research activities with the aim to enrich the perspectives and knowledge within the university community—specifically students and educators.",
+        "type": "GRANT",
+        "scope": "WHO IS ELIGIBLE TO APPLY",
+        "themes": [
+          "Oportunidades editoriais"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-15",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://pulitzercenter.org/grants-fellowships/impact-seed-funding",
+        "apply": "https://pulitzercenter.org/grants-fellowships/impact-seed-funding"
+      },
+      "missingFields": [
+        "org"
+      ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "9c7cfb70e47bf53417e073e81e5375b91a63578cf42371679c06d7ea3d4f7b70",
       "category": "tools",
       "status": "draft_only",
@@ -301,46 +645,6 @@
         "linkCheckedAt": "2026-12-14",
         "linkCheckStatus": "ok",
         "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
-        "discoveryProviders": [],
-        "pageTitle": "Percentage Change Calculator",
-        "checkedAt": "2026-12-14T16:55:39.768Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Online percentage change calculator with fields for the initial and final values and a Calculate button. Percentage Change Calculator Add as preferred Google source Quick Search: Finance Finance Calculators Compound Interest Compound Interest (Daily) Amortization Calculator APY Calculator CAGR Calculator Car Loan Calculator Cash Back Calculator Currency Converter Forex Compounding Future Value Calculator How Long to Save Interest Rate Calculator Investment Calculator IRR Calculator Loan Calculator Loan Payoff Calculator Margin Calculator Million to Billion Converter MMA Calculator Money Counter Price Per Square Foot Savings Calculators Savings Goals Savings Withdrawal Calc Simple Interest Calculator SIP Calculator Stock Average Calculator Pay Hourly to Salary Calc Overtime Calculator Pay Raise Calculator Salary to Hourly Calc Time and a Half Calculator Cooking Cooking & Baking Cooking Converter Air Fryer Converter Baking Conversions Butter Converter Cups to Grams Cups to mL Cups to Pounds Cups to Tablespoons Grams to Cups Grams to mL Grams to Ounces Grams to Pounds Grams to Tablespoons Grams to Teaspoons mL to Grams Ounces to Cups Ounces to mL Ounces to Grams Oven Temperatures Pints to Cups Pounds to Cups Quarts to Cups Tablespoons to Grams Tablespoons to Teaspoons Teaspoons to Grams Teaspoons to mL Featured Units Height / Length Cm to feet Cm to inches Feet to cm Feet to inches Feet to meters Inches to cm Inches to feet Meters to feet & inches mm to inches Mass (Weight) Grams to pounds Kilos to stone & lb Kilos to pounds Micrograms to mg Micrograms to grams Milligrams to grams Ounces to pounds Stone to pounds Volume Cubic feet to gallons Gallons to ounces Liters to gallons Liters to ounces Volume to Weight Cubic yards to tons Gallons to pounds Liters to tons Force Inch-pounds to ft-lb Newton-Meters to ft lb Area Acres to square ft Square ft to acres Square meters to square ft Area to Volume Square feet to cubic feet Square feet to cubic yds Energy Amps to watts Hertz to seconds Lumens to Watts Watts to amps Unit Groups Unit Converters Acceleration Area Data Storage Data Transfer Rate Energy Fuel Consumption Gold Weight Height Length and Distance Liquid Volume Mass and Weight Power Pressure Temperature Time Velocity Water Weight Weight Weight to Volume Home/Garden Materials & Measurement CBM Calculator Cubic Feet Calculator Cubic Yards Calculator Square Footage How Much Flooring Asphalt Calculator Gravel Calculator Mulch Calculator Home Energy Electricity Cost Calculator LED Savings Calculator Miles Per kWh Calculator MPGe Calculator Misc Time Age Calculator Age Difference Calculator Chronological Age Date Calculator Days Between Dates Days From Today Days Until... Generation Calculator Education Final Grade Calculator Uni Grade Calculator Math Decimal to Fraction Density Calculator Fractions Calculators Hex to Decimal Percentage Calculator Percentage Change Handy Birthday Calculator Roman Numerals Scientific Calculator Exercise Exercise Calculators How Long to Walk a Mile How Many Steps in a Mile Kilojoules to Calories Miles to Steps Steps to Calories Steps to Km Steps to Miles Contact Us home » math calculators » percentage change calculator Percentage Change Calculator Percentage Calculator Percentage Change Initial Value: Final Value: Calculate You can use our calculator to work out the percentage increase or decrease from one value to another. Or, scroll down to read our explanation of what percentage change is and how to calculate it. Disclaimer: Our calculators are for general information purposes only. They are not intended to amount to advice on which you should rely. Although reasonable efforts have been made when building them, we make no representations, warranties or guarantees, whether express or implied, that the content on our site is accurate, complete or up to date. Results should not be used as a substitute for professional advice and should be used as general information only. Please speak to a qualified professional or specialist providing advice before making decisions. Full terms and disclaimer . Table of contents: Percentage change calculator Understanding percentage change How to calculate percent change Percentage discount example Percentage increase example Understanding percentage change Let's begin by discussing what percentage change is, and we can then go through how to calculate it, with some examples to help. Percentage change is a fundamental mathematical concept that allows us to measure and compare the relative difference between two values. Performing this calculation can help us see how much something has increased or decreased in value or quantity over time. You'll find percentage change figures widely referenced in fields such as finance, economics and statistics. For example, you may find yourself looking at a statement for an investment and wondering what the percentage increase (in interest) has been compared to your initial investment. You'll also find occasions in everyday life where calculating percentage change is useful. For example, there may be a sale at your local electrical store, and you might find yourself wanting to compare the price of an item before and after a discount, to evaluate the discount. How to calculate percent change To calculate percentage change, subtract your initial value from your final value to get the difference, and then divide that figure by the initial value. Multiply the result by 100 to get the percentage: (finalValue − initialValue) / initialValue &times; 100 . Here's the step-by-step process for calculating percentage change: Determine the initial value (old value) and the final value (new value). Subtract the initial value from the final value: final value - initial value . Divide the resulting figure by the initial value . Multiply the result by 100 to convert to a percentage . The result from above represents the percentage change between the initial value and the final value. If the result is positive, it indicates an increase, while a negative result signifies a decrease. Let's have a look at this as a formula... Percentage = (finalValue - initialValue) / initialValue &times; 100 Using this formula, when numbers go up, you can work out the percentage increase . When numbers go down, you can work out the percentage decrease . You need to make sure you do the calculation in the correct order, using PEMDAS . So, numbers within brackets first. Percentage discount example Example scenario 1 : You are shopping for a new laptop, and you come across a model that initially costs $1,000. However, you notice that it is on sale at a discounted price. You want to calculate the percentage change in price. First, let's get our values: Initial price : $1,000 (old value). Discounted price : $800 (new value). Now, we can calculate the percentage change: Subtract the initial price from the discounted price: $800 - $1,000 = -$200. Divide the result by the initial price: -$200 / $1,000 = -0.2. Multiply the resulting figure by 100 to convert it into a percentage: -0.2 * 100 = -20%. The calculated percentage change is -20%, indicating a 20% discount on the original price. Percentage increase example Example scenario 2 : You find out that your landlord is increasing your rent from $650 to $700 per month and you want to know what the percentage increase is. Let's work it out... New number - old number = increase $700 (new rent) - $650 (old rent) = $50 increase ( increase / old number) &times; 100 $50 (increase) / $650 (old number) = 0.0769. Then &times; 100 = 7.69% increase The increase in rent in our example works out at 7.69%. To check your calculation, you can use calculator at the top of the page . Simply enter your 650 figure into the first box and 700 into the second. I hope you found our calculator and article useful. You can learn more about how to calculate percentage change in our article here . And, it's well worth bookmarking our main percentage calculator for everyday percentage calculations. Calculator by Alastair Hazell If you have any problems using our percentage change calculator, please contact us . Math features Percentage Calculator Decimal to Fraction Calculator How Does PEMDAS Work? Density Formula - How To Calculate Density Hex to Decimal Converter Finance Compound Interest Calculator CAGR Calculator Percentage Calculator Salary to Hourly Calculator Simple Interest Calculator All Finance Calculators... Home & Garden CBM Calculator Cubic Feet Calculator Cubic Yards Calculator Mulch Calculator Square Footage Calculator All Construction Calculators... Cooking Cups to Grams Grams to Cups Grams to Tablespoons Grams to Teaspoons mL to Grams All Cooking Calculators... Website Articles About The Calculator Site Privacy Policy Cookie Policy Terms and Conditions Contact Us Copyright © 2026, Hazell Industries Ltd, London, UK. All rights reserved.",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
-        "name": "Percentage Change Calculator",
-        "kind": "Calculadora de variação percentual",
-        "url": "https://www.thecalculatorsite.com/math/percentage-change.php",
-        "linkCheckedAt": "2026-12-14",
-        "linkCheckStatus": "ok",
-        "desc": "Use this calculator to work out the percentage increase or decrease from one number to another."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -405,6 +709,92 @@
     },
     {
       "schemaVersion": 1,
+      "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, UNICEF to Laos (USD million)",
+        "checkedAt": "2026-12-15T00:12:02.321Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, UNICEF to Laos (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Lao PDR; períodos observados: 2011, 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total education, UNICEF to Laos (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Lao PDR; períodos observados: 2011, 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2011, 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.8_LAO.TOTA.AID.UNICEF%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
+        "name": "Ajuda à educação — UNICEF · Laos",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Laos; períodos observados: 2011, 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2011, 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-14",
+        "url": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Laos, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
       "category": "opportunities",
       "status": "draft_only",
@@ -413,7 +803,7 @@
         "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "discoveryProviders": [],
         "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-14T16:55:37.614Z",
+        "checkedAt": "2026-12-15T00:11:48.078Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -433,7 +823,7 @@
         "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
         "org": "Jeduca",
         "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "summary": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Este site usa cookies e dados pessoais de acordo com a nossa Política de Privacidade e, ao continuar navegando neste site, você declara estar ciente dessas condições. OK ASSOCIE-SE LOGIN ASSOCIADO A associação Notícias Guias Congressos Dados educacionais Edital Editora pública Banco de fontes CONTATO ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca Você é recém-formado e seu TCC foi um produto comunicacional de educação? A partir de hoje (16/11), estão abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação, iniciativa da Jeduca em parceria com a Fundação Itaú.",
+        "summary": "Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil.",
         "type": "Edital",
         "scope": "estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024",
         "themes": [
@@ -446,264 +836,6 @@
         "status": "aberta",
         "rules": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
         "apply": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Switzerland to Niger (USD million)",
-        "checkedAt": "2026-12-14T16:55:50.269Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Switzerland to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total  education, Switzerland to Niger (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.8_NER.TOTA.AID.CHE%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "b57f73be429f3e13e9bff88381c67ec1d69319adba707683f76355ccf4fd38bf",
-        "name": "Ajuda à educação — Switzerland · Niger",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.8_NER.TOTA.AID.CHE?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-14",
-        "url": "https://data.worldbank.org/indicator/5.1.8_NER.TOTA.AID.CHE",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Switzerland ao setor de educação em Niger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, World Bank to Vietnam (USD million)",
-        "checkedAt": "2026-12-14T16:55:50.269Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, World Bank to Vietnam (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, World Bank to Vietnam (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.8_VNM.TOTA.AID.WB%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "b5a21545c761787512bd0f949c4a5d0f20281d5f5739160784a317e6bf839896",
-        "name": "Ajuda à educação — World Bank · Vietnam",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Vietnam; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/VNM/indicator/5.1.8_VNM.TOTA.AID.WB?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-14",
-        "url": "https://data.worldbank.org/indicator/5.1.8_VNM.TOTA.AID.WB",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de World Bank ao setor de educação em Vietnam, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million)",
-        "checkedAt": "2026-12-14T16:55:50.269Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, Italian Cooperation to Ethiopia (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2008, 2014 Target, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.9_ETH.TOTA.AID.ITA%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "d8383ebde6aa2e8355081e08a54294901a3dbe7510a58c25f62ce57b21e21880",
-        "name": "Ajuda à educação — Italian Cooperation · Ethiopia",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Ethiopia; períodos observados: 2010, 2008, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2008, 2014 (meta), 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-14",
-        "url": "https://data.worldbank.org/indicator/5.1.9_ETH.TOTA.AID.ITA",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Italian Cooperation ao setor de educação em Ethiopia, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -771,6 +903,71 @@
       "missingFields": [
         "org"
       ],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
+        "discoveryUrl": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center",
+        "checkedAt": "2026-12-15T00:12:02.321Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center $ 0.00 0 Cart English Português Español $ 0.00 0 Cart Sign in/Register Details Date February 8 - March 7, 2027 Language English Alternative Modules 4 Add to Cart February 8 - March 7, 2027 $ 95.00 Investigating Platform and AI Safety Failures Overview Modules Instructor Tools/Applications Required Social platforms and AI chatbots shape how people access and exchange information, but understanding how these companies moderate content is essential to holding them accountable. Join Investigating Platform and AI Safety Failures , a four-week online course organized by the Knight Center and Indicator , running from February 8 to March 7, 2027 . Instructor Alexios Mantzarlis , co-founder of Indicator and former leader in Trust & Safety at Google and Cornell Tech, will guide journalists through practical investigative techniques to audit platform moderation, identify online harms, and uncover the actors and networks behind harmful content. By the end of the course, you will be able to: Understand how Trust & Safety teams define and address online harms. Identify and evaluate potentially harmful content, including through red-teaming AI chatbots. Audit online behaviors, from inauthentic coordination to mass posting. Investigate the actors and networks spreading harmful content. Use freely available tools and databases to investigate platform moderation and online safety failures. The course combines foundational concepts, hands-on exercises, and real-world investigations to help you develop repeatable research processes and produce accountability journalism about technology platforms. This course is designed for working journalists, editors, and journalism students interested in technology platforms, online safety, misinformation, and digital rights. No technical background is required. Enroll now and develop the investigative skills to examine how platforms shape online information and hold technology companies accountable. The course is organized into five modules, introducing the Trust & Safety landscape and building practical investigative skills through the Actors, Behaviors, Content (ABC) framework: Introduction Module: How Platforms Moderate (and How They Fail) Explore the history of Trust & Safety, how platforms define online harms, and the systems they use to moderate content. This module introduces the ABC framework and examines the gap between platforms’ policies and their actual enforcement. Module 1: Content — Evaluating What’s on the Platform and What’s Getting Through Learn how to identify and evaluate harmful content on social platforms, collect reliable samples, and assess moderation systems. Explore how recommendation algorithms surface problematic content and how to use data and AI to analyze content at scale. Module 2: Red Teaming AI Tools for Safety Discover how to investigate potential safety failures in AI tools by systematically testing their responses. Learn about red-teaming methods, testing personas, jailbreak techniques, and how to document and report findings. Module 3: Behaviors — Auditing Tactics, Platforms, and Economic Models Examine how harmful content spreads and how bad actors operate online. Explore techniques for detecting coordinated activity, identifying scam networks, analyzing account behavior, and understanding the economic incentives behind online deception. Module 4: Actors — Unmasking the Operators Behind Deception Go beyond the content and behaviors to investigate who’s behind them. Learn how to trace digital infrastructure, follow financial connections, identify account marketplaces, and map the operators responsible for online deception. Complimentary Indicator Pro Access As part of your course enrollment, you’ll receive two months of complimentary access to Indicator Pro, an investigative publication co-founded by instructor Alexios Mantzarlis. Your subscription will include access to the articles featured in the course, as well as Indicator’s full archive of investigations, audits, guides, and workshops. Enroll now to get immediate access to the Introduction Module and begin developing your investigative skills to uncover platform and AI safety failures. Questions? Contact us at journalismcourses@austin.utexas.edu . Alexios Mantzarlis is the co-founder of Indicator, an investigative publication on digital deception. He was previously the founding director of the Security, Trust, and Safety Initiative at Cornell Tech and a principal in Google’s Trust & Safety team. Alexios has spent more than a decade working at the intersection of digital media, platform integrity, and information quality. He started his career in Italian think tanks and at the United Nations, before moving to journalism as managing editor of Pagella Politica and later founding the International Fact-Checking Network at the Poynter Institute. Throughout this course, we will use the following tools and resources: Google Ads Transparency Center , LinkedIn Ad Library , Meta Ad Library , TikTok Commercial Content Library Similarweb (free account – you won’t need the paid subscription) BuiltWith X’s Community Notes data Content Credentials inspector and SynthID detector For data analysis and scraping – If you are fluent in coding, your terminal is enough If you are not (like me, your instructor!): Claude Cowork ($) / OpenAI Codex ($/free tier) / Goose (free if you use a local model) or other agentic desktop app. At a minimum, DB Browser for SQLite and a free account with an AI coding assistant. Wayback Machine Instructors Alexios Mantzarlis Recommended for you How Editors Make the News Happen: A Practical Guide to Newsroom Editing Beyond Copy Editing Learn More The Rise of Private News: Using SMS and Messaging for Deeper Engagement in Journalism Learn More Climate journalism: Investigative reporting for every beat Learn More Launching nonprofit newsrooms: Practical strategies for funding and growth Learn More Knight Center for Journalism in the Americas 300 West Dean Keeton Room 3.212 Austin, TX, 78712 Phone : 512-471-1391 Email: journalismcourses@austin.utexas.edu Explore About Us Knight Center for Journalism in the Americas LatAm Journalism Review ISOJ Social Facebook Youtube Instagram Start learning today! Get early access to learning opportunities from Journalism Courses by the Knight Center. SUBSCRIBE ×",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center",
+            "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
+            "datePublished": "2026-12-09T00:02:13+00:00",
+            "dateModified": "2026-12-10T14:29:47+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://journalismcourses.org/wp-content/uploads/2026/12/ml0bdrx8go0.jpg",
+            "contentUrl": "https://journalismcourses.org/wp-content/uploads/2026/12/ml0bdrx8go0.jpg"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Journalism Courses by Knight Center",
+            "description": "Online courses for journalists",
+            "url": "https://journalismcourses.org/"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
+        "name": "Investigating Platform and AI Safety Failures",
+        "kind": "Journalism Courses by Knight Center",
+        "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
+        "linkCheckedAt": "2026-12-14",
+        "linkCheckStatus": "ok",
+        "desc": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center $ 0.00 0 Cart English Português Español $ 0.00 0 Cart Sign in/Register Details Date February 8 - March 7, 2027 Language English Alternative Modules 4 Add to Cart February 8 - March 7, 2027 $ 95.00 Investigating Platform and AI Safety Failures Overview Modules Instructor Tools/Applications Required Social platforms and AI chatbots shape how people access and exchange information, but understanding how these companies moderate content is essential to holding them accountable. Your subscription will include access to the articles featured in the course, as well as Indicator’s full archive of investigations, audits, guides, and workshops."
+      },
+      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     }
