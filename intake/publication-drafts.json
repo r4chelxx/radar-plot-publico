@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T00:12:43.034Z",
-  "sourceQueueUpdatedAt": "2026-12-15T00:12:02.321Z",
+  "generatedAt": "2026-12-15T08:42:26.603Z",
+  "sourceQueueUpdatedAt": "2026-12-15T08:42:03.030Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 13,
-    "drafts": 13,
+    "eligibleForDrafting": 11,
+    "drafts": 11,
     "byCategory": {
-      "opportunities": 10,
-      "datasets": 1,
+      "opportunities": 9,
+      "datasets": 0,
       "tools": 2
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 3,
+      "opportunities": 1,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 3
+        "org": 1
       },
       "datasets": {},
       "tools": {}
@@ -271,7 +271,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-15T00:11:46.535Z",
+        "checkedAt": "2026-12-15T08:41:47.492Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -491,6 +491,84 @@
     },
     {
       "schemaVersion": 1,
+      "id": "6c1b2062d4c0631884ffa7e067fdc0d50b9bfe5aa13e9aff8cdf93786c69a945",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFBmNFprNFhwdWRla2JEN2FZUW1vU1pGWkpBdThsLWtpdVJjcVoxT25qeUNTY3RsLTVCNUZXcHBpNjRvekhzWUtYRU9kZDhfTUE3Z1c4RTQwTGFnbzhhNDRKUWtZYlZYX1IyNFdEenRTUFRqME8wcnpsa3RCYm5XR0JQeHJYeVhlcENzWnZpYzZYZkJLNXk1ZHRza05FNmliQkFmS2NTVFVGLWstYTloY3E5ZDRWczg",
+        "discoveryProviders": [
+          "Targeted public web search"
+        ],
+        "pageTitle": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
+        "checkedAt": "2026-12-15T08:42:03.030Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-09",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT KSJ@MIT Fact-Checking Project Science Editing Handbook Undark Skip to primary sidebar Skip to content Fellowships Menu Fellowships Academic-Year Fellowship Africa and Middle East Fellowship HBCU Fellowship Current Fellows Alumni Knight Science Journalism Academic-Year Fellowship Applications for 2027-28 Academic-Year Fellowships will be accepted until 11:59 pm Eastern Time, January 9, 2027. For more information and to begin an application, visit our online application form . Nine Months Embedded in a Hub of Innovation Every year, the Knight Science Journalism Program at MIT offers academic-year fellowships to 10 science journalists from around the globe, giving them an opportunity to explore science, technology, and the craft of journalism; to concentrate on a specialty in science; and to learn at some of the top research universities in the world. Time to Pursue a Passion Project While in Cambridge, fellows will pursue a research project that uniquely leverages the resources and connections available to them at MIT and in the surrounding greater Boston area. The research project must be journalism related. Previous fellows have used their time to: conduct research and reporting for a long-form narrative or story series; develop multimedia, video, and audio reporting projects; do research for a book proposal; and build deep knowledge of a new area of science, among other project pursuits. Regular meetings are held to monitor and help with projects. Fellows deliver formal presentations about their projects at the end of the academic year; many projects are published as magazine articles, books, videos or podcasts after the fellowship ends. Rich Variety of Programming The fellowship program is divided between activities arranged by the Knight Science Journalism staff and self-directed activities. Seminars : Fellows’ time in Cambridge is enriched by regular seminars from top researchers and media professionals. Field Trips: KSJ organizes several trips each year to locations of special interest to science and technology writers. Past destinations have included the Woods Hole Oceanographic Institution and the Marine Biological Laboratory in Woods Hole, MA, the Jackson Laboratory in Bar Harbor, ME, and the Harvard Forest in Petersham, MA. Skill-Focused Workshops: The number of storytelling channels open to journalists is multiplying, and we want our Fellows to return to the workforce with more technical skills than they had coming in. Each year we include a few skills-based workshops. Past workshops have centered around narrative writing, data journalism, and using AI. Course of Study: Fellows audit courses at MIT, Harvard, and other colleges and universities in the area. As long as fellows include one science course each semester, they have immense flexibility in choosing the suite of courses they wish to attend. Professors of these classes must approve the fellows’ request to audit. The program also organizes social activities — from welcome parties to holiday celebrations — to help build a sense of community. Fellows often report that life in Cambridge and the sense of collegiality within the fellowship class are among the most rewarding aspects of the year. Benefits A stipend of $87,500 paid out over 9.5 months A $5,000 travel and housing stipend paid near the start of the fellowship Health insurance for each fellow and accompanying family members A childcare subsidy of $500-$750 per month for fellows who qualify Access to free and subsidized public transportation and free and discounted access to museums and other programs Who is Eligible? To be eligible for a KSJ Fellowship, applicants must meet the following criteria: Be full-time journalists, whether on staff or freelance. Part-time journalists are not eligible. Have at least three consecutive years of experience covering science, health, technology, or the environment. Be reporters, writers, editors, producers, illustrators, filmmakers, photojournalists, or book authors. This includes work for newspapers, magazines, television, radio, and digital media. Be able to secure a visa to reside in the U.S. during the fellowship year (typically a J-1 visa). Citizens of countries where the U.S. has suspended the issuance of visas should wait to apply to KSJ until after such restrictions are lifted. Those holding citizenship and a passport from an additional country with no restrictions may apply with that citizenship. Applicants must not have completed a residential fellowship of four months or longer during the two years prior to applying for the Knight Science Journalism Fellowship. The program is designed to recognize journalists from around the world who demonstrate a high level of professional excellence and accomplishment as well as a long-term commitment to their craft. KSJ Policy on Use of AI in Applications As a journalism program, we expect applications, including those for whom English is a second language, to be authored solely by the applicant without support from AI. AI tools may be used only for minor editing, including to identify grammatical or spelling errors. If AI tools are used for editing any part of your application, their use must be disclosed within the application. Applicants who use AI to write their applications will be disqualified. Apply now About the Application Can international candidates apply? International candidates are encouraged to apply. International candidates who are selected for a fellowship must obtain a valid visa from the U.S. State Department. The visa is typically a J-1 visa for the Fellow and J-2 visa(s) for their dependents (legal spouse and children), and both are sponsored by MIT through the International Scholars Office (ISchO). As a J-1 program sponsor, MIT is required to verify English language proficiency of all international fellows. Verification methods include the application interview(s) and/or an English language proficiency test (such as IELTS, TOEFL). Language proficiency tests are not required, but may strengthen applications of candidates whose first/native language is not English. Visa-related documentation is not required as part of your initial application, but the ISchO website may be useful to candidates who want to know more. Can I apply if I recently completed another fellowship? Applicants must not have completed a residential fellowship of four months or longer during the two years prior to applying for the Academic-Year Fellowship. This requirement is related to KSJ’s mission to support working journalists. The guideline primarily refers to academic full-time residency fellowships which remove participants from full-time reporting. Reporting fellowships and grants that provide ongoing supplemental funding to full-time journalists are allowed. When should I submit my application? Applications for 2027-2028 fellowship class will open on November 15, 2026 and close on January 9, 2027. Subscribe to our newsletter for an alerts and reminders. What should I include in my application? Each applicant must submit the following documents: Statement of Purpose: Describe, in 500 words or less, why you want to participate in the Knight Science Journalism Fellowship Program and how it fits with your professional goals. Career Summary: Describe, in 200 words or less, your professional life to date. Video Introduction: Record a 30-second video to introduce yourself and briefly explain why you want to be a KSJ Fellow. Resume or Curriculum Vitae: Provide a brief overview of your education, work history, and professional honors. (Freelancers should include a list of freelance jobs completed in the past 12 months. Include each story, venue, and date of publication or broadcast.) Research Project Proposal: Describe, in 500 words or less, a project you intend to develop during the fellowship year. The goal is for fellows to create a project that uniquely leverages their time and experiences at MIT, using the resources and connections available to them while they are here. The research project must be based in journalism, but it can expand beyond traditional parameters and be created in any format: long-form, story series, multimedia, video, audio, installation, etc. Please note: The research project may be a book proposal, but fellows may not sell the proposal during the fellowship year, nor may they arrive with a contract to write a book during the fellowship year. Five Work Samples: Please provide five relevant work samples. Choose samples that best illustrate your interest and abilities. Please include a translation for any work not produced in English. Three Professional References: Please provide three letters of recommendation. Letters should come from individuals familiar with your work and should comment on your abilities and your commitment to journalism. Applicants will provide the names and contact info for their recommenders in the application form, and letter requests will be sent to the recommenders automatically. Applicants are responsible for ensuring that their recommenders submit letters before the deadline. What can I expect during the application process? The following timeline is an outline of our typical application process, timing is subject to change: Mid-November: Application Opens January 9: Application Closes If you are a repeat applicant or discovered KSJ fellowships from an older link, please note that this deadline is earlier than in previous years. January – March: Applications will be reviewed by a panel of distinguished science journalists, including KSJ Director Usha Lee McFarling, KSJ Associate Director Ashley Smart, and Undark Chief Editor, Tom Zeller Jr. Early March: From the initial pool of applicants, finalists are selected to participate in a round of video interviews. Finalists are typically notified of their status in early March. If you are not selected as a finalist, you will be notified at this time. April: The 10 recipients of Knight Science Journalism fellowships are usually announced in April. About Fellowship Life What is expected of the fellows? If applicants are selected to participate in the KSJ Fellowship at MIT, they must meet the following expectations: Reside full-time in the Boston/Cambridge area for the MIT academic year, which runs from mid-August to May. Produce a well-thought-out research project during the academic year that effectively leverages local resources. Attend field trips, seminars, and required training sessions arranged by the Knight Science Journalism Fellowship Program. Develop a course of study that includes at least one science course per semester. Refrain from outside paid professional work during the Fellowship, unless written permission has been granted by the director. Where can I learn about experiences from past fellows? Our website includes a wide selection of news stories and interviews designed to give a taste of what it’s like to be a fellow in the program. Also, program alumni are often happy to talk with potential applicants about their experiences in Cambridge. What living costs and other expenses should I anticipate if selected? Most fellows’ largest monthly expense during their time in the Cambridge area will be housing. While KSJ staff can provide some support in helping fellows secure housing, it is the fellow’s responsibility to secure a lease for the duration of their fellowship — from August through May. The rental market in the Boston/Cambridge area is competitive: Rents can range from $2,000 to $5,000 depending on the location and apartment size, and new tenants are often expected to provide first months rent, a broker’s fee, and a deposit equal to one month’s rent up front. (See Cambridge’s Rental Housing Cost Tracker Dashboard for up-to-date median rental prices in Cambridge.) Fellows are also expected to cover their moving expenses, including travel to and from Cambridge. To ensure that fellows can cover these costs, KSJ provides each fellow with an $87,500 stipend (approximately $9,200 per month) and a one-time travel and housing stipend paid near the start of the fellowship. Where would I live? We strongly recommend fellows live in Cambridge or nearby communities served by the MBTA Red Line or direct buses to MIT. What are some projects that past fellows have worked on? Previous fellows have used their time to: conduct research and reporting for a long-form narrative or story series; develop multimedia, video, and audio reporting projects; do research for a book proposal; and build deep knowledge of a new area of science, among other project pursuits. Past projects have included research studies on the propagation of misinformation and disinformation, the evolving role of AI in journalism, and the public health impacts of coal ash-pollution in the eastern U.S., to give just a few examples. After their time at KSJ, fellows will often use reporting from their project to create published work such as a podcast, article series, or documentary. Several projects have resulted in books, including critically acclaimed works about infectious disease , female anatomy , and urban ecology . We encourage fellows to take advantage of the resources available at MIT and in the surrounding area. Applicants should consider how MIT/local resources, classes, experts, and skill building opportunities could connect to their project. Above: Watch a recording of a December 2025 informational webinar featuring tips and advice for applying for KSJ’s Academic-Year Fellowships. For further questions, please email knight-info@mit.edu . Primary Sidebar Fellowships Menu Fellowships Academic-Year Fellowship Africa and Middle East Fellowship HBCU Fellowship Current Fellows Alumni Join Our Mailing List Interested in receiving the latest news, updates, and announcements from the Knight Science Journalism Program? Subscribe here. Subscribe Become a Fellow Apply for an opportunity to explore science, technology, and the craft of journalism at MIT. Learn More Fellowship Life Meet fellows past and present, see what our fellows are reporting on, and learn more about fellowship life. Check It Out Loading Comments... You must be logged in to post a comment.",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
+            "url": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
+            "datePublished": "2024-01-24T15:55:00+00:00",
+            "dateModified": "2026-12-01T17:24:51+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://ksj.mit.edu/wp-content/uploads/sites/3/2025/12/54009166560_85008f0f52_o.jpg",
+            "contentUrl": "https://ksj.mit.edu/wp-content/uploads/sites/3/2025/12/54009166560_85008f0f52_o.jpg"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Knight Science Journalism @MIT",
+            "description": "Science Journalism in the Public Interest",
+            "url": "https://ksj.mit.edu/"
+          },
+          {
+            "@type": "Organization",
+            "name": "The Knight Science Journalism Program @MIT",
+            "url": "https://ksj.mit.edu/"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "6c1b2062d4c0631884ffa7e067fdc0d50b9bfe5aa13e9aff8cdf93786c69a945",
+        "org": "The Knight Science Journalism Program @MIT",
+        "title": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
+        "summary": "Applications for 2027-28 Academic-Year Fellowships will be accepted until 11:59 pm Eastern Time, January 9, 2027. For more information and to begin an application, visit our online application form.",
+        "type": "Fellowship",
+        "scope": "available to them at MIT and in the surrounding greater Boston area",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 7,
+        "deadline": "2027-01-09",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
+        "apply": "https://ksj.mit.edu/fellowships/academic-year-fellowship/"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
       "category": "opportunities",
       "status": "draft_only",
@@ -652,262 +730,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "19f3fd4a9a265175d9bda17cfb2e45097656a3b2a9ca632f0c3bc48529f002fe",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
-        "discoveryUrl": "https://click.mlsend.com/link/c/YT0zMTQzMTM4NzE5NTc0MjY3MzUyJmM9YzdlNiZlPTE5MjgmYj0xNTgxNDMwOTIwJmQ9ZzZ0OGwwdQ==.IzCW-wR4tLWr_SOw4iOLDKNDXtDKmgM0vGsxTn2_wAs",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "NCS Award for Best Commentary",
-        "checkedAt": "2026-12-14T16:55:50.269Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2026-12-14",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "NCS Award for Best Commentary – New Competition School Skip to content New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy? Are you concerned about the dangers of concentrated economic power? Do you have views on how it could, or should, be countered? If so, consider entering the inaugural New Competition School Award for Best Commentary. The New Competition School (NCS) is a community of academics, members of civil society, practitioners and journalists seeking to address rising concentrations of private corporate power and the economic, political and societal dangers that flow from it. We take no corporate funding. The NCS Award for Best Commentary aims to recognise and platform outstanding work by students interested in competition law, economics and policy. We are looking for lively, practical contributions with a touch of ingenuity, which have the potential to shift the Overton window within competition law and policy. This year, we have teamed up with Tech Policy Press , a nonprofit publication read by policymakers, academics, journalists and technologists across the world. The winning entry and up to three runners-up will be edited and published there. For intellectually ambitious students and early career researchers, a publication in TPP is prestigious, and a great way to get your ideas out there alongside those of former ministers and regulators. Topic Europe’s economy is increasingly dominated by big business. Recent technological revolutions – particularly digitisation, platformisation, and the development of generative artificial intelligence – have opened up a plethora of new possibilities. Among them, has been an enhanced potential for the businesses that create and build these technologies to use them as an instrument to coerce and extract from other businesses that depend on them: a phenomenon that economist Cecilia Rikap calls “ control beyond ownership ”. A collective dependence on a small number of companies, whether in technology, pharma, agriculture or other sectors, leads to economic domination, where powerful businesses arbitrarily interfere with less powerful actors that depend on them. This situation is inherently anti-democratic , and fundamentally inimical to Europe’s socio-economic model . The abuse of economic power by large companies to harm smaller competitors or customers is often overlooked, and its pathological economic and social effects underacknowledged. Where instances of abuse have been detected and documented, competition authorities have been slow to react, and largely ineffective when they have. This neutering of the law has been the product of many factors, but a key contributor has been the rise of the “ more economic approach ” that has dramatically reduced the conceptual range of the law, and the scope for intervention. Among its prescriptions is that structural remedies, including but not limited to breakups, should only be used as a last resort. As Regulation 1/2003 prescribes , behavioural remedies have been used instead, in almost every instance. Yet the systemic concentration of market power we observe today is structural in nature, and must be addressed with a response that seeks to alter that structure. In that light, entries to the New Competition School Award for Best Commentary should be on one of the following topics: Choose one competition law decision in which behavioural remedies were preferred over structural remedies, and propose an alternate outcome and timeline where a spinoff or breakup was used instead. Describe and analyse an act (or acts) of aggression by an economically powerful business towards smaller competitors, suppliers, customers or other stakeholders from a perspective of an impacted company or an impacted person. Submission details Contributions should be complete drafts of a short article between 800 and 1500 words, themed around one of the two topics above. It must be drafted in line with the TPP contributor guidelines , and should be accessible to a policy-literate, but non-specialist audience. Submissions should include the names and affiliations of all authors, be in .docx or .odt format, and emailed to: newcompetitionschool@rebalance-now.de with the subject line “NCS Award for Best Commentary Submission”. Any conflicts of interest and corporate financing must be disclosed. If you have questions, please get in touch via the above email address. Eligibility Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc.: please get in touch if you are unsure). Co-authorship is encouraged, especially where it facilitates interdisciplinarity, providing all authors are eligible. Generative AI use should be declared, and is permitted for spell-checking, proof-reading, translation and general research purposes only. AI slop will not be considered. The entry must be unpublished and not under consideration elsewhere. Timeline Submissions close 14 December 2026 at 23:59 CET. Entrants will be notified on or before 31 January 2027. Jury and evaluation criteria Submissions will be evaluated according to their structure of thought, evidence base, practicality to inform enforcement and state intervention, awareness of the dangers of corporate power, and their relevance to current news and recent developments in competition policy. Entries will be pre-screened by New Competition School members Spencer Cohen (Geradin Partners), Todd Davies (University College London), Justine Haekens (KU Leuven) and Brianna Rock (Rebalance Now). The independent jury consists of scholars, practitioners, enforcers and policymakers: Barry Lynn (Executive Director, Open Markets Institute), Kati Cseres (Professor, University of Amsterdam), Alberto Alemanno (Professor, HEC Paris) and Ramsha Jahangir (Deputy Editor at Tech Policy Press).",
-        "structuredData": [
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "19f3fd4a9a265175d9bda17cfb2e45097656a3b2a9ca632f0c3bc48529f002fe",
-        "org": null,
-        "title": "NCS Award for Best Commentary",
-        "summary": "New Competition School and Tech Policy Press: Award for Best Commentary Are you a university student, PhD candidate, or recent graduate with an interest in competition law, economics or policy?",
-        "type": "Award",
-        "scope": "Entries must be written in English and submitted before the 14th of December Entrants must be enrolled in a university degree, or have completed such a degree in the last three years (not including career breaks for caring responsibilities etc",
-        "themes": [
-          "Oportunidades editoriais"
-        ],
-        "fit": 5,
-        "deadline": "2026-12-14",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
-        "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
-      },
-      "missingFields": [
-        "org"
-      ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, UNICEF to Laos (USD million)",
-        "checkedAt": "2026-12-15T00:12:02.321Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, UNICEF to Laos (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Lao PDR; períodos observados: 2011, 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, UNICEF to Laos (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Lao PDR; períodos observados: 2011, 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2011, 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.8_LAO.TOTA.AID.UNICEF%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
-        "name": "Ajuda à educação — UNICEF · Laos",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Laos; períodos observados: 2011, 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2011, 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-14",
-        "url": "https://data.worldbank.org/indicator/5.1.8_LAO.TOTA.AID.UNICEF",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Laos, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
-        "discoveryProviders": [],
-        "pageTitle": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "checkedAt": "2026-12-15T00:11:48.078Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-29",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Jeduca | Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Este site usa cookies e dados pessoais de acordo com a nossa Política de Privacidade e, ao continuar navegando neste site, você declara estar ciente dessas condições. OK ASSOCIE-SE LOGIN ASSOCIADO A associação Notícias Guias Congressos Dados educacionais Edital Editora pública Banco de fontes CONTATO ASSOCIE-SE LOGIN ASSOCIADO Editais Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil 16/11/2026 Redação Jeduca Você é recém-formado e seu TCC foi um produto comunicacional de educação? Sobre jornalismo de educação? Sim? Então, esse prêmio é para você! A partir de hoje (16/11), estão abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação, iniciativa da Jeduca em parceria com a Fundação Itaú. Serão premiados três TCCs (Trabalhos de Conclusão de Curso) que tenham como tema principal a educação ou o jornalismo de educação. Os prêmios são de R$ 4,5 mil para o 1º lugar, R$ 3 mil para o 2º lugar e R$ 1,5 mil para o 3º lugar. As inscrições da Categoria Estudante vão até às 23h59 do dia 29 de janeiro de 2027. Para conferir o regulamento completo e se inscrever, basta clicar aqui. A Categoria Estudante é exclusiva para estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024. No Edital, são aceitos TCCs nos formatos de produtos comunicacionais (como reportagens, documentários, podcasts etc.) de temas relacionados à educação pública brasileira e jornalismo de educação ou monografias , desde que tratem, obrigatoriamente, de jornalismo de educação . Projetos de comunicação ou educação midiática desenvolvidos em escolas - que não tenham gerado produtos comunicacionais (como reportagens ou podcasts) -, trabalhos acadêmicos de outras áreas - como cultura, esportes, direitos humanos - sobre aspectos da educação, mas que fujam do escopo de jornalismo de educação, ou seja, não sejam nem um produto de comunicação e nem análise de cobertura da área, por exemplo, não serão aceitos. Os trabalhos serão avaliados por uma Comissão Julgadora formada pelos jornalistas Denise Chiarato, coordenadora do grupo, Eduardo Geraque, Juliana Cézar Nunes, Marta Avancini, Ricardo Falzetta e Rodrigo Ratier. A avaliação levará em conta a originalidade, qualidade, diversidade e relevância do tema do projeto. O resultado da seleção será publicado até o dia 31 de março de 2027. Sobre a Categoria Estudante No ar desde 2019, o Edital contabiliza 753 projetos inscritos de estudantes e recém-formados de todas as UFs (Unidades da Federação). Em sete edições, 21 TCCs foram premiados. Os estudantes vencedores são de 12 UFs: Bahia, Goiás, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Rio de Janeiro, Rio Grande do Norte, Rio Grande do Sul, Santa Catarina e São Paulo. Os TCCs vencedores da 7ª edição abordaram a ocupação de escolas por estudantes secundaristas em 2015 e 2016, em São Paulo; a educação como forma de resistência de mulheres Potiguaras; e a cobertura jornalística do Massacre de Realengo, ocorrido em 2011, no Rio de Janeiro. Perguntas e respostas Quem pode participar? Profissionais recém-formados dos anos de 2026, 2025 e 2024. Valores dos prêmios: 1º lugar - R$ 4.500; 2º lugar - R$ 3.000; 3º lugar - R$ 1.500. Como fazer a inscrição? Por meio do site jeduca.org.br/edital. É preciso preencher a ficha de inscrição e anexar o arquivo em PDF do trabalho. Caso seja um conteúdo em vídeo ou áudio, colocar o(s) link(s) em um arquivo e enviá-lo em pdf. Pode inscrever qualquer tipo de trabalho? Não, só são aceitos TCCs (Trabalhos de Conclusão de Curso) que já tenham sido concluídos e apresentados. Pode ser qualquer formato de TCC? Sim, diferentes formatos como livro-reportagem, especial multimídia, programa de rádio/podcast, documentário ou monografia. Pode inscrever trabalhos sobre qualquer tema? Não, os TCCs podem ser em diferentes formatos de produtos comunicacionais, mas devem ser sobre temas relacionados à educação brasileira e jornalismo de educação ou monografias, desde que tratem, obrigatoriamente, de jornalismo de educação. Pode inscrever TCC feito em grupo? Sim, individual ou em grupo. Quando em grupo, o valor da premiação será o mesmo e a inscrição deverá ser feita por apenas um membro do grupo - com as informações de todos os demais membros do grupo. Qual é o prazo para inscrição? As inscrições podem ser feitas até dia 29 de janeiro de 2027. Quando saem os resultados? Até o dia 31 de março de 2027. Ainda tem dúvida? Escreva para contato@jeduca.org.br #Edita #CategoriaEstudante Dados e indicadores Censo apresenta panorama inédito da pós-graduação acadêmica Arquivo Pessoal Editais Reportagens do 8º Edital discutem questões regionais e nacionais da educação brasileira Rafa Neddermeyer/Agência Brasil Outros Censo da Educação Superior 2025 sinaliza estabilização da EAD e persistência de desafios Tomaz Silva/Agência Brasil Outros Recomposição das aprendizagens: estratégia para superar desafios históricos da educação brasileira José Cruz/Agência Brasil Outros IA na educação: o que muda com as novas diretrizes homologadas pelo MEC? Marcello Casal Jr/Agência Brasil/Arquivo Outros Permanência no ensino superior: os desafios enfrentados pelos estudantes na região Amazônica Guga Scatena/Jeduca Congressos Bastidores de reportagens de educação no Congresso da Jeduca Guga Scatena/Jeduca Congressos Oficinas do Congresso da Jeduca trataram de temas para apoiar a cobertura de educação PARCEIROS FINANCIADORES PARCEIROS INSTITUCIONAIS ASSOCIAÇÃO DE JORNALISTAS DE EDUCAÇÃO",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
-        "org": "Jeduca",
-        "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-        "summary": "Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil.",
-        "type": "Edital",
-        "scope": "estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 5,
-        "deadline": "2027-01-29",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
-        "apply": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.journalismfund.eu/invisible-life-grant-programme",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "The Invisible Life Grant Programme | Journalismfund Europe",
-        "checkedAt": "2026-12-14T16:55:50.269Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-01-14",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "The Invisible Life Grant Programme | Journalismfund Europe Skip to main content The Invisible Life Grant Programme This programme supports cross-border teams of professional journalists and/or news outlets investigating issues related to farm animal welfare and European interests, both within and beyond Europe. Overview and key criteria The Invisible Life grant programme supports cross-border teams of professional journalists and/or news outlets with the aim to raise awareness, increase transparency and promote well-informed public debate on food and sustainability. The focus is on the lives and welfare of farmed animals . The programme is not intended to promote activism or a single point of view; rather, it seeks to bring together facts, context and diverse perspectives to enrich and better inform public debate. Supported investigations must result in publications in at least two media outlets based in different countries. At least one of these outlets must be European and target European audiences. Your proposal should include a hypothesis and proposed methodology for a journalistic investigation , as well as a detailed budget. Financial assistance provided under this programme may cover costs related to working time and a range of expenses , including logistics, insurance, legal support, as well as access to technology and data sets. In addition to funding, teams can get support from a mentor . Grant rules Please read in full before starting your application: The Invisible Life grant rules and eligibility criteria . Journalismfund Europe's General Grant Rules . The Invisible Life grant programme is part of Journalismfund's Environmental Investigative Journalism Grant programme , which aims to give journalists the time, resources and independence they need to shine a light on under-exposed issues related to farm animal welfare, which is supported by Coefficient Giving . Thematic focus Many of the animals raised for food — including chickens, pigs, cattle, and farmed fish such as salmon, tilapia and sturgeon — remain largely hidden from public view. How t hese animals live, and how their production is organised, is rarely examined in detail, nor are the wider social consequences. Yet despite its close links to human health, the environment, food security and sustainability, this area attracts relatively little research funding or philanthropic support. The applications should focus on the welfare and living conditions of farmed animals, particularly in intensive livestock and commercial fish farming , with related topics including supply chain regulation and transparency and the links between animal welfare and public health. Stories examining economic pressures on producers, alternative production models, or trade flows are eligible where they connect clearly to animal welfare . In particular, investigations into chickens (broilers and laying hens), farmed fish, and pigs — species that are numerically significant but frequently underreported are highly encouraged. Although animal welfare is not a distinct UN sustainability objective, it intersects with goals on health, responsible consumption, climate and biodiversity in which journalism can broaden the conversation about how food are produced and consumed, on land and water . Building a team and a successful collaboration We have some tips on how to find investigative journalists in other countries to team up with, as well as some advice from our grantees and other experts on making this collaboration work. Find them here . Application process To see all the details about the eligibility and assessment criteria, timing, jury and grant conditions, visit our application portal . Please be advised that if any details (such as full addresses) or documents (IDs, CVs, articles of incorporation) are missing when your application is submitted, it will be considered ineligible. Need help? We are interested to hear your ideas and to assist you with any questions. Please do not hesitate to contact us via: Telephone: +32 2 304 73 66 Mail: invisiblelife@journalismfund.eu Or schedule a videocall If you missed the Webinar, click below: @ Journalismfund Europe Click here for more info! @ Journalismfund Europe Apply here For who Freelance journalists and media outlets Cross-border teams : at least two professional journalists and/or news outlets concerning animal farm welfare. Applicants must be legally residing in at least two different countries, must concern cross-border investigative journalism on European affairs, in or outside Europe. How much €300,000 The total available amount for this current call to be distributed among all supported investigations is €225,000 . There will be 2 calls in 2026. There will be 2 calls in 2027. The total budget for 2026 is €300,000. The total budget for 2027 is €300,000. The programme is supported by Coefficient Giving . Next deadline 14 January 2027, 13:00 CET Two application rounds are scheduled for this grant programme in 2026. Thursday 27 August 2026 at 1 pm CET (Brussels time) ( Closed ) Thursday 29 October 2026 at 1 pm CET (Brussels time) ( Closed ) Thursday 14 January 2027 at 1 pm CET (Brussels time) Thursday 18 March 2027 at 1 pm CET (Brussels time) Subscribe to our newsletter Be the first to get informed about our grant deadlines. Catch up on our most recent supported projects. Stay up-to-date with the latest developments in investigative journalism. Subscribe",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "description": "This programme supports cross-border teams of professional journalists and/or news outlets investigating issues related to farm animal welfare and European interests, both within and beyond Europe.",
-            "datePublished": "2026-05-22T10:26:25+0200",
-            "dateModified": "2026-10-30T16:46:33+0100"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Journalismfund Europe",
-            "url": "https://www.journalismfund.eu"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
-        "org": null,
-        "title": "The Invisible Life Grant Programme | Journalismfund Europe",
-        "summary": "This programme supports cross-border teams of professional journalists and/or news outlets investigating issues related to farm animal welfare and European interests, both within and beyond Europe.",
-        "type": "Grant",
-        "scope": "criteria. Applicants must be legally residing in at least two different countries, must concern cross-border investigative journalism on European aff",
-        "themes": [
-          "Jornalismo investigativo",
-          "Jornalismo"
-        ],
-        "fit": 6,
-        "deadline": "2027-01-14",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://www.journalismfund.eu/invisible-life-grant-programme",
-        "apply": "https://www.journalismfund.eu/invisible-life-grant-programme"
-      },
-      "missingFields": [
-        "org"
-      ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
       "category": "tools",
       "status": "draft_only",
@@ -966,6 +788,73 @@
         "linkCheckedAt": "2026-12-14",
         "linkCheckStatus": "ok",
         "desc": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center $ 0.00 0 Cart English Português Español $ 0.00 0 Cart Sign in/Register Details Date February 8 - March 7, 2027 Language English Alternative Modules 4 Add to Cart February 8 - March 7, 2027 $ 95.00 Investigating Platform and AI Safety Failures Overview Modules Instructor Tools/Applications Required Social platforms and AI chatbots shape how people access and exchange information, but understanding how these companies moderate content is essential to holding them accountable. Your subscription will include access to the articles featured in the course, as well as Indicator’s full archive of investigations, audits, guides, and workshops."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "33a5c044b05859d7830dc29fc91f7baa92a702f30fc33fb2d3ae3e2a451ef884",
+      "category": "opportunities",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://morrjobs.com/jobs/knight-science-journalism-academic-year-fellowship-at-mit-20272028-for-science-journalists-worldwide-usd-87500-stipend-cambridge-united-states?utm_source=substack&utm_medium=email",
+        "discoveryUrl": "https://link.sbstck.com/redirect/aa0b799c-9eec-4f22-8c1a-70f7c8df17ae",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend) | Cambridge, United States",
+        "checkedAt": "2026-12-15T08:41:47.948Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "callSignal": true,
+          "deadline": "2027-01-10",
+          "eligibility": true,
+          "rolling": false
+        },
+        "sourceExcerpt": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend) | Cambridge, United States - MorrJobs &larr; Back to opportunities Fellowship United States of America, Massachusetts, Cambridge Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend) | Cambridge, United States Company/Recruiter: MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend) Published on: Nov 17, 2026 &middot; Updated Nov 18, 2026 &middot; Closes Jan 10, 2027, 6:00 AM 52 views Apply Now Bookmark Share This opportunity offers science journalists a chance to immerse themselves in research and hone their craft at a leading academic institution.Job Overview Job Title: Knight Science Journalism Academic-Year FellowshipEmployer: MITJob Type: FellowshipWork Arrangement: In-person (with remote application process)Closing Date: January 9, 2027About the Employer The Knight Science Journalism Program at MIT offers academic-year fellowships to science journalists globally, providing them with an opportunity to delve into science, technology, and the practice of journalism. Fellows can focus on a specific scientific area and engage with leading research universities. Eligibility and requirements Engage in regular seminars led by prominent researchers and media professionals. Participate in organized field trips to locations of interest for science and technology writers. Attend skill-focused workshops designed to enhance technical abilities in journalism. Audit courses at MIT, Harvard, and other local universities, with a requirement to include at least one science course each semester. Produce a well-considered research project during the academic year that makes effective use of local resources. Refrain from engaging in outside paid professional work during the fellowship, unless explicit permission is granted by the director. Must be a full-time journalist, either employed by an organization or working as a freelancer; part-time journalists are not eligible. Possess a minimum of three consecutive years of experience reporting on science, health, technology, or the environment. Work as a reporter, writer, editor, producer, illustrator, filmmaker, photojournalist, or book author for various media outlets including newspapers, magazines, television, radio, and digital platforms. Be capable of obtaining a visa to live in the U.S. for the duration of the fellowship year, typically a J-1 visa. Applicants from countries with suspended U.S. visa issuance should defer their application until restrictions are lifted, unless they hold citizenship and a passport from a country without such restrictions. Demonstrate English language proficiency, which will be verified by MIT through application interviews and potentially an English language proficiency test. Benefits A stipend of $87,500 distributed over a 9.5-month period. A separate stipend of $5,000 to cover travel and housing expenses, provided near the commencement of the fellowship. Health insurance coverage for both the fellow and any accompanying family members. A monthly childcare subsidy ranging from $500 to $750 for eligible fellows. Access to public transportation at reduced or no cost, alongside discounted entry to museums and other cultural programs. The opportunity to gain hands-on experience in advanced science journalism through specialized seminars, workshops, and academic auditing. The chance to develop a significant research project, potentially leading to new professional pathways or published work. Exposure to a network of leading academics, researchers, and media professionals within the science journalism field. The prospect of enhancing your professional profile and CV through a prestigious fellowship at MIT. Opportunity snapshot A practical decision guide for this opportunity: compare the facts below with your eligibility before applying. Opportunity type Fellowship Location United States of America, Massachusetts, Cambridge Work arrangement Location-based; remote work not stated Application deadline Jan 10, 2027, 6:00 AM Organisation MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend) Check your eligibility These prompts turn the listing into practical preparation steps; they are not a second copy of the requirements. Check your application covers: Engage in regular seminars led by prominent researchers and media professionals. Check your application covers: Participate in organized field trips to locations of interest for science and technology writers. Prepare evidence for: Attend skill-focused workshops designed to enhance technical abilities in journalism. Check your application covers: Audit courses at MIT, Harvard, and other local universities, with a requirement to include at least one science course each semester. Check your application covers: Produce a well-considered research project during the academic year that makes effective use of local resources. Before you apply Apply before Jan 10, 2027, 6:00 AM. The application route is available to verified Talent accounts. Opportunities Category Popular Opportunities CCR Operator (Raw Mill) at Dangote | Lagos, Nigeria Job · Nigeria, Lagos Creative Video Editor (AI Video Creation) at Cubicspace | Remote Job · Remote Intern at CNRBT ABB Robotics (Shanghai) Limited | Shanghai, China Job · China, Shanghai Shi Senior Software Engineer C# at luminegrp | Remote Job · Remote Senior .NET Full Stack Developer at Astra North Infoteck Inc. | Toront... Job · Canada, Toronto Chief Engineer (Single Status) at Hyatt | Lagos, Nigeria Job · Nigeria, Lagos Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js I... Job · Worldwide 2026 Graduate Trainee Programme at DCSL Corporate Services Limited Graduate Trainee · Nigeria Senior Laravel and AWS Engineer at Lucky 21 | Remote Job · Remote Junior Full Stack Developer (Remote, PHP and C#/.NET at DTPM Inc | Rem... Job · Remote Morr Jobs Assistant Ask about this opportunity Ask questions about the title, employer, requirements, location, salary, benefits, eligibility, and application details on this page. I only use information from this listing, so I can clarify anything you may have missed while reading. This opportunity Practical guidance Send question New conversation Questions and relevant context are sent to the AI service. Check important details against the original listing or article. Apply Now &times; Contact MorrJobs to Hire Talent Contact Us &times; Employer access only Talent contact details, professional links and CV downloads are available to employers only. You can still send a message to this talent on MorrJobs . Back to Talents &times; Dear Employer, you must be a Talent to apply for jobs You're signed in with an Employer account. Applying is available to Talent accounts only. Find Talent Instead Hiring for a role? Post a job &times; Sign up as Talent to apply Create a free Talent account to apply for this job and track your applications. Sign Up as Talent Already have an account? Log in &times; Sign in to hire Create a free account or log in to send a hire request and message this artisan. Sign Up Already have an account? Log in &times; Sign up to use MorrJobs AI Assistant It works from your own profile to give you personalised suggestions, so create a free account first. Sign Up Already have an account? Log in Get the MorrJobs app Get jobs faster and hire talent smarter. Get it on Google Play MorrJobs MorrJobs uses cookies We use essential cookies to keep MorrJobs secure and working properly. Analytics and advertising operate independently of this notice. Read our Privacy Policy . Accept necessary Accept all &times;",
+        "structuredData": [
+          {
+            "@type": "Organization",
+            "name": "MorrJobs",
+            "description": "MorrJobs is an innovative job and opportunity platform where skilled individuals and professionals meet those who need their expertise or talent.",
+            "url": "https://morrjobs.com"
+          },
+          {
+            "@type": "WebSite",
+            "name": "MorrJobs",
+            "description": "MorrJobs is an innovative job and opportunity platform where skilled individuals and professionals meet those who need their expertise or talent.",
+            "url": "https://morrjobs.com"
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "33a5c044b05859d7830dc29fc91f7baa92a702f30fc33fb2d3ae3e2a451ef884",
+        "org": "MorrJobs",
+        "title": "Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend) | Cambridge, United States",
+        "summary": "Attend skill-focused workshops designed to enhance technical abilities in journalism. Refrain from engaging in outside paid professional work during the fellowship, unless explicit permission is granted by the director. Must be a full-time journalist, either employed by an organization or working as a freelancer; part-time journalists are not eligible.",
+        "type": "Fellowship",
+        "scope": "and requirements Engage in regular seminars led by prominent researchers and media professionals",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 6,
+        "deadline": "2027-01-10",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://morrjobs.com/jobs/knight-science-journalism-academic-year-fellowship-at-mit-20272028-for-science-journalists-worldwide-usd-87500-stipend-cambridge-united-states?utm_source=substack&utm_medium=email",
+        "apply": "https://morrjobs.com/jobs/knight-science-journalism-academic-year-fellowship-at-mit-20272028-for-science-journalists-worldwide-usd-87500-stipend-cambridge-united-states?utm_source=substack&utm_medium=email"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
