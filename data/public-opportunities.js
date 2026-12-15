@@ -1,5 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "pradh-direitos-humanos-2026",
+  "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)",
+  "org": "Instituto Vladimir Herzog e Cedem-Unesp",
+  "summary": "Reconhece pesquisas acadêmicas individuais sobre direitos humanos concluídas em 2025 em instituições públicas de São Paulo; inclui a área de Artes, Comunicação e Linguagem. A premiação é um diploma, sem bolsa informada.",
+  "type": "Prêmio acadêmico",
+  "themes": [
+    "Direitos humanos",
+    "Comunicação",
+    "Pesquisa"
+  ],
+  "scope": "Pesquisas individuais de graduação, mestrado ou doutorado concluídas e aprovadas em 2025 em instituições públicas de ensino e pesquisa sediadas no estado de São Paulo. A área de Artes, Comunicação e Linguagem está entre as categorias.",
+  "deadline": "2027-01-29",
+  "deadlineStatus": "Inscrições de 26/10/2026 a 29/01/2027, conforme chamada oficial.",
+  "status": "aberta",
+  "rules": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
+  "apply": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
+  "verified": "2026-12-15"
+},
   {
     "id": "shaufler-prize-journalism-2026",
     "title": "Shaufler Prize in Journalism 2026",

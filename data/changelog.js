@@ -2,6 +2,22 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-15",
+  "type": "dados",
+  "title": "Achados verificados da auditoria de 15/12",
+  "items": [
+    {
+      "id": "pradh-direitos-humanos-2026",
+      "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)"
+    },
+    {
+      "id": "fiquem-sabendo-telegramas-mre-1991-2026",
+      "title": "Telegramas abertos — comunicações diplomáticas do MRE (1991–2026)"
+    }
+  ],
+  "detail": "Prêmio acadêmico em direitos humanos com prazo verificado e acervo de telegramas diplomáticos com acesso direto ao repositório da Fiquem Sabendo."
+},
+{
+  "date": "2026-12-15",
   "type": "nova-oportunidade",
   "title": "Inclusão editorial — auditoria de 15/12",
   "items": [{"id":"shaufler-prize-journalism-2026","title":"Shaufler Prize in Journalism 2026"}],

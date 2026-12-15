@@ -1,6 +1,38 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.datasets=[
 {
+  "id": "fiquem-sabendo-telegramas-mre-1991-2026",
+  "name": "Telegramas abertos — comunicações diplomáticas do MRE (1991–2026)",
+  "org": "Fiquem Sabendo, documentos do Ministério das Relações Exteriores obtidos via LAI",
+  "territoryTier": "Brasil",
+  "kind": "dataset",
+  "themes": [
+    "Relações exteriores",
+    "Transparência",
+    "Direitos humanos",
+    "Política pública"
+  ],
+  "coverage": "11.955 telegramas, despachos e circulares do MRE, além de 425 termos de classificação de documentos com acesso negado",
+  "frequency": "Repositório atualizado conforme incorpora novas respostas a pedidos de acesso; periodicidade não informada",
+  "format": "Consulta pública pesquisável, documentos integrais com OCR; exportação estruturada não confirmada",
+  "access": "Consulta aberta no repositório da Fiquem Sabendo.",
+  "license": "A organização informa CC BY 4.0 para republicação, com crédito e link à fonte original.",
+  "update": "A contagem exibida no repositório foi conferida em 15/12/2026.",
+  "period": "1991 a 2026, segundo a página do repositório",
+  "granularity": "Documento individual, com texto integral, assunto, posto, tipo e vínculos entre documentos conforme a busca",
+  "geoUnit": "Brasil e representações diplomáticas em diversos países",
+  "api": "Não há API pública documentada na página consultada",
+  "docs": "https://news.fiquemsabendo.com.br/p/11-mil-telegramas-diplomaticos-abertos",
+  "limitations": "O acervo reúne documentos obtidos via LAI e não corresponde à totalidade das comunicações do MRE. OCR pode conter erros; termos de classificação não dão acesso ao conteúdo negado. Confira data e contexto do documento original antes de publicar e credite a Fiquem Sabendo.",
+  "lastChecked": "2026-12-15",
+  "url": "https://relatorios.fiquemsabendo.com.br/telegramas-mre/",
+  "discoveredVia": [
+    "Fiquem Sabendo"
+  ],
+  "discoveryUrl": "https://news.fiquemsabendo.com.br/p/11-mil-telegramas-diplomaticos-abertos",
+  "description": "Acervo pesquisável de comunicações diplomáticas obtidas via LAI, com texto integral, filtros e relações entre documentos."
+},
+{
   "id": "0f11e2149d8706469c3dd4d8e8a840dec0757d9dfaedc60ed7ecf0c03fe671c7",
   "name": "Ajuda à educação — UNICEF · Laos",
   "org": "World Bank",
