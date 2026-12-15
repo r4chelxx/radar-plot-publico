@@ -1,5 +1,23 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
+  "org": "Jeduca",
+  "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
+  "summary": "Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil.",
+  "type": "Edital",
+  "scope": "estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 5,
+  "deadline": "2027-01-29",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
+  "apply": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao"
+}, 
   {
     "id": "nppf-alan-hagman-2026",
     "title": "Alan Hagman Photojournalism Grant 2026",
