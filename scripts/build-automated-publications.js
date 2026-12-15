@@ -2,7 +2,7 @@
 'use strict';
 // Convert only fresh, category-complete evidence drafts into machine-verified approvals.
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),path=require('node:path');
-const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
+const {onlyEducationAidTargets,educationAidCollection}=require('./world-bank-indicator-evidence');
 const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
@@ -66,9 +66,10 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   urls:new Set((publishedResources[category]||[]).map(record=>canonical(record.url)).filter(Boolean))
  }]));
  const existingWorldBankSeries=new Set((publishedResources.datasets||[]).map(worldBankSeriesKey).filter(Boolean));
+ let educationAidFamilyPublished=(publishedResources.datasets||[]).some(educationAidCollection);
  const retained=[];
  const retain=(draft,reason)=>{const record=draft.recordDraft||{},source=draft.source||{};if(knownIds.has(record.id)||knownUrls.has(canonical(record.url||record.rules)))return;retained.push({reason,retainedAt:now.toISOString(),entry:{category:draft.category,record,source,review:{officialUrl:source.url,checkedAt:source.checkedAt,evidence:draft.evidence?.sourceExcerpt||'',evidenceChecks:draft.evidence?.checks||{}}}});};
- const approved=[],skipped={notDraft:0,staleSource:0,missingFields:0,failedEvidenceChecks:0,duplicate:0};
+ const approved=[],skipped={notDraft:0,staleSource:0,missingFields:0,failedEvidenceChecks:0,duplicate:0,familyCovered:0};
  const evidenceFailures={};
  const failEvidence=(draft,code,retry=false)=>{
   skipped.failedEvidenceChecks++;
@@ -87,6 +88,11 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   const existing=existingResources[category];
   if(existing&&(existing.ids.has(record.id)||existing.urls.has(canonical(record.url))||(category==='datasets'&&existingWorldBankSeries.has(worldBankSeriesKey(record))))){
    skipped.duplicate++;continue;
+  }
+  // This family is already represented by individually accessible country and
+  // donor series. A new geographic slice is not a new dataset collection.
+  if(category==='datasets'&&educationAidFamilyPublished&&educationAidCollection(record)){
+   skipped.familyCovered++;continue;
   }
   if(!requiredFields[category]||!sourceFields[category]){failEvidence(draft,'unsupported-category');continue}
   if(!safeUrl(source.url)||source.httpStatus!==200||!/^(?:text\/html|application\/xhtml\+xml)(?:\s*;|$)/i.test(source.contentType||'')||excerpt.length<25){failEvidence(draft,'source-proof-incomplete',true);continue}
@@ -147,6 +153,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
    evidenceHash:crypto.createHash('sha256').update(excerpt).digest('hex'),
    sourceStatus:source.httpStatus,contentType:source.contentType,evidenceChecks:checks,...(renewal?{renewal}:{})
   }});
+  if(category==='datasets'&&educationAidCollection(record))educationAidFamilyPublished=true;
  }
  const renewed=new Set(approved.filter(x=>x.review.renewal).map(x=>x.record.id));
  return {reviewNeeded:{schemaVersion:1,records:retained},manifest:{schemaVersion:1,policy:'Human approvals plus deterministic evidence-gate v1 approvals. Each automated approval is source-linked and independently validated by the publisher.',approved:[...manualItems.filter(x=>x.category!=='opportunities'||!renewed.has(x.record?.id)),...approved]},summary:{manualApproved:manualItems.length,automaticallyApproved:approved.length,renewedOpportunities:renewed.size,byCategory:Object.fromEntries(['opportunities','datasets','tools'].map(category=>[category,approved.filter(x=>x.category===category&&!x.review.renewal).length])),skipped,evidenceFailures}};

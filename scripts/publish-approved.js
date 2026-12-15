@@ -6,7 +6,7 @@ const {cleanText,cleanTitle,cleanSummary}=require('./editorial-text');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
 const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
-const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
+const {onlyEducationAidTargets,educationAidCollection}=require('./world-bank-indicator-evidence');
 const {assertPublicationContent}=require('./public-content-policy');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
@@ -19,7 +19,7 @@ const spec={
 const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const name of [...Object.keys(spec).map(x=>spec[x].path),'data/changelog.js'])vm.runInContext(fs.readFileSync(name,'utf8'),ctx,{filename:name});
 if(fs.existsSync('data/sources.js'))vm.runInContext(fs.readFileSync('data/sources.js','utf8'),ctx,{filename:'data/sources.js'});
-const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],refreshedOpportunityIds=new Set(),renewedOpportunityIds=new Set(),renewals=[];
+const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],familyCovered=[],refreshedOpportunityIds=new Set(),renewedOpportunityIds=new Set(),renewals=[];
 const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const today=[dateParts.year,dateParts.month,dateParts.day].join('-');
 const safeUrl=x=>{try{const u=new URL(x);return u.protocol==='https:'&&!!u.hostname}catch{return false}};
@@ -65,6 +65,9 @@ for(const entry of source.approved){
  const historicalRecord=D[category].find(x=>x.id===record.id&&x[rule.field]===record[rule.field])
   ||(category==='opportunities'&&aggregator(record)&&editionKey(record)&&D.opportunities.some(x=>primaryCall(x)&&editionKey(x)===editionKey(record)));
  const machinePolicy=proof.reviewPolicyVersion==='radar-evidence-v1'||proof.reviewedBy==='Radar evidence gate v1';
+ if(category==='datasets'&&machinePolicy&&!historicalRecord&&educationAidCollection(record)&&[...D.datasets,...insertions.datasets].some(educationAidCollection)){
+  familyCovered.push(record.id);approvedIds.delete(record.id);continue;
+ }
  const automatedReview=/auditoria automática|automatic(?:ally|ed)?|automated|\b(?:bot|robot)\b/i.test(String(proof.reviewedBy||''));
  const boilerplateEvidence=/metadados estruturados explícitos da própria fonte confirmam os campos publicados|fonte primária https, página html acessível/i.test(String(proof.evidence||''));
  let machineValid=false;
@@ -273,5 +276,5 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
 }));
 prepend('data/changelog.js','changelog',updates);
 prepend('data/changelog.js','changelog',renewals.length?[{date:today,type:'retificacao-oportunidade',title:'Oportunidades renovadas — '+today,items:renewals.map(x=>({id:x.id,title:x.title,previousDeadline:x.previousDeadline,deadline:x.deadline})),detail:'Novas edições confirmadas na fonte oficial: '+renewals.map(x=>x.title+' ('+x.previousDeadline+' → '+x.deadline+')').join('; ')+'.'}]:[]);
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length-renewals.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,familyCovered:familyCovered.length,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length-renewals.length-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 
