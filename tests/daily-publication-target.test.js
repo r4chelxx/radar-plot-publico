@@ -17,6 +17,14 @@ test('only unique catalog IDs count toward the daily target',()=>{
  assert.equal(counts.opportunities,1);
  assert.equal(targetMet(counts),false);
 });
+test('new locations of an existing education aid collection do not fulfill the dataset target',()=>{
+ const api=country=>'https://api.worldbank.org/v2/country/'+country+'/indicator/5.1.8_'+country+'.TOTA.AID.UNICEF?source=34&format=json';
+ const before={opportunities:[],tools:[],datasets:[{id:'aid-laos',api:api('LAO')}]};
+ const after={...before,datasets:[...before.datasets,{id:'aid-niger',api:api('NER')},{id:'aid-ghana',api:api('GHA')},{id:'other-source'}]};
+ assert.equal(addedCounts(before,after).datasets,1);
+ assert.equal(targetMet({opportunities:2,tools:2,datasets:addedCounts(before,after).datasets}),false);
+ assert.equal(addedCounts({...before,datasets:[]},{...after,datasets:after.datasets.slice(0,3)}).datasets,1,'first publication of a collection counts once');
+});
 test('Bahia date follows its local calendar across UTC midnight',()=>{
  assert.equal(bahiaDate(new Date('2026-11-10T01:30:00Z')),'2026-11-09');
 });

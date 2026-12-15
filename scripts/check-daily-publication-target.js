@@ -4,6 +4,7 @@
 const fs=require('node:fs');
 const cp=require('node:child_process');
 const vm=require('node:vm');
+const {educationAidCollection}=require('./world-bank-indicator-evidence');
 const categories=['opportunities','tools','datasets'];
 function parseCatalog(source,key){
  const context={window:{RADAR_PARTS:{}}};
@@ -13,8 +14,9 @@ function parseCatalog(source,key){
 }
 function addedCounts(before,after){
  return Object.fromEntries(categories.map(category=>{
-  const known=new Set((before[category]||[]).map(x=>String(x.id)));
-  const unique=new Set((after[category]||[]).map(x=>String(x.id)));
+  const identity=record=>category==='datasets'?(educationAidCollection(record)||String(record.id)):String(record.id);
+  const known=new Set((before[category]||[]).map(identity));
+  const unique=new Set((after[category]||[]).map(identity));
   let added=0;
   for(const id of unique)if(!known.has(id))added++;
   return [category,added];
@@ -41,9 +43,11 @@ function run(){
  const before=Object.fromEntries(categories.map(category=>[category,loadAt(baseline,category)]));
  const after=Object.fromEntries(categories.map(category=>[category,parseCatalog(fs.readFileSync(catalogPath(category),'utf8'),category)]));
  const counts=addedCounts(before,after);
+ const previousDatasetIds=new Set(before.datasets.map(record=>String(record.id)));
+ const rawDatasetAdditions=new Set(after.datasets.filter(record=>!previousDatasetIds.has(String(record.id))).map(record=>String(record.id))).size;
  const met=targetMet(counts,Number(process.env.RADAR_DAILY_MINIMUM||2));
  const minimum=Number(process.env.RADAR_DAILY_MINIMUM||2);
- const lines=['### Meta diária cumulativa — fuso de Salvador','- Data local: '+day,...categories.map(category=>'- '+category+': '+counts[category]+' novo(s) no catálogo hoje'),'- Meta: pelo menos '+minimum+' por categoria','- Resultado: '+(met?'atingida':'não atingida')];
+ const lines=['### Meta diária cumulativa — fuso de Salvador','- Data local: '+day,...categories.map(category=>'- '+category+': '+counts[category]+' novo(s) no catálogo hoje'),'- Fichas de dados adicionadas: '+rawDatasetAdditions+'; coleções ou bases distintas novas: '+counts.datasets,'- Meta: pelo menos '+minimum+' por categoria','- Resultado: '+(met?'atingida':'não atingida')];
  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
  fs.appendFileSync(process.env.GITHUB_OUTPUT,'target_met='+met+'\ncounts='+JSON.stringify(counts)+'\ndate='+day+'\n');
  console.log(JSON.stringify({date:day,counts,targetMet:met,baseline:baseline||null}));
