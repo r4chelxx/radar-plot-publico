@@ -6,6 +6,18 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-16",
   "items": [
     {
+      "id": "2ec68ab969392645c2d480b8f12779cb21bf0032f1b87355991ebbc4ac67e406",
+      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Running the full server-side Datasette Python app in the browser with service workers and Pyodide."
+}, 
+{
+  "date": "2026-12-16",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-16",
+  "items": [
+    {
       "id": "auto-d0f473809a9ab4b1",
       "title": "Singapore is turning to AI to care for its rapidly aging population"
     }
