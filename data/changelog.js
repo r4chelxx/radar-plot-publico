@@ -1,6 +1,38 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-16",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-16",
+  "items": [
+    {
+      "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
+      "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter"
+    },
+    {
+      "id": "820af72891b3efaf82c93e7de37926f7a350afd9d6592f7f0faecf11f3b44a65",
+      "title": "Apply for a Grant"
+    },
+    {
+      "id": "auto-d886c5efd8c2af3b",
+      "title": "Global Democracy Fellowship | Join the Initiative Today"
+    },
+    {
+      "id": "auto-76381450f1227b43",
+      "title": "Nieman Fellowship Q&As for prospective applicants"
+    },
+    {
+      "id": "auto-233991c35d3d5f22",
+      "title": "Scholarships"
+    },
+    {
+      "id": "auto-33ad91f3d6b46962",
+      "title": "FEJ Grant Guidelines"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter; Apply for a Grant; Global Democracy Fellowship | Join the Initiative Today; Nieman Fellowship Q&As for prospective applicants; Scholarships; FEJ Grant Guidelines."
+}, 
+{
   "date": "2026-12-15",
   "type": "nova-oportunidade",
   "title": "World Press Institute Fellowship 2027",
