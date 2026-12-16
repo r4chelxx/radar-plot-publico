@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T05:05:00.853Z",
-  "sourceQueueUpdatedAt": "2026-12-16T05:04:32.481Z",
+  "generatedAt": "2026-12-16T07:29:32.463Z",
+  "sourceQueueUpdatedAt": "2026-12-16T07:28:57.110Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 13,
-    "drafts": 13,
+    "eligibleForDrafting": 15,
+    "drafts": 15,
     "byCategory": {
       "opportunities": 10,
-      "datasets": 0,
-      "tools": 3
+      "datasets": 1,
+      "tools": 4
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 1,
+      "opportunities": 2,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 1
+        "org": 2
       },
       "datasets": {},
       "tools": {}
@@ -271,7 +271,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-16T05:03:51.078Z",
+        "checkedAt": "2026-12-16T07:28:50.863Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -457,6 +457,92 @@
     },
     {
       "schemaVersion": 1,
+      "id": "bcd08ee5b6add7fe483982de440e1c91a63eca3e2472752a73be123eb8942630",
+      "category": "datasets",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://data.worldbank.org/indicator/5.1.4_NER.TOTA.AID.JAPAN",
+        "discoveryProviders": [
+          "World Bank Open Data"
+        ],
+        "pageTitle": "International aid disbursed to total education, Japan to Niger (USD million)",
+        "checkedAt": "2026-12-16T07:28:57.110Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "datasetSignal": true,
+          "organization": true,
+          "directResource": true,
+          "webAccess": false,
+          "format": true,
+          "coverage": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "International aid disbursed to total education, Japan to Niger (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+        "structuredData": [
+          {
+            "@type": "Dataset",
+            "name": "International aid disbursed to total  education, Japan to Niger (USD million)",
+            "publisher": {
+              "name": "World Bank"
+            },
+            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
+            "coverageSample": "Amostra de observações da API para Niger; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target. Confira a cobertura completa na fonte.",
+            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target, 2010 Target",
+            "distribution": {
+              "contentUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.4_NER.TOTA.AID.JAPAN?source=34&format=json",
+              "encodingFormat": "application/json"
+            }
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://api.worldbank.org/v2/country/NER/indicator/5.1.4_NER.TOTA.AID.JAPAN?source=34&format=json",
+            "label": "World Bank API"
+          },
+          {
+            "url": "https://data.worldbank.org/products/tools",
+            "label": "Data Portals and Tools"
+          },
+          {
+            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.4_NER.TOTA.AID.JAPAN%22?downloadformat=csv",
+            "label": "CSV"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "bcd08ee5b6add7fe483982de440e1c91a63eca3e2472752a73be123eb8942630",
+        "name": "Ajuda à educação — Japan · Níger",
+        "org": "World Bank",
+        "territoryTier": "Outros",
+        "kind": "dataset",
+        "themes": [
+          "Dados abertos"
+        ],
+        "coverage": "Amostra de observações da API para Níger; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta). Confira a cobertura completa na fonte.",
+        "frequency": "Não informado pela fonte oficial",
+        "format": "application/json",
+        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta), 2010 (meta)",
+        "granularity": "Não informado pela fonte oficial",
+        "geoUnit": "Não informado pela fonte oficial",
+        "api": "https://api.worldbank.org/v2/country/NER/indicator/5.1.4_NER.TOTA.AID.JAPAN?source=34&format=json",
+        "docs": "https://data.worldbank.org/indicator/5.1.4_NER.TOTA.AID.JAPAN",
+        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
+        "lastChecked": "2026-12-16",
+        "url": "https://data.worldbank.org/indicator/5.1.4_NER.TOTA.AID.JAPAN",
+        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de Japan ao setor de educação em Níger, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
       "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
       "category": "opportunities",
       "status": "draft_only",
@@ -626,18 +712,61 @@
     },
     {
       "schemaVersion": 1,
-      "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
+      "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://email.datawrapper.de/r7a1k9i9k8/3115739874649441916/g3i1/txt/",
+        "discoveryUrl": "https://email.datawrapper.de/link/c/YT0zMTE1NzM5ODc0NjQ5NDQxOTE2JmM9ZzNpMSZlPTE5MjgmYj0xNTczMjA4NDc5JmQ9dDdoOGM3Zg==.pdjAuB85HffvaQM3vg6Z2iXM9L1qOGAy9fbnXiAXl4o",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Weekly Chart 465: AI is watching you",
+        "checkedAt": "2026-12-16T07:28:54.213Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Weekly Chart 465: AI is watching you View in browser Read this on our blog → Weekly Chart 465 AI is watching you: The global spread of surveillance Hey, I'm Michelle, the curator of Datawrapper’s weekly Data Vis Dispatch. This week, I took a break from my usual tasks of collecting and finding interesting data vis to write my first-ever Weekly Chart. (Definitely check out this week’s collection from Lisa!) A few months ago, I read that Germany’s Federal Office for the Protection of the Constitution had decided to drop Palantir , a U.S. data analytics and defence software company, from its federal security contracts. Germany is just one of many countries that have been reported to be deploying various AI-powered surveillance technologies to create massive data profiles using artificial intelligence and predictive analytics . Surveillance itself is nothing new, but AI has changed its scale . Where surveillance once took place manually by watching camera footage or going through it by hand, AI systems can now do this automatically. They recognise faces in crowds, analyse movement patterns, and combine data from cameras, phones, social media and government databases into detailed profiles. Governments usually justify these tools with public safety, crime prevention or counter-terrorism. Critics, however, warn about privacy violations, errors and bias, such as facial recognition misidentifying people, and the risk of threatening core democratic principles. For my Weekly Chart, I used data from the AI Global Surveillance (AIGS) Index , a research project by the Carnegie Endowment for International Peace that tracks the spread of AI and big data surveillance tools . Spanning the years 2012 to 2022, the index covers 97 countries, where open-source analysis indicates the adoption of AI technology. It’s important to note that the index does not distinguish between legitimate and unlawful uses of AI surveillance, but instead documents the spread of surveillance capabilities and identifies the technologies and companies involved . What technologies are being deployed? The AIGS Index groups surveillance technologies into four categories: Safe city platforms: City-wide networks of cameras and sensors, often linked to a central command centre Facial recognition systems: Cameras that identify people by matching their faces against databases Smart policing: Data-driven tools, such as predictive policing, that analyse large amounts of data to anticipate crime or locate suspects Social media surveillance: Monitoring of social media platforms and online activity The use of surveillance has spread across all political regimes. In fact, and maybe surprisingly, liberal democracies have the highest usage rates for two of the four technologies : 95% use facial recognition and 91% use smart policing. Autocracies, by contrast, rely more heavily on social media surveillance (62% of closed autocracies, compared with 41% of liberal democracies). The difference between regime types therefore lies in which tools they choose and how they use them. Surveillance suppliers: United States vs. China The index also records which companies and countries supply these technologies . Governments choose a supplier for many reasons, including legal, ethical, geopolitical, and security considerations. The supplier's country of origin matters particularly where countries differ in their regulatory frameworks, government oversight, data protection rules, or geopolitical relationships. This is where two further indices come in. The Digital Repression Index (DRI) and the V-Dem Electoral Democracy Index (EDI) are two complementary frameworks that help us analyse the relationship between technology and governance. While the EDI focuses on electoral aspects of democracy , the DRI measures how much a government uses digital tools to repress its population , for example through online censorship, internet shutdowns, or arrests of internet users. Together, they track suppliers of surveillance technology and their clients among governments. The need for stronger AI surveillance regulations With so many governments deploying automated surveillance systems, using these tools responsibly is becoming increasingly important. Yet regulation has not kept pace with the technology . Around the world, laws intended to restrict AI surveillance and ensure its proper use are either incomplete, being postponed or, in some cases, absent. This creates gaps in oversight, leaving people more exposed to potential misuse. While recent regulations, such as the EU's AI Act , are a step in the right direction, concerns remain that they are insufficient. Stronger, more comprehensive legal frameworks are especially needed to keep up with the rapid spread of these automated technologies. That’s all from me! Thanks for reading. I look forward to seeing you in another Data Vis Dispatch next week, while our co-CEO Elana will be back with the next Weekly Chart. Datawrapper Datawrapper GmbH Kreutzigerstraße 26 10247 Berlin, Germany You received this email because you signed up for it on our blog . Like it? Forward it! Unsubscribe",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
+        "name": "Weekly Chart 465: AI is watching you",
+        "kind": "plataforma de análise de dados",
+        "url": "https://email.datawrapper.de/r7a1k9i9k8/3115739874649441916/g3i1/txt/",
+        "linkCheckedAt": "2026-12-16",
+        "linkCheckStatus": "ok",
+        "desc": "Weekly Chart 465: AI is watching you View in browser Read this on our blog → Weekly Chart 465 AI is watching you: The global spread of surveillance Hey, I'm Michelle, the curator of Datawrapper’s weekly Data Vis Dispatch. This week, I took a break from my usual tasks of collecting and finding interesting data vis to write my first-ever Weekly Chart. (Definitely check out this week’s collection from Lisa!) A few months ago, I read that Germany’s Federal Office for the Protection of the Constitution had decided to drop Palantir , a U.S. data analytics and defence software company, from its federal security contracts. Germany is just one of many countries that have been reported to be deploying various AI-powered surveillance technologies to create massive data profiles using artificial intelligence and predictive analytics . Surveillance itself is nothing new, but AI has changed its scale . Where surveillance once took place manually by watching camera footage or going through it by hand, AI systems can now do this automatically. They recognise faces in crowds, analyse movement patterns, and combine data from cameras, phones, social media and government databases into detailed profil"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-        "discoveryUrl": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026",
+        "url": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/",
+        "discoveryUrl": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting",
         "discoveryProviders": [
           "Gmail Radar PLOT newsletter"
         ],
-        "pageTitle": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
-        "checkedAt": "2026-12-16T05:04:32.481Z",
+        "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
+        "checkedAt": "2026-12-16T05:06:28.054Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -648,71 +777,32 @@
           "eligibility": true,
           "rolling": false
         },
-        "sourceExcerpt": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter DONATE What do you want to search? Submit Sign In | Membership News Training Ethics Fact-Checking Media Literacy AI Events Future of Public Media Newmark Ethics Center IFCN MediaWise PolitiFact Contest Donate About Us Press Freedom Watch The Poynter 50 Podcasts Artificial Intelligence Business & Work Reporting & Editing Fact-Checking Ethics & Trust Local News Journalism, Media & Communication Training Poynter Membership Categories Consulting & Coaching For ACES Members For Local News Funders All Categories Broadcast & Visual Journalism Business & Work Ethics Fact-Checking & Media Literacy Leadership Reporting & Editing Writing Poynter ACES Introductory Certificate in Editing Poynter ACES Intermediate Certificate in Editing Poynter ACES Advanced Certificate in Editing Workshops and Coaching Tools for Funders Ethics Ethics Training Ethics Articles AI Ethics Public Editor Project Get Ethics Advice Fact-Checking Articles IFCN IFCN Grants International Fact-Checking Day Teen Creator Network PolitiFact MediaWise Media Literacy Resources AI Literacy Ambassadors Teen Creator Network Research & News International en Español MediaWise Training All Events The 2026 Poynter Journalism Prizes The Markoff Family National Prize for Investigative Reporting on Misinformation and Disinformation Poynter Journalism Prizes Winners Oops! We could not locate your form. Sign In Register Sign into your account Sign In or Register to Enroll - OR - Checkout as a Guest Remember Me Reset Password Don't have an account? Register Sign In Register Register a new account Sign In or Register to Enroll Password should contain at least: Eight characters One uppercase letter One lowercase letter One number One of the following special characters: @ # - _ $ * % ^ & + = § ! ? Already have an account? Sign In Sign In Register Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) $ 499.00 Out of stock Reporting & Editing Online Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy. October 6, 2026 – November 3, 2026 Overview Join in on Tuesdays for live, 75 minute online instructions from ProPublica deputy managing editor Alexandra Zayas. Analyze award-winning investigations and apply those reporters’ strategies to your own work. Complete weekly assignments, interact with your peers and get feedback from Zayas on your work. Join the hundreds of journalists who have graduated from this seminar with tangible, practical investigative skills. Enroll as soon as you know this training is for you. Now in its 13th iteration, this seminar regularly sells out. Out of stock SKU: POGS05B-26 Tags: Alexandra Zayas , Investigative reporting , Online group seminar Learning Outcomes By the end of this course, you will be able to: Spot investigative opportunities that may have otherwise passed you by. Commit to the right story by asking the right questions before you start. Learn how to access information that isn’t available to the public. Discover how to utilize the power of human reporting. Construct an investigative story around findings to make a powerful case. Learn strategies you can employ, before and after publication, to help your story make a difference. Out of Stock $ 499.00 Out of stock Overview Join in on Tuesdays for live, 75 minute online instructions from ProPublica deputy managing editor Alexandra Zayas. Analyze award-winning investigations and apply those reporters’ strategies to your own work. Complete weekly assignments, interact with your peers and get feedback from Zayas on your work. Join the hundreds of journalists who have graduated from this seminar with tangible, practical investigative skills. Enroll as soon as you know this training is for you. Now in its 13th iteration, this seminar regularly sells out. Training 5 or More People? get consulting & coaching Description Schedule Requirements This five-week, hands-on seminar is for reporters and editors who want to make investigative journalism a meaningful part of their work. Led by ProPublica deputy managing editor Alexandra Zayas, Will Work For Impact takes journalists through the investigative process, from recognizing a promising story and asking the right questions at the outset to finding information that isn’t readily available, developing human sources and building a compelling case around what the reporting reveals. Throughout the seminar, you’ll analyze award-winning investigations and examine the reporting strategies behind them. You’ll then put those approaches into practice through weekly assignments, discussions with fellow journalists and feedback from Zayas on your own work. The course also goes beyond finding and reporting an investigation. You’ll explore how to think about impact from the beginning of the reporting process and learn strategies you can use before and after publication to help your journalism make a difference. Now in its 13th iteration, Will Work For Impact has helped hundreds of journalists develop tangible, practical investigative skills they can bring back to their newsrooms. The seminar regularly sells out. One 2024 participant described the experience: “It was both inspiring and actually specific enough to be actionable – a rare combination I find!” – Rachel Schraer, Senior Global Health Reporter, The Bureau of Investigative Journalism, Will Work For Impact: Fundamentals of Investigative Reporting 2024 Questions? If you need assistance, email us at info@poynter.org . This seminar unfolds over five weeks, beginning Oct. 6 . Live sessions will take place on Tuesdays at 2 p.m. Eastern. Participants are strongly encouraged to attend the live session, but sessions will also be recorded in case something comes up. In addition to the live instruction, participants will interact in an online forum and complete weekly assignments. Alexandra Zayas will be available to talk through participants’ journalism challenges with them. Week 1: Oct. 6, 2-3:15 p.m. Eastern Choose the right story by answering an essential question: What’s the harm? Learn how to spot the seed of a possible investigation. Almost every one that won an award last year from IRE got kicked off in a similar way. Learn how to make this work for you. Week 2: Oct. 13, 2-3:15 p.m. Eastern Launch into reporting . Learn how to hone your mindset to avoid obstacles – including some of your own making. Get a lay of the land. Dive into the world of public records, including ones you may not have ever heard of. Week 3: Oct. 20, 2-3:15 p.m. Eastern Sniffing the ground and eating the stuff. Zayas will walk you through her own award-winning work to discuss creative approaches to reporting beyond public records. She’ll share tips from her best reporters about how to penetrate institutions and get insiders to spill. Week 4: Oct. 27, 2-3:15 p.m. Eastern Putting it all together. Using your findings to build a spine, and the narrative gems in your notebook, to give your story heart. Participants will look at 11 years’ worth of leads that placed in the Pulitzer Prize’s investigative category. How effective were they? Week 5: Nov. 3, 2-3:15 p.m. Eastern Planning for impact . Strategies to help your investigation make a difference, including newsroom partnerships. Participants will hear advice from winners of the Selden Ring Award, which is an award given specifically because of the impact generated by a story. Who should enroll? Reporters and editors of any level who want to spend time reading, thinking and talking about successful investigative journalism, and learn from real-world scenarios to give their own work an edge. Cost Tuition for this five-week online group seminar is $499 . It includes five live lessons, weekly assignments, community interaction and feedback from the instructor. Questions? If you need assistance, email us at info@poynter.org . Instructors Alexandra Zayas Deputy Managing Editor Alexandra Zayas is the deputy managing editor at ProPublica, where she edited an investigation that won the 2025 Pulitzer Prize for Public Service and part of a series... Read More Related Products Certificate Online Fundamentals of Editing $ 50.00 Sale Apply by Jan 22, 2027 Online Lead with Influence (February 2027) $ 599.00 Original price was: $599.00. $ 499.00 Current price is: $499.00. Sale Online Race in America: Where Is the Coverage of Anti-Asian Harassment and Violence? $ 25.00 Original price was: $25.00. $ 0.00 Current price is: $0.00. Free Online Transforming Crime Coverage (2026) $ 0.00",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "name": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
-            "description": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy.",
-            "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-            "datePublished": "2026-01-31T11:00:18+00:00",
-            "dateModified": "2026-10-30T13:34:22+00:00"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://www.poynter.org/wp-content/uploads/2025/04/WWFI-April-2024-1.jpg",
-            "contentUrl": "https://www.poynter.org/wp-content/uploads/2025/04/WWFI-April-2024-1.jpg"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Poynter",
-            "description": "A global leader in journalism. Strengthening democracy.",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Organization",
-            "name": "The Poynter Institute",
-            "url": "https://www.poynter.org/"
-          },
-          {
-            "@type": "Product",
-            "name": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026)",
-            "description": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy. ",
-            "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-            "offers": [
-              {
-                "@type": "Offer",
-                "url": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
-              }
-            ]
-          }
-        ],
+        "sourceExcerpt": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. Eric Jackman Award for Excellence in Journalism Jury CJF Award for Climate Solutions Reporting Jury CJF Edward Burtynsky Award for Climate Photojournalism Jury CJF Hinton Award for Excellence in AI Safety Reporting CJF-Hinton Award for Excellence in AI Safety Reporting – Jury The Landsberg Award Jury 2027 2026 2025 2024 2023 2022 2021 2020 2019 Fellowships CJF Indigenous Health Journalism Fellowship Selection Committee CJF Black Journalism Fellowships Jury Black Journalism Fellowship Recipients 2025 Black Journalism Fellows Amarachi Amadike – 2025 Myrialine Catule – 2025 Amal Mohamud – 2025 Adriel Smiley – 2025 Bianca Thompson – 2025 Kayla Thompson – 2025 2024 Black Journalism Fellows Démar Grant – 2024 Dominique Gené – 2024 Zuhra Jibril – 2024 Daysha Loppie – 2024 Aajah Sauter – 2024 2023 Black Journalism Fellows Leïla Ahouman – 2023 Serena Lopez – 2023 Mzwandile Poncana – 2023 Daniel Reale-Chin – 2023 Rahma Shafi – 2023 2022 Black Journalism Fellows Wendy-Ann Clarke 2022 Ashleigh-Rae Thomas – 2022 Kiernan Green – 2022 Dorcas Marfo 2022 2021 Black Journalism Fellows Josie Fomé – 2021 Tiffany Mboyo Mongu – 2021 Dannielle Piper – 2021 CJF-CBC Indigenous Journalism Fellowship Jury CJF-CBC Indigenous Journalism Recipients 2025 CJF-CBC Indigenous Journalism Fellow Joy SpearChief-Morris – 2025 CJF-CBC Indigenous Journalism Fellow 2024 CJF-CBC Indigenous Journalism Fellows Savannah Ridley – 2024 CJF-CBC Indigenous Journalism Fellow Cory Bilyea – 2023-24 CJF-CBC Indigenous Journalism Fellow Jaclyn Hall – 2024 CJF-CBC Indigenous Journalism Fellow 2023 CJF-CBC Indigenous Journalism Fellows Sara Kae (Kanutski) – 2023-24 Tchadas Leo – 2023-24 Tanner Isaac – 2023-24 2022 CJF-CBC Indigenous Journalism Fellows Erin Blondeau – 2022-23 Renée Lilley – 2022-23 2021 CJF-CBC Indigenous Journalism Fellows Riley Yesno – 2021 2020 CJF-CBC Indigenous Journalism Fellows Karl Dockstader – 2020 2019 CJF-CBC Indigenous Journalism Fellows Charnel Anderson – 2019 2018 CJF-CBC Indigenous Journalism Fellows Jasmine Kabatay – 2018 Ntawnis Piapot – 2018 2017 CJF-CBC Indigenous Journalism Fellows Julian Brave NoiseCat – 2017 Lenard Monkman – 2017 2016 CJF-CBC Indigenous Journalism Fellows Stephanie Cram – 2016 Trevor Jang – 2016 2015 CJF-CBC Indigenous Journalism Fellows Nikki Wiart – 2015 2014 CJF-CBC Indigenous Journalism Fellows Chantelle Bellrichard – 2014 Tom Hanson Photojournalism Criteria Sammy Kogan – 2025 Evan Buhler – 2021 Marissa Tiel – 2020 Andrew Lahodynskyj – 2019 Tijana Martin – 2018 Chris Donovan – 2017 Eduardo Lima – 2016 Marta Iwanek – 2015 Hannah Yoon -2014 Galit Rodan – 2013 Michelle Siu – 2012 Aaron Vincent Elkaim – 2011 Adrien Veczan – 2010 Research and Education CJF Emerging News Voices Program CJF Emerging News Voices Program Frequently Asked Questions CJF NextGen Creator-Journalists Training Program CJF NextGen Creator-Journalists Training Program Frequently Asked Questions Research CJF Distinguished Research Fellow — John Wright Divided on facts and pessimistic about the world, Canadians still trust journalists Canadians want more local news on the issues that matter most Independent news impactful, but not replacing traditional journalism Digital deception now a ‘daily reality’ for nearly half of Canadians, new survey reveals Canadians want transparent media AI policy, poll says CJF & Maru Public Opinion: Media Literacy in the Age of AI Poisoned Well: Industry Roundtable on Journalists and Online Hate Canadians on Misinformation and Coronavirus Canadians on Vaccine Knowledge and Trust in News Quebecers on Vaccine Knowledge and Trust in News Media Literacy NewsWise Trust Wisely Keep Truth Human Keep Truth Well Doubt It? Check It. Challenge It. The Shattered Mirror Supporters DONATE NOW About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. Eric Jackman Award for Excellence in Journalism Jury CJF Award for Climate Solutions Reporting Jury CJF Edward Burtynsky Award for Climate Photojournalism Jury CJF Hinton Award for Excellence in AI Safety Reporting CJF-Hinton Award for Excellence in AI Safety Reporting – Jury The Landsberg Award Jury 2027 2026 2025 2024 2023 2022 2021 2020 2019 Fellowships CJF Indigenous Health Journalism Fellowship Selection Committee CJF Black Journalism Fellowships Jury Black Journalism Fellowship Recipients 2025 Black Journalism Fellows Amarachi Amadike – 2025 Myrialine Catule – 2025 Amal Mohamud – 2025 Adriel Smiley – 2025 Bianca Thompson – 2025 Kayla Thompson – 2025 2024 Black Journalism Fellows Démar Grant – 2024 Dominique Gené – 2024 Zuhra Jibril – 2024 Daysha Loppie – 2024 Aajah Sauter – 2024 2023 Black Journalism Fellows Leïla Ahouman – 2023 Serena Lopez – 2023 Mzwandile Poncana – 2023 Daniel Reale-Chin – 2023 Rahma Shafi – 2023 2022 Black Journalism Fellows Wendy-Ann Clarke 2022 Ashleigh-Rae Thomas – 2022 Kiernan Green – 2022 Dorcas Marfo 2022 2021 Black Journalism Fellows Josie Fomé – 2021 Tiffany Mboyo Mongu – 2021 Dannielle Piper – 2021 CJF-CBC Indigenous Journalism Fellowship Jury CJF-CBC Indigenous Journalism Recipients 2025 CJF-CBC Indigenous Journalism Fellow Joy SpearChief-Morris – 2025 CJF-CBC Indigenous Journalism Fellow 2024 CJF-CBC Indigenous Journalism Fellows Savannah Ridley – 2024 CJF-CBC Indigenous Journalism Fellow Cory Bilyea – 2023-24 CJF-CBC Indigenous Journalism Fellow Jaclyn Hall – 2024 CJF-CBC Indigenous Journalism Fellow 2023 CJF-CBC Indigenous Journalism Fellows Sara Kae (Kanutski) – 2023-24 Tchadas Leo – 2023-24 Tanner Isaac – 2023-24 2022 CJF-CBC Indigenous Journalism Fellows Erin Blondeau – 2022-23 Renée Lilley – 2022-23 2021 CJF-CBC Indigenous Journalism Fellows Riley Yesno – 2021 2020 CJF-CBC Indigenous Journalism Fellows Karl Dockstader – 2020 2019 CJF-CBC Indigenous Journalism Fellows Charnel Anderson – 2019 2018 CJF-CBC Indigenous Journalism Fellows Jasmine Kabatay – 2018 Ntawnis Piapot – 2018 2017 CJF-CBC Indigenous Journalism Fellows Julian Brave NoiseCat – 2017 Lenard Monkman – 2017 2016 CJF-CBC Indigenous Journalism Fellows Stephanie Cram – 2016 Trevor Jang – 2016 2015 CJF-CBC Indigenous Journalism Fellows Nikki Wiart – 2015 2014 CJF-CBC Indigenous Journalism Fellows Chantelle Bellrichard – 2014 Tom Hanson Photojournalism Criteria Sammy Kogan – 2025 Evan Buhler – 2021 Marissa Tiel – 2020 Andrew Lahodynskyj – 2019 Tijana Martin – 2018 Chris Donovan – 2017 Eduardo Lima – 2016 Marta Iwanek – 2015 Hannah Yoon -2014 Galit Rodan – 2013 Michelle Siu – 2012 Aaron Vincent Elkaim – 2011 Adrien Veczan – 2010 Research and Education CJF Emerging News Voices Program CJF Emerging News Voices Program Frequently Asked Questions CJF NextGen Creator-Journalists Training Program CJF NextGen Creator-Journalists Training Program Frequently Asked Questions Research CJF Distinguished Research Fellow — John Wright Divided on facts and pessimistic about the world, Canadians still trust journalists Canadians want more local news on the issues that matter most Independent news impactful, but not replacing traditional journalism Digital deception now a ‘daily reality’ for nearly half of Canadians, new survey reveals Canadians want transparent media AI policy, poll says CJF & Maru Public Opinion: Media Literacy in the Age of AI Poisoned Well: Industry Roundtable on Journalists and Online Hate Canadians on Misinformation and Coronavirus Canadians on Vaccine Knowledge and Trust in News Quebecers on Vaccine Knowledge and Trust in News Media Literacy NewsWise Trust Wisely Keep Truth Human Keep Truth Well Doubt It? Check It. Challenge It. The Shattered Mirror Supporters DONATE NOW CJF Hinton Award for Excellence in AI Safety Reporting The CJF Hinton Award for Excellence in AI Safety Reporting This annual award recognizes exceptional journalism that critically examines the safety implications of artificial intelligence (AI)—a transformative technology with far-reaching societal impacts. While AI offers tremendous potential for positive change, responsible development and implementation requires careful attention to safety considerations. The goal of this award is to promote thoughtful, evidence-based reporting that raises awareness of catastrophic risks * associated with AI, fosters public understanding, and encourages dialogue on creating a safer future for humanity. The Award is named for Nobel laureate Dr.Geoffrey Hinton, one of the pioneers of modern artificial deep learning, who is also one of its most prominent critics and cautionary voices. The CJF Hinton Award for Excellence in AI Safety Reporting also seeks to highlight journalism that not only identifies challenges but also explores innovative solutions and pathways to mitigate risks – advancing public conversation on how AI technologies can be developed and applied responsibly. Submit an application Award Details Prize: $10,000 Eligibility: Open to Canadian journalists or teams whose work is published on a national media platform. Media Formats Accepted: Long-form Investigative Reporting or Series Digital Media / Multimedia Storytelling Podcast Audio Reporting (eg. Radio Features Documentary (Audio or Video) Submissions will be evaluated on how the story/series accomplishes the following: Provides nuanced, evidence-based reporting on AI safety challenges Explores ethical dilemmas, societal risks, and the potential catastrophic risks of AI technologies Investigates and highlights solutions that aim to mitigate risks and enhance AI safety Highlights the necessary safeguards of AI to ensure a secure and safe future Demonstrates scientific accuracy and upholds journalistic integrity Promotes public understanding of complex AI safety issues The deadline for submissions is January 22, 2027. Submit an application *Catastrophic Risks According to the AI Safety Foundation and leading researchers, “catastrophic risks” include, but are not limited to: Bioterrorism Automated warfare Cyberwarfare Accidental release of dangerous AI Uncontrollable AI: systems that acquire power to pursue their own goals Disinformation Submit an application Previous Recipients The 2026 CJF Hinton Award for Excellence in AI Safety Reporting Winner, Craig Silverman and Alexios Mantzarlis, Indicator This award is supported by the AI Safety Foundation , and by a generous gift by Richard Wernham and Julia West . About the AI Safety Foundation The AI Safety Foundation increases awareness and scientific understanding of the catastrophic risks of artificial intelligence by advancing education and research in order to ensure a safer future for humanity. One of the flagship initiatives of the Foundation is “The Hinton Lectures”, named after Nobel Laureate Geoffrey Hinton, an AISF board member. The lectures are held annually on the topic of AI Safety, delivered by world-leading experts in artificial intelligence. The Foundation is a registered charitable organization. About Geoffrey Hinton Geoffrey Hinton, 2024 Nobel Laureate in Physics and the “Godfather of AI,” is internationally renowned as a pioneer in the field of deep learning as a mode of artificial intelligence. With John J. Hopfield, he received the Nobel Prize in Physics “for foundational discoveries and inventions that enable machine learning with artificial neural networks,” including his invention of the Boltzmann machine using statistical physics techniques. In 2018, he received the Association for Computing Machinery’s A.M. Turing Award , often called the “Nobel Prize in Computing,” alongside Yoshua Bengio and Yann LeCun “for conceptual and engineering breakthroughs that have made deep neural networks a critical component of computing.” He is a board member of the AI Safety Foundation. CJF names shortlist for inaugural CJF-Hinton Award for Excellence in AI Safety Reporting Toronto, April 8, 2026 – The Canadian Journalism Foundation (CJF) is proud to announce its shortlist for the inaugural CJF Hinton Award for Excellence in AI Safety Reporting . Launched in October 2025 in partnership with the AI Safety Foundation, the award is named for Nobel laureate Dr. Geoffrey Hinton, a pioneer of modern deep learning and a prominent voice alerting governments and the public to artificial intelligence’s (AI’s) potential threat to humankind. It recognizes exceptional journalism that critically examines the safety implications of AI, a transformative technology with far-reaching societal impacts. It also honours reporting that not only identifies challenges but explores innovative solutions and pathways to mitigate risks, advancing public conversation on how AI can be developed and applied responsibly. The goal of this award is to promote thoughtful, evidence-based reporting that raises awareness of catastrophic risks associated with AI, fosters public understanding, and encourages dialogue on creating a safer future for humanity. The winner receives $10,000. “AI’s risks are no longer theoretical. They are immediate, complex and deeply consequential. This year’s shortlisted entries confront some of the most urgent safety challenges of our time, including non-consensual deepfakes and coordinated disinformation, with rigour, originality and real-world impact. This is exactly the kind of reporting this award was created to recognize,” says Natalie Turvey, CJF president and executive director. The three finalists for this year’s award and the stories or series shortlisted are: Nam Kiwanuka and the team at TVO’s The Thread with Nam Kiwanuka (Chantale Dahmer, Ali Zaidi and Diego A. Garcia) for How AI is turning your image into an explicit deepfake . The episode examines non-consensual deepfakes targeting girls, featuring Toronto students’ experiences, expert insights, legal gaps, policing challenges and advocacy for protections and digital rights reform. “The terrorization of women at scale with near-zero accountability was palpable. The situation it presented felt like a civilizational step backwards from the progress we have made towards gender equality,” remarks jury member Matthew Lee. “The piece made clear that the proliferation of AI tools capable of generating nonconsensual intimate imagery cannot be adequately addressed through legal prohibition or platform moderation alone.” Craig Silverman , co-founder of Indicator , with co-founder Alexios Mantzarlis , and co-authors Santiago Lakatos and Benjamin Shultz for three articles from Indicator’s body of reporting on AI nudifiers . These tools of abuse allow anyone to turn a single photo of a person into a realistic pornographic image or video without the subject’s consent, and are used by millions of people around the world to abuse women and girls . Jury member Cillian Crosson calls the series “impressive accountability journalism,” noting “Their reporting has already produced concrete results — Google revoked SSO for 23 sites and Meta removed thousands of ads promoting nudifying sites.” Rory White , of Canada’s National Observer , with additional contributions from Managing Editor David McKie for a three part investigative series, uncovering a group that used artificial intelligence to create persuasive climate disinformation targeting local politicians across Canada , exploring cross-governmental knowledge sharing as a solution and introducing a purpose-built tool that makes coordinated messaging detectable across over 500 local governments , which enabled a real-time intervention in Cochrane, Alberta, where councillors voted to remain in the program. Jury chair Nikita Roy calls the series “A strong solutions-oriented investigation that not only exposes but demonstrates a real-world intervention.” This award is supported by the AI Safety Foundation and by a generous gift from philanthropists Richard Wernham and Julia West. info@cjf-fjc.ca 77 Bloor St. West, Suite 600, Toronto, ON M5S 1M2 (437) 783-5826 Charitable Registration No. 132489212RR0001 ABOUT US Founded in 1990, The Canadian Journalism Foundation promotes, celebrates and facilitates excellence in journalism. The foundation runs a prestigious awards and fellowships program featuring an industry gala where news leaders… READ MORE Ⓒ2025 The Canadian Journalism Foundation. All Rights Reserved. English Français",
+        "structuredData": [],
         "tabularData": [],
         "resourceLinks": []
       },
       "recordDraft": {
-        "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
-        "org": "The Poynter Institute",
-        "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
-        "summary": "This five-week, hands-on seminar is for reporters and editors with ambition to do investigative journalism that functions as an important part of democracy.",
-        "type": "Training",
-        "scope": "journalists develop tangible, practical investigative skills they can bring back to their newsrooms",
+        "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
+        "org": null,
+        "title": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
+        "summary": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr.",
+        "type": "Award",
+        "scope": "Open to Canadian journalists or teams whose work is published on a national media platform",
         "themes": [
-          "Jornalismo investigativo",
           "Jornalismo"
         ],
-        "fit": 7,
+        "fit": 6,
         "deadline": "2027-01-22",
         "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
         "eligibility": "parcial",
         "status": "aberta",
-        "rules": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
-        "apply": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
+        "rules": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/",
+        "apply": "https://cjf-fjc.ca/cjf-award-categories/cjf-hinton-award-for-excellence-in-ai-safety-reporting/"
       },
-      "missingFields": [],
+      "missingFields": [
+        "org"
+      ],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     },
@@ -917,85 +1007,114 @@
     },
     {
       "schemaVersion": 1,
-      "id": "820af72891b3efaf82c93e7de37926f7a350afd9d6592f7f0faecf11f3b44a65",
+      "id": "a33697033ae9643a6f7481031dae4c025b32a349549d7894500254f0bc761d47",
       "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://fij.org/apply-for-a-grant/?utm_source=substack&utm_medium=email",
-        "discoveryUrl": "https://link.sbstck.com/redirect/48f2fcc8-dcc9-4086-91a1-7578cadd9ae2",
+        "url": "https://www.globalsouthopportunities.com/2026/12/02/journalism-10/",
+        "discoveryUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MM3hVeVFPRTJ4NlUxWTA3bXJpXzdLXzN0S2NPRFhSNFA4MHRveWduZnNzVWt5YzZ5SEwtUlRMOWVHSTBZdFJGa0NUMHdtQXIwZV9ja2Z3T3hBdFpPTDRZQ3BPUEdiaWEwVUZjbVJMc2ktWjJP",
         "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
+          "Targeted public web search — Global South Opportunities"
         ],
-        "pageTitle": "Apply for a Grant",
-        "checkedAt": "2026-12-16T05:03:53.235Z",
+        "pageTitle": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around the World are Welcome - Global South Opportunities",
+        "checkedAt": "2026-12-16T07:28:51.322Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
       "evidence": {
         "checks": {
           "callSignal": true,
-          "deadline": "2027-01-29",
+          "deadline": "2027-01-03",
           "eligibility": true,
           "rolling": false
         },
-        "sourceExcerpt": "Apply for a Grant - The Fund for Investigative Journalism 0 Archives December 2026 November 2026 October 2026 September 2026 August 2026 July 2026 June 2026 May 2026 March 2026 February 2026 January 2026 December 2025 November 2025 October 2025 September 2025 August 2025 July 2025 June 2025 May 2025 April 2025 March 2025 February 2025 January 2025 November 2024 October 2024 September 2024 August 2024 April 2024 March 2024 February 2024 January 2024 December 2023 November 2023 October 2023 September 2023 August 2023 July 2023 June 2023 May 2023 April 2023 March 2023 February 2023 January 2023 December 2022 November 2022 October 2022 August 2022 July 2022 June 2022 May 2022 April 2022 March 2022 February 2022 January 2022 December 2021 November 2021 October 2021 September 2021 August 2021 July 2021 June 2021 May 2021 April 2021 March 2021 February 2021 January 2021 December 2020 November 2020 October 2020 September 2020 August 2020 July 2020 June 2020 May 2020 April 2020 March 2020 February 2020 January 2020 December 2019 November 2019 October 2019 September 2019 August 2019 July 2019 June 2019 May 2019 April 2019 March 2019 February 2019 January 2019 December 2018 November 2018 October 2018 September 2018 August 2018 July 2018 June 2018 May 2018 April 2018 March 2018 February 2018 January 2018 December 2017 November 2017 October 2017 September 2017 August 2017 July 2017 June 2017 May 2017 April 2017 March 2017 February 2017 January 2017 December 2016 November 2016 October 2016 September 2016 August 2016 July 2016 June 2016 May 2016 April 2016 March 2016 February 2016 January 2016 December 2015 November 2015 September 2015 August 2015 July 2015 June 2015 May 2015 April 2015 March 2015 February 2015 January 2015 December 2014 October 2014 September 2014 August 2014 July 2014 June 2014 May 2014 April 2014 March 2014 February 2014 January 2014 December 2013 November 2013 October 2013 September 2013 August 2013 July 2013 June 2013 May 2013 April 2013 March 2013 February 2013 January 2013 December 2012 November 2012 October 2012 September 2012 August 2012 July 2012 June 2012 May 2012 April 2012 March 2012 February 2012 January 2012 December 2011 November 2011 October 2011 September 2011 August 2011 July 2011 June 2011 May 2011 April 2011 February 2011 January 2011 October 2010 September 2010 July 2010 May 2010 April 2010 Categories Board FIJ News General Grantees' Stories Impact Meta Log in Entries feed Comments feed WordPress.org The Fund for Investigative Journalism provides grants and other support for reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact. Freelance journalists, staff reporters and media outlets are eligible for grants, and their investigations can be for print, online or broadcast stories, books, documentaries or podcasts. We provide several types of grants: Regular grants : We review proposals three to four times a year for grants up to $10,000. The next deadline is Friday, January 29, 2027. Seed funding: We provide small grants, up to $2,500, for preliminary reporting that can lead to full investigations. These grants cover costs like open-records requests and initial reporting trips. The next deadline is Friday, January 29, 2027 . Follow-up grants : We accept proposals for timely follow-up coverage to original investigations that were produced with grants from the Fund. Grantees can apply for expedited review for follow-up grants up to $2,500. Regular grants for those who have previously received Seed funding: We review proposals for individuals who received Seed funding from FIJ for grants up to $10,000 on a rolling basis. Applicants receive a decision within about two to four weeks. Alicia Patterson Fellowships: Fellows will spend either six or 12 months traveling, researching, reporting and writing stories on specific topics that will be published in news outlets. Fellows are awarded $40,000 for a 12-month grant or $20,000 for a six-month grant. The next deadline is Thursday, October 1, 2026. Regular, Follow-up proposals, Seed funding, and Regular for previous Seed grantees are submitted through separate application forms . Alicia Patterson Fellowships are awarded annually. We do not accept resubmissions of proposals that we’ve declined previously, unless we specifically invite you to resubmit. We do not accept multiple proposals from the same applicant in one grant cycle, except in rare cases. To seek an exception to this guidelines, please email us at [email protected] . More information about our grants is below. Additional resources about applying for grants include: Frequently Asked Questions about applying for a grant. Watch previous webinars on how to best write a grant proposal for FIJ How to contact us to ask questions or get feedback General information about grants 2027 Grant Application Deadlines Regular and Seed Grants Winter: January 29 at 11:59 pm ET Spring: To be announced Summer: To be announced Timeline We review applications for regular grants three or four times a year. Applicants receive a decision about six weeks after the deadline. We review applications for seed funding (small grants for preliminary reporting) a couple of times a year. Grant Amounts The maximum grant is $10,000. Grants cover out-of-pocket expenses such as travel, document collection and equipment rental. Grants can also be used to cover reporting time. Reporters who have already published an investigation with a grant from the Fund can request up to $2,500 for timely follow-up coverage to the original story. Reporters who do not yet have a full investigative proposal, but need support to do initial reporting to develop a story, an apply for seed funding to help cover the expenses of preliminary reporting. These grants range from $1,000 to $2,500. Letter of Commitment For grants for full investigative proposals, the Fund requires applicants to obtain a “Letter of Commitment” from a news outlet agreeing to publish or air the story. The letter states that the news outlet intends to run the story, provided it meets the outlet’s expectations and standards. Proposals for seed funding do not require a Letter of Commitment, but applicants can share a letter of recommendation from an editor, mentor or professor if they choose to. The Letter of Commitment for full proposals should not be thought of as an unqualified pledge. If the work is not satisfactory, the news outlet cannot be expected to publish it. The Fund needs this commitment before we make a grant because we don’t have the capacity to help reporters place stories. The letter must be written on letterhead that includes contact information for the news outlet and the individual signing it. If you are book author applying for a grant, a signed book contract from a publisher serves as the commitment. If you are a documentary filmmaker, a letter of support from a distributor or broadcaster can serve as the commitment. Areas of Interest The Board of Directors looks for: stories that break new ground and expose wrongdoing, such as corruption, malfeasance, or misuse of power – in the public and private sectors. The Fund encourages proposals written for ethnic media and submitted by journalists of color. International Reporting Grants To be considered, foreign-based story proposals must have a very strong U.S. angle, involving American citizens, government or business. All stories must be published in English and have a media outlet in the United States. Budget Guidelines Your estimated budget should show the reporting expenses that would be covered by the grant. Grants are for the expenses of investigative reporting, such as records fees, travel, reporting time, equipment rentals, research, etc. Please use this format for your budget, and attach it in Word or PDF. Each cost item in your budget should have a detailed rationale explaining how you arrived at the estimate for that item. For example, reporting time should include the expected number of hours and an hourly rate of pay, and travel expenses should break down each planned trip, the purpose of the trip and the specific expenses for that trip. Resubmissions & Multiple Proposals We do not accept resubmissions of proposals that we’ve declined previously, unless we specifically invite you to resubmit. We do not accept multiple proposals from the same applicant in one grant cycle, except in rare cases. To seek an exception to this guidelines, please email us at [email protected] . Questions We welcome questions about the application process and requirements by email, [email protected] . Contact us before the application deadline and we will be happy to help. View our FAQ . Review Our staff screens proposals, and our Board of Directors reviews and votes on all eligible proposals. Disclaimer of Liability The Fund for Investigative Journalism’s role in assisting journalists is limited to making grants. The Fund assumes no liability for the legal and/or safety risks undertaken by journalists in the course of their reporting. Confidentiality All information contained in an application is held strictly confidential by the Fund’s board and staff, is shared with no one outside of the organization, and is used solely for the purpose of making a grant decision.",
+        "sourceExcerpt": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around the World are Welcome - Global South Opportunities Facebook X LinkedIn WhatsApp Telegram Share via Email Print Journalism students and early-career media professionals from around the world have an opportunity to participate in the 2027 FASPE Journalism Fellowship, an intensive, fully funded professional development programme taking place in Germany and Poland. Organized by Fellowships at Auschwitz for the Study of Professional Ethics (FASPE), the two-week fellowship explores journalism ethics, professional responsibility, ethical leadership and the influence of media in society. Through historical site visits, expert-led seminars and interdisciplinary discussions, participants will examine how journalists contributed to the promotion and implementation of Nazi policies between 1933 and 1945, and consider the ethical responsibilities of journalists in today’s media environment. Fully funded Worldwide eligibility Application deadline: January 3, 2027, at 11:59 PM Eastern Time. FASPE Journalism Fellowship 2027: Programme Overview Programme: FASPE Journalism Fellowship Organization: Fellowships at Auschwitz for the Study of Professional Ethics Location: Germany and Poland Duration: Two weeks Programme Dates: June 18 – July 2, 2027 Funding: Fully funded Eligible Applicants: Graduate students and early-career journalists Nationality: International applicants welcome Application Deadline: January 3, 2027 Expected Cohort: Approximately 13–16 journalism fellows The programme is designed for emerging journalism professionals who want to strengthen their ethical decision-making, professional leadership and understanding of the responsibilities associated with reporting and media influence. BE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE About the FASPE Journalism Fellowship FASPE uses historical examples to examine the ethical responsibilities of professionals in contemporary society. The Journalism Fellowship specifically examines the conduct and motivations of German and international journalists during the Nazi period, including how media professionals helped promote, justify or misrepresent Nazi policies. Participants use these historical lessons to explore present-day challenges facing journalism, including misinformation, political influence, technological developments and professional accountability. The fellowship is not simply a historical study programme. It is designed to encourage critical reflection on the decisions journalists make and their influence on public understanding. BE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE What Does the Fully Funded Fellowship Cover? 100% programme funding FASPE covers the programme costs and related travel expenses so that financial circumstances do not prevent selected candidates from participating. The funding includes: Return economy-class international airfare to Europe. Transportation for group activities in Germany and Poland. Accommodation throughout the programme. Group meals and pocket money for meals not provided. Admission fees for historical sites and programme activities. Educational materials and programme-related expenses. Importantly, international travel costs are also covered for fellows travelling to Berlin from outside the United States. Who Can Apply for the FASPE Journalism Fellowship 2027? The fellowship targets graduate students and early-career journalism professionals who meet one of the following eligibility categories: Graduate students with some journalism experience, including experience in a university newsroom, who intend to pursue journalism professionally. Applicants who have completed an undergraduate degree and are currently working as journalists. Applicants who have completed a graduate degree and are working as journalists. Candidates should generally have no more than 10 years of professional experience. Preference will be given to applicants whose journalistic work has been published or broadcast by a recognized news organization. BE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE Eligible Journalism Professionals The programme welcomes applicants working in different areas of journalism and storytelling, including: Reporters and investigative journalists. Newspaper and digital media journalists. Editors and news producers. Photojournalists. Documentary filmmakers. Multimedia journalists. Other professional storytellers. Applicants from different countries, religions, political backgrounds and socioeconomic circumstances are welcome. What Will Participants Learn? The fellowship combines historical learning with contemporary professional ethics. Participants will explore: 1. Journalism Ethics and Professional Responsibility Understanding how journalists can maintain independence, accuracy, integrity and accountability when reporting on sensitive issues. 2. Media, Politics and Accountability Examining the responsibilities of journalists when covering elections, political institutions, human rights violations and abuses of power. 3. Misinformation and Emerging Technologies Exploring how emerging technologies and misinformation affect journalism, media credibility and public trust. 4. Ethical Leadership Developing the ability to identify ethical challenges, make responsible professional decisions and influence positive changes within media institutions. Where Will the Fellowship Take Place? The 2027 Journalism Fellowship will take place from June 18 to July 2, 2027. Participants will travel through Germany and Poland, including: Berlin, Germany. Kraków, Poland. Oświęcim, Poland, home to the Auschwitz historical memorial site. Fellows will participate in daily seminars, guided historical visits and discussions with specialist faculty. Journalism fellows will also interact with participants from the FASPE Medical and Clergy and Religious Leaders programmes, creating opportunities for interdisciplinary learning. BE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE How to Apply for the FASPE Journalism Fellowship 2027 Interested applicants must complete the official online application process. The application process requires candidates to provide information about their academic background, journalism experience and professional interests. Applicants should prepare: An updated CV or résumé. Academic transcripts. Responses to the programme’s short essay questions. Details of academic and professional referees. Two recommendation letters submitted directly by the referees. Students are encouraged to obtain recommendations from faculty members who have taught them. Early-career professionals may also request recommendations from supervisors or employers. BE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE Important Application Dates Activity Date Application deadline January 3, 2027 Application closing time 11:59 PM ET Recommendation letter deadline January 10, 2027 Fellowship begins June 18, 2027 Fellowship ends July 2, 2027 Applicants should submit their applications before the January 3 deadline and ensure their referees submit recommendation letters by January 10. How to Apply: Official Application Links Interested graduate students and early-career journalists can access the application through the following official resources: VISIT OFFICIAL WEBSITE HERE For application enquiries, candidates can contact applications@faspe-ethics.org. Why Apply for the FASPE Journalism Fellowship? The FASPE Journalism Fellowship offers more than an international study experience. It provides emerging journalists with an opportunity to reflect on the ethical responsibilities of their profession while learning from history and engaging with international peers. For journalists interested in investigative reporting, media accountability, human rights journalism, political reporting and ethical leadership, the programme offers valuable professional development. Final reminder: Applications close on January 3, 2027, at 11:59 PM Eastern Time. Graduate students with journalism experience and early-career journalists worldwide are encouraged to review the eligibility requirements and apply. BE READY TO APPLY FOR FULLY FUNDED OPPORTUNITIES HERE For more opportunities such as these please follow us on Facebook , Instagram , Twitter , LinkedIn and WPChannel Disclaimer : Global South Opportunities (GSO) does not take ownership or credit for the opportunities shared on this platform. All opportunities are sourced from official announcements and external sources for informational purposes only. Applicants are encouraged to verify all details, deadlines, and eligibility requirements from the official source before applying. Opportunities may be updated or changed by the providing organisations. BE READY TO APPLY FOR MORE OPPORTUNITIES IN SOUTH AFRICA HERE GSO CHANNEL WHATSAPP HERE Tags FASPE Journalism Fellowship 2027 FASPE2026 fully funded fellowship Africa Fully Funded Fellowships 2027 Opportunities GSO Plug 2 Send an email 2 weeks ago 4 minutes read Facebook X LinkedIn WhatsApp Telegram Share via Email Print Share Facebook X LinkedIn WhatsApp Telegram Share via Email GSO Plug 2 How to Move to Germany in 2027 Without an Agent: 3 Legal Immigration Routes for International Applicants How to Move to Germany in 2027 Without an Agent: 3 Legal Immigration Routes for International Applicants Participate in the Cambridge Digital Minds Fellowship 2027: Earn £1,000 Weekly to Conduct AI Research at the University of Cambridge Participate in the Cambridge Digital Minds Fellowship 2027: Earn £1,000 Weekly to Conduct AI Research at the University of Cambridge Related Articles ISAIL Fellowship 2027 – Online AI Safety and Governance Fellowship for International Participants 2 hours ago Techstars Founder Catalyst Global Spring 2027: Applications Open for a Free 10-Week Virtual Startup Accelerator – No Fees 22 hours ago Harvard University Pre-Doctoral Fellowship 2027: $68,000 Annual Salary for International Research Applicants 23 hours ago Funded CeLM International Visiting Fellowship 2027–2028 at the University of Reading, UK: International Research Opportunity with Visa & Travel Support 23 hours ago Check Also Close fellowships Funded CeLM International Visiting Fellowship 2027–2028 at the University of Reading, UK: International Research Opportunity with Visa & Travel Support 23 hours ago . Enter your Email address Recent Posts University of Oxford Visiting Fellowship in AI Ethics 2027–2028 – Applications Now Open 34 minutes ago UNFPA Director, Programme Division Job 2026 in Nairobi, Kenya – D-2 Leadership Position 47 minutes ago Eindhoven University of Technology (TU/e) Announces 12 Job and PhD Opportunities in the Netherlands for 2026–2027 1 hour ago ISAIL Fellowship 2027 – Online AI Safety and Governance Fellowship for International Participants 2 hours ago ECFR Project Coordinator Job in Berlin, Germany 2026 – Earn €38,000–€44,000 Annually 2 hours ago By GSO Plug 2 Call for Applications: Ireland Emigrant Support Programme 2027/2028 22 hours ago Techstars Founder Catalyst Global Spring 2027: Applications Open for a Free 10-Week Virtual Startup Accelerator – No Fees 22 hours ago RACE.ED Stuart Hall Foundation Fellowship 2027–2028: £2,000 Monthly Bursary at the University of Edinburgh, UK 23 hours ago Harvard University Pre-Doctoral Fellowship 2027: $68,000 Annual Salary for International Research Applicants 23 hours ago ACMS Visiting Researchers, Students and Internship Opportunities 2027 at the University of the Witwatersrand, South Africa 23 hours ago All (8031) Categories Jobs 5,887 fellowships 3,268 Scholarships 1,755 Internships 1,405 Funding 1,075 GSO 172 Opinion Articles 14 Facebook X LinkedIn WhatsApp Telegram Viber Back to top button Close Search for: Facebook X LinkedIn YouTube Instagram Telegram TikTok WhatsApp Most Commented February 9, 2026 Understanding pathogen loads from food handlers’ speech: Implications for foodborne illness risks January 6, 2023 RELOCATE & WORK IN THE UK AS A HEALTHCARE ASSISTANT January 6, 2023 ATTENDING FUNDED INTERNATIONAL CONFERENCES IS A NECESSITY: HERE IS WHY February 12, 2023 FROM GOKWE TO OXFORD: THE STORY OF A GIRL WHO DARED TO DREAM February 20, 2023 Global South Indaba: Inviting Opinion Articles February 24, 2023 A DEDICATED LIFE OF GIVING BACK TO COMMUNITY: THE STIRRING STORY OF ERIC NGANG (UNIVERSITY OF BIRMINGHAM) Popular Posts fellowships University of Oxford Visiting Fellowship in AI Ethics 2027–2028 – Applications Now Open 34 minutes ago UNFPA Director, Programme Division Job 2026 in Nairobi, Kenya – D-2 Leadership Position 47 minutes ago Eindhoven University of Technology (TU/e) Announces 12 Job and PhD Opportunities in the Netherlands for 2026–2027 1 hour ago ISAIL Fellowship 2027 – Online AI Safety and Governance Fellowship for International Participants 2 hours ago ECFR Project Coordinator Job in Berlin, Germany 2026 – Earn €38,000–€44,000 Annually 2 hours ago Recent Close Search for Close Log In Forget? Remember me Log In",
         "structuredData": [
           {
+            "@type": [
+              "Person",
+              "Organization"
+            ],
+            "name": "Global South Opportunities"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://www.globalsouthopportunities.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-082755.png"
+          },
+          {
             "@type": "WebPage",
-            "name": "Apply for a Grant - The Fund for Investigative Journalism",
-            "description": "The Fund provides grants to reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact.",
-            "url": "https://fij.org/apply-for-a-grant/",
-            "datePublished": "2020-10-13T19:10:47+00:00",
-            "dateModified": "2026-10-02T17:25:55+00:00"
+            "name": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around the World are Welcome - Global South Opportunities",
+            "url": "https://www.globalsouthopportunities.com/2026/12/02/journalism-10/",
+            "datePublished": "2026-12-02T06:34:12+00:00",
+            "dateModified": "2026-12-02T06:34:16+00:00"
+          },
+          {
+            "@type": "Person",
+            "name": "GSO Plug 2",
+            "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
+          },
+          {
+            "@type": "BlogPosting",
+            "name": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around",
+            "description": "Journalism students and early-career media professionals from around the world have an opportunity to participate in the 2027 FASPE Journalism Fellowship, an",
+            "author": {
+              "name": "GSO Plug 2"
+            },
+            "datePublished": "2026-12-02T06:34:12+00:00",
+            "dateModified": "2026-12-02T06:34:16+00:00"
           },
           {
             "@type": "BreadcrumbList"
           },
           {
-            "@type": "WebSite",
-            "name": "The Fund for Investigative Journalism",
-            "description": "Supporting investigative reporting projects around the world",
-            "url": "https://fij.org/"
-          },
-          {
-            "@type": "Organization",
-            "name": "The Fund for Investigative Journalism",
-            "url": "https://fij.org/"
-          },
-          {
-            "@type": "Organization",
-            "url": "https://fij.org/"
-          },
-          {
-            "@type": "WebSite",
-            "name": "The Fund for Investigative Journalism",
-            "url": "https://fij.org/"
-          },
-          {
-            "@type": "ItemList"
+            "@type": "Article",
+            "name": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around the World are Welcome",
+            "description": "Journalism students and early-career media professionals from around the world have an opportunity to participate in the 2027 FASPE Journalism Fellowship, an intensive, fully funded professional devel",
+            "url": "https://www.globalsouthopportunities.com/2026/12/02/journalism-10/",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Global South Opportunities"
+            },
+            "author": {
+              "@type": "Person",
+              "name": "GSO Plug 2",
+              "url": "https://www.globalsouthopportunities.com/author/belindamudogmail-com/"
+            },
+            "datePublished": "2026-12-02T06:34:12+00:00",
+            "dateModified": "2026-12-02T06:34:16+00:00"
           }
         ],
-        "tabularData": [],
+        "tabularData": [
+          {
+            "rows": 6,
+            "columns": 2
+          }
+        ],
         "resourceLinks": []
       },
       "recordDraft": {
-        "id": "820af72891b3efaf82c93e7de37926f7a350afd9d6592f7f0faecf11f3b44a65",
-        "org": "The Fund for Investigative Journalism",
-        "title": "Apply for a Grant",
-        "summary": "The Fund provides grants to reporters to produce high-quality, unbiased, nonpartisan investigative stories that have an impact.",
-        "type": "Grant",
-        "scope": "journalists, staff reporters and media outlets are eligible for grants, and their investigations can be for print, online or broadcast stories, books, documentaries or podcasts",
+        "id": "a33697033ae9643a6f7481031dae4c025b32a349549d7894500254f0bc761d47",
+        "org": "Fellowships",
+        "title": "Apply for the Fully Funded FASPE Journalism Fellowship 2027 in Germany and Poland: Applicants from Around the World are Welcome - Global South Opportunities",
+        "summary": "Organized by Fellowships at Auschwitz for the Study of Professional Ethics (FASPE), the two-week fellowship explores journalism ethics, professional responsibility, ethical leadership and the influence of media in society. Through historical site visits, expert-led seminars and interdisciplinary discussions, participants will examine how journalists contributed to the promotion and implementation of Nazi policies between 1933 and 1945, and consider the ethical responsibilities of journalists in today’s media environment. Fully funded Worldwide eligibility Application deadline: January 3, 2027, at 11:59 PM Eastern Time.",
+        "type": "Fellowship",
+        "scope": "journalists can maintain independence, accuracy, integrity and accountability when reporting on sensitive issues",
         "themes": [
           "Jornalismo"
         ],
-        "fit": 7,
-        "deadline": "2027-01-29",
+        "fit": 6,
+        "deadline": "2027-01-03",
         "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
         "eligibility": "parcial",
         "status": "aberta",
-        "rules": "https://fij.org/apply-for-a-grant/?utm_source=substack&utm_medium=email",
-        "apply": "https://fij.org/apply-for-a-grant/?utm_source=substack&utm_medium=email"
+        "rules": "https://www.globalsouthopportunities.com/2026/12/02/journalism-10/",
+        "apply": "https://www.globalsouthopportunities.com/2026/12/02/journalism-10/"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
