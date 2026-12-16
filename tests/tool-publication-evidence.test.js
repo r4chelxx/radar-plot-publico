@@ -39,6 +39,10 @@ test('article structured data is recognized on an otherwise generic URL', () => 
   ), true);
 });
 
+test('a Datawrapper email edition is editorial content, even when it discusses data tools',()=>{
+ assert.equal(isEditorialPage({name:'Weekly Chart 465: AI is watching you',url:'https://email.datawrapper.de/r7a1k9i9k8/123/txt/',kind:'plataforma de análise de dados'},{}),true);
+});
+
 test('a Reuters Institute Digital News Report chapter cannot pass as a software tool', () => {
   const record = {
     name: 'From broadcast news to streaming and platforms',

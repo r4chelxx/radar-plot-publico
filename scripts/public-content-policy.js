@@ -7,6 +7,7 @@ const GENERIC_DATASET_LIMITATION = /A página consultada não detalha todas as l
 const TAG_DUMP = /(?:^|\.\s)(?:[A-Z][A-Z0-9-]{2,}\s+){3,}[A-Z][A-Z0-9-]{2,}(?:\.|$)/;
 const OPPORTUNITY_ROUNDUP = /\b(?:deadlines? approaching|upcoming deadlines?|opportunities? (?:this|of the) week|funding roundup|weekly opportunities)\b/i;
 const FAQ_PAGE_TITLE = /\b(?:faq|faqs|frequently asked questions)\b/i;
+const GENERIC_OPPORTUNITY_TITLE = /^(?:calendar|calend[áa]rio|scholarships|bolsas|apply for a grant|grant guidelines)$/i;
 const SEO_TITLE_STUFFING = /\b(?:applications? now open|apply now|worldwide\s*\(|earn\s*[£$]|stipend\s*\))/i;
 const SCRAPED_LIST_DUMP = /(?:\b(?:Jude Ogar|Facebook X LinkedIn|Close Menu Home|Skip to content)\b|\b(?:Africa, America, Asia, Australia and Oceania|Europe),?\s*(?:Awards?|Fellowships?|Grants?)\b)/i;
 const SOURCE_PLACEHOLDER = /(?:consulte a (?:chamada|p[aá]gina|fonte) oficial para (?:confirmar|verificar)|a chamada oficial informa|a p[aá]gina oficial detalha|a fonte consultada n[aã]o informa os requisitos)/i;
@@ -36,6 +37,13 @@ function publicContentIssues(category,record) {
     const title=String(record?.title||'').trim();
     if(OPPORTUNITY_ROUNDUP.test(title))issues.push('title: página de agregação/agenda não é uma chamada individual');
     if(FAQ_PAGE_TITLE.test(title))issues.push('title: página de perguntas frequentes não é uma chamada individual');
+    if(GENERIC_OPPORTUNITY_TITLE.test(title)||/\bQ&As? for prospective applicants\b/i.test(title))issues.push('title: página genérica não identifica uma chamada individual');
+    const source=String(record?.rules||'');
+    if(/\/calendar\/(?:list|category)\//i.test(source)||/\b(?:fellowship-qa|fellowship-q-and-a)\b/i.test(source))issues.push('rules: agenda ou perguntas frequentes não são uma chamada individual');
+    if(/\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\s+20\d{2}\b/i.test(title)&&record?.deadline){
+      const year=Number(title.match(/\b20\d{2}\b/)?.[0]);
+      if(year&&year<Number(String(record.deadline).slice(0,4)))issues.push('title: edição datada antes do prazo informado');
+    }
     if(title.length>150||SEO_TITLE_STUFFING.test(title)||/^grant details\s*:/i.test(title))issues.push('title: texto de SEO ou título copiado da fonte');
     if(RAW_INDICATOR_CODE.test(title))issues.push('title: código técnico da fonte precisa de nome editorial');
   }

@@ -1,15 +1,6 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
-  "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
-  "name": "Weekly Chart 465: AI is watching you",
-  "kind": "plataforma de análise de dados",
-  "url": "https://email.datawrapper.de/r7a1k9i9k8/3115739874649441916/g3i1/txt/",
-  "linkCheckedAt": "2026-12-16",
-  "linkCheckStatus": "ok",
-  "desc": "Weekly Chart 465: AI está assistindo você Ver no navegador Leia isso em nosso blog → Weekly Chart 465 AI está assistindo você: A disseminação global da vigilância Hey, eu sou Michelle, a curadora do Datawrapper semanal Data Vis Dispatch. Esta semana, fiz uma pausa das minhas tarefas habituais de recolher e encontrar dados interessantes para escrever o meu primeiro Quadro Semanal. (Verifique definitivamente a coleção desta semana de Lisa!) Há alguns meses, li que o Escritório Federal para a Proteção da Constituição da Alemanha tinha decidido largar Palantir, uma empresa americana de análise de dados e software de defesa, a partir de seus contratos federais de segurança. A Alemanha é apenas um dos muitos países que têm sido relatados como implementando várias tecnologias de vigilância alimentadas por IA para criar perfis de dados maciços usando inteligência artificial e análise preditiva . A vigilância em si não é nada de novo, mas a IA mudou sua escala . Onde a vigilância certa vez ocorreu manualmente, assistindo imagens da câmera ou passando por ela à mão, os sistemas de IA agora podem fazer isso automaticamente. Eles reconhecem rostos em multidões, analisam padrões de movimento e combinam dados de câmeras, telefones, mídias sociais e bases de dados governamentais em perfil detalhado"
-}, 
-{
   "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
   "name": "Percentage Change Calculator",
   "kind": "Calculadora de variação percentual",
@@ -17,8 +8,8 @@ window.RADAR_PARTS.tools=[
   "linkCheckedAt": "2026-12-14",
   "linkCheckStatus": "ok",
   "desc": "Use esta calculadora para calcular o aumento ou diminuição percentual de um número para outro."
-}, 
-  {
+},
+{
     "id": "8aaece56c1de7901d25dab4fc47811d5d72781b5583a646825dbbadce98f1280",
     "name": "Google Play Store Reviews Scraper — Apify",
     "kind": "Coleta de avaliações de aplicativos Android",
@@ -27,7 +18,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Actor da Apify que coleta avaliações públicas de aplicativos Android no Google Play e as exporta em formato estruturado para análise. A execução exige conta na plataforma; consulte a página do Actor para verificar preço, limites, campos disponíveis e condições vigentes antes da coleta."
   },
-  {
+{
     "id": "23c4fe9a48f1ee50b7e272e0a0105481b2783ae756cf85b9d5085c5aabc745c9",
     "name": "London Transport Data Platform",
     "kind": "getredportfolio/london-transport-data-platform",
@@ -36,7 +27,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Contribuir para o desenvolvimento do getredportfolio/london-transport-data-plataforma criando uma conta no GitHub. Limitações atuais e próximos passos Trata-se de uma plataforma de desenvolvimento e não de uma implantação de produção."
   },
-  {
+{
     "id": "76acf980447035042a56d31d1b9a927a251909d3db237863107ec77e91a22b2d",
     "name": "SpiderFoot.tools (serviço independente)",
     "kind": "Consultas OSINT no navegador",
@@ -45,7 +36,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Serviço independente para consultar sinais públicos relacionados a nomes de usuário, emails e endereços IP no navegador. Não é operado nem endossado pelo projeto SpiderFoot de código aberto; confira os resultados nas fontes originais."
   },
-  {
+{
     "id": "1a27bbb0ff89882ee5a3ee6a6203145428a1aeca77114790268e6959b3f02eb2",
     "name": "BikeNetKit",
     "kind": "software para análise de dados",
@@ -54,7 +45,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Ferramentas Python livres e de código aberto para projetar infraestrutura de bicicletas bem conectadas, com visualizações interativas para cidades em todo o mundo."
   },
-  {
+{
     "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
     "name": "DNSlytics",
     "kind": "Consulta de domínios e DNS",
@@ -63,7 +54,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Consulte informações atuais e históricas sobre domínios, endereços IP e provedores. O serviço oferece consultas abertas e recursos adicionais e API por assinatura."
   },
-  {
+{
     "id": "auto-1533fbcba72b54d5",
     "name": "MW Geofind — Channel Search",
     "kind": "Busca de vídeos georreferenciados",
@@ -72,7 +63,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Recebe links de canais, playlists ou vídeos do YouTube e mostra em um mapa os resultados que têm marcação geográfica. O mantenedor informa que a exportação foi removida."
   },
-  {
+{
     "id": "auto-7f7d6e8f4b9df18b",
     "name": "Datasette Charts",
     "kind": "Plugin de visualização para Datasette",
@@ -81,7 +72,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "desc": "Sugere gráficos para qualquer tabela de Datasette, visualização ou consulta SQL, e permite que você construa o seu próprio."
   },
-  {
+{
     "id": "a913b2409cc15a21f100bb0ae2743939dc92577e070fe0198d8f952f25ef69c5",
     "name": "spaCy · Industrial-strength Natural Language Processing in Python",
     "kind": "strength Natural Language Processing in Python",
@@ -90,7 +81,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-08",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-200093c156771796",
     "name": "TouchDesigner",
     "kind": "visualização de dados",
@@ -99,7 +90,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-05",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-53f6a5ac478d71b1",
     "name": "Datylon",
     "kind": "visualização de dados",
@@ -108,7 +99,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-05",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-26bf7fe0b4f71e85",
     "name": "ClimateSET",
     "kind": "mapeamento e cartografia",
@@ -117,7 +108,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "c78ee8457c1f44c6b9d119ab136af1f4e1fb9e07f9067834d8370af8ff2c3b9e",
     "name": "FaceSeek",
     "kind": "Pesquisa reversa de imagens",
@@ -126,7 +117,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-e277ea3c0af04e5d",
     "name": "Reverse Image Search",
     "kind": "Pesquisa reversa de imagens",
@@ -135,7 +126,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "1d3a4f475ff98df12cbe47c2a314ee3460ad77f8b3a5744ceb3cc4c8f8510584",
     "name": "Archivarix Retrace",
     "kind": "Pesquisa reversa de imagens",
@@ -144,7 +135,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-shademap",
     "name": "Shademap",
     "kind": "Plataformas de investigação",
@@ -155,7 +146,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-crt-sh",
     "name": "crt.sh",
     "kind": "Busca e análise de infraestrutura digital",
@@ -166,7 +157,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "network"
   },
-  {
+{
     "id": "osint-vault-certificate-transparency-apis",
     "name": "Certificate Transparency Apis",
     "kind": "Busca e análise de infraestrutura digital",
@@ -177,7 +168,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-ripestat",
     "name": "Ripestat",
     "kind": "Busca e análise de infraestrutura digital",
@@ -188,7 +179,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-hurricane-electric-bgp-toolkit",
     "name": "Hurricane Electric Bgp Toolkit",
     "kind": "Busca e análise de infraestrutura digital",
@@ -199,7 +190,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-wayback-machine",
     "name": "Wayback Machine",
     "kind": "Busca e análise de infraestrutura digital",
@@ -210,7 +201,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-tor-archive",
     "name": "Tor Archive",
     "kind": "Busca e análise de infraestrutura digital",
@@ -221,7 +212,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-shodan",
     "name": "Shodan",
     "kind": "Busca e análise de infraestrutura digital",
@@ -232,7 +223,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-builtwith",
     "name": "Builtwith",
     "kind": "Busca e análise de infraestrutura digital",
@@ -243,7 +234,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-leakix",
     "name": "Leakix",
     "kind": "Busca e análise de infraestrutura digital",
@@ -254,7 +245,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-dnsdumpster",
     "name": "Dnsdumpster",
     "kind": "Busca e análise de infraestrutura digital",
@@ -265,7 +256,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-securitytrails",
     "name": "Securitytrails",
     "kind": "Busca e análise de infraestrutura digital",
@@ -276,7 +267,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-censys-search",
     "name": "Censys Search",
     "kind": "Busca e análise de infraestrutura digital",
@@ -287,7 +278,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-netlas",
     "name": "Netlas",
     "kind": "Busca e análise de infraestrutura digital",
@@ -298,7 +289,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-domaintools-whois",
     "name": "Domaintools Whois",
     "kind": "Busca e análise de infraestrutura digital",
@@ -309,7 +300,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-viewdns",
     "name": "Viewdns",
     "kind": "Busca e análise de infraestrutura digital",
@@ -320,7 +311,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-ipinfo",
     "name": "Ipinfo",
     "kind": "Busca e análise de infraestrutura digital",
@@ -331,7 +322,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-pulsedive",
     "name": "Pulsedive",
     "kind": "Busca e análise de infraestrutura digital",
@@ -342,7 +333,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-onyphe",
     "name": "Onyphe",
     "kind": "Busca e análise de infraestrutura digital",
@@ -353,7 +344,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-fofa",
     "name": "Fofa",
     "kind": "Busca e análise de infraestrutura digital",
@@ -364,7 +355,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-heyutils-dns-lookup",
     "name": "Heyutils Dns Lookup",
     "kind": "Busca e análise de infraestrutura digital",
@@ -375,7 +366,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-apify",
     "name": "Apify",
     "kind": "Busca e análise de infraestrutura digital",
@@ -386,7 +377,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-domain-dossier",
     "name": "Domain Dossier",
     "kind": "Busca e análise de infraestrutura digital",
@@ -397,7 +388,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-dnslytics",
     "name": "Dnslytics",
     "kind": "Busca e análise de infraestrutura digital",
@@ -408,7 +399,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-spyonweb",
     "name": "Spyonweb",
     "kind": "Busca e análise de infraestrutura digital",
@@ -419,7 +410,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-visualping",
     "name": "Visualping",
     "kind": "Busca e análise de infraestrutura digital",
@@ -430,7 +421,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-pentest-tools-subdomain-finder",
     "name": "Pentest Tools Subdomain Finder",
     "kind": "Busca e análise de infraestrutura digital",
@@ -441,7 +432,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-virustotal",
     "name": "Virustotal",
     "kind": "Busca e análise de infraestrutura digital",
@@ -452,7 +443,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-usersearch-io",
     "name": "Usersearch.Io",
     "kind": "Pesquisa de identificadores públicos",
@@ -463,7 +454,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-namechk",
     "name": "Namechk",
     "kind": "Pesquisa de identificadores públicos",
@@ -474,7 +465,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-instant-username-search",
     "name": "Instant Username Search",
     "kind": "Pesquisa de identificadores públicos",
@@ -485,7 +476,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-sherlock-project",
     "name": "Sherlock Project",
     "kind": "Pesquisa de identificadores públicos",
@@ -496,7 +487,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-namecheckup",
     "name": "Namecheckup",
     "kind": "Pesquisa de identificadores públicos",
@@ -507,7 +498,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-blackbird",
     "name": "Blackbird",
     "kind": "Pesquisa de identificadores públicos",
@@ -518,7 +509,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-nexfil",
     "name": "Nexfil",
     "kind": "Pesquisa de identificadores públicos",
@@ -529,7 +520,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-socialscan",
     "name": "Socialscan",
     "kind": "Pesquisa de identificadores públicos",
@@ -540,7 +531,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-hunter-io",
     "name": "Hunter.Io",
     "kind": "Investigação de e-mail e telefone",
@@ -551,7 +542,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-phoneinfoga",
     "name": "Phoneinfoga",
     "kind": "Investigação de e-mail e telefone",
@@ -562,7 +553,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-mxtoolbox",
     "name": "Mxtoolbox",
     "kind": "Investigação de e-mail e telefone",
@@ -573,7 +564,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-ignorant",
     "name": "Ignorant",
     "kind": "Investigação de e-mail e telefone",
@@ -584,7 +575,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-inteltechniques-phone-tools",
     "name": "Inteltechniques Phone Tools",
     "kind": "Investigação de e-mail e telefone",
@@ -595,7 +586,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-numverify",
     "name": "Numverify",
     "kind": "Investigação de e-mail e telefone",
@@ -606,7 +597,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-ghunt",
     "name": "Ghunt",
     "kind": "Investigação de e-mail e telefone",
@@ -617,7 +608,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-abuse-ch-malwarebazaar",
     "name": "Abuse.Ch Malwarebazaar",
     "kind": "Inteligência de ameaças",
@@ -628,7 +619,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-abuse-ch-urlhaus",
     "name": "Abuse.Ch Urlhaus",
     "kind": "Inteligência de ameaças",
@@ -639,7 +630,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-misp-threat-sharing-project",
     "name": "Misp Threat Sharing Project",
     "kind": "Inteligência de ameaças",
@@ -650,7 +641,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-hudson-rock-free-cybercrime",
     "name": "Hudson Rock Free Cybercrime",
     "kind": "Inteligência de ameaças",
@@ -661,7 +652,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-abuseipdb",
     "name": "Abuseipdb",
     "kind": "Inteligência de ameaças",
@@ -672,7 +663,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-urlscan-io",
     "name": "Urlscan.Io",
     "kind": "Inteligência de ameaças",
@@ -683,7 +674,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-greynoise",
     "name": "Greynoise",
     "kind": "Inteligência de ameaças",
@@ -694,7 +685,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-have-i-been-pwned",
     "name": "Have I Been Pwned",
     "kind": "Inteligência de ameaças",
@@ -705,7 +696,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-theharvester",
     "name": "Theharvester",
     "kind": "Ferramenta OSINT de linha de comando",
@@ -716,7 +707,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-holehe",
     "name": "Holehe",
     "kind": "Ferramenta OSINT de linha de comando",
@@ -727,7 +718,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-gitcolombo",
     "name": "Gitcolombo",
     "kind": "Ferramenta OSINT de linha de comando",
@@ -738,7 +729,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-grep-app",
     "name": "Grep.App",
     "kind": "Ferramenta OSINT de linha de comando",
@@ -749,7 +740,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-social-searcher",
     "name": "Social Searcher",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -760,7 +751,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-igdatahub",
     "name": "Igdatahub",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -771,7 +762,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-invid",
     "name": "InVID-WeVerify Verification Plugin",
     "kind": "pesquisa e verificação em redes sociais",
@@ -782,7 +773,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-mapillary",
     "name": "Mapillary",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -793,7 +784,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-telepathy",
     "name": "Telepathy",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -804,7 +795,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-who-posted-what",
     "name": "Who Posted What",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -815,7 +806,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-inteltechniques-linkedin-search",
     "name": "Inteltechniques Linkedin Search",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -826,7 +817,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-fotoforensics",
     "name": "Fotoforensics",
     "kind": "Pesquisa e verificação em redes sociais",
@@ -837,7 +828,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-forensically-29a-ch",
     "name": "Forensically (29A.Ch)",
     "kind": "Verificação de imagem e metadados",
@@ -848,7 +839,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-exif-tools",
     "name": "Exif.Tools",
     "kind": "Verificação de imagem e metadados",
@@ -859,7 +850,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-metadata2go",
     "name": "Metadata2Go",
     "kind": "Verificação de imagem e metadados",
@@ -870,7 +861,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-jimpl",
     "name": "Jimpl",
     "kind": "Verificação de imagem e metadados",
@@ -881,7 +872,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-metadata-remover-ai",
     "name": "Metadata Remover Ai",
     "kind": "Verificação de imagem e metadados",
@@ -892,7 +883,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-tineye",
     "name": "Tineye",
     "kind": "Verificação de imagem e metadados",
@@ -903,7 +894,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-ubikron",
     "name": "Ubikron",
     "kind": "Verificação de imagem e metadados",
@@ -914,7 +905,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-spiderfoot",
     "name": "Spiderfoot",
     "kind": "Verificação de imagem e metadados",
@@ -925,7 +916,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-maltego",
     "name": "Maltego",
     "kind": "Análise investigativa e extensão",
@@ -936,7 +927,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-recon-ng",
     "name": "Recon-Ng",
     "kind": "Análise investigativa e extensão",
@@ -947,7 +938,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-sentinel-hub",
     "name": "Copernicus Browser (antigo Sentinel Hub Playground)",
     "kind": "sensoriamento remoto e análise geoespacial de imagens de satélite",
@@ -958,7 +949,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-03",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-privacytools-io",
     "name": "Privacytools.Io",
     "kind": "Análise investigativa e extensão",
@@ -969,7 +960,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-neat-labs",
     "name": "Neat Labs",
     "kind": "Análise investigativa e extensão",
@@ -980,7 +971,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-refloow-geo-forensics",
     "name": "Refloow Geo Forensics",
     "kind": "Análise investigativa e extensão",
@@ -991,7 +982,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-frametra",
     "name": "Frametra",
     "kind": "Análise investigativa e extensão",
@@ -1002,7 +993,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-reveye-reverse-image-search",
     "name": "Reveye Reverse Image Search",
     "kind": "Análise investigativa e extensão",
@@ -1013,7 +1004,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-singlefile",
     "name": "Singlefile",
     "kind": "Análise investigativa e extensão",
@@ -1024,7 +1015,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-osint-framework",
     "name": "Osint Framework",
     "kind": "Diretório estruturado de recursos OSINT",
@@ -1035,7 +1026,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-clockedf12",
     "name": "Clockedf12",
     "kind": "Extensão para Chrome",
@@ -1046,7 +1037,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-omerta",
     "name": "Omertà",
     "kind": "Plataforma de investigação",
@@ -1057,7 +1048,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-telltale",
     "name": "Telltale",
     "kind": "Análise de texto",
@@ -1068,7 +1059,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-multi-search-launcher",
     "name": "Multi-Search Launcher",
     "kind": "Pesquisa multiplataforma",
@@ -1079,7 +1070,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-google-dork-generator",
     "name": "Google Dork Generator",
     "kind": "Construtor de consultas",
@@ -1090,7 +1081,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "osint-vault-report-composer",
     "name": "Report Composer",
     "kind": "Produção de relatórios",
@@ -1101,7 +1092,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-bookmarklet-library",
     "name": "Bookmarklet Library",
     "kind": "Biblioteca de scripts",
@@ -1112,7 +1103,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osint-vault-notes-organizer",
     "name": "Notes Organizer",
     "kind": "Organização de notas",
@@ -1123,7 +1114,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "manual-20261120-pesquisa-diario-oficial-uniao",
     "name": "Pesquisa no Diário Oficial da União",
     "kind": "Busca documental oficial",
@@ -1133,7 +1124,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "server"
   },
-  {
+{
     "id": "auto-66644b564251d5a6",
     "name": "Fact Check Explorer",
     "kind": "ferramenta de verificação de fatos",
@@ -1142,7 +1133,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-cf35ab1a6098d860",
     "name": "earthkit",
     "kind": "Bibliotecas para dados climáticos",
@@ -1151,7 +1142,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "govteca-busca-lai",
     "name": "Busca LAI",
     "kind": "Busca de pedidos de acesso à informação",
@@ -1162,7 +1153,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "govteca-e-cidadania-senado-federal",
     "name": "e-Cidadania (Senado Federal)",
     "kind": "Participação e consulta legislativa",
@@ -1173,7 +1164,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "govteca-olho-vivo-sptrans",
     "name": "Olho Vivo SPTrans",
     "kind": "Consulta de transporte público em tempo real",
@@ -1184,7 +1175,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "govteca-participacao-assembleia-legislativa-de-minas-gerais",
     "name": "Participação (Assembleia Legislativa de Minas Gerais)",
     "kind": "Participação legislativa",
@@ -1195,7 +1186,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "govteca-pesquisa-de-propostas-legislativas-camara-dos-deputados",
     "name": "Pesquisa de Propostas Legislativas (Câmara dos Deputados)",
     "kind": "Pesquisa legislativa",
@@ -1206,7 +1197,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "govteca-poa-transporte",
     "name": "POA Transporte",
     "kind": "Consulta de itinerários de transporte público",
@@ -1217,7 +1208,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "guaraci-orquestrador-dados-publicos",
     "name": "Guaraci",
     "kind": "Coleta e conversão de dados públicos",
@@ -1228,7 +1219,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "be9e40b9672b7d79a68ce0c91d7c97b541c7e742d6681c8ed5f43e55e2401e5b",
     "name": "Three.js",
     "kind": "Biblioteca JavaScript para visualização 3D",
@@ -1237,7 +1228,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "c2ee2f71ce77c43a7a985d95d7cbaa66f179f6fdbc4424ac9f4d85441953b2a8",
     "name": "Layer Cake",
     "kind": "Framework de gráficos e visualização",
@@ -1246,7 +1237,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "d1d9f0e8c01b765eace5a461bb293de7d52b785ffc9cc6df2a3b0a40b3bde74f",
     "name": "Selenium",
     "kind": "Automação de navegador",
@@ -1255,7 +1246,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "fb1f5945b6820ed90263a3164b11222cb5cbbd33823865ccd8e85e23468238a1",
     "name": "MuckRock",
     "kind": "Gestão de pedidos de acesso à informação",
@@ -1264,7 +1255,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "c6759019fe5266bd71d3bafd3ed26a4886df16ed8d2af2cf05be2aab0fdbd3e4",
     "name": "Buttondown",
     "kind": "Publicação de newsletters",
@@ -1273,7 +1264,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-ce5d51ff262e14cd",
     "name": "Beautiful Soup",
     "kind": "biblioteca de software",
@@ -1283,7 +1274,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "68fedf64924894e13bb99abb21c12be64ecfb0387bc39c7acd2c64cd5949932f",
     "name": "Figma",
     "kind": "Design e prototipação colaborativa",
@@ -1292,7 +1283,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "auto-393eaada993d30d1",
     "name": "datasette-enrichments",
     "kind": "plugin de dados",
@@ -1302,7 +1293,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "733c36409f57a6d64b4eb49ac945a060082aa3ebc58f68ebc56d21824af048b3",
     "name": "fedmatch",
     "kind": "record linkage e correspondência de dados",
@@ -1311,7 +1302,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "87d587fb19392bb7866daeeb6b83219beda45f46b058d876c647f27e3e0253d4",
     "name": "Python Record Linkage Toolkit",
     "kind": "record linkage e correspondência de dados",
@@ -1320,7 +1311,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "483c5944a10521dde5f808f0c5a7f8905fcf5f0d7041f337d200f27096fecbc5",
     "name": "Omni",
     "kind": "Plataforma de análise de dados",
@@ -1329,7 +1320,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "78b7a11294f5e332bf8ed33d08a8d7151c67f4de4588753cb629a48375d6c337",
     "name": "TabulaPDF",
     "kind": "Extração de tabelas de PDF com R",
@@ -1338,7 +1329,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7",
     "name": "Data Analysis Expressions (DAX) Reference",
     "kind": "Referência de linguagem para análise de dados",
@@ -1347,7 +1338,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "dcfa0487c540be0e50474bdc6332858180f97a84e0b91c826ac43f897db13474",
     "name": "Cube",
     "kind": "Plataforma de análise de dados",
@@ -1356,7 +1347,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "6d84c860baa5311d1e0fcec13e539b428a8d37d4c97126c53e09639eb31e9621",
     "name": "Maigret",
     "kind": "Pesquisa de nomes de usuário",
@@ -1365,7 +1356,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "9f08b5a99c6c9f62c7b1c97611500f5db6b140a14c8c8c4a5b34b00faaad2427",
     "name": "Tableau",
     "kind": "plataforma de análise de dados",
@@ -1374,7 +1365,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "a6943fe0aa51788e6f02a85895ba465cd40dfb9c7cc5462996acf7e81b148ff2",
     "name": "Vega",
     "kind": "visualização de dados",
@@ -1383,7 +1374,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bf0f70ab6377c8041e340bdf48e30a2e326e89cb07d78998b89ba0c7ee5fb0be",
     "name": "Sigma",
     "kind": "Plataforma de análise de dados",
@@ -1392,7 +1383,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "cbcf1207daf6bdd681a32b245a2509a15e85242808741c346412f447100b05fa",
     "name": "Microsoft Power BI",
     "kind": "plataforma de visualização e análise de dados",
@@ -1401,7 +1392,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "d2f8e4e03f7039542269c22b68eb5b54fa341006c9685b6af22fd3ae39598778",
     "name": "Plotly para Python",
     "kind": "biblioteca Python de visualização de dados",
@@ -1410,7 +1401,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "9074bd0330d7cf1e7b676cd5fa22eacf03a786e13009162ac6f99e121dca4cf6",
     "name": "Quanteda",
     "kind": "pacote R",
@@ -1419,7 +1410,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "3a612d3b0026605c96abe95b17102fd7ec515303f91661745ecd97a722bed17a",
     "name": "Python",
     "kind": "linguagem de programação",
@@ -1428,7 +1419,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "5c1be986e488cd7da4221e6f239cdd4b9259d573f9151cf5b6d1b348b06b2dbe",
     "name": "R",
     "kind": "computação estatística e análise de dados",
@@ -1437,7 +1428,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "80b3a36bc32b874256e675493db452de9c5e04cb25b98648d340a315a67a3fbd",
     "name": "Zebra BI",
     "kind": "plataforma de análise de dados",
@@ -1446,7 +1437,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "8c69a7bafba7ddd1615d7cb77a6d643e3f283bf08d2bf8f6f74bb96e26642a66",
     "name": "pandas",
     "kind": "Biblioteca Python para análise de dados",
@@ -1455,7 +1446,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "8ccdce543913e2af137941b13f03b4f34e9a544dfc8befeff78dafc28b85ebf5",
     "name": "Power BI Theme Generator",
     "kind": "Design de temas para Power BI",
@@ -1464,7 +1455,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "samgeo-geospatial-image-segmentation",
     "name": "SamGeo — segmentação de imagens geoespaciais com IA",
     "kind": "biblioteca Python aberta para análise de imagens e sensoriamento remoto",
@@ -1474,7 +1465,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "hot-tasking-manager-humanitarian-mapping",
     "name": "HOT Tasking Manager — mapeamento humanitário colaborativo",
     "kind": "plataforma web aberta de coordenação e validação de mapeamento OpenStreetMap",
@@ -1484,7 +1475,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "d3js-interactive-data-visualization",
     "name": "D3.js — visualização de dados interativa",
     "kind": "biblioteca JavaScript para visualizações e narrativas interativas",
@@ -1494,7 +1485,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "google-data-studio-dashboards",
     "name": "Google Data Studio (Looker Studio) — dashboards e relatórios",
     "kind": "painéis interativos, conectores e visualização sem programação",
@@ -1504,7 +1495,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "mapbox-interactive-maps",
     "name": "Mapbox — mapas interativos e cartografia web",
     "kind": "plataforma de mapas, estilos e APIs geoespaciais",
@@ -1514,7 +1505,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "deck-gl-geospatial-visualization",
     "name": "deck.gl — visualização geoespacial em grande escala",
     "kind": "visualização geoespacial interativa com WebGL/WebGPU",
@@ -1524,7 +1515,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "scikit-learn-python-machine-learning",
     "name": "scikit-learn — aprendizado de máquina em Python",
     "kind": "análise preditiva, classificação, regressão e agrupamento",
@@ -1534,7 +1525,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "p5js-creative-coding",
     "name": "p5.js — programação criativa e narrativas interativas",
     "kind": "gráficos generativos, animação e narrativas visuais web",
@@ -1544,7 +1535,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "pondpilot-duckdb-browser-sql",
     "name": "PondPilot — exploração SQL de dados no navegador",
     "kind": "análise de dados tabulares, SQL e DuckDB-WASM",
@@ -1554,7 +1545,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "osomenet-social-diffusion",
     "name": "OSoMeNet — redes de difusão em mídias sociais",
     "kind": "análise de redes e circulação de informação pública",
@@ -1564,7 +1555,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "reactable-r-interactive-tables",
     "name": "reactable — tabelas interativas em R",
     "kind": "tabelas interativas, visualização e publicação de dados",
@@ -1574,7 +1565,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "saucenao-reverse-image-search",
     "name": "SauceNAO — busca reversa especializada de imagens",
     "kind": "busca reversa e rastreamento de origem de imagens",
@@ -1584,7 +1575,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "chartist-responsive-svg-charts",
     "name": "Chartist — gráficos SVG responsivos em JavaScript",
     "kind": "gráficos responsivos e visualização web em SVG",
@@ -1594,7 +1585,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "rustgis-opengeos",
     "name": "RustGIS — SIG livre para desktop e navegador",
     "kind": "sistema de informação geográfica e análise espacial",
@@ -1604,7 +1595,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "vega-lite-visualization-grammar",
     "name": "Vega-Lite — gramática declarativa de visualização",
     "kind": "visualização interativa de dados e gráficos declarativos",
@@ -1614,7 +1605,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "inkscape-svg-editor",
     "name": "Inkscape — editor vetorial SVG livre",
     "kind": "edição de gráficos vetoriais e acabamento de visualizações",
@@ -1624,7 +1615,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "google-earth-engine",
     "name": "Google Earth Engine — análise geoespacial em nuvem",
     "kind": "sensoriamento remoto e análise geoespacial de imagens de satélite",
@@ -1634,7 +1625,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "folium-python-leaflet-maps",
     "name": "Folium — mapas interativos em Python",
     "kind": "cartografia interativa e visualização geoespacial em Python",
@@ -1644,7 +1635,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "crawlback-common-crawl",
     "name": "Crawlback — busca em páginas arquivadas do Common Crawl",
     "kind": "investigação digital e recuperação de versões arquivadas de páginas",
@@ -1657,7 +1648,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "okbr-querido-diario-tecnologias-educacao",
     "name": "Querido Diário — Tecnologias na Educação",
     "kind": "busca em diários oficiais e monitoramento de contratações educacionais",
@@ -1670,7 +1661,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "playwright-browser-automation",
     "name": "Playwright — automação e testes de navegadores",
     "kind": "automação de navegador, testes de interface e coleta web",
@@ -1683,7 +1674,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "tableau-public",
     "name": "Tableau Public",
     "kind": "visualização interativa e portfólio público de dados",
@@ -1696,7 +1687,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "canva-charts",
     "name": "Canva — gráficos e visualização",
     "kind": "produção visual com gráficos e importação de planilhas",
@@ -1709,7 +1700,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "openlayers",
     "name": "OpenLayers",
     "kind": "biblioteca JavaScript aberta para mapas web",
@@ -1722,7 +1713,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "stac-specification",
     "name": "STAC — SpatioTemporal Asset Catalog",
     "kind": "especificação e ecossistema para catálogos geoespaciais",
@@ -1735,7 +1726,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "camelot-pdf-tables",
     "name": "Camelot — extração de tabelas de PDF",
     "kind": "extração programática de tabelas em PDF",
@@ -1748,7 +1739,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "observable-framework",
     "name": "Observable Framework",
     "kind": "publicação de aplicações, painéis e reportagens de dados",
@@ -1761,7 +1752,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "postgis",
     "name": "PostGIS",
     "kind": "banco de dados e análise geoespacial",
@@ -1774,7 +1765,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "whitebox-geospatial-tools",
     "name": "Whitebox — ferramentas geoespaciais",
     "kind": "análise de terreno, hidrologia, LiDAR e sensoriamento remoto",
@@ -1787,7 +1778,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "tmap-r",
     "name": "tmap — mapas temáticos em R",
     "kind": "cartografia temática estática e interativa",
@@ -1800,7 +1791,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "flourish",
     "name": "Flourish",
     "kind": "gráficos, mapas e narrativas interativas sem programação",
@@ -1810,7 +1801,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "kepler-gl",
     "name": "kepler.gl",
     "kind": "exploração visual de dados geoespaciais",
@@ -1820,7 +1811,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "leaflet",
     "name": "Leaflet",
     "kind": "biblioteca JavaScript para mapas interativos",
@@ -1830,7 +1821,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "h3-geospatial-index",
     "name": "H3 — índice geoespacial hierárquico",
     "kind": "indexação e agregação geoespacial",
@@ -1840,7 +1831,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "rawgraphs",
     "name": "RAWGraphs",
     "kind": "visualização de dados e exportação vetorial",
@@ -1850,7 +1841,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "rji-chalkbeat-source-auditing-tool",
     "name": "RJI + Chalkbeat — Source Auditing Tool",
     "kind": "auditoria de diversidade de fontes jornalísticas",
@@ -1860,7 +1851,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "quiteria-ia-feminista-azmina",
     "name": "QuitérIA — IA feminista de monitoramento legislativo",
     "kind": "monitoramento legislativo e análise de projetos de lei",
@@ -1870,7 +1861,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "arctic-shift-reddit-archive",
     "name": "Arctic Shift — arquivo e API do Reddit",
     "kind": "pesquisa histórica de publicações e comentários do Reddit",
@@ -1880,7 +1871,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "web-archive-viewer",
     "name": "Web Archive Viewer",
     "kind": "extensão de navegador para consultar arquivos históricos da web",
@@ -1890,7 +1881,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "dochush-pdf-redaction-checker",
     "name": "DocHush — PDF Redaction Checker",
     "kind": "verificação local de riscos de vazamento em PDFs com tarjas",
@@ -1900,7 +1891,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "pangram-ai-detector",
     "name": "Pangram — detector de texto gerado por IA",
     "kind": "triagem probabilística de possível autoria por inteligência artificial",
@@ -1913,7 +1904,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "indicator-osint-navigator",
     "name": "Indicator — OSINT Navigator",
     "kind": "busca e recomendação de ferramentas de investigação em fontes abertas",
@@ -1927,7 +1918,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "normal-tools",
     "name": "Normal Tools",
     "kind": "coleção de utilitários locais para texto, dados, arquivos e desenvolvimento",
@@ -1940,7 +1931,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bellingcat-wildfire-damage-guide",
     "name": "Bellingcat — guia para investigar danos de incêndios florestais",
     "kind": "guia prático de investigação ambiental com imagens de satélite e SIG",
@@ -1953,7 +1944,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "knight-lab-timelinejs",
     "name": "Knight Lab — TimelineJS",
     "kind": "linha do tempo interativa e narrativa visual",
@@ -1962,7 +1953,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "indicator-guides",
     "name": "Indicator Guides",
     "kind": "acervo de guias práticos de OSINT e investigação digital",
@@ -1973,7 +1964,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "flowsint-osint-graph",
     "name": "Flowsint — investigação OSINT em grafos",
     "kind": "investigação OSINT e análise visual de relações",
@@ -1983,7 +1974,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bellingcat-auto-archiver",
     "name": "Bellingcat — Auto Archiver",
     "kind": "preservação automatizada de evidências digitais",
@@ -1996,7 +1987,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bellingcat-turnstone",
     "name": "Bellingcat — Turnstone",
     "kind": "análise espacial e histórica de rastreamento aéreo (ADS-B)",
@@ -2009,7 +2000,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "abraji-cruzagrafos",
     "name": "Abraji — CruzaGrafos",
     "kind": "investigação de redes e cruzamento de dados públicos",
@@ -2022,7 +2013,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "who-heat-health-equity-assessment-toolkit",
     "name": "WHO — Health Equity Assessment Toolkit (HEAT e HEAT Plus)",
     "kind": "análise e visualização de desigualdades em saúde",
@@ -2035,7 +2026,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "gijn-investigative-impact",
     "name": "GIJN — Investigative Impact",
     "kind": "guia e acervo de planejamento e avaliação de impacto jornalístico",
@@ -2048,7 +2039,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "terrabrasilis-sala-situacao-municipal",
     "name": "TerraBrasilis — Sala de Situação Municipal",
     "kind": "painel territorial de desmatamento, degradação, mineração e fogo",
@@ -2061,7 +2052,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "yt-dlp",
     "name": "yt-dlp",
     "kind": "coleta e preservação de áudio e vídeo online por linha de comando",
@@ -2070,7 +2061,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "caixa-ferramentas-jornalismo-dados",
     "name": "Caixa de Ferramentas do Jornalismo de Dados",
     "kind": "catálogo colaborativo de ferramentas para jornalismo de dados",
@@ -2084,7 +2075,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "blocked"
   },
-  {
+{
     "id": "traceon-re",
     "name": "TRACEON.re",
     "kind": "busca e monitoramento de inteligência de ameaças no Telegram",
@@ -2097,7 +2088,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "opencheck-world",
     "name": "OpenCheck",
     "kind": "pesquisa de empresas, beneficiários e dados societários abertos",
@@ -2110,7 +2101,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "genero-numero-do-dado-a-decisao",
     "name": "Gênero e Número — Do dado à decisão",
     "kind": "cartilha metodológica sobre evidências e violência de gênero",
@@ -2123,7 +2114,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "open-measures-public-app",
     "name": "Open Measures — Public App e API",
     "kind": "OSINT e análise de redes sociais para desinformação e extremismo",
@@ -2136,7 +2127,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "solutions-journalism-basic-toolkit",
     "name": "Solutions Journalism Network — Kit de Ferramentas Básicas",
     "kind": "guia gratuito de metodologia e apuração em jornalismo de soluções",
@@ -2149,7 +2140,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "desagrega-biomas-br",
     "name": "DesagregaBiomasBR",
     "kind": "plugin QGIS para seleção, recorte e desagregação de dados ambientais oficiais",
@@ -2162,7 +2153,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "meaningfully-semantic-search",
     "name": "Meaningfully",
     "kind": "busca semântica local em planilhas e arquivos CSV",
@@ -2175,7 +2166,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "wikimedia-xtools",
     "name": "XTools — Wikimedia",
     "kind": "auditoria de histórico, autoria e padrões de edição na Wikipédia",
@@ -2188,7 +2179,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "infoamazonia-jeo-maps",
     "name": "JEO Maps — InfoAmazonia",
     "kind": "plugin WordPress open-source para geojornalismo, storymaps e geolocalização",
@@ -2201,7 +2192,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "ocrmypdf",
     "name": "OCRmyPDF",
     "kind": "OCR local e open-source para tornar PDFs digitalizados pesquisáveis",
@@ -2214,7 +2205,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "llamaindex-liteparse",
     "name": "LiteParse",
     "kind": "parser local e open-source de PDFs e documentos com OCR opcional",
@@ -2227,7 +2218,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "propublica-looper-skills",
     "name": "Looper Skills",
     "kind": "habilidades abertas para inferência em planilhas e análise repetível com IA",
@@ -2241,7 +2232,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "backfield-local-angle",
     "name": "Backfield",
     "kind": "extração estruturada, geocodificação e grafo de conhecimento para acervos jornalísticos",
@@ -2255,7 +2246,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "occrp-id",
     "name": "OCCRP ID",
     "kind": "índice global de registros e apoio à pesquisa investigativa",
@@ -2268,7 +2259,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "opencorporates-api",
     "name": "OpenCorporates API",
     "kind": "pesquisa e reconciliação de empresas",
@@ -2281,7 +2272,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "opensanctions-api",
     "name": "OpenSanctions API",
     "kind": "busca, matching e reconciliação de entidades",
@@ -2294,7 +2285,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bellingcat-online-investigations-toolkit",
     "name": "Bellingcat Online Investigations Toolkit",
     "kind": "catálogo colaborativo de ferramentas OSINT",
@@ -2308,7 +2299,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "monitor-diario",
     "name": "Monitor Diário",
     "kind": "monitoramento automatizado de Diários Oficiais do Nordeste",
@@ -2321,7 +2312,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "jor-mcp",
     "name": "Jor-MCP",
     "kind": "infraestrutura MCP para acervos jornalísticos",
@@ -2334,7 +2325,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "jeo-infoamazonia",
     "name": "JEO",
     "kind": "geojornalismo e mapas no WordPress",
@@ -2347,7 +2338,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "mamute-politico",
     "name": "Mamute Político",
     "kind": "monitoramento legislativo do Congresso Nacional",
@@ -2360,7 +2351,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "quiteria-azmina",
     "name": "QuitérIA",
     "kind": "monitoramento legislativo de gênero e direitos humanos",
@@ -2374,7 +2365,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "world-bank-data360-api",
     "name": "World Bank Data360 API",
     "kind": "API de consulta e extração de dados de desenvolvimento",
@@ -2387,7 +2378,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "tesseract-ocr",
     "name": "Tesseract OCR",
     "kind": "OCR local para documentos e imagens",
@@ -2400,7 +2391,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "mapshaper",
     "name": "Mapshaper",
     "kind": "edição e simplificação de dados geoespaciais",
@@ -2413,7 +2404,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "overpass-turbo",
     "name": "Overpass Turbo",
     "kind": "consulta e extração de dados OpenStreetMap",
@@ -2426,7 +2417,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "nominatim",
     "name": "Nominatim",
     "kind": "geocodificação e geocodificação reversa",
@@ -2439,7 +2430,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "indicator-lab",
     "name": "Indicator Lab",
     "kind": "suite de investigação assistida por IA",
@@ -2452,7 +2443,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "duckdb",
     "name": "DuckDB",
     "kind": "análise local de CSV, Parquet e bancos tabulares",
@@ -2465,7 +2456,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "datasette",
     "name": "Datasette",
     "kind": "publicação e exploração de dados",
@@ -2478,7 +2469,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "openrefine",
     "name": "OpenRefine",
     "kind": "limpeza e reconciliação de dados",
@@ -2491,7 +2482,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "tabula",
     "name": "Tabula",
     "kind": "extração de tabelas de PDF",
@@ -2504,7 +2495,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "qgis",
     "name": "QGIS",
     "kind": "análise geoespacial e cartografia",
@@ -2517,7 +2508,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "esri-wayback",
     "name": "Esri World Imagery Wayback",
     "kind": "comparação temporal de imagens",
@@ -2530,7 +2521,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "arbiter",
     "name": "Arbiter",
     "kind": "monitoramento de narrativas e desinformação",
@@ -2540,7 +2531,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "detector-bbt",
     "name": "Detector BBT",
     "kind": "monitoramento legislativo e eleitoral",
@@ -2550,7 +2541,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "datawrapper",
     "name": "Datawrapper",
     "kind": "visualização",
@@ -2559,7 +2550,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "react-simple-maps",
     "name": "React Simple Maps",
     "kind": "biblioteca de mapas",
@@ -2572,7 +2563,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "geowhisperer",
     "name": "GeoWhisperer",
     "kind": "OSINT geoespacial",
@@ -2585,7 +2576,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "digga",
     "name": "digga",
     "kind": "pesquisa de domínios",
@@ -2598,7 +2589,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "decryptads",
     "name": "DecryptAds",
     "kind": "investigação de publicidade digital",
@@ -2611,7 +2602,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "agenda-transparente",
     "name": "Agenda Transparente",
     "kind": "monitoramento de agendas públicas",
@@ -2621,7 +2612,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "google-pinpoint",
     "name": "Google Pinpoint",
     "kind": "pesquisa e análise documental",
@@ -2634,7 +2625,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "occrp-aleph-pro",
     "name": "OCCRP Aleph Pro",
     "kind": "investigação societária e documental",
@@ -2647,7 +2638,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "gsap-greensock",
     "name": "GSAP (GreenSock Animation Platform)",
     "kind": "animação web e narrativas visuais",
@@ -2660,7 +2651,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "highcharter-r",
     "name": "highcharter (R)",
     "kind": "visualização interativa com R",
@@ -2673,7 +2664,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckedAt": "2026-12-02",
     "linkCheckStatus": "ok"
   },
-  {
+{
     "id": "bellingcat-osm-search",
     "name": "Bellingcat OpenStreetMap Search",
     "kind": "busca de elementos geográficos próximos",
@@ -2688,7 +2679,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "geohints",
     "name": "GeoHints",
     "kind": "referência visual para geolocalização",
@@ -2703,7 +2694,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "referenced",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-shadow-finder",
     "name": "Bellingcat Shadow Finder",
     "kind": "geolocalização por sombras",
@@ -2718,7 +2709,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "suncalc",
     "name": "SunCalc",
     "kind": "posição solar e sombras",
@@ -2733,7 +2724,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "spot-osm-search",
     "name": "Spot",
     "kind": "busca geográfica em linguagem natural",
@@ -2748,7 +2739,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "indicator-mobile-app-investigation-guide",
     "name": "Indicator — 27 dicas para investigar aplicativos móveis",
     "kind": "guia de investigação digital",
@@ -2763,7 +2754,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "indicator-usc-osint-tips",
     "name": "Indicator — 28 ferramentas e dicas de OSINT",
     "kind": "guia de investigação digital",
@@ -2778,7 +2769,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-glovis",
     "name": "GloVis",
     "kind": "visualizador de imagens de satélite",
@@ -2793,7 +2784,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-pdftables",
     "name": "PDFTables",
     "kind": "extração de tabelas de PDFs",
@@ -2808,7 +2799,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-infranodus",
     "name": "InfraNodus",
     "kind": "análise textual e visualização de redes",
@@ -2823,7 +2814,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-dataplotly",
     "name": "DataPlotly",
     "kind": "gráficos interativos para QGIS",
@@ -2838,7 +2829,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-carbondate",
     "name": "CarbonDate",
     "kind": "investigação de páginas e arquivos web",
@@ -2853,7 +2844,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-dedupelist",
     "name": "DeDupeList",
     "kind": "limpeza de listas de texto",
@@ -2868,7 +2859,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-infogram",
     "name": "Infogram",
     "kind": "publicação de gráficos, mapas e infográficos",
@@ -2883,7 +2874,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-neo4j",
     "name": "Neo4j",
     "kind": "banco de dados em grafo e análise de relações",
@@ -2898,7 +2889,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-ckan",
     "name": "CKAN",
     "kind": "publicação e gestão de catálogos de dados",
@@ -2913,7 +2904,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-cytoscape",
     "name": "Cytoscape",
     "kind": "análise e visualização de redes",
@@ -2928,7 +2919,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-voyant-tools",
     "name": "Voyant Tools",
     "kind": "análise exploratória de textos",
@@ -2943,7 +2934,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-orange",
     "name": "Orange Data Mining",
     "kind": "análise visual e aprendizado de máquina",
@@ -2958,7 +2949,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-visidata",
     "name": "VisiData",
     "kind": "exploração de bancos SQLite",
@@ -2973,7 +2964,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-opendronemap",
     "name": "OpenDroneMap",
     "kind": "processamento de imagens aéreas e de drones",
@@ -2988,7 +2979,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-n8n",
     "name": "n8n",
     "kind": "automação de fluxos entre serviços e APIs",
@@ -3003,7 +2994,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-pdfplumber",
     "name": "pdfplumber",
     "kind": "extração de texto e tabelas de PDFs em Python",
@@ -3018,7 +3009,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-4cat",
     "name": "4CAT",
     "kind": "coleta e análise de dados de plataformas online",
@@ -3033,7 +3024,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-adsb-exchange",
     "name": "ADS-B Exchange",
     "kind": "rastreamento de aeronaves por sinais ADS-B",
@@ -3048,7 +3039,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-atlos",
     "name": "Atlos",
     "kind": "organização colaborativa de investigações",
@@ -3063,7 +3054,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-deep-sea-mining-watch",
     "name": "Deep-Sea Mining Watch",
     "kind": "monitoramento cartográfico de embarcações ligadas à mineração no mar",
@@ -3078,7 +3069,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-f4map",
     "name": "F4Map",
     "kind": "modelagem e animação 3D",
@@ -3093,7 +3084,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-f5bot",
     "name": "F5Bot",
     "kind": "alertas de palavras-chave em comunidades online",
@@ -3108,7 +3099,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-geonames",
     "name": "GeoNames",
     "kind": "gazetteer e serviços de busca geográfica",
@@ -3123,7 +3114,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-gephi",
     "name": "Gephi",
     "kind": "análise e visualização de redes",
@@ -3138,7 +3129,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-hunchly",
     "name": "Hunchly",
     "kind": "captura e organização de páginas durante pesquisa web",
@@ -3153,7 +3144,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-mapchecking",
     "name": "MapChecking",
     "kind": "estimativa de capacidade de público em uma área",
@@ -3168,7 +3159,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-shadowmap",
     "name": "ShadowMap",
     "kind": "simulação 3D de sombras urbanas",
@@ -3183,7 +3174,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-skyfi",
     "name": "SkyFi",
     "kind": "busca e aquisição de imagens de satélite",
@@ -3198,7 +3189,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-google-earth-studio",
     "name": "Google Earth Studio",
     "kind": "animação geográfica com imagens de satélite e modelos 3D",
@@ -3210,7 +3201,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-metabase",
     "name": "Metabase",
     "kind": "consulta de dados e painéis interativos",
@@ -3222,7 +3213,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-colorbrewer",
     "name": "ColorBrewer 2.0",
     "kind": "seleção de paletas para mapas e visualizações",
@@ -3234,7 +3225,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-jupyter",
     "name": "Jupyter",
     "kind": "notebooks para análise e documentação de código",
@@ -3246,7 +3237,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-qgis2threejs",
     "name": "Qgis2threejs",
     "kind": "plugin do QGIS para mapas e cenas 3D",
@@ -3258,7 +3249,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "kit-kumu",
     "name": "Kumu",
     "kind": "mapeamento de relações, redes e sistemas",
@@ -3270,7 +3261,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-global-fishing-watch",
     "name": "Global Fishing Watch Map",
     "kind": "mapa e análise de atividade de embarcações",
@@ -3285,7 +3276,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-liveuamap",
     "name": "Liveuamap",
     "kind": "mapa de eventos noticiosos por região",
@@ -3300,7 +3291,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-nasa-worldview",
     "name": "NASA Worldview",
     "kind": "visualização temporal de imagens e camadas de satélite",
@@ -3315,7 +3306,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-02"
   },
-  {
+{
     "id": "bellingcat-zeeschuimer",
     "name": "Zeeschuimer",
     "kind": "captura de publicações de redes sociais no navegador",
@@ -3330,7 +3321,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-gpsjam",
     "name": "GPSJam",
     "kind": "mapa diário de possíveis interferências GNSS",
@@ -3345,7 +3336,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-kartaview",
     "name": "KartaView",
     "kind": "mapa colaborativo de imagens de rua geolocalizadas",
@@ -3360,7 +3351,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-hugin",
     "name": "Hugin",
     "kind": "montagem e visualização de panoramas fotográficos",
@@ -3375,7 +3366,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-distill",
     "name": "Distill.io",
     "kind": "monitoramento de alterações em páginas e documentos",
@@ -3390,7 +3381,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-google-flood-hub",
     "name": "Google Flood Hub",
     "kind": "mapa público de previsões e dados de enchentes",
@@ -3405,7 +3396,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-apache-superset",
     "name": "Apache Superset",
     "kind": "exploração de dados, gráficos e painéis",
@@ -3417,7 +3408,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-flowmap-blue",
     "name": "FlowmapBlue",
     "kind": "mapas de fluxo entre origens e destinos",
@@ -3429,7 +3420,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-timemapper",
     "name": "TimeMapper",
     "kind": "mapas e linhas do tempo a partir de planilhas",
@@ -3441,7 +3432,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-ushahidi",
     "name": "Ushahidi",
     "kind": "coleta colaborativa de relatos e mapeamento de ocorrências",
@@ -3453,7 +3444,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-documentcloud",
     "name": "DocumentCloud",
     "kind": "pesquisa, anotação e publicação de documentos",
@@ -3465,7 +3456,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-excalibur",
     "name": "Excalibur",
     "kind": "extração de tabelas de PDFs e exportação de dados",
@@ -3477,7 +3468,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-flightradar24",
     "name": "Flightradar24",
     "kind": "rastreamento de aeronaves por sinais ADS-B",
@@ -3492,7 +3483,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-flightaware",
     "name": "FlightAware",
     "kind": "rastreamento de aeronaves por sinais ADS-B",
@@ -3507,7 +3498,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-publicwww",
     "name": "PublicWWW",
     "kind": "investigação de publicidade digital",
@@ -3522,7 +3513,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-blender",
     "name": "Blender",
     "kind": "modelagem e animação 3D",
@@ -3537,7 +3528,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-global-forest-watch",
     "name": "Global Forest Watch",
     "kind": "painel territorial de desmatamento, degradação, mineração e fogo",
@@ -3552,7 +3543,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-airtable",
     "name": "Airtable",
     "kind": "publicação e exploração de dados",
@@ -3564,7 +3555,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-db-browser-sqlite",
     "name": "DB Browser for SQLite",
     "kind": "exploração de bancos SQLite",
@@ -3576,7 +3567,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-deepnote",
     "name": "Deepnote",
     "kind": "notebooks para análise e documentação de código",
@@ -3588,7 +3579,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-graph-commons",
     "name": "Graph Commons",
     "kind": "análise e visualização de redes",
@@ -3600,7 +3591,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-google-lens",
     "name": "Google Lens",
     "kind": "busca reversa e rastreamento de origem de imagens",
@@ -3615,7 +3606,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-meta-content-library",
     "name": "Meta Content Library",
     "kind": "pesquisa e análise de dados de plataformas online",
@@ -3630,7 +3621,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-google-data-gif-maker",
     "name": "Google Data GIF Maker",
     "kind": "animação web e narrativas visuais",
@@ -3642,7 +3633,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-timeline-storyteller",
     "name": "Timeline Storyteller",
     "kind": "linha do tempo interativa e narrativa visual",
@@ -3654,7 +3645,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-datahub-cloud",
     "name": "DataHub Cloud",
     "kind": "publicação de aplicações, painéis e reportagens de dados",
@@ -3666,7 +3657,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-csv-fingerprint",
     "name": "CSV Fingerprint",
     "kind": "exploração de dados tabulares no navegador",
@@ -3678,7 +3669,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "kit-geonetwork",
     "name": "GeoNetwork opensource",
     "kind": "publicação e gestão de catálogos de dados",
@@ -3690,7 +3681,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-chronotrains",
     "name": "Chronotrains",
     "kind": "mapeamento e planejamento de rotas ferroviárias",
@@ -3705,7 +3696,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-deepfake-o-meter",
     "name": "DeepFake-O-Meter",
     "kind": "análise de autenticidade de mídia",
@@ -3720,7 +3711,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-aqueduct-water-risk-atlas",
     "name": "Aqueduct Water Risk Atlas",
     "kind": "mapeamento de riscos hídricos",
@@ -3735,7 +3726,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-eia-global-environmental-crime-tracker",
     "name": "EIA Global Environmental Crime Tracker",
     "kind": "painel e mapa de crimes ambientais",
@@ -3750,7 +3741,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-03"
   },
-  {
+{
     "id": "bellingcat-exiftool",
     "name": "ExifTool",
     "kind": "extração e análise de metadados",
@@ -3765,7 +3756,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-tiktok-date-extract",
     "name": "Bellingcat TikTok Date Extract",
     "kind": "verificação de publicações em redes sociais",
@@ -3780,7 +3771,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-quick-geolocation-search",
     "name": "Quick Geolocation Search",
     "kind": "comparação de mapas e geolocalização",
@@ -3795,7 +3786,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-imagej",
     "name": "ImageJ",
     "kind": "processamento e análise de imagens",
@@ -3810,7 +3801,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-openhistoricalmap",
     "name": "OpenHistoricalMap",
     "kind": "mapa histórico colaborativo",
@@ -3825,7 +3816,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-uwazi",
     "name": "Uwazi",
     "kind": "organização e publicação de documentos e evidências",
@@ -3840,7 +3831,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-whatcms",
     "name": "WhatCMS",
     "kind": "identificação de tecnologias de sites",
@@ -3855,7 +3846,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-telemetrio",
     "name": "Telemetrio",
     "kind": "pesquisa de canais e publicações do Telegram",
@@ -3870,7 +3861,7 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok",
     "addedAt": "2026-12-04"
   },
-  {
+{
     "id": "bellingcat-bluesky-network-analyzer",
     "name": "Bluesky Network Analyzer",
     "kind": "exploração de conexões no Bluesky",
