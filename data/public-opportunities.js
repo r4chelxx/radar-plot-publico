@@ -1,49 +1,149 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
-{
-  "id": "wpi-fellowship-2027",
-  "title": "World Press Institute Fellowship 2027",
-  "org": "World Press Institute",
-  "summary": "Programa de nove semanas nos Estados Unidos para jornalistas de outros países. Cobre passagens, deslocamentos do programa, hospedagem e ajuda diária para alimentação.",
-  "type": "Fellowship",
-  "themes": [
-    "Jornalismo",
-    "Formação profissional"
-  ],
-  "scope": "Jornalistas empregados fora dos Estados Unidos, sem cidadania norte-americana, com pelo menos cinco anos de trabalho em jornalismo de tempo integral e inglês fluente. Trabalho em relações públicas não é elegível.",
-  "deadline": "2027-02-15",
-  "deadlineStatus": "Candidaturas de 01/12/2026 a 15/02/2027, conforme a página oficial; confira horário de encerramento no formulário.",
-  "status": "aberta",
-  "rules": "https://worldpressinstitute.org/fellowships/",
-  "apply": "https://apply.worldpressinstitute.org/instructions-for-applicants",
-  "verified": "2026-12-15"
-},
-{
-  "id": "pradh-direitos-humanos-2026",
-  "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)",
-  "org": "Instituto Vladimir Herzog e Cedem-Unesp",
-  "summary": "Reconhece pesquisas acadêmicas individuais sobre direitos humanos concluídas em 2025 em instituições públicas de São Paulo; inclui a área de Artes, Comunicação e Linguagem. A premiação é um diploma, sem bolsa informada.",
-  "type": "Prêmio acadêmico",
-  "themes": [
-    "Direitos humanos",
-    "Comunicação",
-    "Pesquisa"
-  ],
-  "scope": "Pesquisas individuais de graduação, mestrado ou doutorado concluídas e aprovadas em 2025 em instituições públicas de ensino e pesquisa sediadas no estado de São Paulo. A área de Artes, Comunicação e Linguagem está entre as categorias.",
-  "deadline": "2027-01-29",
-  "deadlineStatus": "Inscrições de 26/10/2026 a 29/01/2027, conforme chamada oficial.",
-  "status": "aberta",
-  "rules": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
-  "apply": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
-  "verified": "2026-12-15"
-},
+  {
+    "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
+    "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
+    "org": "The Poynter Institute",
+    "summary": "Este seminário prático de cinco semanas é para repórteres e editores com ambição de fazer jornalismo investigativo que funciona como uma parte importante da democracia.",
+    "type": "Training",
+    "themes": [
+      "Jornalismo investigativo",
+      "Jornalismo"
+    ],
+    "scope": "os jornalistas desenvolvem habilidades de investigação tangíveis e práticas que podem trazer de volta às suas redação",
+    "deadline": "2027-01-22",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/",
+    "apply": "https://www.poynter.org/shop/reporting-editing/will-work-for-impact-fundamentals-of-investigative-journalism-oct-2026/"
+  },
+  {
+    "id": "820af72891b3efaf82c93e7de37926f7a350afd9d6592f7f0faecf11f3b44a65",
+    "title": "Apply for a Grant",
+    "org": "The Fund for Investigative Journalism",
+    "summary": "O Fundo concede subvenções aos repórteres para produzir histórias de investigação de alta qualidade, imparcial e não partidária que tenham impacto.",
+    "type": "Grant",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "jornalistas, repórteres de pessoal e meios de comunicação social são elegíveis para bolsas, e suas investigações podem ser para histórias impressas, online ou transmitidas, livros, documentários ou podcasts",
+    "deadline": "2027-01-29",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://fij.org/apply-for-a-grant/?utm_source=substack&utm_medium=email",
+    "apply": "https://fij.org/apply-for-a-grant/?utm_source=substack&utm_medium=email"
+  },
+  {
+    "id": "auto-d886c5efd8c2af3b",
+    "title": "Global Democracy Fellowship | Join the Initiative Today",
+    "org": "Presidential Precinct",
+    "summary": "A Global Democracy Fellowship equipa você a cultivar uma transformação duradoura em sua comunidade, país e região com treinamento, rede e aprendizagem baseada em sites para impacto social.",
+    "type": "Fellowship",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "aberto aos cidadãos de países onde a representação, o Estado de direito, os direitos ou a participação cívica estão ameaçados, ou onde uma recente abertura criou uma oportunidade de democratização. Os candidatos devem ter pelo menos sete anos de experiência demonstrada na construção da democracia, proficiência em inglês escrito e falado, e",
+    "deadline": "2027-01-08",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://presidentialprecinct.org/global-democracy-fellowship",
+    "apply": "https://presidentialprecinct.org/global-democracy-fellowship"
+  },
+  {
+    "id": "auto-76381450f1227b43",
+    "title": "Nieman Fellowship Q&As for prospective applicants",
+    "org": "Nieman Foundation",
+    "summary": "Jornalistas: Interessados no programa Nieman Fellowship e considerando candidatar-se a um lugar na Classe Nieman de 2028?",
+    "type": "Fellowship",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "repórter no The Washington Post Claudia Uceda, correspondente nacional de televisão que cobriu o Congresso, a Casa Branca, e o governo dos EUA para a TelevisaUnivision Você também pode assistir a uma sessão de perguntas e respostas anteriores com três dos nossos companheiros internacionais que foi gravado em 21 de outubro",
+    "deadline": "2027-01-31",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://nieman.harvard.edu/nieman-fellowship-qa-for-prospective-applicants/",
+    "apply": "https://nieman.harvard.edu/nieman-fellowship-qa-for-prospective-applicants/"
+  },
+  {
+    "id": "auto-233991c35d3d5f22",
+    "title": "Scholarships",
+    "org": "Toronto Metropolitan University (TMU)",
+    "summary": "Bolsas para estudantes de pós-graduação da TMU Bolsas Junte-se a uma equipe vibrante de acadêmicos e estudantes de pós-graduação Junte-se a uma comunidade de pesquisa exclusivamente interdisciplinar e enriqueça sua jornada acadêmica Todos os anos, o Instituto Global de Migração oferece um número limitado de bolsas através de seu programa Bridging Divides, aberto a estudantes de mestrado e doutorado em tempo integral estudando ou se candidatando para estudar na Universidade Metropolitana de Toronto sobre um tema relacionado a um dos quatro temas de pesquisa da Bridging Divide (abre em nova janela) . Valor de financiamento Master's – Entrada & Estudantes existentes: Até $35,000 por ano para estudantes nacionais e internacionais, por um máximo de dois anos para estudantes que chegam.",
+    "type": "Scholarship",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "aberto a estudantes de mestrado e doutorado em tempo integral estudando ou se candidatando para estudar na Universidade Metropolitana de Toronto sobre um tema relacionado a um dos quatro temas de pesquisa da Bridging Divide (abre em nova janela)",
+    "deadline": "2027-02-01",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.torontomu.ca/global-migration-institute/opportunities/scholarships/",
+    "apply": "https://www.torontomu.ca/global-migration-institute/opportunities/scholarships/"
+  },
+  {
+    "id": "auto-33ad91f3d6b46962",
+    "title": "FEJ Grant Guidelines",
+    "org": "SEJ / FEJ",
+    "summary": "Revisão 2026 FEJ concede diretrizes, requisitos de elegibilidade, materiais de aplicação, prazos e critérios de revisão para relatórios ambientais sobre rios e bacias hidrográficas dos EUA e Canadá.",
+    "type": "Grant",
+    "themes": [
+      "Oportunidades editoriais"
+    ],
+    "scope": "Pessoal de redação em bolsas ou funções administrativas podem se qualificar para a categoria de associados da SEJ. Os candidatos devem ser o Líder do Projeto e um membro atual do SEJ",
+    "deadline": "2026-12-18",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "status": "aberta",
+    "rules": "https://www.fejrivers.org/guidelines",
+    "apply": "https://www.fejrivers.org/guidelines"
+  },
+  {
+    "id": "wpi-fellowship-2027",
+    "title": "World Press Institute Fellowship 2027",
+    "org": "World Press Institute",
+    "summary": "Programa de nove semanas nos Estados Unidos para jornalistas de outros países. Cobre passagens, deslocamentos do programa, hospedagem e ajuda diária para alimentação.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo",
+      "Formação profissional"
+    ],
+    "scope": "Jornalistas empregados fora dos Estados Unidos, sem cidadania norte-americana, com pelo menos cinco anos de trabalho em jornalismo de tempo integral e inglês fluente. Trabalho em relações públicas não é elegível.",
+    "deadline": "2027-02-15",
+    "deadlineStatus": "Candidaturas de 01/12/2026 a 15/02/2027, conforme a página oficial; confira horário de encerramento no formulário.",
+    "status": "aberta",
+    "rules": "https://worldpressinstitute.org/fellowships/",
+    "apply": "https://apply.worldpressinstitute.org/instructions-for-applicants",
+    "verified": "2026-12-15"
+  },
+  {
+    "id": "pradh-direitos-humanos-2026",
+    "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)",
+    "org": "Instituto Vladimir Herzog e Cedem-Unesp",
+    "summary": "Reconhece pesquisas acadêmicas individuais sobre direitos humanos concluídas em 2025 em instituições públicas de São Paulo; inclui a área de Artes, Comunicação e Linguagem. A premiação é um diploma, sem bolsa informada.",
+    "type": "Prêmio acadêmico",
+    "themes": [
+      "Direitos humanos",
+      "Comunicação",
+      "Pesquisa"
+    ],
+    "scope": "Pesquisas individuais de graduação, mestrado ou doutorado concluídas e aprovadas em 2025 em instituições públicas de ensino e pesquisa sediadas no estado de São Paulo. A área de Artes, Comunicação e Linguagem está entre as categorias.",
+    "deadline": "2027-01-29",
+    "deadlineStatus": "Inscrições de 26/10/2026 a 29/01/2027, conforme chamada oficial.",
+    "status": "aberta",
+    "rules": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
+    "apply": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
+    "verified": "2026-12-15"
+  },
   {
     "id": "shaufler-prize-journalism-2026",
     "title": "Shaufler Prize in Journalism 2026",
     "org": "Walter Cronkite School of Journalism and Mass Communication",
     "summary": "Prêmio para reportagens publicadas sobre comunidades LGBTQ+ e outros grupos sub-representados. Recebe trabalhos de profissionais e estudantes de jornalismo.",
     "type": "Prêmio de jornalismo",
-    "themes": ["Jornalismo", "Direitos humanos"],
+    "themes": [
+      "Jornalismo",
+      "Direitos humanos"
+    ],
     "scope": "Profissionais em atividade e estudantes matriculados em programas de jornalismo acreditados. Os trabalhos devem ter sido publicados ou veiculados entre 1º de setembro de 2025 e 31 de dezembro de 2026.",
     "deadline": "2027-01-15",
     "deadlineStatus": "Prazo confirmado na página oficial; conferir o horário e o fuso antes de enviar.",
@@ -397,7 +497,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Jornalistas em atividade, freelancers ou funcionários, com pelo menos três anos de experiência, que atuem em veículos independentes e estejam sob risco significativo por causa do trabalho. É necessário falar inglês com fluência e demonstrar que poderá retornar ao país ou região de residência após o programa, inclusive para fins de visto.",
     "deadline": "2026-12-15",
     "deadlineStatus": "Prazo confirmado na fonte oficial: 15 de dezembro de 2026, às 12h CET.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
     "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
   },
