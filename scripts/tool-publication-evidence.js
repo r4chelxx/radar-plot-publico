@@ -13,6 +13,7 @@ function isEditorialPage(record, proof = {}) {
   try {
     const parsed = new URL(url);
     const path = decodeURIComponent(parsed.pathname);
+    if (/^(?:email\.)?datawrapper\.de$/i.test(parsed.hostname) && /^\/r\/[^/]+\//.test(path)) return true;
     if (/^(?:www\.)?cyberscoop\.com$/i.test(parsed.hostname) && /^\/[^/]+\/?$/.test(path)) return true;
     const bookEvidence = [record?.name, record?.desc, proof?.evidence].join(' ');
     if (/\/(?:book|books)\/?$/i.test(path) && /\b(?:this book|book introduces|preface|chapters|table of contents)\b/i.test(bookEvidence)) return true;
@@ -21,6 +22,7 @@ function isEditorialPage(record, proof = {}) {
 
   const evidence = String(proof?.evidence || '');
   const title = String(record?.name || record?.title || '').trim();
+  if (/^weekly chart\s+\d+:/i.test(title)) return true;
   // A guide or book may mention software but is itself an editorial resource.
   // Require an explicit identity cue, rather than banning product names containing 'report'.
   if (/\b(?:e-?book|handbook|livro|guide|guia metodol[oó]gico)\b/i.test(title) ||

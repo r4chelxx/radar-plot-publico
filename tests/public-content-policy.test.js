@@ -44,3 +44,11 @@ test('prevents an abbreviated eligibility fragment from reaching the public cata
  const {assertPublicationContent}=require('../scripts/public-content-policy');
  assert.throws(()=>assertPublicationContent('opportunities',{id:'test',title:'Bolsa de reportagem',summary:'A bolsa oferece apoio financeiro e mentoria para a produção de reportagens investigativas.',scope:'Requisitos Qualquer U'}),/requisito truncado/);
 });
+
+test('a calendar or fellowship Q&A cannot inherit one deadline as a new opportunity',()=>{
+ const {assertPublicationContent}=require('../scripts/public-content-policy');
+ const base={id:'candidate',summary:'Página reúne chamadas de bolsas de jornalismo e suas datas de inscrição.',deadline:'2027-01-31',scope:'Jornalistas profissionais'};
+ assert.throws(()=>assertPublicationContent('opportunities',{...base,title:'Calendar',rules:'https://www.sej.org/calendar/list/Workshops'}),/página genérica|agenda/);
+ assert.throws(()=>assertPublicationContent('opportunities',{...base,title:'Nieman Fellowship Q&As for prospective applicants',rules:'https://nieman.harvard.edu/nieman-fellowship-qa-for-prospective-applicants/'}),/perguntas|genérica/);
+ assert.throws(()=>assertPublicationContent('opportunities',{...base,title:'Will Work For Impact (October 2026)',rules:'https://poynter.org/shop/oct-2026/',deadline:'2027-01-22'}),/edição datada/);
+});

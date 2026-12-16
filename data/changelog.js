@@ -2,64 +2,16 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-16",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-16",
-  "items": [
-    {
-      "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
-      "title": "Weekly Chart 465: AI is watching you"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Weekly Chart 465: AI is watching you."
-}, 
-{
-  "date": "2026-12-16",
   "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-16",
+  "title": "Bolsa FEJ Follow the Water — prazo 18/12",
   "items": [
-    {
-      "id": "auto-0b8106dcb8b66d03",
-      "title": "European Cross-border Grants Programme - Grant Details"
-    },
-    {
-      "id": "auto-b1603f1766d03c2b",
-      "title": "Calendar"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: European Cross-border Grants Programme - Grant Details; Calendar."
-}, 
-{
-  "date": "2026-12-16",
-  "type": "nova-oportunidade",
-  "title": "Publicação editorial verificada — 2026-12-16",
-  "items": [
-    {
-      "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
-      "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter"
-    },
-    {
-      "id": "820af72891b3efaf82c93e7de37926f7a350afd9d6592f7f0faecf11f3b44a65",
-      "title": "Apply for a Grant"
-    },
-    {
-      "id": "auto-d886c5efd8c2af3b",
-      "title": "Global Democracy Fellowship | Join the Initiative Today"
-    },
-    {
-      "id": "auto-76381450f1227b43",
-      "title": "Nieman Fellowship Q&As for prospective applicants"
-    },
-    {
-      "id": "auto-233991c35d3d5f22",
-      "title": "Scholarships"
-    },
     {
       "id": "auto-33ad91f3d6b46962",
-      "title": "FEJ Grant Guidelines"
+      "title": "Fund for Environmental Journalism — Follow the Water (2026–27)"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter; Apply for a Grant; Global Democracy Fellowship | Join the Initiative Today; Nieman Fellowship Q&As for prospective applicants; Scholarships; FEJ Grant Guidelines."
-}, 
+  "detail": "Bolsa de jornalismo ambiental da SEJ; escopo e prazo conferidos nas diretrizes oficiais."
+},
 {
   "date": "2026-12-15",
   "type": "nova-oportunidade",
@@ -138,7 +90,7 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação."
-}, 
+},
 {
   "date": "2026-12-14",
   "type": "dados",
@@ -170,8 +122,8 @@ window.RADAR_PARTS.changelog=[
     }
   ],
   "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Percentage Change Calculator."
-}, 
-  {
+},
+{
     "date": "2026-12-14",
     "type": "nova-oportunidade",
     "title": "Inclusões editoriais manuais — auditoria de 13/12",
@@ -203,7 +155,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Seis oportunidades verificadas individualmente nas páginas dos organizadores e incluídas manualmente após a auditoria de 13/12/2026; não são resultados da coleta autônoma."
   },
-  {
+{
     "date": "2026-12-14",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-14",
@@ -231,7 +183,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — WFP · Tajikistan; Ajuda à educação — Japan (via UNICEF) · Guiné-Bissau; Ajuda à educação — UNICEF · Malawi; Ajuda à educação básica — Banco Mundial → Albânia (US$ milhões); Ajuda à educação básica — CIDA → Afeganistão (US$ milhões)."
   },
-  {
+{
     "date": "2026-12-13",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-13",
@@ -243,7 +195,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Kamaran Awards 2026 for Photojournalists."
   },
-  {
+{
     "date": "2026-12-13",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-13",
@@ -255,7 +207,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — GIZ · Malawi."
   },
-  {
+{
     "date": "2026-12-13",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-13",
@@ -267,7 +219,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Google Play Store Reviews Scraper API."
   },
-  {
+{
     "date": "2026-12-13",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-13",
@@ -279,7 +231,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight Science Journalism Academic-Year Fellowship at MIT 2027/2028 for Science Journalists worldwide ($USD $87,500 Stipend)."
   },
-  {
+{
     "date": "2026-12-13",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-13",
@@ -299,7 +251,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Poverty Headcount ($1.90 a day)-Rural; Poverty Severity ($1.90 a day)-Rural; Poverty Gap ($2.50 a day)-Rural."
   },
-  {
+{
     "date": "2026-12-12",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-12",
@@ -311,7 +263,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: London Transport Data Platform."
   },
-  {
+{
     "date": "2026-12-12",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-12",
@@ -323,7 +275,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Retraction Watch Research Accountability Reporting Fellowship."
   },
-  {
+{
     "date": "2026-12-12",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-12",
@@ -339,7 +291,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: International aid disbursed to total education from WFP to Sierra Leone (USD million); Annualized Mean Income Growth Bottom 40 Percent (2004-2009)."
   },
-  {
+{
     "date": "2026-12-12",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-12",
@@ -351,7 +303,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Michael Elliott Award for Excellence in African Storytelling."
   },
-  {
+{
     "date": "2026-12-12",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-12",
@@ -479,7 +431,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Países Baixos · Burkina Faso; Ajuda à educação — USAID · Rwanda; Ajuda à educação — Belgium · Niger; Ajuda à educação — IsDB · Djibuti; Ajuda à educação — Italy · Senegal; Ajuda à educação — Japan · Zambia; Ajuda à educação — DFID · Moçambique; Ajuda à educação — USAID; Ajuda à educação — JICA; Ajuda à educação — WFP · Niger; Ajuda à educação — UNICEF; Ajuda à educação — WFP; Ajuda à educação — Países Baixos · Zambia; Ajuda à educação — World Bank · Rwanda; Access to electricity (% of total population); Middle Class ($10-50 a day) Headcount-Rural; Vulnerable ($4-10 a day) Headcount-Rural; International aid disbursed to basic education, DFID to Djibouti (USD million); Poverty Gap ($1.90 a day)-Rural; International aid disbursed to total education, WFP to Mauritania (USD million); Poverty Gap ($4 a day)-Rural; International aid disbursed to basic education, ADPP (European Union) to Guinea Bissau (USD million); International aid disbursed to basic education, ADB to Ethiopia (USD million); International aid disbursed to basic education, European Commission to Georgia (USD million); International aid disbursed to basic education, ADB to Laos (USD million); Poverty Gap ($4 a day); Middle Class ($10-50 a day) Headcount."
   },
-  {
+{
     "date": "2026-12-11",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-11",
@@ -491,7 +443,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SpiderFoot."
   },
-  {
+{
     "date": "2026-12-11",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-11",
@@ -503,7 +455,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: GIJC27 Fellowship 2027: Fellowship Opportunity for Investigative Journalists from the Global South."
   },
-  {
+{
     "date": "2026-12-11",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-11",
@@ -515,7 +467,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — Global Partnership for Education (CF and EPDF) · Tajikistan."
   },
-  {
+{
     "date": "2026-12-11",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-11",
@@ -527,7 +479,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: NCS Award for Best Commentary."
   },
-  {
+{
     "date": "2026-12-11",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-11",
@@ -555,7 +507,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — KfW · Guiné; Ajuda à educação — UNICEF; Ajuda à educação — UNICEF · Cambodia; Ajuda à educação — New Zealand · Afghanistan; Atlas da Notícia — veículos on-line verificados."
   },
-  {
+{
     "date": "2026-12-10",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-10",
@@ -567,7 +519,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Bolsa JAWS 2027 de Jornalismo de Saúde."
   },
-  {
+{
     "date": "2026-12-10",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-10",
@@ -583,7 +535,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Iron Viz 2027 — classificatória do Tableau; Alicia C. Shepard Legacy Fellowship."
   },
-  {
+{
     "date": "2026-12-10",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-10",
@@ -619,7 +571,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — UNICEF · Geórgia; Ajuda à educação — KfW · Guiné; Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique; Ajuda à educação — Parceria Global para a Educação · Malawi; Ajuda à educação — Cooperação Portuguesa · Guiné-Bissau; Ajuda à educação — JICA · Malawi; Ajuda à educação — Países Baixos · Burkina Faso."
   },
-  {
+{
     "date": "2026-12-10",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-10",
@@ -631,7 +583,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação — JICA · Laos."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -643,7 +595,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SEJ Awards: FAQs."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -963,7 +915,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Poverty Headcount ($2.50 a day)-Rural; Poverty Severity ($1.90 a day); International aid disbursed to total education, USAID to Ethiopia (USD million); International aid disbursed to total education, World Bank to Cameroun (USD million); International aid disbursed to total education, World Bank to Mozambique (USD million); International aid disbursed to total education, UNICEF to Ethiopia (USD million); International aid disbursed to total education, Global Partnership for Education to Djibouti (USD million); International aid disbursed to total education, Netherlands to Ethiopia (USD million); International aid disbursed to total education, UNICEF to Mozambique (USD million); International aid disbursed to total education, AusAID to Laos (USD million); International aid disbursed to total education, BADEA to Côte d'Ivoire (USD million); International aid disbursed to total education, AFD to Burkina Faso (USD million); International aid disbursed to total education, USAID to Mozambique (USD million); International aid disbursed to total education, USAID to Liberia (USD million); International aid disbursed to total education, ADPP (Humana People to People) to Guinea Bissau (USD million); International aid disbursed to total education, Sida to Ethiopia (USD million); International aid disbursed to total education, World Bank to Ethiopia (USD million); International aid disbursed to total education, ADPP (other donors) to Guinea Bissau (USD million); International aid disbursed to total education, Switzerland to Burkina Faso (USD million); International aid disbursed to total education, AFD and French Embassy to Guinea Bissau (USD million); International aid disbursed to total education, European Commission to Tajikistan (USD million); International aid disbursed to total education, Japan to Cambodia (USD million); International aid disbursed to total education, Flanders to Mozambique (USD million); International aid to total education executed by JICA in Madagascar (USD million); International aid disbursed to total education, UNESCO to Cameroun (USD million); International aid disbursed to total education, FSD to Côte d'Ivoire (USD million); International aid to total education executed by UNESCO in Madagascar (USD million); International aid disbursed to total education, UNICEF (excluding Japan funds) to Guinea Bissau (USD million); International aid disbursed to total education, UNICEF to Côte d'Ivoire (USD million); International aid disbursed to total education, UNICEF to Guinea (USD million); International aid disbursed to total education, KfW to Malawi (USD million); International aid disbursed to total education, USAID to Côte d'Ivoire (USD million); International aid disbursed to total education, World Bank to Djibouti (USD million); International aid disbursed to total education, European Commission to Burkina Faso (USD million); International aid disbursed to total education, UNICEF to Burkina Faso (USD million); International aid disbursed to total education, GPE to Mozambique (USD million); International aid disbursed to total education, UNESCO to Cambodia (USD million); International aid disbursed to total education, Netherlands to Afghanistan (USD million); International aid disbursed to total education, GPE Catalytic Fund to Ethiopia (USD million); International aid disbursed to total education, JICA to Afghanistan (USD million); International aid disbursed to total education, UNESCO to Laos (USD million); International aid disbursed to total education, GIZ/BMZ to Ethiopia (USD million); International aid disbursed to total education, DANIDA to Afghanistan (USD million); Vulnerable ($4-10 a day) Headcount; International aid disbursed to total education, CIDA to Malawi (USD million); International aid disbursed to total education, France to Afghanistan (USD million); Poverty Headcount ($4 a day); Poverty Severity ($4 a day); Poverty Headcount ($4 a day)-Rural; International aid disbursed to total education, World Bank to Kyrgyzstan (USD million); International aid to total education executed by ILO in Madagascar (USD million); International aid disbursed to total education, World Bank to Côte d'Ivoire (USD million); International aid disbursed to total education, AfDB to Djibouti (USD million); International aid disbursed to total education, European Commission to Laos (USD million); Official Moderate Poverty Rate-National; International aid disbursed to total education, GIZ to Kyrgyzstan (USD million); Poverty Severity ($2.50 a day); Poverty Headcount ($2.50 a day); International aid disbursed to total education, JICA to Djibouti (USD million); International aid disbursed to total education, World Bank to Guinea (USD million); International aid disbursed to total education, DVV international to Ethiopia (USD million); International aid disbursed to total education, World Bank to Moldova (USD million); International aid disbursed to total education, BEI to Albania (USD million); International aid disbursed to total education, UNICEF to Kyrgyzstan (USD million); International aid disbursed to total education, DFID to Ethiopia (USD million); International aid disbursed to total education, IsDB to Mauritania (USD million); International aid disbursed to total education, Denmark to Burkina Faso (USD million); Poverty Gap ($2.50 a day); International aid disbursed to total education, Belgium to Cambodia (USD million); International aid disbursed to total education, USAID to Georgia (USD million); International aid disbursed to total education, CEIB to Albania (USD million); International aid disbursed to total education, WFP to Ethiopia (USD million); International aid disbursed to total education, World Bank to Liberia (USD million); International aid disbursed to total education, European Commission to Guinea Bissau (USD million); International aid disbursed to total education, Belgium (VLIR USO) to Ethiopia (USD million); International aid disbursed to total education, Spain to Mozambique (USD million); International aid disbursed to total education, FSD to Djibouti (USD million); Poverty Gap ($1.90 a day)."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -979,7 +931,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: BikeNetKit; Platform Extractivism by Julian Posada."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -991,7 +943,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Descobertas científicas com IA — AI Science Tracker."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -1003,7 +955,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda do UNICEF à educação."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -1015,7 +967,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Sustainable Media for Democracy (SM4D)."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -1067,7 +1019,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Ajuda à educação em Camboja — Parceria Global para a Educação; Ajuda à educação em Djibuti — Agência Francesa de Desenvolvimento; Ajuda à educação em Camarões — AFD e Embaixada da França; Ajuda à educação em Madagascar — AFD e Embaixada da França; Ajuda à educação em Maláui — DFID do Reino Unido; Ajuda à educação em Guiné — Parceria Global para a Educação; Ajuda à educação em Afeganistão — Alemanha; Ajuda à educação em Geórgia — Banco Mundial; Ajuda à educação em Camboja — Comissão Europeia; Ajuda à educação em Mauritânia — Cooperação Espanhola; Ajuda à educação em Costa do Marfim — Banco Islâmico de Desenvolvimento."
   },
-  {
+{
     "date": "2026-12-09",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-09",
@@ -1083,7 +1035,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente: DNSlytics e MW Geofind. Correção de 9/12: removemos a ficha How the UK public data tools work, que descrevia quatro produtos em uma página de documentação, e atualizamos os nomes e a descrição das ferramentas mantidas."
   },
-  {
+{
     "date": "2026-12-08",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-08",
@@ -1095,7 +1047,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The Guardian Mid-Career Journalism Fellowship 2027: Earn £50,000–£80,000 Through a Two-Year Journalism Fellowship in the UK."
   },
-  {
+{
     "date": "2026-12-08",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-08",
@@ -1107,7 +1059,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Documentation."
   },
-  {
+{
     "date": "2026-12-08",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-12-08",
@@ -1119,7 +1071,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations."
   },
-  {
+{
     "date": "2026-12-08",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-08",
@@ -1131,7 +1083,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: spaCy · Industrial-strength Natural Language Processing in Python."
   },
-  {
+{
     "date": "2026-12-05",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-05",
@@ -1143,7 +1095,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Gender Equality Grant 2026: Funding for Investigative Journalism on Women and Girls."
   },
-  {
+{
     "date": "2026-12-05",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-12-05",
@@ -1159,19 +1111,19 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas TouchDesigner e Datylon: nomes e descrições revisados."
   },
-  {
+{
     "date": "2026-12-04",
     "type": "produto",
     "title": "Seis bases do Sisagua revisadas",
     "detail": "Descrições e limites de seis conjuntos do Sisagua foram conferidos no portal oficial. A língua da fonte não bloqueia o item; a geração de rascunhos de ferramenta não preenche lacunas com texto genérico."
   },
-  {
+{
     "date": "2026-12-04",
     "type": "produto",
     "title": "Descrições de bases exibidas e publicação textual reforçada",
     "detail": "As bases exibem a descrição na lista e na página detalhada; os cartões de novidades mostram resumos concisos. Novas publicações exigem descrição suficiente e sem aviso genérico no lugar de limitações. O idioma da fonte não restringe a publicação."
   },
-  {
+{
     "date": "2026-12-04",
     "type": "ferramentas",
     "title": "Três ferramentas de pesquisa digital incluídas",
@@ -1191,7 +1143,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "WhatCMS, Telemetrio e Bluesky Network Analyzer foram verificados nos serviços de origem, com escopo e limites descritos nas fichas."
   },
-  {
+{
     "date": "2026-12-04",
     "type": "ferramentas",
     "title": "Três ferramentas de imagem, mapas e evidências incluídas",
@@ -1211,7 +1163,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "ImageJ, OpenHistoricalMap e Uwazi foram conferidos nas páginas oficiais e descritos com usos e limites verificáveis."
   },
-  {
+{
     "date": "2026-12-04",
     "type": "ferramentas",
     "title": "Três ferramentas de verificação e geolocalização incluídas",
@@ -1231,7 +1183,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "ExifTool, Bellingcat TikTok Date Extract e Quick Geolocation Search foram conferidos nas páginas de uso e descritos com limites concretos."
   },
-  {
+{
     "date": "2026-12-04",
     "type": "nova-oportunidade",
     "title": "Chamada internacional Nieman-Berkman Klein revisada",
@@ -1243,7 +1195,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Candidatura internacional encerrada em 01/12/2026, conforme regras da Nieman Foundation."
   },
-  {
+{
     "date": "2026-12-03",
     "type": "ferramentas",
     "title": "32 ferramentas incluídas; Copernicus Browser atualizado",
@@ -1379,13 +1331,13 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas do Kit de Jornalismo de Dados e do Bellingcat, verificadas nas páginas dos projetos. A ficha InVID-WeVerify foi atualizada para apontar ao plugin mantido atualmente; a do Copernicus Browser reflete a sucessão do EO Browser."
   },
-  {
+{
     "date": "2026-12-02",
     "type": "produto",
     "title": "Filtros combináveis e revisão dos textos públicos",
     "detail": "Oportunidades, bases, pautas e ferramentas passaram a aceitar múltiplas opções por filtro. A página de ferramentas recebeu busca, categorias editoriais compactas, origens, ordenação e cartões. Descrições copiadas, rótulos técnicos importados, linguagem de processo e avisos genéricos foram substituídos por informações diretas e limitações verificáveis."
   },
-  {
+{
     "date": "2026-12-02",
     "type": "ferramentas",
     "title": "Ferramentas e recursos incluídos — 2026-12-02",
@@ -1573,7 +1525,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "44 novos registros conferidos a partir do Kit de Jornalismo de Dados, do Bellingcat e do Indicator. Cada ficha descreve a função, a fonte e as limitações verificáveis."
   },
-  {
+{
     "date": "2026-12-01",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-12-01",
@@ -1585,7 +1537,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: RSF Berlin Fellowship 2027: Applications Now Open."
   },
-  {
+{
     "date": "2026-11-30",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-30",
@@ -1597,7 +1549,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Call for Applications – The Rest & Resilience Fellowship 2027 | taz.de."
   },
-  {
+{
     "date": "2026-11-27",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-27",
@@ -1609,7 +1561,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FaceSeek."
   },
-  {
+{
     "date": "2026-11-27",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-27",
@@ -1625,7 +1577,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: John S. Knight Journalism Fellowships; IJ4EU Impact Award."
   },
-  {
+{
     "date": "2026-11-27",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-27",
@@ -1637,7 +1589,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Reverse Image Search."
   },
-  {
+{
     "date": "2026-11-27",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-27",
@@ -1649,7 +1601,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Archivarix Retrace."
   },
-  {
+{
     "date": "2026-11-27",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-27",
@@ -1665,7 +1617,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FII: Documentos: Informe Anual Estruturado; FII: Documentos: Demonstrações Financeiras."
   },
-  {
+{
     "date": "2026-11-27",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-27",
@@ -1749,7 +1701,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: FII: Documentos: Informe Trimestral Estruturado; Securitizadoras: Documentos: Informe Mensal de CRI; Securitizadoras: Documentos: Demonstrações Financeiras de CRI; Securitizadoras: Documentos: Informe Mensal de Outros Títulos de Securitização; Administradores de Carteira: Informação Cadastral; Cias Abertas: Documentos: Valores Mobiliários Negociados e Detidos; Processos Sancionadores; FII: Documentos: Informe Mensal Estruturado; Cias Abertas: Documentos: Formulário de Demonstrações Financeiras Padronizadas (DFP); Cias Abertas: Documentos: Informe do Código de Governança (ICBGC); Securitizadoras: Documentos: Demonstrações Financeiras de CRA; Cias Abertas: Documentos: Periódicos e Eventuais (IPE); Administradores de FII: Informação Cadastral; Atos Declaratórios; Cias Abertas: Documentos: Formulário de Informações Trimestrais (ITR); Securitizadoras: Documentos: Informe Mensal de CRA; Emissores de CEPAC: Informação Cadastral; Agentes Fiduciários: Informação Cadastral; Cias Abertas: Eventos Societários Especiais: Programa de Recompra de Ações."
   },
-  {
+{
     "date": "2026-11-24",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-24",
@@ -1761,7 +1713,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Journalism and Media Opportunities | LinkedIn."
   },
-  {
+{
     "date": "2026-11-20",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-20",
@@ -1793,7 +1745,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fbi Vault; Sec Edgar; Uk Companies House; Judyrecords; Public Accountability Project; Osint Grid."
   },
-  {
+{
     "date": "2026-11-20",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-20",
@@ -2157,7 +2109,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Shademap; crt.sh; Certificate Transparency Apis; Ripestat; Hurricane Electric Bgp Toolkit; Wayback Machine; Tor Archive; Shodan; Builtwith; Leakix; Dnsdumpster; Securitytrails; Censys Search; Netlas; Domaintools Whois; Viewdns; Ipinfo; Pulsedive; Onyphe; Fofa; Heyutils Dns Lookup; Apify; Domain Dossier; Dnslytics; Spyonweb; Visualping; Pentest Tools Subdomain Finder; Virustotal; Usersearch.Io; Namechk; Instant Username Search; Sherlock Project; Namecheckup; Blackbird; Nexfil; Socialscan; Hunter.Io; Phoneinfoga; Mxtoolbox; Ignorant; Inteltechniques Phone Tools; Numverify; Ghunt; Abuse.Ch Malwarebazaar; Abuse.Ch Urlhaus; Misp Threat Sharing Project; Hudson Rock Free Cybercrime; Abuseipdb; Urlscan.Io; Greynoise; Have I Been Pwned; Theharvester; Holehe; Gitcolombo; Grep.App; Social Searcher; Igdatahub; Invid; Mapillary; Telepathy; Who Posted What; Inteltechniques Linkedin Search; Fotoforensics; Forensically (29A.Ch); Exif.Tools; Metadata2Go; Jimpl; Metadata Remover Ai; Tineye; Ubikron; Spiderfoot; Maltego; Recon-Ng; Sentinel Hub; Privacytools.Io; Neat Labs; Refloow Geo Forensics; Frametra; Reveye Reverse Image Search; Singlefile; Osint Framework; Clockedf12; Omertà; Telltale; Multi-Search Launcher; Google Dork Generator; Report Composer; Bookmarklet Library; Notes Organizer."
   },
-  {
+{
     "date": "2026-11-20",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-20",
@@ -2169,7 +2121,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: National Press Club Scholarship Opportunities - Journalism Institute."
   },
-  {
+{
     "date": "2026-11-20",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-20",
@@ -2181,7 +2133,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: RSF Berlin Fellowship Program."
   },
-  {
+{
     "date": "2026-11-20",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-20",
@@ -2337,7 +2289,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Conectividade na Educação; INEP · taxas de rendimento; INEP · distorção idade-série; INEP · adequação da formação docente; INEP · Indicador de Nível Socioeconômico (INSE); INEP · esforço docente; INEP · regularidade do corpo docente; INEP · complexidade de gestão da escola; INEP · alunos por turma; INEP · horas-aula diárias; INEP · docentes com curso superior; PMMB, histórico de cadastro no CNES; SIAPS · cadastro individual; PMME · instituições formadoras; Controle de PCDT; Macrorregião e região de saúde; Distribuição de insumos (EPI); SESAI · assistência farmacêutica; População residente (SVSA); IBGE · localidades, municípios; IBGE · localidades, distritos; CNAE · classes; CNAE · subclasses; SICONFI — API de declarações fiscais; Ipeadata — API de séries e metadados; SICOR — API de crédito rural; Rio de Janeiro — índice diário de qualidade do ar; FHEMIG — catálogo de indicadores hospitalares; IARC — classificações das Monografias; SIAB — atenção básica e Saúde da Família (1998–2015); SIM — tabulações de mortalidade desde 1996; PNAD COVID-19 — microdados históricos; Censo 2022 — acesso aos microdados da amostra; MTE — microdados RAIS e CAGED; IPCA · grupos, subgrupos e itens; INPC · grupos, subgrupos e itens; IPCA-15 · grupos, subgrupos e itens."
   },
-  {
+{
     "date": "2026-11-20",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-20",
@@ -2349,7 +2301,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pesquisa no Diário Oficial da União."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2361,7 +2313,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fact Check Explorer."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2373,7 +2325,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: earthkit."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2385,7 +2337,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Rainforest Reporting Grant."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2413,7 +2365,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Warrants and Criminal Entities; Know-Your-Business (KYB) Datasets; Politically Exposed Persons Datasets; Regulatory Watchlists; Debarred Companies and Individuals."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2425,7 +2377,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fellowship for Advancing Science Journalism in Africa and the Middle East."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2437,7 +2389,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Maritime-related sanctions."
   },
-  {
+{
     "date": "2026-11-18",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-18",
@@ -2449,7 +2401,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Pulitzer Center Ocean and Fisheries Reporting Grants."
   },
-  {
+{
     "date": "2026-11-17",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-17",
@@ -2469,7 +2421,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: US OFAC Specially Designated Nationals (SDN) List; Sanctioned Securities; Consolidated Sanctions."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3722,7 +3674,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Aforamento e Acervo do TJBA; Atlas do Desenvolvimento Humano no Brasil; Balneabilidade SC (IMA); BDQueimadas (INPE); CadSUAS - Consulta Externa; Cesta Básica Nacional (DIEESE); CicloMapa; Conecta PNE; Consulta de Estabelecimentos do CNES; Contas Públicas do Brasil; Cota Parlamentar: pesquisa de despesas (Câmara dos Deputados); Cotações da CEAGESP; DadosJusBr; DataViva; De Olho no Luz para Todos; Despesas por Fornecedor (TCE-SP); Estatísticas do Censo Escolar (Inep); Estatísticas do Simples Nacional e do MEI; Farol TCE/SC; Geo ONTL (Geoportal da Infra S.A.); GeoInfo Embrapa; GeoPB; HabitaSAMPA Mapa; Histórico da Operação (ONS); IEPS Data; Impostômetro; Índice Firjan de Gestão Fiscal (IFGF); InfoDengue; Infosiga SP; ISP Visualização; Mapa Cadastral de Curitiba (GeoCuritiba); Mapa da Desigualdade 2025 (São Paulo); Mapa das Parcerias (São Paulo Parcerias); Mapa de Acesso a Oportunidades (Ipea); Mapa de Empresas; Mapa de Obras do DER-MG; Mapa Nacional da Violência de Gênero; Mapas da (In)justiça; Mapeamento Nacional de Conflitos pela Terra e Moradia; Monitor de Secas do Brasil; Monitor Legislativo de Proposições (OLB); Municípios e Saneamento; Óbitos no Trânsito Brasileiro (ONSV); Obras Abertas; Observa Infância Viva (Fortaleza); ObservaDH - Observatório Nacional dos Direitos Humanos; ObservaMOB: Observatório de Mobilidade de Porto Alegre; Observatório Agro Catarinense; Observatório da Criança e do Adolescente; Observatório da Prevenção e da Erradicação do Trabalho Infantil (SmartLab); Observatório da Segurança Pública do Espírito Santo; Observatório da Transição Energética; Observatório de Dados de Energia do Piauí; Observatório Digital da Socioeducação (IASES-ES); Observatório do Cadastro Único; Observatório Socioassistencial de Ji-Paraná; Observatório Terras Quilombolas; Painéis do Programa Devolve ICMS (RS); Painel CNT de Acidentes Rodoviários; Painel de Controle (TCE-ES); Painel de Dados da Ouvidoria Nacional de Direitos Humanos; Painel de Dados da Regulação (SES-RS); Painel de Monitoramento do Plano Estadual de Educação (SEE-MG); Painel de Monitoramento do PNE (Inep); Painel Dinâmico da Fiscalização do Abastecimento; Painel Dinâmico de Preços de Combustíveis e Derivados do Petróleo; Painel do Obrasgov.br; Painel do Orçamento Federal; Painel do Zoneamento Agrícola de Risco Climático (Zarc); Painel Público do Cadastro Nacional de Pessoas Desaparecidas (CNPD); Painel Saneamento Brasil; Painel Transparência Obras Públicas (Belo Horizonte); Portal da Transparência do Recife; Portal dos Mananciais (Sabesp); Portal Hidrológico do Ceará; Primeira Infância em Dados; Radar Nacional da Transparência Pública; Ranking Siconfi; Rede de Atendimento em Direitos Humanos de São Paulo; Resultados (TSE); Sampa+Rural; SAPL da Câmara Municipal de Fortaleza; SAR: Sistema de Acompanhamento de Reservatórios (ANA); Seade Trabalho; SIOPE: Situação de cumprimento dos indicadores constitucionais; SmartLab: Observatório da Erradicação do Trabalho Escravo; SPLegis (Câmara Municipal de São Paulo); Terras Indígenas no Brasil; TomeConta; Mpox — Casos notificados de mpox; SRAG — bancos anuais; SRAG: banco histórico 2009-2012; SRAG: banco histórico 2013-2018; ESAVI — Eventos adversos pós-vacinação; Insumos estratégicos de vacinação; Febre amarela, epizootias; Estabelecimentos de saúde; Tipos de unidade de saúde; SISAGUA — Vigilância — parâmetros básicos; SISAGUA — Controle semestral; SISAGUA — Carros-pipa — população atendida; SISAGUA — Carros-pipa — procedência da água; SISAGUA — Controle mensal — demais parâmetros; SISAGUA — Controle mensal — infraestrutura operacional; SISAGUA — Controle mensal — plano de amostragem; SISAGUA — População abastecida; SISAGUA — Tratamento de água — cadastro; SISAGUA — Vigilância — cianobactérias e cianotoxinas; SISAGUA — Vigilância — demais parâmetros; ANVISA — VigiMed: notificações; ANVISA — VigiMed: medicamentos; ANVISA — VigiMed: reações; ANVISA — Tecnovigilância; ANVISA — Hemovigilância; ANVISA — Medicamentos registrados; ANVISA — CMED: preços de medicamentos; ANVISA — CMED: preços para compras públicas; Tuberculose na saúde indígena; ENANI-2019 — Inquérito nacional de alimentação e nutrição infantil, microdados com 26 bancos imputados; Saúde indígena — Atendimentos da SESAI; Saúde indígena — Recursos humanos da SESAI; Saúde indígena — Esgotamento sanitário em aldeias; Saúde indígena — Gerenciamento de resíduos sólidos; Saúde indígena — Fornecimento e qualidade da água; Saúde indígena — Habilitação e recebimento de incentivo; Saúde indígena — Vigilância alimentar e nutricional indígena; Saúde indígena — Acompanhamento gestacional (SIASI); Saúde indígena — Módulo de morbidades (SIASI); Saúde indígena — Saúde bucal — ficha 3; Saúde indígena — Saúde bucal — ficha 4; Saúde indígena — Saúde bucal — ficha 7; Saúde indígena — Covid-19 em povos indígenas; Atenção primária — PMMB, consolidado; Atenção primária — PMMB, relação nominal de ativos; Atenção primária — PMMB — série histórica; Atenção primária — PMMB, coparticipação; Atenção primária — PMMB Especialista, consolidado; Atenção primária — PMMB Especialista, relação nominal de ativos; Atenção primária — PMMB Especialista, série histórica; Atenção primária — Cadastro vinculado ao Previne Brasil; Atenção primária — Indicador de desempenho do Previne Brasil; Hospitais e leitos; Ocupação hospitalar — Covid-19; Unidades básicas de saúde; ApuraSUS — Apuração e gestão de custos do SUS; Contribuições em consultas públicas; Controle de demandas da CONITEC; Tecnologias e diretrizes; Sisvan · arquivos anuais; DAF — Estoque de medicamentos (BNAFAR/Hórus); Educação em saúde (PVC); IBGE — População estimada; IBGE — População por idade e sexo (Censo); IBGE — PIB dos municípios; IBGE — Nascidos vivos (registro civil); IBGE — Óbitos (registro civil); IBGE — Área territorial e densidade; IBGE — Casamentos (registro civil); IBGE — Divórcios (registro civil); IBGE — Saneamento: abastecimento de água (Censo); IBGE — Saneamento: esgotamento sanitário (Censo); IBGE — Saneamento: destino do lixo (Censo); POWER — Temperatura, radiação solar e vento; FIRMS — Focos de incêndio detectados por satélite; CETESB QUALAR — Índice horário de qualidade do ar por estação, últimas 48 horas (não é concentração) / CETESB · estações de monitoramento; MonitorAr — Concentração horária de poluentes e meteorologia das redes estaduais de qualidade do ar, desde 2022; Atenção primária — SIAPS · atendimento individual; Vigitel — Inquérito telefônico de fatores de risco para doenças crônicas nas capitais, microdados com peso, 2006 a 2024; Comercialização de agrotóxicos; Farmácia Popular · indicadores; Repasses fundo a fundo (FNS); PNS — Pesquisa Nacional de Saúde, microdados de 2013 e 2019; PeNSE — Pesquisa Nacional de Saúde do Escolar, microdados de 2012 a 2024; POF 2017-2018 — Pesquisa de Orçamentos Familiares, microdados com consumo alimentar e despesas; Censo: cor ou raça, sexo e idade; Censo: alfabetização; Censo: população indígena; Censo: população quilombola; Censo: adensamento domiciliar; Censo: material das paredes; Censo: pessoas com deficiência; PNAD Contínua · visita 1; PNAD Contínua · visita 5; PNAD Contínua · 1º trimestre; PNAD Contínua · 2º trimestre; PNAD Contínua · 3º trimestre; PNAD Contínua · 4º trimestre; Acidentes em rodovias federais · ocorrências; Registros Hospitalares de Câncer; MGDI — SAMU 192 · indicadores; MGDI — UPA 24h · indicadores; MGDI — RAPS · indicadores; MGDI — eMulti · indicadores; MGDI — Academia da Saúde · indicadores; MGDI — Saúde bucal · indicadores; MGDI — Telessaúde · indicadores; PET-Saúde — Projetos e bolsas do Programa de Educação pelo Trabalho para a Saúde; Residência médica — Programas e bolsas de residência médica por instituição; Residência em área profissional; Saúde indígena — SESAI · acidentes ofídicos; Saúde indígena — SESAI · arboviroses; Saúde indígena — SESAI · cobertura vacinal; Saúde indígena — SESAI · Covid-19; Saúde indígena — SESAI · cadastro demográfico; Saúde indígena — SESAI · doenças diarreicas agudas; Saúde indígena — SESAI · doenças imunopreveníveis; Saúde indígena — SESAI · doenças respiratórias; Saúde indígena — SESAI · doenças zoonóticas; IBGE — Registro Civil: óbitos fetais; IBGE — Registro Civil: óbitos por residência; Censo: óbitos de moradores; Censo: diagnóstico de autismo; Censo: dificuldades funcionais; PNAD · suplemento de saúde; Área queimada por bioma; SISAM · qualidade do ar modelada; MGDI — Câncer de colo e mama · indicadores; MGDI — Agora Tem Especialistas · cirurgias; MGDI — Equidade · indicadores; MGDI — Pró-Residência · indicadores; MGDI — RNDS · indicadores; MGDI — Saúde bucal e fluoretação · indicadores; IBGE — PAM · lavouras; IBGE — PPM · rebanhos; IBGE — PPM · aquicultura; IBGE — PPM · produção de origem animal; IBGE — PEVS · extração vegetal; IBGE — PEVS · silvicultura; Censo Agro 2017 · agrotóxicos; Censo Agro 2017 · estabelecimentos; Censo Agro 2017 · produtor; Censo: rendimento do trabalho; Censo: frequência escolar; Censo: filhos tidos nascidos vivos; ANVISA · Hemoprod; ANVISA · núcleos de segurança do paciente; ANVISA · produtos para saúde registrados; ANVISA · produtos para saúde, modelos; ANVISA · produtos irregulares; IBAMA · RAPP, emissões atmosféricas; IBAMA · RAPP, efluentes líquidos; SISDEPEN · sistema prisional; ISP-RJ · delegacias; ISP-RJ · municípios; Novo Bolsa Família · pagamentos; BPC · pagamentos; Despesas executadas da União; Transferências de recursos da União; Emendas parlamentares; MUNIC 2024 · perfil dos municípios; IBGE — Projeções da população · revisão 2024; MapBiomas · cobertura e uso da terra; MapBiomas · vegetação secundária; Ligue 180 — Atendimentos da Central de Atendimento à Mulher por semestre, de 2020 a 1S2024, com perfil de vítima e suspeito; CNUC · unidades de conservação; MMA · espécies ameaçadas; INSS · comunicações de acidente de trabalho; INSS · benefícios concedidos; INSS · benefícios mantidos / INSS · benefícios cessados; INSS · benefícios indeferidos; RENAEST · acidentes de trânsito; BNDES · operações de financiamento; BNDES · desembolsos mensais; MAPA · AGROFIT, agrotóxicos registrados; MAPA · Serviço de Inspeção Federal; MAPA · SIPEAGRO; Recife · dengue / Recife · chikungunya / Recife · zika; Porto Alegre · GERCON, consultas especializadas; Minas Gerais · hanseníase; Minas Gerais · aids e HIV; Minas Gerais · tuberculose; Minas Gerais · óbitos por acidentes de transporte; IPCA · série nacional; INPC · série nacional; IPCA-15 · série nacional; MUNIC · edições de 2018 a 2025; ESTADIC · perfil dos estados; MUNIC · suplementos de saneamento básico; SEADE · óbitos de SP, série histórica; SEADE · óbitos de SP, ano corrente; SEADE · nascidos vivos de SP, série histórica; SEADE · nascidos vivos de SP, ano corrente; SEADE · mortalidade geral de SP; SEADE · mortalidade infantil de SP; SEADE · esperança de vida de SP; SEADE · fecundidade de SP; SEADE · painel de saúde de SP; SEADE · IPVS 2022; SEADE · IPVS 2010; SES-GO · mapa de leitos; SES-GO · dengue; SES-GO · zika e chikungunya; SES-GO · internações por arboviroses; SES-GO · síndrome respiratória aguda grave; SES-GO · síndrome gripal; SES-GO · mortalidade; SES-GO · HIV e aids; SES-GO · sífilis; SES-GO · hepatites virais; SES-GO · tuberculose; SES-GO · hanseníase; SES-GO · indicadores da regulação; SES-GO · oncologia; IARC · incidência de câncer em cinco continentes, vol. XII; SB Brasil · levantamento de 1996; PNDS · Pesquisa Nacional de Demografia e Saúde 2006; Covitel · inquérito de 2022; Covitel · inquérito de 2023; Cetic.br · TIC Saúde, estabelecimentos; Cetic.br · TIC Domicílios; Govteca — catálogo de painéis, bases e serviços de interesse público."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3758,7 +3710,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Busca LAI; e-Cidadania (Senado Federal); Olho Vivo SPTrans; Participação (Assembleia Legislativa de Minas Gerais); Pesquisa de Propostas Legislativas (Câmara dos Deputados); POA Transporte; Guaraci."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3770,7 +3722,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: SA|AJP Investigative Journalism Grants (Southern Africa Accountability Journalism Project)."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3794,7 +3746,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Three.js; Layer Cake; Selenium; MuckRock."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3806,7 +3758,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Resultados SINISA 2025."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3818,7 +3770,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Buttondown."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3830,7 +3782,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Spencer Fellowship for Education Reporting."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3850,7 +3802,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Tanzania - Demographic and Health Survey and Malaria Indicator Survey 2022; Ethiopia - High Frequency Phone Survey 2020-2024; World Bank Data Catalog."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3862,7 +3814,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Beautiful Soup."
   },
-  {
+{
     "date": "2026-11-16",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-16",
@@ -3874,7 +3826,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Figma: The collaborative canvas for design, code, and AI."
   },
-  {
+{
     "date": "2026-11-15",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-15",
@@ -3886,7 +3838,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Global Economic Monitor."
   },
-  {
+{
     "date": "2026-11-15",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-15",
@@ -3898,7 +3850,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: datasette-enrichments."
   },
-  {
+{
     "date": "2026-11-15",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-15",
@@ -3910,7 +3862,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: California Health Equity Fellowship."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -3922,7 +3874,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Gênero e Número."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -3938,7 +3890,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Global Human Settlement - Datasets - European Commission; Global Surface Water - Data Access."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -3954,7 +3906,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: R; Python Record Linkage Toolkit."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -3966,7 +3918,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship at the University of Michigan &#8211; Grants for Journalists."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -3994,7 +3946,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: The AI analytics platform; GitHub; Data Analysis Expressions (DAX) Reference; Cube; GitHub."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -4038,7 +3990,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship (International Applicants) - GFMD; Fund for Investigative Journalism seed and regular grants - GFMD; The Gordon N. Fisher / Journalists for Human Rights Fellowship - GFMD; International Nieman Fellowship - GFMD; Equality Fund Global Journalism Fellowship 2026–2027 - GFMD; Call for Proposals - Cross-border Media Literacy (2027) - GFMD; Call for Proposals: Journalism Partnerships - Pluralism (2027) - GFMD; Call for Proposals: Journalism Partnerships - Collaborations (2027) - GFMD; Human-Scale AI: Call for Proposals - GFMD."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -4066,7 +4018,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Tableau; Vega; Sigma; Microsoft Power BI; Plotly para Python."
   },
-  {
+{
     "date": "2026-11-10",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-10",
@@ -4078,7 +4030,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Quanteda."
   },
-  {
+{
     "date": "2026-11-09",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-09",
@@ -4090,7 +4042,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: 2026 ArcGIS StoryMaps Competition."
   },
-  {
+{
     "date": "2026-11-09",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-09",
@@ -4110,7 +4062,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Welcome to Python.org; R: The R Project for Statistical Computing; Zebra BI | Actionable Reporting Made Easy."
   },
-  {
+{
     "date": "2026-11-09",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-09",
@@ -4126,7 +4078,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: pandas - Python Data Analysis Library; Power BI Theme Generator - Create Professional Themes in Seconds | Power UI | Power UI."
   },
-  {
+{
     "date": "2026-11-06",
     "type": "atualizacao-editorial",
     "title": "Situação das modalidades RJI 2027 confirmada — 2026-11-06",
@@ -4142,7 +4094,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "As duas modalidades foram conferidas na página oficial do RJI em 06/11/2026 e atualizadas de preparar para aberta. Prazo oficial: 08/01/2027. Atualização de situação; não representa novas chamadas."
   },
-  {
+{
     "date": "2026-11-03",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-03",
@@ -4158,7 +4110,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas ferramentas aprovadas individualmente com fontes primárias e revisão editorial: SamGeo — segmentação de imagens geoespaciais com IA; HOT Tasking Manager — mapeamento humanitário colaborativo."
   },
-  {
+{
     "date": "2026-11-02",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-11-02",
@@ -4178,7 +4130,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Três ferramentas verificadas em documentação primária, com limites de programação, privacidade, licenciamento e cobrança identificados."
   },
-  {
+{
     "date": "2026-11-02",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-11-02",
@@ -4194,7 +4146,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas chamadas confirmadas em fontes oficiais: IJP Nordeuropa até 15/11/2026 (restrita à Alemanha e países nórdicos/bálticos) e RJI Student Innovation até 08/11/2026 (bolsa individual restrita à Missouri School of Journalism; redações podem propor projetos)."
   },
-  {
+{
     "date": "2026-11-01",
     "type": "atualizacao-editorial",
     "title": "Nove recursos verificados — 4 oportunidades, 3 ferramentas e 2 bases",
@@ -4238,7 +4190,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Fontes primárias e duplicidades conferidas; três chamadas encerradas e uma data prorrogada corrigidas no catálogo."
   },
-  {
+{
     "date": "2026-10-31",
     "type": "atualizacao-editorial",
     "title": "Três recursos verificados — ONU, PondPilot e Happy Planet Index 2026",
@@ -4258,7 +4210,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Fellowship restrita a nacionais de países menos desenvolvidos, ferramenta de SQL local e índice global de bem-estar; ressalvas de prazo, privacidade e licença nas fichas."
   },
-  {
+{
     "date": "2026-10-31",
     "type": "nova-oportunidade",
     "title": "Duas chamadas europeias de apoio institucional ao jornalismo — 31/10/2026",
@@ -4274,7 +4226,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Pluralismo e proteção de jornalistas: editais institucionais da Comissão Europeia com prazos, requisitos de consórcio, limites territoriais e cofinanciamento explicitados. Não são bolsas individuais."
   },
-  {
+{
     "date": "2026-10-31",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-10-31 — opportunities",
@@ -4290,7 +4242,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros novos com fontes primárias, verificação de duplicidade e limitações editoriais documentadas: CFR — Edward R. Murrow Press Fellowship 2027–28; Mozilla Foundation — Fellowships 2027–28."
   },
-  {
+{
     "date": "2026-10-31",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-31 — tools",
@@ -4310,7 +4262,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros novos com fontes primárias, verificação de duplicidade e limitações editoriais documentadas: OSoMeNet — redes de difusão em mídias sociais; reactable — tabelas interativas em R; SauceNAO — busca reversa especializada de imagens."
   },
-  {
+{
     "date": "2026-10-31",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-10-31 — datasets",
@@ -4334,7 +4286,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros novos com fontes primárias, verificação de duplicidade e limitações editoriais documentadas: Global Forest Watch — portal aberto de dados florestais; TidyTuesday — acervo semanal de bases para análise; ProPublica Data Store — arquivo histórico 2013–2023; nycdogs — licenças e ocorrências de mordidas em Nova York."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "dados",
     "title": "Três bases verificadas: energia global e pesquisa acadêmica",
@@ -4354,7 +4306,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Global Integrated Power Tracker, Global Solar Power Tracker e OpenAlex, com fontes primárias, cadência, escopo, licenciamento e limitações documentados."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "ferramentas",
     "title": "Chartist e RustGIS — ferramentas encontradas em newsletter",
@@ -4370,7 +4322,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas ferramentas extraídas de links rastreados na newsletter Quantum of Sollazzo #680 e verificadas em fontes primárias, com limites técnicos e de privacidade documentados."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "ferramentas",
     "title": "Vega-Lite e Inkscape — ferramentas de visualização verificadas",
@@ -4386,7 +4338,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas de código aberto verificadas em documentação primária, com limites de uso e exigências de validação jornalística registrados."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "nova-oportunidade",
     "title": "Duas bolsas de reportagem IWMF — 30/10/2026",
@@ -4402,7 +4354,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Fontes oficiais IWMF verificadas; ambas recebem candidaturas contínuas, têm elegibilidade restrita aos Estados Unidos e não possuem prazo final fixo informado."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-10-30",
@@ -4418,7 +4370,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Dois portais de dados oficiais verificados, com escopo, atualização variável e limitações de comparabilidade documentados."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-30",
@@ -4434,7 +4386,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas de geoprocessamento verificadas em documentação primária, com limitações de acesso, licenciamento e validação de dados descritas."
   },
-  {
+{
     "date": "2026-10-30",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-10-30",
@@ -4450,7 +4402,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas chamadas verificadas em fontes primárias em 30/10/2026, com prazo, elegibilidade restrita e ausência de duplicidade conferidos."
   },
-  {
+{
     "date": "2026-10-29",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-29",
@@ -4462,7 +4414,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Crawlback — busca em páginas arquivadas do Common Crawl."
   },
-  {
+{
     "date": "2026-10-29",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-10-29",
@@ -4478,7 +4430,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: OKBR — Índice de Dados Abertos para Cidades 2023; Open Knowledge Brasil — Monitor da INDA 2023–2025."
   },
-  {
+{
     "date": "2026-10-29",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-29",
@@ -4490,7 +4442,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Querido Diário — Tecnologias na Educação."
   },
-  {
+{
     "date": "2026-10-28",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-28",
@@ -4502,7 +4454,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registro aprovado com fonte oficial e revisão editorial: Playwright — automação e testes de navegadores."
   },
-  {
+{
     "date": "2026-10-28",
     "type": "nova-oportunidade",
     "title": "Publicação editorial verificada — 2026-10-28",
@@ -4514,7 +4466,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registro aprovado com fonte oficial e revisão editorial: HIIG — Impact AI Fellowship 2027."
   },
-  {
+{
     "date": "2026-10-26",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-26",
@@ -4538,7 +4490,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Tableau Public; Canva — gráficos e visualização; OpenLayers; STAC — SpatioTemporal Asset Catalog."
   },
-  {
+{
     "date": "2026-10-25",
     "type": "dados",
     "title": "Publicação editorial verificada — 2026-10-25",
@@ -4554,7 +4506,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Global Fishing Watch — conjuntos e APIs marítimas; U.S. Census Bureau — data.census.gov."
   },
-  {
+{
     "date": "2026-10-25",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-25",
@@ -4582,7 +4534,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Camelot — extração de tabelas de PDF; Observable Framework; PostGIS; Whitebox — ferramentas geoespaciais; tmap — mapas temáticos em R."
   },
-  {
+{
     "date": "2026-10-24",
     "type": "dados",
     "title": "Quatro bases verificadas para finanças, educação, Pix e transparência municipal",
@@ -4606,7 +4558,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Publicação editorial individualizada após verificação em fontes primárias: cadastro de plataformas de crowdfunding da CVM, catálogo de dados abertos do FNDE, estatísticas do Pix do Banco Central e portal/API de transparência de Ararendá."
   },
-  {
+{
     "date": "2026-10-24",
     "type": "fontes",
     "title": "Duas novas fontes oficiais recorrentes de dados públicos",
@@ -4622,7 +4574,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O monitoramento passa a incluir o catálogo geral do FNDE e o portal/API municipal de Ararendá, com escopo, cadência e papel editorial registrados."
   },
-  {
+{
     "date": "2026-10-24",
     "type": "prazo",
     "title": "Dois prazos de oportunidade encerrados em 23/10",
@@ -4638,7 +4590,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Os prazos confirmados terminaram em 23/10/2026; os registros da bolsa FAPESP/UFABC MetaFavela e da travel fellowship da WCSJ foram movidos de abertos para encerrados."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-23",
@@ -4658,7 +4610,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Flourish; kepler.gl; Leaflet."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "ferramentas",
     "title": "Publicação editorial verificada — 2026-10-23",
@@ -4674,7 +4626,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: H3 — índice geoespacial hierárquico; RAWGraphs."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "dados",
     "title": "Paraíba — Portal de Dados Abertos e API",
@@ -4686,7 +4638,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O novo ecossistema estadual foi catalogado com portal CKAN, API pública documentada, sete grupos temáticos, licença CC BY 4.0 e ressalvas sobre cobertura e atualização variáveis por conjunto."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "fontes",
     "title": "Portal de Dados Abertos da Paraíba",
@@ -4698,7 +4650,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Nova fonte oficial recorrente para monitorar bases estaduais de transparência, orçamento, compras, convênios, pessoal e saúde."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "ferramentas",
     "title": "RJI + Chalkbeat — Source Auditing Tool",
@@ -4710,7 +4662,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta gratuita de auditoria de diversidade de fontes, revisada na fonte oficial, com ressalvas de privacidade e acesso por demonstração."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "ferramentas",
     "title": "QuitérIA — ferramenta de monitoramento legislativo verificada",
@@ -4722,7 +4674,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta Elas no Congresso/AzMina incorporada após auditoria do acervo histórico, com documentação oficial e ressalvas sobre limitações da classificação automatizada."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "nova-oportunidade",
     "title": "Vital Impacts abre bolsas internacionais para fotografia documental ambiental",
@@ -4734,7 +4686,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Edital oficial confirmado: uma bolsa de US$ 20 mil, seis de US$ 5 mil e dez mentorias para fotografia documental ambiental. Prazo em 30/11/2026, com exigências de portfólio, proposta e critérios de isenção de taxa."
   },
-  {
+{
     "date": "2026-10-23",
     "type": "ferramentas",
     "title": "Quatro ferramentas verificadas para investigação digital e segurança documental",
@@ -4758,7 +4710,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Adicionados Arctic Shift, Web Archive Viewer, DocHush PDF Redaction Checker e Pangram, com fontes oficiais, limites de acesso e ressalvas de cobertura, privacidade e confiabilidade. Pangram é ferramenta de triagem probabilística e não prova autoria."
   },
-  {
+{
     "date": "2026-10-22",
     "type": "nova-oportunidade",
     "title": "EJN abre bolsas para cobertura da primeira COP do Tratado do Alto-Mar",
@@ -4770,7 +4722,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Chamada internacional selecionará dez jornalistas de países costeiros para cobrir a BBNJ COP1 em Nova York. O Radar registrou prazo, custos cobertos, exigência de experiência em oceanos, carta para freelancers, trabalho em inglês e elegibilidade brasileira."
   },
-  {
+{
     "date": "2026-10-22",
     "type": "dados",
     "title": "Copernicus lança série anual de indicadores globais do clima",
@@ -4782,7 +4734,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Base recém-publicada reúne onze indicadores climáticos rastreáveis ao IPCC, com CSV, NetCDF, STAC, documentação, incertezas e séries que chegam a 2025. Cobertura, granularidade e limites de uso foram individualizados."
   },
-  {
+{
     "date": "2026-10-22",
     "type": "ferramentas",
     "title": "Investigação de incêndios e utilitários locais entram no Radar",
@@ -4798,7 +4750,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas ferramentas verificadas: metodologia da Bellingcat para medir danos de incêndios com satélite e SIG; e coleção de utilitários sem login para texto, dados e arquivos, com alertas de privacidade e validação."
   },
-  {
+{
     "date": "2026-10-22",
     "type": "fontes",
     "title": "Copernicus Climate Data Store entra no monitoramento",
@@ -4810,7 +4762,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O catálogo oficial passa a ser acompanhado semanalmente para novas bases climáticas, versões, documentação e APIs."
   },
-  {
+{
     "date": "2026-10-21",
     "type": "prazo",
     "title": "Prazo da Ochberg Fellowship 2027 encerrado",
@@ -4822,7 +4774,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O prazo oficial terminou em 20/10/2026; o registro foi movido de aberto para encerrado."
   },
-  {
+{
     "date": "2026-10-21",
     "type": "nova-oportunidade",
     "title": "Better Life Lab abre bolsas contínuas para reportagens sobre cuidado",
@@ -4834,7 +4786,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Chamada da New America recebe propostas em fluxo contínuo para reportagens orientadas a soluções sobre cuidado. Valor típico, foco temático, prazo de produção, pagamento após publicação e ausência de confirmação explícita de elegibilidade brasileira foram registrados."
   },
-  {
+{
     "date": "2026-10-21",
     "type": "dados",
     "title": "Fiquem Sabendo cruza contas irregulares com candidaturas de 2026",
@@ -4846,7 +4798,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Planilha consolidada reúne listas de Tribunais de Contas, histórico, fontes e aba eleitoral pareada com dados do TSE. O Radar explicita que inclusão não significa inelegibilidade, que decisões podem mudar e que as listas estaduais não são diretamente comparáveis."
   },
-  {
+{
     "date": "2026-10-21",
     "type": "ferramentas",
     "title": "TimelineJS amplia recursos para narrativas cronológicas",
@@ -4858,7 +4810,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta aberta permite criar e incorporar linhas do tempo multimídia com planilha ou JSON. O registro alerta sobre publicação dos dados da planilha, permissões de edição, testes responsivos e a transição para a versão reimaginada apresentada em 2026."
   },
-  {
+{
     "date": "2026-10-21",
     "type": "fontes",
     "title": "Transparência pública e jornalismo de soluções entram no monitoramento",
@@ -4874,7 +4826,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas fontes recorrentes de alta utilidade passam a ser acompanhadas: bases brasileiras obtidas por LAI e oportunidades e recursos internacionais de jornalismo de soluções. Achados continuam sujeitos à confirmação na fonte oficial."
   },
-  {
+{
     "date": "2026-10-20",
     "type": "fontes",
     "title": "Reporters Respond corrige endereço oficial de apoio emergencial",
@@ -4886,7 +4838,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A fonte de apoio emergencial, jurídico e de segurança para jornalistas em risco foi confirmada como global e teve o link antigo substituído pela página oficial vigente."
   },
-  {
+{
     "date": "2026-10-20",
     "type": "nova-oportunidade",
     "title": "Metadados territoriais e liderança em visualização",
@@ -4902,7 +4854,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas chamadas oficialmente abertas: bolsa técnica para dados abertos e metadados territoriais, com prazo em 23/10, e autocandidaturas a sete funções de direção da DVS, até 30/10. Requisitos, valores informados, elegibilidade e condições de participação foram registrados individualmente."
   },
-  {
+{
     "date": "2026-10-20",
     "type": "dados",
     "title": "Gênero e Número reúne bases abertas de suas reportagens",
@@ -4914,7 +4866,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Catálogo oficial reúne planilhas e arquivos de apurações sobre gênero, raça, saúde, violência, política, trabalho e eleições, com heterogeneidade de fontes, períodos e formatos explicitada."
   },
-  {
+{
     "date": "2026-10-20",
     "type": "ferramentas",
     "title": "Indicator organiza acervo de guias práticos de OSINT",
@@ -4926,7 +4878,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Acervo pesquisável reúne procedimentos de investigação digital, publicidade, criptoativos, monitoramento e verificação, com limites de assinatura, acesso e confirmação independente registrados."
   },
-  {
+{
     "date": "2026-10-19",
     "type": "nova-oportunidade",
     "title": "Auditoria consolidada de oportunidades e fontes — outubro de 2026",
@@ -4954,7 +4906,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Auditoria editorial de 49 oportunidades do levantamento externo, inclusão de chamadas ausentes, verificação de requisitos e prazos, atualização de fontes institucionais e correção de chamadas fechadas. Critérios de elegibilidade e links oficiais registrados em docs/audit-artifact-2026-10.md."
   },
-  {
+{
     "date": "2026-10-19",
     "type": "nova-oportunidade",
     "title": "JSK abre ciclo 2027–28 com bolsa atualizada",
@@ -4966,7 +4918,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A chamada passou de preparação para aberta. A página oficial confirma prazo em 02/12/2026 às 13h do Pacífico e apoio de US$ 135 mil para nove meses, além de tuition e cobertura de saúde."
   },
-  {
+{
     "date": "2026-10-19",
     "type": "dados",
     "title": "CVM detalha informes diários de fundos",
@@ -4978,7 +4930,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Arquivos em CSV/ZIP registram carteira, patrimônio, cota, captações, resgates e cotistas por fundo e data, com janela móvel, histórico e rotina de reapresentações documentados."
   },
-  {
+{
     "date": "2026-10-19",
     "type": "ferramentas",
     "title": "Flowsint organiza investigações OSINT em grafos",
@@ -4990,7 +4942,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta aberta reúne entidades, relações e enriquecedores para infraestrutura digital, contas, criptocarteiras e fontes públicas, com requisitos técnicos, chaves externas e limites de verificação registrados."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "dados",
     "title": "Bases de investigação: OpenSanctions e cadastro de fundos CVM",
@@ -5006,7 +4958,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas bases com documentação de cobertura, limites metodológicos e condições de acesso: entidades e sanções globais e cadastro regulatório brasileiro de fundos."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "ferramentas",
     "title": "Bellingcat: preservação de evidências e rastreamento aéreo",
@@ -5022,7 +4974,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramentas para arquivamento de evidências digitais e análise de histórico de voos, com observações sobre configuração, acesso e limites de verificação."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "prazo",
     "title": "Prazo do Swiss Viz Awards 2026 encerrado",
@@ -5034,7 +4986,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O prazo confirmado terminou em 16/10/2026; o registro foi movido de aberto para encerrado sem alterar as regras históricas da edição."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "nova-oportunidade",
     "title": "Residência internacional aprofunda cobertura de migração",
@@ -5046,7 +4998,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Fellowship da Toronto Metropolitan University aceita jornalistas contratados ou freelancers com pelo menos cinco anos de experiência, oferece até CAD 5 mil para residência de 20 a 35 dias em 2027 e recebe candidaturas até 01/11/2026 às 12h no horário do leste."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "dados",
     "title": "Vacinação brasileira e desigualdades globais em saúde",
@@ -5062,7 +5014,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O PNI oferece arquivos mensais em CSV com 60 variáveis e atualização semanal; o repositório da OMS reúne indicadores desagregados, metadados, planilhas e API. O Radar registra correções retroativas, denominadores, heterogeneidade metodológica e origem externa de parte das estimativas como limitações."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "ferramentas",
     "title": "OMS oferece análise visual de desigualdades em saúde",
@@ -5074,7 +5026,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta gratuita explora, compara e exporta medidas de desigualdade em gráficos, mapas e tabelas; a edição Plus permite trabalhar offline no Windows com dados próprios, sem dispensar a revisão de metadados e compatibilidade entre fontes."
   },
-  {
+{
     "date": "2026-10-18",
     "type": "fontes",
     "title": "Saúde desigual e migração entram no monitoramento",
@@ -5090,7 +5042,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Duas fontes oficiais passam a ser acompanhadas mensalmente para novos conjuntos, ferramentas, publicações e chamadas sobre equidade em saúde e migração."
   },
-  {
+{
     "date": "2026-10-16",
     "type": "nova-oportunidade",
     "title": "National Geographic financia narrativas sobre culturas e religiões",
@@ -5102,7 +5054,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Chamada global para pessoas com 18 anos ou mais, candidatura em inglês e prazo em 01/12/2026. Os dois níveis oferecem até US$ 20 mil ou US$ 100 mil; relação com as comunidades retratadas e portfólio são requisitos centrais."
   },
-  {
+{
     "date": "2026-10-16",
     "type": "dados",
     "title": "Mandatos e responsabilidades da ONU ganham registro pesquisável",
@@ -5114,7 +5066,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Portal beta oficial permite pesquisar documentos que estabelecem mandatos, versões, entidades executoras, relatórios e vínculos com o ciclo orçamentário. A ausência de API pública e a necessidade de conferir os documentos originais foram registradas."
   },
-  {
+{
     "date": "2026-10-16",
     "type": "ferramentas",
     "title": "GIJN reúne métodos e casos para planejar impacto investigativo",
@@ -5126,7 +5078,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Acervo gratuito combina dez estudos de caso, entrevistas em 20 países, relatório, infográfico e referências para estruturar teoria de mudança e avaliação de impacto sem confundir exemplos históricos com causalidade comprovada."
   },
-  {
+{
     "date": "2026-10-16",
     "type": "fontes",
     "title": "Registro de mandatos da ONU entra no monitoramento",
@@ -5138,7 +5090,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A fonte oficial passa a ser acompanhada mensalmente para novos documentos, entidades, programas e vínculos orçamentários."
   },
-  {
+{
     "date": "2026-10-15",
     "type": "nova-oportunidade",
     "title": "True Story Award 2027 aceita reportagens em português",
@@ -5150,7 +5102,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Prêmio global para reportagens escritas publicadas entre 01/10/2025 e 30/09/2026. Há três categorias de US$ 20 mil, inscrição em português e prazo oficial em 31/10/2026 às 12h UTC."
   },
-  {
+{
     "date": "2026-10-15",
     "type": "dados",
     "title": "Gastos federais com recuperação de infraestrutura pós-desastres",
@@ -5162,7 +5114,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Planilha obtida por LAI pela Fiquem Sabendo detalha transferências, municípios, tipos de desastre, objetos, documentos e etapas da despesa entre 2023 e setembro de 2026. O registro diferencia empenho de pagamento e alerta que os dados não comprovam execução física."
   },
-  {
+{
     "date": "2026-10-15",
     "type": "ferramentas",
     "title": "Pesquisa internacional e monitoramento ambiental municipal",
@@ -5174,7 +5126,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O guia da GIJN reúne métodos multilíngues para localizar fontes e documentos oficiais; a ferramenta do INPE organiza indicadores de desmatamento, degradação, mineração e fogo por município e células territoriais. Limitações de busca, IA, metodologia e interpretação de alertas foram registradas."
   },
-  {
+{
     "date": "2026-10-15",
     "type": "fontes",
     "title": "True Story Award entra no monitoramento recorrente",
@@ -5186,7 +5138,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A página oficial do prêmio passa a ser acompanhada mensalmente para novas edições, alterações de regulamento e prazos."
   },
-  {
+{
     "date": "2026-10-15",
     "type": "prazo",
     "title": "Prazo do Story to Life encerrado",
@@ -5198,7 +5150,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A fonte oficial manteve o fechamento em 14/10/2026 às 23h59 GMT; o registro foi movido de aberto para encerrado."
   },
-  {
+{
     "date": "2026-10-12",
     "type": "dados",
     "title": "Telegram antivacina no Brasil e desertos de notícias na América Latina",
@@ -5214,7 +5166,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Dois recursos oficialmente verificados: corpus acadêmico de quase 4 milhões de mensagens públicas do Telegram no ecossistema antivacina brasileiro e portal regional sobre disponibilidade e qualidade da informação local em cinco países latino-americanos. Amostragem, acesso, ética e comparabilidade foram registrados como limitações."
   },
-  {
+{
     "date": "2026-10-12",
     "type": "ferramentas",
     "title": "yt-dlp para coleta e preservação audiovisual",
@@ -5226,7 +5178,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta livre de linha de comando para baixar vídeo, áudio, legendas e metadados de milhares de sites, com ressalvas sobre mudanças nas plataformas, dependências, documentação da coleta, direitos autorais, privacidade e controles de acesso."
   },
-  {
+{
     "date": "2026-10-12",
     "type": "fontes",
     "title": "Nova fonte institucional de dados de pesquisa",
@@ -5238,7 +5190,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O repositório institucional da Unicamp passa a ser acompanhado mensalmente para descoberta de dados, códigos e materiais de reprodutibilidade."
   },
-  {
+{
     "date": "2026-10-11",
     "type": "dados",
     "title": "Dados por Direitos reúne 59 recursos para apurações sensíveis",
@@ -5250,7 +5202,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Coleção oficial da Escola de Dados / Open Knowledge Brasil com bases, documentos, ferramentas e guias. O registro explicita a heterogeneidade dos recursos e os cuidados éticos necessários em apurações sobre populações vulneráveis."
   },
-  {
+{
     "date": "2026-10-11",
     "type": "ferramentas",
     "title": "Caixa de Ferramentas do Jornalismo de Dados",
@@ -5262,7 +5214,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Catálogo aberto e colaborativo reúne 226 recursos para visualização, extração, análise, cartografia, limpeza, redes, OSINT, IA e bancos de dados, com filtros por plataforma e código aberto."
   },
-  {
+{
     "date": "2026-10-10",
     "type": "nova-oportunidade",
     "title": "Tarbell abre grants institucionais globais para jornalismo de IA",
@@ -5274,7 +5226,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Chamada mundial para veículos com ou sem fins lucrativos, com grants de US$ 50 mil a US$ 500 mil+ e prazo em 11/12/2026. O registro explicita requisitos de organização, orçamento, equipe, alcance e foco editorial."
   },
-  {
+{
     "date": "2026-10-10",
     "type": "dados",
     "title": "Amazon Mining Watch: mineração de ouro em toda a Amazônia",
@@ -5286,7 +5238,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Mapa e downloads abertos de detecções em GeoJSON e máscaras raster, com série desde 2018, atualizações trimestrais e documentação sobre modelo, resolução, dados provisórios e erros de detecção."
   },
-  {
+{
     "date": "2026-10-10",
     "type": "ferramentas",
     "title": "Duas ferramentas verificadas para Telegram e dados societários",
@@ -5302,7 +5254,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "TRACEON.re pesquisa e monitora mensagens públicas do Telegram; OpenCheck cruza registros corporativos, sanções e fontes de beneficiários em padrão BODS. Cobertura, privacidade e confirmação na fonte original foram registradas como limitações."
   },
-  {
+{
     "date": "2026-10-10",
     "type": "fontes",
     "title": "Nova fonte pan-amazônica de mineração e desmatamento",
@@ -5314,7 +5266,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Fonte oficial adicionada com prioridade alta e cadência trimestral para acompanhar dados, metodologia e novos produtos sobre mineração de ouro na Pan-Amazônia."
   },
-  {
+{
     "date": "2026-10-10",
     "type": "ferramentas",
     "title": "Guia verificado sobre dados e violência de gênero",
@@ -5326,7 +5278,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Recurso metodológico oficial sobre bases, lacunas e interpretação responsável de evidências sobre violência de gênero. O material integral é disponibilizado mediante formulário da organização; não é uma oportunidade aberta."
   },
-  {
+{
     "date": "2026-10-10",
     "type": "ferramentas",
     "title": "Duas ferramentas verificadas para investigação e formação",
@@ -5342,7 +5294,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Nova fonte monitorada: Open Measures. Open Measures: pesquisa OSINT com acesso público limitado a 39 consultas diárias e dados com seis meses de defasagem. SJN: guia metodológico gratuito disponível em português. Ambos confirmados em fontes oficiais. A Poynter Brain Health Fellowship foi examinada, mas o prazo de 22/09/2026 já encerrou; não foi publicada como oportunidade aberta."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "nova-oportunidade",
     "title": "IJ4EU 2026/27: duas chamadas futuras para investigação transfronteiriça",
@@ -5358,7 +5310,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Chamadas confirmadas para 01/12/2026–02/02/2027. Brasileiros podem integrar equipes, mas cada candidatura precisa ter membros residentes em pelo menos dois países europeus elegíveis; recomendação é monitorar e estruturar parceria antes da abertura."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "dados",
     "title": "Indicadores comparáveis de saúde na América Latina e Caribe",
@@ -5370,7 +5322,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Compêndio de OCDE, BID e Banco Mundial, lançado em 29/09/2026, com indicadores de saúde, desigualdade, gastos, qualidade do cuidado e digitalização; limitações de comparabilidade registradas."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "ferramentas",
     "title": "DesagregaBiomasBR: dados ambientais oficiais dentro do QGIS",
@@ -5382,7 +5334,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Plugin FAO–INPE com assistente para selecionar e recortar PRODES, DETER, TerraClass e Área Queimada por territórios e áreas de interesse."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "dados",
     "title": "Digital News Report 2026: painel e série histórica",
@@ -5394,7 +5346,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Base internacional do Reuters Institute com mais de uma década de indicadores sobre consumo, confiança, pagamento e plataformas de notícias; metodologia e limitações de survey online registradas no catálogo."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "ferramentas",
     "title": "Meaningfully: busca semântica local em planilhas",
@@ -5406,7 +5358,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Ferramenta open-source para localizar trechos por significado em CSV e planilhas; estágio alfa, limites de escala e necessidade de revisão humana descritos no registro."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "fontes",
     "title": "Curadorias internacionais de grants: Grants for Journalists e GFMD",
@@ -5426,7 +5378,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Nova frente de descoberta independente: monitoramento diário do LinkedIn Grants for Journalists, revisão semanal de seu catálogo e diretório de financiamento GFMD. Todas as chamadas identificadas exigem confirmação de prazo e elegibilidade na fonte primária; curadorias podem conter anúncios encerrados ou atrasados."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "dados",
     "title": "Rodada extra 2: SISAGUA fora do padrão e revisão SINASC 2026",
@@ -5442,7 +5394,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Novo conjunto de amostras fora do padrão atualizado em 02/10; SINASC revalidado com segunda prévia de 2026 e ressalvas sobre revisões de dados."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "ferramentas",
     "title": "Rodada extra 2: QuitérIA atualizada com fonte e metodologia oficiais",
@@ -5454,7 +5406,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Registro existente revalidado e corrigido para o painel oficial Elas no Congresso, com descrição de IA, código aberto e revisão humana; identificado em newsletter de 11/09."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "dados",
     "title": "Rodada extra 1: análises mensais de qualidade da água no SISAGUA",
@@ -5466,7 +5418,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Dados oficiais por prestador e período; recursos atualizados em 02/10/2026. Não mede uso industrial de água; dados requerem avaliação de cobertura e consistência."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "ferramentas",
     "title": "Rodada extra 1: XTools para auditar edições da Wikipédia",
@@ -5478,7 +5430,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Análise de histórico, autoria e padrões de edição, identificada em newsletter Indicator e confirmada na documentação oficial Wikimedia."
   },
-  {
+{
     "date": "2026-10-09",
     "type": "fontes",
     "title": "Rodada extra 1: fontes oficiais SUS e Wikimedia",
@@ -5494,7 +5446,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Novas fontes recorrentes, com cadências semanal e mensal."
   },
-  {
+{
     "date": "2026-10-08",
     "type": "nova-oportunidade",
     "title": "GIJN abre inscrições para bolsas da GIJC27",
@@ -5506,7 +5458,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Chamada confirmada até 31/01/2027; bolsa integral ou parcial, prioridade ao Sul Global e custos não cobertos discriminados."
   },
-  {
+{
     "date": "2026-10-08",
     "type": "dados",
     "title": "ANA disponibiliza geosserviço de outorgas federais de uso da água",
@@ -5518,7 +5470,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Substitui o catálogo ferroviário norte-americano por registros georreferenciados de outorgas federais da ANA desde 2001, acessíveis via ArcGIS REST. Útil para apuração de uso da água, com ressalva de que não cobre outorgas estaduais nem consumo efetivo."
   },
-  {
+{
     "date": "2026-10-08",
     "type": "ferramentas",
     "title": "JEO Maps entra no catálogo de geojornalismo",
@@ -5530,7 +5482,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Plugin WordPress open-source identificado em newsletter do Observatório da Imprensa de 28/08 e confirmado na documentação oficial."
   },
-  {
+{
     "date": "2026-10-07",
     "type": "nova-oportunidade",
     "title": "Our World in Data abre vaga internacional para escrita baseada em dados",
@@ -5542,7 +5494,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Entrou a vaga remota e internacional com faixa de £80 mil a £120 mil anuais, análise mensal até preenchimento e exigência eliminatória de três textos prévios em inglês."
   },
-  {
+{
     "date": "2026-10-07",
     "type": "dados",
     "title": "Inventário global do Climate TRACE amplia a apuração climática",
@@ -5554,7 +5506,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A base entrou com dados mensais globais por fonte, setor e país, arquivos CSV e geoespaciais, BigQuery e API beta, além de ressalvas metodológicas e de confiança."
   },
-  {
+{
     "date": "2026-10-07",
     "type": "ferramentas",
     "title": "OCR local reforça o trabalho com documentos digitalizados",
@@ -5566,7 +5518,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "OCRmyPDF entrou como recurso aberto para tornar PDFs escaneados pesquisáveis localmente, com processamento em lote, PDF/A, API e advertências sobre qualidade, colunas e manuscritos."
   },
-  {
+{
     "date": "2026-10-07",
     "type": "fontes",
     "title": "Duas fontes oficiais passam a ser monitoradas",
@@ -5582,7 +5534,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O catálogo passa a acompanhar mensalmente o inventário e a API do Climate TRACE e a documentação e os lançamentos do OCRmyPDF; o endereço geral da GIJN também foi corrigido após a rota temática antiga retornar 404."
   },
-  {
+{
     "date": "2026-10-06",
     "type": "nova-oportunidade",
     "title": "Pulitzer Center abre vaga global em IA e jornalismo",
@@ -5594,7 +5546,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Entrou a vaga remota e global da AI Accountability Network, aberta até preenchimento e com exigência de cinco anos de experiência, inglês e um idioma adicional — incluindo português."
   },
-  {
+{
     "date": "2026-10-06",
     "type": "dados",
     "title": "Edificações globais da Overture entram no Radar",
@@ -5606,7 +5558,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A base mensal de edificações entrou com cobertura global, GeoParquet, acesso por S3/Azure e ferramentas geoespaciais, além de ressalvas sobre precisão no Sul Global, licenças e retenção de versões."
   },
-  {
+{
     "date": "2026-10-06",
     "type": "ferramentas",
     "title": "Parser local amplia a triagem documental",
@@ -5618,7 +5570,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "LiteParse entrou como parser local e open-source para PDFs e outros documentos, com OCR opcional, caixas delimitadoras e saídas em Markdown, JSON, texto e screenshots."
   },
-  {
+{
     "date": "2026-10-06",
     "type": "fontes",
     "title": "Overture Maps passa a ser monitorada como fonte oficial",
@@ -5630,7 +5582,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O catálogo ganhou a documentação oficial da Overture para acompanhar lançamentos mensais de dados cartográficos; a cadência do Garimpo também foi corrigida de diária para semanal após mudança editorial publicada pelo próprio veículo."
   },
-  {
+{
     "date": "2026-10-05",
     "type": "nova-oportunidade",
     "title": "Prêmio internacional de demografia e saúde planetária",
@@ -5642,7 +5594,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Entrou a chamada do WH Gates Institute e parceiros, aberta até 9 de outubro para trabalhos de 2026 ou rascunhos com destino editorial; há duas categorias de US$500."
   },
-  {
+{
     "date": "2026-10-05",
     "type": "dados",
     "title": "Regularização ambiental rural ganha painel federal",
@@ -5654,7 +5606,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O painel do Serviço Florestal Brasileiro entrou com cobertura nacional, periodicidade mensal, granularidade municipal, dicionário de dados e ressalvas sobre agregação e extração."
   },
-  {
+{
     "date": "2026-10-05",
     "type": "ferramentas",
     "title": "ProPublica abre método de inferência em planilhas",
@@ -5666,7 +5618,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Looper Skills foi adicionado como recurso aberto para aplicar perguntas jornalísticas linha a linha, documentando definições e casos-limite e exigindo avaliação humana dos resultados."
   },
-  {
+{
     "date": "2026-10-05",
     "type": "fontes",
     "title": "Três fontes permanentes ampliam saúde, ambiente e código aberto",
@@ -5686,7 +5638,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O catálogo passa a monitorar o WH Gates Institute, o portal de dados do Serviço Florestal Brasileiro e os repositórios abertos da ProPublica."
   },
-  {
+{
     "date": "2026-10-05",
     "type": "oportunidade",
     "title": "Jornalismo para os Direitos Digitais encerrado",
@@ -5698,7 +5650,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O prazo terminou em 4 de outubro; a chamada da Derechos Digitales saiu do conjunto de oportunidades abertas."
   },
-  {
+{
     "date": "2026-10-04",
     "type": "dados",
     "title": "Catálogo federal de APIs entra no Radar",
@@ -5710,7 +5662,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A rodada de recuperação adicionou o catálogo oficial do Conecta, que centraliza APIs governamentais e explicita órgão, esfera, forma de acesso, endpoints e documentação por serviço."
   },
-  {
+{
     "date": "2026-10-04",
     "type": "ferramentas",
     "title": "Backfield entra na camada de ferramentas",
@@ -5722,7 +5674,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A ferramenta open-source da Local Angle transforma reportagens em dados estruturados, com geocodificação, extração de pessoas e citações, grafo de conhecimento, metadados editoriais e busca semântica."
   },
-  {
+{
     "date": "2026-10-04",
     "type": "fontes",
     "title": "Novas fontes para descoberta de APIs e tecnologia jornalística",
@@ -5742,7 +5694,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Entraram duas fontes de tecnologia jornalística aberta e o catálogo oficial de APIs governamentais para ampliar a descoberta recorrente do Radar."
   },
-  {
+{
     "date": "2026-10-04",
     "type": "oportunidade",
     "title": "CTRL+J Research Hub encerrado",
@@ -5754,7 +5706,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O prazo prorrogado terminou em 2 de outubro; a oportunidade saiu da lista de chamadas abertas e foi marcada como encerrada."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "nova-oportunidade",
     "title": "Fellowship global de saúde com grant de reportagem",
@@ -5766,7 +5718,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A National Press Foundation abriu fellowship online para jornalistas profissionais de qualquer país, com prazo em 22/10 e grants de até US$2 mil para até 20 participantes. Elegibilidade, horários, carta editorial e data de publicação foram checados na fonte oficial."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "dados",
     "title": "Compras públicas, renúncias fiscais e PEPs",
@@ -5786,7 +5738,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Entraram o novo ecossistema de dados abertos do Compras.gov.br, o catálogo da Receita sobre benefícios e renúncias e a base brasileira de PEPs do OpenSanctions, todos com limitações de uso e necessidade de confirmação em fontes primárias."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "ferramentas",
     "title": "Nova camada de OSINT e pesquisa societária",
@@ -5810,7 +5762,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A rodada adicionou um catálogo de ferramentas OSINT, APIs para entidades e empresas e o índice global de registros do OCCRP, com cautelas explícitas sobre homônimos, licenciamento, cobertura e validação na fonte original."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "nova-oportunidade",
     "title": "Direitos digitais e duas fellowships internacionais entram no radar",
@@ -5830,7 +5782,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A rodada adicionou a chamada urgente da Derechos Digitales, com prazo em 04/10, além de JSK e Nieman para preparação dos ciclos 2027–28. Elegibilidade, apoio, datas e requisitos foram checados nas páginas oficiais."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "dados",
     "title": "Transferências, obras públicas e desonerações tributárias",
@@ -5850,7 +5802,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Entraram os novos ambientes oficiais de APIs do Transferegov e Obrasgov e a plataforma da Fazenda que cruza DIRBI com indicadores sociais, produtivos, ambientais e a Taxonomia Sustentável Brasileira."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "ferramentas",
     "title": "Cinco ferramentas abertas do Codesinfo 2026",
@@ -5878,7 +5830,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A edição 2026 do Codesinfo trouxe cinco soluções open-source para monitoramento de Diários Oficiais, infraestrutura MCP, geojornalismo, acompanhamento legislativo e análise de proposições sobre gênero e direitos humanos."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "nova-oportunidade",
     "title": "Ocean Reporting Network entra no monitoramento recorrente",
@@ -5890,7 +5842,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A quarta turma está encerrada, mas a recorrência anual foi confirmada pelo Pulitzer Center. O Radar passa a monitorar a próxima abertura, com elegibilidade global, requisitos e condições da edição 2027 registrados."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "dados",
     "title": "Data360 amplia o catálogo global de desenvolvimento",
@@ -5902,7 +5854,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O catálogo do Banco Mundial entrou com cobertura global, metadados, desagregações, API e ressalvas sobre periodicidade, metodologia e licenças dos produtores originais."
   },
-  {
+{
     "date": "2026-10-02",
     "type": "ferramentas",
     "title": "API oficial do Data360 adicionada",
@@ -5914,7 +5866,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A API v1 do Data360 foi adicionada como ferramenta para busca e extração reproduzível de dados, indicadores, metadados e desagregações."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "dados",
     "title": "Telecom, mercado financeiro, séries econômicas e embargos ambientais",
@@ -5938,7 +5890,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Anatel, Banco Central, CVM e Ibama entraram com cobertura, frequência, formatos, granularidade, documentação e limites de interpretação para pautas de infraestrutura, transparência, território e ambiente."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "ferramentas",
     "title": "Geocodificação, OSM, mapas e OCR local",
@@ -5962,7 +5914,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Nominatim, Overpass Turbo, Mapshaper e Tesseract OCR foram adicionados com usos e cautelas sobre política de uso, dados colaborativos, perda cartográfica, qualidade de OCR e revisão humana."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "dados",
     "title": "LAI, ouvidoria, sanções, direitos humanos e combustíveis",
@@ -5994,7 +5946,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Foram adicionadas bases oficiais do Fala.BR, Portal da Transparência, ONDH/MDHC e ANP, com produtor, cobertura, formato, granularidade, documentação e limitações para uso em pautas de transparência, direitos, energia e território."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "ferramentas",
     "title": "Publicação de dados, análise local e OSINT assistido",
@@ -6018,7 +5970,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Datasette, DuckDB, OSINT Navigator e Indicator Lab entraram com usos, origem, links oficiais e limites de verificação, privacidade, assinatura e revisão humana."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "dados",
     "title": "Desmatamento e emissões entram no catálogo",
@@ -6034,7 +5986,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "MapBiomas Alerta e SEEG foram confirmados nas fontes oficiais, com acesso, documentação, cobertura e limitações. Entram como pistas para contexto ambiental e territorial, sem comprovar relação causal com empreendimentos."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "nova-oportunidade",
     "title": "Knight-Wallace Fellowship 2027–28 abriu inscrições",
@@ -6046,7 +5998,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A chamada internacional passou de preparação para aberta, com prazo confirmado em 01/12/2026 e link direto para a candidatura."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "dados",
     "title": "J·Index — Journalism AI Index",
@@ -6058,7 +6010,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "O índice global de adoção de IA no jornalismo entrou com mais de 3.700 casos documentados em 140+ países, metodologia, campos, atualização e limites de cobertura registrados."
   },
-  {
+{
     "date": "2026-10-01",
     "type": "ferramentas",
     "title": "Arbiter",
@@ -6070,7 +6022,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A plataforma para mapear narrativas, alegações, tendências e possíveis redes coordenadas em dados sociais foi descoberta na newsletter da GIJN e confirmada no projeto oficial, com limites de acesso e revisão humana explicitados."
   },
-  {
+{
     "date": "2026-09-30",
     "type": "nova-oportunidade",
     "title": "Bolsa JC-II — CEPID BRIDGE",
@@ -6082,7 +6034,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A chamada da FAPESP/FEA-USP entrou com prazo em 12/10, bolsa mensal de R$ 3.270, documentos, exigência de curso de jornalismo científico, inglês e dedicação integral presencial. A elegibilidade permanece parcial até confirmar o curso obrigatório."
   },
-  {
+{
     "date": "2026-09-30",
     "type": "dados",
     "title": "Dados Abertos da Câmara dos Deputados",
@@ -6094,7 +6046,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A API e os downloads oficiais da Câmara foram catalogados com cobertura, formatos, frequência, granularidade e ressalvas sobre histórico, autoria e votações simbólicas. A fonte primária foi localizada durante a verificação do Detector BBT."
   },
-  {
+{
     "date": "2026-09-30",
     "type": "ferramentas",
     "title": "Detector BBT",
@@ -6106,7 +6058,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A ferramenta da CTRL+Z para consultar a atuação de parlamentares em pautas de regulação digital entrou após descoberta no Gmail e confirmação no site oficial, com aviso para conferir pontuações e registros nas fontes legislativas primárias."
   },
-  {
+{
     "date": "2026-09-29",
     "type": "ferramentas",
     "title": "Agendas públicas, análise documental e estruturas societárias",
@@ -6126,7 +6078,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "Agenda Transparente foi descoberta na newsletter Don’t LAI to Me #176 recebida no Gmail; Pinpoint e Aleph Pro vieram de pesquisa externa. As três foram verificadas em páginas oficiais e entram com limitações de cobertura, duplicidade, privacidade, acesso e confirmação documental."
   },
-  {
+{
     "date": "2026-09-29",
     "type": "dados",
     "title": "Saúde ganha base de pesquisas e radar de futuras aberturas",
@@ -6142,7 +6094,7 @@ window.RADAR_PARTS.changelog=[
     ],
     "detail": "A Plataforma Brasil foi catalogada como conjunto público anual em CSV, JSON e XML. O Plano de Dados Abertos 2026–2028 do Ministério da Saúde entrou como catálogo de monitoramento, sem ser confundido com as bases que ainda serão publicadas."
   },
-  {
+{
     "date": "2026-09-29",
     "type": "ferramentas",
     "title": "OSINT geoespacial, domínios e publicidade digital",
