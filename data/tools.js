@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
+  "name": "Weekly Chart 465: AI is watching you",
+  "kind": "plataforma de análise de dados",
+  "url": "https://email.datawrapper.de/r7a1k9i9k8/3115739874649441916/g3i1/txt/",
+  "linkCheckedAt": "2026-12-16",
+  "linkCheckStatus": "ok",
+  "desc": "Weekly Chart 465: AI está assistindo você Ver no navegador Leia isso em nosso blog → Weekly Chart 465 AI está assistindo você: A disseminação global da vigilância Hey, eu sou Michelle, a curadora do Datawrapper semanal Data Vis Dispatch. Esta semana, fiz uma pausa das minhas tarefas habituais de recolher e encontrar dados interessantes para escrever o meu primeiro Quadro Semanal. (Verifique definitivamente a coleção desta semana de Lisa!) Há alguns meses, li que o Escritório Federal para a Proteção da Constituição da Alemanha tinha decidido largar Palantir, uma empresa americana de análise de dados e software de defesa, a partir de seus contratos federais de segurança. A Alemanha é apenas um dos muitos países que têm sido relatados como implementando várias tecnologias de vigilância alimentadas por IA para criar perfis de dados maciços usando inteligência artificial e análise preditiva . A vigilância em si não é nada de novo, mas a IA mudou sua escala . Onde a vigilância certa vez ocorreu manualmente, assistindo imagens da câmera ou passando por ela à mão, os sistemas de IA agora podem fazer isso automaticamente. Eles reconhecem rostos em multidões, analisam padrões de movimento e combinam dados de câmeras, telefones, mídias sociais e bases de dados governamentais em perfil detalhado"
+}, 
+{
   "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
   "name": "Percentage Change Calculator",
   "kind": "Calculadora de variação percentual",

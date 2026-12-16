@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-16",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-16",
+  "items": [
+    {
+      "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
+      "title": "Weekly Chart 465: AI is watching you"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Weekly Chart 465: AI is watching you."
+}, 
+{
+  "date": "2026-12-16",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-16",
   "items": [
