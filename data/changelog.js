@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-16",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-16",
+  "items": [
+    {
+      "id": "auto-d0f473809a9ab4b1",
+      "title": "Singapore is turning to AI to care for its rapidly aging population"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Singapore is turning to AI to care for its rapidly aging population."
+}, 
+{
+  "date": "2026-12-16",
   "type": "nova-oportunidade",
   "title": "Bolsa FEJ Follow the Water — prazo 18/12",
   "items": [
