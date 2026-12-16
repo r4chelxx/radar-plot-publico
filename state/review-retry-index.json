@@ -50,7 +50,7 @@
       "id": "9fd7b7776d77b4853045561dd51955c38f967fdd3d54188631fe0a77d43c51c3",
       "category": "opportunities",
       "firstSeen": "2026-12-09T00:18:07.629Z",
-      "lastSeen": "2026-12-14T17:05:19.716Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
       "kinds": [
         "translation"
       ]
@@ -96,7 +96,7 @@
       "id": "b00e77e11401ef5f81205d2c71bdae22757e41161a6e484cda447f0f9296a3dd",
       "category": "opportunities",
       "firstSeen": "2026-12-09T04:13:47.020Z",
-      "lastSeen": "2026-12-09T19:27:55.521Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
       "kinds": [
         "translation"
       ]
@@ -413,15 +413,6 @@
       ]
     },
     {
-      "id": "72726ea4954b98467658dbe6d137d85dab2b7c02926d5fc67c38388a19a06afb",
-      "category": "opportunities",
-      "firstSeen": "2026-12-15T14:49:56.609Z",
-      "lastSeen": "2026-12-15T17:03:55.766Z",
-      "kinds": [
-        "evidence"
-      ]
-    },
-    {
       "id": "b63b3cb8c8532fee724e29ddfbad5370c147cae7e268ea611766349f8f2898fc",
       "category": "opportunities",
       "firstSeen": "2026-12-15T17:03:55.766Z",
@@ -437,6 +428,60 @@
       "lastSeen": "2026-12-15T17:03:55.766Z",
       "kinds": [
         "evidence"
+      ]
+    },
+    {
+      "id": "d886c5efd8c2af3b3aed1214b9ddb332ff66ae5720093ed02f5e04dac2d491ee",
+      "category": "opportunities",
+      "firstSeen": "2026-12-16T05:08:30.336Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "820af72891b3efaf82c93e7de37926f7a350afd9d6592f7f0faecf11f3b44a65",
+      "category": "opportunities",
+      "firstSeen": "2026-12-16T05:08:30.336Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "979b27ada4f803124c0bcde20107d326762e034b482adf2cc2ca8f29325613a7",
+      "category": "opportunities",
+      "firstSeen": "2026-12-16T05:08:30.336Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "9a483551df426ad9b6a65cee40aa1279654c03a57491661d1a780bb76bea3f22",
+      "category": "opportunities",
+      "firstSeen": "2026-12-16T05:08:30.336Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "c69b174d8020d45db7bfee97b9a993f45ac377f2673f65080f27b67edd4ea892",
+      "category": "opportunities",
+      "firstSeen": "2026-12-16T05:08:30.336Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
+      "kinds": [
+        "translation"
+      ]
+    },
+    {
+      "id": "33ad91f3d6b46962875089de3b3e17b86b2f746ec5b1c05f5827122e2dcb7119",
+      "category": "opportunities",
+      "firstSeen": "2026-12-16T05:08:30.336Z",
+      "lastSeen": "2026-12-16T05:08:30.336Z",
+      "kinds": [
+        "translation"
       ]
     }
   ]
