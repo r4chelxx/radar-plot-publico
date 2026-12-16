@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:18:49.840Z",
-  "sourceQueueUpdatedAt": "2026-12-16T20:18:21.329Z",
+  "generatedAt": "2026-12-16T22:47:05.214Z",
+  "sourceQueueUpdatedAt": "2026-12-16T22:46:45.380Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 15,
-    "drafts": 15,
+    "eligibleForDrafting": 18,
+    "drafts": 18,
     "byCategory": {
       "opportunities": 10,
       "datasets": 2,
-      "tools": 3
+      "tools": 6
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -271,7 +271,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-16T20:18:10.598Z",
+        "checkedAt": "2026-12-16T22:46:36.009Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -674,6 +674,322 @@
         "lastChecked": "2026-12-16",
         "url": "https://data.worldbank.org/indicator/5.1.5_SEN.TOTA.AID.UNICEF",
         "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Senegal, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "2ec68ab969392645c2d480b8f12779cb21bf0032f1b87355991ebbc4ac67e406",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+        "discoveryUrl": "https://buttondown-0009.com/c/YmFhZDgwNDQtMzUxNi00NWQyLWFiZTktY2UxODFhYzk3NDcxfGEzZDBmZTk4LWM1OTEtNGY4ZC04NjQzLTM5MTg1N2RjYzhlOHxodHRwczovL3NpbW9ud2lsbGlzb24ubmV0LzIwMjYvTm92LzE3L2RhdGFzZXR0ZS1saXRlL3xlbWFpbA==",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+        "checkedAt": "2026-12-16T22:46:45.380Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon Running the full server-side Datasette Python app in the browser with service workers and Pyodide 17th November 2026 Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I’ve released a complete rewrite of Datasette Lite using service workers, and it’s now almost indistinguishable from the real server-side application. You can now do all of the following, using a carefully crafted URL to lite.datasette.io : Load client-side Datasette to browse any SQLite database, JSON file, CSV file or SQL script Select a released version of Datasette to load from PyPI Load a specific commit, tag, or branch name from the Datasette GitHub repository Pick from over 100 versions of SQLite to use with Datasette Install additional Datasette plugins from PyPI or URLs to wheel files, including JavaScript visualization tools The ability to load specific Datasette references, plugins, and SQLite versions makes this a fantastic tool for linking to demos of work-in-progress features or bug reproductions, without needing to spin up a full web server to serve that demo. As an example, consider the following URL: https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent Follow that link and, after a short loading screen, you’ll find yourself on a page that looks like this: That’s Datasette running the new datasette-maplibre plugin, loading up a database of GeoJSON shapes of countries and displaying both a combined map and individual boundary maps in a table. Let’s break down that URL to see what it’s doing: https://lite.datasette.io/ ?install=datasette-maplibre &url=https://.../demo.db &metadata=https://.../metadata.yml #/demo/capitals_and_countries%23map=0/4.2/180&color=continent The ?install=datasette-maplibre installs that additional plugin from PyPI. You can pass &install=... as many times as you like to load more plugins. &url=https://.../demo.db loads that SQLite database from the provided URL. These URLs need to have open CORS headers —I host files like this in Gists , because they provide an easy way to get open CORS headers on a web-hosted file. &metadata=https://.../metadata.yml loads this metadata.yml file . The metadata file adds HTML descriptions to various tables, and to the Datasette homepage. Visit that homepage here for a guided tour of the other features of that plugin, all defined in the metadata file. #/demo/capitals_and_countries%23map=0/4.2/180&color=continent is a fragment hash that turns into a location within Datasette—here it’s loading the /demo/capitals_and_countries SQL view, then appending another fragment hash to it ( %23 is a URL-encoded # ) which tells the map plugin to zoom to a certain location and to set the color of the shapes on the map based on the continent column in the data. That URL is doing a lot of work! I wrote more about this trick for building URL-addressable software in URL-addressable Pyodide Python environments last year. The full set of supported URL arguments is described in the Datasette Lite README . I’ve already started using Datasette Lite as part of the Datasette development process. Here’s a recent issue describing a pagination bug—I posted a comment there demonstrating the old, broken behavior and the new fix using links to Datasette Lite: Demo of the bug: https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score —click next and the second page is empty. Here’s that same page with the bug fixed (running on 1.0a43): https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score How this works, using service workers Datasette Lite is not a new project. I launched the first version back in 2022 , originally as a bit of a joke (running server-side apps in the browser is pretty funny) but one that quickly started proving its value. The problem with that initial version is that it was a hack . It worked by running Datasette in a Pyodide web worker, simulating requests through that stack, then injecting the resulting HTML back into the top level page using innerHTML . This worked for basic Datasette, but meant that any feature that used JavaScript failed to work, because script tags in innerHTML don’t execute, and the web worker tricks it used failed to load additional JavaScript or CSS files. The new version takes a completely different approach based on Service Workers . These allow JavaScript to intercept HTTP requests for new pages and resources and serve them from client-side code instead. Datasette Lite registers a service worker for the entire lite.datasette.io domain. The parent page then creates an iframe that sends requests for Datasette pages to URLs that look like this: /app/aa94e6851595/ # the homepage (HTML) /app/aa94e6851595/data/places # a table page (HTML) /app/aa94e6851595/-/static/navigation-search.js # (JavaScript) /app/aa94e6851595/-/static/app.css # (CSS) Those are regular Datasette URLs, but with a /app/aa94e6851595/ prefix. What’s that about? The /app/<session>/ prefix is necessary because of multiple tabs. Consider the URL above, which loads the demo instance with the datasette-maplibre plugin. That URL defines a full, custom Datasette instance. You might have that one running in a tab, then one of my other demo links running in another. The service worker for lite.datasette.io is shared between all of those tabs. If it routed to a single instance of Datasette then every tab would share that underlying instance, no matter what plugins or other settings their URL attempted to configure. Instead, the parent page generates a random session ID and uses it as a prefix for all of the subsequent hidden asset and page loads. The service worker can then use that session ID to route those requests back through the parent page to a web worker running a dedicated Datasette instance for that particular session. (We still need a web worker because Pyodide in a service worker would not be able to maintain state beyond around 30 seconds, depending on the browser. There are a lot of moving parts here!) I had Claude Fable 5.2 generate several SVG diagrams to help explain this. Here’s my favorite of those, now embedded in the Datasette Lite README: This system started life back in May as an AI research spike generated using Claude Opus 4.8. It wasn’t until November (and Claude Fable 5.2) that I felt familiar enough with how it all works to confidently ship it to production! Bonus feature: pick your version of SQLite I added this feature last night as an off-shoot of investigating a potential bug in SQLite . Datasette is meant to work against any released version of SQLite since 3.25 (released in September 2018). There have been 87 further releases since then. Being able to fire up Datasette against a specific version of SQLite is really useful for demonstrating new SQLite features and debugging weird issues. In the past I’ve used various tricks to get different SQLite versions running with Python on my Mac, but it’s not a trivial process. WebAssembly is perfect for this. I can load up a custom SQLite build entirely in my browser, test it there, then discard it when I close my tab. datasette/pysqlite3-wasm-wheels is my new repository which contains WebAssembly compiled Python wheels for pysqlite3 for 163 different SQLite versions. Each version gets a file with a name like this: pysqlite3-0.6.2-3.54.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl That’s for SQLite 3.54.1, the most recent version. Datasette Lite now takes a special ?sqlite= URL parameter, which will accept a version number like 3.54.1 , resolve the path to the corresponding wheel file, then fetch that wheel and install it into the Pyodide environment and configure Datasette to use it. Once I’d built the wheels, I decided to have Claude Fable 5.2 build me https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool for comparing a SQL query across any selected versions of SQLite. Here’s an example showing how select json_object('a', (select json_array(1))) differs between SQLite 3.54.0 and 3.54.1: This should work for every other Python app, too Nothing about how Datasette Lite works is unique to Datasette. Almost any Python application should be able to pull the same trick—running entirely in the browser using WebAssembly and Pyodide, as a cheap way to provide preview environments, demonstrate features, and recreate bugs. C and Rust extensions used to be a blocker for this kind of thing, but any good coding agent can compile those to Pyodide-compatible WebAssembly now. You can even publish them to PyPI as of PEP 783 in April 2026. One catch is databases. SQLite is no problem at all, but running PostgreSQL or MySQL in WebAssembly, while possible, is still a path less trodden. I’d love to see WebAssembly preview environments like these become a common pattern across the Python ecosystem. Posted 17th November 2026 at 4:48 pm &middot; Follow me on Mastodon , Bluesky , Twitter or subscribe to my newsletter More recent articles GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026 This is Running the full server-side Datasette Python app in the browser with service workers and Pyodide by Simon Willison, posted on 17th November 2026 . Part of series Datasette Lite Datasette Lite: a server-side Python web application running in a browser - May 4, 2022, 3:16 p.m. Joining CSV files in your browser using Datasette Lite - June 20, 2022, 9:20 p.m. Plugin support for Datasette Lite - Aug. 17, 2022, 6:20 p.m. Analyzing ScotRail audio announcements with Datasette - from prototype to production - Aug. 21, 2022, 2:04 a.m. Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more - Sept. 16, 2022, 2:55 a.m. URL-addressable Pyodide Python environments - Feb. 13, 2025, 5:13 a.m. Running the full server-side Datasette Python app in the browser with service workers and Pyodide - Nov. 17, 2026, 4:48 p.m. javascript 774 projects 569 python 1,301 urls 83 datasette 1,613 webassembly 141 service-workers 6 pyodide 55 datasette-lite 31 Next: Ladybird's first alpha release Previous: Locating the source of a mysterious beep with Claude Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://lite.datasette.io/",
+            "label": "Datasette Lite"
+          },
+          {
+            "url": "https://datasette.io/",
+            "label": "Datasette"
+          },
+          {
+            "url": "https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent",
+            "label": "https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https"
+          },
+          {
+            "url": "https://github.com/datasette/datasette-maplibre",
+            "label": "datasette-maplibre"
+          },
+          {
+            "url": "https://github.com/simonw/datasette-lite#load-a-different-datasette-version",
+            "label": "described in the Datasette Lite README"
+          },
+          {
+            "url": "https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score",
+            "label": "https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score"
+          },
+          {
+            "url": "https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score",
+            "label": "https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score"
+          },
+          {
+            "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+            "label": "Service Workers"
+          },
+          {
+            "url": "https://github.com/datasette/pysqlite3-wasm-wheels",
+            "label": "datasette/pysqlite3-wasm-wheels"
+          },
+          {
+            "url": "https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)",
+            "label": "https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool"
+          },
+          {
+            "url": "https://simonwillison.net/series/datasette-lite/",
+            "label": "Datasette Lite"
+          },
+          {
+            "url": "https://simonwillison.net/2022/May/4/datasette-lite/",
+            "label": "Datasette Lite: a server-side Python web application running in a browser"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Jun/20/datasette-lite-csvs/",
+            "label": "Joining CSV files in your browser using Datasette Lite"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Aug/17/datasette-lite-plugins/",
+            "label": "Plugin support for Datasette Lite"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Aug/21/scotrail/",
+            "label": "Analyzing ScotRail audio announcements with Datasette - from prototype to production"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Sep/16/weeknotes/",
+            "label": "Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more"
+          },
+          {
+            "url": "https://simonwillison.net/tags/datasette/",
+            "label": "datasette 1,613"
+          },
+          {
+            "url": "https://simonwillison.net/tags/datasette-lite/",
+            "label": "datasette-lite 31"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "2ec68ab969392645c2d480b8f12779cb21bf0032f1b87355991ebbc4ac67e406",
+        "name": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+        "kind": "mapeamento e cartografia",
+        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+        "linkCheckedAt": "2026-12-16",
+        "linkCheckStatus": "ok",
+        "desc": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide. I’ve released a complete rewrite of Datasette Lite using service …"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "6f0fb0223e38d4b7eb88a0e7c5e7053f5bb8f0f1fefa0aa473dc9ea1840c0b87",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+        "discoveryUrl": "https://simonwillison.net/2026/Nov/17/datasette-lite",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+        "checkedAt": "2026-12-16T22:46:45.380Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon Running the full server-side Datasette Python app in the browser with service workers and Pyodide 17th November 2026 Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I’ve released a complete rewrite of Datasette Lite using service workers, and it’s now almost indistinguishable from the real server-side application. You can now do all of the following, using a carefully crafted URL to lite.datasette.io : Load client-side Datasette to browse any SQLite database, JSON file, CSV file or SQL script Select a released version of Datasette to load from PyPI Load a specific commit, tag, or branch name from the Datasette GitHub repository Pick from over 100 versions of SQLite to use with Datasette Install additional Datasette plugins from PyPI or URLs to wheel files, including JavaScript visualization tools The ability to load specific Datasette references, plugins, and SQLite versions makes this a fantastic tool for linking to demos of work-in-progress features or bug reproductions, without needing to spin up a full web server to serve that demo. As an example, consider the following URL: https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent Follow that link and, after a short loading screen, you’ll find yourself on a page that looks like this: That’s Datasette running the new datasette-maplibre plugin, loading up a database of GeoJSON shapes of countries and displaying both a combined map and individual boundary maps in a table. Let’s break down that URL to see what it’s doing: https://lite.datasette.io/ ?install=datasette-maplibre &url=https://.../demo.db &metadata=https://.../metadata.yml #/demo/capitals_and_countries%23map=0/4.2/180&color=continent The ?install=datasette-maplibre installs that additional plugin from PyPI. You can pass &install=... as many times as you like to load more plugins. &url=https://.../demo.db loads that SQLite database from the provided URL. These URLs need to have open CORS headers —I host files like this in Gists , because they provide an easy way to get open CORS headers on a web-hosted file. &metadata=https://.../metadata.yml loads this metadata.yml file . The metadata file adds HTML descriptions to various tables, and to the Datasette homepage. Visit that homepage here for a guided tour of the other features of that plugin, all defined in the metadata file. #/demo/capitals_and_countries%23map=0/4.2/180&color=continent is a fragment hash that turns into a location within Datasette—here it’s loading the /demo/capitals_and_countries SQL view, then appending another fragment hash to it ( %23 is a URL-encoded # ) which tells the map plugin to zoom to a certain location and to set the color of the shapes on the map based on the continent column in the data. That URL is doing a lot of work! I wrote more about this trick for building URL-addressable software in URL-addressable Pyodide Python environments last year. The full set of supported URL arguments is described in the Datasette Lite README . I’ve already started using Datasette Lite as part of the Datasette development process. Here’s a recent issue describing a pagination bug—I posted a comment there demonstrating the old, broken behavior and the new fix using links to Datasette Lite: Demo of the bug: https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score —click next and the second page is empty. Here’s that same page with the bug fixed (running on 1.0a43): https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score How this works, using service workers Datasette Lite is not a new project. I launched the first version back in 2022 , originally as a bit of a joke (running server-side apps in the browser is pretty funny) but one that quickly started proving its value. The problem with that initial version is that it was a hack . It worked by running Datasette in a Pyodide web worker, simulating requests through that stack, then injecting the resulting HTML back into the top level page using innerHTML . This worked for basic Datasette, but meant that any feature that used JavaScript failed to work, because script tags in innerHTML don’t execute, and the web worker tricks it used failed to load additional JavaScript or CSS files. The new version takes a completely different approach based on Service Workers . These allow JavaScript to intercept HTTP requests for new pages and resources and serve them from client-side code instead. Datasette Lite registers a service worker for the entire lite.datasette.io domain. The parent page then creates an iframe that sends requests for Datasette pages to URLs that look like this: /app/aa94e6851595/ # the homepage (HTML) /app/aa94e6851595/data/places # a table page (HTML) /app/aa94e6851595/-/static/navigation-search.js # (JavaScript) /app/aa94e6851595/-/static/app.css # (CSS) Those are regular Datasette URLs, but with a /app/aa94e6851595/ prefix. What’s that about? The /app/<session>/ prefix is necessary because of multiple tabs. Consider the URL above, which loads the demo instance with the datasette-maplibre plugin. That URL defines a full, custom Datasette instance. You might have that one running in a tab, then one of my other demo links running in another. The service worker for lite.datasette.io is shared between all of those tabs. If it routed to a single instance of Datasette then every tab would share that underlying instance, no matter what plugins or other settings their URL attempted to configure. Instead, the parent page generates a random session ID and uses it as a prefix for all of the subsequent hidden asset and page loads. The service worker can then use that session ID to route those requests back through the parent page to a web worker running a dedicated Datasette instance for that particular session. (We still need a web worker because Pyodide in a service worker would not be able to maintain state beyond around 30 seconds, depending on the browser. There are a lot of moving parts here!) I had Claude Fable 5.2 generate several SVG diagrams to help explain this. Here’s my favorite of those, now embedded in the Datasette Lite README: This system started life back in May as an AI research spike generated using Claude Opus 4.8. It wasn’t until November (and Claude Fable 5.2) that I felt familiar enough with how it all works to confidently ship it to production! Bonus feature: pick your version of SQLite I added this feature last night as an off-shoot of investigating a potential bug in SQLite . Datasette is meant to work against any released version of SQLite since 3.25 (released in September 2018). There have been 87 further releases since then. Being able to fire up Datasette against a specific version of SQLite is really useful for demonstrating new SQLite features and debugging weird issues. In the past I’ve used various tricks to get different SQLite versions running with Python on my Mac, but it’s not a trivial process. WebAssembly is perfect for this. I can load up a custom SQLite build entirely in my browser, test it there, then discard it when I close my tab. datasette/pysqlite3-wasm-wheels is my new repository which contains WebAssembly compiled Python wheels for pysqlite3 for 163 different SQLite versions. Each version gets a file with a name like this: pysqlite3-0.6.2-3.54.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl That’s for SQLite 3.54.1, the most recent version. Datasette Lite now takes a special ?sqlite= URL parameter, which will accept a version number like 3.54.1 , resolve the path to the corresponding wheel file, then fetch that wheel and install it into the Pyodide environment and configure Datasette to use it. Once I’d built the wheels, I decided to have Claude Fable 5.2 build me https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool for comparing a SQL query across any selected versions of SQLite. Here’s an example showing how select json_object('a', (select json_array(1))) differs between SQLite 3.54.0 and 3.54.1: This should work for every other Python app, too Nothing about how Datasette Lite works is unique to Datasette. Almost any Python application should be able to pull the same trick—running entirely in the browser using WebAssembly and Pyodide, as a cheap way to provide preview environments, demonstrate features, and recreate bugs. C and Rust extensions used to be a blocker for this kind of thing, but any good coding agent can compile those to Pyodide-compatible WebAssembly now. You can even publish them to PyPI as of PEP 783 in April 2026. One catch is databases. SQLite is no problem at all, but running PostgreSQL or MySQL in WebAssembly, while possible, is still a path less trodden. I’d love to see WebAssembly preview environments like these become a common pattern across the Python ecosystem. Posted 17th November 2026 at 4:48 pm &middot; Follow me on Mastodon , Bluesky , Twitter or subscribe to my newsletter More recent articles GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026 This is Running the full server-side Datasette Python app in the browser with service workers and Pyodide by Simon Willison, posted on 17th November 2026 . Part of series Datasette Lite Datasette Lite: a server-side Python web application running in a browser - May 4, 2022, 3:16 p.m. Joining CSV files in your browser using Datasette Lite - June 20, 2022, 9:20 p.m. Plugin support for Datasette Lite - Aug. 17, 2022, 6:20 p.m. Analyzing ScotRail audio announcements with Datasette - from prototype to production - Aug. 21, 2022, 2:04 a.m. Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more - Sept. 16, 2022, 2:55 a.m. URL-addressable Pyodide Python environments - Feb. 13, 2025, 5:13 a.m. Running the full server-side Datasette Python app in the browser with service workers and Pyodide - Nov. 17, 2026, 4:48 p.m. javascript 774 projects 569 python 1,301 urls 83 datasette 1,613 webassembly 141 service-workers 6 pyodide 55 datasette-lite 31 Next: Ladybird's first alpha release Previous: Locating the source of a mysterious beep with Claude Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": [
+          {
+            "url": "https://lite.datasette.io/",
+            "label": "Datasette Lite"
+          },
+          {
+            "url": "https://datasette.io/",
+            "label": "Datasette"
+          },
+          {
+            "url": "https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent",
+            "label": "https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https"
+          },
+          {
+            "url": "https://github.com/datasette/datasette-maplibre",
+            "label": "datasette-maplibre"
+          },
+          {
+            "url": "https://github.com/simonw/datasette-lite#load-a-different-datasette-version",
+            "label": "described in the Datasette Lite README"
+          },
+          {
+            "url": "https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score",
+            "label": "https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score"
+          },
+          {
+            "url": "https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score",
+            "label": "https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score"
+          },
+          {
+            "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
+            "label": "Service Workers"
+          },
+          {
+            "url": "https://github.com/datasette/pysqlite3-wasm-wheels",
+            "label": "datasette/pysqlite3-wasm-wheels"
+          },
+          {
+            "url": "https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)",
+            "label": "https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool"
+          },
+          {
+            "url": "https://simonwillison.net/series/datasette-lite/",
+            "label": "Datasette Lite"
+          },
+          {
+            "url": "https://simonwillison.net/2022/May/4/datasette-lite/",
+            "label": "Datasette Lite: a server-side Python web application running in a browser"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Jun/20/datasette-lite-csvs/",
+            "label": "Joining CSV files in your browser using Datasette Lite"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Aug/17/datasette-lite-plugins/",
+            "label": "Plugin support for Datasette Lite"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Aug/21/scotrail/",
+            "label": "Analyzing ScotRail audio announcements with Datasette - from prototype to production"
+          },
+          {
+            "url": "https://simonwillison.net/2022/Sep/16/weeknotes/",
+            "label": "Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more"
+          },
+          {
+            "url": "https://simonwillison.net/tags/datasette/",
+            "label": "datasette 1,613"
+          },
+          {
+            "url": "https://simonwillison.net/tags/datasette-lite/",
+            "label": "datasette-lite 31"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "6f0fb0223e38d4b7eb88a0e7c5e7053f5bb8f0f1fefa0aa473dc9ea1840c0b87",
+        "name": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+        "kind": "mapeamento e cartografia",
+        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+        "linkCheckedAt": "2026-12-16",
+        "linkCheckStatus": "ok",
+        "desc": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide. I’ve released a complete rewrite of Datasette Lite using service …"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "76e5f947da4d62567c1cf18354f3b34ac7df8c6705b01f64639d76e7d2d0cb52",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://github.com/Ghongha007/usa-osint",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "GitHub - Ghongha007/usa-osint: Public records, open data and tools for investigating the United States, every link checked by date",
+        "checkedAt": "2026-12-16T22:46:45.380Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": true,
+          "licenseStatus": "stated"
+        },
+        "sourceExcerpt": "GitHub - Ghongha007/usa-osint: Public records, open data and tools for investigating the United States, every link checked by date · GitHub Skip to content You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert main Branches Tags Go to file Code Open more actions menu Latest commit History 3 Commits 3 Commits Folders and files Name Name Last commit message Last commit date research research FOOTER.md FOOTER.md HEADER.md HEADER.md LICENSE LICENSE README.md README.md build_readme.py build_readme.py categories.txt categories.txt View all files Repository files navigation USA OSINT Public records, open data, research databases and tools for investigating stories about the United States. Every link was checked on the date shown beside it. 180 sources. Last full check: 2026-11-22. 135 loaded for us; 45 could not be reached from our checker and are marked in the table. Many US government sites sit behind bot protection that turns away scripts, so a source marked that way usually still works for you in a browser. Looking for another country? Pick it on the OSINT Globe to find its list, or suggest one. How to read the tables Access says what stands between you and the data: Open (nothing), Free login , Captcha (free, but a captcha on each search), Paid , or Partly paid . Run by tells you whose data it is. A federal agency, a company, a newsroom and a volunteer group each have different reasons to be right or wrong. Checked is the date we last opened the link. Federal datasets and tools have been moved, paused or taken offline without notice, so if the date is old, check the link before relying on it. Notes in italics are caveats we hit while testing. What is deliberately left out This list covers records about companies, money in politics, government spending, courts, Congress and federal agencies, sanctions, land, the environment, the military, transport, policing and public data. It does not include people-search or background-check sites, services that look up a private person's phone number, address, vehicle or voter record, inmate or mugshot lookups, or anything built on breached personal data. Leak archives published by newsrooms, such as the ICIJ Offshore Leaks database, are included and marked. Using these sources well A record shows what was filed, not what is true. Company filings, lobbying reports, disclosure forms and court complaints are claims made by the filer. Archive what you find. Federal pages and datasets have vanished in recent years. Save them to the Wayback Machine or archive.today and keep a dated copy. Names are not unique. Match on a second detail (a CIK, an EIN, a UEI, a docket number, an address, a date) before saying two records are the same person or company. Know the gaps. Fifty states keep their own business, court, property and campaign records, and many sit behind fees or county counters. Federal data is the easy part. Contents Companies, nonprofits and money (14) Campaign finance, lobbying and foreign influence (11) Federal spending, contracts and grants (12) Courts and law (13) Congress, agencies and officials (14) Sanctions and export controls (13) Land, property and environment (8) Maps, satellite and geodata (9) Military and defence (7) Maritime, aviation and space (10) Police, crime and public safety (9) Health, education and welfare data (10) Statistics and open data (9) Media, social platforms and ad transparency (8) FOIA, documents and archives (10) Investigative outlets and research groups (14) Tools and search techniques (9) Companies, nonprofits and money Source What you can find Access Run by Checked Candid (formerly GuideStar and Foundation Center) Look up nonprofits and grantmaking foundations, their leaders, finances and who funds whom. Basic profiles need a free login; grant-level funding data (Foundation Directory) is paid. Partly paid Candid (nonprofit) 2026-11-22 Delaware Division of Corporations entity search Confirm that a Delaware company or LLC exists and see its file number, formation date, type and registered agent. Delaware publishes no owners or officers. Status and filing history cost a fee per record. Captcha Delaware Department of State 2026-11-22 FDIC BankFind Suite Look up any FDIC-insured bank's history, branches, mergers, failures and quarterly financial data. Open Federal Deposit Insurance Corporation (FDIC) 2026-11-22 FFIEC National Information Center Trace bank holding company structures, subsidiaries and ownership changes, and pull regulatory financial reports. Returned a captcha error to our checker; loads in a browser. Captcha Federal Financial Institutions Examination Council (FFIEC) 2026-11-22 (not reachable from our checker) FINRA BrokerCheck Check a brokerage firm's registration, regulatory actions, arbitration awards and disciplinary history. Also lists individual registered brokers as licensed professionals; this list points to it for firms. Open Financial Industry Regulatory Authority (FINRA) 2026-11-22 IRS Tax Exempt Organization Search Check whether a charity or nonprofit is tax-exempt, see revocations, and download its Form 990 filings and determination letters. Blocks automated checks; loads in a browser. Open Internal Revenue Service (IRS) 2026-11-22 (not reachable from our checker) LittleSis Map who-knows-whom among US corporate executives, donors, lobbyists and officials, with sourced links between people and organisations. Showed an anti-bot check to our script; loads in a browser. Crowd-sourced: check the cited source for each link. Open LittleSis / Public Accountability Initiative (nonprofit) 2026-11-22 (not reachable from our checker) OpenCorporates Find companies across all US state registries (and 140+ other jurisdictions) in one search, with officers, registered addresses and links back to the official record. Free to search; bulk data and API are paid except for journalists and NGOs who apply. Coverage of each state depends on what that state publishes. Partly paid OpenCorporates Ltd (UK, public-benefit company) 2026-11-22 ProPublica Nonprofit Explorer Read nonprofits' Form 990 tax returns going back years, with executive pay, revenue, assets and the full filed PDFs. Open ProPublica 2026-11-22 SEC EDGAR full-text search Search the words inside every SEC filing since 2001, from annual reports and insider trades to 8-K disclosures, merger documents and comment letters. SEC returned a rate-limit page to our checker because it requires scripts to declare a contact; loads in a browser. Company-by-company filing lists are at sec.gov/edgar/searchedgar/companysearch. Open U.S. Securities and Exchange Commission (SEC) 2026-11-22 (not reachable from our checker) State business registries (NASS directory) Jump to the official business-entity search of each of the 50 states, where companies are actually registered. Most US companies are registered at state level, not federally. Officer and owner details vary a lot by state; many states show only a registered agent. Open National Association of Secretaries of State (NASS) 2026-11-22 USPTO Patent Public Search Search the full text of US patents and published applications, including assignees and inventors. Ownership changes after grant are recorded separately in the USPTO assignment database. Open U.S. Patent and Trademark Office (USPTO) 2026-11-22 USPTO Trademark Search Find who owns a brand name or logo, when it was filed and the full application file. Open U.S. Patent and Trademark Office (USPTO) 2026-11-22 Violation Tracker Search a company's fines and settlements from federal and state regulators and courts since 2000, rolled up to the parent company. Returned a 403 to our checker; loads in a browser. Open Good Jobs First (nonprofit) 2026-11-22 (not reachable from our checker) Campaign finance, lobbying and foreign influence Source What you can find Access Run by Checked Campaign Legal Center Read complaints and legal filings against campaigns, super PACs and officials over campaign finance, ethics and lobbying rules. An advocacy group that files complaints; treat its filings as allegations. Open Campaign Legal Center (nonprofit) 2026-11-22 FARA eFile Search and download every Foreign Agents Registration Act filing: who represents a foreign government or party in the US, the contracts, payments and the material they distributed. Open U.S. Department of Justice, National Security Division 2026-11-22 FCC Public Inspection Files Read TV and radio stations' political files, showing who bought election and issue ads, when, and at what price. Documents are scanned or uploaded by each station, so formats vary and nothing is aggregated. Open Federal Communications Commission (FCC) 2026-11-22 FEC campaign finance data Search contributions, spending, loans and independent expenditures by every federal candidate, party and PAC, down to individual itemised donations. Only donations over $200 in a cycle are itemised. Dark-money groups that are not PACs do not report donors here. Open Federal Election Commission (FEC) 2026-11-22 FEC enforcement matters (MURs) Read closed FEC complaints and enforcement cases, with the respondents, findings, conciliation agreements and fines. Open Federal Election Commission (FEC) 2026-11-22 FollowTheMoney (state campaign finance) Search state-level candidates, donors, ballot measures and lobbyists across all 50 states in one database. The site says its data runs through the 2024 election year and is not being maintained while it merges into OpenSecrets; check state agencies for newer filings. Open OpenSecrets (formerly National Institute on Money in Politics) 2026-11-22 IRS political organization filings (Forms 8871 and 8872) Search Section 527 political organisations' notices and their donor and spending reports filed with the IRS. Covers groups that report to the IRS rather than the FEC; mostly state-focused 527s. Open Internal Revenue Service (IRS) 2026-11-22 LDA.gov lobbying disclosures Search federal lobbying registrations and quarterly reports (who lobbies, for which client, on what bills and agencies, for how much) and lobbyists' political contribution reports. New joint site replacing lda.senate.gov and the House disclosures site, which the House says stopped working on 31 July 2026 except for ZIP downloads. Blocked our checker; loads in a browser. Open Secretary of the Senate and Clerk of the House 2026-11-22 (not reachable from our checker) OpenSecrets Follow money in federal politics, with donors, PACs, dark money groups, lobbying totals by industry and the personal finances of members of Congress, all cleaned and categorised. Cloudflare check blocked our script; loads in a browser. Bulk data is free for non-commercial use with a login. Open OpenSecrets (nonprofit) 2026-11-22 (not reachable from our checker) OpenSecrets Foreign Lobby Watch Browse FARA filings as data: which foreign governments and parties pay which US firms, how much and for whom they contact. Cloudflare check blocked our script; loads in a browser. Open OpenSecrets (nonprofit) 2026-11-22 (not reachable from our checker) Tech Influence Watch Track political spending by the crypto and tech industries, with super PACs, donors and the candidates they back. Formerly followthecrypto.org, which now redirects here. Open Molly White / Citation Needed (independent) 2026-11-22 Federal spending, contracts and grants Source What you can find Access Run by Checked Congressional Budget Office (CBO) Find cost estimates for bills, budget and deficit projections and analysis of federal programmes. Blocks automated checks; loads in a browser. Open Congressional Budget Office 2026-11-22 (not reachable from our checker) Federal Audit Clearinghouse Read the single audits that states, cities, universities and nonprofits file when they spend $1 million or more in federal money, including audit findings. Open U.S. General Services Administration (GSA) 2026-11-22 Grants.gov Find open and past federal grant opportunities by agency and topic. Showed a browser check to our script; loads in a browser. Who actually received grants is on USAspending. Open U.S. Department of Health and Human Services 2026-11-22 (not reachable from our checker) HigherGov Search federal and state contracts, grants, opportunities and contractor profiles in a cleaner interface than the government sites. Free account with limits; full features are paid. Partly paid HigherGov (private) 2026-11-22 Oversight.gov Search reports from the inspectors general of almost every federal agency, including audits, investigations and open recommendations. Open Council of the Inspectors General on Integrity and Efficiency (CIGIE) 2026-11-22 SAM.gov contract data (formerly FPDS) Search the official record of federal contract actions, including modifications, competition type and contracting office. fpds.gov now redirects here. Open U.S. General Services Administration (GSA) 2026-11-22 SAM.gov entity and opportunity search Look up companies registered to do business with the government (owners, CAGE codes, addresses) and read contract opportunities and assistance listings. Free; some entity details and data extracts need a free login. Partly paid U.S. General Services Administration (GSA) 2026-11-22 SAM.gov exclusions Check whether a company or contractor is debarred or suspended from receiving federal contracts and grants. Open U.S. General Services Administration (GSA) 2026-11-22 SBA Paycheck Protection Program data Download loan-level records of the Covid-era PPP loans, with borrower names, lenders, amounts and forgiveness. Sole-proprietor borrowers appear in the data; report on businesses, not private individuals. Open U.S. Small Business Administration (SBA) 2026-11-22 Treasury Fiscal Data Download daily and monthly Treasury statements, the national debt and federal receipts and outlays. Open U.S. Department of the Treasury, Bureau of the Fiscal Service 2026-11-22 U.S. Government Accountability Office (GAO) Read GAO audits of federal programmes and spending, bid-protest decisions and legal opinions on appropriations. Blocks automated checks; loads in a browser. Open U.S. Government Accountability Office 2026-11-22 (not reachable from our checker) USAspending.gov Search every federal contract, grant, loan and direct payment by recipient, agency, place or programme, with sub-awards and bulk downloads. Data comes from agency reporting and is often late or incomplete; check the award's source system for detail. Open U.S. Department of the Treasury, Bureau of the Fiscal Service 2026-11-22 Courts and law Source What you can find Access Run by Checked CourtListener and the RECAP Archive Search millions of federal court opinions and PACER dockets and documents that users have already bought, for free, and set alerts on cases. RECAP only holds documents someone has bought through PACER; gaps are common. Open Free Law Project (nonprofit) 2026-11-22 CourtListener judicial financial disclosures Search federal judges' annual financial disclosures, including investments, gifts, travel reimbursements and outside income. Open Free Law Project (nonprofit) 2026-11-22 eCFR (Code of Federal Regulations) Read the current text of every federal regulation, with point-in-time versions to see how a rule changed. Open Office of the Federal Register / Government Publishing Office 2026-11-22 Federal Judicial Center biographical directory Look up any Article III federal judge since 1789: who appointed them, confirmation votes, career and court service. Open Federal Judicial Center 2026-11-22 FTC cases and proceedings Read FTC consumer-protection and antitrust cases, complaints, consent orders and settlements by company. The FTC site returned errors to our script on every page; loads in a browser. Open Federal Trade Commission (FTC) 2026-11-22 (not reachable from our checker) Justia Dockets Browse new federal civil cases by court, party and type, with free docket summaries. Cloudflare check blocked our script; loads in a browser. Open Justia (private) 2026-11-22 (not reachable from our checker) Justice Department news Search DOJ and US attorneys' press releases on indictments, pleas, settlements and sentences, with links to charging documents. Open U.S. Department of Justice 2026-11-22 Office of Legal Counsel opinions Read the published legal opinions that tell the executive branch what it can and cannot lawfully do. Only a fraction of OLC opinions are published. Open U.S. Department of Justice, Office of Legal Counsel 2026-11-22 PACER Read dockets and filings in every federal district, appeals and bankruptcy court. Free account, then $0.10 a page (capped at $3 per document); fees are waived if you spend $30 or less in a quarter. Check CourtListener first for free copies. Paid Administrative Office of the U.S. Courts 2026-11-22 PACER Case Locator Search all federal courts at once for cases by party name, to find where a company or official has been sued. Same PACER account and per-page fees apply to search results. Paid Administrative Office of the U.S. Courts 2026-11-22 SEC enforcement and litigation Find SEC lawsuits, administrative proceedings, litigation releases and trading suspensions against companies and executives. SEC returned a rate-limit page to our checker; loads in a browser. Open U.S. Securities and Exchange Commission (SEC) 2026-11-22 (not reachable from our checker) Supreme Court docket search Follow any Supreme Court case, emergency application or petition, with briefs, orders and filings. Open Supreme Court of the United States 2026-11-22 United States Code Read and search current federal law, with prior versions and the public laws behind each section. Open U.S. House of Representatives, Office of the Law Revision Counsel 2026-11-22 Congress, agencies and officials Source What you can find Access Run by Checked Ballotpedia Look up federal, state and local officials, candidates, elections and ballot measures, with sourced biographies. Open Lucy Burns Institute (nonprofit) 2026-11-22 Congress.gov Track any bill, its text, sponsors, votes and committee action, plus the Congressional Record, nominations and treaties. Cloudflare check blocked our script; loads in a browser. Open Library of Congress 2026-11-22 (not reachable from our checker) CRS Reports Read Congressional Research Service reports, the nonpartisan briefings Congress gets on policy, law and programmes. Cloudflare check blocked our script; loads in a browser. Open Library of Congress, Congressional Research Service 2026-11-22 (not reachable from our checker) Federal Register Read the daily record of proposed and final rules, executive orders, sanctions notices and agency announcements, including documents posted for public inspection before publication. Open Office of the Federal Register / Government Publishing Office 2026-11-22 GovInfo Read official, authenticated federal publications: the Congressional Record, hearings, committee reports, the budget, court opinions and the Federal Register. Open U.S. Government Publishing Office (GPO) 2026-11-22 GovTrack.us Follow bills, votes and members of Congress, with plain-English summaries and voting-record analysis. Cloudflare check blocked our script; loads in a browser. Open Civic Impulse LLC (independent) 2026-11-22 (not reachable from our checker) House financial disclosures and stock trade reports Read House members' and candidates' annual financial disclosures and periodic transaction reports of their stock trades. Reports give value ranges, not exact amounts; trades can be filed up to 45 days late. Open Clerk of the U.S. House of Representatives 2026-11-22 House gift and travel filings See trips taken by House members and staff paid for by private sponsors, with destinations, costs and itineraries. Open Clerk of the U.S. House of Representatives 2026-11-22 House Statement",
+        "structuredData": [],
+        "tabularData": [
+          {
+            "rows": 9,
+            "columns": 4
+          },
+          {
+            "rows": 15,
+            "columns": 5
+          },
+          {
+            "rows": 12,
+            "columns": 5
+          },
+          {
+            "rows": 13,
+            "columns": 5
+          },
+          {
+            "rows": 14,
+            "columns": 5
+          }
+        ],
+        "resourceLinks": [
+          {
+            "url": "https://www.fec.gov/data/",
+            "label": "FEC campaign finance data"
+          },
+          {
+            "url": "https://www.fec.gov/data/legal/search/enforcement/",
+            "label": "FEC enforcement matters (MURs)"
+          },
+          {
+            "url": "https://data.sba.gov/dataset/ppp-foia",
+            "label": "SBA Paycheck Protection Program data"
+          },
+          {
+            "url": "https://www.mapillary.com/app",
+            "label": "Mapillary"
+          },
+          {
+            "url": "https://www.huduser.gov/portal/datasets/assthsg.html",
+            "label": "HUD Picture of Subsidized Households"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "76e5f947da4d62567c1cf18354f3b34ac7df8c6705b01f64639d76e7d2d0cb52",
+        "name": "Usa Osint",
+        "kind": "mapeamento e cartografia",
+        "url": "https://github.com/Ghongha007/usa-osint",
+        "linkCheckedAt": "2026-12-16",
+        "linkCheckStatus": "ok",
+        "desc": "Public records, open data and tools for investigating the United States, every link checked by date - Ghongha007/usa-osint"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
