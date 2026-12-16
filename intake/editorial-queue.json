@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:58:57.920Z",
+  "updatedAt": "2026-12-16T09:02:00.081Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -135679,7 +135679,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:54.364Z",
+        "checkedAt": "2026-12-16T09:01:02.233Z",
         "httpStatus": 200,
         "finalUrl": "https://preview.mailerlite.com/z3m9k6u5q3/3112664832399119820/h6w1/txt/",
         "contentType": "text/html; charset=utf-8",
@@ -135992,7 +135992,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:55.082Z",
+        "checkedAt": "2026-12-16T09:01:02.670Z",
         "httpStatus": 200,
         "finalUrl": "https://unsubscribe.mailerlite.com/cnM9MzExMjY2NDgzMjM5OTExOTgyMCZyPTEyNzg2Mjg3Mzc=.Iy5QFq7paloO7jQ_fGlDG4XoLQe939Rc6p1-q9XOal4",
         "contentType": "text/html; charset=UTF-8",
@@ -136650,7 +136650,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:55.096Z",
+        "checkedAt": "2026-12-16T09:01:02.167Z",
         "httpStatus": 200,
         "finalUrl": "https://email.datawrapper.de/link/c/YT0zMTA5MDExMTIwMjc5NTIwOTAzJmM9ZDFxMSZlPTE5MjgmYj0xNTcwOTEyNjcwJmQ9ZTBmNXgyaw==.rhoZZFiu1zGtkli6kadiU4gdfJf739F9s-J9HKIpB8Y",
         "contentType": "text/html; charset=utf-8",
@@ -136833,7 +136833,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:55.235Z",
+        "checkedAt": "2026-12-16T09:01:02.727Z",
         "httpStatus": 200,
         "finalUrl": "https://email.datawrapper.de/u5n7g2u5b6/3109011120279520903/d1q1/txt/",
         "contentType": "text/html; charset=utf-8",
@@ -136872,7 +136872,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:55.306Z",
+        "checkedAt": "2026-12-16T09:01:02.429Z",
         "httpStatus": 200,
         "finalUrl": "https://email.datawrapper.de/w4j4h7x8f4/3110603657763095830/k3v3/txt/",
         "contentType": "text/html; charset=utf-8",
@@ -137730,7 +137730,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:55.150Z",
+        "checkedAt": "2026-12-16T09:01:02.527Z",
         "httpStatus": 200,
         "finalUrl": "https://email.datawrapper.de/link/c/YT0zMTEwNjAzNjU3NzYzMDk1ODMwJmM9azN2MyZlPTE5MjgmYj0xNTcxNTY0NDcxJmQ9YjV2MXI3eA==.t6UdP176Nd5Tllhj9a2J5V6RhU7W8WteBtRtkg0sEnE",
         "contentType": "text/html; charset=utf-8",
@@ -139171,7 +139171,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:54.611Z",
+        "checkedAt": "2026-12-16T09:01:02.302Z",
         "httpStatus": 200,
         "finalUrl": "https://preview.mailerlite.com/j7b2p9q8u1/3107624603082560731/t1e1/txt/",
         "contentType": "text/html; charset=utf-8",
@@ -140933,7 +140933,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:55.327Z",
+        "checkedAt": "2026-12-16T09:01:02.435Z",
         "httpStatus": 200,
         "finalUrl": "https://unsubscribe.mailerlite.com/cnM9MzEwNzYyNDYwMzA4MjU2MDczMSZyPTEyNzg2MDMyNzg=.Nx7ck-HYUU1THZmUHXGgoXt_Ilf2rPAiNxE5bj1Ktdc",
         "contentType": "text/html; charset=UTF-8",
@@ -172981,16 +172981,63 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-15T12:13:01.595Z",
-        "httpStatus": 403,
+        "checkedAt": "2026-12-16T09:01:02.203Z",
+        "httpStatus": 200,
         "finalUrl": "https://www.nytimes.com/2026/05/13/technology/polymarket-insider-trading.html?ref=nucleo.jor.br",
-        "contentType": "text/html;charset=utf-8",
-        "retryAfterAt": null,
-        "evidenceText": "",
-        "structuredData": [],
+        "contentType": "text/html; charset=utf-8",
+        "pageTitle": "Dozens of Polymarket Bets Show Signs of Insider Trading, The Times Finds",
+        "pageDescription": "Dozens of long-shot bets on Polymarket, from the war with Iran to the cryptocurrency market, have defied the odds, according to a New York Times examination.",
+        "evidenceText": "Dozens of Polymarket Bets Show Signs of Insider Trading, The Times Finds - The New York Times Technology | Dozens of Polymarket Bets Show Signs of Insider Trading, The Times Finds https://www.nytimes.com/2026/05/13/technology/polymarket-insider-trading.html Share full article 104 Advertisement SKIP ADVERTISEMENT",
+        "structuredData": [
+          {
+            "@type": "NewsArticle",
+            "description": "Dozens of long-shot bets on Polymarket, from the war with Iran to the cryptocurrency market, have defied the odds, according to a New York Times examination.",
+            "url": "https://www.nytimes.com/2026/05/13/technology/polymarket-insider-trading.html",
+            "publisher": {
+              "name": "The New York Times"
+            },
+            "author": [
+              {
+                "@type": "Person",
+                "name": "Stuart A. Thompson",
+                "url": "https://www.nytimes.com/by/stuart-a-thompson"
+              },
+              {
+                "@type": "Person",
+                "name": "David Yaffe-Bellany",
+                "url": "http://www.nytimes.com/by/david-yaffe-bellany"
+              }
+            ],
+            "datePublished": "2026-05-13T15:08:52.000Z",
+            "dateModified": "2026-05-19T02:05:23.000Z"
+          },
+          {
+            "@type": "NewsMediaOrganization",
+            "name": "The New York Times",
+            "url": "https://www.nytimes.com/"
+          }
+        ],
+        "structuredEvidence": {
+          "url": "https://www.nytimes.com/2026/05/13/technology/polymarket-insider-trading.html?ref=nucleo.jor.br",
+          "title": "Dozens of Polymarket Bets Show Signs of Insider Trading, The Times Finds",
+          "description": "Dozens of long-shot bets on Polymarket, from the war with Iran to the cryptocurrency market, have defied the odds, according to a New York Times examination.",
+          "organization": "",
+          "deadline": null,
+          "eligibility": null,
+          "eligibilityExplicit": false,
+          "sourceType": null,
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
+          "status": null
+        },
+        "tabularData": [],
         "resourceLinks": [],
-        "result": "inconclusive",
-        "reason": "Fonte retornou HTTP 403."
+        "evidenceOrigin": "primary-page",
+        "result": "needs_editorial_review",
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "sourceResolution": null
     },
@@ -199179,7 +199226,7 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:54.140Z",
+        "checkedAt": "2026-12-16T09:01:01.863Z",
         "httpStatus": 200,
         "finalUrl": "https://ifcncodeofprinciples.poynter.org/the-commitments",
         "contentType": "text/html; charset=utf-8",
@@ -212330,7 +212377,7 @@
       "status": "pending",
       "reviewPriority": "high",
       "audit": {
-        "checkedAt": "2026-12-16T08:58:52.380Z",
+        "checkedAt": "2026-12-16T09:01:00.642Z",
         "httpStatus": 200,
         "finalUrl": "https://www.poder360.com.br/poder-eleicoes-2026/meta-aprova-anuncios-eleitorais-falsos-gerados-por-ia-diz-estudo/",
         "contentType": "text/html; charset=UTF-8",
@@ -213263,22 +213310,6 @@
       "id": "8082dd8422cbdafca8b51a59991388576f0dbae6631e84093aaf197251cde0e7",
       "title": "unho de 2026 pelo Observatório Ibira30 e pelo Bloco do Beco, organizações do Jardim São Luís, em parceria com a Fundação Escola de Sociologia e Política de São Paulo. Foram ouvidas 1.267 pessoas, entre frequentadores, mú",
       "url": "https://substack.com/redirect/d81bf50b-350b-42bd-8eeb-c7bf854e30d6",
-      "category": "uncategorized",
-      "providers": [
-        "Gmail Radar PLOT newsletter"
-      ],
-      "resourceLinks": [],
-      "sourceEvidence": "",
-      "verificationStatus": null,
-      "firstSeen": "2026-12-16T08:58:57.308Z",
-      "lastSeen": "2026-12-16T08:58:57.308Z",
-      "status": "pending",
-      "reviewPriority": "normal"
-    },
-    {
-      "id": "820b6af946bc2765ec9548d901ea2ca3de86a93c52b311fcd707e343d690bbd2",
-      "title": ">>",
-      "url": "https://links.nexojornal.com.br/c/cz5/6kk/6BEPRTWKrDG6zu3B8qjD03/4/F6NO/F/5d57097c",
       "category": "uncategorized",
       "providers": [
         "Gmail Radar PLOT newsletter"
@@ -214236,22 +214267,6 @@
       "id": "f8f348712fb400109d405d4b672632fedb805b67ab57ec9d41549424ace2c051",
       "title": "need their own legal category",
       "url": "https://click.mlsend.com/link/c/YT0zMTEyNjY0ODMyMzk5MTE5ODIwJmM9aDZ3MSZlPTE5MjgmYj0xNTcyMDYxNDYyJmQ9bTZ2OWExeQ==._zmIZ9EkfBh8TAw5MeKnPFFZywcjUclMiBIIOtLohJE",
-      "category": "uncategorized",
-      "providers": [
-        "Gmail Radar PLOT newsletter"
-      ],
-      "resourceLinks": [],
-      "sourceEvidence": "",
-      "verificationStatus": null,
-      "firstSeen": "2026-12-16T08:58:57.308Z",
-      "lastSeen": "2026-12-16T08:58:57.308Z",
-      "status": "pending",
-      "reviewPriority": "normal"
-    },
-    {
-      "id": "fadb6e79b0a4781ca8685b067f251080411b81f3c2aae6e4b4d6453e6caf964f",
-      "title": ">>",
-      "url": "https://links.nexojornal.com.br/c/cz5/6b4/hVEFwg8YZDgFITll6H9MDa/4/F6NO/F/9b5cb0a3",
       "category": "uncategorized",
       "providers": [
         "Gmail Radar PLOT newsletter"
