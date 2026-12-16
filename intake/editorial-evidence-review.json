@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-16T07:29:32.176Z",
+  "generatedAt": "2026-12-16T08:59:23.478Z",
   "policy": "Evidence-based category triage. Missing license is recorded as unknown when not found; complete means draft eligibility only, never approval or publication.",
   "counts": {
-    "pending_more_evidence": 3320,
-    "evidence_complete_for_record_draft": 15
+    "pending_more_evidence": 3337,
+    "evidence_complete_for_record_draft": 14
   },
   "categoryCounts": {
-    "uncategorized": 2131,
+    "uncategorized": 2146,
     "opportunities": 667,
-    "tools": 56,
+    "tools": 57,
     "datasets": 481
   },
   "records": [
@@ -30,7 +30,7 @@
       "url": "https://thegate-festival.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -150,7 +150,7 @@
       "url": "https://www.niemanlab.org/2026/10/when-slate-went-back-to-its-1996-homepage-it-learned-some-web-design-lessons-for-2026",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -256,7 +256,7 @@
       "url": "https://nytimes.com/section/climate",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -331,7 +331,7 @@
       "url": "https://www.niemanlab.org/2026/10/in-the-ai-age-publishers-who-understand-what-readers-want-will-do-best-a-new-report-argues",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -371,7 +371,7 @@
       "url": "https://www.niemanlab.org/2026/10/columbia-journalism-school-will-temporarily-pause-its-m-a-program-and-launch-an-online-degree",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -432,7 +432,7 @@
       "url": "https://www.niemanlab.org/2026/10/chatgpt-is-adding-real-cartoonists-signatures-to-fake-new-yorker-cartoons",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -588,7 +588,7 @@
       "url": "https://journalismfestival.com/",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -602,7 +602,7 @@
       "url": "https://www.niemanlab.org/2026/10/the-ringer-bets-on-substacks-network-over-its-own-website",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -721,7 +721,7 @@
       "url": "https://www.niemanlab.org/2026/09/how-publishers-are-rethinking-audience-engagement-five-takeaways-from-the-future-of-media-technology-conference",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -734,7 +734,7 @@
       "url": "https://www.niemanlab.org/2026/10/nieman-lab-has-a-new-look",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -747,7 +747,7 @@
       "url": "https://www.niemanlab.org/2026/10/subscribers-are-up-but-growth-is-down-heres-what-worker-owned-hell-gate-is-trying-next",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -787,7 +787,7 @@
       "url": "https://www.niemanlab.org/2026/10/fox-news-attacks-the-media-roughly-every-15-minutes-our-study-finds-cnn-every-140-minutes",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -887,7 +887,7 @@
       "url": "https://www.niemanlab.org/2026/10/two-23-year-olds-used-ai-to-create-a-daily-audio-briefing-its-now-the-top-news-app-in-argentina",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -940,7 +940,7 @@
       "url": "https://ft.com/visual-and-data-journalism",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -993,7 +993,7 @@
       "url": "https://www.niemanlab.org/2026/10/uber-agents-undercover-ai-personas-and-other-ways-newsrooms-are-using-ai-in-investigations",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -1065,7 +1065,7 @@
       "url": "https://www.niemanlab.org/2026/10/a-study-of-nonprofit-newsrooms-reveals-some-cracks-in-the-models-foundation",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -1078,7 +1078,7 @@
       "url": "https://www.niemanlab.org/2026/09/newsmatch-will-shift-from-a-year-end-campaign-to-a-year-round-model",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-08T19:22:35.876Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -1091,7 +1091,7 @@
       "url": "https://awwwards.com/",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:49.879Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -1257,7 +1257,7 @@
       "url": "https://www.nytimes.com/spotlight/graphics",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -1312,9 +1312,10 @@
       "url": "https://xcoax.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -1437,7 +1438,7 @@
       "url": "https://www.visualcinnamon.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -1915,9 +1916,10 @@
       "url": "https://www.nytimes.com/section/upshot",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:51.976Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -2081,9 +2083,10 @@
       "url": "https://www.instagram.com/datavizsociety",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
       ],
       "decision": "pending_more_evidence",
@@ -2094,7 +2097,7 @@
       "url": "https://segment-anything.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2107,9 +2110,10 @@
       "url": "https://densitydesign.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -2133,7 +2137,7 @@
       "url": "https://grida.no/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2146,7 +2150,7 @@
       "url": "https://garden-eight.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2190,7 +2194,7 @@
       "url": "https://www.python.org/events/python-events/2147",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2203,7 +2207,7 @@
       "url": "https://forensic-architecture.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2216,9 +2220,10 @@
       "url": "https://www.workout-wednesday.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -2229,7 +2234,7 @@
       "url": "https://nacis.org/annual-meeting/current-meeting",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2242,7 +2247,7 @@
       "url": "https://geopandas.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2255,7 +2260,7 @@
       "url": "https://skytruth.org/",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -2274,7 +2279,7 @@
       "url": "https://www.womenindata.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2287,7 +2292,7 @@
       "url": "https://qgis.org/pyqgis/master",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2300,7 +2305,7 @@
       "url": "https://www.linkedin.com/showcase/data-visualization-society-geospatial-group",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -2313,7 +2318,7 @@
       "url": "https://github.com/30DayChartChallenge",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2326,7 +2331,7 @@
       "url": "https://hackshackers.com/",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -2346,7 +2351,7 @@
       "url": "https://www.datawrapper.de/blog/category/data-vis-dispatch",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2359,7 +2364,7 @@
       "url": "https://www.data-to-viz.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2372,7 +2377,7 @@
       "url": "https://eurocarto2026.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2412,7 +2417,7 @@
       "url": "https://archieml.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2438,7 +2443,7 @@
       "url": "https://www.ibcs.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2473,7 +2478,7 @@
       "url": "https://domesticdatastreamers.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2486,7 +2491,7 @@
       "url": "https://thebookofshaders.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2499,7 +2504,7 @@
       "url": "https://www.tidymodels.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2512,7 +2517,7 @@
       "url": "https://texty.org.ua/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2546,7 +2551,7 @@
       "url": "https://www.propublica.org/collaborate",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2592,7 +2597,7 @@
       "url": "https://www.ire.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2605,7 +2610,7 @@
       "url": "https://www.bloomberg.com/citylab",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -2640,7 +2645,7 @@
       "url": "https://improvado.io/blog/business-intelligence-strategy",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2653,7 +2658,7 @@
       "url": "https://fitc.ca/event/to26",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2666,7 +2671,7 @@
       "url": "https://cartographicperspectives.org/index.php/journal/about/submissions",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2707,7 +2712,7 @@
       "url": "https://pmtiles.io/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2742,7 +2747,7 @@
       "url": "https://foss4g.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2755,7 +2760,7 @@
       "url": "https://earthobservatory.nasa.gov/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -2894,9 +2899,10 @@
       "url": "https://www.flerlagetwins.com/2026/02/ten-tableau-tips-table-of-contents.html",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -2993,9 +2999,10 @@
       "url": "https://googlemapsmania.blogspot.com/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -3786,7 +3793,7 @@
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMEg1d2tfZnpMa0tzdEpQTElOVHI3UE9OQVY3bTd3by1Ka0Y1T2ZkY3M1MVNHcHAxbjBhLVdNNGxHVXl3eTBCVExyNTVTenFSVHhKLXh5aTZiNGJZaWZoRlp1bVZQSi1FdW5LT3NlLTY4SkxBbWRsVzBTeDhqQ0tSUXdyN1YtNktERUhpRTd3WGhNMXBsVnRId056cGdlZzBJd2RZLU9IOHlJRXVEM0hyOVNkcUM3d2pqdlBVcEw3bEhmTm5PcjJsUFhGMUNQaGdBZFBjMg",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.893Z",
+      "checkedAt": "2026-12-16T08:58:52.736Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -3877,7 +3884,7 @@
       "url": "https://opportunitydesk.org/2026/10/27/100x-impact-accelerator-2027-2028",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -3992,7 +3999,7 @@
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWWVxZFlOWjJGbGtPV2xhMTd2OTRKVkpzMkdIM01tVUkxWjBiTXprdjVSck16TVZtUmhVMWVrVXpwNERKWGd6ZWZ0RnQxaFVKQjUtUERlNTloOEZoVkdQWjhTOGU2T201OTRkemxEWDBFdVFEM2piRjM2cnhLeUZ5Yy1WeGdIamZ0Y2lQV3IzTDdYWWRNVXlDSFQyc1pjc0JhR2ZyRWhzZjI3Ym1TNk1wYmFkUmN1N1Q2V3JKSVdUSVVzdmZ4azZyOE5rYldBNkN2YzJPNVd6dk9EQ1JmOHRRZ21hWkNXWkJELWZUbGdtaXNTM2FBUERXUFln",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.237Z",
+      "checkedAt": "2026-12-16T08:58:52.529Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -4216,7 +4223,7 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92SlBUdWxId0N6TGZCV254eERwblRJUEdCTnZ2djU4SVJjU1lGaFRuenJIc1RBUDlTbTk4T1E1Yi0yY1lZNVktTVZndnpHamVTbUZnbkpZOWpyd2NBdGhIcE9xOUEzLUtwVGFJ",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -4500,7 +4507,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTzNMZm9vVzFkeXZlWmVoeG9hRmxxR0ZYN2E2aDhUdWdqLW4ycmJqdFZUZ0hRZHR4QmtzZVpXbGxsUTA1aFdTOVNhNElWZ3ZpdHBBUXQtU3QySmNybmhYRS1MN1pvalNCazVzRWtNTUh2ZTBrWmR6Xy1sb3FYME42WkZGSmpVeXQ4UFF4cDdfZkhmOElhUlo1MmhJN0ZkTVJ4ZXpHMTVfc3p4MmNoVXdyWlE5ODZFS004b1otb3BPYmVnR2VTSi1WU05UOHRacmVOVU5zaXVpbHc4dw",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:50.863Z",
+      "checkedAt": "2026-12-16T08:58:52.160Z",
       "checks": {
         "callSignal": true,
         "deadline": "2027-01-31",
@@ -4754,7 +4761,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORjctR0I4NFBxTFRMVWNoNTV3dnpibDhSYlFlTzVNeGp1ajI3dWdpQjlRaTRBczJfbzM4WFJTbDM4T041SWFldHEydHotTlNuSnN3N2ctYV8yN2U5NEs2NHZzOWgxdGR0RWtWWHpQNDFPQXVCVXlfSUdxaEtxZEVDNnJFVnlpaWs",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:49.966Z",
+      "checkedAt": "2026-12-16T08:58:51.941Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -5211,7 +5218,7 @@
       "url": "https://gfmd.info/fundings/fault-lines-reporting-fund",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.992Z",
+      "checkedAt": "2026-12-16T08:58:52.781Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -5262,7 +5269,7 @@
       "url": "https://gfmd.info/fundings/lmdif-western-balkans-fund",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.436Z",
+      "checkedAt": "2026-12-16T08:58:53.139Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -5827,7 +5834,7 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3Y3Wk55TVJoamFPU3dzUlFVajJ5QlJaSnRobG1WUmlRN1BNTldnTmRCYk9aRVFqVDdONnAydzFRcVZaUTVRRlNZSy1VR3VQRWFsWFU4LV84YWRacFRTZHRmYjFXQ1NWOU1tYmJQYS1CSnY1TWRNWUxkeUtVYmRQd0hOUmlYdjc0NncxY2k5RlFwa19fWE5KbEd2ckRTV3NlUE54VndzQncyVFZOaWJF",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -5905,7 +5912,7 @@
       "url": "https://opportunitydesk.org/2026/11/06/global-changemakers-media-impact-academy-2027-for-youth-in-the-usa",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -6121,7 +6128,7 @@
       "url": "https://www.poynter.org/category/the-poynter-report-podcast",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -7094,7 +7101,7 @@
       "url": "https://newsletter.apublica.org/view.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:57.110Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -9244,17 +9251,12 @@
     {
       "id": "5d52831a61b243f764ccb3c829e0d99fb30514672cc486fbfd22a8816757d4da",
       "url": "https://www.poynter.org/shop/leadership/essential-skills-for-new-managers-march-2027",
-      "category": "opportunities",
-      "originalCategory": "opportunities",
+      "category": "uncategorized",
+      "originalCategory": "uncategorized",
       "checkedAt": "2026-12-16T07:28:57.110Z",
-      "checks": {
-        "callSignal": false,
-        "deadline": "2027-01-08",
-        "eligibility": true,
-        "rolling": false
-      },
+      "checks": {},
       "missing": [
-        "chamada de financiamento/bolsa identificável"
+        "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -9415,7 +9417,7 @@
       "url": "https://ajor.org.br/,",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:57.110Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -10539,7 +10541,7 @@
       "url": "https://newsletter.apublica.org/email_marketing_click.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:57.110Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -12013,7 +12015,7 @@
       "url": "https://www.poynter.org/shop/reporting-editing/todays-news-for-tomorrow",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -13403,7 +13405,7 @@
       "url": "https://www.poynter.org/",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -14791,10 +14793,9 @@
       "url": "https://substack.com/redirect/68282957-b818-4180-b295-48e03cb5a305",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-11T09:49:00.902Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
-        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -14847,7 +14848,7 @@
       "url": "https://substack.com/redirect/604e04ae-8ef6-4883-99d8-62af30cc1422",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-11T09:49:00.902Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -14972,8 +14973,8 @@
       "id": "b66ad06cb9323796a7fb46812b64803fef24b43b36bd4723855589db73ded1bb",
       "url": "https://substack.com/redirect/8504db19-848a-411e-9283-291411980742",
       "category": "uncategorized",
-      "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-11T09:49:00.902Z",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -17403,21 +17404,24 @@
       "url": "https://data.worldbank.org/indicator/1.1.PSev.2.5usd",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:58.596Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -20523,9 +20527,10 @@
       "url": "https://opportunitydesk.org/2026/11/11/global-youth-mental-health-research-fellowship-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:49.490Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -20724,7 +20729,7 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTFGUFBnVGtScWdPMEhXMHdKYlFBQTB1NHFmZlNhNFFyMU5JZUR2QU42a2U1X0RpaUJhNnNnRHM2ZVRyOGtyQk1DSUg0YUZLemRQZks3UE5vMnJVWk9BTEFrbDJXV3dJZXlJOEV3NDVjQTdyRUF2aXppekxEUU53QkJNdXVPQzdranJYVjluQmVrenR6N21hYXVmODhpZWpEUHN2eHMzR0NUS3JXNHAxR0V6WDJBb3kyRkE",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -21204,7 +21209,7 @@
       "url": "https://www.cjr.org/feature/crooked-con-hottest-takes-podcasters-creator-journalists-political-operatives-midterms-blue-wave-washington-dc.php",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:47.179Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -21699,9 +21704,10 @@
       "url": "https://www.factcheck.org/2026/09/__trashed-5",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -22561,7 +22567,7 @@
       "url": "https://opportunitydesk.org/2026/11/12/ucla-library-special-collections-research-fellowships-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -22822,7 +22828,7 @@
       "url": "https://www.occrp.org/en/investigation/from-politicians-to-academics-hundreds-around-the-globe-interviewed-and-featured-in-notorious-russian-disinformation-campaign",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:47.081Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -23327,7 +23333,7 @@
       "url": "https://www.tiktok.com/@mediawise/video/7706296054983036173",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -23367,7 +23373,7 @@
       "url": "https://music.amazon.com/es-co/podcasts/206ad3f6-d793-4bc6-aecb-bd05c48b98a5/the-poynter-report-podcast",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23380,7 +23386,7 @@
       "url": "https://mailchi.mp/poynter/face-the-changes-two-top-leaders-are-leaving-cbs-news-face-the-nation-5288334",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23393,7 +23399,7 @@
       "url": "https://www.poynter.org/reporting-editing/2026/democrats-house-senate-press-freedom-trump",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23406,7 +23412,7 @@
       "url": "https://www.poynter.org/commentary/2026/national-news-outlets-local-reporters-2026-election-scoops",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23441,7 +23447,7 @@
       "url": "https://substack.com/redirect/7af62f0c-1d95-4dba-bef8-326a7ca707c6",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23455,7 +23461,7 @@
       "url": "https://brasis.ajor.org.br/p/brasil-cop31-sobrecarga-maes-artistas",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23468,7 +23474,7 @@
       "url": "https://www.infinitejaz.com/p/he-retorted-narrowing-his-eyes",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23561,7 +23567,7 @@
       "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9icmFzaXMuYWpvci5vcmcuYnIvYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE16VXlNak14TENKd2IzTjBYMmxrSWpveU1qUTJOekUwT1RJc0ltbGhkQ0k2TVRjNU5EVTJOelV4TkN3aVpYaHdJam94T0RJMk1UQXpOVEUwTENKcGMzTWlPaUp3ZFdJdE1UQTBOekEzTUNJc0luTjFZaUk2SW1ScGMyRmliR1ZmWlcxaGFXd2lmUS5tOW1UWjRlc21nV0FRLUNKNF80ODhyczlWSDJOeXZQNG9SdFZUMFJCMm9rIiwicCI6MjI0NjcxNDkyLCJzIjoxMDQ3MDcwLCJmIjp0cnVlLCJ1IjoxMzUyMjMxLCJpYXQiOjE3OTQ1Njc1MTQsImV4cCI6MjExMDE0MzUxNCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.hz0IPrlgJRuFPn-vvJ8DLbJh3nZirlUnWmWAy24yP7Q",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23589,7 +23595,7 @@
       "url": "https://substack.com/redirect/3810a144-8fe9-428a-93f0-23328bb2137b",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23603,7 +23609,7 @@
       "url": "https://www.poynter.org/press-freedom-watch",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23616,7 +23622,7 @@
       "url": "https://bsky.app/profile/itsren.bsky.social",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23629,7 +23635,7 @@
       "url": "https://substack.com/redirect/a4a955e1-98e8-4411-ae52-0aff062f94b3",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23643,7 +23649,7 @@
       "url": "https://substack.com/redirect/03a45a47-7ee6-4295-9b83-19748fa744a5",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23657,7 +23663,7 @@
       "url": "https://awfulannouncing.com/politics/nick-wright-claims-clay-travis-privately-admitted-to-fabricating-political-beliefs-for-engagement.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23670,7 +23676,7 @@
       "url": "https://x.com/HannahStormESPN/status/2120888575541776508",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "post de rede social não comprova produto, base de dados ou oportunidade em fonte primária"
@@ -23705,7 +23711,7 @@
       "url": "https://substack.com/redirect/c692bdcc-d7ba-4cff-881b-7fc8d4695272",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23741,7 +23747,7 @@
       "url": "https://substack.com/redirect/934fea03-7235-4902-8240-cf3226ad12ef",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23755,7 +23761,7 @@
       "url": "https://substack.com/redirect/7418881e-cf43-41ff-a5eb-181797da4951",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23769,7 +23775,7 @@
       "url": "https://substack.com/redirect/cc8ee944-bb93-404e-a09a-03cbfa55f695",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23797,9 +23803,10 @@
       "url": "https://www.nytimes.com/2026/11/11/opinion/satellite-images-us-government.html",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:52.069Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -23823,7 +23830,7 @@
       "url": "https://agencialupa.substack.com/p/o-mundo-esta-a-beira-de-um-apagao",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23837,7 +23844,7 @@
       "url": "https://substack.com/redirect/fa7cfc55-54bc-407b-9e7d-ccbe4cb82616",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23865,7 +23872,7 @@
       "url": "https://www.poynter.org/subscribe-to-factually",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23878,7 +23885,7 @@
       "url": "https://substack.com/redirect/2e5e0cf4-1dbe-4ac1-9c8b-06e33b733090",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23892,7 +23899,7 @@
       "url": "https://politifact.com/article/2026/nov/10/trump-stephen-miller-deportation-immigration",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23918,7 +23925,7 @@
       "url": "https://substack.com/redirect/3de99122-9abb-4f8a-be62-e8c86a743263",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23932,7 +23939,7 @@
       "url": "https://www.rollingstone.com/tv-movies/tv-movie-features/amanda-seyfried-nathan-fielder-you-can-see-everything-1235653104",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -23945,7 +23952,7 @@
       "url": "https://substack.com/redirect/2cd13b13-1c32-46d8-ba1d-4b65b4b144c5",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23959,7 +23966,7 @@
       "url": "https://substack.com/redirect/4bcb65af-567a-423e-8c43-3ea6b57766e6",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -23973,7 +23980,7 @@
       "url": "https://www.occrp.org/en/news/more-than-1300-diplomatic-passports-missing-in-vanuatu-report-finds",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24013,7 +24020,7 @@
       "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9hZ2VuY2lhbHVwYS5zdWJzdGFjay5jb20vYWN0aW9uL2Rpc2FibGVfZW1haWw_dG9rZW49ZXlKMWMyVnlYMmxrSWpveE16VXlNak14TENKd2IzTjBYMmxrSWpveU1qUTNORGMyTkRFc0ltbGhkQ0k2TVRjNU5EVTNPRFEyT1N3aVpYaHdJam94T0RJMk1URTBORFk1TENKcGMzTWlPaUp3ZFdJdE1qTXpORGt4TVNJc0luTjFZaUk2SW1ScGMyRmliR1ZmWlcxaGFXd2lmUS5oX0JKSXJCRGZzVEVHV181Ul9yNkZVNWV3X2MyU2J6VEMtVnRWNG9vU0VVIiwicCI6MjI0NzQ3NjQxLCJzIjoyMzM0OTExLCJmIjp0cnVlLCJ1IjoxMzUyMjMxLCJpYXQiOjE3OTQ1Nzg0NjksImV4cCI6MjExMDE1NDQ2OSwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.kXLB1BtUhNq3RvhHmpGU4juC5ArsnH1HXgn2Ns5-2c0",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24055,7 +24062,7 @@
       "url": "https://substack.com/redirect/2a8c4d1a-6299-4f2b-b174-e38ece5df3bc",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24069,7 +24076,7 @@
       "url": "https://observatoriodaimprensa.substack.com/p/oi-1414-a-importancia-politica-do",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24083,7 +24090,7 @@
       "url": "https://collegejournalism.org/student-press-report",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24096,7 +24103,7 @@
       "url": "https://substack.com/redirect/1fce0989-602d-48d3-84e3-08dd375cafed",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24110,7 +24117,7 @@
       "url": "https://substack.com/redirect/c28bd1b1-9671-4dfc-80e7-80f7e01eabd4",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24137,7 +24144,7 @@
       "url": "https://www.poynter.org/subscribe-to-poynter-pro-weekly",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24150,7 +24157,7 @@
       "url": "https://www.poynter.org/subscribe-local-edition",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24215,7 +24222,7 @@
       "url": "https://www.cjr.org/laurels-and-darts/appalachian-williford-midterm-elections-boone-north-carolina-free-press-reingold-weiss-el-sayed-islamophobia-michigan-get-huge-clavicular-looksmaxxing.php",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24242,7 +24249,7 @@
       "url": "https://awfulannouncing.com/nbc/longtime-commentator-dan-hicks-passes-away.html",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24255,7 +24262,7 @@
       "url": "https://substack.com/redirect/6b2a14d7-c432-4033-bba1-450dc67143f7",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24269,7 +24276,7 @@
       "url": "https://www.occrp.org/en/investigation/inside-the-aluminum-supply-chain-linking-irish-industry-to-russian-rockets",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -24316,7 +24323,7 @@
       "url": "https://substack.com/redirect/721fc0ac-9912-403b-ab61-704028252a60",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24330,7 +24337,7 @@
       "url": "https://substack.com/redirect/6612eb4a-2a34-4fe8-8812-bee681a53c50",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24344,7 +24351,7 @@
       "url": "https://www.occrp.org/en/news/bosnian-raids-smash-two-crime-rings-net-15-arrests",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24357,7 +24364,7 @@
       "url": "https://www.washingtonsun.com/metro/dc/logan-circle-shooter-condo-dispute",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24370,7 +24377,7 @@
       "url": "https://substack.com/redirect/b845757d-8a06-4841-9992-e3e00f6bf0e2",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24384,7 +24391,7 @@
       "url": "https://www.theatlantic.com/ideas/2026/11/stephen-miller-trump-chief-of-staff/689385",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24398,7 +24405,7 @@
       "url": "https://www.bloomberg.com/news/articles/2026-11-12/bill-simmons-canceled-chatgpt-partnership-after-fan-backlash",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24425,7 +24432,7 @@
       "url": "https://www.nytimes.com/athletic/7753514/2026/11/12/arizona-state-hockey-tragedy-coach-athletic-department",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24479,10 +24486,9 @@
       "url": "https://substack.com/redirect/7c4e7f36-6dc0-4e5b-89ab-05b89a631956",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
-        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -24493,7 +24499,7 @@
       "url": "https://www.occrp.org/en/news/paraguayan-president-impeached-and-arrested-amid-financial-meltdown-and-mass-protests",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24506,7 +24512,7 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdAlTQhmd2fxhlHkEjx-igKBihqykIWV-qgyxUWj12U61M3Iw/viewform",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24627,7 +24633,7 @@
       "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9zdWJzdGFjay5jb20vc2lnbnVwP3V0bV9zb3VyY2U9c3Vic3RhY2smdXRtX21lZGl1bT1lbWFpbCZ1dG1fY29udGVudD1mb290ZXImdXR",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24641,7 +24647,7 @@
       "url": "https://opportunitydesk.org/2026/11/14/ocean-futures-fellowship-2027-building-ocean-career-pathways",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24706,7 +24712,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTQzMTM4NzE5NTc0MjY3MzUyJmM9YzdlNiZlPTE5MjgmYj0xNTgxNDMxMzk5JmQ9YTlpM2YwaQ==.B_FYVoA1soPv0XKQy71UGQNLrzOjOBEQk825ISK0wVU",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:51.687Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24925,7 +24931,7 @@
       "url": "https://opportunitydesk.org/2026/11/16/zoom-ai-launchpad-startup-grants-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -24951,7 +24957,7 @@
       "url": "https://opportunitydesk.org/2026/11/16/rlrh-east-africa-operations-manager",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -24978,7 +24984,7 @@
       "url": "https://opportunitydesk.org/2026/11/17/ejn-story-grants-to-report-on-mining-environment-and-human-rights-in-africa-2027",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
@@ -25109,7 +25115,7 @@
       "url": "https://opportunitydesk.org/2026/11/20/cambridge-africa-climate-collaborative-research-fund-2026-2027",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -25154,7 +25160,7 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSFBmNFprNFhwdWRla2JEN2FZUW1vU1pGWkpBdThsLWtpdVJjcVoxT25qeUNTY3RsLTVCNUZXcHBpNjRvekhzWUtYRU9kZDhfTUE3Z1c4RTQwTGFnbzhhNDRKUWtZYlZYX1IyNFdEenRTUFRqME8wcnpsa3RCYm5XR0JQeHJYeVhlcENzWnZpYzZYZkJLNXk1ZHRza05FNmliQkFmS2NTVFVGLWstYTloY3E5ZDRWczg",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": "2027-01-09",
@@ -25590,7 +25596,7 @@
       "url": "https://gfmd.info/fundings/kim-wall-memorial-fund-2027",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-03T02:52:14.378Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -25718,7 +25724,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWnpDZW0zRWdOVnRFbnVlQ2xKcGdfUnJ5NnczR05MMW5oaEVsUzZaZkxHdWpMTkpDZmg2YkFaWEFhQXNxR2tPbnJyWEdFY3lzZmlRclFLOWtuQVEwZnBueURrQWR3UkF0TC1ucXFtUGVsdWdqQjY4VEs3YTZJckk5M1F3VklxQXJKRDN5UFQ2dTAyX3hQZF84c3RpUm9IdlJqSENpTEptWjNHWTZX",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26031,7 +26037,7 @@
       "url": "https://opportunitydesk.org/2026/12/02/taiwanicdf-international-higher-education-scholarship-program-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -26123,7 +26129,7 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdW9lbVdob09YV0hWb1RiZEFYR00zUGkzVmVsOHh0YTk1aXZLaXdDRzRZb1JrTjZaU0x1dVdBN09tVnI5a2xWTXdMOE5HR2pnQmhEcXU1TjVjS2kyYzU2RzNPOVg3Q2hZSENJaC1tOEE2TEc5QVNaTlJ2UnNOWW5uckt4LTFxRU1vTmRRYzAwM18wWnZvRDZWRWhJcFBpSUozamM0NzQwZklVYW1uZzNfVFRYYU9lOHBNTzhZdGxwbnRJRTA",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:49.901Z",
+      "checkedAt": "2026-12-16T08:58:52.881Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -26226,7 +26232,7 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDJoaG16NGVKS29kT204WGJJTGRULUlRQXNnb0NmajFucXhnU1diaXZ3dVl3eUhHdFd0cVNDbGVmZ0toMUMxNWdVNXpQYnFOQ3VOTTU1VmhJTUxPNlNpWTdCaVBmbGI0alJhbDA5NHh1Ykt1Si0zbWEyVzZhSUFHb3lub3BydVE",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-04T03:27:00.820Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26258,7 +26264,7 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTUY1bkxJclVkanlnTDVBcGhTZXExbXVIblBnWHRsMEhpRTVlZV9TUVlBZmdOVUJoQU1ITVpqM002U3F2X1RucFNpUnNuMUE3T1VjbWhzbmRmWEpfcmFBdmxKbGE3bUpnTW96RHg4SUxBUjkzR3ZadFZZMGVMSEdmWURXV3dmdGF6WXc",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26291,7 +26297,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbVlUdi1tTWhIUU9nUXk2RW40WEZyMmw4YlI5SkN4NkdMaEpMUmpvVGFBS0xVbDBESjlDZmwyTWdCV2dtaVp0VXlOZWdwOENpXzNzVGRDY2Y5dl9PNUZuVXk3V0V6cXlwckU4NGRwNDI1SDZZR0hmeUxBakdQLW9ISmdBN3h2ZVdQSlo2Yk43U0lGSk1ZRzJZT0lmQ2gzTDdNYUpjZ2VIalo0TElaVVhSMEhaMA",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26336,7 +26342,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYmphY3VRZ0tOcngxNGR3dzVQQnRDUk8wLU9qMWJkcTlDZU5TeWVXUmhMTGwwdFowMEhhd1hKR2E4emN4bWdRQjMtX01PQmlvSDNXazFrLUpvMHlHOWVYOVFpMkk0MmhFTzVLa19yYzNkd21odkRhamJGMkJ4SHdGQnVRM0lWTHJIbFpWRHVteEhMeVRkNS1ERVh2TXFIYjlSUVhjb1R6SFFLSVl0R0dPVThB",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -26349,7 +26355,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR0U1S0hENWdzVjBqYURUd1ZIUTBWaDc5VnprOFpsYS12U2loSXNMOGVfTXNfRk0zVzFBeU01S2VwaXhxTDJ6V054ejNZQVFKWkhlTWRVLWppN1NmaTA2WjU5c3Nub0hINGF3TXV1MTVmelo4N0JadDNrSWxZOHBkc2tjMVZDSmVXZ3BjTGFNOXZUMGY5NHhiZVRHQmVqTUFpUU9NbDh3",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26369,7 +26375,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZTg0Y2pRLVZPVGIyZWdieWY2TXVQdFNlT1BHY3hNMVlOMENlc3RmWFZiT2xSMmN2M1dGTU9odDNJZ29TMVBXUTQ5S1AxQW44eXlKLTJINm9fdy05LURwNkVOS3ZNUnJMdFNyaGwyZjhUWk9DaVRUNFduYlhlUHFYOE9uRjJaR3ZYMnA1QzUzejc4MDdnNHVJUDN6blFsUW8ycGlSYnpQZDI1VlFqakxBM2JWMlc2MVdJTlV6TVN3",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26388,7 +26394,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbnFPSzRreUJqV3hIUFZFNEhhZHBPcjJrSkJzeWdleGlyeEEzeEQydndiXzZ0YlVBVUdJTGxobElvdmx0RXNrRXpqOVpfcGZELWFPZXg4cXNhNE9yTFRkSjZ6LVI3QW1SaTBhb3RvQnh0cXI4a3ZfUHM1QzVTTDdaME51M1VEdDZMQnAzUmkwaU1kMEhHbG1QbV94TWhfSVFSYThfbXRxUnhrRTQ",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26420,7 +26426,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbkJHS1N4WWdsYlhJc0RzWnB5OUtPazVYV2M3THR0cFBQc3RFdV9iN2ZJWDBxekgwZ0FSanBubWtad19aeEhaSHY1TEl2TTlKVURXZ2JzQ2dqcV9pQm1YOV9wTS1WaWs5WU45RGhrZUhYT3RzQTRTOWRsVGlMV2NxOWFOMXNSUU1TRWZNZWZSb3dqa0FXMk1CLWd5bmN4WUsyR2UweWl3",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:50.553Z",
+      "checkedAt": "2026-12-16T08:58:52.396Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26482,7 +26488,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTDBINHJXTFhXN1Z5ZEVkN2xsdFJZRVQtZ0x0dVk3V0xPSmMxY05OcWlrN20wb2c5aUpnZEp3QWdjNHZ3b2xzVG8tRUZUZG9lYVRIcHpLekZjRWdjTm9GZm5VQnJSS056LXpBMWNzTkw5eWttZUViRGxQSGxiRGxHRWtWbGdBTk1QanZrdUloU1E2V2h2NDR5d2VYZ0xrdXl1Rno2MTR1X0FaaFpabmJVOUdCQk5hUW1fY0FR",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -26514,7 +26520,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR2pLNnZOSDRMYlVrNUpwRlhNOERpeS1ISTh4blZqd0FueUtpUzdBSFU0VEF0eE8zNDE2VlRsSUszdTVHNF9HYU40VzJ1MjJEWEx1NEFCcVNObklFS2JuM3A2SHB1N2I3Z3Z5VEszTDZmVVZZYU9vYWVIZGRvbmtBU2I2QlJsaEw2",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -26527,7 +26533,7 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa0VLZUhtSDNQMV91LU1vaTJFbGNkSFdVNXljcTVjbERwMWgtOE1rczI1WGg5d2NnQVRGdDd6c0t4NmFjSVRvN0RlVmplQXZEWlN3ODF3UUg1cXdCMTBfVzNYbW84Nm5JOXZ3anYzb0MzU2lSNnJscW42Y3JqeUJRSUtNV09VRzJDc0otSVQ2Y1RHMDdLU2c",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-15T14:44:56.696Z",
+      "checkedAt": "2026-12-16T08:58:53.135Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -26566,7 +26572,7 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Za3JQa28zN1Qya0dxcVpwZVNqc1p3M25RRzE5b290NDRZdmpnLVFTbnJvbHU4SXVvM1ZQTWV5cDJRNlhBZTlRRnpvQ25WS1k1WjZxYzFnQTRxMHVRamc",
       "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.442Z",
+      "checkedAt": "2026-12-16T08:58:52.827Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -26644,7 +26650,7 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0pwaTJvd0poT0hiWlk0SWJXMFE5N3RCazJBTXhyVEVaU1NUamRRMVB1MzVJRUhSMDBnOGJNSHdwS3gyTkN1amROOGZCNjFIOUtEYU1PbVlwaHBTZWQyNm9NUW9ZakZ6dDZPa25hcVdiaEhBZi1kWGtrVjdkbkZuZS1Od2NUZGQxWDBNQnFhb0VRWG9rY0VOQ3I3M3hTY2ZNYkVVUG9iRWtQTDFt",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.192Z",
+      "checkedAt": "2026-12-16T08:58:52.627Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -27080,7 +27086,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVS1BdkZXbGMzYmZxb1BBb2RqbU13ZGRaUjVmMWpnRENwN1NoWkg4R1ZrYTY4a2xjTU53a1hNU19pNGl4VXNfVUxqX1AzQmFrbUpPNlR1RXg2T0ZLdmJPVVh4dVJoVTFJQkJQZkF4djJ6MWdwMktLdjA5c05jU0QtaC1qR3lheGVVRXpjaGZiZUE2YTVKZ3BBR083STdBZksxajhz",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.876Z",
+      "checkedAt": "2026-12-16T08:58:53.314Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -27120,7 +27126,7 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQVVkaW9DakVocURzVndIZk5wMlVZRkxDd3ZpVTZfM3lmNUhKbGExbE9GRGlmbU5idUk2R24xWFRIQ3pWbEh1LUhlNEpibXFnNXJXdThyWnBXMUlac2xCVXFSR2pZQlRIcmhkR3k0T0V0WEJmSEJ4cHpWQkVuSXNuWXdmMURSeERvcTllQ0k0d0lvdw",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -27706,6 +27712,19 @@
       "publicationReady": false
     },
     {
+      "id": "6da027d905ddf5e55dd9a35a0b70d0ebd41e44593cb0cf1af76795ad4a79f844",
+      "url": "https://opportunitydesk.org/2026/12/03/arctic-youth-dialogue-2027",
+      "category": "uncategorized",
+      "originalCategory": "uncategorized",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
       "id": "7882da37e2a6338d8ca07e6c826d308572d433effeaff1553214d4b59ec871fa",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ODk4b0YxVzQ3THlpczJBcWNOckpqX3ROSmtvVGVRcXFGMjZYRmZUai1hclBUWjVYdlB5TWZTeWpILU4wVEtsMTVYS1Jkdm9CdkVnTEJjSGxxXzA",
       "category": "uncategorized",
@@ -27759,6 +27778,19 @@
       "missing": [
         "prazo explícito da chamada já passou",
         "prazo futuro ou fluxo contínuo confirmado na chamada"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "b28e89a2367a1da8f7cd34d49aa31510165b5a9ea69b6c1c19a035d9b58ccd3c",
+      "url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in",
+      "category": "uncategorized",
+      "originalCategory": "uncategorized",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -27893,6 +27925,19 @@
         "download, API ou acesso direto ao recurso",
         "formato identificável",
         "cobertura temporal/geográfica"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "2568c0d33a330ca8304ce963d177c0d7a62d3c4a920c8012b422e201b04c059f",
+      "url": "https://opportunitydesk.org/2026/12/04/ifpri-research-fellow-2027",
+      "category": "uncategorized",
+      "originalCategory": "uncategorized",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -30475,7 +30520,7 @@
       "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:41:49.314Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -30569,9 +30614,10 @@
       "url": "https://opportunitydesk.org/2026/12/07/claude-ake-visiting-chair-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:49.634Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -30681,6 +30727,19 @@
         "download, API ou acesso direto ao recurso",
         "formato identificável",
         "cobertura temporal/geográfica"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "4a026c16e7e21ca471bc3166b7fb2f4e39bbae65214f228640458f612c35d4ac",
+      "url": "https://opportunitydesk.org/2026/12/08/lse-kuwait-programme-policy-research-workshop-2027",
+      "category": "uncategorized",
+      "originalCategory": "uncategorized",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31067,21 +31126,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.5_BFA.TOTA.AID.JICA",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:59.604Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31192,7 +31254,7 @@
       "url": "https://www.gbif.org/dataset/d5e9c82f-3c62-4fcb-abdb-2a3d1eae3b01",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31219,7 +31281,7 @@
       "url": "https://www.gbif.org/dataset/b3b3237e-c0ed-4168-aa9b-b2472b61f4d1",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31246,7 +31308,7 @@
       "url": "https://www.gbif.org/dataset/aae308f4-9f9c-4cdd-b4ef-c026f48be551",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31273,7 +31335,7 @@
       "url": "https://www.gbif.org/dataset/02beaa1b-8f15-44f1-99da-e3971aac9959",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31327,7 +31389,7 @@
       "url": "https://www.gbif.org/dataset/3cabcf37-db13-4dc1-9bf3-e6f3fbfbbe23",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31394,7 +31456,7 @@
       "url": "https://www.gbif.org/dataset/f3ff267f-843d-460d-9067-9f62b1e402ca",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31434,7 +31496,7 @@
       "url": "https://www.gbif.org/dataset/54594d70-93cf-4bce-8232-f257077bdcc0",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31477,7 +31539,7 @@
       "url": "https://www.gbif.org/dataset/8dc469b3-8e61-4f6f-b9db-c70dbbc8858c",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31543,7 +31605,7 @@
       "url": "https://www.gbif.org/dataset/c779b049-28f3-4daf-bbf4-0a40830819b6",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31570,7 +31632,7 @@
       "url": "https://www.gbif.org/dataset/38179dfb-3b50-446d-998a-99ea8f39ebd7",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31597,7 +31659,7 @@
       "url": "https://www.gbif.org/dataset/414c07e9-808e-4afd-a531-edee770c58a7",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31624,7 +31686,7 @@
       "url": "https://www.gbif.org/dataset/9222e07a-d3fd-4a1f-8ec9-98e83487b080",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31651,7 +31713,7 @@
       "url": "https://data.worldbank.org/indicator/5.1.6_SEN.TOTA.AID.USAID",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31678,7 +31740,7 @@
       "url": "https://www.gbif.org/dataset/b09c3987-af9a-4658-9bfd-19cf712ac3d1",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31705,21 +31767,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.6_CIV.TOTA.AID.KFW",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:58.901Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31729,21 +31794,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.6_KHM.TOTA.AID.SWE",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:59.006Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31753,7 +31821,7 @@
       "url": "https://www.gbif.org/dataset/bfc9fd52-c81b-4bc9-93b7-524a2888412b",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31780,21 +31848,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.5_MRT.TOTA.AID.UNICEF",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:59.087Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31804,21 +31875,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.5_VNM.TOTA.AID.UNESCO",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:59.149Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31828,21 +31902,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.5_NER.TOTA.AID.KFW",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:59.221Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31852,21 +31929,24 @@
       "url": "https://data.worldbank.org/indicator/5.1.6_MDG.TOTA.AID.WFP",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:41:59.387Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -31876,7 +31956,7 @@
       "url": "https://www.gbif.org/dataset/0bb2f033-2b79-4d87-803f-91694067c3f3",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31903,7 +31983,7 @@
       "url": "https://www.gbif.org/dataset/2fdc1fd7-9051-4efe-933c-f8f8c3c56680",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31930,7 +32010,7 @@
       "url": "https://www.gbif.org/dataset/1fec2829-4ac0-4329-b448-6f768b8d3427",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31970,7 +32050,7 @@
       "url": "https://www.gbif.org/dataset/631b54ee-8340-44f2-b408-325a32dee460",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -31997,7 +32077,7 @@
       "url": "https://www.gbif.org/dataset/d0963cee-1a29-47a2-b9bf-fb0e7690077c",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -32024,7 +32104,7 @@
       "url": "https://data.worldbank.org/indicator/5.1.6_AFG.TOTA.AID.JPN",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -32051,7 +32131,7 @@
       "url": "https://data.worldbank.org/indicator/5.1.5_TJK.TOTA.AID.GIZ",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -32078,7 +32158,7 @@
       "url": "https://www.gbif.org/dataset/333fadea-7741-499f-9e72-2d140bb72a96",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -32178,7 +32258,7 @@
       "url": "https://www.gbif.org/dataset/84d26682-f762-11e1-a439-00145eb45e9a",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -33478,7 +33558,7 @@
       "url": "https://newsletter.ctrlz.org.br/p/plataformas-censuram-influenciadores",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -33741,7 +33821,7 @@
       "url": "https://indicator.media/p/12-free-tools-for-monitoring-webpages-and-keywords-google-alerts-distill-alternatives",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -33754,7 +33834,7 @@
       "url": "https://indicator.media/p/osint-2025-new-and-updated-digital-investigative-tools-of-the-year",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -33807,7 +33887,7 @@
       "url": "https://indicator.media/p/the-eu-s-ban-on-ai-nudifiers-starts-today-nine-of-the-biggest-ones-are-still-online",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -33910,7 +33990,7 @@
       "url": "https://www.publictechnology.net/2026/11/13/health-and-social-care/nhs-launches-200k-project-to-shape-how-safety-and-performance-of-ai-diagnostic-tools-are-monitored",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -33923,7 +34003,7 @@
       "url": "https://www.cjr.org/kicker/documented-we-are-on-the-platforms-immigrants-are-on-reddit-wechat-nextdoor.php",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -33998,7 +34078,7 @@
       "url": "https://indicator.media/p/19-free-tools-you-can-use-to-investigate-a-url",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -34144,7 +34224,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTU4MzQwNDE0NDIzOTYzMjg3JmM9ZzFkOSZlPTE5MjgmYj0xNTg2NDc0MDY3JmQ9ajZ1MGI1ag==.wr7_Y1DfxUtFPnV86i4LPlOMEDCPQdrslvXa0IBo_H8",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -34459,7 +34539,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQ0NjAwNTM0NzYyMTI4ODQ3JmM9YzBpNiZlPTE5MjgmYj0xNTgxOTQ3ODU1JmQ9dzJvOXY0bg==.lvgH_sJp5HxPSLDicNWIQXxuBZ-DVsKcan9RjLulp1g",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:51.785Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -34619,7 +34699,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTQ4MjQ4NDA3MzUzNTk1NzcyJmM9ZTBhMiZlPTE5MjgmYj0xNTgzMDQ0MDg5JmQ9dzFsMGswdw==.IciO9dtP8Ai5T0pQI62robanBUjmx8qwbdyJUJ_W4o4",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:51.700Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -34659,7 +34739,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQ2MjE0NjQyNzc5NDI0Mzg4JmM9eTNnNCZlPTE5MjgmYj0xNTgyNTQ0NjUyJmQ9cjBzMG80cg==.YUaK9vatiDXK78HjSBZaq9moXb5QESixCcbXOpKU1Fo",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:52.072Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -35336,7 +35416,7 @@
       "url": "https://ifcncodeofprinciples.poynter.org/",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -35369,7 +35449,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQ1MjU3MzQwNDU0ODMxMjM4JmM9ZjJvNiZlPTE5MjgmYj0xNTgyMTU2OTM4JmQ9YzNsNWI5aA==.x4_bHt0d9DpktSudPkyh0pm5g9httFyFi-w9hCOy1jg",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:53.134Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -35531,7 +35611,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTQ4MjQ4NDA3MzUzNTk1NzcyJmM9ZTBhMiZlPTE5MjgmYj0xNTgzMDQ0MDkyJmQ9cDN6Mm8zdQ==.pEckjDYww6CJygcBBcE11g_2loAzcHrgMwAM77ZXmCc",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:52.308Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -35544,7 +35624,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQ0NjAwNTM0NzYyMTI4ODQ3JmM9YzBpNiZlPTE5MjgmYj0xNTgxOTQ3ODUyJmQ9ZTB4NWYwcA==.C68Sj0eUgwlakiSXCKl6PLzEKc7ScpNpSjXo1ZaLHb4",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:54.730Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -35557,7 +35637,7 @@
       "url": "https://boliviaverifica.bo/laboratorio-de-la-umsa-detecta-niveles-criticos-de-goma-en-muestras-recientes-de-gasolina",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -35683,7 +35763,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQ2MjE0NjQyNzc5NDI0Mzg4JmM9eTNnNCZlPTE5MjgmYj0xNTgyNTQ0NjQ5JmQ9bTR2M3U2eA==.o63GPbTBnPzA1yCF-TVc9aOc0oANN6d5vrCERtB3lpU",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:52.668Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -35696,7 +35776,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQ1MjU3MzQwNDU0ODMxMjM4JmM9ZjJvNiZlPTE5MjgmYj0xNTgyMTU2OTQxJmQ9YTh3MG01dw==.UFnJJ2iaOTx4S7A2lOkJALKuOhShkMaUOqqOYo90z9g",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:52.717Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -35808,17 +35888,19 @@
       "url": "https://link.sbstck.com/redirect/bd2d2a7a-1817-401e-9e3d-f4259bd7a0d9",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "callSignal": true,
+        "callSignal": false,
         "deadline": null,
-        "eligibility": true,
+        "eligibility": false,
         "rolling": false
       },
       "missing": [
-        "prazo explícito da chamada já passou",
-        "chamada explicitamente encerrada",
-        "prazo futuro ou fluxo contínuo confirmado na chamada"
+        "página primária acessível com conteúdo compatível",
+        "escopo jornalístico ausente no título e descrição da chamada",
+        "chamada de financiamento/bolsa identificável",
+        "prazo futuro ou fluxo contínuo confirmado na chamada",
+        "elegibilidade expressa na fonte"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -35954,15 +36036,18 @@
       "url": "https://link.sbstck.com/redirect/364e5071-5f94-40a1-8cd9-225e1985047f",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "callSignal": true,
+        "callSignal": false,
         "deadline": null,
-        "eligibility": true,
+        "eligibility": false,
         "rolling": false
       },
       "missing": [
-        "prazo futuro ou fluxo contínuo confirmado na chamada"
+        "página primária acessível com conteúdo compatível",
+        "chamada de financiamento/bolsa identificável",
+        "prazo futuro ou fluxo contínuo confirmado na chamada",
+        "elegibilidade expressa na fonte"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -35999,7 +36084,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTQzMTM4NzE5NTc0MjY3MzUyJmM9YzdlNiZlPTE5MjgmYj0xNTgxNDMxNDAyJmQ9ejZxOWUxcA==.v8kwizHbnKkr04XofcTc0Q48cbVsxSoVdTvN0_146TM",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:52.866Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -36085,7 +36170,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQxMTY5MjYzMzc3NjQ3NDE5JmM9YjN5MSZlPTE5MjgmYj0xNTgwOTU5Njc2JmQ9bzNxMWU2YQ==.g0u91wkDb3bFrxObPatB8d58UofMnf-ZAS86FMTKHA0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:54.833Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -36130,15 +36215,17 @@
     {
       "id": "c3a45c28554757a17fcd99f71728d03a9b0a9fed76474df08a7b366a62d7c733",
       "url": "https://opportunitydesk.org/2026/12/10/cjf-indigenous-health-journalism-fellowship-2027",
-      "category": "uncategorized",
+      "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-14T16:55:50.269Z",
-      "checks": {},
-      "missing": [
-        "página primária acessível com conteúdo compatível",
-        "categoria específica sem evidência suficiente"
-      ],
-      "decision": "pending_more_evidence",
+      "checkedAt": "2026-12-16T08:58:54.462Z",
+      "checks": {
+        "callSignal": true,
+        "deadline": "2027-01-22",
+        "eligibility": true,
+        "rolling": false
+      },
+      "missing": [],
+      "decision": "evidence_complete_for_record_draft",
       "publicationReady": false
     },
     {
@@ -36146,7 +36233,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTQxMTY5MjYzMzc3NjQ3NDE5JmM9YjN5MSZlPTE5MjgmYj0xNTgwOTU5Njc5JmQ9dzVqMWQ2cw==.8yWpVugSqColn6yahwEZm3a-pIZCKO2dnffoHzwWXSg",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:53.324Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -36910,7 +36997,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTE3Nzc3OTkzNTk5MDMwNTAwJmM9azF3OCZlPTE5MjgmYj0xNTczNjcwODUzJmQ9eTRyOXEzcA==.G5ylm-r6tS8zC5s3po25B5xAHcNbXll-0humbNYOeaI",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.216Z",
+      "checkedAt": "2026-12-16T07:30:58.623Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -36923,7 +37010,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTE5MTczNTQ4MjM3NjUzOTE5JmM9ZjRiOSZlPTE5MjgmYj0xNTc0MTEwMjE2JmQ9dDF3N3YwcQ==.lx5n_1DG9pIx-qAMyAXLbYtCmdiPpEeA86OisXkxiFg",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.244Z",
+      "checkedAt": "2026-12-16T07:30:58.284Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -36956,7 +37043,7 @@
       "url": "https://substack.com/redirect/4c0d901d-de8d-4240-847b-e0921b4c326c",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37193,7 +37280,7 @@
       "url": "https://gijn.org/academy/strategies-funding-investigative-journalism",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37215,7 +37302,7 @@
       "url": "https://substack.com/redirect/cc965af6-13e8-4124-a8f3-b8f0291404f2",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37277,7 +37364,7 @@
       "url": "https://open.substack.com/pub/carrapatolupa/p/a-eleicao-em-torno-do-bolsa-familia",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37346,7 +37433,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTIwNzQyMjE1ODM2NTA1MjcyJmM9eDlrOSZlPTE5MjgmYj0xNTc0Njk2MjY3JmQ9ajJ6M2s2dQ==.6O3ovDKRTlavjMTEwRbxXF4InVlVyMCGIgTqXUFXQfk",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.732Z",
+      "checkedAt": "2026-12-16T07:30:58.657Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -37425,7 +37512,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTE3Nzc3OTkzNTk5MDMwNTAwJmM9azF3OCZlPTE5MjgmYj0xNTczNjcwODU2JmQ9bTNiOGQ0bw==.5mhpyZ8kUSs-xc38JRrQQE3vdGn9Qlk-iumZxPRHvG0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.680Z",
+      "checkedAt": "2026-12-16T07:30:58.826Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -37553,7 +37640,7 @@
       "url": "https://substack.com/redirect/97dde921-f768-498a-ab97-fb9edc9e1a09",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37575,7 +37662,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTE5ODY2NTQxMjEwODYzNDg5JmM9eTBvMyZlPTE5MjgmYj0xNTc0MzM1NDQ3JmQ9dTBwOHowYw==.K1tqNoOgT2R7gk_QaXpqSIgEaWdDJ7IyvZRnQa9JgPo",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.626Z",
+      "checkedAt": "2026-12-16T07:30:58.968Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -37615,7 +37702,7 @@
       "url": "https://substack.com/redirect/5679eac5-1761-483f-8249-ade2e493c5a4",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37718,7 +37805,7 @@
       "url": "https://substack.com/redirect/cd5bf9a7-fbf6-4e1a-b6a0-1416dd5a64c8",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37739,7 +37826,7 @@
       "url": "https://substack.com/redirect/02d5aff4-0416-46d5-8b94-2c8505307a80",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37822,7 +37909,7 @@
       "url": "https://open.substack.com/pub/paulomotoryn/p/bolsa-familia-o-que-o-governo-jair",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37844,7 +37931,7 @@
       "url": "https://substack.com/redirect/5af19e1d-3408-416f-bb30-713fa6430f7f",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37866,7 +37953,7 @@
       "url": "https://earthjournalism.net/opportunities/virtual-media-workshops-on-the-30x30-target-and-marine-protected-areas-2027",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37915,7 +38002,7 @@
       "url": "https://substack.com/redirect/2/eyJlIjoiaHR0cHM6Ly9wYXVsb21vdG9yeW4uc3Vic3RhY2suY29tL3N1YnNjcmliZT91dG1fc291cmNlPXBvc3QmdXRtX2NhbXBhaWduPWVtYWlsLWNoZWNrb3V0Jm5leHQ9aHR0cHMlM0ElMkYlMkZwYXVsb21vdG9yeW4uc3Vic3RhY2suY29tJTJGcCUyRmJvbHNhLWZhbWlsaWEtby1xdWUtby1nb3Zlcm5vLWphaXImcj1zemR6JnRva2VuPWV5SjFjMlZ5WDJsa0lqb3hNelV5TWpNeExDSnBZWFFpT2pFM09USTFNRFEyT1RRc0ltVjRjQ0k2TVRjNU5UQTVOalk1TkN3aWFYTnpJam9pY0hWaUxURXdNall6TVRReUlpd2ljM1ZpSWpvaVkyaGxZMnR2ZFhRaWZRLlpLbTMwb2xnR2JpSDhfdjU5TEJDcmpnaEIzNU5hOTRBUlhrT2lDQ1NxUWciLCJwIjoyMjEzMTY2OTYsInMiOjEwMjYzMTQyLCJmIjp0cnVlLCJ1IjoxMzUyMjMxLCJpYXQiOjE3OTI1MDQ2OTQsImV4cCI6MjEwODA4MDY5NCwiaXNzIjoicHViLTAiLCJzdWIiOiJsaW5rLXJlZGlyZWN0In0.6nAyBsnngoUCUP4e5ur_RgeBlityJHzFwQhmNxINngY",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -37964,7 +38051,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTIwODQxOTU5MTk1ODA0OTEwJmM9YjZwMyZlPTE5MjgmYj0xNTc0NzM3OTA3JmQ9YjhjM2U5dA==.1YmVxYNMwUmnJr4gPV2x48PELAEyk8U5zmrT5cpbL6k",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.702Z",
+      "checkedAt": "2026-12-16T07:30:58.722Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -38084,7 +38171,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTE5MTczNTQ4MjM3NjUzOTE5JmM9ZjRiOSZlPTE5MjgmYj0xNTc0MTEwMjEzJmQ9YjlnNWsxcg==.DdnrVRQfeU9o-pr7pjAhjZPPzKTAvfcWOqRAmMLDzZg",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.785Z",
+      "checkedAt": "2026-12-16T07:30:58.815Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -38218,7 +38305,7 @@
       "url": "https://substack.com/redirect/1950d19f-e528-45c1-ad19-5bf3ffd59bd4",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -38240,7 +38327,7 @@
       "url": "https://substack.com/redirect/38fd91d9-354b-4546-90a7-d9ef9ce3104e",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -38343,7 +38430,7 @@
       "url": "https://substack.com/redirect/a35c3236-0376-4c99-a9e0-6a38c3a5d995",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-13T08:01:42.313Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -38573,7 +38660,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTIwODQxOTU5MTk1ODA0OTEwJmM9YjZwMyZlPTE5MjgmYj0xNTc0NzM3OTEwJmQ9ZDhqMmEybg==.0NWazmKfjfiU1mWdcO2FMyE2Sgw5lDA0uhk3dNTmcIM",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.611Z",
+      "checkedAt": "2026-12-16T07:30:58.833Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -38695,7 +38782,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMTIwNzQyMjE1ODM2NTA1MjcyJmM9eDlrOSZlPTE5MjgmYj0xNTc0Njk2MjY0JmQ9ajFxNGUzdg==.9V2qI65jj4jLk4DmvAXNqJ0SX-_PUnrX2mTjHueizqI",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.199Z",
+      "checkedAt": "2026-12-16T07:30:58.503Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -38978,7 +39065,7 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTE5ODY2NTQxMjEwODYzNDg5JmM9eTBvMyZlPTE5MjgmYj0xNTc0MzM1NDUwJmQ9bjBoM3Mzcg==.tdH5nKjIKGIQ6_o_K7PHUeQ-caSP2UePTVMIc5aBnSU",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.316Z",
+      "checkedAt": "2026-12-16T07:30:58.852Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -39080,11 +39167,33 @@
       "publicationReady": false
     },
     {
+      "id": "1ba04d150414b45782e9a2a86e48b103072135003a2085bbc0cb678d6b93a617",
+      "url": "https://gijn.org/about-us/global-shining-light-award",
+      "category": "opportunities",
+      "originalCategory": "opportunities",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {
+        "callSignal": false,
+        "deadline": null,
+        "eligibility": false,
+        "rolling": false
+      },
+      "missing": [
+        "página primária acessível com conteúdo compatível",
+        "escopo jornalístico ausente no título e descrição da chamada",
+        "chamada de financiamento/bolsa identificável",
+        "prazo futuro ou fluxo contínuo confirmado na chamada",
+        "elegibilidade expressa na fonte"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
       "id": "26d65ef157e3db7ec794c9e0c6286d69d6680d6495153b84cfdb5438576e3be6",
       "url": "https://email.datawrapper.de/link/c/YT0zMTE0MDQ5MjExMDcxNDY1MTU5JmM9eDl3NiZlPTE5MjgmYj0xNTcyNTI1NzE1JmQ9cTJlOHIxcg==.ldhjG2ssKjjnxcL6Q57j2qxXVDoYJVb4Mf7QqSWWET8",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:53.814Z",
+      "checkedAt": "2026-12-16T07:30:59.528Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -39134,6 +39243,19 @@
       "publicationReady": false
     },
     {
+      "id": "3a9ba948245b33354bc03bae636b88d203a23236e523c8eb8cb5cbda01fbf019",
+      "url": "https://click.mlsend.com/link/c/YT0zMTEyNjY0ODMyMzk5MTE5ODIwJmM9aDZ3MSZlPTE5MjgmYj0xNTcyMDYxNzExJmQ9YjVsMHowZw==.hmU-eR_I8FGN1tlnoUre8JQsS64xqwsn5O7fOfiiMds",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:54.364Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
       "id": "4188c8dc6f5a9cd784ce9c4076d7aa17cb360d117545a39a237e5e26a75e574c",
       "url": "https://indicator.media/p/workshop-video-finding-hidden-connections-with-digital-ad-data",
       "category": "uncategorized",
@@ -39160,11 +39282,11 @@
       "publicationReady": false
     },
     {
-      "id": "64b222362dfeb820f649705f78f2203637c528729befd552f2dfd2c8bf2099f1",
-      "url": "https://email.datawrapper.de/link/c/YT0zMTE1NzM5ODc0NjQ5NDQxOTE2JmM9ZzNpMSZlPTE5MjgmYj0xNTczMjA4NDgyJmQ9eDh3MnQ1bw==.6l7Llad0sM3UUq8zWqYpr4o3ggiuX-_8nHMYtqkynDQ",
+      "id": "5d540ba415911bbf3a7652d0df3147aa6b0845225da9a86f99134da4a72a91d9",
+      "url": "https://click.mlsend.com/link/c/YT0zMTEyNjY0ODMyMzk5MTE5ODIwJmM9aDZ3MSZlPTE5MjgmYj0xNTcyMDYxNzE0JmQ9Yzh3MGMxZg==.I08bXhKP4CFVJOA-Xorqsr9rLRdSNyOe-hz5NNT4kcc",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:54.305Z",
+      "checkedAt": "2026-12-16T08:58:55.082Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -39173,20 +39295,16 @@
       "publicationReady": false
     },
     {
-      "id": "67fbf283714429bbf9901d6944373f144437c382e24ce72f8ff8d5a69308d31c",
-      "url": "https://email.datawrapper.de/link/c/YT0zMTE1NzM5ODc0NjQ5NDQxOTE2JmM9ZzNpMSZlPTE5MjgmYj0xNTczMjA4NDc5JmQ9dDdoOGM3Zg==.pdjAuB85HffvaQM3vg6Z2iXM9L1qOGAy9fbnXiAXl4o",
-      "category": "tools",
+      "id": "64b222362dfeb820f649705f78f2203637c528729befd552f2dfd2c8bf2099f1",
+      "url": "https://email.datawrapper.de/link/c/YT0zMTE1NzM5ODc0NjQ5NDQxOTE2JmM9ZzNpMSZlPTE5MjgmYj0xNTczMjA4NDgyJmQ9eDh3MnQ1bw==.6l7Llad0sM3UUq8zWqYpr4o3ggiuX-_8nHMYtqkynDQ",
+      "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:54.213Z",
-      "checks": {
-        "productSignal": true,
-        "function": true,
-        "access": true,
-        "license": false,
-        "licenseStatus": "not stated in captured source"
-      },
-      "missing": [],
-      "decision": "evidence_complete_for_record_draft",
+      "checkedAt": "2026-12-16T07:30:58.891Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
       "publicationReady": false
     },
     {
@@ -39304,7 +39422,46 @@
       "url": "https://email.datawrapper.de/link/c/YT0zMTE0MDQ5MjExMDcxNDY1MTU5JmM9eDl3NiZlPTE5MjgmYj0xNTcyNTI1NzE4JmQ9bjhoMGIwcQ==.onouD2iRPUJi1hzRA12lGjxqhXXfCBvgF2MC4Wx5y2E",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-16T07:28:54.149Z",
+      "checkedAt": "2026-12-16T07:30:59.324Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "abb00e8a1901bae28068655219bf411cd64f6476e19651a1d70e5c3edd95ed40",
+      "url": "https://email.datawrapper.de/link/c/YT0zMTA5MDExMTIwMjc5NTIwOTAzJmM9ZDFxMSZlPTE5MjgmYj0xNTcwOTEyNjcwJmQ9ZTBmNXgyaw==.rhoZZFiu1zGtkli6kadiU4gdfJf739F9s-J9HKIpB8Y",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:55.096Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "bab310de05090af66b70bb5bbb3064182e4850783f0d5f372046dc12c81c06ae",
+      "url": "https://email.datawrapper.de/link/c/YT0zMTA5MDExMTIwMjc5NTIwOTAzJmM9ZDFxMSZlPTE5MjgmYj0xNTcwOTEyNjY3JmQ9czJrMmY5eQ==.LSmsrgeZwFvjxmvRzKvDRO5u3CQBaVdjAgwn77GKDXk",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:55.235Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "bee9e5b1193abdbeb6259d23520e61b7c3c5f2c6d12ef9db7cd43a03f79d0553",
+      "url": "https://email.datawrapper.de/link/c/YT0zMTEwNjAzNjU3NzYzMDk1ODMwJmM9azN2MyZlPTE5MjgmYj0xNTcxNTY0NDY4JmQ9aDdoNGs5ag==.uDJvJLe3_1HiY054u67E-kgwphXlW4xBCZ9RU9Kzj-4",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:55.306Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -39349,7 +39506,7 @@
       "url": "https://www.cjr.org/feature/how-to-develop-ai-guidelines-newsroom-leaders-policy-experts-rules-journalists.php",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -39444,6 +39601,19 @@
         "chamada de financiamento/bolsa identificável",
         "prazo futuro ou fluxo contínuo confirmado na chamada",
         "elegibilidade expressa na fonte"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "f610af106a4300b036314641a7fdae36097f818362cc265b20a8396f11de84bd",
+      "url": "https://email.datawrapper.de/link/c/YT0zMTEwNjAzNjU3NzYzMDk1ODMwJmM9azN2MyZlPTE5MjgmYj0xNTcxNTY0NDcxJmQ9YjV2MXI3eA==.t6UdP176Nd5Tllhj9a2J5V6RhU7W8WteBtRtkg0sEnE",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:55.150Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -39663,6 +39833,19 @@
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "5d8b2aebe4c83bcb6ff04ca347390eb4c57e1723cf700a9ddf7357efdd0e5175",
+      "url": "https://click.mlsend.com/link/c/YT0zMTA3NjI0NjAzMDgyNTYwNzMxJmM9dDFlMSZlPTE5MjgmYj0xNTcwNDU0NjAwJmQ9bDF2MHUxcA==.vod9Cwmjp7IrUdWuzHGXDH9AbCjXZ-iUgD4ihEKw1jU",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:54.611Z",
+      "checks": {},
+      "missing": [
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -39903,6 +40086,19 @@
       "checks": {},
       "missing": [
         "página primária acessível com conteúdo compatível",
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "dd46a081eed63c184c59ae375d798fe218ab2aaaa2fd205fbc0bc988dfdc7bb7",
+      "url": "https://click.mlsend.com/link/c/YT0zMTA3NjI0NjAzMDgyNTYwNzMxJmM9dDFlMSZlPTE5MjgmYj0xNTcwNDU0NjAzJmQ9YzB2NW04cA==.pualdTIHg06TkpF079m4KnVzV1wC6BMRTFg1j6uAovg",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:55.327Z",
+      "checks": {},
+      "missing": [
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -40438,21 +40634,24 @@
       "url": "https://data.worldbank.org/indicator/5.2.1_SLE.BAS.AID.DFID",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:59.091Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -40749,21 +40948,24 @@
       "url": "https://data.worldbank.org/indicator/5.2.1_SEN.BAS.AID.CIDA",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:50.861Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -40963,17 +41165,12 @@
     {
       "id": "84eb110ad5e4a74bfb7a5a3d2fa93a7b50e70b3f3cb26d6cd68059cd741c3242",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTWVTTmNYSG9yNHVjUk1JU04zMHRpSl9Da0JKdTJlYXdIZzBEZHlmUzY0dHpPNXdUU0lIb1FKRER4cDFHc1V3UERnT2ExVlcwT0ptdGJBYVVIT1BHb2k4em82aEpQeVlTbFgtXzJjbU5qNGtVN0d3cFl5RGhBektzVW9jcmM0Z3JpTkwzSU1yWmtoNUxsMEtnSlJhN0xsdTNVRVZkanRB",
-      "category": "opportunities",
+      "category": "uncategorized",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T05:03:51.621Z",
-      "checks": {
-        "callSignal": true,
-        "deadline": null,
-        "eligibility": true,
-        "rolling": false
-      },
+      "checkedAt": "2026-12-16T08:58:53.658Z",
+      "checks": {},
       "missing": [
-        "prazo futuro ou fluxo contínuo confirmado na chamada"
+        "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -41086,21 +41283,24 @@
       "url": "https://data.worldbank.org/indicator/5.2.1_NER.BAS.AID.AFD",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:59.469Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -41137,21 +41337,24 @@
       "url": "https://data.worldbank.org/indicator/5.2.1_LBR.BAS.AID.UNICEF",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:59.495Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -41175,21 +41378,24 @@
       "url": "https://data.worldbank.org/indicator/5.2.1_CMR.BAS.AID.BAD",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:59.517Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -41524,21 +41730,24 @@
       "url": "https://data.worldbank.org/indicator/5.2.1_VNM.BAS.AID.CIDA",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:43:59.792Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
-        "datasetSignal": true,
+        "datasetSignal": false,
         "organization": false,
         "directResource": false,
         "webAccess": false,
-        "format": true,
-        "coverage": true,
+        "format": false,
+        "coverage": false,
         "license": false,
         "licenseStatus": "not stated in captured source"
       },
       "missing": [
-        "nome específico do indicador ausente na página inspecionada",
+        "página primária acessível com conteúdo compatível",
+        "evidência de conjunto ou catálogo de dados",
         "organização responsável identificável na fonte",
-        "download, API ou acesso direto ao recurso"
+        "download, API ou acesso direto ao recurso",
+        "formato identificável",
+        "cobertura temporal/geográfica"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -42227,7 +42436,7 @@
       "url": "https://opportunitydesk.org/2026/12/12/unccd-land-hero-2027-2028",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:50.429Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42415,9 +42624,10 @@
       "url": "https://www.nytimes.com/2026/08/24/business/media/amazon-youtube-netflix-streaming-platform.html",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:43:53.597Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
@@ -42428,7 +42638,7 @@
       "url": "https://www.poynter.org/ifcn/2026/south-korea-wrote-a-fact-checking-code-into-law-korean-fact-checkers-are-wary",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -42544,7 +42754,7 @@
       "url": "https://nucleo.jor.br/r/3490c52b",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -42564,7 +42774,7 @@
       "url": "https://g1.globo.com/tecnologia/noticia/2026/08/11/eca-digital-redes-sociais-deverao-abrir-dados-sobre-denuncias-de-violacoes-contra-menores.ghtml",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42577,7 +42787,7 @@
       "url": "https://nucleo.jor.br/r/685fc275",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42590,7 +42800,7 @@
       "url": "https://www.jstor.org/stable/10.7591/j.ctvj7wkpfa",
       "category": "datasets",
       "originalCategory": "datasets",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "datasetSignal": false,
         "organization": false,
@@ -42636,7 +42846,7 @@
       "url": "https://nucleo.jor.br/r/6cc35739",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42662,7 +42872,7 @@
       "url": "https://nucleo.jor.br/r/aae62c77",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42675,7 +42885,7 @@
       "url": "https://www.rtdna.org/2026-national-edward-r-murrow-award-winners",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -42695,7 +42905,7 @@
       "url": "https://epoch.ai/MirrorCode",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42708,7 +42918,7 @@
       "url": "https://nucleo.jor.br/r/0b354133",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42721,7 +42931,7 @@
       "url": "https://nucleo.jor.br/r/c49c0358",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42734,7 +42944,7 @@
       "url": "https://www.cjr.org/laurels-and-darts/keeping-watch-on-ices-local-impact-immigration-customs-enforcement-colorado-connecticut-spotlight-shootings-axel-springer-peter-thiel-award.php",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -42754,7 +42964,7 @@
       "url": "https://nucleo.jor.br/r/e5b56b0c",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42795,7 +43005,7 @@
       "url": "https://nucleo.jor.br/members/feedback/6a7e3754fc70700001dab557/1",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42836,7 +43046,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMDcyMDU4NjI3MDQxNzkzNjYwJmM9eTdkMSZlPTE5MjgmYj0xNTYwMDUxNjcxJmQ9ZzBxM2M1Zg==.s29dhv89SErcDqtAHDY8Wc75bjbHDK1NFPg3z9A1HM4",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42849,7 +43059,7 @@
       "url": "https://cpj.org/2026/08/cpj-to-recognize-journalists-from-6-countries-with-2026-international-press-freedom-awards",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42862,7 +43072,7 @@
       "url": "https://nucleo.jor.br/members/feedback/6a7e3754fc70700001dab557/0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42875,7 +43085,7 @@
       "url": "https://nucleo.jor.br/r/a934bcde",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -42895,7 +43105,7 @@
       "url": "https://www.poynter.org/commentary/2026/aaron-rodgers-pat-mcafee-espn-fauci-platform",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -42914,17 +43124,16 @@
       "url": "https://www.poynter.org/news-release/2026/award-winning-broadcast-journalist-scott-pelley-to-receive-poynter-medal-for-lifetime-achievement-in-journalism",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
-        "eligibility": false,
+        "eligibility": true,
         "rolling": false
       },
       "missing": [
         "chamada de financiamento/bolsa identificável",
-        "prazo futuro ou fluxo contínuo confirmado na chamada",
-        "elegibilidade expressa na fonte"
+        "prazo futuro ou fluxo contínuo confirmado na chamada"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -42934,7 +43143,7 @@
       "url": "https://nucleo.jor.br/r/80459d2c",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42947,7 +43156,7 @@
       "url": "https://nucleo.jor.br/r/25de0d14",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -42967,7 +43176,7 @@
       "url": "https://fulbright.org/2016/05/06/ellick-pulitzer",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -42980,7 +43189,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMDcyMDU4NjI3MDQxNzkzNjYwJmM9eTdkMSZlPTE5MjgmYj0xNTYwMDUxNjY4JmQ9dTV3MmUzZg==.kviWkgV2wryVfdXozwByoXyw-mavKZZZw3r1SeMBuJ8",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43027,7 +43236,7 @@
       "url": "https://nucleo.jor.br/r/a2570a32",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43054,7 +43263,7 @@
       "url": "https://nucleo.jor.br/r/4ba40fb0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43067,7 +43276,7 @@
       "url": "https://nucleo.jor.br/r/b06941a0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43080,7 +43289,7 @@
       "url": "https://nucleo.jor.br/members/feedback/6a7e139dfc70700001da697b/0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43135,7 +43344,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fr%2F5c03a4a9%3Fm=54372a3f-8c33-4b33-873f-8f67305ae012/1/010f01a0198f20d9-a50f976f-9550-4b93-bfc6-b5ddf2f9bc28-000000/Z5Ek3zi7z6693YKISC5PO0OOBN8=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43148,7 +43357,7 @@
       "url": "https://buttondown-0009.com/c/N2EyYmUyZjktODBhNS00ZmNmLTg1YTMtMzgwZjUwOWRjMTczfGEzZDBmZTk4LWM1OTEtNGY4ZC04NjQzLTM5MTg1N2RjYzhlOHxodHRwczovL2Vwb2NoLmFpL01pcnJvckNvZGV8ZW1haWw=",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43173,12 +43382,20 @@
     {
       "id": "c9f08a111bb9033008ddbb2c604f6b51c277ac505c3bae324eb57e15c2c44c2f",
       "url": "https://nucleo.jor.br/r/5f20987c",
-      "category": "uncategorized",
+      "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
-      "checks": {},
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {
+        "productSignal": true,
+        "function": false,
+        "access": false,
+        "license": false,
+        "licenseStatus": "not stated in captured source"
+      },
       "missing": [
-        "categoria específica sem evidência suficiente"
+        "página primária acessível com conteúdo compatível",
+        "função documentada na fonte",
+        "condições de acesso minimamente descritas"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -43215,7 +43432,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fr%2Fc3e1252f%3Fm=54372a3f-8c33-4b33-873f-8f67305ae012/1/010f019ffcbd1a6a-44f2c046-7cdd-4eca-88a6-8acb3394567b-000000/18eaplnZIBrBeoo9qSosC2YsW1g=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43228,7 +43445,7 @@
       "url": "https://opportunitydesk.org/2026/12/12/loreal-paris-women-for-worth-awards-2027",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43241,7 +43458,7 @@
       "url": "https://www.thewrap.com/media-platforms/journalism/madeleine-carlisle-the-atlantic-60-minutes-stephen-colbert",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43254,7 +43471,7 @@
       "url": "https://nucleo.jor.br/r/930a16a7",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43281,7 +43498,7 @@
       "url": "https://www.cnnbrasil.com.br/tecnologia/tribunal-dos-eua-autoriza-3-mil-processos-contra-redes-sociais-por-vicio",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43294,7 +43511,7 @@
       "url": "https://www.thewrap.com/media-platforms/journalism/forbes-randall-lane-cco-editor-exits",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43348,7 +43565,7 @@
       "url": "https://nucleo.jor.br/r/75b00d44",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43382,7 +43599,7 @@
       "url": "https://nucleo.jor.br/r/f817cd6e",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43395,7 +43612,7 @@
       "url": "https://variety.com/2026/biz/global/benedict-cumberbatch-paramount-warner-bros-merger-1236821639",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43408,7 +43625,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fcurtas%2F2026%2F07%2F27%2Fe-vez-e-a-hora-da-china%2F/2/010f019fa4fde9c4-c44d6cca-eb13-4e65-aae1-73cab9bd40c9-000000/9P71wPGM82CxTodn2KwcqIqNVi0=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43421,7 +43638,7 @@
       "url": "https://brasis.ajor.org.br/p/o-vice-de-flavio-bolsonaro-e-o-bolsa",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -43429,6 +43646,7 @@
         "rolling": false
       },
       "missing": [
+        "página primária acessível com conteúdo compatível",
         "chamada de financiamento/bolsa identificável",
         "prazo futuro ou fluxo contínuo confirmado na chamada",
         "elegibilidade expressa na fonte"
@@ -43455,7 +43673,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fr%2F4b8e9642%3Fm=54372a3f-8c33-4b33-873f-8f67305ae012/1/010f019fa4fde9c4-c44d6cca-eb13-4e65-aae1-73cab9bd40c9-000000/R1dMTaFp0VxizbJdDEmjtIVjxbQ=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43468,7 +43686,7 @@
       "url": "https://nucleo.jor.br/r/2d638c0e",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43508,7 +43726,7 @@
       "url": "https://nucleo.jor.br/r/81651697",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43521,7 +43739,7 @@
       "url": "https://www.cnet.com/tech/services-and-software/ai-chatbot-models-censorship-meta-oversight-board-report",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43534,7 +43752,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Freportagem%2F2026%2F07%2F29%2Fmeta-telegram-e-x-se-blindam-de-cumprir-obrigacoes-em-acordo-com-tse%2F/2/010f019fafadfddb-dd293f7e-720b-49e8-a5db-7f72f5912429-000000/gTqk0LAncyyDQyjVthoh8-UKVtE=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43547,7 +43765,7 @@
       "url": "https://nucleo.jor.br/members/feedback/6a61473dec85650001317f48/0",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43587,7 +43805,7 @@
       "url": "https://brasis.ajor.org.br/p/crime-organizado-eleicoes-psicologos-plataformas",
       "category": "tools",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "productSignal": true,
         "function": false,
@@ -43662,7 +43880,7 @@
       "url": "https://bsky.app/profile/soljourno.bsky.social",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43675,7 +43893,7 @@
       "url": "https://nucleo.jor.br/r/5c16e43e",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43688,7 +43906,7 @@
       "url": "https://nucleo.jor.br/r/232842df",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43701,7 +43919,7 @@
       "url": "https://nucleo.jor.br/r/f50d5690",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43714,7 +43932,7 @@
       "url": "https://nucleo.jor.br/r/92049b34",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43727,17 +43945,16 @@
       "url": "https://www.poynter.org/news-release/2026/poynters-mediawise-to-expand-youth-media-literacy-education-with-750000-grant-from-the-andrew-carnegie-foundation",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
-        "eligibility": false,
+        "eligibility": true,
         "rolling": false
       },
       "missing": [
         "chamada de financiamento/bolsa identificável",
-        "prazo futuro ou fluxo contínuo confirmado na chamada",
-        "elegibilidade expressa na fonte"
+        "prazo futuro ou fluxo contínuo confirmado na chamada"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -43768,7 +43985,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWt5czFiVExQM0wzbzVqZ0ZfRlN3WHN3eTlSNTBNc0ZkYmtrT1RESm9QaVdITlFOOGhhTDNVTHg2V2pKUjFVZmIzTkNUUFNyVDh1T3ExRktpcDRVNjNUVUVlN1MwMVAzb2pXeS1iUy1qbGY2eW1XRXhVaUQwU243bU42blJ2MXpCdGdkdkNObGgzc1p3WWxWeHhTLUlCdXc",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:51.452Z",
+      "checkedAt": "2026-12-16T08:58:54.318Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -43786,7 +44003,7 @@
       "url": "https://www.investigate-europe.eu/posts/made-in-spain-surveillance-tech-banned-in-eu-booms-in-india",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43799,7 +44016,7 @@
       "url": "https://nucleo.jor.br/r/e46be930",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43812,7 +44029,7 @@
       "url": "https://nucleo.jor.br/r/eda23243",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43825,7 +44042,7 @@
       "url": "https://nucleo.jor.br/r/9afbe075",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43838,7 +44055,7 @@
       "url": "https://www.aosfatos.org/noticias/ibge-bolsa-familia-empregado",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -43859,7 +44076,7 @@
       "url": "https://www.c-span.org/program/public-affairs-event/white-house-correspondents-association-holds-rescheduled-dinner/683364",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -43881,7 +44098,7 @@
       "url": "https://nucleo.jor.br/r/0f5ef315",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43894,7 +44111,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMDY3MDQ1NTg2NDM2ODg3NzM5JmM9aDF2OCZlPTE5MjgmYj0xNTU4Njk0MjIwJmQ9bjhoMmY1aw==.GkBqhfp4C5n_qS72BDDejNlSnhdv0CbITFZoSMHFsPo",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43907,7 +44124,7 @@
       "url": "https://www.solutionsjournalism.org/learning-lab/trainers",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -43927,7 +44144,7 @@
       "url": "https://click.mlsend.com/link/c/YT0zMDY3MDQ1NTg2NDM2ODg3NzM5JmM9aDF2OCZlPTE5MjgmYj0xNTU4Njk0MjM5JmQ9cDlkOXgwbA==.PfZaUZJC9XhNecvED50uwZI8Hoxc0YnM3I_FkIU1grE",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43940,7 +44157,7 @@
       "url": "https://nucleo.jor.br/r/4161954a",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43953,7 +44170,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fr%2Fcf15b8c0%3Fm=54372a3f-8c33-4b33-873f-8f67305ae012/1/010f019fd83059d4-42b424d7-4c02-4f49-8647-ca81e9ab72f5-000000/mp6vu26tvn3_Mi7jWEk7lJxcNAI=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43966,7 +44183,7 @@
       "url": "https://nucleo.jor.br/r/bc41b15f",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -43979,7 +44196,7 @@
       "url": "https://www.thomsonfoundation.org/latest/entries-open-for-thomson-s-young-journalist-award-2026",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -43998,7 +44215,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fr%2F4161954a%3Fm=54372a3f-8c33-4b33-873f-8f67305ae012/1/010f019fa4fde9c4-c44d6cca-eb13-4e65-aae1-73cab9bd40c9-000000/ehf_gOqzFzgFVpLX0welElG_qMk=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -44054,7 +44271,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Fr%2F72c3a66b%3Fm=54372a3f-8c33-4b33-873f-8f67305ae012/1/010f019fafadfddb-dd293f7e-720b-49e8-a5db-7f72f5912429-000000/xaRd_3ARLru-Cj56kY1vNEnCYjg=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -44067,7 +44284,7 @@
       "url": "https://1wytfsze.r.us-east-2.awstrack.me/L0/https:%2F%2Fnucleo.jor.br%2Freportagem%2F2026%2F03%2F13%2Fsistema-reconhecimento-facial-escolas-parana-brasil%2F/2/010f019fd83059d4-42b424d7-4c02-4f49-8647-ca81e9ab72f5-000000/NwAvuL6ocRB8z4iabV83n9pqH6w=258",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -44080,7 +44297,7 @@
       "url": "https://www.niemanlab.org/2026/06/at-globalfact-fact-checkers-reckon-with-declining-grant-funding-and-ai-generated-disinfo-on-the-rise",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -44093,7 +44310,7 @@
       "url": "https://nucleo.jor.br/r/15dbf2eb",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -44106,7 +44323,7 @@
       "url": "https://sjawards.aaas.org/entries-now-being-accepted-2026-awards",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": "2027-08-01",
@@ -46082,7 +46299,7 @@
       "url": "https://nucleo.jor.br/r/aecf1734",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -49899,7 +50116,7 @@
       "url": "https://www.thewrap.com/media-platforms/tv/fox-news-ratings-declines-roku-deal-steve-tomsic-comments",
       "category": "uncategorized",
       "originalCategory": "tools",
-      "checkedAt": "2026-12-15T08:42:03.030Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -52290,7 +52507,7 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN0VpeVlCczNWMC1OQkZNOWY0Yk80YmF5S3hLeklTaFk4UG50UldUUlhXWXd4cHIxck9qWXI1OUZOR0RpMHU1ZnA1VjMwbGVpc1UyWWY1SlRsdW9TRXUwT0dpWllrbUxyTGFPTWppRTRKX2lPYVFlaGRXYXpBYl80TzJ5eDhxZDNuM2FfYVVOLWt2WHJ6TzlIWElRS09NWGNRb0RfaDRhMUJURUNFT3pwVVpERQ",
       "category": "opportunities",
       "originalCategory": "uncategorized",
-      "checkedAt": "2026-12-16T07:28:52.125Z",
+      "checkedAt": "2026-12-16T08:58:53.274Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -52370,7 +52587,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVmRBWF94dFVKNU4yLXU5T1V3dVZmUzJwdEwySDJqbkNnS29Zczk5OG1CTmRkTlBQSDd1c3E2Y0VKMnRPcldIdjRNR0lfaHItbEdubmlFSTlIaUJPNUpHeUFsaTNkcHU1TjR3ZUhwcWktcUxTWHA4VzlrNDZBZXdhNGtlZVVOdw",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:48.479Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -52464,7 +52681,7 @@
       "url": "https://link.sbstck.com/redirect/de8bb574-4a0d-4882-a2a2-77219a5689a8",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:47.823Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {
         "callSignal": true,
         "deadline": "2026-12-31",
@@ -52482,7 +52699,7 @@
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUFVnVFlseWlaMVkzWWtYNmYwakt5eDlqdFJSSElFMTV0S3ZCT1lkXzVnVWZCMlZtRGJkU284RHlEQlZTRmV5aTRXdUtaWFdmNWc4blJSVDZRczFzZ3FLRG5pM1JuWjV4aF9QSEo3aGRsMEc5akcxdG5sdDZIVkY1aFd5ZVBnOElka0pYQ0NuVFl1MHFTYXotS0NTSDN0V2lKZkdzLUxkU3dsUzltR1NLU0RPbklPZUJZdTNXUEZ0dElGRWdSbFdVOTFqOUNOaGgwRVBBdUxPSGpyUXhlTUpuMG1rTm9HbTRjb3c",
       "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-15T08:43:48.930Z",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
       "checks": {},
       "missing": [
         "categoria específica sem evidência suficiente"
@@ -52694,6 +52911,25 @@
         "chamada de financiamento/bolsa identificável",
         "prazo futuro ou fluxo contínuo confirmado na chamada",
         "elegibilidade expressa na fonte"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "8c2bc115a3557bc33305057207556bd3f1bd62bdc9121025d739fd8c8a38ac43",
+      "url": "https://ifcncodeofprinciples.poynter.org/the-commitments",
+      "category": "tools",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:54.140Z",
+      "checks": {
+        "productSignal": true,
+        "function": false,
+        "access": true,
+        "license": false,
+        "licenseStatus": "not stated in captured source"
+      },
+      "missing": [
+        "função documentada na fonte"
       ],
       "decision": "pending_more_evidence",
       "publicationReady": false
@@ -55003,7 +55239,7 @@
       "url": "https://link.sbstck.com/redirect/288c5384-7d13-46de-bcbf-4e9b6216c8bd",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-16T07:28:51.546Z",
+      "checkedAt": "2026-12-16T07:30:56.741Z",
       "checks": {
         "callSignal": true,
         "deadline": null,
@@ -55065,7 +55301,7 @@
       "url": "https://link.sbstck.com/redirect/6cdb3720-2b33-49a7-a041-fe17999f8d66",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-16T07:28:52.417Z",
+      "checkedAt": "2026-12-16T07:30:57.751Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -55083,17 +55319,14 @@
     {
       "id": "a33697033ae9643a6f7481031dae4c025b32a349549d7894500254f0bc761d47",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MM3hVeVFPRTJ4NlUxWTA3bXJpXzdLXzN0S2NPRFhSNFA4MHRveWduZnNzVWt5YzZ5SEwtUlRMOWVHSTBZdFJGa0NUMHdtQXIwZV9ja2Z3T3hBdFpPTDRZQ3BPUEdiaWEwVUZjbVJMc2ktWjJP",
-      "category": "opportunities",
+      "category": "uncategorized",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-16T07:28:51.322Z",
-      "checks": {
-        "callSignal": true,
-        "deadline": "2027-01-03",
-        "eligibility": true,
-        "rolling": false
-      },
-      "missing": [],
-      "decision": "evidence_complete_for_record_draft",
+      "checkedAt": "2026-12-16T07:30:56.980Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
       "publicationReady": false
     },
     {
@@ -55101,7 +55334,7 @@
       "url": "https://link.sbstck.com/redirect/54838a60-2052-4e9c-9ee0-bb9ca3faa8bc",
       "category": "opportunities",
       "originalCategory": "opportunities",
-      "checkedAt": "2026-12-16T07:28:51.669Z",
+      "checkedAt": "2026-12-16T07:30:57.861Z",
       "checks": {
         "callSignal": false,
         "deadline": null,
@@ -55139,6 +55372,53 @@
       "checkedAt": "2026-12-16T07:28:52.656Z",
       "checks": {},
       "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "1b80a8181d97356752e9619cbe03c81f05de0c389b2c453b8ffd4acd6ce13b52",
+      "url": "https://www.poder360.com.br/poder-eleicoes-2026/meta-aprova-anuncios-eleitorais-falsos-gerados-por-ia-diz-estudo",
+      "category": "opportunities",
+      "originalCategory": "opportunities",
+      "checkedAt": "2026-12-16T08:58:52.380Z",
+      "checks": {
+        "callSignal": false,
+        "deadline": null,
+        "eligibility": false,
+        "rolling": false
+      },
+      "missing": [
+        "chamada de financiamento/bolsa identificável",
+        "prazo futuro ou fluxo contínuo confirmado na chamada",
+        "elegibilidade expressa na fonte"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "e10903fc9ed120679099060b111bd65c644bac81c7b293848f85362eaedc7551",
+      "url": "https://substack.com/redirect/017ab98c-5ce0-4862-acb2-b280372aef75",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {},
+      "missing": [
+        "categoria específica sem evidência suficiente"
+      ],
+      "decision": "pending_more_evidence",
+      "publicationReady": false
+    },
+    {
+      "id": "e5d27aaf283a49c7801d92b1373d69639ac12f4d1bab1fee5bea5668b9185d78",
+      "url": "https://substack.com/redirect/87774759-b8bb-430b-b8d7-2ace6b956e37",
+      "category": "uncategorized",
+      "originalCategory": "tools",
+      "checkedAt": "2026-12-16T08:58:57.920Z",
+      "checks": {},
+      "missing": [
+        "página primária acessível com conteúdo compatível",
         "categoria específica sem evidência suficiente"
       ],
       "decision": "pending_more_evidence",
