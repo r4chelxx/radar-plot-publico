@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "2ec68ab969392645c2d480b8f12779cb21bf0032f1b87355991ebbc4ac67e406",
+  "name": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
+  "kind": "mapeamento e cartografia",
+  "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+  "linkCheckedAt": "2026-12-16",
+  "linkCheckStatus": "ok",
+  "desc": "Datasette Lite é a minha porta do aplicativo Datasette Python para rodar diretamente no navegador usando WebAssembly e Pyode. Eu liberei uma reescrita completa de Datasette Lite usando serviço .."
+}, 
+{
   "id": "auto-d0f473809a9ab4b1",
   "name": "Singapore is turning to AI to care for its rapidly aging population",
   "kind": "software para análise de dados",
