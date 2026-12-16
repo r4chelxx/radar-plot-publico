@@ -1,5 +1,5 @@
 'use strict';
-const aggregatorHost=/(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com|opportunitiesforafricans\.com|globalsouthopportunities\.com|deadlinedesk\.org)$/i;
+const aggregatorHost=/(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com|opportunitiesforafricans\.com|globalsouthopportunities\.com|deadlinedesk\.org|morrjobs\.com)$/i;
 function isOpportunityAggregator(value){try{return aggregatorHost.test(new URL(value).hostname)}catch{return false}}
 function officialOpportunityTarget(html,baseUrl,{externalOnly=false}={}){
  // Site-wide navigation often links to a generic eligibility FAQ. Such links
