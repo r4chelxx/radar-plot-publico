@@ -20,6 +20,27 @@ test('run summary counts HTML-fetched pages as accessible inspections',()=>{
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
 
+test('run summary separates new decisions from the cumulative approval manifest',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-summary-approval-count-'));
+ try{
+  fs.mkdirSync(path.join(root,'intake'));
+  const write=(name,value)=>fs.writeFileSync(path.join(root,'intake',name),JSON.stringify(value));
+  write('source-review.json',{coverage:{},results:[]});
+  write('candidate-triage.json',{summary:{}});
+  write('editorial-review.json',{counts:{},historyPrioritization:{},candidates:[]});
+  write('lead-history-delta.json',{summary:{stateLoaded:true}});
+  write('lead-evidence.json',{});
+  write('lead-history-next.json',{leads:{}});
+  write('auto-editorial-decisions.json',{decisions:[{status:'approved'}]});
+  write('approved-publications-next.json',{approved:Array.from({length:145},(_,i)=>({id:i}))});
+  cp.execFileSync(process.execPath,[path.resolve('scripts/write-run-summary.js')],{cwd:root});
+  const summary=fs.readFileSync(path.join(root,'intake/run-summary.md'),'utf8');
+  assert.match(summary,/Aprovações automáticas nesta rodada, antes da publicação \| 1 \|/);
+  assert.match(summary,/Registros no manifesto acumulado de aprovação \| 145 \|/);
+  assert.doesNotMatch(summary,/Aprovações novas nesta execução/);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
+
 test('backlog forecast uses inspected throughput instead of nominal capacity and preserves source names',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-run-throughput-'));
  try{

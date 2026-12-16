@@ -23,6 +23,7 @@ const approved=historical.filter(x=>x.editorialStatus==='approved').length;
 const published=historical.filter(x=>x.editorialStatus==='published').length;
 const generatedManifest=fs.existsSync('intake/approved-publications-next.json')?read('approved-publications-next.json'):{approved:[]};
 const generatedApprovals=generatedManifest.approved||[];
+const automaticDecisions=fs.existsSync('intake/auto-editorial-decisions.json')?read('auto-editorial-decisions.json').decisions||[]:[];
 const persistent=['schedule','workflow_dispatch','workflow_run'].includes(process.env.GITHUB_EVENT_NAME) && process.env.GITHUB_REF==='refs/heads/main';
 const rows=[
  '# Radar PLOT — relatório de descoberta',
@@ -42,7 +43,8 @@ const rows=[
  '| Oportunidades arquivadas reauditoradas (reabertura exige revisão) | '+(evidence.archivedRechecks??0)+' |',
  '| Links com decisão editorial registrada | '+reviewed+' |',
  '| Links aprovados no histórico | '+approved+' |',
- '| Aprovações novas nesta execução, aguardando publicação | '+generatedApprovals.length+' |',
+ '| Aprovações automáticas nesta rodada, antes da publicação | '+automaticDecisions.length+' |',
+ '| Registros no manifesto acumulado de aprovação | '+generatedApprovals.length+' |',
  '| Links publicados com confirmação no histórico | '+published+' |',
  '| Fontes consultadas nesta rodada | '+(coverage.checked??(intake.results||[]).length)+' |',
  '| Fontes cadastradas | '+(coverage.totalSources??'não informado')+' |',

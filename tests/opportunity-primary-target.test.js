@@ -25,3 +25,11 @@ test('aggregator metadata does not substitute for an external official call',()=
  assert.equal(isOpportunityAggregator(base),true);
  assert.equal(officialOpportunityTarget(html,base,{externalOnly:true}),'https://foundation.example.org/grants');
 });
+
+test('a mirrored MIT call on MorrJobs must resolve to the organizer',()=>{
+ const {isOpportunityAggregator}=require('../scripts/opportunity-primary-target');
+ const base='https://morrjobs.com/jobs/knight-science-journalism-academic-year-fellowship';
+ const html='<main><a href="https://ksj.mit.edu/fellowships/academic-year-fellowship/">Official website</a></main>';
+ assert.equal(isOpportunityAggregator(base),true);
+ assert.equal(officialOpportunityTarget(html,base,{externalOnly:true}),'https://ksj.mit.edu/fellowships/academic-year-fellowship/');
+});
