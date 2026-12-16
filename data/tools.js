@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "auto-d0f473809a9ab4b1",
+  "name": "Singapore is turning to AI to care for its rapidly aging population",
+  "kind": "software para análise de dados",
+  "url": "https://restofworld.org/2025/singapore-ai-eldercare-tools/",
+  "linkCheckedAt": "2026-12-16",
+  "linkCheckStatus": "ok",
+  "desc": "Singapura está se voltando para IA, incluindo ferramentas de biomarcador de voz, para detectar depressão e enfrentar desafios de cuidados de idosos à medida que sua população envelhece."
+}, 
+{
   "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
   "name": "Percentage Change Calculator",
   "kind": "Calculadora de variação percentual",
