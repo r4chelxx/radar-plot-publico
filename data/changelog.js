@@ -6,6 +6,22 @@ window.RADAR_PARTS.changelog=[
   "title": "Publicação editorial verificada — 2026-12-16",
   "items": [
     {
+      "id": "auto-0b8106dcb8b66d03",
+      "title": "European Cross-border Grants Programme - Grant Details"
+    },
+    {
+      "id": "auto-b1603f1766d03c2b",
+      "title": "Calendar"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: European Cross-border Grants Programme - Grant Details; Calendar."
+}, 
+{
+  "date": "2026-12-16",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-16",
+  "items": [
+    {
       "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
       "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter"
     },
