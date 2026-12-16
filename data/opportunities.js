@@ -1,6 +1,42 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "auto-0b8106dcb8b66d03",
+  "org": "Journalismfund Europe",
+  "title": "European Cross-border Grants Programme - Grant Details",
+  "summary": "Programa Europeu de Subvenções Transfronteiriços - Detalhes do subsídio Critérios de elegibilidade Equipas de investigação transfronteiriças de pelo menos dois jornalistas e/ou meios de comunicação social podem apresentar uma proposta de investigação jornalística. Este programa de bolsas está aberto a jornalistas/serviços de comunicação social domiciliados em pelo menos dois países diferentes da Europa. Pelo menos 80% do seu orçamento solicitado deve ir para jornalistas/media domiciliados em países membros da UE.",
+  "type": "Grant",
+  "scope": "jornalistas e/ou meios de comunicação podem apresentar uma proposta de investigação jornalística. os candidatos devem ser jornalistas freelance profissionais e/ou meios de comunicação social",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 7,
+  "deadline": "2027-03-11",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://grants.journalismfund.eu/en/european-cross-border-grants-programme-grant-details",
+  "apply": "https://grants.journalismfund.eu/en/european-cross-border-grants-programme-grant-details"
+},
+{
+  "id": "auto-b1603f1766d03c2b",
+  "org": "SEJ",
+  "title": "Calendar",
+  "summary": "Calendário SEJ Ir para navegação Calendário Versão para impressão Mostrar-me : Todos Prêmios e Subvenções Notícias Eventos e Conferências de Imprensa Outros Eventos SEJ Encontros Profissionais Conferências Anuais SEJ Conferências Regionais, Encontros de Membros e Webinars Workshops e Bolsas Calendário do SEJ RSS Calendário do SEJ lista eventos de interesse para jornalistas e outros que escrevem sobre questões ambientais, energéticas, científicas, de saúde e clima. 16 de dezembro de 2026 DEADLINE: USC Annenberg California Health Equity Journalism Fellowship USC Annenberg Center for Health Journalism's dispenses-payed California Fellowship em março de 2027 está aberta a jornalistas profissionais da Califórnia (incluindo freelancers e correspondentes nacionais com projetos focados na Califórnia). Inclui bolsas de estudo, formação, bolsas potenciais e orientação especializada.",
+  "type": "Award",
+  "scope": "aberto a jornalistas profissionais da Califórnia (incluindo freelancers e correspondentes nacionais com projetos focados na Califórnia)",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-01-04",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://www.sej.org/calendar/list/Workshops%20and%20Fellowships",
+  "apply": "https://www.sej.org/calendar/list/Workshops%20and%20Fellowships"
+}, 
+{
   "id": "55fca016780d65600e81158b5b504c7baf2429b253b4ec46bf63ea391f7134dd",
   "org": "The Poynter Institute",
   "title": "Will Work For Impact: Fundamentals of Investigative Journalism (October 2026) - Poynter",
