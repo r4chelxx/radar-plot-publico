@@ -5416,6 +5416,45 @@
           "licenseStatus": "not stated in captured source"
         }
       }
+    },
+    {
+      "category": "opportunities",
+      "record": {
+        "id": "auto-d0e51ee0a5418915",
+        "org": "NAREE",
+        "title": "Bivins Fellowship",
+        "summary": "Bivins Fellowship — NAREE NAREE Home About About NAREE Board of Directors President's Notebook Chairs' Corner Executive Director's Journal NAREE Presidents Conference Code of Conduct Policy Contact Membership Why Join NAREE?",
+        "type": "Fellowship",
+        "scope": "journalists and non-member working journalists are eligible to apply",
+        "themes": [
+          "Jornalismo"
+        ],
+        "fit": 5,
+        "deadline": "2027-05-01",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.naree.org/bivins-fellowship",
+        "apply": "https://www.naree.org/bivins-fellowship"
+      },
+      "review": {
+        "decision": "approved",
+        "reviewedBy": "Radar evidence gate v1",
+        "reviewedAt": "2026-12-17",
+        "reviewPolicyVersion": "radar-evidence-v1",
+        "officialUrl": "https://www.naree.org/bivins-fellowship",
+        "checkedAt": "2026-12-17T17:17:48.539Z",
+        "evidence": "Bivins Fellowship — NAREE National Association of Real Estate Editors Bivins Fellowship The 2027 Application for the NAREE Bivins Fellowship is now open. Application deadline is May 1, 2027. Note that fellowships are for 3 nights maximum. 2027 Bivins Fellowship Application Form 2027 Application Form Available Through May 1, 2027 NAREE Bivins Fellowship Grants cover hotel costs during NAREE’s Annual Conference. Please note that grants will only be given for hotel stays during the conference (Monday night through Wednesday night). For a Thursday night stay, you can book directly with the hotel for the Media rate. Please email mdkimball@naree.org for the code/link. WHO CAN APPLY : The NAREE Bivins professional development fellowship was created for independent journalists working for the news division of independent news outlets. • Bona fide digital, print and broadcast journalists — freelance or staff writers, reporters, editors, columnists and broadcast producers— covering residential and commercial real estate, mortgage and finance, the business of real estate, home and urban design, luxury housing, green building, architecture, housing policy among other topics for bona fide news outlets. • NAREE defines bona fide news outlets as those independent of sponsoring organizations/ advertising control, not affiliated with trade associations, lobby groups, PR firms, real estate brokerage companies or any companies in the broad field of real estate – building companies, developers, architects, etc. or governmental entities. The Fellowship is named for NAREE past president and veteran award-winning journalist, Ralph Bivins for his devotion to the group. Note: Both NAREE Active member working journalists and non-member working journalists are eligible to apply. NAREE members must be active members in good standing. There is no fee for NAREE active members who have paid their 2026-2027 dues in full. Note that entrance into the 2027 Journalism Competition also counts as paying your membership dues. Renew your membership without entering the competition here . Journalist non-members must pay a $75 application fee, which can be applied to annual membership dues. Join NAREE here . NAREE dues are not tax deductible as a charitable contribution for federal tax purposes, but may be deducted as a business expense. NAREE is a non-profit trade organization. IRS registration is #51-1036401. NAREE UNIVERSITY The goal of NAREE’s Annual Bivins Fellowship is to provide travel stipends to NAREE’s Annual Conference to enhance the profession of real estate journalism. NAREE University professional development sessions at the Annual Conference offer journalists – both new to the real estatebeat and veterans – a chance to enhance skills and broaden the spectrum of industry sources. The NAREE Conference’s panel discussions and presentations provide journalists with current industry data, trend analysis and insightful forecasts. JUDGING: Fellowship applications may be judged by the faculty of an accredited university's journalism department. DEADLINE: Submit through this portal by May 1. NAREE Bivins Fellowship provides Travel Grants for Real Estate Journalists attending NAREE’s Annual Conference. This year, #NAREE2027 will be held at the Hyatt Regency in Austin, TX. NAREE’s travel stipend is available for check-in as early as Monday, June 21 and up to check-out on Thursday, June 24. If you want to extend your stay, you will have to cover those weekend dates on your own, but the conference rate may be available to those who ask early. ©2026 NAREE, All Rights Reserved",
+        "evidenceHash": "e4e92db92fd28dd4e751c048d263aa15a32ca3e16693dc60d09cac262b215a8b",
+        "sourceStatus": 200,
+        "contentType": "text/html;charset=utf-8",
+        "evidenceChecks": {
+          "callSignal": true,
+          "deadline": "2027-05-01",
+          "eligibility": true,
+          "rolling": false
+        }
+      }
     }
   ],
   "pending": [
