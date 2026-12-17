@@ -2,6 +2,30 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-17",
+  "type": "nova-oportunidade",
+  "title": "Publicação editorial verificada — 2026-12-17",
+  "items": [
+    {
+      "id": "auto-4adceb1ed49a2e01",
+      "title": "Applications Open for 2027 Richard C. Longworth Media Fellowships"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Applications Open for 2027 Richard C. Longworth Media Fellowships."
+},
+{
+  "date": "2026-12-17",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-17",
+  "items": [
+    {
+      "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
+      "title": "Investigating Platform and AI Safety Failures"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Investigating Platform and AI Safety Failures."
+}, 
+{
+  "date": "2026-12-17",
   "type": "ferramentas",
   "title": "Correção editorial — Datasette Lite",
   "items": [

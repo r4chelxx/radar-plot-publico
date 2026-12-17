@@ -1,6 +1,24 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
 {
+  "id": "auto-4adceb1ed49a2e01",
+  "org": "Pulitzer Center",
+  "title": "Applications Open for 2027 Richard C. Longworth Media Fellowships",
+  "summary": "Aplicações abertas para 2027 Richard C. Image Estamos agora a receber candidaturas para o 2027 Richard C. O prazo de candidatura é 1 de Fevereiro de 2027.",
+  "type": "Fellowship",
+  "scope": "jornalistas, bem como freelancers são elegíveis para se candidatar",
+  "themes": [
+    "Jornalismo"
+  ],
+  "fit": 6,
+  "deadline": "2027-02-01",
+  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+  "eligibility": "parcial",
+  "status": "aberta",
+  "rules": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships",
+  "apply": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships"
+}, 
+{
   "id": "auto-33ad91f3d6b46962",
   "org": "SEJ / FEJ",
   "title": "Fund for Environmental Journalism — Follow the Water (2026–27)",
