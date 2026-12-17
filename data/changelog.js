@@ -2,6 +2,18 @@ window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
   "date": "2026-12-17",
+  "type": "ferramentas",
+  "title": "Publicação editorial verificada — 2026-12-17",
+  "items": [
+    {
+      "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
+      "title": "Apify Documentation"
+    }
+  ],
+  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Apify Documentation."
+}, 
+{
+  "date": "2026-12-17",
   "type": "nova-oportunidade",
   "title": "Publicação editorial verificada — 2026-12-17",
   "items": [
