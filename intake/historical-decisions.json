@@ -806,6 +806,22 @@
       "status": "rejected",
       "officialUrl": "https://gfmd.info/fundings/rsf-berlin-fellowship-program/",
       "reason": "Duplicata da RSF Berlin Fellowship 2027 já publicada com a fonte oficial RSF (auto-16657c34a2c8492d). A página GFMD é um agregador, não a fonte primária; este registro foi removido do manifesto e do catálogo para impedir que volte a ser publicado."
+    },
+    {
+      "reviewedBy": "Radar PLOT — revisão editorial",
+      "reviewedAt": "2026-12-17",
+      "url": "https://restofworld.org/2025/singapore-ai-eldercare-tools/",
+      "status": "rejected",
+      "officialUrl": "https://restofworld.org/2025/singapore-ai-eldercare-tools/",
+      "reason": "Reportagem sobre vários produtos de saúde, sem um software individual oferecido no endereço."
+    },
+    {
+      "reviewedBy": "Radar PLOT — revisão editorial",
+      "reviewedAt": "2026-12-17",
+      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+      "status": "rejected",
+      "officialUrl": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
+      "reason": "Postagem sobre a versão do produto; a ferramenta Datasette Lite tem endereço próprio https://lite.datasette.io/."
     }
   ]
 }

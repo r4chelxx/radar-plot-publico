@@ -1,29 +1,17 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-16",
+  "title": "Correção editorial — Datasette Lite",
   "items": [
     {
-      "id": "2ec68ab969392645c2d480b8f12779cb21bf0032f1b87355991ebbc4ac67e406",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide"
+      "id": "datasette-lite",
+      "title": "Datasette Lite"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Running the full server-side Datasette Python app in the browser with service workers and Pyodide."
-}, 
-{
-  "date": "2026-12-16",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-16",
-  "items": [
-    {
-      "id": "auto-d0f473809a9ab4b1",
-      "title": "Singapore is turning to AI to care for its rapidly aging population"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Singapore is turning to AI to care for its rapidly aging population."
-}, 
+  "detail": "A ficha passa a apontar para a ferramenta em uso, com descrição verificada no projeto original."
+},
 {
   "date": "2026-12-16",
   "type": "nova-oportunidade",

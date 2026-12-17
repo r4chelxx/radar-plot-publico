@@ -138,7 +138,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Estudantes de graduação ou pós-graduação em tempo integral e recém-formados há até um ano, com pelo menos 18 anos, sem participação anterior no VOICES ou em projetos estudantis semelhantes.",
     "deadline": "2026-12-16",
     "deadlineStatus": "Prazo confirmado na página oficial.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://voices.aaja.org/apply/",
     "apply": "https://aaja.submittable.com/submit/f81153d8-6e16-486b-8eb6-aff0d6e657cc/2027-voices-fellowship-application",
     "verified": "2026-12-14"
@@ -606,7 +606,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Não especificado",
     "deadline": "2026-12-16",
     "deadlineStatus": "16/12/2026; horário-limite não informado na página cadastrada",
-    "status": "aberta",
+    "status": "encerrada",
     "value": "Não informado na fonte estruturada",
     "duration": "Não informado na fonte estruturada",
     "modality": "Não especificado",
