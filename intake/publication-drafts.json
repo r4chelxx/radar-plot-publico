@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:58:35.532Z",
-  "sourceQueueUpdatedAt": "2026-12-17T19:57:39.861Z",
+  "generatedAt": "2026-12-17T22:55:15.429Z",
+  "sourceQueueUpdatedAt": "2026-12-17T22:54:45.408Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 18,
-    "drafts": 18,
+    "eligibleForDrafting": 17,
+    "drafts": 17,
     "byCategory": {
       "opportunities": 13,
-      "datasets": 1,
+      "datasets": 0,
       "tools": 4
     },
     "publicationReady": 0,
@@ -342,7 +342,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-17T19:57:33.771Z",
+        "checkedAt": "2026-12-17T22:54:39.412Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -644,92 +644,6 @@
         "status": "aberta",
         "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
         "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "cbe431b8db5d6f7e672cd5158bdcede665796b13e82bf5ba4b466f0e87747d0e",
-      "category": "datasets",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://data.worldbank.org/indicator/5.1.5_SEN.TOTA.AID.UNICEF",
-        "discoveryProviders": [
-          "World Bank Open Data"
-        ],
-        "pageTitle": "International aid disbursed to total education, UNICEF to Senegal (USD million)",
-        "checkedAt": "2026-12-16T20:18:21.329Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "datasetSignal": true,
-          "organization": true,
-          "directResource": true,
-          "webAccess": false,
-          "format": true,
-          "coverage": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "International aid disbursed to total education, UNICEF to Senegal (USD million) International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education. Amostra de observações da API para Senegal; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-        "structuredData": [
-          {
-            "@type": "Dataset",
-            "name": "International aid disbursed to total education, UNICEF to Senegal (USD million)",
-            "publisher": {
-              "name": "World Bank"
-            },
-            "description": "International concessional aid disbursed by the reporting development partner to the total education sector in the specific developing country. Targets indicate scheduled or projected aid. Accounted aid includes activities, projects, technical cooperation and sector and budget support (20%), as it was reported by the donor to the Global Partnership for Education.",
-            "coverageSample": "Amostra de observações da API para Senegal; períodos observados: 2010, 2013 Target, 2012 Target, 2011 Target. Confira a cobertura completa na fonte.",
-            "temporalCoverage": "Períodos na amostra da API: 2010, 2013 Target, 2012 Target, 2011 Target",
-            "distribution": {
-              "contentUrl": "https://api.worldbank.org/v2/country/SEN/indicator/5.1.5_SEN.TOTA.AID.UNICEF?source=34&format=json",
-              "encodingFormat": "application/json"
-            }
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://api.worldbank.org/v2/country/SEN/indicator/5.1.5_SEN.TOTA.AID.UNICEF?source=34&format=json",
-            "label": "World Bank API"
-          },
-          {
-            "url": "https://data.worldbank.org/products/tools",
-            "label": "Data Portals and Tools"
-          },
-          {
-            "url": "https://api.worldbank.org/v2/en/indicator/%225.1.5_SEN.TOTA.AID.UNICEF%22?downloadformat=csv",
-            "label": "CSV"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "cbe431b8db5d6f7e672cd5158bdcede665796b13e82bf5ba4b466f0e87747d0e",
-        "name": "Ajuda à educação — UNICEF · Senegal",
-        "org": "World Bank",
-        "territoryTier": "Outros",
-        "kind": "dataset",
-        "themes": [
-          "Dados abertos"
-        ],
-        "coverage": "Amostra de observações da API para Senegal; períodos observados: 2010, 2013 (meta), 2012 (meta), 2011 (meta). Confira a cobertura completa na fonte.",
-        "frequency": "Não informado pela fonte oficial",
-        "format": "application/json",
-        "period": "Períodos na amostra da API: 2010, 2013 (meta), 2012 (meta), 2011 (meta)",
-        "granularity": "Não informado pela fonte oficial",
-        "geoUnit": "Não informado pela fonte oficial",
-        "api": "https://api.worldbank.org/v2/country/SEN/indicator/5.1.5_SEN.TOTA.AID.UNICEF?source=34&format=json",
-        "docs": "https://data.worldbank.org/indicator/5.1.5_SEN.TOTA.AID.UNICEF",
-        "limitations": "Os registros marcados como meta representam valores programados ou projetados. Separe essas entradas dos desembolsos realizados.",
-        "lastChecked": "2026-12-16",
-        "url": "https://data.worldbank.org/indicator/5.1.5_SEN.TOTA.AID.UNICEF",
-        "description": "Série histórica da Parceria Global para a Educação sobre a ajuda de UNICEF ao setor de educação em Senegal, em milhões de dólares dos EUA. A série pode incluir metas e desembolsos."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
@@ -1161,7 +1075,7 @@
           "GFMD funding"
         ],
         "pageTitle": "Pulitzer Center Global Reporting Grants - GFMD",
-        "checkedAt": "2026-12-16T20:18:21.329Z",
+        "checkedAt": "2026-12-17T22:54:45.408Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1234,7 +1148,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "Modelo de plataformas digitais dificulta acesso universal à informação",
-        "checkedAt": "2026-12-16T20:18:21.329Z",
+        "checkedAt": "2026-12-17T22:54:45.408Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1274,7 +1188,7 @@
         "name": "Modelo de plataformas digitais dificulta acesso universal à informação",
         "kind": "software para análise de dados",
         "url": "https://www.poder360.com.br/poder-tech/modelo-de-plataformas-digitais-dificulta-acesso-universal-a-informacao/",
-        "linkCheckedAt": "2026-12-16",
+        "linkCheckedAt": "2026-12-17",
         "linkCheckStatus": "ok",
         "desc": "Modelo de plataformas digitais dificulta acesso universal à informação | Poder Tech"
       },
