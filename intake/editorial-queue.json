@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:54:45.408Z",
+  "updatedAt": "2026-12-17T22:58:40.371Z",
   "policy": "Public web leads only; pending does not mean verified or approved.",
   "candidates": [
     {
@@ -10222,7 +10222,7 @@
       },
       "firstSeen": "2026-10-23T17:21:05.512Z",
       "lastSeen": "2026-12-17T22:54:44.556Z",
-      "status": "pending",
+      "status": "in-review",
       "reviewPriority": "normal"
     },
     {
@@ -205404,11 +205404,11 @@
       "sourceEvidence": "",
       "verificationStatus": null,
       "audit": {
-        "checkedAt": "2026-12-17T22:54:45.408Z",
+        "checkedAt": "2026-12-17T22:57:01.076Z",
         "httpStatus": 200,
         "finalUrl": "https://gfmd.info/fundings/pulitzer-center-global-reporting-grants/",
         "contentType": "text/html; charset=UTF-8",
-        "pageTitle": "Pulitzer Center Global Reporting Grants - GFMD",
+        "pageTitle": "Pulitzer Center Global Reporting Grants",
         "pageDescription": "Apply for Pulitzer Center Global Reporting Grants supporting independent journalism on underreported global issues. Grants of up to USD 10,000 are available year-round.",
         "evidenceText": "Pulitzer Center Global Reporting Grants - GFMD « Back to all Fundings Pulitzer Center Global Reporting Grants Organisation: Pulitzer Center Status: Open Type: Grant Theme: Democracy and good governance Environmental journalism Health and covid-reporting Investigative journalism Funding Size: USD 5,000 - 10,000 Deadline: Ongoing Eligibility Criteria: The fund is open to journalists and newsrooms worldwide, including freelance journalists. Applicants must demonstrate strong editorial independence and a clear reporting plan aligned with the Pulitzer Center’s mission. Type of Funding: Grant funding (project-based reporting grants) Target Region: Global Application Language: English, Spanish, Portuguese, French, and bahasa Indonesia The Pulitzer Center’s Global Reporting Grants support in-depth, independent journalism on underreported global issues. The grants are intended to enable ambitious reporting projects that would otherwise be difficult to undertake, including international travel, cross-border investigations, and sustained coverage of complex topics. The fund places particular emphasis on public-interest journalism that sheds light on systemic issues, elevates marginalized voices, and contributes to deeper public understanding of global challenges. What the funding can support: International or cross-border reporting Investigative and explanatory journalism Travel, research, data collection, and reporting expenses Collaboration with local journalists and media outlets Financial support: Typically up to USD 10,000 (larger amounts may be considered in exceptional cases) Deadline: Rolling (applications accepted year-round) See here to learn more and apply. Access the Fundraising Guide for expert advice on improving your fundraising applications and identifying prospective donors . For the latest funding opportunities, profiles of media donors, and expert insight from GFMD’s MediaDev Fundraising Guide sign up for Bottom Line newsletter Sign Up Search Search for: This website uses cookies. By continuing to use the website you consent to the use and storage of cookies on your device. You are using an outdated browser which can not show modern web content. We suggest you download Chrome or Firefox .",
         "structuredData": [
@@ -205435,17 +205435,26 @@
           }
         ],
         "structuredEvidence": {
+          "url": "https://gfmd.info/fundings/pulitzer-center-global-reporting-grants/",
+          "title": "Pulitzer Center Global Reporting Grants",
+          "description": "Apply for Pulitzer Center Global Reporting Grants supporting independent journalism on underreported global issues. Grants of up to USD 10,000 are available year-round.",
+          "organization": "GFMD",
           "deadline": null,
           "eligibility": "journalists and media outlets Financial support: Typically up to USD 10,000 (larger amounts may be considered in exceptional cases) Deadline: Rolling (applications accepted year-round) See here to learn more and app",
           "eligibilityExplicit": true,
-          "organization": null,
+          "sourceType": "WebPage",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
           "status": null
         },
         "tabularData": [],
         "resourceLinks": [],
         "evidenceOrigin": "primary-page",
         "result": "needs_editorial_review",
-        "reason": "Página acessível; categoria e recurso ainda exigem confirmação específica."
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "firstSeen": "2026-12-15T12:13:01.020Z",
       "lastSeen": "2026-12-17T22:54:44.556Z",
@@ -207110,12 +207119,12 @@
       "status": "pending",
       "reviewPriority": "normal",
       "audit": {
-        "checkedAt": "2026-12-17T22:54:45.408Z",
+        "checkedAt": "2026-12-17T22:56:59.833Z",
         "httpStatus": 200,
         "finalUrl": "https://www.poder360.com.br/poder-tech/modelo-de-plataformas-digitais-dificulta-acesso-universal-a-informacao/",
         "contentType": "text/html; charset=UTF-8",
         "pageTitle": "Modelo de plataformas digitais dificulta acesso universal à informação",
-        "pageDescription": "Modelo de plataformas digitais dificulta acesso universal à informação | Poder Tech",
+        "pageDescription": "Ascensão das plataformas alimentou a promessa de informação circulando livremente, mas elas apenas deslocaram os mecanismos de centralização",
         "evidenceText": "Modelo de plataformas digitais dificulta acesso universal à informação Modelo de plataformas digitais dificulta acesso universal à informação publicidade Disponível em https://www.poder360.com.br/poder-tech/modelo-de-plataformas-digitais-dificulta-acesso-universal-a-informacao/ publicidade Modelo de plataformas digitais dificulta acesso universal à informação Ascensão das plataformas alimentou a promessa de informação circulando livremente, mas elas apenas deslocaram os mecanismos de centralização copiar link Algoritmos podem amplificar desigualdades, reproduzir vieses e produzir efeitos discriminatórios, argumenta a autora Magnus Mueller/Pexels The Conversation 25.out.2026 (domingo) - 5h40 Priorize o Poder no Google Por Érica Mariosa Moreira Carneiro Caro leitor, se você é um vivente do século 21, provavelmente já se deparou com o desafio de buscar informações em meio à coexistência do excesso e da falta informacional. Afinal, o “rolar do feed” não significa, necessariamente, estar informado. Essa não é uma questão que surgiu em 2026. A pandemia mostrou não só que ela já estava presente mas também evidenciou que, em meio ao caos, informar-se não dizia respeito apenas à qualidade do debate público, mas à própria possibilidade de participação social e de sobrevivência. Informar-se, portanto, é um direito. publicidade E esse é o debate que propõe a minha pesquisa recém-publicada pela Unicamp: Crises entrelaçadas em um Brasil pandêmico: como se configura a permacrise no Brasil durante a Covid-19 . O que aconteceu com a informação durante a pandemia da covid-19 no Brasil? publicidade publicidade Para responder a essa pergunta, a pesquisa partiu da complexidade de produzir e consumir informação no século 21, marcado pelo digital, que naquele momento aparecia como resposta ao isolamento e à necessidade de conter o contágio. Informar-se parecia, a princípio, um ato simples e de acesso “universal”. Mas, para quem, como nós, sobreviveu àquele período mórbido, ficou evidente que estávamos diante de um ambiente de disputa. Para compreender esse processo, reconstruímos o dia a dia da busca por informações em veículos de jornalismo e divulgação científica, formando uma linha do tempo informacional do primeiro ano da pandemia no Brasil. publicidade Esse processo trouxe à tona não apenas as condições de produção e circulação das informações, mas também revelou que não estávamos diante de uma problemática apenas sanitária. Diferentes crises emergiram, entrelaçaram-se e reforçaram-se mutuamente, produzindo um estado persistente de instabilidade –o que, na pesquisa, chamamos de Permacrise. publicidade O conceito de Permacrise é mobilizado para compreender como diferentes crises se articulam e estabelecem parâmetros para reconhecer e analisar esse e outros cenários semelhantes. Isso exige do pesquisador um olhar atento às particularidades de cada contexto, capazes de ampliar e prolongar seus efeitos. Afinal, como debate Sueli Carneiro, embora a pandemia tenha sido um fenômeno global, ela foi vivenciada de maneiras muito diferentes ao redor do planeta. E quais eram essas condições? Em 2021, 47% dos acessos à internet no país eram feitos por celulares com planos pré-pagos. Para uma parcela significativa da população, portanto, estar conectado dependia da capacidade de pagar pelos dados móveis. Na prática, buscar notícias, acompanhar orientações e consultar diferentes fontes estava condicionado a essa disponibilidade. A conexão, apresentada como uma das principais respostas ao isolamento, revelava seus limites: estar conectado não significava ter, necessariamente, as mesmas condições para se informar. E nem mesmo o acesso a outras fontes estava garantido. O país já enfrentava um apagão jornalístico, com o fechamento de 602 veículos de comunicação nos últimos 30 anos. Desses, 61 encerraram suas atividades apenas em 2020. publicidade Quem decide o que vemos? Para além do acesso, há outra questão especialmente relevante neste momento eleitoral e nos debates de saúde: a centralidade da lógica midiática. Ela não surgiu em 2026, mas a pandemia ajudou a aprofundá-la. É o que chamamos de subversão do modelo de comunicabilidade. Sim, eu também vou explicar! A ascensão das plataformas digitais alimentou a promessa de uma comunicação em rede, na qual a informação poderia circular entre diferentes sujeitos e em múltiplas direções. Era uma possibilidade que se contrapunha ao modelo de comunicabilidade “unidirecional, linear e autoritário”, como descreve Jesús Martín-Barbero, no qual a informação era produzida e distribuída segundo uma lógica de um para muitos. Nesse modelo, poucas e conhecidas instituições concentravam a responsabilidade pela produção e circulação da informação. Não podemos negar que a expansão das plataformas digitais abriu, de fato, novos espaços de produção e acesso. Mas, como debatemos na pesquisa, essa promessa não significou o fim da centralização. Ela apenas deslocou seus mecanismos, tornando, inclusive, menos visível quem organiza, seleciona e dá visibilidade à informação. Afinal quem decide o que vemos e portanto, consideramos relevante e de credibilidade? A chamada subversão do modelo de comunicabilidade discute justamente esse deslocamento: a informação, antes concentrada em poucas e conhecidas instituições, passa a ter sua circulação fortemente mediada pelas plataformas digitais. São elas que, por meio de regras, critérios comerciais e sistemas algorítmicos, interferem no que ganha visibilidade e, consequentemente, no que permanece disponível para circulação e até nas condições pelas quais um conteúdo pode ser considerado relevante ou confiável. É uma subversão porque aparenta produzir uma mudança que, na prática, não se concretiza. Nesse processo, a responsabilidade pela informação –produzida e consumida– é transferida aos indivíduos, sustentando a promessa de um grande alcance que nem sequer pode ser verificado. Afinal, como você, caro leitor, confere se os números daquele seu post mais acessado correspondem, de fato, a pessoas que tiveram acesso ao conteúdo? O resultado é um ambiente que se apresenta como aberto, conectado e interativo, mas no qual a circulação da informação continua atravessada por uma lógica de centralidade e por interesses comerciais. Essa mediação algorítmica produz consequências que ferem o direito constitucional à informação. Algoritmos podem amplificar desigualdades, reproduzir vieses e produzir efeitos discriminatórios, como já discutido por Nina da Hora em diferentes espaços. Mais do que organizar o fluxo de informações: as plataformas participam da definição das condições de circulação dos discursos. E, quando poucas empresas –sediadas fora do Brasil– concentram esse poder, decisões que afetam o ambiente informacional passam a ser tomadas longe dos espaços de debate público e das normas construídas democraticamente no país. Informação também é política pública É nesse ponto que a questão deixa de ser apenas tecnológica e passa a ser política pública. Tratar a qualidade do ambiente informacional como responsabilidade individual funciona, na prática, como uma forma de desresponsabilizar as empresas que estruturam esse ambiente. Isso não significa retirar das pessoas a responsabilidade por suas ações, mas reconhecer que ela não pode se limitar ao âmbito individual. Em uma democracia, o direito à informação não termina quando um conteúdo é publicado. Ele depende das condições para que essa informação alcance as pessoas, possa ser confrontada com outras fontes, permaneça disponível e seja compreendida em seu contexto. E, como previsto pela pesquisa, essa questão se torna ainda mais complexa diante de momentos em que a informação significa a real sobrevivência das pessoas. Quais são, afinal, as condições para manter veículos de informação em um país no qual as políticas públicas para o setor são poucas ou inexistentes? O fechamento de veículos, a redução das equipes e da cobertura local produzem os chamados desertos de notícias : espaços em que a produção profissional e sistemática de informações de interesse público se torna cada vez mais limitada ou até nula. Por isso, defender a informação pública e brasileira não significa defender exclusivamente os veículos tradicionais. Universidades, instituições científicas, a divulgação científica, organizações da sociedade civil, projetos independentes e iniciativas comunitárias também contribuem para um ecossistema plural de produção de informação pública, ampliando as possibilidades de acesso, verificação e contextualização. A democracia depende não apenas da possibilidade formal de escolher, mas das condições informacionais nas quais cada escolha é construída. Informar-se envolve encontrar conteúdos, verificar sua origem, compreender seu contexto e confrontar diferentes fontes. Afinal, a comunicação deve ser compreendida como um direito da humanidade. Este texto foi publicado originalmente pela The Conversation em 15 de outubro de 2026. O conteúdo é livre para republicação, citada a fonte, e foi adaptado para o padrão do Poder360 . publicidade publicidade o Poder360 integra o autores The Conversation enviar e-mail ConversationBR elogie, critique ou envie sugestão aponte erros neste texto tópicos relacionados Acesso à informação algoritmos andemia de covid-19 comunicação democracia desertos de notícias Desinformação direito à informação divulgação científica jornalismo mídia digital plataformas digitais políticas públicas recomendadas Tarcísio avalia fim da concessão de linhas operadas pela ViaMobilidade Anvisa suspende importação de insumos para canetas emagrecedoras Brasil considera adotar medida de reciprocidade contra UE, diz ministro Deltan critica “fraude eleitoral” de Dino e diz que vai recorrer Setenta organizações pedem 15 dias para Câmara votar PL da IA publicidade publicidade publicidade publicidade ASSINE O PODER DRIVE LOGIN COMO ANUNCIAR REDES SOCIAIS que bom! Falha na validação. Recarregue a página e tente novamente. ajude a melhorar o Poder360 e mande uma mensagem para o autor do texto e para a Redação * tipo de mensagem * Reclamação Elogio Sugestão de pauta Outros seu nome completo * escreva abaixo o seu e-mail * ENVIAR aponte erros neste texto Falha na validação. Recarregue a página e tente novamente. seu nome completo * seu e-mail * aponte os erros * ENVIAR enviar e-mail Falha na validação. Recarregue a página e tente novamente. escreva abaixo sua mensagem * tipo de mensagem * Reclamação Elogio Sugestão de pauta Outros seu nome completo * escreva abaixo o seu e-mail * ENVIAR LGPD a) Para receber as informações solicitadas, você nos autoriza a usar o seu nome, endereço de e-mail e/ou telefone e assuntos de interesse (a depender da opção assinalada e do interesse indicado). Independentemente da sua escolha, note que o Poder360 poderá lhe contatar para assuntos regulares. b) Caso não deseje oferecer o seu consentimento para as divulgações do Poder360, é possível seguir sem receber as informações assinaladas acima. Você poderá, a qualquer momento, se descadastrar de nossos contatos ou revogar o consentimento dado abaixo pelos nossos canais de atendimento. c) O Poder360 garantirá o exercício de quaisquer direitos e prerrogativas de proteção de dados pessoais em conformidade com a Lei 13.709/2018. Mais informações, leia nossa Política de Privacidade . obrigado por se inscrever! O Poder360 enviou um e-mail para você confirmar a inscrição. Clique no link enviado para o seu e-mail para concluir o cadastro. Não chegou ainda? Dê uma olhada na caixa de spam se a mensagem não tiver aparecido em alguns minutos.",
         "structuredData": [
           {
@@ -207137,17 +207146,26 @@
           }
         ],
         "structuredEvidence": {
+          "url": "https://www.poder360.com.br/poder-tech/modelo-de-plataformas-digitais-dificulta-acesso-universal-a-informacao/",
+          "title": "Modelo de plataformas digitais dificulta acesso universal à informação",
+          "description": "Ascensão das plataformas alimentou a promessa de informação circulando livremente, mas elas apenas deslocaram os mecanismos de centralização",
+          "organization": "Poder360",
           "deadline": null,
           "eligibility": null,
           "eligibilityExplicit": false,
-          "organization": null,
+          "sourceType": "ReportageNewsArticle",
+          "distribution": null,
+          "encodingFormat": null,
+          "temporalCoverage": null,
+          "spatialCoverage": null,
+          "license": null,
           "status": null
         },
         "tabularData": [],
         "resourceLinks": [],
         "evidenceOrigin": "primary-page",
-        "result": "weak_category_evidence",
-        "reason": "Metadados da página não confirmam a categoria tools."
+        "result": "needs_editorial_review",
+        "reason": "Evidência da inspeção da fonte para revisão editorial."
       },
       "sourceResolution": null
     },
