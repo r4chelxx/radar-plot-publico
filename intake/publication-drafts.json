@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:47:05.214Z",
-  "sourceQueueUpdatedAt": "2026-12-16T22:46:45.380Z",
+  "generatedAt": "2026-12-17T00:59:27.565Z",
+  "sourceQueueUpdatedAt": "2026-12-17T00:59:13.340Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 18,
-    "drafts": 18,
+    "eligibleForDrafting": 19,
+    "drafts": 19,
     "byCategory": {
       "opportunities": 10,
       "datasets": 2,
-      "tools": 6
+      "tools": 7
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
@@ -271,7 +271,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-16T22:46:36.009Z",
+        "checkedAt": "2026-12-17T00:59:08.094Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -797,122 +797,6 @@
     },
     {
       "schemaVersion": 1,
-      "id": "6f0fb0223e38d4b7eb88a0e7c5e7053f5bb8f0f1fefa0aa473dc9ea1840c0b87",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-        "discoveryUrl": "https://simonwillison.net/2026/Nov/17/datasette-lite",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-        "checkedAt": "2026-12-16T22:46:45.380Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon Running the full server-side Datasette Python app in the browser with service workers and Pyodide 17th November 2026 Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide . I’ve released a complete rewrite of Datasette Lite using service workers, and it’s now almost indistinguishable from the real server-side application. You can now do all of the following, using a carefully crafted URL to lite.datasette.io : Load client-side Datasette to browse any SQLite database, JSON file, CSV file or SQL script Select a released version of Datasette to load from PyPI Load a specific commit, tag, or branch name from the Datasette GitHub repository Pick from over 100 versions of SQLite to use with Datasette Install additional Datasette plugins from PyPI or URLs to wheel files, including JavaScript visualization tools The ability to load specific Datasette references, plugins, and SQLite versions makes this a fantastic tool for linking to demos of work-in-progress features or bug reproductions, without needing to spin up a full web server to serve that demo. As an example, consider the following URL: https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent Follow that link and, after a short loading screen, you’ll find yourself on a page that looks like this: That’s Datasette running the new datasette-maplibre plugin, loading up a database of GeoJSON shapes of countries and displaying both a combined map and individual boundary maps in a table. Let’s break down that URL to see what it’s doing: https://lite.datasette.io/ ?install=datasette-maplibre &url=https://.../demo.db &metadata=https://.../metadata.yml #/demo/capitals_and_countries%23map=0/4.2/180&color=continent The ?install=datasette-maplibre installs that additional plugin from PyPI. You can pass &install=... as many times as you like to load more plugins. &url=https://.../demo.db loads that SQLite database from the provided URL. These URLs need to have open CORS headers —I host files like this in Gists , because they provide an easy way to get open CORS headers on a web-hosted file. &metadata=https://.../metadata.yml loads this metadata.yml file . The metadata file adds HTML descriptions to various tables, and to the Datasette homepage. Visit that homepage here for a guided tour of the other features of that plugin, all defined in the metadata file. #/demo/capitals_and_countries%23map=0/4.2/180&color=continent is a fragment hash that turns into a location within Datasette—here it’s loading the /demo/capitals_and_countries SQL view, then appending another fragment hash to it ( %23 is a URL-encoded # ) which tells the map plugin to zoom to a certain location and to set the color of the shapes on the map based on the continent column in the data. That URL is doing a lot of work! I wrote more about this trick for building URL-addressable software in URL-addressable Pyodide Python environments last year. The full set of supported URL arguments is described in the Datasette Lite README . I’ve already started using Datasette Lite as part of the Datasette development process. Here’s a recent issue describing a pagination bug—I posted a comment there demonstrating the old, broken behavior and the new fix using links to Datasette Lite: Demo of the bug: https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score —click next and the second page is empty. Here’s that same page with the bug fixed (running on 1.0a43): https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score How this works, using service workers Datasette Lite is not a new project. I launched the first version back in 2022 , originally as a bit of a joke (running server-side apps in the browser is pretty funny) but one that quickly started proving its value. The problem with that initial version is that it was a hack . It worked by running Datasette in a Pyodide web worker, simulating requests through that stack, then injecting the resulting HTML back into the top level page using innerHTML . This worked for basic Datasette, but meant that any feature that used JavaScript failed to work, because script tags in innerHTML don’t execute, and the web worker tricks it used failed to load additional JavaScript or CSS files. The new version takes a completely different approach based on Service Workers . These allow JavaScript to intercept HTTP requests for new pages and resources and serve them from client-side code instead. Datasette Lite registers a service worker for the entire lite.datasette.io domain. The parent page then creates an iframe that sends requests for Datasette pages to URLs that look like this: /app/aa94e6851595/ # the homepage (HTML) /app/aa94e6851595/data/places # a table page (HTML) /app/aa94e6851595/-/static/navigation-search.js # (JavaScript) /app/aa94e6851595/-/static/app.css # (CSS) Those are regular Datasette URLs, but with a /app/aa94e6851595/ prefix. What’s that about? The /app/<session>/ prefix is necessary because of multiple tabs. Consider the URL above, which loads the demo instance with the datasette-maplibre plugin. That URL defines a full, custom Datasette instance. You might have that one running in a tab, then one of my other demo links running in another. The service worker for lite.datasette.io is shared between all of those tabs. If it routed to a single instance of Datasette then every tab would share that underlying instance, no matter what plugins or other settings their URL attempted to configure. Instead, the parent page generates a random session ID and uses it as a prefix for all of the subsequent hidden asset and page loads. The service worker can then use that session ID to route those requests back through the parent page to a web worker running a dedicated Datasette instance for that particular session. (We still need a web worker because Pyodide in a service worker would not be able to maintain state beyond around 30 seconds, depending on the browser. There are a lot of moving parts here!) I had Claude Fable 5.2 generate several SVG diagrams to help explain this. Here’s my favorite of those, now embedded in the Datasette Lite README: This system started life back in May as an AI research spike generated using Claude Opus 4.8. It wasn’t until November (and Claude Fable 5.2) that I felt familiar enough with how it all works to confidently ship it to production! Bonus feature: pick your version of SQLite I added this feature last night as an off-shoot of investigating a potential bug in SQLite . Datasette is meant to work against any released version of SQLite since 3.25 (released in September 2018). There have been 87 further releases since then. Being able to fire up Datasette against a specific version of SQLite is really useful for demonstrating new SQLite features and debugging weird issues. In the past I’ve used various tricks to get different SQLite versions running with Python on my Mac, but it’s not a trivial process. WebAssembly is perfect for this. I can load up a custom SQLite build entirely in my browser, test it there, then discard it when I close my tab. datasette/pysqlite3-wasm-wheels is my new repository which contains WebAssembly compiled Python wheels for pysqlite3 for 163 different SQLite versions. Each version gets a file with a name like this: pysqlite3-0.6.2-3.54.1-cp314-cp314-pyemscripten_2026_0_wasm32.whl That’s for SQLite 3.54.1, the most recent version. Datasette Lite now takes a special ?sqlite= URL parameter, which will accept a version number like 3.54.1 , resolve the path to the corresponding wheel file, then fetch that wheel and install it into the Pyodide environment and configure Datasette to use it. Once I’d built the wheels, I decided to have Claude Fable 5.2 build me https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool for comparing a SQL query across any selected versions of SQLite. Here’s an example showing how select json_object('a', (select json_array(1))) differs between SQLite 3.54.0 and 3.54.1: This should work for every other Python app, too Nothing about how Datasette Lite works is unique to Datasette. Almost any Python application should be able to pull the same trick—running entirely in the browser using WebAssembly and Pyodide, as a cheap way to provide preview environments, demonstrate features, and recreate bugs. C and Rust extensions used to be a blocker for this kind of thing, but any good coding agent can compile those to Pyodide-compatible WebAssembly now. You can even publish them to PyPI as of PEP 783 in April 2026. One catch is databases. SQLite is no problem at all, but running PostgreSQL or MySQL in WebAssembly, while possible, is still a path less trodden. I’d love to see WebAssembly preview environments like these become a common pattern across the Python ecosystem. Posted 17th November 2026 at 4:48 pm &middot; Follow me on Mastodon , Bluesky , Twitter or subscribe to my newsletter More recent articles GPT-6.3 Astra is a beast at video creation and 3D modeling - 13th December 2026 dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026 A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026 Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026 This is Running the full server-side Datasette Python app in the browser with service workers and Pyodide by Simon Willison, posted on 17th November 2026 . Part of series Datasette Lite Datasette Lite: a server-side Python web application running in a browser - May 4, 2022, 3:16 p.m. Joining CSV files in your browser using Datasette Lite - June 20, 2022, 9:20 p.m. Plugin support for Datasette Lite - Aug. 17, 2022, 6:20 p.m. Analyzing ScotRail audio announcements with Datasette - from prototype to production - Aug. 21, 2022, 2:04 a.m. Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more - Sept. 16, 2022, 2:55 a.m. URL-addressable Pyodide Python environments - Feb. 13, 2025, 5:13 a.m. Running the full server-side Datasette Python app in the browser with service workers and Pyodide - Nov. 17, 2026, 4:48 p.m. javascript 774 projects 569 python 1,301 urls 83 datasette 1,613 webassembly 141 service-workers 6 pyodide 55 datasette-lite 31 Next: Ladybird's first alpha release Previous: Locating the source of a mysterious beep with Claude Monthly briefing Sponsor me for $10/month and get a curated email digest of the month's most important LLM developments. Pay me to send you less! Sponsor & subscribe Disclosures Colophon © 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026",
-        "structuredData": [],
-        "tabularData": [],
-        "resourceLinks": [
-          {
-            "url": "https://lite.datasette.io/",
-            "label": "Datasette Lite"
-          },
-          {
-            "url": "https://datasette.io/",
-            "label": "Datasette"
-          },
-          {
-            "url": "https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/metadata.yml#/demo/capitals_and_countries%23map=0/4.2/180&color=continent",
-            "label": "https://lite.datasette.io/?install=datasette-maplibre&url=https://gist.githubusercontent.com/simonw/39fa5d399465766039549912e2b3d291/raw/f6dfba99a75cbb8b5d9386223220eb52272767ee/demo.db&metadata=https"
-          },
-          {
-            "url": "https://github.com/datasette/datasette-maplibre",
-            "label": "datasette-maplibre"
-          },
-          {
-            "url": "https://github.com/simonw/datasette-lite#load-a-different-datasette-version",
-            "label": "described in the Datasette Lite README"
-          },
-          {
-            "url": "https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score",
-            "label": "https://lite.datasette.io/?ref=1.0a42&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score"
-          },
-          {
-            "url": "https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score",
-            "label": "https://lite.datasette.io/?ref=1.0a43&sql=https://gist.github.com/simonw/75ececf61d50e6e8d50f0c150150ee81#/data/scores?_size=2&_sort=score"
-          },
-          {
-            "url": "https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API",
-            "label": "Service Workers"
-          },
-          {
-            "url": "https://github.com/datasette/pysqlite3-wasm-wheels",
-            "label": "datasette/pysqlite3-wasm-wheels"
-          },
-          {
-            "url": "https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)",
-            "label": "https://datasette.github.io/pysqlite3-wasm-wheels/?versions=3.54.1,3.54.0&sql=select+json_object(%27a%27%2C+(select+json_array(1%29%29%29)\">this bonus tool"
-          },
-          {
-            "url": "https://simonwillison.net/series/datasette-lite/",
-            "label": "Datasette Lite"
-          },
-          {
-            "url": "https://simonwillison.net/2022/May/4/datasette-lite/",
-            "label": "Datasette Lite: a server-side Python web application running in a browser"
-          },
-          {
-            "url": "https://simonwillison.net/2022/Jun/20/datasette-lite-csvs/",
-            "label": "Joining CSV files in your browser using Datasette Lite"
-          },
-          {
-            "url": "https://simonwillison.net/2022/Aug/17/datasette-lite-plugins/",
-            "label": "Plugin support for Datasette Lite"
-          },
-          {
-            "url": "https://simonwillison.net/2022/Aug/21/scotrail/",
-            "label": "Analyzing ScotRail audio announcements with Datasette - from prototype to production"
-          },
-          {
-            "url": "https://simonwillison.net/2022/Sep/16/weeknotes/",
-            "label": "Weeknotes: Datasette Lite, s3-credentials, shot-scraper, datasette-edit-templates and more"
-          },
-          {
-            "url": "https://simonwillison.net/tags/datasette/",
-            "label": "datasette 1,613"
-          },
-          {
-            "url": "https://simonwillison.net/tags/datasette-lite/",
-            "label": "datasette-lite 31"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "6f0fb0223e38d4b7eb88a0e7c5e7053f5bb8f0f1fefa0aa473dc9ea1840c0b87",
-        "name": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-        "kind": "mapeamento e cartografia",
-        "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-        "linkCheckedAt": "2026-12-16",
-        "linkCheckStatus": "ok",
-        "desc": "Datasette Lite is my port of the Datasette Python application to run directly in the browser using WebAssembly and Pyodide. I’ve released a complete rewrite of Datasette Lite using service …"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
       "id": "76e5f947da4d62567c1cf18354f3b34ac7df8c6705b01f64639d76e7d2d0cb52",
       "category": "tools",
       "status": "draft_only",
@@ -1042,6 +926,400 @@
         "linkCheckedAt": "2026-12-16",
         "linkCheckStatus": "ok",
         "desc": "Contribute to getredportfolio/london-transport-data-platform development by creating an account on GitHub. Current Limitations and Next Steps This is a portfolio/development platform rather than a production deployment."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://apify.com/automation-lab/google-play-scraper",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "Google Play Store Scraper",
+        "checkedAt": "2026-12-17T00:59:13.340Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Google Play Store Scraper: Apps, Ratings & Reviews · Apify Google Play Store Scraper Pricing from $0.56 / 1,000 app details Try for free Go to Apify Store Google Play Store Scraper automation-lab/google-play-scraper Try for free Copy setup for AI Copied Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ fields per app. No API key. Pricing from $0.56 / 1,000 app details Rating 5.0 ( 3 ) Developer Automation Lab Maintained by Community Actor stats 0 Bookmarked 2.1K Total users 363 Monthly active users 0.14 hours Issues response 6 days ago Last modified Categories E-commerce Developer tools Features Limited permissions Multi-tenant Server interface Share README Input Output Pricing Server API Reviews Issues Changelog Tasks 3 Scrape Google Play Store at scale: search apps by keyword, pull ranked Top Charts, get full Android app details, export up to 100,000 reviews per app, and find similar apps and developer portfolios. No API key or login required. What does Google Play Scraper do? Google Play Scraper extracts structured data from Google Play in six modes: 🔍 Search — Find apps by keyword with their search position ( searchRank ) and full app details on every row, for ASO and keyword research. Google Play shows at most 30 apps per search term. 📈 Top Charts — Discover ranked Top Free, Top Paid, or Top Grossing apps by category and locale, with full app metadata. Google Play lists at most 200 apps per chart. 📱 Details — Get full app information for package IDs or Google Play URLs: 47+ fields including installs, ratings histogram, screenshots, developer contact info, changelog, and more. ⭐ Reviews — Export up to 100,000 reviews per app with star ratings, text, dates, developer replies, thumbs-up counts, and app version. Filter by star rating, keyword, app version or device, or collect only reviews since a date. 🧭 Similar apps — Get the apps Google Play lists as similar to a given app, with full details, to map competitors. 👤 Developer apps — Get all apps from a developer, with full details and contact data. Results are flat JSON ready for analysis, monitoring, or your own systems. Who is it for? Mobile app developers and indie developers Monitor competitor app ratings and review sentiment to identify gaps in their UX Track recent changes in competitor changelogs to anticipate feature launches Compare install ranges and ratings to benchmark your app in the category Market researchers and analysts Analyze app category trends and market saturation across multiple countries Build datasets of app ecosystems for academic or industry research Track developer portfolios and multi-app strategies from company data Product managers and ASO specialists Study top-ranking apps in your target keyword to understand what drives downloads Collect user reviews from competitors to identify unmet needs and feature requests Monitor your own app's reviews across regions for proactive customer support Investors and due-diligence teams Evaluate mobile app market positioning before investing or acquiring Track install growth over time by comparing scraped snapshots Extract developer contact info (email, website, legal entity name) for outreach Why use Google Play Scraper? ✅ No API key required — scrapes public Play Store pages directly, no Google credentials needed ✅ Six modes in one tool — search, Top Charts, details, reviews, similar apps, and developer apps without switching actors ✅ 47+ fields per app in every app mode — search results include installs, developer email and rating histogram, with no second step ✅ Up to 100,000 reviews per app — saved page by page, so a timeout keeps what was already collected ✅ Incremental review monitoring — reviewsSince stops at your cutoff, so a scheduled run pays only for new reviews ✅ Review filters — keep only reviews that mention words like \"crash\" or \"refund\", or reviews of one app version; you pay only for matching reviews ✅ Paste IDs or URLs — package IDs and Google Play links both work ✅ Localization support — all Google Play countries and languages supported ✅ Flat, clean output — no nested objects; every field is directly accessible in spreadsheets ✅ Pay-per-result — only pay for data you extract; a bad input or an empty result costs nothing ✅ Works with Apify's API, scheduling, and 5,000+ integrations — automate recurring scrapes What data can you extract? App fields (47+ total) Category Fields 🆔 Identity appId , title , summary , genre , genreId , categoriesNames , contentRating 📈 Rank and source searchTerm , searchRank (search), chartRank , chartCollection , chartCategory (Top Charts), sourceAppId (similar apps), sourceDeveloperId (developer apps) 👤 Developer developer , developerId , developerEmail , developerWebsite , developerLegalName , developerLegalEmail , developerLegalAddress , developerLegalPhoneNumber ⭐ Ratings score , scoreText , ratings , reviews , histogram1star – histogram5star 📈 Popularity installs , minInstalls , maxInstalls 💰 Pricing price , priceText , free , currency , originalPrice , offersIAP , IAPRange 🛠 Technical androidVersion , androidVersionText , version , updatedAt , released 🖼 Media icon , headerImage , screenshots , video , videoImage 📝 Content description , descriptionHTML , recentChanges , privacyPolicy ⚙️ Flags free , available , adSupported , containsAds , preregister , isAvailableInPlayPass Review fields Field Description reviewId Unique review identifier reviewerId Reviewer's Google account ID, the same across apps; null when Google hides it userName , userImage Reviewer name and profile picture URL score , scoreText Star rating (1–5) text Full review text date ISO timestamp of the review replyAuthor , replyText , replyDate Developer reply and the name it is posted under (if any) thumbsUp Number of helpful votes version App version installed when reviewed criteriaJson Structured subcriteria ratings (JSON string) How much does it cost to scrape Google Play Store? This actor uses pay-per-event pricing — you only pay for the data you extract: The start fee is charged once, with the first result. A run with a bad input or no results costs nothing. For broad crawls (many terms, app IDs or reviews), set Maximum charge per run before launch. The run saves only the rows that fit the limit and says so in its final status. Apify plan Actor start Per app detail Per review Free $0.001 $0.0007 $0.00011 Bronze $0.001 $0.0007 $0.00011 Silver $0.001 $0.00063 $0.000099 Gold $0.001 $0.00056 $0.000088 Platinum $0.001 $0.00056 $0.000088 Diamond $0.001 $0.00056 $0.000088 Calculated cost examples at Free-tier pricing (not event unit prices) Use case Cost breakdown Total Search 2 terms, 25 apps each $0.001 + 50 × $0.0007 $0.036 Details for 20 specific apps $0.001 + 20 × $0.0007 $0.015 200 reviews for 1 app $0.001 + 200 × $0.00011 $0.023 100 apps + 50 reviews each $0.001 + 100 × $0.0007 + 5,000 × $0.00011 $0.621 How to scrape Google Play Store Open Google Play Scraper on Apify Store Click Try for free Select a mode : Search apps — enter keywords like \"fitness tracker\" or \"photo editor\" Top Charts — choose Top Free, Top Paid, or Top Grossing and an optional category App details — paste app IDs like com.whatsapp or Google Play URLs App reviews — paste app IDs or URLs and choose sort order, star filter or a start date Similar apps — paste app IDs or URLs Developer apps — paste developer names, numeric IDs or developer URLs Set Country and Language if you need localized results Set Max results (start with 10 to preview data cheaply) Click Start and wait for the run to complete Download data as JSON, CSV, or Excel — or connect via the API Finding an app's ID The app ID is the package name visible in the Google Play URL: https://play.google.com/store/apps/details?id = com.whatsapp ^^^^^^^^^^^^ App ID: com.whatsapp Common examples: WhatsApp → com.whatsapp Spotify → com.spotify.music Instagram → com.instagram.android TikTok → com.zhiliaoapp.musically Gmail → com.google.android.gm Example inputs Search mode: { \"mode\" : \"search\" , \"searchTerms\" : [ \"fitness tracker\" , \"workout app\" ] , \"maxResults\" : 20 , \"country\" : \"us\" } Top Charts mode — top 10 free US apps: { \"mode\" : \"topCharts\" , \"chartCollection\" : \"top-free\" , \"chartCategory\" : \"APPLICATION\" , \"maxResults\" : 10 , \"country\" : \"us\" , \"language\" : \"en\" } Use a Google Play category identifier such as GAME , PRODUCTIVITY , FINANCE , or HEALTH_AND_FITNESS . Omit chartCategory to use APPLICATION (all apps). Details mode: { \"mode\" : \"details\" , \"appIds\" : [ \"com.whatsapp\" , \"com.telegram.messenger\" , \"org.thoughtcrime.securesms\" ] , \"country\" : \"us\" } Reviews mode — 1-star reviews for a specific app: { \"mode\" : \"reviews\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 100 , \"reviewSort\" : \"newest\" , \"reviewScore\" : 1 } Reviews mode — only new reviews, for a daily or weekly schedule: { \"mode\" : \"reviews\" , \"appIds\" : [ \"https://play.google.com/store/apps/details?id=com.spotify.music\" ] , \"maxResults\" : 5000 , \"reviewsSince\" : \"7 days\" } Reviews mode — bug reports about one app version: { \"mode\" : \"reviews\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 200 , \"reviewKeywords\" : [ \"crash\" , \"bug\" , \"freeze\" ] , \"reviewAppVersions\" : [ \"9.0\" ] } Similar apps mode — map an app's competitors: { \"mode\" : \"similar\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 30 } Developer apps mode: { \"mode\" : \"developer\" , \"developerIds\" : [ \"Spotify AB\" ] , \"maxResults\" : 50 } Input parameters Parameter Type Required Default Description mode string Yes search Scraping mode: search , topCharts , details , reviews , similar , or developer searchTerms string[] No [\"whatsapp\"] Keywords to search for apps. Search mode uses the default term when omitted. Also recovers a mixed details input when no app IDs were supplied. appIds string[] In details/reviews/similar mode — Google Play package IDs or app URLs. Surrounding whitespace and blank form rows are ignored. Details mode requires nonblank IDs unless searchTerms are supplied instead; reviews and similar always require them. developerIds string[] In developer mode — Developer names, numeric developer IDs or Google Play developer URLs chartCollection string In Top Charts mode top-free top-free , top-paid , or top-grossing chartCategory string No APPLICATION Google Play category identifier such as GAME or FINANCE maxResults integer No 50 Max results per term, chart, app or developer (1–100,000). Google Play lists at most 30 apps per search and 200 per chart country string No us Two-letter country code such as us or de ; a name such as USA or Germany , a three-letter code such as DEU or IDN , or Dubai also works. A value that is none of these ends the run with no results and no charge; the status message says so and the run's key-value store holds an INVALID_INPUT record language string No en Language code such as en or pt-BR ; a name such as Spanish also works reviewSort string No newest Review sort: newest , rating , relevant reviewScore integer No all Filter reviews by star rating (1–5) reviewsSince string No — Only reviews from this date or age onward: 2026-10-01 or 7 days . Always uses newest-first order reviewDevice string No all Only reviews written on phone , tablet , chromebook or tv reviewKeywords string[] No — Only reviews with a word starting with any of these words or phrases, in any case ( crash matches \"crashing\"; ads does not match \"loads\") reviewAppVersions string[] No — Only reviews written on these app versions; 9.0 matches 9.0 and 9.0.12 . Reviews without a version are skipped Output examples Ranked app (Top Charts mode) Search, Top Charts, similar apps and developer apps all return the same rich app object as details mode, plus their rank or source fields. Detail requests are limited to two at a time, and completed rows are saved before later requests so a timeout keeps them. Unavailable apps are skipped; chart and search rows keep their original ranks, so gaps are possible. In details, similar and developer modes, an app or developer ID that Google Play does not have in the chosen country (for example a preinstalled system package such as com.android.settings ) is a normal answer: the run succeeds, the status message names the missing IDs, and nothing is charged for them. An app with no \"Similar apps\" section returns no similar apps. A developer page that lists no apps returns no apps and is not charged. If every request fails for another reason (blocking, timeouts, a changed page), the run fails clearly rather than returning an unexplained empty result: { \"appId\" : \"com.example.app\" , \"title\" : \"Example App\" , \"developer\" : \"Example Developer\" , \"score\" : 4.7 , \"installs\" : \"10,000,000+\" , \"chartRank\" : 1 , \"chartCollection\" : \"top-free\" , \"chartCategory\" : \"APPLICATION\" } App detail (details mode) { \"appId\" : \"com.whatsapp\" , \"title\" : \"WhatsApp Messenger\" , \"summary\" : \"Simple. Reliable. Private.\" , \"description\" : \"WhatsApp from Meta is a FREE messaging and video calling app...\" , \"developer\" : \"WhatsApp LLC\" , \"developerEmail\" : \"android@support.whatsapp.com\" , \"developerWebsite\" : \"http://www.whatsapp.com/\" , \"developerLegalName\" : \"Meta Platforms, Inc.\" , \"score\" : 4.71 , \"scoreText\" : \"4.7\" , \"ratings\" : 231969073 , \"reviews\" : 1975001 , \"histogram1star\" : 6819433 , \"histogram5star\" : 196283315 , \"installs\" : \"10,000,000,000+\" , \"minInstalls\" : 10000000000 , \"price\" : 0 , \"priceText\" : \"Free\" , \"free\" : true , \"offersIAP\" : true , \"IAPRange\" : \"USD 0.40 - USD 199.99 per item\" , \"androidVersion\" : \"VARY\" , \"contentRating\" : \"Everyone\" , \"genre\" : \"Communication\" , \"genreId\" : \"COMMUNICATION\" , \"icon\" : \"https://play-lh.googleusercontent.com/...\" , \"screenshots\" : [ \"https://play-lh.googleusercontent.com/...\" ] , \"released\" : \"Oct 18, 2010\" , \"updatedAt\" : \"2026-03-24T08:33:50.000Z\" , \"version\" : \"VARY\" , \"url\" : \"https://play.google.com/store/apps/details?id=com.whatsapp&hl=en&gl=us\" , \"scrapedAt\" : \"2026-03-25T12:00:00.000Z\" } Review (reviews mode) { \"reviewId\" : \"71fadf82-c336-480e-8070-73be97ab7e30\" , \"appId\" : \"com.spotify.music\" , \"reviewerId\" : \"113240938962949002161\" , \"userName\" : \"Jane D.\" , \"userImage\" : \"https://play-lh.googleusercontent.com/...\" , \"score\" : 4 , \"scoreText\" : \"4\" , \"text\" : \"Great app but the ads are too frequent on the free tier\" , \"date\" : \"2026-03-24T12:43:39.342Z\" , \"replyAuthor\" : null , \"replyText\" : null , \"replyDate\" : null , \"thumbsUp\" : 7 , \"version\" : \"9.1.32.2083\" , \"scrapedAt\" : \"2026-03-25T12:00:00.000Z\" } Tips for best results 🚀 Start with maxResults: 10 to verify your input is correct before running large extractions 🔍 Use several search terms for a wider list : Google Play shows at most 30 apps per term, and repeated apps are returned once. If you select details with search terms but no app IDs, the Actor runs a search instead. 📏 Read the final status : it says how many results were delivered against your limit and why the run stopped, for example Got 30 of 100 apps . 🌍 Set country + language together for accurate localization — country: \"de\", language: \"de\" gives German Play Store results ⭐ Filter reviews by score : set reviewScore: 1 to collect only 1-star reviews for product insight research 🗓 Monitor new reviews : schedule a run with reviewsSince: \"7 days\" so you collect only recent reviews ⏰ Schedule recurring runs via Apify's scheduler to track rating changes over time — compare snapshots monthly 📊 Export to Google Sheets for easy filtering and charting of app metrics Integrations Google Play Scraper → Google Sheets Connect via Apify's Google Sheets integration to automatically append new app data to a spreadsheet. Use this to maintain a live competitive tracking dashboard: schedule daily runs and use the \"append\" mode to log how ratings and install ranges change over time. Google Play Scraper → Slack / Discord alerts Use webhooks to notify your team when a monitored app's rating drops below a threshold. Set up a recurring run on your own app's reviews with reviewScore: 1 and trigger a Slack message when new 1-star reviews arrive. Google Play Scraper → Make / Zapier workflows Trigger a Make scenario when a run finishes to push extracted reviews into Airtable, Notion, or your CRM. Useful for customer success teams that want to track public feedback alongside internal support tickets. Google Play Scraper → Custom analytics pipeline Use the Apify API to pull extracted data into BigQuery, Snowflake, or your data warehouse for long-term trend analysis. Combine with Apple App Store Scraper data for a cross-platform view of the mobile app landscape. Scheduled monitoring Set up a recurring Apify schedule (daily, weekly) with mode: \"details\" on a fixed list of competitor app IDs. Compare score , ratings , and recentChanges across runs to detect when competitors ship major updates or receive rating spikes. API usage Node.js import { ApifyClient } from 'apify-client' ; const client = new ApifyClient ( { token : 'YOUR_API_TOKEN' } ) ; const run = await client . actor ( 'automation-lab/google-play-scraper' ) . call ( { mode : 'details' , appIds : [ 'com.whatsapp' , 'com.spotify.music' ] , country : 'us' , } ) ; const { items } = await client . dataset ( run . defaultDatasetId ) . listItems ( ) ; console . log ( items ) ; Python from apify_client import ApifyClient client = ApifyClient ( \"YOUR_API_TOKEN\" ) run = client . actor ( \"automation-lab/google-play-scraper\" ) . call ( run_input = { \"mode\" : \"reviews\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 100 , \"reviewSort\" : \"newest\" , \"reviewScore\" : 1 , } ) items = client . dataset ( run [ \"defaultDatasetId\" ] ) . list_items ( ) . items for item in items : print ( f\" { item [ 'userName' ] } : { item [ 'score' ] } /5 — { item [ 'text' ] [ : 80] } \" ) cURL curl -s \"https://api.apify.com/v2/acts/automation-lab~google-play-scraper/runs\" \\ -X POST \\ -H \"Authorization: Bearer YOUR_API_TOKEN\" \\ -H \"Content-Type: application/json\" \\ -d '{ \"mode\": \"search\", \"searchTerms\": [\"fitness tracker\"], \"maxResults\": 20, \"country\": \"us\" }' Use with AI agents via MCP Google Play Store Scraper is available as a tool for AI assistants that support the Model Context Protocol (MCP) . Add the Apify MCP server to your AI client — this gives you access to all Apify actors, including this one: Setup for Claude Code $ claude mcp add --transport http apify \"https://mcp.apify.com?tools=automation-lab/google-play-scraper\" Setup for Claude Desktop, Cursor, or VS Code Add this to your MCP config file: { \"mcpServers\" : { \"apify\" : { \"url\" : \"https://mcp.apify.com?tools=automation-lab/google-play-scraper\" } } } Example prompts \"Search Google Play for the top 20 meditation apps and export to CSV\" \"Get all 1-star reviews for com.spotify.music from the last week\" \"Scrape full details for these 5 competitor apps and compare their install counts\" Learn more in the Apify MCP documentation . Diagnostic privacy Failed operations send sanitized diagnostic input, exceptions, and Actor/build/run IDs to our private GlitchTip service for repair. Search, chart, and review runs also send bounded progress diagnostics (request phase, elapsed time, memory, and numeric work/output counts) to distinguish in-flight upstream stalls from accumulated batch work. Review counters distinguish pages requested/completed, candidates scanned, score matches and emitted rows without changing sort or filtering. Chart counters distinguish discovered apps, attempted/completed/failed details, pending requests and saved rows, including pending output-write and charging phases. These progress fields contain no search terms, app identifiers, pagination tokens, review text, or response bodies. Secret fields and URL query strings are removed, and reports are retained for 30 days. Diagnostic reports do not change result datasets or billing events. Legality Yes. Scraping publicly availabl",
+        "structuredData": [
+          {
+            "@type": "Organization",
+            "name": "Apify",
+            "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+            "url": "https://apify.com/"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Google Play Store Scraper",
+            "description": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ fields per app. No API key.",
+            "url": "https://apify.com/automation-lab/google-play-scraper",
+            "applicationCategory": "BrowserApplication",
+            "offers": {
+              "@type": "Offer",
+              "description": "from $0.56 / 1,000 app details"
+            }
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [
+          {
+            "rows": 11,
+            "columns": 2
+          },
+          {
+            "rows": 11,
+            "columns": 2
+          },
+          {
+            "rows": 7,
+            "columns": 4
+          },
+          {
+            "rows": 5,
+            "columns": 3
+          },
+          {
+            "rows": 16,
+            "columns": 5
+          }
+        ],
+        "resourceLinks": [
+          {
+            "url": "https://apify.com/partners",
+            "label": "Apify Partners"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Apify Store Actors for any job on the web"
+          },
+          {
+            "url": "https://crawlee.dev/",
+            "label": "Crawlee Web scraping and crawling library"
+          },
+          {
+            "url": "https://docs.apify.com/",
+            "label": "Documentation Full reference for the Apify platform"
+          },
+          {
+            "url": "https://docs.apify.com/academy",
+            "label": "Web scraping academy Courses for beginners and experts"
+          },
+          {
+            "url": "https://docs.apify.com/api",
+            "label": "API reference"
+          },
+          {
+            "url": "https://help.apify.com/en/",
+            "label": "Help and support Advice and answers about Apify"
+          },
+          {
+            "url": "https://apify.com/change-log",
+            "label": "Changelog See what’s new on Apify"
+          },
+          {
+            "url": "https://apify.com/success-stories",
+            "label": "Customer stories Find out how others use Apify"
+          },
+          {
+            "url": "https://apify.com/about",
+            "label": "About Apify"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Go to Apify Store"
+          },
+          {
+            "url": "https://apify.com/automation-lab/google-play-scraper/api/python",
+            "label": "API"
+          },
+          {
+            "url": "https://docs.apify.com/platform/integrations/mcp",
+            "label": "Apify MCP documentation"
+          },
+          {
+            "url": "https://apify.com/thewolves/appstore-reviews-scraper",
+            "label": "App Store Reviews Scraper API | $0.10/1K Reviews thewolves / appstore-reviews-scraper App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, versio"
+          },
+          {
+            "url": "https://apify.com/socialdatax/socialdatax-xhs-data-api",
+            "label": "小红书数据 API：笔记搜索与评论 | SocialDataX Xiaohongshu XHS RedNote socialdatax / socialdatax-xhs-data-api 搜索小红书笔记（note search），导出评论（comments export）。还可单独查询评论回复、笔记详情和博主作品。支持图片搜索、博主资料、用户搜索、搜索词建议、商品搜索与详情、商品评价及两级回复、"
+          },
+          {
+            "url": "https://apify.com/thewolves/google-play-reviews-scraper",
+            "label": "Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, develop"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Apify Store"
+          },
+          {
+            "url": "https://docs.apify.com/api",
+            "label": "API reference"
+          },
+          {
+            "url": "https://apify.com/partners/actor-developers",
+            "label": "Get paid on Apify"
+          },
+          {
+            "url": "https://apify.com/partners",
+            "label": "Apify Partners"
+          },
+          {
+            "url": "https://apify.com/api",
+            "label": "APIs"
+          },
+          {
+            "url": "https://blog.apify.com/what-is-web-scraping/",
+            "label": "What is web scraping?"
+          },
+          {
+            "url": "https://blog.apify.com/best-web-scraping-tools/",
+            "label": "Best web scraping tools"
+          },
+          {
+            "url": "https://blog.apify.com/what-are-the-best-python-web-scraping-libraries/",
+            "label": "Python web scraping libraries"
+          },
+          {
+            "url": "https://apify.com/about",
+            "label": "About Apify"
+          },
+          {
+            "url": "https://docs.apify.com/legal",
+            "label": "© 2026 Apify"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
+        "name": "Google Play Store Scraper",
+        "kind": "BrowserApplication",
+        "url": "https://apify.com/automation-lab/google-play-scraper",
+        "linkCheckedAt": "2026-12-16",
+        "linkCheckStatus": "ok",
+        "desc": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ fields per app. No API key. Private.\" , \"description\" : \"WhatsApp from Meta is a FREE messaging and video calling app...\" , \"developer\" : \"WhatsApp LLC\" , \"developerEmail\" : \"android@support.whatsapp.com\" , \"developerWebsite\" : \"http://www.whatsapp.com/\" , \"developerLegalName\" : \"Meta Platforms, Inc.\" , \"score\" : 4.71 , \"scoreText\" : \"4.7\" , \"ratings\" : 231969073 , \"reviews\" : 1975001 , \"histogram1star\" : 6819433 , \"histogram5star\" : 196283315 , \"installs\" : \"10,000,000,000+\" , \"minInstalls\" : 10000000000 , \"price\" : 0 , \"priceText\" : \"Free\" , \"free\" : true , \"offersIAP\" : true , \"IAPRange\" : \"USD 0.40 - USD 199.99 per item\" , \"androidVersion\" : \"VARY\" , \"contentRating\" : \"Everyone\" , \"genre\" : \"Communication\" , \"genreId\" : \"COMMUNICATION\" , \"icon\" : \"https://play-lh.googleusercontent.com/...\" , \"screenshots\" : [ \"https://play-lh.googleusercontent.com/...\" ] , \"released\" : \"Oct 18, 2010\" , \"updatedAt\" : \"2026-03-24"
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
+    {
+      "schemaVersion": 1,
+      "id": "ea0267d7c8f21c3b8d40042a19642ebc42b1c01d3889aac5c8ec64474da4bf33",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://apify.com/thewolves/appstore-reviews-scraper",
+        "discoveryProviders": [
+          "Gmail Radar PLOT newsletter"
+        ],
+        "pageTitle": "App Store Reviews Scraper API | $0.10/1K Reviews",
+        "checkedAt": "2026-12-17T00:59:13.340Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=utf-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "🐺 App Store Reviews Scraper API | $0.10/1K Reviews · Apify App Store Reviews Scraper API | $0.10/1K Reviews Pricing $0.10 / 1,000 reviews Try for free Go to Apify Store App Store Reviews Scraper API | $0.10/1K Reviews thewolves/appstore-reviews-scraper Try for free Copy setup for AI Copied App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves. Pricing $0.10 / 1,000 reviews Rating 5.0 ( 10 ) Developer The Wolves Maintained by Community Actor stats 63 Bookmarked 4K Total users 622 Monthly active users 1.6 hours Issues response a day ago Last modified Categories Lead generation Automation Developer tools Features Limited permissions Share README Input Pricing API Reviews Issues Apple App Store Reviews Scraper API: Extract iOS App Reviews, Ratings & User Feedback by Country The App Store Reviews Scraper by The Wolves is an Apify Actor that extracts user reviews, star ratings, review titles, app version data, reviewer profiles, and country-specific feedback from any Apple App Store listing. This app store review scraper api delivers 12 structured fields per review at speeds of 100-200 reviews per second — with no proxy configuration required on your end. $0.10 per 1,000 reviews. Extract iOS app reviews from the Apple App Store at scale. Target specific apps by ID or URL, filter by country, and collect reviews with titles, version data, and reviewer profiles. Flexible input — use App IDs with a country code, or paste direct App Store URLs. Built by The Wolves — a pack of data scientists with over a decade of experience in web scraping and API development. We build scrapers the way data teams actually need them: rich output, precise filtering, and pricing that scales. Apple API Limitation: Maximum 500 reviews per country per app. This is an Apple platform restriction that applies universally. To maximize coverage, run extractions across multiple countries. Pricing: $0.10 per 1,000 reviews | 100-200 reviews/second | No proxy setup required Table of Contents What Does the App Store Reviews Scraper Do? Features and Capabilities Pricing Input Parameters Output Format and Data Fields Custom Map Function Send Results to Notion, Todoist and More (MCP Connectors) AI Agent Integration via MCP The Wolves Scraper Pack Demo Mode and Free Testing Automated Scheduling and Monitoring Quick Start Guide Use Cases and Industries Troubleshooting Frequently Asked Questions Contact What Does the App Store Reviews Scraper Do? App Store review extraction is the automated process of collecting user reviews, ratings, feedback text, and metadata from iOS app listings on the Apple App Store. The App Store hosts over 1.8 million apps with millions of user reviews — making it a critical source of structured user feedback for iOS and macOS applications. The Wolves App Store Reviews Scraper extracts structured review data from any App Store listing at scale. Each review includes the review title (a headline that often captures the user's core sentiment), app version data (which version the reviewer was using), and country-specific feedback — data points that are essential for global app intelligence and release-by-release tracking. The dual input system gives you flexibility: use App IDs with a country code when you know exactly which apps and markets to target, or paste direct App Store URLs when working from browser searches or shared links. What You Get From Every Review Review Content and Rating Full review text and review title (headline) Star rating (1-5) Publication date (ISO 8601) Direct review URL on iTunes App and Version Context App ID (numeric App Store identifier) App version at time of review Country code of the App Store locale Parent review ID (for threaded review context) Reviewer Profile Reviewer username Reviewer profile URL on iTunes Features and Capabilities Input Flexibility Input Type Example Best For App ID + Country appIds: [\"389801252\"] , country: \"us\" Targeting specific apps in specific markets Direct URL https://apps.apple.com/us/app/instagram/id389801252 Scraping from an App Store listing URL Core Capabilities High-Speed Extraction — 100-200 reviews per second Dual Input System — Use App IDs with country codes, or paste direct App Store URLs Global Coverage — Extract reviews from any App Store country locale Review Titles — Capture both title and body text (unique to App Store reviews) App Version Tracking — See which version each reviewer was using Parent Review IDs — Thread context for review relationships Reviewer Profiles — Username and iTunes profile URL for each reviewer No Proxy Required — The scraper handles proxy rotation internally Custom Map Function — Transform output with custom JavaScript before saving Multiple Export Formats — JSON, CSV, Excel direct download API Integration — RESTful API for Python, Node.js, or any HTTP client Known Limitations 500 reviews per country — Apple's API returns a maximum of 500 reviews per country per app. This is an Apple platform restriction, not a scraper limitation. To maximize coverage, run extractions across multiple countries. Pricing Pay-Per-Review Pricing No subscriptions, no rentals, no minimum commitments. You pay only for the reviews you extract: Metric Price Per 1,000 reviews $0.10 Per review $0.0001 Per 100,000 reviews $10.00 Example: Extracting 500 reviews from 10 countries (5,000 reviews total) costs $0.50 . Monitoring reviews from your top 20 competitor apps monthly keeps costs well under $5.00 . Free users: Limited to 5 runs per month , each capped at 10 items . Input Parameters Field Type Description Default appIds array App IDs from the App Store URL (exclude any trailing \"id\" part). Required if using country [] country string App Store country code to fetch reviews from. Required if using appIds us startUrls array Direct App Store URLs — scraping begins immediately from these endpoints [] maxItems number Maximum number of reviews to output Infinity customMapFunction string JavaScript function to transform each review object. Ignored with a warning if it is not a usable function null outputConnector string MCP connector to deliver the results to — pick one (see Send Results to Notion, Todoist and More (MCP Connectors) ). null deliverTarget string Where the connector writes — paste the URL or ID (Notion example: https://www.notion.so/My-Posts-24f8a1b2c3d44e5f8a9b0c1d2e3f4a5b ); some services need none. null deliverMode string perPost (one record per item) or summary (one roll-up per run). perPost deliverMaxItems number Optional cap on how many records perPost delivers (ignored in summary ). null Input Examples Single App — US Store: { \"appIds\" : [ \"389801252\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } Multiple Apps — Competitive Comparison: { \"appIds\" : [ \"389801252\" , \"686449807\" , \"835599320\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } Direct URL — No App ID Needed: { \"startUrls\" : [ \"https://apps.apple.com/ca/app/tiktok/id835599320\" ] , \"maxItems\" : 500 } Multi-Country — Same App: Run separate extractions for each country to collect up to 500 reviews per locale. For example, extract US reviews first, then UK, then Canada — each run targets a different country code. Output Format and Data Fields Each extracted review is a structured JSON object containing 12 fields. Here is a sample: { \"parentId\" : \"10954854441\" , \"id\" : \"10954854441\" , \"date\" : \"2024-02-18T19:48:09-07:00\" , \"userName\" : \"@rorry59\" , \"userUrl\" : \"https://itunes.apple.com/ca/reviews/id648414842\" , \"version\" : \"33.2.1\" , \"score\" : 5 , \"title\" : \"Entertaining\" , \"text\" : \"What I like about TikTok the most is that ppl are allowed to bring their stories to a wide audience. Also some stories are very entertaining.\" , \"url\" : \"https://itunes.apple.com/ca/review?id=835599320&type=Purple%20Software\" , \"country\" : \"CA\" , \"appId\" : \"835599320\" } Complete Field Reference Field Type Description parentId string Parent review identifier (for threaded review context) id string Unique review identifier date string ISO 8601 review publication date userName string Reviewer's display name userUrl string Reviewer's iTunes profile URL version string App version the reviewer was using score number Star rating (1-5) title string Review title (headline) text string Full review body text url string Direct link to the review on iTunes country string App Store country code appId string Numeric App Store application ID Data Fields by Use Case Use Case Key Fields iOS App Sentiment Analysis text , title , score , date , country App Store Optimization (ASO) score , text , title , version , country Release Impact Tracking version , score , text , date Competitive Benchmarking appId , score , text , title , date Global Market Research country , score , text , date , appId NLP Training Data text , title , score (as label) Custom Map Function Transform each review before it's saved to the dataset. The customMapFunction parameter accepts a JavaScript function that reshapes every review object. Use this to extract specific fields, rename properties, or compute derived values. Important: The custom map function is for transformation only , not filtering. Do not use it for filtering purposes. Example: Flatten for Sentiment Analysis ( review ) => ( { app : review . appId , rating : review . score , headline : review . title , body : review . text , date : review . date , version : review . version , country : review . country , reviewer : review . userName } ) Example: Extract for Cross-Platform Comparison ( review ) => ( { platform : \"App Store\" , appId : review . appId , rating : review . score , text : review . text , title : review . title , date : review . date , country : review . country , reviewer : review . userName } ) Requirements & Error Handling The value must be a single JavaScript function that takes one review and returns the transformed review. Arrow functions and regular functions both work; async and generator functions are not supported. Limits: the function runs in an isolated sandbox. It must be synchronous and finish within about 1 second per review, and only plain JavaScript is available (no network requests, require or console ). Each review is passed in as plain JSON data. An unusable function never stops your run. The actor logs a warning, ignores the function, and saves the original, unmodified reviews instead-so you still get your data: Situation What happens Not valid JavaScript (for example, plain text pasted into the field) Rejected before the first request; original reviews are saved Valid JavaScript but not a function (for example, an object) Rejected before the first request; original reviews are saved async or generator function Rejected before the first request; original reviews are saved Returns a Promise (for example, (object) => Promise.resolve(object) ) Rejected at that point; the remaining reviews are saved unmodified Returns something other than an object (for example, a number or null ) Rejected at that point; the remaining reviews are saved unmodified Throws while transforming a review Rejected at that point; the remaining reviews are saved unmodified Takes longer than about 1 second on one review (for example, an endless loop) Rejected at that point; the remaining reviews are saved unmodified If your output does not look transformed, check the run log for a warning that starts with Your \"customMapFunction\" input was rejected: -it explains exactly what was wrong. If you do not need to transform the output, simply leave this field empty. Send Results to Notion, Todoist and More (MCP Connectors) Skip the manual exports — the App Store Reviews Scraper can deliver its results directly into the tools you already work in, through Apify MCP Connectors . This is the reverse of AI Agent Integration via MCP below: there an AI agent runs this Actor; here the Actor writes its results into your own tools. Authorize a connector (Notion, Todoist, or any service whose MCP server offers non-destructive write tools) once in Console → Settings → API & Integrations → MCP connectors . Pick it from the Send results to Notion, Todoist, … dropdown. Fill in where and how to write: Destination target — paste the URL or ID (Notion example: https://www.notion.so/My-Posts-24f8a1b2c3d44e5f8a9b0c1d2e3f4a5b ); share it with your connector first via Notion's ••• → Connections menu. For structured columns use a page URL (the Actor builds the database for you) or a database that already has columns — an empty database only receives titles. (Some services need no target.) Write mode — perPost writes one record per review; summary writes a single roll-up for the run. Max records to deliver (optional) — cap on how many records perPost delivers. Notion, structured like a spreadsheet: for a table of typed columns, point the target at a Notion page — the Actor auto-creates a database from the data, one matching, correctly-typed column per field (URL, number, date, text). Pointing at an existing database fills the columns it already has (matched by name); an empty database receives only the title, and the rest of each record goes to the row body — the connector can't add columns to an existing database without destructive access it never requests. Every review field is a flat value, so each gets its own column — score as a number, date as a date, url and userUrl as links — and everything is sortable and filterable in the grid. Fields that don't fit a column go to the row's page body, so nothing is lost. Your credentials stay yours: the Actor talks to your services exclusively through your own authorized connector and only ever uses non-destructive write tools — it cannot delete or overwrite anything you already have. Delivery is best-effort and runs after the scrape: if a connector is misconfigured or a delivery fails, your run still finishes normally with all results intact — the failure is reported in the run log, never by failing the run. If the run is about to hit its timeout, delivery stops early so the run still succeeds, and the log tells you how many records were delivered. AI Agent Integration via MCP Apify provides a hosted Model Context Protocol (MCP) server at mcp.apify.com that allows AI agents and LLM-based applications to discover and run Apify Actors as tools — including this App Store Reviews Scraper. What This Means If you're building AI agents using Claude Desktop, VS Code with MCP support, or any framework that implements the MCP specification, you can give your agent the ability to extract App Store reviews autonomously. The agent can call this scraper as a tool, receive structured JSON results, and use them in downstream analysis — all without manual intervention. How to Connect Add this scraper to your MCP client configuration: https://mcp.apify.com?tools = thewolves/appstore-reviews-scraper Or use the CLI for local development: $ npx @apify/actors-mcp-server --tools thewolves/appstore-reviews-scraper Use Cases for AI Agent Integration Automated app monitoring — An AI agent extracts new reviews after each app update, summarizes sentiment trends, and flags critical issues for the development team. Cross-platform analysis — Combine App Store reviews with Google Play reviews using the Google Play Reviews Scraper in a single agent workflow for unified iOS + Android reporting. Multi-step research pipelines — Extract reviews, classify by topic, compute satisfaction scores by version, and generate product recommendations — all in one agent session. For full setup instructions, see the Apify MCP documentation . The Wolves Scraper Pack All tools below are built and maintained by The Wolves — a pack of data scientists with over a decade of experience building high-performance scrapers and APIs. Powerful, easy to use, and priced for scale. Tool Platform Price Best For App Store Reviews Scraper Apple App Store $0.10/1K reviews iOS app intelligence (You are here) Google Play Reviews Scraper Google Play $0.10/1K reviews Android app intelligence TripAdvisor Reviews Scraper TripAdvisor $0.50/1K reviews Hospitality intelligence Trustpilot Reviews Scraper Trustpilot $0.50/1K reviews B2B/SaaS reputation analysis App Store Reviews vs. Google Play Reviews Feature App Store (This Tool) Google Play Platform iOS / macOS Android Review titles Yes (headline + body) Title field often null Parent review IDs Yes ( parentId field) No Max reviews per country 500 (Apple limitation) No hard limit Speed 100-200 reviews/second 100-200 reviews/second Country filtering country parameter country parameter Demo Mode and Free Testing Free plan users can test this App Store reviews scraper in Demo Mode. Free users can run the actor up to 5 times per month , with each run capped at a maximum of 10 items — just enough to test it out. Demo Mode is designed to validate the output format, data quality, and field coverage before committing to larger runs. Demo Mode Limitations: Maximum 5 runs per month Maximum 10 reviews per run API access not available on Free plan Full functionality requires a paid Apify plan How to Test: Run the scraper with maxItems: 10 to preview the output structure Verify that review titles, version data, and country codes are present Test with both appIds + country and startUrls input methods Confirm the customMapFunction works with your transformation logic Automated Scheduling and Monitoring App reviews appear continuously. For app publishers , game studios , and product managers , automated recurring runs ensure you capture new user feedback as it's posted. Why Schedule Review Extraction? Release monitoring — Track user sentiment after each app update by comparing reviews before and after version changes Continuous feedback loop — Feed fresh reviews into product analytics dashboards Competitor tracking — Monitor competitor iOS app reviews weekly for feature gaps and user complaints Rating trend analysis — Detect rating drops before they impact App Store ranking Agency reporting — Automated data collection for client app performance dashboards How to Set Up Scheduled Runs Open the Actor in Apify Console Configure your input parameters (appIds, country, maxItems) Click Schedule and set frequency (daily, weekly, after each release) Optionally add a webhook to push new data to your pipeline Webhook Integration Combine scheduled runs with webhooks to build fully automated review monitoring: Scheduled Run - > New Reviews Extracted - > Webhook fires - > Your system receives data Use webhooks to trigger: Slack alerts for 1-star reviews mentioning crashes or bugs Database updates with new review data Dashboard refreshes with latest sentiment metrics Jira ticket creation for critical user-reported issues Quick Start Guide For Non-Technical Users (Apify Console) Go to App Store Reviews Scraper on Apify Click Try for free Enter an App ID (e.g., 389801252 for Instagram) in the appIds field Set country (e.g., us ) and maxItems Click Start and wait for results Export App Store reviews to CSV from the Storage tab For Developers (Python API) from apify_client import ApifyClient client = ApifyClient ( \"YOUR_TOKEN\" ) run = client . actor ( \"thewolves/appstore-reviews-scraper\" ) . call ( run_input = { \"appIds\" : [ \"389801252\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } ) items = client . dataset ( run [ \"defaultDatasetId\" ] ) . list_items ( ) . items For Game Studios (Competitor Analysis) { \"appIds\" : [ \"YOUR_GAME_ID\" , \"COMPETITOR_1_ID\" , \"COMPETITOR_2_ID\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } Extract 500 reviews from each game in a single run. The appId field in the output identifies which game each review belongs to, making competitive segmentation straightforward. For Cross-Platform Analysis (iOS + Android) Run this scraper for App Store reviews, then run the Google Play Reviews Scraper for the same app on Android. Use matching customMapFunction outputs to normalize fields across plat",
+        "structuredData": [
+          {
+            "@type": "Organization",
+            "name": "Apify",
+            "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
+            "url": "https://apify.com/"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "App Store Reviews Scraper API | $0.10/1K Reviews",
+            "description": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves.",
+            "url": "https://apify.com/thewolves/appstore-reviews-scraper",
+            "applicationCategory": "BrowserApplication",
+            "offers": {
+              "@type": "Offer",
+              "description": "$0.10 / 1,000 reviews"
+            }
+          },
+          {
+            "@type": "BreadcrumbList"
+          }
+        ],
+        "tabularData": [
+          {
+            "rows": 3,
+            "columns": 3
+          },
+          {
+            "rows": 4,
+            "columns": 2
+          },
+          {
+            "rows": 10,
+            "columns": 4
+          },
+          {
+            "rows": 13,
+            "columns": 3
+          },
+          {
+            "rows": 7,
+            "columns": 2
+          }
+        ],
+        "resourceLinks": [
+          {
+            "url": "https://apify.com/partners",
+            "label": "Apify Partners"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Apify Store Actors for any job on the web"
+          },
+          {
+            "url": "https://crawlee.dev/",
+            "label": "Crawlee Web scraping and crawling library"
+          },
+          {
+            "url": "https://docs.apify.com/",
+            "label": "Documentation Full reference for the Apify platform"
+          },
+          {
+            "url": "https://docs.apify.com/academy",
+            "label": "Web scraping academy Courses for beginners and experts"
+          },
+          {
+            "url": "https://docs.apify.com/api",
+            "label": "API reference"
+          },
+          {
+            "url": "https://help.apify.com/en/",
+            "label": "Help and support Advice and answers about Apify"
+          },
+          {
+            "url": "https://apify.com/change-log",
+            "label": "Changelog See what’s new on Apify"
+          },
+          {
+            "url": "https://apify.com/success-stories",
+            "label": "Customer stories Find out how others use Apify"
+          },
+          {
+            "url": "https://apify.com/about",
+            "label": "About Apify"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Go to Apify Store"
+          },
+          {
+            "url": "https://apify.com/thewolves/appstore-reviews-scraper/api/python",
+            "label": "API"
+          },
+          {
+            "url": "https://apify.com/store/collections/mcp-connectors",
+            "label": "Apify MCP Connectors"
+          },
+          {
+            "url": "https://console.apify.com/settings/integrations",
+            "label": "Console → Settings → API & Integrations → MCP connectors"
+          },
+          {
+            "url": "https://docs.apify.com/platform/integrations/mcp",
+            "label": "Apify MCP documentation"
+          },
+          {
+            "url": "https://apify.com/pricing?fpr=yhdrb",
+            "label": "paid Apify plan"
+          },
+          {
+            "url": "https://apify.com/thewolves/google-play-reviews-scraper",
+            "label": "Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, develop"
+          },
+          {
+            "url": "https://apify.com/harshmaur/reddit-scraper",
+            "label": "Reddit Scraper - Posts, Comments, Search & Subreddits harshmaur / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles, and keyword search results - no API key, no rate limits, no l"
+          },
+          {
+            "url": "https://apify.com/trudax/reddit-scraper-lite",
+            "label": "Reddit Scraper Lite trudax / reddit-scraper-lite Pay-per-result Reddit web scraper that crawls posts, comments, communities, and users. Limit web scraping to a set number of posts or items, and extrac"
+          },
+          {
+            "url": "https://apify.com/thewolves/tripadvisor-reviews-scraper",
+            "label": "T R TripAdvisor Reviews Scraper thewolves / tripadvisor-reviews-scraper TripAdvisor reviews scraper API for hotels, restaurants, attractions and vacation rentals at $0.50 per 1,000 reviews. Extract st"
+          },
+          {
+            "url": "https://apify.com/theagents/trustpilot-reviews",
+            "label": "Fast Trustpilot Reviews Scraper API | TrustScores & Reviews theagents / trustpilot-reviews Lightning-fast Trustpilot Reviews Scraper that extracts 100-200 reviews per second at just $0.50 per 1K revie"
+          },
+          {
+            "url": "https://apify.com/store",
+            "label": "Apify Store"
+          },
+          {
+            "url": "https://docs.apify.com/api",
+            "label": "API reference"
+          },
+          {
+            "url": "https://apify.com/partners/actor-developers",
+            "label": "Get paid on Apify"
+          },
+          {
+            "url": "https://apify.com/partners",
+            "label": "Apify Partners"
+          },
+          {
+            "url": "https://apify.com/api",
+            "label": "APIs"
+          },
+          {
+            "url": "https://blog.apify.com/what-is-web-scraping/",
+            "label": "What is web scraping?"
+          },
+          {
+            "url": "https://blog.apify.com/best-web-scraping-tools/",
+            "label": "Best web scraping tools"
+          },
+          {
+            "url": "https://blog.apify.com/what-are-the-best-python-web-scraping-libraries/",
+            "label": "Python web scraping libraries"
+          },
+          {
+            "url": "https://apify.com/about",
+            "label": "About Apify"
+          }
+        ]
+      },
+      "recordDraft": {
+        "id": "ea0267d7c8f21c3b8d40042a19642ebc42b1c01d3889aac5c8ec64474da4bf33",
+        "name": "App Store Reviews Scraper API",
+        "kind": "BrowserApplication",
+        "url": "https://apify.com/thewolves/appstore-reviews-scraper",
+        "linkCheckedAt": "2026-12-16",
+        "linkCheckStatus": "ok",
+        "desc": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves. Apple API Limitation: Maximum 500 reviews per country per app."
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
