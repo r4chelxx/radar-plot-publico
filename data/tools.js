@@ -1,23 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
-  "id": "2ec68ab969392645c2d480b8f12779cb21bf0032f1b87355991ebbc4ac67e406",
-  "name": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-  "kind": "mapeamento e cartografia",
-  "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-  "linkCheckedAt": "2026-12-16",
+  "id": "datasette-lite",
+  "name": "Datasette Lite",
+  "kind": "Exploração de dados no navegador",
+  "url": "https://lite.datasette.io/",
+  "linkCheckedAt": "2026-12-17",
   "linkCheckStatus": "ok",
-  "desc": "Datasette Lite é a minha porta do aplicativo Datasette Python para rodar diretamente no navegador usando WebAssembly e Pyode. Eu liberei uma reescrita completa de Datasette Lite usando serviço .."
-}, 
-{
-  "id": "auto-d0f473809a9ab4b1",
-  "name": "Singapore is turning to AI to care for its rapidly aging population",
-  "kind": "software para análise de dados",
-  "url": "https://restofworld.org/2025/singapore-ai-eldercare-tools/",
-  "linkCheckedAt": "2026-12-16",
-  "linkCheckStatus": "ok",
-  "desc": "Singapura está se voltando para IA, incluindo ferramentas de biomarcador de voz, para detectar depressão e enfrentar desafios de cuidados de idosos à medida que sua população envelhece."
-}, 
+  "desc": "Versão do Datasette que roda no navegador com Python em WebAssembly. Permite explorar arquivos SQLite, CSV e JSON e executar consultas SQL sem instalar um servidor. O carregamento inicial pode demorar e arquivos externos precisam permitir acesso pelo navegador.",
+  "discoveryUrl": "https://simonwillison.net/2026/Nov/17/datasette-lite/"
+},
 {
   "id": "517923e1b18996b46bd26e5067abad9b5916c5205e677a0a0f54eb54538c880d",
   "name": "Percentage Change Calculator",

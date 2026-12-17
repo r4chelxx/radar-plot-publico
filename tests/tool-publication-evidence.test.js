@@ -39,6 +39,12 @@ test('article structured data is recognized on an otherwise generic URL', () => 
   ), true);
 });
 
+test('dated reporting about a product or several AI products is not the product itself',()=>{
+ assert.equal(isEditorialPage({name:'Running Datasette in the browser',url:'https://simonwillison.net/2026/Nov/17/datasette-lite/'},{}),true);
+ assert.equal(isEditorialPage({name:'Singapore is turning to AI',url:'https://restofworld.org/2025/singapore-ai-eldercare-tools/'},{}),true);
+ assert.equal(isEditorialPage({name:'Datasette Lite',url:'https://lite.datasette.io/'},{}),false);
+});
+
 test('a Datawrapper email edition is editorial content, even when it discusses data tools',()=>{
  assert.equal(isEditorialPage({name:'Weekly Chart 465: AI is watching you',url:'https://email.datawrapper.de/r7a1k9i9k8/123/txt/',kind:'plataforma de análise de dados'},{}),true);
 });

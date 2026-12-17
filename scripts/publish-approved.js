@@ -220,18 +220,14 @@ const expired=new Set(D.opportunities.filter(record=>record.status==='aberta'&&
  record.deadline<(/23h59 do Pacífico/i.test(record.deadlineStatus)?pacificToday:today)).map(record=>record.id));
 const archived=expired.size, archivedIds=new Set(expired);
 if(archived){
- const file=spec.opportunities.path;
- const updated=fs.readFileSync(file,'utf8').replace(/^([ \t]*)\{[ \t]*\r?\n[\s\S]*?^\1\}(?=,|\s*\])/gm,block=>{
-  const property=/^([ \t]*)"id":\s*"([^"]+)"/m.exec(block);
-  if(!property||!expired.has(property[2]))return block;
-  const [ ,indent,id]=property;
-  const statusLine=new RegExp('^('+indent+'"status":\\s*)"aberta"','m');
-  const closed=block.replace(statusLine,'$1"encerrada"');
-  if(closed!==block)expired.delete(id);
-  return closed;
- });
+ // Work on parsed records: the catalog mixes indentation styles, so matching
+ // entire objects by their whitespace can leave valid deadlines unarchived.
+ for(const record of D.opportunities)if(expired.has(record.id)){
+  record.status='encerrada';
+  expired.delete(record.id);
+ }
  if(expired.size)throw Error('Could not archive expired opportunities: '+[...expired].join(', '));
- fs.writeFileSync(file,updated);
+ fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
 }
 function prepend(path,variable,records){
  if(!records.length)return;

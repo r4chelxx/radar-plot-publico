@@ -13,6 +13,8 @@ function isEditorialPage(record, proof = {}) {
   try {
     const parsed = new URL(url);
     const path = decodeURIComponent(parsed.pathname);
+    if (/^(?:www\.)?simonwillison\.net$/i.test(parsed.hostname) && /^\/20\d{2}\/[A-Za-z]+\/\d{1,2}\//.test(path)) return true;
+    if (/^(?:www\.)?restofworld\.org$/i.test(parsed.hostname) && /^\/20\d{2}\//.test(path)) return true;
     if (/^(?:email\.)?datawrapper\.de$/i.test(parsed.hostname) && /^\/r\/[^/]+\//.test(path)) return true;
     if (/^(?:www\.)?cyberscoop\.com$/i.test(parsed.hostname) && /^\/[^/]+\/?$/.test(path)) return true;
     const bookEvidence = [record?.name, record?.desc, proof?.evidence].join(' ');

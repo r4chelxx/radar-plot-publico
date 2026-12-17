@@ -44,8 +44,9 @@ try{
  const expiry=JSON.parse(run('publish-approved.js',input));
  assert.equal(expiry.archived,1);
  assert.equal(expiry.published,0);
- assert.match(fs.readFileSync(opportunityFile,'utf8'),/^  "status": "encerrada"/m);
- assert.match(fs.readFileSync(opportunityFile,'utf8'),/^      "status": "aberta"/m);
+ const archivedRecords=JSON.parse(fs.readFileSync(opportunityFile,'utf8').split('window.RADAR_PARTS.opportunities=')[1].replace(/;\s*$/,''));
+ assert.equal(archivedRecords[0].status,'encerrada');
+ assert.equal(archivedRecords[0].verificationHistory[0].status,'aberta');
  assert.equal(JSON.parse(run('publish-approved.js',input)).archived,0);
  const genericCall={id:'generic-how-to',title:'How To Apply',org:'The Pulitzer Center',summary:'The Pulitzer Center provides grants to cover reporting costs. Grants are open to journalists worldwide.',type:'Grant',scope:'Open to journalists worldwide.',deadlineStatus:'Rolling deadline confirmed on the official source.',eligibility:'parcial',status:'aberta',rules:'https://pulitzer.example/how-to-apply'};
  const genericCallReview={decision:'approved',reviewedBy:'editorial reviewer',reviewedAt:'2026-10-23',officialUrl:genericCall.rules,evidence:'The official page provides general grant application instructions for journalists.'};
