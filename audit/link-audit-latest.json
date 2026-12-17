@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-17T17:20:59.940Z",
+  "checkedAt": "2026-12-17T17:28:37.248Z",
   "policy": "404/410 and ArcGIS application errors within HTTP 200 become broken only after appearing as suspect or broken in the previous audit. Bot blocks, network failures and 5xx responses remain inconclusive; streak and persistent fields expose recurring access failures without falsely deleting valid catalog records.",
   "counts": {
-    "ok": 1792,
+    "ok": 1827,
     "blocked": 90,
-    "network": 177,
-    "server": 6,
-    "persistentInconclusive": 224
+    "network": 144,
+    "server": 4,
+    "persistentInconclusive": 223
   },
   "diagnostics": {
     "persistentInconclusive": [
@@ -205,7 +205,7 @@
         "url": "https://www.atlasbrasil.org.br",
         "class": "network",
         "streak": 53,
-        "networkCode": "CERT_HAS_EXPIRED",
+        "networkCode": "UND_ERR_CONNECT_TIMEOUT",
         "status": null
       },
       {
@@ -367,7 +367,7 @@
         "url": "https://www2.sefaz.salvador.ba.gov.br/servico/geo-negocios",
         "class": "network",
         "streak": 62,
-        "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+        "networkCode": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
         "status": null
       },
       {
@@ -700,7 +700,7 @@
         "url": "https://timelinestoryteller.com/",
         "class": "network",
         "streak": 34,
-        "networkCode": "EAI_AGAIN",
+        "networkCode": "UND_ERR_CONNECT_TIMEOUT",
         "status": null
       },
       {
@@ -1898,15 +1898,6 @@
         "class": "network",
         "streak": 30,
         "networkCode": "ECONNREFUSED",
-        "status": null
-      },
-      {
-        "type": "dataset",
-        "id": "rais",
-        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais",
-        "class": "network",
-        "streak": 3,
-        "networkCode": "ETIMEDOUT",
         "status": null
       },
       {
@@ -4687,19 +4678,6 @@
       },
       {
         "type": "dataset",
-        "id": "rais",
-        "urls": [
-          "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/estatisticas-trabalho/rais"
-        ],
-        "classes": {
-          "network": 1
-        },
-        "statuses": [
-          null
-        ]
-      },
-      {
-        "type": "dataset",
         "id": "guaraci-educacao-saude-sig-residencia-medica",
         "urls": [
           "https://apidadosabertos.saude.gov.br/educacao-saude/sig-residencia-medica"
@@ -4850,7 +4828,7 @@
     },
     "persistentByType": {
       "opportunity": 24,
-      "dataset": 160,
+      "dataset": 159,
       "source": 13,
       "tool": 27
     },
@@ -4861,21 +4839,21 @@
         "network": 1
       },
       "dataset": {
-        "ok": 1099,
-        "network": 173,
+        "ok": 1136,
         "blocked": 27,
-        "server": 5
+        "network": 138,
+        "server": 3
       },
       "source": {
-        "ok": 119,
-        "network": 2,
+        "ok": 118,
+        "network": 3,
         "blocked": 12
       },
       "tool": {
-        "ok": 382,
+        "ok": 381,
         "blocked": 27,
         "server": 1,
-        "network": 1
+        "network": 2
       }
     }
   },
@@ -5205,7 +5183,6 @@
       "finalUrl": "https://ac.cfi.fr/en/ads/call-for-proposals-agile-community-journalism-projects/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 10,
@@ -8466,15 +8443,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/LAO/indicator/5.1.8_LAO.TOTA.AID.UNICEF?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 8,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9452,13 +9427,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.ipeadata.gov.br/api",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -9750,8 +9728,10 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "CERT_HAS_EXPIRED",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
       "streak": 53,
@@ -9993,13 +9973,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.camara.leg.br/cota-parlamentar",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 16,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -10506,16 +10489,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://geocuritiba.ippuc.org.br/mapacadastral/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 4,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -10590,13 +10570,16 @@
           "field": "docs"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.ipea.gov.br/acessooportunidades/mapa/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 6,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11464,15 +11447,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://prefeitura.pbh.gov.br/transparencia/mais-transparencia/obras-publicas",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 4,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -11767,6 +11748,7 @@
       "finalUrl": "https://www.ana.gov.br/sar/",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 16,
@@ -12946,16 +12928,13 @@
           "field": "discoveryUrl"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://globalenergymonitor.org/projects/global-wind-power-tracker",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 13,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14273,13 +14252,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://dadosabertos.camara.leg.br/swagger/api.html",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 16,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14349,16 +14331,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://transparencia.salvador.ba.gov.br/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 16,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14374,16 +14353,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://sistemas.educacao.salvador.ba.gov.br/relatorios/inicio",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 5,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14403,10 +14379,8 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "networkCode": "UNABLE_TO_VERIFY_LEAF_SIGNATURE",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
       "streak": 62,
@@ -14457,7 +14431,7 @@
       "error": "TypeError:fetch failed",
       "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        "AbortError:This operation was aborted",
+        "TypeError:fetch failed",
         "TypeError:fetch failed",
         "TypeError:fetch failed"
       ],
@@ -14503,16 +14477,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://www.ba.gov.br/ssp/publicacoes",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 5,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14528,16 +14499,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://dadosabertos.aneel.gov.br/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 5,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14553,16 +14521,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://dados.ons.org.br/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 1,
+      "streak": 5,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -14578,17 +14543,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://dados.gov.br/",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -14604,17 +14565,13 @@
           "field": "docs"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
+      "status": 200,
+      "finalUrl": "https://wiki.datasus.gov.br/cnes/index.php/Portal_CNES",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -14634,7 +14591,6 @@
       "finalUrl": "https://basedosdados.org/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 5,
@@ -14736,7 +14692,6 @@
       "class": "ok",
       "attempts": [
         "AbortError:This operation was aborted",
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -14759,8 +14714,6 @@
       "finalUrl": "https://siconfi.tesouro.gov.br/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -14809,7 +14762,6 @@
       "finalUrl": "https://sigeduc.educacao.ba.gov.br/sigeduc/public/transparencia/pages/consulta/relatorio_escolas/relEscolasEtapaModalidadeAnalitico.jsf",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 5,
@@ -14855,7 +14807,6 @@
       "finalUrl": "https://dadosabertos.tse.jus.br/",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 5,
@@ -14880,7 +14831,6 @@
       "error": "TypeError:fetch failed",
       "networkCode": "CERT_HAS_EXPIRED",
       "attempts": [
-        "AbortError:This operation was aborted",
         "TypeError:fetch failed"
       ],
       "streak": 62,
@@ -16740,13 +16690,15 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://radionovelo.com.br/",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "AbortError:This operation was aborted"
       ],
-      "streak": 4,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -21759,7 +21711,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcGUEo1vgVaa5EF7_11CfUJW3vY-i-5kjzpaVvroqbks4yz-zGry5aUh2PYE7E2iGaeogreCWwUBmlzDyC7C1l8eDMH5-aLaMQtFpq81Hp5KpfriPVh5uFpAEjNPOKJvDhFQHY-5AFEc12GUJLxyuLcDX2VHNP3vYAG3Z74y_W5dHYT3FEAo9QoB98ulIYWLRPfFkIPt&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-2046357541:1797527251662810",
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://uc.appengine.google.com/_ah/conflogin?state%3D~AJKiYcGb88BtLHutuzO_CU7byfXJsK4dpetu8mxZGmaxMxKN6oypl2GWiprfY-CFgow6EesZ8RBeN01T9FPClxnL3JIvfLsnKejbNsCiZfFCOJNzjhyhSC4_QcsbRB_fuFEv3jDwfTbzizA5rhpnKqhoAeV2MEY7Fi1Thi27x46PiIuK7PMUEGwucxPJIn2xXWRdigOLdmIe&passive=true&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1392242682:1797528184054153",
       "class": "ok",
       "attempts": [
         200
@@ -22378,7 +22330,7 @@
       "finalUrl": null,
       "class": "network",
       "error": "TypeError:fetch failed",
-      "networkCode": "EAI_AGAIN",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
         "AbortError:This operation was aborted",
         "TypeError:fetch failed",
@@ -23281,6 +23233,7 @@
       "finalUrl": "https://www.generonumero.media/dados-abertos/",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 10,
@@ -24984,13 +24937,16 @@
           "field": "url"
         }
       ],
-      "status": 200,
-      "finalUrl": "https://www.camara.leg.br/busca-portal/proposicoes/pesquisa-simplificada",
-      "class": "ok",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "TypeError:fetch failed",
+      "networkCode": "UND_ERR_CONNECT_TIMEOUT",
       "attempts": [
-        200
+        "AbortError:This operation was aborted",
+        "TypeError:fetch failed"
       ],
-      "streak": 16,
+      "streak": 1,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -25746,7 +25702,6 @@
       "finalUrl": "https://dados.pb.gov.br/about",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 7,
@@ -28219,7 +28174,6 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/adequacao-da-formacao-docente",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 7,
@@ -29845,7 +29799,6 @@
       "finalUrl": "https://api.worldbank.org/v2/country/ETH/indicator/5.1.9_ETH.TOTA.AID.ITA?source=34&format=json",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 9,
@@ -29988,6 +29941,7 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/nivel-socioeconomico",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 16,
@@ -31150,7 +31104,6 @@
       "finalUrl": "https://api.worldbank.org/v2/country/TJK/indicator/5.1.9_TJK.TOTA.AID.WFP?source=34&format=json",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 10,
@@ -31298,7 +31251,6 @@
       "finalUrl": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/indicadores-educacionais/esforco-docente",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 5,
@@ -32099,15 +32051,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/GNB/indicator/5.1.8_GNB.TOTA.AID.JAP?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 10,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -32832,15 +32782,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.8_MWI.TOTA.AID.UNICEF?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 10,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -33508,15 +33456,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_ALB.BAS.AID.WB?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 6,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -34094,15 +34040,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_AFG.BAS.AID.CIDA?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 10,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -34664,15 +34608,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/MWI/indicator/5.1.4_MWI.TOTA.AID.GIZ?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 11,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -35192,15 +35134,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.1.90usd?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 11,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -35301,6 +35241,7 @@
       "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/microdados-rais-e-caged",
       "class": "ok",
       "attempts": [
+        "TypeError:fetch failed",
         200
       ],
       "streak": 5,
@@ -35686,15 +35627,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.PSev.1.90usd?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 11,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -36149,15 +36088,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.2.5usd?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 11,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -36573,15 +36510,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/SLE/indicator/5.1.8_SLE.TOTA.AID.WFP?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -36997,15 +36932,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/5.1.AMeanIncGr.B40?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37345,15 +37278,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/RWA/indicator/5.1.4_RWA.TOTA.AID.USAID?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37666,15 +37597,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.2_NER.TOTA.AID.BEL?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -37975,15 +37904,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/DJI/indicator/5.1.5_DJI.TOTA.AID.ISDB?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38076,7 +38003,7 @@
         }
       ],
       "status": 200,
-      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=X-KhaQvtofgTvX9_",
+      "finalUrl": "https://dd-publico.serpro.gov.br/extensions/painel/ObrasgovbrIntervencao.html?qlikTicket=enukE5dmqr4uIXn5",
       "class": "ok",
       "attempts": [
         200
@@ -38284,15 +38211,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/SEN/indicator/5.1.4_SEN.TOTA.AID.IT?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38384,17 +38309,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/prf/pt-br/acesso-a-informacao/dados-abertos/dados-abertos-da-prf",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -38597,15 +38518,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.4_ZMB.TOTA.AID.JPN?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38891,15 +38810,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/MOZ/indicator/5.1.3_MOZ.TOTA.AID.DFID?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -38968,7 +38885,6 @@
       "finalUrl": "https://www.gov.br/senappen/pt-br/servicos/sisdepen/bases-de-dados/2025/19o-ciclo-base-de-dados-2025-2-semestre.csv/@@download/file",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 5,
@@ -39164,15 +39080,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/CMR/indicator/5.1.4_CMR.TOTA.AID.JICA?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -39414,12 +39328,13 @@
           "field": "docs"
         }
       ],
-      "status": 500,
-      "finalUrl": "https://data.worldbank.org/indicator/5.1.6_NER.TOTA.AID.WFP",
-      "class": "server",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
-        500,
-        500
+        502,
+        "AbortError:This operation was aborted"
       ],
       "streak": 1,
       "persistent": false,
@@ -39437,15 +39352,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/NER/indicator/5.1.6_NER.TOTA.AID.WFP?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -39709,15 +39622,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/CMR/indicator/5.1.6_CMR.TOTA.AID.UNICEF?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -39976,15 +39887,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/ZMB/indicator/5.1.5_ZMB.TOTA.AID.ZMB?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40258,15 +40167,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/RWA/indicator/5.1.5_RWA.TOTA.AID.WB?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40504,15 +40411,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1_ACCESS.ELECTRICITY.TOT?source=35&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -40755,15 +40660,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Mid10to50?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41006,15 +40909,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.HCount.Vul4to10?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41267,15 +41168,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.1.PGap.1.90usd?source=37&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -41522,7 +41421,6 @@
       "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_MRT.TOTA.AID.WFP?source=34&format=json",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 12,
@@ -42266,15 +42164,13 @@
           "field": "api"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "AbortError:This operation was aborted",
+      "status": 200,
+      "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/5.2.1_ETH.BAS.AID.ADB?source=34&format=json",
+      "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted"
+        200
       ],
-      "streak": 1,
+      "streak": 12,
       "persistent": false,
       "previousClass": "ok"
     },
@@ -43054,7 +42950,6 @@
       "finalUrl": "https://api.worldbank.org/v2/country/all/indicator/1.0.PGap.Poor4uds?source=37&format=json",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 12,
@@ -44381,8 +44276,6 @@
       "finalUrl": "https://data.worldbank.org/indicator/1.0.PSev.1.90usd",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        502,
         200
       ],
       "streak": 1,
@@ -44496,7 +44389,6 @@
       "finalUrl": "https://www.gov.br/acessoainformacao/pt-br/falabr/visao-geral/busca-de-pedidos-e-respostas-download-de-dados",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 8,
@@ -44578,15 +44470,16 @@
           "field": "docs"
         }
       ],
-      "status": 500,
-      "finalUrl": "https://data.worldbank.org/indicator/5.1.16_ETH.TOTA.AID.USAID",
-      "class": "server",
+      "status": null,
+      "finalUrl": null,
+      "class": "network",
+      "error": "AbortError:This operation was aborted",
       "attempts": [
         "AbortError:This operation was aborted",
         500,
-        500
+        "AbortError:This operation was aborted"
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "server"
     },
@@ -44870,7 +44763,6 @@
       "finalUrl": "https://www.gov.br/pncp/pt-br",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 12,
@@ -45054,7 +44946,6 @@
       "finalUrl": "https://www.gov.br/ana/pt-br/assuntos/regulacao-e-fiscalizacao/cadastro-nacional-de-usuarios-recursos-hidricos-cnarh",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 12,
@@ -45353,18 +45244,14 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais/rais-2025/rais-2025",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 3,
-      "persistent": true,
+      "streak": 1,
+      "persistent": false,
       "previousClass": "network"
     },
     {
@@ -45508,17 +45395,14 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged/2026/outubro/pagina-inicial",
+      "class": "ok",
       "attempts": [
         "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -45667,7 +45551,6 @@
       "finalUrl": "https://www.gov.br/aneel/pt-br",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -46121,7 +46004,6 @@
       "finalUrl": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -46424,7 +46306,6 @@
       "finalUrl": "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/dados-abertos/cadastros",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -46587,17 +46468,13 @@
           "field": "url"
         }
       ],
-      "status": null,
-      "finalUrl": null,
-      "class": "network",
-      "error": "TypeError:fetch failed",
-      "networkCode": "ETIMEDOUT",
+      "status": 200,
+      "finalUrl": "https://www.gov.br/fnde/pt-br/acesso-a-informacao/dados-abertos",
+      "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
-        "TypeError:fetch failed",
-        "TypeError:fetch failed"
+        200
       ],
-      "streak": 2,
+      "streak": 1,
       "persistent": false,
       "previousClass": "network"
     },
@@ -46746,7 +46623,6 @@
       "finalUrl": "https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos/dados-abertos",
       "class": "ok",
       "attempts": [
-        "TypeError:fetch failed",
         200
       ],
       "streak": 1,
@@ -51090,8 +50966,6 @@
       "finalUrl": "https://data.worldbank.org/indicator/5.1.3_GIN.TOTA.AID.ADPP.WB",
       "class": "ok",
       "attempts": [
-        "AbortError:This operation was aborted",
-        "AbortError:This operation was aborted",
         200
       ],
       "streak": 1,
