@@ -1,31 +1,102 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T17:16:24.162Z",
-  "sourceQueueUpdatedAt": "2026-12-17T17:15:24.588Z",
+  "generatedAt": "2026-12-17T19:58:35.532Z",
+  "sourceQueueUpdatedAt": "2026-12-17T19:57:39.861Z",
   "policy": "Evidence-complete drafts only; the separate deterministic evidence gate must independently approve before publication.",
   "summary": {
-    "eligibleForDrafting": 20,
-    "drafts": 20,
+    "eligibleForDrafting": 18,
+    "drafts": 18,
     "byCategory": {
       "opportunities": 13,
       "datasets": 1,
-      "tools": 6
+      "tools": 4
     },
     "publicationReady": 0,
     "draftsWithMissingFields": {
-      "opportunities": 4,
+      "opportunities": 5,
       "datasets": 0,
       "tools": 0
     },
     "missingFieldCounts": {
       "opportunities": {
-        "org": 4
+        "org": 5
       },
       "datasets": {},
       "tools": {}
     }
   },
   "drafts": [
+    {
+      "schemaVersion": 1,
+      "id": "9bd8ddc7e54f671a719f88ecf05587513be9dd0497ed1c9a4fe6826af1349dc1",
+      "category": "tools",
+      "status": "draft_only",
+      "publicationReady": false,
+      "source": {
+        "url": "https://www.lighthousereports.com/",
+        "discoveryUrl": "https://lighthousereports.com/",
+        "discoveryProviders": [
+          "Data Visualization Society"
+        ],
+        "pageTitle": "Lighthouse Reports - Pioneering Collaborative Journalism",
+        "checkedAt": "2026-12-17T19:57:39.861Z",
+        "httpStatus": 200,
+        "contentType": "text/html; charset=UTF-8"
+      },
+      "evidence": {
+        "checks": {
+          "productSignal": true,
+          "function": true,
+          "access": true,
+          "license": false,
+          "licenseStatus": "not stated in captured source"
+        },
+        "sourceExcerpt": "Lighthouse Reports - Pioneering Collaborative Journalism Radioactive Neighbours Exclusive documents reveal illegal radiation levels around key cobalt mines in DR Congo, some reaching current Chernobyl. Contaminated communities demand answers Published with Investigations 15.12.2026 Forest Fraud: The Conflict Tin Corridor Satellite imagery analysis, supply chain tracking, and inside sources reveal how conflict tin from southern Myanmar is cutting into the country’s protected forests to feed the global data centre building boom. Published with 14.12.2026 Hidden Exploits US cybersecurity firm Kryptos Logic provided the code which powered Intellexa’s Predator spyware. It fuelled a global hacking spree. Published with 07.12.2026 The Hyperscale Hockey Stick First analysis of data centre carbon emissions under EU scheme offers discrete window into growth that outpaces aviation, runs counter to all other industries Published with 23.11.2026 Google’s Palestine Blindspot Untold story of doomed bid to make Google Maps work for the West Bank, reveals how tech giant serves illegal settlers ahead of Palestinians Published with 12.11.2026 The Poison Pipeline Even when governments ban dangerous pesticides, a fractured regulatory landscape and criminal networks keep them flowing. Published with 14.10.2026 Silence Over Syria’s Stolen Children SOS Children’s Villages was used by the Assad regime to hide children and extort their parents. Years on, the troubled global charity has failed to release an investigation into its role or compensate Syrian families. Published with Explore Investigations Methodologies 15.12.2026 How we mapped the plunder of Southeast Asia’s protected forests and identified the commodities that replaced them 07.12.2026 How we used carbon trading data to track down data centres’ emissions in the EU 30.09.2026 How we measured the impact of movement restrictions in the West Bank 30.09.2026 Why we made a legal filing to the Aarhus Convention Compliance Committee Explore Methodologies Backlight Podcast: Backlight 26.11.2026 How to collaborate with scientists Journalism runs on deadlines. Science runs on peer review. So what happens when reporters and academics work the same story? Podcast: Backlight 30.10.2026 Journalism Q&A episode; pitching stories, career advice, fellowships, funding & more You sent the questions. We answer them. Podcast: Backlight 25.09.2026 Do you need to go to journalism school? Part 2 (Teacher Edition) Last month we asked two early career journalists how they got in the field. This month we take the conversation to the other side of the classroom. Podcast: Backlight 28.08.2026 Do you need to go to journalism school? Does Journalism school still matter? Podcast: Backlight 21.07.2026 Reclaiming the migration narrative When migration is talked about in the language of fear and crisis, how do journalists tell the true human story? Podcast: Backlight 15.06.2026 Lessons from Local News From the UK to India and the Brazilian Amazon, we spoke with journalists who are making it work. Explore Backlight Work with us Lighthouse offers the opportunity to work on a fascinating range of investigations in partnership with some of the biggest media brands in Europe. We are committed to a diverse and inclusive working environment and encourage applications from under-represented groups. Job Openings",
+        "structuredData": [
+          {
+            "@type": "WebPage",
+            "name": "Lighthouse Reports - Pioneering Collaborative Journalism",
+            "description": "We work with leading media to deliver deeply reported, public interest journalism on migration, conflict and corruption. We do this by building newsrooms around topics and channeling editors, tools and resources to working journalists with the results reaching the public on existing platforms.",
+            "url": "https://www.lighthousereports.com/",
+            "datePublished": "2021-03-08T20:38:05+00:00",
+            "dateModified": "2025-07-30T13:25:00+00:00"
+          },
+          {
+            "@type": "ImageObject",
+            "url": "https://i0.wp.com/www.lighthousereports.com/wp-content/uploads/2023/04/LR_Cover_Illustration.png?fit=1834%2C857&ssl=1",
+            "contentUrl": "https://i0.wp.com/www.lighthousereports.com/wp-content/uploads/2023/04/LR_Cover_Illustration.png?fit=1834%2C857&ssl=1"
+          },
+          {
+            "@type": "BreadcrumbList"
+          },
+          {
+            "@type": "WebSite",
+            "name": "Lighthouse Reports",
+            "description": "Pioneering  Collaborative Journalism",
+            "url": "https://www.lighthousereports.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Lighthouse Reports",
+            "url": "https://www.lighthousereports.com/"
+          }
+        ],
+        "tabularData": [],
+        "resourceLinks": []
+      },
+      "recordDraft": {
+        "id": "9bd8ddc7e54f671a719f88ecf05587513be9dd0497ed1c9a4fe6826af1349dc1",
+        "name": "Lighthouse Reports",
+        "kind": "Pioneering Collaborative Journalism",
+        "url": "https://www.lighthousereports.com/",
+        "linkCheckedAt": "2026-12-17",
+        "linkCheckStatus": "ok",
+        "desc": "We work with leading media to deliver deeply reported, public interest journalism on migration, conflict and corruption. We do this by building newsrooms around topics and channeling editors, tools and resources to working journalists with the results reaching the public on existing platforms. Published with Explore Investigations Methodologies 15.12.2026 How we mapped the plunder of Southeast Asia’s protected forests and identified the commodities that replaced them 07.12.2026 How we used carbon trading data to track down data centres’ emissions in the EU 30.09.2026 How we measured the impact of movement restrictions in the West Bank 30.09.2026 Why we made a legal filing to the Aarhus Convention Compliance Committee Explore Methodologies Backlight Podcast: Backlight 26.11.2026 How to collaborate with scientists Journalism runs on deadlines."
+      },
+      "missingFields": [],
+      "reviewDecision": "evidence_complete_for_record_draft",
+      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
+    },
     {
       "schemaVersion": 1,
       "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
@@ -271,7 +342,7 @@
           "Targeted public web search — Opportunities For Africans"
         ],
         "pageTitle": "The Global Investigative Journalism Conference Fellowship 2027 for Journalists from the Global South (Fully Funded to Rotterdam, The Netherlands) | Opportunities For Africans",
-        "checkedAt": "2026-12-17T17:14:33.831Z",
+        "checkedAt": "2026-12-17T19:57:33.771Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -390,7 +461,7 @@
           "Targeted public web search"
         ],
         "pageTitle": "Knight Science Journalism Academic-Year Fellowship - Knight Science Journalism @MIT",
-        "checkedAt": "2026-12-16T08:58:57.920Z",
+        "checkedAt": "2026-12-17T19:57:39.861Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -469,7 +540,7 @@
           "Targeted public web search — YOP L-FRII"
         ],
         "pageTitle": "Application process",
-        "checkedAt": "2026-12-17T17:14:39.885Z",
+        "checkedAt": "2026-12-17T17:17:51.481Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
@@ -854,395 +925,55 @@
     },
     {
       "schemaVersion": 1,
-      "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
-      "category": "tools",
+      "id": "978918dfce0e554d194cf3cbebacb4f22fbfb9715d7a037894ab45e833689f0c",
+      "category": "opportunities",
       "status": "draft_only",
       "publicationReady": false,
       "source": {
-        "url": "https://apify.com/automation-lab/google-play-scraper",
+        "url": "https://www.worldpressphoto.org/contest/2027",
+        "discoveryUrl": "https://opportunitydesk.org/2026/12/10/world-press-photo-contest-2027",
         "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
+          "Opportunity Desk"
         ],
-        "pageTitle": "Google Play Store Scraper",
-        "checkedAt": "2026-12-17T00:59:13.340Z",
+        "pageTitle": "2027 Contest | World Press Photo",
+        "checkedAt": "2026-12-17T17:17:51.971Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=utf-8"
       },
       "evidence": {
         "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
+          "callSignal": true,
+          "deadline": "2027-01-13",
+          "eligibility": true,
+          "rolling": false
         },
-        "sourceExcerpt": "Google Play Store Scraper: Apps, Ratings & Reviews · Apify Google Play Store Scraper Pricing from $0.56 / 1,000 app details Try for free Go to Apify Store Google Play Store Scraper automation-lab/google-play-scraper Try for free Copy setup for AI Copied Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ fields per app. No API key. Pricing from $0.56 / 1,000 app details Rating 5.0 ( 3 ) Developer Automation Lab Maintained by Community Actor stats 0 Bookmarked 2.1K Total users 363 Monthly active users 0.14 hours Issues response 6 days ago Last modified Categories E-commerce Developer tools Features Limited permissions Multi-tenant Server interface Share README Input Output Pricing Server API Reviews Issues Changelog Tasks 3 Scrape Google Play Store at scale: search apps by keyword, pull ranked Top Charts, get full Android app details, export up to 100,000 reviews per app, and find similar apps and developer portfolios. No API key or login required. What does Google Play Scraper do? Google Play Scraper extracts structured data from Google Play in six modes: 🔍 Search — Find apps by keyword with their search position ( searchRank ) and full app details on every row, for ASO and keyword research. Google Play shows at most 30 apps per search term. 📈 Top Charts — Discover ranked Top Free, Top Paid, or Top Grossing apps by category and locale, with full app metadata. Google Play lists at most 200 apps per chart. 📱 Details — Get full app information for package IDs or Google Play URLs: 47+ fields including installs, ratings histogram, screenshots, developer contact info, changelog, and more. ⭐ Reviews — Export up to 100,000 reviews per app with star ratings, text, dates, developer replies, thumbs-up counts, and app version. Filter by star rating, keyword, app version or device, or collect only reviews since a date. 🧭 Similar apps — Get the apps Google Play lists as similar to a given app, with full details, to map competitors. 👤 Developer apps — Get all apps from a developer, with full details and contact data. Results are flat JSON ready for analysis, monitoring, or your own systems. Who is it for? Mobile app developers and indie developers Monitor competitor app ratings and review sentiment to identify gaps in their UX Track recent changes in competitor changelogs to anticipate feature launches Compare install ranges and ratings to benchmark your app in the category Market researchers and analysts Analyze app category trends and market saturation across multiple countries Build datasets of app ecosystems for academic or industry research Track developer portfolios and multi-app strategies from company data Product managers and ASO specialists Study top-ranking apps in your target keyword to understand what drives downloads Collect user reviews from competitors to identify unmet needs and feature requests Monitor your own app's reviews across regions for proactive customer support Investors and due-diligence teams Evaluate mobile app market positioning before investing or acquiring Track install growth over time by comparing scraped snapshots Extract developer contact info (email, website, legal entity name) for outreach Why use Google Play Scraper? ✅ No API key required — scrapes public Play Store pages directly, no Google credentials needed ✅ Six modes in one tool — search, Top Charts, details, reviews, similar apps, and developer apps without switching actors ✅ 47+ fields per app in every app mode — search results include installs, developer email and rating histogram, with no second step ✅ Up to 100,000 reviews per app — saved page by page, so a timeout keeps what was already collected ✅ Incremental review monitoring — reviewsSince stops at your cutoff, so a scheduled run pays only for new reviews ✅ Review filters — keep only reviews that mention words like \"crash\" or \"refund\", or reviews of one app version; you pay only for matching reviews ✅ Paste IDs or URLs — package IDs and Google Play links both work ✅ Localization support — all Google Play countries and languages supported ✅ Flat, clean output — no nested objects; every field is directly accessible in spreadsheets ✅ Pay-per-result — only pay for data you extract; a bad input or an empty result costs nothing ✅ Works with Apify's API, scheduling, and 5,000+ integrations — automate recurring scrapes What data can you extract? App fields (47+ total) Category Fields 🆔 Identity appId , title , summary , genre , genreId , categoriesNames , contentRating 📈 Rank and source searchTerm , searchRank (search), chartRank , chartCollection , chartCategory (Top Charts), sourceAppId (similar apps), sourceDeveloperId (developer apps) 👤 Developer developer , developerId , developerEmail , developerWebsite , developerLegalName , developerLegalEmail , developerLegalAddress , developerLegalPhoneNumber ⭐ Ratings score , scoreText , ratings , reviews , histogram1star – histogram5star 📈 Popularity installs , minInstalls , maxInstalls 💰 Pricing price , priceText , free , currency , originalPrice , offersIAP , IAPRange 🛠 Technical androidVersion , androidVersionText , version , updatedAt , released 🖼 Media icon , headerImage , screenshots , video , videoImage 📝 Content description , descriptionHTML , recentChanges , privacyPolicy ⚙️ Flags free , available , adSupported , containsAds , preregister , isAvailableInPlayPass Review fields Field Description reviewId Unique review identifier reviewerId Reviewer's Google account ID, the same across apps; null when Google hides it userName , userImage Reviewer name and profile picture URL score , scoreText Star rating (1–5) text Full review text date ISO timestamp of the review replyAuthor , replyText , replyDate Developer reply and the name it is posted under (if any) thumbsUp Number of helpful votes version App version installed when reviewed criteriaJson Structured subcriteria ratings (JSON string) How much does it cost to scrape Google Play Store? This actor uses pay-per-event pricing — you only pay for the data you extract: The start fee is charged once, with the first result. A run with a bad input or no results costs nothing. For broad crawls (many terms, app IDs or reviews), set Maximum charge per run before launch. The run saves only the rows that fit the limit and says so in its final status. Apify plan Actor start Per app detail Per review Free $0.001 $0.0007 $0.00011 Bronze $0.001 $0.0007 $0.00011 Silver $0.001 $0.00063 $0.000099 Gold $0.001 $0.00056 $0.000088 Platinum $0.001 $0.00056 $0.000088 Diamond $0.001 $0.00056 $0.000088 Calculated cost examples at Free-tier pricing (not event unit prices) Use case Cost breakdown Total Search 2 terms, 25 apps each $0.001 + 50 × $0.0007 $0.036 Details for 20 specific apps $0.001 + 20 × $0.0007 $0.015 200 reviews for 1 app $0.001 + 200 × $0.00011 $0.023 100 apps + 50 reviews each $0.001 + 100 × $0.0007 + 5,000 × $0.00011 $0.621 How to scrape Google Play Store Open Google Play Scraper on Apify Store Click Try for free Select a mode : Search apps — enter keywords like \"fitness tracker\" or \"photo editor\" Top Charts — choose Top Free, Top Paid, or Top Grossing and an optional category App details — paste app IDs like com.whatsapp or Google Play URLs App reviews — paste app IDs or URLs and choose sort order, star filter or a start date Similar apps — paste app IDs or URLs Developer apps — paste developer names, numeric IDs or developer URLs Set Country and Language if you need localized results Set Max results (start with 10 to preview data cheaply) Click Start and wait for the run to complete Download data as JSON, CSV, or Excel — or connect via the API Finding an app's ID The app ID is the package name visible in the Google Play URL: https://play.google.com/store/apps/details?id = com.whatsapp ^^^^^^^^^^^^ App ID: com.whatsapp Common examples: WhatsApp → com.whatsapp Spotify → com.spotify.music Instagram → com.instagram.android TikTok → com.zhiliaoapp.musically Gmail → com.google.android.gm Example inputs Search mode: { \"mode\" : \"search\" , \"searchTerms\" : [ \"fitness tracker\" , \"workout app\" ] , \"maxResults\" : 20 , \"country\" : \"us\" } Top Charts mode — top 10 free US apps: { \"mode\" : \"topCharts\" , \"chartCollection\" : \"top-free\" , \"chartCategory\" : \"APPLICATION\" , \"maxResults\" : 10 , \"country\" : \"us\" , \"language\" : \"en\" } Use a Google Play category identifier such as GAME , PRODUCTIVITY , FINANCE , or HEALTH_AND_FITNESS . Omit chartCategory to use APPLICATION (all apps). Details mode: { \"mode\" : \"details\" , \"appIds\" : [ \"com.whatsapp\" , \"com.telegram.messenger\" , \"org.thoughtcrime.securesms\" ] , \"country\" : \"us\" } Reviews mode — 1-star reviews for a specific app: { \"mode\" : \"reviews\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 100 , \"reviewSort\" : \"newest\" , \"reviewScore\" : 1 } Reviews mode — only new reviews, for a daily or weekly schedule: { \"mode\" : \"reviews\" , \"appIds\" : [ \"https://play.google.com/store/apps/details?id=com.spotify.music\" ] , \"maxResults\" : 5000 , \"reviewsSince\" : \"7 days\" } Reviews mode — bug reports about one app version: { \"mode\" : \"reviews\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 200 , \"reviewKeywords\" : [ \"crash\" , \"bug\" , \"freeze\" ] , \"reviewAppVersions\" : [ \"9.0\" ] } Similar apps mode — map an app's competitors: { \"mode\" : \"similar\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 30 } Developer apps mode: { \"mode\" : \"developer\" , \"developerIds\" : [ \"Spotify AB\" ] , \"maxResults\" : 50 } Input parameters Parameter Type Required Default Description mode string Yes search Scraping mode: search , topCharts , details , reviews , similar , or developer searchTerms string[] No [\"whatsapp\"] Keywords to search for apps. Search mode uses the default term when omitted. Also recovers a mixed details input when no app IDs were supplied. appIds string[] In details/reviews/similar mode — Google Play package IDs or app URLs. Surrounding whitespace and blank form rows are ignored. Details mode requires nonblank IDs unless searchTerms are supplied instead; reviews and similar always require them. developerIds string[] In developer mode — Developer names, numeric developer IDs or Google Play developer URLs chartCollection string In Top Charts mode top-free top-free , top-paid , or top-grossing chartCategory string No APPLICATION Google Play category identifier such as GAME or FINANCE maxResults integer No 50 Max results per term, chart, app or developer (1–100,000). Google Play lists at most 30 apps per search and 200 per chart country string No us Two-letter country code such as us or de ; a name such as USA or Germany , a three-letter code such as DEU or IDN , or Dubai also works. A value that is none of these ends the run with no results and no charge; the status message says so and the run's key-value store holds an INVALID_INPUT record language string No en Language code such as en or pt-BR ; a name such as Spanish also works reviewSort string No newest Review sort: newest , rating , relevant reviewScore integer No all Filter reviews by star rating (1–5) reviewsSince string No — Only reviews from this date or age onward: 2026-10-01 or 7 days . Always uses newest-first order reviewDevice string No all Only reviews written on phone , tablet , chromebook or tv reviewKeywords string[] No — Only reviews with a word starting with any of these words or phrases, in any case ( crash matches \"crashing\"; ads does not match \"loads\") reviewAppVersions string[] No — Only reviews written on these app versions; 9.0 matches 9.0 and 9.0.12 . Reviews without a version are skipped Output examples Ranked app (Top Charts mode) Search, Top Charts, similar apps and developer apps all return the same rich app object as details mode, plus their rank or source fields. Detail requests are limited to two at a time, and completed rows are saved before later requests so a timeout keeps them. Unavailable apps are skipped; chart and search rows keep their original ranks, so gaps are possible. In details, similar and developer modes, an app or developer ID that Google Play does not have in the chosen country (for example a preinstalled system package such as com.android.settings ) is a normal answer: the run succeeds, the status message names the missing IDs, and nothing is charged for them. An app with no \"Similar apps\" section returns no similar apps. A developer page that lists no apps returns no apps and is not charged. If every request fails for another reason (blocking, timeouts, a changed page), the run fails clearly rather than returning an unexplained empty result: { \"appId\" : \"com.example.app\" , \"title\" : \"Example App\" , \"developer\" : \"Example Developer\" , \"score\" : 4.7 , \"installs\" : \"10,000,000+\" , \"chartRank\" : 1 , \"chartCollection\" : \"top-free\" , \"chartCategory\" : \"APPLICATION\" } App detail (details mode) { \"appId\" : \"com.whatsapp\" , \"title\" : \"WhatsApp Messenger\" , \"summary\" : \"Simple. Reliable. Private.\" , \"description\" : \"WhatsApp from Meta is a FREE messaging and video calling app...\" , \"developer\" : \"WhatsApp LLC\" , \"developerEmail\" : \"android@support.whatsapp.com\" , \"developerWebsite\" : \"http://www.whatsapp.com/\" , \"developerLegalName\" : \"Meta Platforms, Inc.\" , \"score\" : 4.71 , \"scoreText\" : \"4.7\" , \"ratings\" : 231969073 , \"reviews\" : 1975001 , \"histogram1star\" : 6819433 , \"histogram5star\" : 196283315 , \"installs\" : \"10,000,000,000+\" , \"minInstalls\" : 10000000000 , \"price\" : 0 , \"priceText\" : \"Free\" , \"free\" : true , \"offersIAP\" : true , \"IAPRange\" : \"USD 0.40 - USD 199.99 per item\" , \"androidVersion\" : \"VARY\" , \"contentRating\" : \"Everyone\" , \"genre\" : \"Communication\" , \"genreId\" : \"COMMUNICATION\" , \"icon\" : \"https://play-lh.googleusercontent.com/...\" , \"screenshots\" : [ \"https://play-lh.googleusercontent.com/...\" ] , \"released\" : \"Oct 18, 2010\" , \"updatedAt\" : \"2026-03-24T08:33:50.000Z\" , \"version\" : \"VARY\" , \"url\" : \"https://play.google.com/store/apps/details?id=com.whatsapp&hl=en&gl=us\" , \"scrapedAt\" : \"2026-03-25T12:00:00.000Z\" } Review (reviews mode) { \"reviewId\" : \"71fadf82-c336-480e-8070-73be97ab7e30\" , \"appId\" : \"com.spotify.music\" , \"reviewerId\" : \"113240938962949002161\" , \"userName\" : \"Jane D.\" , \"userImage\" : \"https://play-lh.googleusercontent.com/...\" , \"score\" : 4 , \"scoreText\" : \"4\" , \"text\" : \"Great app but the ads are too frequent on the free tier\" , \"date\" : \"2026-03-24T12:43:39.342Z\" , \"replyAuthor\" : null , \"replyText\" : null , \"replyDate\" : null , \"thumbsUp\" : 7 , \"version\" : \"9.1.32.2083\" , \"scrapedAt\" : \"2026-03-25T12:00:00.000Z\" } Tips for best results 🚀 Start with maxResults: 10 to verify your input is correct before running large extractions 🔍 Use several search terms for a wider list : Google Play shows at most 30 apps per term, and repeated apps are returned once. If you select details with search terms but no app IDs, the Actor runs a search instead. 📏 Read the final status : it says how many results were delivered against your limit and why the run stopped, for example Got 30 of 100 apps . 🌍 Set country + language together for accurate localization — country: \"de\", language: \"de\" gives German Play Store results ⭐ Filter reviews by score : set reviewScore: 1 to collect only 1-star reviews for product insight research 🗓 Monitor new reviews : schedule a run with reviewsSince: \"7 days\" so you collect only recent reviews ⏰ Schedule recurring runs via Apify's scheduler to track rating changes over time — compare snapshots monthly 📊 Export to Google Sheets for easy filtering and charting of app metrics Integrations Google Play Scraper → Google Sheets Connect via Apify's Google Sheets integration to automatically append new app data to a spreadsheet. Use this to maintain a live competitive tracking dashboard: schedule daily runs and use the \"append\" mode to log how ratings and install ranges change over time. Google Play Scraper → Slack / Discord alerts Use webhooks to notify your team when a monitored app's rating drops below a threshold. Set up a recurring run on your own app's reviews with reviewScore: 1 and trigger a Slack message when new 1-star reviews arrive. Google Play Scraper → Make / Zapier workflows Trigger a Make scenario when a run finishes to push extracted reviews into Airtable, Notion, or your CRM. Useful for customer success teams that want to track public feedback alongside internal support tickets. Google Play Scraper → Custom analytics pipeline Use the Apify API to pull extracted data into BigQuery, Snowflake, or your data warehouse for long-term trend analysis. Combine with Apple App Store Scraper data for a cross-platform view of the mobile app landscape. Scheduled monitoring Set up a recurring Apify schedule (daily, weekly) with mode: \"details\" on a fixed list of competitor app IDs. Compare score , ratings , and recentChanges across runs to detect when competitors ship major updates or receive rating spikes. API usage Node.js import { ApifyClient } from 'apify-client' ; const client = new ApifyClient ( { token : 'YOUR_API_TOKEN' } ) ; const run = await client . actor ( 'automation-lab/google-play-scraper' ) . call ( { mode : 'details' , appIds : [ 'com.whatsapp' , 'com.spotify.music' ] , country : 'us' , } ) ; const { items } = await client . dataset ( run . defaultDatasetId ) . listItems ( ) ; console . log ( items ) ; Python from apify_client import ApifyClient client = ApifyClient ( \"YOUR_API_TOKEN\" ) run = client . actor ( \"automation-lab/google-play-scraper\" ) . call ( run_input = { \"mode\" : \"reviews\" , \"appIds\" : [ \"com.spotify.music\" ] , \"maxResults\" : 100 , \"reviewSort\" : \"newest\" , \"reviewScore\" : 1 , } ) items = client . dataset ( run [ \"defaultDatasetId\" ] ) . list_items ( ) . items for item in items : print ( f\" { item [ 'userName' ] } : { item [ 'score' ] } /5 — { item [ 'text' ] [ : 80] } \" ) cURL curl -s \"https://api.apify.com/v2/acts/automation-lab~google-play-scraper/runs\" \\ -X POST \\ -H \"Authorization: Bearer YOUR_API_TOKEN\" \\ -H \"Content-Type: application/json\" \\ -d '{ \"mode\": \"search\", \"searchTerms\": [\"fitness tracker\"], \"maxResults\": 20, \"country\": \"us\" }' Use with AI agents via MCP Google Play Store Scraper is available as a tool for AI assistants that support the Model Context Protocol (MCP) . Add the Apify MCP server to your AI client — this gives you access to all Apify actors, including this one: Setup for Claude Code $ claude mcp add --transport http apify \"https://mcp.apify.com?tools=automation-lab/google-play-scraper\" Setup for Claude Desktop, Cursor, or VS Code Add this to your MCP config file: { \"mcpServers\" : { \"apify\" : { \"url\" : \"https://mcp.apify.com?tools=automation-lab/google-play-scraper\" } } } Example prompts \"Search Google Play for the top 20 meditation apps and export to CSV\" \"Get all 1-star reviews for com.spotify.music from the last week\" \"Scrape full details for these 5 competitor apps and compare their install counts\" Learn more in the Apify MCP documentation . Diagnostic privacy Failed operations send sanitized diagnostic input, exceptions, and Actor/build/run IDs to our private GlitchTip service for repair. Search, chart, and review runs also send bounded progress diagnostics (request phase, elapsed time, memory, and numeric work/output counts) to distinguish in-flight upstream stalls from accumulated batch work. Review counters distinguish pages requested/completed, candidates scanned, score matches and emitted rows without changing sort or filtering. Chart counters distinguish discovered apps, attempted/completed/failed details, pending requests and saved rows, including pending output-write and charging phases. These progress fields contain no search terms, app identifiers, pagination tokens, review text, or response bodies. Secret fields and URL query strings are removed, and reports are retained for 30 days. Diagnostic reports do not change result datasets or billing events. Legality Yes. Scraping publicly availabl",
-        "structuredData": [
-          {
-            "@type": "Organization",
-            "name": "Apify",
-            "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
-            "url": "https://apify.com/"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "name": "Google Play Store Scraper",
-            "description": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ fields per app. No API key.",
-            "url": "https://apify.com/automation-lab/google-play-scraper",
-            "applicationCategory": "BrowserApplication",
-            "offers": {
-              "@type": "Offer",
-              "description": "from $0.56 / 1,000 app details"
-            }
-          },
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [
-          {
-            "rows": 11,
-            "columns": 2
-          },
-          {
-            "rows": 11,
-            "columns": 2
-          },
-          {
-            "rows": 7,
-            "columns": 4
-          },
-          {
-            "rows": 5,
-            "columns": 3
-          },
-          {
-            "rows": 16,
-            "columns": 5
-          }
-        ],
-        "resourceLinks": [
-          {
-            "url": "https://apify.com/partners",
-            "label": "Apify Partners"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Apify Store Actors for any job on the web"
-          },
-          {
-            "url": "https://crawlee.dev/",
-            "label": "Crawlee Web scraping and crawling library"
-          },
-          {
-            "url": "https://docs.apify.com/",
-            "label": "Documentation Full reference for the Apify platform"
-          },
-          {
-            "url": "https://docs.apify.com/academy",
-            "label": "Web scraping academy Courses for beginners and experts"
-          },
-          {
-            "url": "https://docs.apify.com/api",
-            "label": "API reference"
-          },
-          {
-            "url": "https://help.apify.com/en/",
-            "label": "Help and support Advice and answers about Apify"
-          },
-          {
-            "url": "https://apify.com/change-log",
-            "label": "Changelog See what’s new on Apify"
-          },
-          {
-            "url": "https://apify.com/success-stories",
-            "label": "Customer stories Find out how others use Apify"
-          },
-          {
-            "url": "https://apify.com/about",
-            "label": "About Apify"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Go to Apify Store"
-          },
-          {
-            "url": "https://apify.com/automation-lab/google-play-scraper/api/python",
-            "label": "API"
-          },
-          {
-            "url": "https://docs.apify.com/platform/integrations/mcp",
-            "label": "Apify MCP documentation"
-          },
-          {
-            "url": "https://apify.com/thewolves/appstore-reviews-scraper",
-            "label": "App Store Reviews Scraper API | $0.10/1K Reviews thewolves / appstore-reviews-scraper App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, versio"
-          },
-          {
-            "url": "https://apify.com/socialdatax/socialdatax-xhs-data-api",
-            "label": "小红书数据 API：笔记搜索与评论 | SocialDataX Xiaohongshu XHS RedNote socialdatax / socialdatax-xhs-data-api 搜索小红书笔记（note search），导出评论（comments export）。还可单独查询评论回复、笔记详情和博主作品。支持图片搜索、博主资料、用户搜索、搜索词建议、商品搜索与详情、商品评价及两级回复、"
-          },
-          {
-            "url": "https://apify.com/thewolves/google-play-reviews-scraper",
-            "label": "Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, develop"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Apify Store"
-          },
-          {
-            "url": "https://docs.apify.com/api",
-            "label": "API reference"
-          },
-          {
-            "url": "https://apify.com/partners/actor-developers",
-            "label": "Get paid on Apify"
-          },
-          {
-            "url": "https://apify.com/partners",
-            "label": "Apify Partners"
-          },
-          {
-            "url": "https://apify.com/api",
-            "label": "APIs"
-          },
-          {
-            "url": "https://blog.apify.com/what-is-web-scraping/",
-            "label": "What is web scraping?"
-          },
-          {
-            "url": "https://blog.apify.com/best-web-scraping-tools/",
-            "label": "Best web scraping tools"
-          },
-          {
-            "url": "https://blog.apify.com/what-are-the-best-python-web-scraping-libraries/",
-            "label": "Python web scraping libraries"
-          },
-          {
-            "url": "https://apify.com/about",
-            "label": "About Apify"
-          },
-          {
-            "url": "https://docs.apify.com/legal",
-            "label": "© 2026 Apify"
-          }
-        ]
+        "sourceExcerpt": "2027 Contest | World Press Photo 2027 Contest The 2027 World Press Photo Contest is open for entries The 2027 Contest is open for entries Enter your work now The annual World Press Photo Contest recognizes and celebrates the best photojournalism and documentary photography produced over the last year. Entering is free and prizes include up to €11,000, inclusion in our annual traveling exhibition, and more. Entries for the 2027 World Press Photo Contest are open until 13 January 2027. We are excited to welcome a multiplicity of stories and a diverse range of photographers from all over the world to enter the contest! Why should you enter? Entering the World Press Photo Contest is free and open to all professional photographers working in the field of photojournalism and/or documentary photography. As a winner, your work will be: Included in our annual traveling exhibition seen by over 4 million visitors, shown around the world in over 60 cities Published on our website and social platforms with over 2 million followers Included in our annual yearbook, available in six languages with a worldwide distribution of more than 30,000 copies You will also receive: €1,000 for each of the winners and an additional €10,000 for the World Press Photo of the Year winner A Fujifilm X Half camera FUJIFILM GFX cameras and lenses will be awarded to the World Press Photo of the Year winner and two finalists A trip to Amsterdam for our winners program, featuring portfolio reviews, workshops, an award ceremony, and more A physical award for all winners 2027 Contest timeline Entries open: 1 December 2026, 13.00 CET (Amsterdam time) Entries close: 13 January 2027, 13.00 CET (Amsterdam time) Contest winners announcement: 8 April 2027 Photo of the Year (with two finalists) announcement: 22 April 2027 Flagship World Press Photo Exhibition 2027 opens in Amsterdam: 23 April 2027 Do you want to be notified about any upcoming announcements regarding the 2027 Contest? Sign up here. Enter now Meet the 2027 Contest Ambassadors Do you need a second opinion or some advice about a story you’d like to submit? The ambassadors are independent industry experts and former World Press Photo Contest jury members, who will be available to support first time entrants to our annual contest. The 2027 Contest Ambassadors are: Ami Vitale, United States, photographer, filmmaker and executive director of Vital Impacts, six time World Press Photo Contest winner Andrew Esiebo , Nigeria, photographer and visual storyteller Krishna Sheth , United Kingdom, director of photography for The Economist and 1843 Gwen Lee , Singapore, director of DECK Photography Art Centre and Singapore International Photography Festival (SIPF) Maíra C. Gamarra , Brazil/Bolivia, curator and founder of Mira Latina Mohamed Mahdy , Egypt, visual storyteller, two time World Press Photo Contest winner The ambassadors can be contacted directly on instagram and will be able to offer advice on a first come, first served basis. 2027 Contest How to enter Entry rules How to prepare to enter Categories Regions Prizes Jury Judging process Code of ethics Technical requirements Captions guidance Verification process Frequently asked questions History Photo credits: William Keo, La Bibliothèque Nationale de France, Die Zeit (top), Saher Alghorra, for The New York Times (left) , Elise Blanchard, for Time (right) We use cookies to analyse the use of our website, identify individual preferences after obtaining your explicit consent, and enhance your user experience. By agreeing, you are giving us consent to set cookies and accept our Cookie Policy . I agree Decline",
+        "structuredData": [],
+        "tabularData": [],
+        "resourceLinks": []
       },
       "recordDraft": {
-        "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
-        "name": "Google Play Store Scraper",
-        "kind": "BrowserApplication",
-        "url": "https://apify.com/automation-lab/google-play-scraper",
-        "linkCheckedAt": "2026-12-16",
-        "linkCheckStatus": "ok",
-        "desc": "Scrape Google Play apps and reviews: keyword search with ranks, top charts, similar apps, developer portfolios and up to 100,000 reviews per app, filtered by rating, keyword, app version or date. 47+ fields per app. No API key. Private.\" , \"description\" : \"WhatsApp from Meta is a FREE messaging and video calling app...\" , \"developer\" : \"WhatsApp LLC\" , \"developerEmail\" : \"android@support.whatsapp.com\" , \"developerWebsite\" : \"http://www.whatsapp.com/\" , \"developerLegalName\" : \"Meta Platforms, Inc.\" , \"score\" : 4.71 , \"scoreText\" : \"4.7\" , \"ratings\" : 231969073 , \"reviews\" : 1975001 , \"histogram1star\" : 6819433 , \"histogram5star\" : 196283315 , \"installs\" : \"10,000,000,000+\" , \"minInstalls\" : 10000000000 , \"price\" : 0 , \"priceText\" : \"Free\" , \"free\" : true , \"offersIAP\" : true , \"IAPRange\" : \"USD 0.40 - USD 199.99 per item\" , \"androidVersion\" : \"VARY\" , \"contentRating\" : \"Everyone\" , \"genre\" : \"Communication\" , \"genreId\" : \"COMMUNICATION\" , \"icon\" : \"https://play-lh.googleusercontent.com/...\" , \"screenshots\" : [ \"https://play-lh.googleusercontent.com/...\" ] , \"released\" : \"Oct 18, 2010\" , \"updatedAt\" : \"2026-03-24"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "ea0267d7c8f21c3b8d40042a19642ebc42b1c01d3889aac5c8ec64474da4bf33",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://apify.com/thewolves/appstore-reviews-scraper",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
+        "id": "978918dfce0e554d194cf3cbebacb4f22fbfb9715d7a037894ab45e833689f0c",
+        "org": null,
+        "title": "2027 Contest | World Press Photo",
+        "summary": "2027 Contest The 2027 World Press Photo Contest is open for entries The 2027 Contest is open for entries Enter your work now The annual World Press Photo Contest recognizes and celebrates the best photojournalism and documentary photography produced over the last year. Entering is free and prizes include up to €11,000, inclusion in our annual traveling exhibition, and more. Entries for the 2027 World Press Photo Contest are open until 13 January 2027.",
+        "type": "Contest",
+        "scope": "open to all professional photographers working in the field of photojournalism and/or documentary photography",
+        "themes": [
+          "Fotografia",
+          "Jornalismo"
         ],
-        "pageTitle": "App Store Reviews Scraper API | $0.10/1K Reviews",
-        "checkedAt": "2026-12-17T00:59:13.340Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=utf-8"
+        "fit": 6,
+        "deadline": "2027-01-13",
+        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+        "eligibility": "parcial",
+        "status": "aberta",
+        "rules": "https://www.worldpressphoto.org/contest/2027",
+        "apply": "https://www.worldpressphoto.org/contest/2027"
       },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "🐺 App Store Reviews Scraper API | $0.10/1K Reviews · Apify App Store Reviews Scraper API | $0.10/1K Reviews Pricing $0.10 / 1,000 reviews Try for free Go to Apify Store App Store Reviews Scraper API | $0.10/1K Reviews thewolves/appstore-reviews-scraper Try for free Copy setup for AI Copied App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves. Pricing $0.10 / 1,000 reviews Rating 5.0 ( 10 ) Developer The Wolves Maintained by Community Actor stats 63 Bookmarked 4K Total users 622 Monthly active users 1.6 hours Issues response a day ago Last modified Categories Lead generation Automation Developer tools Features Limited permissions Share README Input Pricing API Reviews Issues Apple App Store Reviews Scraper API: Extract iOS App Reviews, Ratings & User Feedback by Country The App Store Reviews Scraper by The Wolves is an Apify Actor that extracts user reviews, star ratings, review titles, app version data, reviewer profiles, and country-specific feedback from any Apple App Store listing. This app store review scraper api delivers 12 structured fields per review at speeds of 100-200 reviews per second — with no proxy configuration required on your end. $0.10 per 1,000 reviews. Extract iOS app reviews from the Apple App Store at scale. Target specific apps by ID or URL, filter by country, and collect reviews with titles, version data, and reviewer profiles. Flexible input — use App IDs with a country code, or paste direct App Store URLs. Built by The Wolves — a pack of data scientists with over a decade of experience in web scraping and API development. We build scrapers the way data teams actually need them: rich output, precise filtering, and pricing that scales. Apple API Limitation: Maximum 500 reviews per country per app. This is an Apple platform restriction that applies universally. To maximize coverage, run extractions across multiple countries. Pricing: $0.10 per 1,000 reviews | 100-200 reviews/second | No proxy setup required Table of Contents What Does the App Store Reviews Scraper Do? Features and Capabilities Pricing Input Parameters Output Format and Data Fields Custom Map Function Send Results to Notion, Todoist and More (MCP Connectors) AI Agent Integration via MCP The Wolves Scraper Pack Demo Mode and Free Testing Automated Scheduling and Monitoring Quick Start Guide Use Cases and Industries Troubleshooting Frequently Asked Questions Contact What Does the App Store Reviews Scraper Do? App Store review extraction is the automated process of collecting user reviews, ratings, feedback text, and metadata from iOS app listings on the Apple App Store. The App Store hosts over 1.8 million apps with millions of user reviews — making it a critical source of structured user feedback for iOS and macOS applications. The Wolves App Store Reviews Scraper extracts structured review data from any App Store listing at scale. Each review includes the review title (a headline that often captures the user's core sentiment), app version data (which version the reviewer was using), and country-specific feedback — data points that are essential for global app intelligence and release-by-release tracking. The dual input system gives you flexibility: use App IDs with a country code when you know exactly which apps and markets to target, or paste direct App Store URLs when working from browser searches or shared links. What You Get From Every Review Review Content and Rating Full review text and review title (headline) Star rating (1-5) Publication date (ISO 8601) Direct review URL on iTunes App and Version Context App ID (numeric App Store identifier) App version at time of review Country code of the App Store locale Parent review ID (for threaded review context) Reviewer Profile Reviewer username Reviewer profile URL on iTunes Features and Capabilities Input Flexibility Input Type Example Best For App ID + Country appIds: [\"389801252\"] , country: \"us\" Targeting specific apps in specific markets Direct URL https://apps.apple.com/us/app/instagram/id389801252 Scraping from an App Store listing URL Core Capabilities High-Speed Extraction — 100-200 reviews per second Dual Input System — Use App IDs with country codes, or paste direct App Store URLs Global Coverage — Extract reviews from any App Store country locale Review Titles — Capture both title and body text (unique to App Store reviews) App Version Tracking — See which version each reviewer was using Parent Review IDs — Thread context for review relationships Reviewer Profiles — Username and iTunes profile URL for each reviewer No Proxy Required — The scraper handles proxy rotation internally Custom Map Function — Transform output with custom JavaScript before saving Multiple Export Formats — JSON, CSV, Excel direct download API Integration — RESTful API for Python, Node.js, or any HTTP client Known Limitations 500 reviews per country — Apple's API returns a maximum of 500 reviews per country per app. This is an Apple platform restriction, not a scraper limitation. To maximize coverage, run extractions across multiple countries. Pricing Pay-Per-Review Pricing No subscriptions, no rentals, no minimum commitments. You pay only for the reviews you extract: Metric Price Per 1,000 reviews $0.10 Per review $0.0001 Per 100,000 reviews $10.00 Example: Extracting 500 reviews from 10 countries (5,000 reviews total) costs $0.50 . Monitoring reviews from your top 20 competitor apps monthly keeps costs well under $5.00 . Free users: Limited to 5 runs per month , each capped at 10 items . Input Parameters Field Type Description Default appIds array App IDs from the App Store URL (exclude any trailing \"id\" part). Required if using country [] country string App Store country code to fetch reviews from. Required if using appIds us startUrls array Direct App Store URLs — scraping begins immediately from these endpoints [] maxItems number Maximum number of reviews to output Infinity customMapFunction string JavaScript function to transform each review object. Ignored with a warning if it is not a usable function null outputConnector string MCP connector to deliver the results to — pick one (see Send Results to Notion, Todoist and More (MCP Connectors) ). null deliverTarget string Where the connector writes — paste the URL or ID (Notion example: https://www.notion.so/My-Posts-24f8a1b2c3d44e5f8a9b0c1d2e3f4a5b ); some services need none. null deliverMode string perPost (one record per item) or summary (one roll-up per run). perPost deliverMaxItems number Optional cap on how many records perPost delivers (ignored in summary ). null Input Examples Single App — US Store: { \"appIds\" : [ \"389801252\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } Multiple Apps — Competitive Comparison: { \"appIds\" : [ \"389801252\" , \"686449807\" , \"835599320\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } Direct URL — No App ID Needed: { \"startUrls\" : [ \"https://apps.apple.com/ca/app/tiktok/id835599320\" ] , \"maxItems\" : 500 } Multi-Country — Same App: Run separate extractions for each country to collect up to 500 reviews per locale. For example, extract US reviews first, then UK, then Canada — each run targets a different country code. Output Format and Data Fields Each extracted review is a structured JSON object containing 12 fields. Here is a sample: { \"parentId\" : \"10954854441\" , \"id\" : \"10954854441\" , \"date\" : \"2024-02-18T19:48:09-07:00\" , \"userName\" : \"@rorry59\" , \"userUrl\" : \"https://itunes.apple.com/ca/reviews/id648414842\" , \"version\" : \"33.2.1\" , \"score\" : 5 , \"title\" : \"Entertaining\" , \"text\" : \"What I like about TikTok the most is that ppl are allowed to bring their stories to a wide audience. Also some stories are very entertaining.\" , \"url\" : \"https://itunes.apple.com/ca/review?id=835599320&type=Purple%20Software\" , \"country\" : \"CA\" , \"appId\" : \"835599320\" } Complete Field Reference Field Type Description parentId string Parent review identifier (for threaded review context) id string Unique review identifier date string ISO 8601 review publication date userName string Reviewer's display name userUrl string Reviewer's iTunes profile URL version string App version the reviewer was using score number Star rating (1-5) title string Review title (headline) text string Full review body text url string Direct link to the review on iTunes country string App Store country code appId string Numeric App Store application ID Data Fields by Use Case Use Case Key Fields iOS App Sentiment Analysis text , title , score , date , country App Store Optimization (ASO) score , text , title , version , country Release Impact Tracking version , score , text , date Competitive Benchmarking appId , score , text , title , date Global Market Research country , score , text , date , appId NLP Training Data text , title , score (as label) Custom Map Function Transform each review before it's saved to the dataset. The customMapFunction parameter accepts a JavaScript function that reshapes every review object. Use this to extract specific fields, rename properties, or compute derived values. Important: The custom map function is for transformation only , not filtering. Do not use it for filtering purposes. Example: Flatten for Sentiment Analysis ( review ) => ( { app : review . appId , rating : review . score , headline : review . title , body : review . text , date : review . date , version : review . version , country : review . country , reviewer : review . userName } ) Example: Extract for Cross-Platform Comparison ( review ) => ( { platform : \"App Store\" , appId : review . appId , rating : review . score , text : review . text , title : review . title , date : review . date , country : review . country , reviewer : review . userName } ) Requirements & Error Handling The value must be a single JavaScript function that takes one review and returns the transformed review. Arrow functions and regular functions both work; async and generator functions are not supported. Limits: the function runs in an isolated sandbox. It must be synchronous and finish within about 1 second per review, and only plain JavaScript is available (no network requests, require or console ). Each review is passed in as plain JSON data. An unusable function never stops your run. The actor logs a warning, ignores the function, and saves the original, unmodified reviews instead-so you still get your data: Situation What happens Not valid JavaScript (for example, plain text pasted into the field) Rejected before the first request; original reviews are saved Valid JavaScript but not a function (for example, an object) Rejected before the first request; original reviews are saved async or generator function Rejected before the first request; original reviews are saved Returns a Promise (for example, (object) => Promise.resolve(object) ) Rejected at that point; the remaining reviews are saved unmodified Returns something other than an object (for example, a number or null ) Rejected at that point; the remaining reviews are saved unmodified Throws while transforming a review Rejected at that point; the remaining reviews are saved unmodified Takes longer than about 1 second on one review (for example, an endless loop) Rejected at that point; the remaining reviews are saved unmodified If your output does not look transformed, check the run log for a warning that starts with Your \"customMapFunction\" input was rejected: -it explains exactly what was wrong. If you do not need to transform the output, simply leave this field empty. Send Results to Notion, Todoist and More (MCP Connectors) Skip the manual exports — the App Store Reviews Scraper can deliver its results directly into the tools you already work in, through Apify MCP Connectors . This is the reverse of AI Agent Integration via MCP below: there an AI agent runs this Actor; here the Actor writes its results into your own tools. Authorize a connector (Notion, Todoist, or any service whose MCP server offers non-destructive write tools) once in Console → Settings → API & Integrations → MCP connectors . Pick it from the Send results to Notion, Todoist, … dropdown. Fill in where and how to write: Destination target — paste the URL or ID (Notion example: https://www.notion.so/My-Posts-24f8a1b2c3d44e5f8a9b0c1d2e3f4a5b ); share it with your connector first via Notion's ••• → Connections menu. For structured columns use a page URL (the Actor builds the database for you) or a database that already has columns — an empty database only receives titles. (Some services need no target.) Write mode — perPost writes one record per review; summary writes a single roll-up for the run. Max records to deliver (optional) — cap on how many records perPost delivers. Notion, structured like a spreadsheet: for a table of typed columns, point the target at a Notion page — the Actor auto-creates a database from the data, one matching, correctly-typed column per field (URL, number, date, text). Pointing at an existing database fills the columns it already has (matched by name); an empty database receives only the title, and the rest of each record goes to the row body — the connector can't add columns to an existing database without destructive access it never requests. Every review field is a flat value, so each gets its own column — score as a number, date as a date, url and userUrl as links — and everything is sortable and filterable in the grid. Fields that don't fit a column go to the row's page body, so nothing is lost. Your credentials stay yours: the Actor talks to your services exclusively through your own authorized connector and only ever uses non-destructive write tools — it cannot delete or overwrite anything you already have. Delivery is best-effort and runs after the scrape: if a connector is misconfigured or a delivery fails, your run still finishes normally with all results intact — the failure is reported in the run log, never by failing the run. If the run is about to hit its timeout, delivery stops early so the run still succeeds, and the log tells you how many records were delivered. AI Agent Integration via MCP Apify provides a hosted Model Context Protocol (MCP) server at mcp.apify.com that allows AI agents and LLM-based applications to discover and run Apify Actors as tools — including this App Store Reviews Scraper. What This Means If you're building AI agents using Claude Desktop, VS Code with MCP support, or any framework that implements the MCP specification, you can give your agent the ability to extract App Store reviews autonomously. The agent can call this scraper as a tool, receive structured JSON results, and use them in downstream analysis — all without manual intervention. How to Connect Add this scraper to your MCP client configuration: https://mcp.apify.com?tools = thewolves/appstore-reviews-scraper Or use the CLI for local development: $ npx @apify/actors-mcp-server --tools thewolves/appstore-reviews-scraper Use Cases for AI Agent Integration Automated app monitoring — An AI agent extracts new reviews after each app update, summarizes sentiment trends, and flags critical issues for the development team. Cross-platform analysis — Combine App Store reviews with Google Play reviews using the Google Play Reviews Scraper in a single agent workflow for unified iOS + Android reporting. Multi-step research pipelines — Extract reviews, classify by topic, compute satisfaction scores by version, and generate product recommendations — all in one agent session. For full setup instructions, see the Apify MCP documentation . The Wolves Scraper Pack All tools below are built and maintained by The Wolves — a pack of data scientists with over a decade of experience building high-performance scrapers and APIs. Powerful, easy to use, and priced for scale. Tool Platform Price Best For App Store Reviews Scraper Apple App Store $0.10/1K reviews iOS app intelligence (You are here) Google Play Reviews Scraper Google Play $0.10/1K reviews Android app intelligence TripAdvisor Reviews Scraper TripAdvisor $0.50/1K reviews Hospitality intelligence Trustpilot Reviews Scraper Trustpilot $0.50/1K reviews B2B/SaaS reputation analysis App Store Reviews vs. Google Play Reviews Feature App Store (This Tool) Google Play Platform iOS / macOS Android Review titles Yes (headline + body) Title field often null Parent review IDs Yes ( parentId field) No Max reviews per country 500 (Apple limitation) No hard limit Speed 100-200 reviews/second 100-200 reviews/second Country filtering country parameter country parameter Demo Mode and Free Testing Free plan users can test this App Store reviews scraper in Demo Mode. Free users can run the actor up to 5 times per month , with each run capped at a maximum of 10 items — just enough to test it out. Demo Mode is designed to validate the output format, data quality, and field coverage before committing to larger runs. Demo Mode Limitations: Maximum 5 runs per month Maximum 10 reviews per run API access not available on Free plan Full functionality requires a paid Apify plan How to Test: Run the scraper with maxItems: 10 to preview the output structure Verify that review titles, version data, and country codes are present Test with both appIds + country and startUrls input methods Confirm the customMapFunction works with your transformation logic Automated Scheduling and Monitoring App reviews appear continuously. For app publishers , game studios , and product managers , automated recurring runs ensure you capture new user feedback as it's posted. Why Schedule Review Extraction? Release monitoring — Track user sentiment after each app update by comparing reviews before and after version changes Continuous feedback loop — Feed fresh reviews into product analytics dashboards Competitor tracking — Monitor competitor iOS app reviews weekly for feature gaps and user complaints Rating trend analysis — Detect rating drops before they impact App Store ranking Agency reporting — Automated data collection for client app performance dashboards How to Set Up Scheduled Runs Open the Actor in Apify Console Configure your input parameters (appIds, country, maxItems) Click Schedule and set frequency (daily, weekly, after each release) Optionally add a webhook to push new data to your pipeline Webhook Integration Combine scheduled runs with webhooks to build fully automated review monitoring: Scheduled Run - > New Reviews Extracted - > Webhook fires - > Your system receives data Use webhooks to trigger: Slack alerts for 1-star reviews mentioning crashes or bugs Database updates with new review data Dashboard refreshes with latest sentiment metrics Jira ticket creation for critical user-reported issues Quick Start Guide For Non-Technical Users (Apify Console) Go to App Store Reviews Scraper on Apify Click Try for free Enter an App ID (e.g., 389801252 for Instagram) in the appIds field Set country (e.g., us ) and maxItems Click Start and wait for results Export App Store reviews to CSV from the Storage tab For Developers (Python API) from apify_client import ApifyClient client = ApifyClient ( \"YOUR_TOKEN\" ) run = client . actor ( \"thewolves/appstore-reviews-scraper\" ) . call ( run_input = { \"appIds\" : [ \"389801252\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } ) items = client . dataset ( run [ \"defaultDatasetId\" ] ) . list_items ( ) . items For Game Studios (Competitor Analysis) { \"appIds\" : [ \"YOUR_GAME_ID\" , \"COMPETITOR_1_ID\" , \"COMPETITOR_2_ID\" ] , \"country\" : \"us\" , \"maxItems\" : 500 } Extract 500 reviews from each game in a single run. The appId field in the output identifies which game each review belongs to, making competitive segmentation straightforward. For Cross-Platform Analysis (iOS + Android) Run this scraper for App Store reviews, then run the Google Play Reviews Scraper for the same app on Android. Use matching customMapFunction outputs to normalize fields across plat",
-        "structuredData": [
-          {
-            "@type": "Organization",
-            "name": "Apify",
-            "description": "Thousands of tools to automate your business. Get real-time web data, track competitors, generate leads, and integrate your apps and AI agents.",
-            "url": "https://apify.com/"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "name": "App Store Reviews Scraper API | $0.10/1K Reviews",
-            "description": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves.",
-            "url": "https://apify.com/thewolves/appstore-reviews-scraper",
-            "applicationCategory": "BrowserApplication",
-            "offers": {
-              "@type": "Offer",
-              "description": "$0.10 / 1,000 reviews"
-            }
-          },
-          {
-            "@type": "BreadcrumbList"
-          }
-        ],
-        "tabularData": [
-          {
-            "rows": 3,
-            "columns": 3
-          },
-          {
-            "rows": 4,
-            "columns": 2
-          },
-          {
-            "rows": 10,
-            "columns": 4
-          },
-          {
-            "rows": 13,
-            "columns": 3
-          },
-          {
-            "rows": 7,
-            "columns": 2
-          }
-        ],
-        "resourceLinks": [
-          {
-            "url": "https://apify.com/partners",
-            "label": "Apify Partners"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Apify Store Actors for any job on the web"
-          },
-          {
-            "url": "https://crawlee.dev/",
-            "label": "Crawlee Web scraping and crawling library"
-          },
-          {
-            "url": "https://docs.apify.com/",
-            "label": "Documentation Full reference for the Apify platform"
-          },
-          {
-            "url": "https://docs.apify.com/academy",
-            "label": "Web scraping academy Courses for beginners and experts"
-          },
-          {
-            "url": "https://docs.apify.com/api",
-            "label": "API reference"
-          },
-          {
-            "url": "https://help.apify.com/en/",
-            "label": "Help and support Advice and answers about Apify"
-          },
-          {
-            "url": "https://apify.com/change-log",
-            "label": "Changelog See what’s new on Apify"
-          },
-          {
-            "url": "https://apify.com/success-stories",
-            "label": "Customer stories Find out how others use Apify"
-          },
-          {
-            "url": "https://apify.com/about",
-            "label": "About Apify"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Go to Apify Store"
-          },
-          {
-            "url": "https://apify.com/thewolves/appstore-reviews-scraper/api/python",
-            "label": "API"
-          },
-          {
-            "url": "https://apify.com/store/collections/mcp-connectors",
-            "label": "Apify MCP Connectors"
-          },
-          {
-            "url": "https://console.apify.com/settings/integrations",
-            "label": "Console → Settings → API & Integrations → MCP connectors"
-          },
-          {
-            "url": "https://docs.apify.com/platform/integrations/mcp",
-            "label": "Apify MCP documentation"
-          },
-          {
-            "url": "https://apify.com/pricing?fpr=yhdrb",
-            "label": "paid Apify plan"
-          },
-          {
-            "url": "https://apify.com/thewolves/google-play-reviews-scraper",
-            "label": "Google Play Reviews: Brand Monitoring & Sentiment thewolves / google-play-reviews-scraper Google Play reviews scraper API at $0.10 per 1,000 reviews. Extract Android app reviews, star ratings, develop"
-          },
-          {
-            "url": "https://apify.com/harshmaur/reddit-scraper",
-            "label": "Reddit Scraper - Posts, Comments, Search & Subreddits harshmaur / reddit-scraper Scrape Reddit posts, comments, subreddits, user profiles, and keyword search results - no API key, no rate limits, no l"
-          },
-          {
-            "url": "https://apify.com/trudax/reddit-scraper-lite",
-            "label": "Reddit Scraper Lite trudax / reddit-scraper-lite Pay-per-result Reddit web scraper that crawls posts, comments, communities, and users. Limit web scraping to a set number of posts or items, and extrac"
-          },
-          {
-            "url": "https://apify.com/thewolves/tripadvisor-reviews-scraper",
-            "label": "T R TripAdvisor Reviews Scraper thewolves / tripadvisor-reviews-scraper TripAdvisor reviews scraper API for hotels, restaurants, attractions and vacation rentals at $0.50 per 1,000 reviews. Extract st"
-          },
-          {
-            "url": "https://apify.com/theagents/trustpilot-reviews",
-            "label": "Fast Trustpilot Reviews Scraper API | TrustScores & Reviews theagents / trustpilot-reviews Lightning-fast Trustpilot Reviews Scraper that extracts 100-200 reviews per second at just $0.50 per 1K revie"
-          },
-          {
-            "url": "https://apify.com/store",
-            "label": "Apify Store"
-          },
-          {
-            "url": "https://docs.apify.com/api",
-            "label": "API reference"
-          },
-          {
-            "url": "https://apify.com/partners/actor-developers",
-            "label": "Get paid on Apify"
-          },
-          {
-            "url": "https://apify.com/partners",
-            "label": "Apify Partners"
-          },
-          {
-            "url": "https://apify.com/api",
-            "label": "APIs"
-          },
-          {
-            "url": "https://blog.apify.com/what-is-web-scraping/",
-            "label": "What is web scraping?"
-          },
-          {
-            "url": "https://blog.apify.com/best-web-scraping-tools/",
-            "label": "Best web scraping tools"
-          },
-          {
-            "url": "https://blog.apify.com/what-are-the-best-python-web-scraping-libraries/",
-            "label": "Python web scraping libraries"
-          },
-          {
-            "url": "https://apify.com/about",
-            "label": "About Apify"
-          }
-        ]
-      },
-      "recordDraft": {
-        "id": "ea0267d7c8f21c3b8d40042a19642ebc42b1c01d3889aac5c8ec64474da4bf33",
-        "name": "App Store Reviews Scraper API",
-        "kind": "BrowserApplication",
-        "url": "https://apify.com/thewolves/appstore-reviews-scraper",
-        "linkCheckedAt": "2026-12-16",
-        "linkCheckStatus": "ok",
-        "desc": "App Store reviews scraper for brand monitoring and sentiment analysis. Extract iOS app reviews with titles, version tracking and country-specific data. 100-200 reviews/sec at $0.10 per 1,000. Built by The Wolves. Apple API Limitation: Maximum 500 reviews per country per app."
-      },
-      "missingFields": [],
+      "missingFields": [
+        "org"
+      ],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     },
@@ -1259,7 +990,7 @@
           "Opportunity Desk"
         ],
         "pageTitle": "CJF Indigenous Health Journalism Fellowship – Canadian Journalism Foundation",
-        "checkedAt": "2026-12-16T08:58:54.462Z",
+        "checkedAt": "2026-12-17T19:57:39.861Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1279,7 +1010,7 @@
         "id": "c3a45c28554757a17fcd99f71728d03a9b0a9fed76474df08a7b366a62d7c733",
         "org": null,
         "title": "CJF Indigenous Health Journalism Fellowship – Canadian Journalism Foundation",
-        "summary": "CJF Indigenous Health Journalism Fellowship – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr.",
+        "summary": "CJF Indigenous Health Journalism Fellowship – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. The Shattered Mirror Supporters DONATE NOW About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. The Shattered Mirror Supporters DONATE NOW CJF Indigenous Health Journalism Fellowship Submit your application About the CJF Indigenous Health Journalism Fellowship: **Fellowship open to freelancers and newsrooms** Now in its third year, the CJF Indigenous Health Journalism Fellowship in partnership with the Canadian Medical Association is a groundbreaking initiative, aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada.",
         "type": "Fellowship",
         "scope": "open to freelancers and newsrooms** Now in its third year, the CJF Indigenous Health Journalism Fellowship in partnership with the Canadian Medical Association is a groundbreaking initiative, aimed at fostering expert reporting on critical health issues affecting Indigenous communities in Canada",
         "themes": [
@@ -1377,7 +1108,7 @@
           "Gmail Radar PLOT newsletter"
         ],
         "pageTitle": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "checkedAt": "2026-12-17T17:15:24.588Z",
+        "checkedAt": "2026-12-17T17:17:47.012Z",
         "httpStatus": 200,
         "contentType": "text/html; charset=UTF-8"
       },
@@ -1397,7 +1128,7 @@
         "id": "d4ddac2060a07e07e643f02590954c8babfdbe82e2ae0982eadf542e849771bb",
         "org": null,
         "title": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation",
-        "summary": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. The Shattered Mirror Supporters DONATE NOW About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr. The Shattered Mirror Supporters DONATE NOW CJF Hinton Award for Excellence in AI Safety Reporting The CJF Hinton Award for Excellence in AI Safety Reporting This annual award recognizes exceptional journalism that critically examines the safety implications of artificial intelligence (AI)—a transformative technology with far-reaching societal impacts.",
+        "summary": "CJF Hinton Award for Excellence in AI Safety Reporting – Canadian Journalism Foundation About The Board Committees Contact Annual Reports Impact and Future Plans Media Room As Journalism Goes, So Goes Democracy: A History of the Canadian Journalism Foundation J-Talks 2026 2025 2024 2023 2022 2021 2020 2019 2018 CJF Awards Award Categories CJF Tribute CJF Lifetime Achievement Award Jury Lifetime Achievement Award Video Gallery CJF Dr.",
         "type": "Award",
         "scope": "Open to Canadian journalists or teams whose work is published on a national media platform",
         "themes": [
@@ -1414,71 +1145,6 @@
       "missingFields": [
         "org"
       ],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
-      "category": "tools",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
-        "discoveryUrl": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures",
-        "discoveryProviders": [
-          "Gmail Radar PLOT newsletter"
-        ],
-        "pageTitle": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center",
-        "checkedAt": "2026-12-17T17:15:24.588Z",
-        "httpStatus": 200,
-        "contentType": "text/html; charset=UTF-8"
-      },
-      "evidence": {
-        "checks": {
-          "productSignal": true,
-          "function": true,
-          "access": true,
-          "license": false,
-          "licenseStatus": "not stated in captured source"
-        },
-        "sourceExcerpt": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center $ 0.00 0 Cart English Português Español $ 0.00 0 Cart Sign in/Register Details Date February 8 - March 7, 2027 Language English Alternative Modules 4 Add to Cart February 8 - March 7, 2027 $ 95.00 Investigating Platform and AI Safety Failures Overview Modules Instructor Tools/Applications Required Social platforms and AI chatbots shape how people access and exchange information, but understanding how these companies moderate content is essential to holding them accountable. Join Investigating Platform and AI Safety Failures , a four-week online course organized by the Knight Center and Indicator , running from February 8 to March 7, 2027 . Instructor Alexios Mantzarlis , co-founder of Indicator and former leader in Trust & Safety at Google and Cornell Tech, will guide journalists through practical investigative techniques to audit platform moderation, identify online harms, and uncover the actors and networks behind harmful content. By the end of the course, you will be able to: Understand how Trust & Safety teams define and address online harms. Identify and evaluate potentially harmful content, including through red-teaming AI chatbots. Audit online behaviors, from inauthentic coordination to mass posting. Investigate the actors and networks spreading harmful content. Use freely available tools and databases to investigate platform moderation and online safety failures. The course combines foundational concepts, hands-on exercises, and real-world investigations to help you develop repeatable research processes and produce accountability journalism about technology platforms. This course is designed for working journalists, editors, and journalism students interested in technology platforms, online safety, misinformation, and digital rights. No technical background is required. Enroll now and develop the investigative skills to examine how platforms shape online information and hold technology companies accountable. The course is organized into five modules, introducing the Trust & Safety landscape and building practical investigative skills through the Actors, Behaviors, Content (ABC) framework: Introduction Module: How Platforms Moderate (and How They Fail) Explore the history of Trust & Safety, how platforms define online harms, and the systems they use to moderate content. This module introduces the ABC framework and examines the gap between platforms’ policies and their actual enforcement. Module 1: Content — Evaluating What’s on the Platform and What’s Getting Through Learn how to identify and evaluate harmful content on social platforms, collect reliable samples, and assess moderation systems. Explore how recommendation algorithms surface problematic content and how to use data and AI to analyze content at scale. Module 2: Red Teaming AI Tools for Safety Discover how to investigate potential safety failures in AI tools by systematically testing their responses. Learn about red-teaming methods, testing personas, jailbreak techniques, and how to document and report findings. Module 3: Behaviors — Auditing Tactics, Platforms, and Economic Models Examine how harmful content spreads and how bad actors operate online. Explore techniques for detecting coordinated activity, identifying scam networks, analyzing account behavior, and understanding the economic incentives behind online deception. Module 4: Actors — Unmasking the Operators Behind Deception Go beyond the content and behaviors to investigate who’s behind them. Learn how to trace digital infrastructure, follow financial connections, identify account marketplaces, and map the operators responsible for online deception. Complimentary Indicator Pro Access As part of your course enrollment, you’ll receive two months of complimentary access to Indicator Pro, an investigative publication co-founded by instructor Alexios Mantzarlis. Your subscription will include access to the articles featured in the course, as well as Indicator’s full archive of investigations, audits, guides, and workshops. Enroll now to get immediate access to the Introduction Module and begin developing your investigative skills to uncover platform and AI safety failures. Questions? Contact us at journalismcourses@austin.utexas.edu . Alexios Mantzarlis is the co-founder of Indicator, an investigative publication on digital deception. He was previously the founding director of the Security, Trust, and Safety Initiative at Cornell Tech and a principal in Google’s Trust & Safety team. Alexios has spent more than a decade working at the intersection of digital media, platform integrity, and information quality. He started his career in Italian think tanks and at the United Nations, before moving to journalism as managing editor of Pagella Politica and later founding the International Fact-Checking Network at the Poynter Institute. Throughout this course, we will use the following tools and resources: Google Ads Transparency Center , LinkedIn Ad Library , Meta Ad Library , TikTok Commercial Content Library Similarweb (free account – you won’t need the paid subscription) BuiltWith X’s Community Notes data Content Credentials inspector and SynthID detector For data analysis and scraping – If you are fluent in coding, your terminal is enough If you are not (like me, your instructor!): Claude Cowork ($) / OpenAI Codex ($/free tier) / Goose (free if you use a local model) or other agentic desktop app. At a minimum, DB Browser for SQLite and a free account with an AI coding assistant. Wayback Machine Instructors Alexios Mantzarlis Recommended for you How Editors Make the News Happen: A Practical Guide to Newsroom Editing Beyond Copy Editing Learn More The Rise of Private News: Using SMS and Messaging for Deeper Engagement in Journalism Learn More Climate journalism: Investigative reporting for every beat Learn More Launching nonprofit newsrooms: Practical strategies for funding and growth Learn More Knight Center for Journalism in the Americas 300 West Dean Keeton Room 3.212 Austin, TX, 78712 Phone : 512-471-1391 Email: journalismcourses@austin.utexas.edu Explore About Us Knight Center for Journalism in the Americas LatAm Journalism Review ISOJ Social Facebook Youtube Instagram Start learning today! Get early access to learning opportunities from Journalism Courses by the Knight Center. SUBSCRIBE ×",
-        "structuredData": [
-          {
-            "@type": "WebPage",
-            "name": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center",
-            "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
-            "datePublished": "2026-12-09T00:02:13+00:00",
-            "dateModified": "2026-12-10T14:29:47+00:00"
-          },
-          {
-            "@type": "ImageObject",
-            "url": "https://journalismcourses.org/wp-content/uploads/2026/12/ml0bdrx8go0.jpg",
-            "contentUrl": "https://journalismcourses.org/wp-content/uploads/2026/12/ml0bdrx8go0.jpg"
-          },
-          {
-            "@type": "BreadcrumbList"
-          },
-          {
-            "@type": "WebSite",
-            "name": "Journalism Courses by Knight Center",
-            "description": "Online courses for journalists",
-            "url": "https://journalismcourses.org/"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
-        "name": "Investigating Platform and AI Safety Failures",
-        "kind": "Journalism Courses by Knight Center",
-        "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
-        "linkCheckedAt": "2026-12-17",
-        "linkCheckStatus": "ok",
-        "desc": "Investigating Platform and AI Safety Failures - Journalism Courses by Knight Center $ 0.00 0 Cart English Português Español $ 0.00 0 Cart Sign in/Register Details Date February 8 - March 7, 2027 Language English Alternative Modules 4 Add to Cart February 8 - March 7, 2027 $ 95.00 Investigating Platform and AI Safety Failures Overview Modules Instructor Tools/Applications Required Social platforms and AI chatbots shape how people access and exchange information, but understanding how these companies moderate content is essential to holding them accountable. Your subscription will include access to the articles featured in the course, as well as Indicator’s full archive of investigations, audits, guides, and workshops."
-      },
-      "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
       "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
     },
@@ -1611,64 +1277,6 @@
         "linkCheckedAt": "2026-12-16",
         "linkCheckStatus": "ok",
         "desc": "Modelo de plataformas digitais dificulta acesso universal à informação | Poder Tech"
-      },
-      "missingFields": [],
-      "reviewDecision": "evidence_complete_for_record_draft",
-      "note": "Ficha preliminar baseada no conteúdo capturado da página. Campos sem evidência permanecem ausentes; a aprovação depende do gate independente de publicação."
-    },
-    {
-      "schemaVersion": 1,
-      "id": "c2cd71c8f5df53d65593a5de0fddf3fea923f425a93a5bc6ed7d2105ce432b4b",
-      "category": "opportunities",
-      "status": "draft_only",
-      "publicationReady": false,
-      "source": {
-        "url": "https://www.naree.org/bivins-fellowship",
-        "discoveryUrl": "https://grantsforjournalists.com/grant/naree-bivins-fellowship",
-        "discoveryProviders": [
-          "Grants for Journalists"
-        ],
-        "pageTitle": "Bivins Fellowship",
-        "checkedAt": "2026-12-17T17:14:35.375Z",
-        "httpStatus": 200,
-        "contentType": "text/html;charset=utf-8"
-      },
-      "evidence": {
-        "checks": {
-          "callSignal": true,
-          "deadline": "2027-05-01",
-          "eligibility": true,
-          "rolling": false
-        },
-        "sourceExcerpt": "Bivins Fellowship — NAREE National Association of Real Estate Editors Bivins Fellowship The 2027 Application for the NAREE Bivins Fellowship is now open. Application deadline is May 1, 2027. Note that fellowships are for 3 nights maximum. 2027 Bivins Fellowship Application Form 2027 Application Form Available Through May 1, 2027 NAREE Bivins Fellowship Grants cover hotel costs during NAREE’s Annual Conference. Please note that grants will only be given for hotel stays during the conference (Monday night through Wednesday night). For a Thursday night stay, you can book directly with the hotel for the Media rate. Please email mdkimball@naree.org for the code/link. WHO CAN APPLY : The NAREE Bivins professional development fellowship was created for independent journalists working for the news division of independent news outlets. • Bona fide digital, print and broadcast journalists — freelance or staff writers, reporters, editors, columnists and broadcast producers— covering residential and commercial real estate, mortgage and finance, the business of real estate, home and urban design, luxury housing, green building, architecture, housing policy among other topics for bona fide news outlets. • NAREE defines bona fide news outlets as those independent of sponsoring organizations/ advertising control, not affiliated with trade associations, lobby groups, PR firms, real estate brokerage companies or any companies in the broad field of real estate – building companies, developers, architects, etc. or governmental entities. The Fellowship is named for NAREE past president and veteran award-winning journalist, Ralph Bivins for his devotion to the group. Note: Both NAREE Active member working journalists and non-member working journalists are eligible to apply. NAREE members must be active members in good standing. There is no fee for NAREE active members who have paid their 2026-2027 dues in full. Note that entrance into the 2027 Journalism Competition also counts as paying your membership dues. Renew your membership without entering the competition here . Journalist non-members must pay a $75 application fee, which can be applied to annual membership dues. Join NAREE here . NAREE dues are not tax deductible as a charitable contribution for federal tax purposes, but may be deducted as a business expense. NAREE is a non-profit trade organization. IRS registration is #51-1036401. NAREE UNIVERSITY The goal of NAREE’s Annual Bivins Fellowship is to provide travel stipends to NAREE’s Annual Conference to enhance the profession of real estate journalism. NAREE University professional development sessions at the Annual Conference offer journalists – both new to the real estatebeat and veterans – a chance to enhance skills and broaden the spectrum of industry sources. The NAREE Conference’s panel discussions and presentations provide journalists with current industry data, trend analysis and insightful forecasts. JUDGING: Fellowship applications may be judged by the faculty of an accredited university's journalism department. DEADLINE: Submit through this portal by May 1. NAREE Bivins Fellowship provides Travel Grants for Real Estate Journalists attending NAREE’s Annual Conference. This year, #NAREE2027 will be held at the Hyatt Regency in Austin, TX. NAREE’s travel stipend is available for check-in as early as Monday, June 21 and up to check-out on Thursday, June 24. If you want to extend your stay, you will have to cover those weekend dates on your own, but the conference rate may be available to those who ask early. ©2026 NAREE, All Rights Reserved",
-        "structuredData": [
-          {
-            "@type": "WebSite",
-            "name": "NAREE",
-            "description": "",
-            "url": "https://www.naree.org"
-          }
-        ],
-        "tabularData": [],
-        "resourceLinks": []
-      },
-      "recordDraft": {
-        "id": "c2cd71c8f5df53d65593a5de0fddf3fea923f425a93a5bc6ed7d2105ce432b4b",
-        "org": "NAREE",
-        "title": "Bivins Fellowship",
-        "summary": "Bivins Fellowship — NAREE NAREE Home About About NAREE Board of Directors President's Notebook Chairs' Corner Executive Director's Journal NAREE Presidents Conference Code of Conduct Policy Contact Membership Why Join NAREE?",
-        "type": "Fellowship",
-        "scope": "journalists and non-member working journalists are eligible to apply",
-        "themes": [
-          "Jornalismo"
-        ],
-        "fit": 5,
-        "deadline": "2027-05-01",
-        "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-        "eligibility": "parcial",
-        "status": "aberta",
-        "rules": "https://www.naree.org/bivins-fellowship",
-        "apply": "https://www.naree.org/bivins-fellowship"
       },
       "missingFields": [],
       "reviewDecision": "evidence_complete_for_record_draft",
