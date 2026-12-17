@@ -1,6 +1,15 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
+  "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
+  "name": "Investigating Platform and AI Safety Failures",
+  "kind": "software para análise de dados",
+  "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
+  "linkCheckedAt": "2026-12-17",
+  "linkCheckStatus": "ok",
+  "desc": "Como os editores fazem as notícias acontecer: um guia prático para edição de sala de notícias Além de edição de cópia Saiba mais Sua assinatura incluirá o acesso aos artigos apresentados no curso, bem como o arquivo completo de investigações, auditorias, guias e oficinas do Indicador."
+}, 
+{
   "id": "datasette-lite",
   "name": "Datasette Lite",
   "kind": "Exploração de dados no navegador",
