@@ -10,6 +10,7 @@ on:
       - 'scripts/check-daily-publication-target.js'
       - 'tests/daily-publication-target.test.js'
       - 'scripts/publish-approved.js'
+      - 'data/tool-resource-types.js'
       - 'scripts/opportunity-correction.js'
       - 'tests/public-opportunity-sync.test.js'
       - 'scripts/build-automated-publications.js'
@@ -229,7 +230,7 @@ jobs:
           node - <<'NODE'
           const fs=require('fs');
           let html=fs.readFileSync('index.html','utf8');
-          for(const part of ['public-opportunities','datasets','sources','tools','changelog','dataset-collections','deadlines']){
+          for(const part of ['public-opportunities','datasets','sources','tools','changelog','dataset-collections','deadlines','tool-resource-types']){
             const rx=new RegExp('data/'+part+'[.]js[?]v=[^" ]+','g');
             html=html.replace(rx,'data/'+part+'.js?v=editorial-'+process.env.RUN_ID);
           }
@@ -259,6 +260,7 @@ jobs:
         run: |
           node - <<'NODE'
           const fs=require('fs'),vm=require('vm'),cp=require('child_process');
+          const {isSoftware}=require('./data/tool-resource-types');
           const categories=['opportunities','tools','datasets'];
           function load(source,key){
             const ctx={window:{RADAR_PARTS:{}}};
@@ -273,7 +275,7 @@ jobs:
             const before=load(cp.execFileSync('git',['show','HEAD:'+path],{encoding:'utf8',maxBuffer:20*1024*1024}),key);
             const after=load(fs.readFileSync(path,'utf8'),key);
             const known=new Set(before.map(x=>String(x.id)));
-            const added=after.filter(x=>!known.has(String(x.id)));
+            const added=after.filter(x=>!known.has(String(x.id))&&(key!=='tools'||isSoftware(x)));
             lines.push('- '+key+': '+added.length+' novo(s)');
             if(added.length<2){shortfall=true;lines.push('  - ALERTA: menos de 2 novos registros nesta execução.');}
           }

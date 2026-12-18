@@ -2,6 +2,7 @@
 const fs = require('node:fs');
 const {bahiaDate} = require('./check-daily-publication-target');
 const {datasetCollection} = require('../data/dataset-collections');
+const {isSoftware,resourceType,labels} = require('../data/tool-resource-types');
 
 const catalogs = {
   opportunities: {path:'data/public-opportunities.js', type:'nova-oportunidade', route:'oportunidade'},
@@ -34,9 +35,11 @@ function reconcilePublications(day, changelog, assets, base) {
       if (!record) {missing.push(id); continue;}
       if (previouslyAnnounced.has(id)) {reannounced.push(id); continue;}
       const collection = category === 'datasets' ? datasetCollection(record) : null;
-      confirmed.push({id, title:record.title || record.name, origin:origins.get(id), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection:collection.label,collectionKey:collection.key} : {})});
+      confirmed.push({id, title:record.title || record.name, origin:origins.get(id), ...(category==='tools'&&!isSoftware(record)?{referenceType:resourceType(record)}:{}), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection:collection.label,collectionKey:collection.key} : {})});
     }
-    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(confirmed.map(item => item.collectionKey || item.id)).size, automaticResources:new Set(confirmed.filter(item=>item.origin==='automatica').map(item=>item.collectionKey||item.id)).size};
+    const eligible=confirmed.filter(item=>!item.referenceType);
+    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(eligible.map(item => item.collectionKey || item.id)).size,
+      automaticResources:new Set(eligible.filter(item=>item.origin==='automatica').map(item=>item.collectionKey||item.id)).size};
   }
   return result;
 }
@@ -85,7 +88,7 @@ async function main() {
   else {
     for (const [category, data] of Object.entries(report.categories)) {
       rows.push('### ' + category + ' · ' + data.confirmed.length + ' confirmado(s)');
-      rows.push(...data.confirmed.map(item => '- [' + item.title.replace(/[\[\]\r\n]/g, ' ') + '](' + item.url + ')' + (item.collection ? ' · ' + item.collection : '')));
+      rows.push(...data.confirmed.map(item => '- [' + item.title.replace(/[\[\]\r\n]/g, ' ') + '](' + item.url + ')' + (item.collection ? ' · ' + item.collection : '')+(item.referenceType?' · '+labels[item.referenceType]:'')));
       if (category === 'datasets') rows.push('- Coleções ou bases distintas: ' + data.distinctResources);
       if (data.reannounced.length) rows.push('- Fichas já anunciadas antes: ' + data.reannounced.length);
       if (data.missing.length) rows.push('- IDs no changelog ausentes no catálogo: ' + data.missing.join(', '));

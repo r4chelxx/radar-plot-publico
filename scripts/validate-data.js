@@ -2,6 +2,7 @@
 const fs=require("fs"),vm=require("vm"),path=require("path");
 const {summarizeQuality}=require('./catalog-metadata-policy');
 const {isEditorialPage}=require('./tool-publication-evidence');
+const {labels}=require('../data/tool-resource-types');
 const {publicContentIssues}=require('./public-content-policy');
 const files=["data/opportunities.js","data/datasets.js","data/sources.js","data/tools.js","data/changelog.js"];
 let errors=[],warnings=[];
@@ -81,6 +82,8 @@ const toolIds=new Set();
 for(const t of tools){
   if(!t.id||toolIds.has(t.id)) errors.push("tool: missing or duplicate id "+t.id); else toolIds.add(t.id);
   if(!t.name||!t.kind||!t.url||!/^https?:\/\//.test(t.url)) errors.push("tool "+t.id+": missing metadata or invalid URL");
+  if(Object.hasOwn(t,"resourceType")&&!Object.hasOwn(labels,t.resourceType)) errors.push("tool "+t.id+": invalid resource type");
+  if(t.docs&&!/^https:\/\//i.test(t.docs)) errors.push("tool "+t.id+": invalid documentation URL");
   if(isEditorialPage(t)) errors.push("tool "+t.id+": editorial article or press release cannot be catalogued as a tool");
 }
 const dseen=new Set();

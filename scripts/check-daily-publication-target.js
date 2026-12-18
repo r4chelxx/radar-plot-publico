@@ -5,6 +5,7 @@ const fs=require('node:fs');
 const cp=require('node:child_process');
 const vm=require('node:vm');
 const {datasetIdentity}=require('../data/dataset-collections');
+const {isSoftware}=require('../data/tool-resource-types');
 const categories=['opportunities','tools','datasets'];
 function parseCatalog(source,key){
  const context={window:{RADAR_PARTS:{}}};
@@ -16,7 +17,8 @@ function addedCounts(before,after){
  return Object.fromEntries(categories.map(category=>{
   const identity=record=>category==='datasets'?datasetIdentity(record):String(record.id);
   const known=new Set((before[category]||[]).map(identity));
-  const unique=new Set((after[category]||[]).map(identity));
+  const records=after[category]||[];
+  const unique=new Set((category==='tools'?records.filter(isSoftware):records).map(identity));
   let added=0;
   for(const id of unique)if(!known.has(id))added++;
   return [category,added];
