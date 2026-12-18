@@ -1,6 +1,7 @@
 // Deterministic backlog rotation across historical public leads, not just today's discovery.
 const {identity,isStaticEditorialAsset}=require('./lead-identity');
 const {articleIdFromGoogleNewsUrl,storedPublisherUrl}=require('./google-news-link');
+const {classifyLead}=require('./lead-category');
 const TERMINAL=new Set(['published','duplicate','rejected']);
 const isArchivedOpportunity=lead=>lead.editorialStatus==='archived'&&lead.archiveKind==='closed-opportunity';
 const isGoogleNewsWrapper=url=>Boolean(articleIdFromGoogleNewsUrl(url));
@@ -48,9 +49,8 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const accessibilityRank=x=>['http-error','fetch-failed','non-html','blocked-url'].includes(x.pageStatus)?1:0;
  const nowMs=now.getTime();
  const all=[...seen.values()].filter(item=>!isStaticEditorialAsset(item.url));
- // Keep the technical inspection budget focused on publishable categories.
- // Uncategorized/navigation pages remain in history but must not displace
- // opportunities, datasets, or tools from the rotating evidence batch.
+ // Keep navigation and other low-signal pages outside the evidence batch.
+ // A limited share of routine rechecks can rotate into first visits below.
 
  function isNoiseCandidate(x){
   const title=String(x.title||'').trim();
@@ -165,29 +165,54 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const selected=balancedTake(ordered,cap,reservedFirst);
  const archived=eligibleReady.filter(x=>isArchivedOpportunity(x)&&!x.catalogRenewalHint);
  selected.push(...archived.slice(0,cap-selected.length));
- // Inspect a small sample of unclassified pages using spare capacity. This
- // is for classification only. Leave direct candidates and rechecks first.
- const explorationLimit=Math.min(cap-selected.length,Math.floor(cap/10),30);
- const hostExploration=new Map();
- const exploration=restored.filter(item=>!isCatalogCategory(item)&&!item.lastInspectedAt
+ // Use spare slots first. Within a full batch, rotate a bounded share of
+ // routine rechecks. First visits, explicit retries and urgent calls keep their slots.
+ const spare=cap-selected.length;
+ const urgent=item=>{
+  const deadline=Date.parse(item.deadline||item.structuredEvidence?.deadline||'');
+  return item.category==='opportunities'&&Number.isFinite(deadline)
+   &&deadline>=nowMs-86400000&&deadline-nowMs<=30*86400000;
+ };
+ const replaceable=selected.filter(item=>item.origin==='historical'
+  &&Number.isFinite(Date.parse(item.lastInspectedAt||''))&&!reservedIds.has(item.id)
+  &&!retryIds.has(item.id)&&!item.catalogRenewalHint&&item.reviewPriority!=='high'&&!urgent(item)).reverse();
+ const reservedExploration=Math.min(replaceable.length,Math.floor(cap/20),12);
+ const explorationLimit=Math.min(spare+reservedExploration,Math.floor(cap/10),30);
+ const sampleEligible=restored.filter(item=>!isCatalogCategory(item)&&!item.lastInspectedAt
   &&!(Date.parse(item.retryAfterAt||'')>nowMs)&&!isGoogleNewsWrapper(item.url)
-  &&!/^(?:home|in[ií]cio|skip to main content|ir para o conte[uú]do|menu|login|sign in|contato|contact|privacy policy)$/i.test(String(item.title||'').trim())
-  &&(!options.knownCatalog||!options.knownCatalog(item)))
-  .sort((a,b)=>String(a.firstSeen||'').localeCompare(String(b.firstSeen||''))||a.id.localeCompare(b.id));
- let explored=0;
- for(const item of exploration){
-  if(explored>=explorationLimit)break;
+  &&(!options.knownCatalog||!options.knownCatalog(item)));
+ const navigation=item=>{
+  const title=String(item.title||'').trim();
+  const path=new URL(item.url).pathname.replace(/\/+$/,'');
+  return /^(?:home|in[ií]cio|skip to main content|ir para o conte[uú]do|menu|login|sign in|contato|contact|privacy policy)$/i.test(title)
+   ||/^\/(?:login|sign-in|contato|contact|privacy(?:-policy)?)$/i.test(path);
+ };
+ let explorationNavigationExcluded=0;
+ const exploration=[];
+ for(const item of sampleEligible){
+  if(!hostOf(item))continue;
+  if(navigation(item)){explorationNavigationExcluded++;continue;}
+  const category=classifyLead({title:item.title,url:item.url});
+  exploration.push({item,signal:category!=='uncategorized'});
+ }
+ exploration.sort((a,b)=>Number(b.signal)-Number(a.signal)
+  ||String(a.item.firstSeen||'').localeCompare(String(b.item.firstSeen||''))||a.item.id.localeCompare(b.item.id));
+ const hostExploration=new Map(),explored=[];
+ for(const {item} of exploration){
+  if(explored.length>=explorationLimit)break;
   const host=hostOf(item);
   const count=hostExploration.get(host)||0;
-  if(!host||count>=3)continue;
-  selected.push({...item,classificationSample:true});
+  if(count>=3)continue;
+  explored.push({...item,classificationSample:true});
   hostExploration.set(host,count+1);
-  explored++;
  }
+ const explorationRotatedRechecks=Math.max(0,explored.length-spare);
+ const rotatedIds=new Set(replaceable.slice(0,explorationRotatedRechecks).map(item=>item.id));
+ const finalSelection=selected.filter(item=>!rotatedIds.has(item.id)).concat(explored);
  return {
-  explorationSelected:explored, explorationPool:exploration.length,
-  selected,total:all.length,alreadyInCatalog,ready:ready.length,waiting:actionable.length-ready.length,
-  eligibleReady:eligibleReady.length+explored,deferredWrappers:ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).length,
+  explorationSelected:explored.length,explorationPool:exploration.length,explorationNavigationExcluded,explorationRotatedRechecks,
+  selected:finalSelection,total:all.length,alreadyInCatalog,ready:ready.length,waiting:actionable.length-ready.length,
+  eligibleReady:eligibleReady.length+explored.length,deferredWrappers:ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).length,
   deferredDatasetHost:ready.filter(x=>x.category==='datasets').length-eligibleReady.filter(x=>x.category==='datasets').length,
   deferredFailedHost:ready.filter(x=>!isGoogleNewsWrapper(x.url)).length-eligibleReady.filter(x=>!isGoogleNewsWrapper(x.url)).length,
   excluded:all.length-actionable.length

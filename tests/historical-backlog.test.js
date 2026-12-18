@@ -223,3 +223,26 @@ test('spare inspection slots sample unclassified pages without displacing action
  assert.equal(result.explorationSelected,4);
  assert(result.selected.slice(1).every(x=>x.classificationSample));
 });
+
+test('a full batch rotates routine rechecks into first visits without dropping urgent candidates',()=>{
+ const now=new Date('2026-12-18T15:50:00Z');
+ const due=Array.from({length:25},(_,i)=>lead('routine-'+i,{
+  url:'https://example.org/grant/routine-'+i,lastInspectedAt:'2026-11-16T00:00:00Z'
+ }));
+ const urgent=lead('urgent',{url:'https://example.org/grant/urgent',
+  deadline:'2026-12-19',lastInspectedAt:'2026-11-16T00:00:00Z'});
+ const first=lead('first',{url:'https://example.org/grant/first'});
+ const sample=lead('new-classification',{
+  url:'https://other.example.org/2027/reporting-fellowship',category:'uncategorized'
+ });
+ const nav=lead('navigation',{title:'Contato',url:'https://other.example.org/contato',category:'uncategorized'});
+ const all=state([urgent,first,...due,nav,sample]);
+ const result=selectBacklog(all,[],20,now);
+ assert.equal(result.selected.length,20);
+ assert(result.selected.some(item=>item.url===first.url));
+ assert(result.selected.some(item=>item.url===urgent.url));
+ assert.equal(result.explorationRotatedRechecks,1);
+ assert.equal(result.explorationNavigationExcluded,1);
+ assert.deepEqual(result.selected.filter(item=>item.classificationSample).map(item=>item.url),[sample.url]);
+ assert.equal(selectBacklog(state([first,urgent,sample]),[],2,now).explorationSelected,0);
+});
