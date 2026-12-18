@@ -29,6 +29,9 @@ on:
       - 'tests/tool-publication-evidence.test.js'
       - 'tests/automated-publication.test.js'
       - 'scripts/test-editorial-pipeline.js'
+      - 'scripts/build-editorial-record-drafts.js'
+      - 'scripts/filter-rejected-approvals.js'
+      - 'tests/publication-pipeline.test.js'
       - 'data/datasets.js'
       - 'data/tools.js'
       - 'data/opportunities.js'
@@ -105,6 +108,7 @@ jobs:
           bash -n scripts/persist-review-retries.sh
           bash -n scripts/persist-encrypted-review-queue.sh
           node scripts/test-editorial-pipeline.js
+          node --test tests/publication-pipeline.test.js
       - name: Test discovery approval handoff
         run: node --test tests/merge-source-approvals.test.js tests/tool-publication-evidence.test.js
       - name: Test deterministic automated publication gate
