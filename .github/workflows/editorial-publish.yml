@@ -75,7 +75,7 @@ permissions:
 jobs:
   publish:
     # Production hold during the Radar 1.0 audit remediation.
-    if: github.event_name == 'pull_request'
+    if: github.event_name == 'pull_request' || (vars.RADAR_RESUME_PRODUCTION == 'true' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'))
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
