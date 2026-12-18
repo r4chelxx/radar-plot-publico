@@ -577,19 +577,20 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "auto-bb0102a309c11199",
-    "title": "National Press Club Scholarship Opportunities - Journalism Institute",
+    "title": "National Press Club — bolsas de jornalismo 2027",
     "org": "National Press Club Journalism Institute",
-    "summary": "2027 Os pedidos de bolsas do National Press Club estão abertos até 15 de março. Oportunidades para o ensino médio, faculdade, e estudantes de pós-graduação jornalistas.",
+    "summary": "O National Press Club oferece seis bolsas para estudantes de jornalismo do ensino médio, da graduação e da pós-graduação. As inscrições encerram em 15 de março de 2027, às 23h59 no horário do leste dos EUA.",
     "type": "Scholarship",
     "themes": [
       "Jornalismo"
     ],
-    "scope": "Veja abaixo os detalhes e os requisitos de elegibilidade. Para ser elegível, os candidatos devem: ser um ensino médio sênior no processo de inscrição para admissão em uma faculdade ou universidade credenciada nos EUA têm uma média de 3.0 pontos de série ou plano superior para prosseguir uma carreira em jornalismo Os estudantes não precisam ser um cidadão dos EUA para se candidatar a esta bolsa de estudos. Os estudantes não precisam ser cidadãos dos EUA para se candidatar a esta bolsa de estudos. para acontecer durante o semestre eles receberiam a bolsa Forneça uma carta ou e-mail de aceitação mostrando que eles garantiram um estágio de jornalismo no local em Washington, D.C., para ocorrer durante o semestre eles receberiam a bolsa (isso não é necessário no momento da aplicação) Plano para prosseguir uma carreira em jornalismo Os estudantes não precisam ser um cidadão dos EUA para se candidatar, mas devem frequentar uma faculdade ou universidade credenciada nos EUA para esta bolsa de estudos. Para ser elegível, os candidatos devem: ser um estudante universitário júnior ou sênior em ascensão demonstrado plano de experiência de escrita esportiva para prosseguir uma carreira em escrita esportiva Os estudantes não precisam ser um cidadão dos EUA para se candidatar, mas devem participar de uma faculdade ou universidade acreditada nos EUA para esta bolsa de estudos. Para ser elegível,",
+    "scope": "Os requisitos variam conforme a bolsa. Várias aceitam estudantes sem cidadania americana, geralmente vinculados ou em processo de admissão em instituições dos EUA. A bolsa Feldman de pós-graduação exige cidadania americana.",
     "deadline": "2027-03-15",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "deadlineStatus": "Prazo oficial: 15 de março de 2027, às 23h59 no horário do leste dos EUA (EDT).",
     "status": "aberta",
     "rules": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
-    "apply": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/"
+    "apply": "https://press.secure-platform.com/site/solicitations/102006/home",
+    "deadlineAt": "2027-03-15T23:59:00-04:00"
   },
   {
     "id": "auto-83e4332c60dac292",
@@ -609,21 +610,22 @@ window.RADAR_PARTS.opportunities=[
   },
   {
     "id": "auto-88af5c980681b9a5",
-    "title": "IJ4EU Impact Award",
+    "title": "IJ4EU Impact Award 2026",
     "org": "IJ4EU",
-    "summary": "O IJ4EU (Investigative Journalism for Europe) é um fundo de apoio ao jornalismo de investigação transfronteiras na União Europeia e em toda a sua União Europeia. Fornecemos subvenções a equipas de jornalistas ou organizações de notícias na Europa que investigam temas de interesse público. A missão do IJ4EU é reforçar o papel de vigilante do jornalismo investigativo na Europa. O seu objectivo é promover e reforçar a colaboração entre jornalistas e jornalistas europeus, proporcionando-lhes financiamento, orientação, formação, apoio especializado e oportunidades de rede. Procura também aumentar o valor e incentivar o jornalismo investigativo de qualidade e construir confiança no Quarto Estado. A nossa actividade principal consiste em conceder subsídios ao jornalismo investigativo transfronteiras . Até à data, o fundo da UE IJ4 desembolsou mais de 4 milhões de euros em subvenções a projectos",
+    "summary": "O prêmio reconhece investigações jornalísticas transfronteiriças publicadas no ano anterior. A edição de 2026 previa três prêmios de € 5 mil e encerrou as indicações em abril.",
     "type": "Award",
     "themes": [
       "Meio ambiente",
       "Jornalismo investigativo",
       "Jornalismo"
     ],
-    "scope": "Em 2020, o IJ4EU lançou um prémio monetário para o jornalismo de investigação transfronteiras na Europa, aberto a todos os jornalistas e não apenas aos que receberam uma subvenção do IJ4EU. Todos os pedidos devem ser enviados em inglês através da nossa plataforma Good Grants segura. Todas as candidaturas devem ser apresentadas através da plataforma Good Grants . Os países elegíveis incluem os 27 Estados-Membros da UE e os seguintes países terceiros: Albânia, Bósnia e Herzegovina, Geórgia, Islândia, Liechtenstein, Montenegro, Macedónia do Norte, Noruega, Sérvia e Ucrânia. A elegibilidade baseia-se na residência (onde vive e trabalha) e não na nacionalidade (cidadania). Os membros da equipe com sede em países de qualquer lugar do mundo são bem-vindos a participar, mas devem fazer parte de equipes que cumpram os critérios geográficos fundamentais descritos acima. Por outras palavras, devem fazer parte de equipas com membros com sede em, pelo menos, dois países participantes da Europa Criativa na Europa. Além disso, aplicam-se as seguintes condições aos jornalistas que participam de locais fora dos países “níveis” acima enumerados: A sua participação não deverá constituir uma parte substancial do inquérito; O seu envolvimento deve ser necessário e relevante para a investigação",
-    "deadline": "2026-12-01",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "scope": "Podiam ser indicadas investigações com jornalistas sediados em pelo menos dois países europeus participantes da vertente intersetorial do Creative Europe. A indicação devia ser enviada em inglês.",
+    "deadline": "2026-04-23",
+    "deadlineStatus": "Indicações encerradas em 23 de abril de 2026 às 23h59 CEST, conforme a edição de 2026.",
     "status": "encerrada",
-    "rules": "https://investigativejournalismforeu.net/faq/",
-    "apply": "https://investigativejournalismforeu.net/faq/"
+    "rules": "https://investigativejournalismforeu.net/awards/the-ij4eu-impact-award/",
+    "apply": null,
+    "deadlineAt": "2026-04-23T23:59:00+02:00"
   },
   {
     "id": "auto-f69a2b7213eec40e",
@@ -817,22 +819,6 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
     "apply": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
     "desc": "Fellowship da Universidade de Michigan para jornalistas em meio de carreira, com apoio informado de US$ 85 mil e US$ 5 mil para mudança. O prazo cadastrado para candidaturas internacionais foi 1º de dezembro de 2026."
-  },
-  {
-    "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
-    "title": "Knight-Wallace Fellowship (International Applicants)",
-    "org": "Wallace House Center for Journalists",
-    "summary": "Oferece a jornalistas selecionados um ano acadêmico de estudo, colaboração e acesso aos recursos da Universidade de Michigan para desenvolver um projeto jornalístico ambicioso.",
-    "type": "Fellowship",
-    "themes": [
-      "Jornalismo"
-    ],
-    "scope": "Knight-Wallace Fellowship (International Applicants) - GFMD « Back to all Fundings Knight-Wallace Fellowship (International Applicants) Organisation: Wallace House Center for Journalists Status: Open Type: Fellowship Theme: Media support Deadline: 01/12/2026 Eligibility: International (non-U.S.",
-    "deadline": "2026-12-01",
-    "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "encerrada",
-    "rules": "https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants",
-    "apply": "https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants"
   },
   {
     "id": "0fa208338a4bcde2366d9b583e4b5146aa53ad03993c853df2a6945051acceb1",
@@ -3779,8 +3765,8 @@ window.RADAR_PARTS.opportunities=[
       }
     ],
     "id": "kw",
-    "summary": "Fellowship presencial de oito meses para jornalistas experientes desenvolverem um projeto de estudo próprio.",
-    "title": "Knight-Wallace Fellowship 2027–28",
+    "summary": "A bolsa presencial da University of Michigan oferece um ano acadêmico de estudos para jornalistas. Para profissionais sem cidadania americana, as inscrições desta edição encerraram em 1º de dezembro de 2026.",
+    "title": "Knight-Wallace Fellowship 2027–28 · candidaturas internacionais",
     "org": "Wallace House / University of Michigan",
     "type": "Fellowship",
     "themes": [
@@ -3788,14 +3774,17 @@ window.RADAR_PARTS.opportunities=[
       "Dados",
       "Visual"
     ],
-    "scope": "Internacional",
+    "scope": "Jornalistas sem cidadania americana, inclusive quem atua nos EUA, com pelo menos cinco anos de experiência e atuação atual na área.",
     "deadline": "2026-12-01",
-    "deadlineStatus": "confirmado",
+    "deadlineStatus": "Prazo internacional confirmado pela Wallace House. Inscrições encerradas em 1º de dezembro de 2026.",
     "status": "encerrada",
     "rules": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/international-applicants/",
     "apply": "https://knightwallacefellowshipapplications.secure-platform.com/",
     "verified": "2026-10-02",
-    "desc": "Candidaturas internacionais abertas para 2027–28, com prazo em 01/12/2026. Exige mínimo de cinco anos de experiência e atuação atual em jornalismo. A candidatura deve ser escrita pela própria candidata, sem apoio de IA."
+    "desc": "A bolsa presencial da University of Michigan oferece um ano acadêmico de estudos para jornalistas. Para profissionais sem cidadania americana, as inscrições desta edição encerraram em 1º de dezembro de 2026.",
+    "aliases": [
+      "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55"
+    ]
   },
   {
     "value": "taxas cobertas + £2.000/mês + viagem e visto",
@@ -6076,5 +6065,37 @@ window.RADAR_PARTS.opportunities=[
       "Apoio editorial"
     ],
     "desc": "FIRE aceita freelancers investigativos fora dos EUA e sem restrição de cidadania, mas trabalha apenas com histórias para veículos em inglês. O caminho real começa pela FIRE Consultancy; grants da Virtual Newsroom dependem de convite posterior."
+  },
+  {
+    "value": "US$85 mil + US$5 mil de relocação",
+    "duration": "8 meses (ago–abr)",
+    "modality": "Presencial · Ann Arbor, Michigan",
+    "documents": [
+      "3 amostras recentes de trabalho",
+      "materiais da candidatura conforme edital"
+    ],
+    "restrictions": [
+      "mínimo de 5 anos de experiência jornalística",
+      "candidatura deve ser escrita sem assistência de IA"
+    ],
+    "opens": "2026-10-01",
+    "id": "kw-us-2027-28",
+    "summary": "A bolsa presencial da University of Michigan oferece um ano acadêmico de estudos para jornalistas. Cidadãos americanos podem se candidatar até 1º de fevereiro de 2027, inclusive se trabalham no exterior.",
+    "title": "Knight-Wallace Fellowship 2027–28 · candidaturas dos EUA",
+    "org": "Wallace House / University of Michigan",
+    "type": "Fellowship",
+    "themes": [
+      "Investigação",
+      "Dados",
+      "Visual"
+    ],
+    "scope": "Jornalistas com cidadania americana, pelo menos cinco anos de experiência e atuação atual na área, inclusive profissionais de veículos estrangeiros.",
+    "deadline": "2027-02-01",
+    "deadlineStatus": "Prazo dos candidatos dos EUA confirmado pela Wallace House em 1º de fevereiro de 2027.",
+    "status": "aberta",
+    "rules": "https://wallacehouse.umich.edu/knight-wallace/how-to-apply/preparing-your-application/",
+    "apply": "https://knightwallacefellowshipapplications.secure-platform.com/",
+    "verified": "2026-12-18",
+    "desc": "A bolsa presencial da University of Michigan oferece um ano acadêmico de estudos para jornalistas. Cidadãos americanos podem se candidatar até 1º de fevereiro de 2027, inclusive se trabalham no exterior."
   }
 ];

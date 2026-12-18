@@ -10,6 +10,8 @@ on:
       - 'scripts/check-daily-publication-target.js'
       - 'tests/daily-publication-target.test.js'
       - 'scripts/publish-approved.js'
+      - 'scripts/opportunity-correction.js'
+      - 'tests/public-opportunity-sync.test.js'
       - 'scripts/build-automated-publications.js'
       - 'scripts/merge-approved-manifests.js'
       - 'tests/opportunity-renewal-publication.test.js'

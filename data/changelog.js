@@ -1,5 +1,61 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
+{
+  "date": "2026-12-18",
+  "type": "retificacao-oportunidade",
+  "title": "Retificações de oportunidades — 18/12/2026",
+  "items": [
+    {
+      "id": "auto-bb0102a309c11199",
+      "title": "National Press Club — bolsas de jornalismo 2027",
+      "fields": [
+        "title",
+        "summary",
+        "scope",
+        "deadlineStatus",
+        "deadlineAt",
+        "apply"
+      ],
+      "origin": "manual"
+    },
+    {
+      "id": "auto-88af5c980681b9a5",
+      "title": "IJ4EU Impact Award 2026",
+      "fields": [
+        "title",
+        "summary",
+        "scope",
+        "deadline",
+        "deadlineAt",
+        "deadlineStatus",
+        "rules",
+        "apply"
+      ],
+      "origin": "manual"
+    },
+    {
+      "id": "kw",
+      "title": "Knight-Wallace Fellowship 2027–28 · candidaturas internacionais",
+      "fields": [
+        "title",
+        "summary",
+        "desc",
+        "scope",
+        "deadline",
+        "deadlineStatus",
+        "status",
+        "rules"
+      ],
+      "origin": "manual"
+    },
+    {
+      "id": "kw-us-2027-28",
+      "title": "Knight-Wallace Fellowship 2027–28 · candidaturas dos EUA",
+      "origin": "manual"
+    }
+  ],
+  "detail": "As modalidades internacional e dos EUA da Knight-Wallace passam a ter fichas próprias. Corrigidos o público e o horário das bolsas do National Press Club e o prazo da edição de 2026 do IJ4EU Impact Award."
+},
   {
     "date": "2026-12-18",
     "type": "nova-oportunidade",
@@ -4021,10 +4077,6 @@ window.RADAR_PARTS.changelog=[
     "title": "Publicação editorial verificada — 2026-11-10",
     "items": [
       {
-        "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
-        "title": "Knight-Wallace Fellowship (International Applicants)"
-      },
-      {
         "id": "0fa208338a4bcde2366d9b583e4b5146aa53ad03993c853df2a6945051acceb1",
         "title": "Fund for Investigative Journalism seed and regular grants"
       },
@@ -4049,7 +4101,7 @@ window.RADAR_PARTS.changelog=[
         "title": "Human-Scale AI: Call for Proposals"
       }
     ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship (International Applicants) - GFMD; Fund for Investigative Journalism seed and regular grants - GFMD; The Gordon N. Fisher / Journalists for Human Rights Fellowship - GFMD; International Nieman Fellowship - GFMD; Equality Fund Global Journalism Fellowship 2026–2027 - GFMD; Call for Proposals - Cross-border Media Literacy (2027) - GFMD; Human-Scale AI: Call for Proposals - GFMD."
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Fund for Investigative Journalism seed and regular grants - GFMD; The Gordon N. Fisher / Journalists for Human Rights Fellowship - GFMD; International Nieman Fellowship - GFMD; Equality Fund Global Journalism Fellowship 2026–2027 - GFMD; Call for Proposals - Cross-border Media Literacy (2027) - GFMD; Human-Scale AI: Call for Proposals - GFMD."
   },
 {
     "date": "2026-11-10",

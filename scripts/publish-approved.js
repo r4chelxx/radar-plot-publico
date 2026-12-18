@@ -10,6 +10,7 @@ const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {datasetCollection}=require('../data/dataset-collections');
 const {deadlinePassed}=require('../data/deadlines');
 const {assertPublicationContent}=require('./public-content-policy');
+const {correctionValues,correctedRecord,matchesCorrection}=require('./opportunity-correction');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
 if(!Array.isArray(source.approved))throw Error('Manifest requires approved[]');
@@ -21,6 +22,15 @@ const spec={
 const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const name of [...Object.keys(spec).map(x=>spec[x].path),'data/changelog.js'])vm.runInContext(fs.readFileSync(name,'utf8'),ctx,{filename:name});
 if(fs.existsSync('data/sources.js'))vm.runInContext(fs.readFileSync('data/sources.js','utf8'),ctx,{filename:'data/sources.js'});
+const publicOpportunitiesPath='data/public-opportunities.js';
+const publicContext={window:{RADAR_PARTS:{}}};
+if(fs.existsSync(publicOpportunitiesPath)){
+ vm.runInNewContext(fs.readFileSync(publicOpportunitiesPath,'utf8'),publicContext,{filename:publicOpportunitiesPath});
+ if(!Array.isArray(publicContext.window.RADAR_PARTS.opportunities))throw Error('Invalid public opportunity catalog');
+}
+const existingPublic=publicContext.window.RADAR_PARTS.opportunities;
+const publicById=new Map((existingPublic||[]).map(record=>[record.id,record]));
+const corrections=new Map();
 const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],familyCovered=[],refreshedOpportunityIds=new Set(),renewedOpportunityIds=new Set(),renewals=[];
 const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const today=[dateParts.year,dateParts.month,dateParts.day].join('-');
@@ -140,6 +150,29 @@ for(const entry of source.approved){
  const canonical=canonicalUrl(record[rule.field]);
  const matchingId=existingUrls.get(canonical);
  if(matchingId&&matchingId!==record.id)throw Error('Official URL already published under '+matchingId+': '+record.id);
+ if(proof.correction){
+  const released=publicById.get(record.id);
+  if(!released||!old||machinePolicy||automatedReview||proof.renewal||entry.translation?.status==='needs_review'){
+   throw Error('Correction requires an existing public opportunity and an explicit editorial approval: '+record.id);
+  }
+  const values=correctionValues(entry);
+  const revised=correctedRecord(entry,old,released,values,today);
+  if(canonicalUrl(proof.officialUrl)!==canonicalUrl(revised.rules)||
+     (revised.apply!=null&&!safeUrl(revised.apply))||
+     !['aberta','encerrada','preparar','monitorar','descartada'].includes(revised.status)||
+     !revised.deadlineStatus||String(revised.scope||'').trim().length<10){
+   throw Error('Correction requires a verified source, status and scope: '+record.id);
+  }
+  assertPublicationContent(category,revised,{requireCompleteSummary:true});
+  if(!matchesCorrection(old,values)||!matchesCorrection(released,values)){
+   const previousUrl=canonicalUrl(old.rules);
+   if(existingUrls.get(previousUrl)===record.id)existingUrls.delete(previousUrl);
+   existingUrls.set(canonical,record.id);
+   Object.assign(old,revised);
+   corrections.set(record.id,{values,title:revised.title,recordId:record.id});
+  }
+  continue;
+ }
  if(!old)existingUrls.set(canonical,record.id);
  if(old){
   if(old[rule.field]!==record[rule.field])throw Error('Existing record requires explicit update workflow: '+record.id);
@@ -211,7 +244,7 @@ if(toolNamesRepaired){
  fs.writeFileSync(spec.tools.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.tools='+JSON.stringify(D.tools,null,2)+';\n');
  fs.writeFileSync('data/changelog.js','window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.changelog='+JSON.stringify(D.changelog,null,2)+';\n');
 }
-if(renewals.length)fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
+if(renewals.length||corrections.size)fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
 function aggregator(record){try{return /(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com)$/.test(new URL(record.rules).hostname)}catch{return false}}
 function editionKey(record){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(record.deadline||''))return null;
@@ -283,12 +316,8 @@ function prepend(path,variable,records){
 // Public pages load a separate sanitized catalog. Keep its existing selection,
 // update those entries, and include only newly approved records; do not expose
 // profile scores, personal decisions or private notes from the internal catalog.
-const publicOpportunitiesPath='data/public-opportunities.js';
-if(fs.existsSync(publicOpportunitiesPath)){
- const publicContext={window:{RADAR_PARTS:{}}};vm.createContext(publicContext);
- vm.runInContext(fs.readFileSync(publicOpportunitiesPath,'utf8'),publicContext,{filename:publicOpportunitiesPath});
- const existing=publicContext.window.RADAR_PARTS.opportunities;
- if(!Array.isArray(existing))throw Error('Invalid public opportunity catalog');
+if(existingPublic){
+ const existing=existingPublic;
  const fields=['id','title','org','summary','desc','type','themes','scope','deadline','deadlineAt','deadlineStatus','deadlineSource','status','rules','apply','url','value','funder','region','restrictions','duration','modality','opens','documents','verified'];
  const sanitize=record=>Object.fromEntries(fields.filter(key=>Object.prototype.hasOwnProperty.call(record,key)).map(key=>[key,record[key]]));
  const withAliases=record=>{
@@ -303,6 +332,7 @@ if(fs.existsSync(publicOpportunitiesPath)){
    Object.assign(next,sanitize(current.get(x.id)));
   }
   if(refreshedOpportunityIds.has(x.id)&&current.has(x.id))next.scope=current.get(x.id).scope;
+  if(corrections.has(x.id))Object.assign(next,corrections.get(x.id).values);
   if(archivedIds.has(x.id))next.status='encerrada';
   return withAliases(next);
  });
@@ -322,5 +352,10 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
 }));
 prepend('data/changelog.js','changelog',updates);
 prepend('data/changelog.js','changelog',renewals.length?[{date:today,type:'retificacao-oportunidade',title:'Oportunidades renovadas — '+today,items:renewals.map(x=>({id:x.id,title:x.title,previousDeadline:x.previousDeadline,deadline:x.deadline})),detail:'Novas edições confirmadas na fonte oficial: '+renewals.map(x=>x.title+' ('+x.previousDeadline+' → '+x.deadline+')').join('; ')+'.'}]:[]);
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases,duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+if(corrections.size){
+ const items=[...corrections.values()].map(({recordId,title,values})=>({id:recordId,title,fields:Object.keys(values),origin:'manual'}));
+ prepend('data/changelog.js','changelog',[{date:today,type:'retificacao-oportunidade',title:'Retificações de fichas — '+today,items,
+  detail:'Campos corrigidos a partir das fontes oficiais com o mesmo identificador.'}]);
+}
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,corrected:corrections.size,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases,duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-corrections.size-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 
