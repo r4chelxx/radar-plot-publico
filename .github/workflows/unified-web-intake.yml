@@ -94,6 +94,8 @@ permissions:
   contents: write
 jobs:
   collect-web:
+    # Production hold during the Radar 1.0 audit remediation.
+    if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
