@@ -4,6 +4,8 @@ test('inspected product generates proof, record and approval; article and newsle
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-flow-'));
  try{
   fs.mkdirSync(path.join(root,'scripts'));fs.mkdirSync(path.join(root,'intake'));
+  fs.mkdirSync(path.join(root,'data'),{recursive:true});
+  fs.copyFileSync('data/deadlines.js',path.join(root,'data/deadlines.js'));
   for(const name of ['build-editorial-review','auto-audit-candidates','lead-identity','google-news-link','editorial-text','review-editorial-evidence','editorial-page-evidence','world-bank-indicator-evidence','html-scripts','build-editorial-record-drafts','build-automated-publications','update-deadline-statuses','tool-publication-evidence','opportunity-primary-target'])fs.copyFileSync('scripts/'+name+'.js',path.join(root,'scripts',name+'.js'));
   const urls=['https://www.crummy.com/software/BeautifulSoup/','https://example.org/2026/11/new-tool','https://buttondown.com/newsletter/archive/123','https://example.org/book','https://example.org/tools','https://person.example.org/'];
   const titles=['Beautiful Soup: We called him Tortoise because he taught us.','Newsletter about a new library','Newsletter archive','Health inequality monitoring book','Tools and toolkits','Soxoj — OSINT specialist and tool developer'];
@@ -27,6 +29,8 @@ test('source flow accepts text-only calls, rolling deadlines, redirected product
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'radar-shared-flow-'));
  try{
   fs.mkdirSync(path.join(root,'scripts'));fs.mkdirSync(path.join(root,'intake'));
+  fs.mkdirSync(path.join(root,'data'),{recursive:true});
+  fs.copyFileSync('data/deadlines.js',path.join(root,'data/deadlines.js'));
   for(const name of ['build-editorial-review','auto-audit-candidates','lead-identity','google-news-link','editorial-text','review-editorial-evidence','editorial-page-evidence','world-bank-indicator-evidence','html-scripts','build-editorial-record-drafts','build-automated-publications','update-deadline-statuses','tool-publication-evidence','opportunity-primary-target'])fs.copyFileSync('scripts/'+name+'.js',path.join(root,'scripts',name+'.js'));
   const make=(id,category,title,text,extra={})=>({id,url:'https://official.example/'+id,finalUrl:'https://official.example/'+id,category,classification:'needs-editorial-review',pageStatus:'html-fetched',httpStatus:200,contentType:'text/html',checkedAt:new Date().toISOString(),pageTitle:title,pageDescription:'',evidenceText:text,...extra});
   const results=[

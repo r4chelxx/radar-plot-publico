@@ -13,6 +13,7 @@ function isEditorialPage(record, proof = {}) {
   try {
     const parsed = new URL(url);
     const path = decodeURIComponent(parsed.pathname);
+    if (/(^|\.)journalismcourses\.org$/i.test(parsed.hostname) && /^\/(?:product|courses?)\//i.test(path)) return true;
     if (/^(?:www\.)?simonwillison\.net$/i.test(parsed.hostname) && /^\/20\d{2}\/[A-Za-z]+\/\d{1,2}\//.test(path)) return true;
     if (/^(?:www\.)?restofworld\.org$/i.test(parsed.hostname) && /^\/20\d{2}\//.test(path)) return true;
     if (/^(?:email\.)?datawrapper\.de$/i.test(parsed.hostname) && /^\/r\/[^/]+\//.test(path)) return true;
@@ -50,6 +51,7 @@ function hasGenericToolIdentity(record, proof={}) {
   // This article documents four distinct products. It has no product of its own.
   try {
     const url=new URL(record?.url);
+    if (/^(?:docs|documentation)\./i.test(url.hostname) && /^\/?$/.test(url.pathname) && /\b(?:documentation|docs|documenta[cç][aã]o|documentaci[oó]n)$/i.test(title)) return true;
     if(url.hostname==='apps.onibaku.co.uk'&&/^\/uk-public-data\/how-it-works\/?$/i.test(url.pathname))return true;
   } catch {}
   // Generic marketing descriptions and company profiles do not identify a product.

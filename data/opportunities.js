@@ -1,91 +1,115 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
-{
-  "id": "auto-4adceb1ed49a2e01",
-  "org": "Pulitzer Center",
-  "title": "Applications Open for 2027 Richard C. Longworth Media Fellowships",
-  "summary": "Aplicações abertas para 2027 Richard C. Image Estamos agora a receber candidaturas para o 2027 Richard C. O prazo de candidatura é 1 de Fevereiro de 2027.",
-  "type": "Fellowship",
-  "scope": "jornalistas, bem como freelancers são elegíveis para se candidatar",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 6,
-  "deadline": "2027-02-01",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships",
-  "apply": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships"
-}, 
-{
-  "id": "auto-33ad91f3d6b46962",
-  "org": "SEJ / FEJ",
-  "title": "Fund for Environmental Journalism — Follow the Water (2026–27)",
-  "summary": "Bolsa de US$ 5 mil para reportagens sobre rios e bacias hidrográficas dos Estados Unidos e Canadá. Projetos individuais ou de veículos precisam ter uma pessoa responsável associada à SEJ.",
-  "type": "Bolsa de reportagem",
-  "scope": "Jornalistas e veículos com projeto sobre bacias hidrográficas nos EUA ou Canadá; a candidatura requer uma pessoa responsável que seja membro atual da Society of Environmental Journalists.",
-  "themes": [
-    "Jornalismo ambiental",
-    "Água"
-  ],
-  "fit": 6,
-  "deadline": "2026-12-18",
-  "deadlineStatus": "Inscrições até 18/12/2026 às 23h59 no horário do Pacífico, conforme a chamada oficial.",
-  "eligibility": "restrita",
-  "status": "aberta",
-  "rules": "https://www.fejrivers.org/guidelines",
-  "apply": "https://www.fejrivers.org/guidelines",
-  "verified": "2026-12-16"
-},
-{
-  "id": "wpi-fellowship-2027",
-  "title": "World Press Institute Fellowship 2027",
-  "org": "World Press Institute",
-  "summary": "Programa de nove semanas nos Estados Unidos para jornalistas de outros países. Cobre passagens, deslocamentos do programa, hospedagem e ajuda diária para alimentação.",
-  "type": "Fellowship",
-  "themes": [
-    "Jornalismo",
-    "Formação profissional"
-  ],
-  "scope": "Jornalistas empregados fora dos Estados Unidos, sem cidadania norte-americana, com pelo menos cinco anos de trabalho em jornalismo de tempo integral e inglês fluente. Trabalho em relações públicas não é elegível.",
-  "deadline": "2027-02-15",
-  "deadlineStatus": "Candidaturas de 01/12/2026 a 15/02/2027, conforme a página oficial; confira horário de encerramento no formulário.",
-  "status": "aberta",
-  "rules": "https://worldpressinstitute.org/fellowships/",
-  "apply": "https://apply.worldpressinstitute.org/instructions-for-applicants",
-  "verified": "2026-12-15",
-  "eligibility": "parcial",
-  "fit": 7
-},
-{
-  "id": "pradh-direitos-humanos-2026",
-  "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)",
-  "org": "Instituto Vladimir Herzog e Cedem-Unesp",
-  "summary": "Reconhece pesquisas acadêmicas individuais sobre direitos humanos concluídas em 2025 em instituições públicas de São Paulo; inclui a área de Artes, Comunicação e Linguagem. A premiação é um diploma, sem bolsa informada.",
-  "type": "Prêmio acadêmico",
-  "themes": [
-    "Direitos humanos",
-    "Comunicação",
-    "Pesquisa"
-  ],
-  "scope": "Pesquisas individuais de graduação, mestrado ou doutorado concluídas e aprovadas em 2025 em instituições públicas de ensino e pesquisa sediadas no estado de São Paulo. A área de Artes, Comunicação e Linguagem está entre as categorias.",
-  "deadline": "2027-01-29",
-  "deadlineStatus": "Inscrições de 26/10/2026 a 29/01/2027, conforme chamada oficial.",
-  "status": "aberta",
-  "rules": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
-  "apply": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
-  "verified": "2026-12-15",
-  "eligibility": "restrita",
-  "fit": 5
-},
-{
+  {
+    "id": "auto-d0e51ee0a5418915",
+    "title": "NAREE Bivins Fellowship 2027",
+    "org": "National Association of Real Estate Editors (NAREE)",
+    "summary": "Auxílio de viagem para jornalistas que cobrem o setor imobiliário participarem da conferência anual da NAREE em Austin, no Texas. A bolsa prevê até três diárias de hospedagem.",
+    "type": "Bolsa para conferência",
+    "themes": [
+      "Jornalismo",
+      "Desenvolvimento profissional"
+    ],
+    "scope": "Jornalistas em atividade, associados ativos da NAREE em situação regular ou profissionais não associados. A chamada traz condições próprias para cada grupo.",
+    "deadline": "2027-05-01",
+    "deadlineStatus": "Prazo oficial de inscrição até 01/05/2027.",
+    "eligibility": "parcial",
+    "fit": 5,
+    "status": "aberta",
+    "rules": "https://www.naree.org/bivins-fellowship",
+    "apply": "https://www.naree.org/bivins-fellowship",
+    "verified": "2026-12-18"
+  },
+  {
+    "id": "auto-4adceb1ed49a2e01",
+    "org": "Pulitzer Center",
+    "title": "Richard C. Longworth Media Fellowships 2027",
+    "summary": "O Pulitzer Center oferece bolsas de US$ 8 mil a US$ 20 mil a jornalistas de Chicago e do Meio-Oeste dos Estados Unidos para reportagens internacionais de interesse regional. A proposta precisa prever a publicação do trabalho em veículos da região.",
+    "type": "Fellowship",
+    "scope": "Jornalistas de texto, áudio, vídeo ou meios digitais sediados em Chicago ou no Meio-Oeste dos Estados Unidos, incluindo freelancers e profissionais de redação.",
+    "themes": [
+      "Jornalismo"
+    ],
+    "fit": 6,
+    "deadline": "2027-02-01",
+    "deadlineStatus": "Inscrições até 01/02/2027, conforme a chamada oficial.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships",
+    "apply": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships",
+    "verified": "2026-12-18"
+  },
+  {
+    "id": "auto-33ad91f3d6b46962",
+    "org": "SEJ / FEJ",
+    "title": "Fund for Environmental Journalism — Follow the Water (2026–27)",
+    "summary": "Bolsa de US$ 5 mil para reportagens sobre rios e bacias hidrográficas dos Estados Unidos e Canadá. Projetos individuais ou de veículos precisam ter uma pessoa responsável associada à SEJ.",
+    "type": "Bolsa de reportagem",
+    "scope": "Jornalistas e veículos com projeto sobre bacias hidrográficas nos EUA ou Canadá; a candidatura requer uma pessoa responsável que seja membro atual da Society of Environmental Journalists.",
+    "themes": [
+      "Jornalismo ambiental",
+      "Água"
+    ],
+    "fit": 6,
+    "deadline": "2026-12-18",
+    "deadlineStatus": "Inscrições até 18/12/2026 às 23h59 no horário do Pacífico, conforme a chamada oficial.",
+    "eligibility": "restrita",
+    "status": "aberta",
+    "rules": "https://www.fejrivers.org/guidelines",
+    "apply": "https://www.fejrivers.org/guidelines",
+    "verified": "2026-12-16"
+  },
+  {
+    "id": "wpi-fellowship-2027",
+    "title": "World Press Institute Fellowship 2027",
+    "org": "World Press Institute",
+    "summary": "Programa de nove semanas nos Estados Unidos para jornalistas de outros países. Cobre passagens, deslocamentos do programa, hospedagem e ajuda diária para alimentação.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo",
+      "Formação profissional"
+    ],
+    "scope": "Jornalistas empregados fora dos Estados Unidos, sem cidadania norte-americana, com pelo menos cinco anos de trabalho em jornalismo de tempo integral e inglês fluente. Trabalho em relações públicas não é elegível.",
+    "deadline": "2027-02-15",
+    "deadlineStatus": "Candidaturas de 01/12/2026 a 15/02/2027, conforme a página oficial; confira horário de encerramento no formulário.",
+    "status": "aberta",
+    "rules": "https://worldpressinstitute.org/fellowships/",
+    "apply": "https://apply.worldpressinstitute.org/instructions-for-applicants",
+    "verified": "2026-12-15",
+    "eligibility": "parcial",
+    "fit": 7
+  },
+  {
+    "id": "pradh-direitos-humanos-2026",
+    "title": "6º Prêmio de Reconhecimento Acadêmico em Direitos Humanos (PraDH)",
+    "org": "Instituto Vladimir Herzog e Cedem-Unesp",
+    "summary": "Reconhece pesquisas acadêmicas individuais sobre direitos humanos concluídas em 2025 em instituições públicas de São Paulo; inclui a área de Artes, Comunicação e Linguagem. A premiação é um diploma, sem bolsa informada.",
+    "type": "Prêmio acadêmico",
+    "themes": [
+      "Direitos humanos",
+      "Comunicação",
+      "Pesquisa"
+    ],
+    "scope": "Pesquisas individuais de graduação, mestrado ou doutorado concluídas e aprovadas em 2025 em instituições públicas de ensino e pesquisa sediadas no estado de São Paulo. A área de Artes, Comunicação e Linguagem está entre as categorias.",
+    "deadline": "2027-01-29",
+    "deadlineStatus": "Inscrições de 26/10/2026 a 29/01/2027, conforme chamada oficial.",
+    "status": "aberta",
+    "rules": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
+    "apply": "https://vladimirherzog.org/6o-pradh-premio-abre-inscricoes-para-pesquisas-que-promovem-a-dignidade-humana/",
+    "verified": "2026-12-15",
+    "eligibility": "restrita",
+    "fit": 5
+  },
+  {
     "id": "shaufler-prize-journalism-2026",
     "title": "Shaufler Prize in Journalism 2026",
     "org": "Walter Cronkite School of Journalism and Mass Communication",
     "summary": "Prêmio para reportagens publicadas sobre comunidades LGBTQ+ e outros grupos sub-representados. Recebe trabalhos de profissionais e estudantes de jornalismo.",
     "type": "Prêmio de jornalismo",
-    "themes": ["Jornalismo", "Direitos humanos"],
+    "themes": [
+      "Jornalismo",
+      "Direitos humanos"
+    ],
     "scope": "Profissionais em atividade e estudantes matriculados em programas de jornalismo acreditados. Os trabalhos devem ter sido publicados ou veiculados entre 1º de setembro de 2025 e 31 de dezembro de 2026.",
     "deadline": "2027-01-15",
     "deadlineStatus": "Prazo confirmado na página oficial; conferir o horário e o fuso antes de enviar.",
@@ -96,43 +120,43 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://cronkite.asu.edu/shaufler-prize",
     "verified": "2026-12-15"
   },
-{
-  "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
-  "org": "Journalismfund Europe",
-  "title": "The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção",
-  "summary": "Bolsa para equipes de jornalistas investigarem o bem-estar de animais de produção em projetos transfronteiriços com relevância europeia.",
-  "type": "Grant",
-  "scope": "Equipes de pelo menos dois jornalistas profissionais e/ou veículos registrados em países diferentes. A investigação deve ter relevância europeia e previsão de publicação em dois países por dois veículos, sendo um sediado na Europa.",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 7,
-  "deadline": "2027-01-14",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://grants.journalismfund.eu/en/grant-details-invisible-life",
-  "apply": "https://grants.journalismfund.eu/en/grant-details-invisible-life"
-},
-{
-  "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
-  "org": "Jeduca",
-  "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
-  "summary": "Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil.",
-  "type": "Edital",
-  "scope": "estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024",
-  "themes": [
-    "Jornalismo"
-  ],
-  "fit": 5,
-  "deadline": "2027-01-29",
-  "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
-  "eligibility": "parcial",
-  "status": "aberta",
-  "rules": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
-  "apply": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao"
-},
-{
+  {
+    "id": "de30084a895ae9f4bf906e06fecb8b04e697e53c09b52e6c4a60aef3802452e9",
+    "org": "Journalismfund Europe",
+    "title": "The Invisible Life — bolsa para investigação sobre bem-estar de animais de produção",
+    "summary": "Bolsa para equipes de jornalistas investigarem o bem-estar de animais de produção em projetos transfronteiriços com relevância europeia.",
+    "type": "Grant",
+    "scope": "Equipes de pelo menos dois jornalistas profissionais e/ou veículos registrados em países diferentes. A investigação deve ter relevância europeia e previsão de publicação em dois países por dois veículos, sendo um sediado na Europa.",
+    "themes": [
+      "Jornalismo"
+    ],
+    "fit": 7,
+    "deadline": "2027-01-14",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://grants.journalismfund.eu/en/grant-details-invisible-life",
+    "apply": "https://grants.journalismfund.eu/en/grant-details-invisible-life"
+  },
+  {
+    "id": "29f2e12586d7b69d5bb3dbf55af0d42c8e63e42b9cdade6c97ad2a754a9cab8e",
+    "org": "Jeduca",
+    "title": "Abertas as inscrições para a Categoria Estudante do 8º Edital de Jornalismo de Educação",
+    "summary": "Até 29 de janeiro, estudantes universitários recém-formados podem inscrever seus TCCs sobre jornalismo de educação para concorrer a prêmios de até R$ 4,5 mil.",
+    "type": "Edital",
+    "scope": "estudantes universitários que se formam em 2026 e recém-formados que apresentaram o TCC nos anos de 2025 ou de 2024",
+    "themes": [
+      "Jornalismo"
+    ],
+    "fit": 5,
+    "deadline": "2027-01-29",
+    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "eligibility": "parcial",
+    "status": "aberta",
+    "rules": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao",
+    "apply": "https://jeduca.org.br/noticia/abertas-as-inscricoes-para-a-categoria-estudante-do-8-edital-de-jornalismo-de-educacao"
+  },
+  {
     "id": "nppf-alan-hagman-2026",
     "title": "Alan Hagman Photojournalism Grant 2026",
     "org": "National Press Photographers Foundation",
@@ -153,7 +177,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://nppf.org/grant/alan-hagman-photojournalism-grant/",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "aaja-voices-2027",
     "title": "AAJA — VOICES Fellowship 2027",
     "org": "Asian American Journalists Association",
@@ -174,7 +198,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://aaja.submittable.com/submit/f81153d8-6e16-486b-8eb6-aff0d6e657cc/2027-voices-fellowship-application",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "ire-nicar-conference-fellowships-2027",
     "title": "NICAR 2027 — Fellowships e Scholarships",
     "org": "Investigative Reporters & Editors",
@@ -196,7 +220,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://www.ire.org/training/conferences/nicar-2027/nicar-2027-fellowships-scholarships/",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "wallace-livingston-awards-2027",
     "title": "Livingston Awards 2027",
     "org": "Wallace House Center for Journalists — University of Michigan",
@@ -217,7 +241,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://wallacehouse.umich.edu/livingston-awards/enter/",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "cfi-agile-community-journalism-kazakhstan-2027",
     "title": "AGILE — Jornalismo comunitário no Cazaquistão 2027",
     "org": "Canal France International (CFI)",
@@ -239,7 +263,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://ac.cfi.fr/en/ads/call-for-proposals-agile-community-journalism-projects/",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "mdif-western-balkans-fund",
     "title": "MDIF — Western Balkans Fund",
     "org": "Media Development Investment Fund",
@@ -261,7 +285,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://www.mdif.org/our-work/initiatives-and-programs/mdif-western-balkans-fund/",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "c7fdc2ab658530a50605810b8e5380073c37f664abe214713d451e1bdfcb8de1",
     "org": "Metrography",
     "title": "Kamaran Awards 2026 — fotojornalismo",
@@ -280,7 +304,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://metrography.org/kamaran-awards-2026-open-for-entries/",
     "apply": "https://metrography.org/kamaran-awards-2026/entry/"
   },
-{
+  {
     "id": "auto-ef615deea382fafb",
     "org": "Retraction Watch / The Open Notebook",
     "title": "Retraction Watch Research Accountability Reporting Fellowship",
@@ -303,7 +327,7 @@ window.RADAR_PARTS.opportunities=[
     "duration": "Seis meses",
     "verified": "2026-12-14"
   },
-{
+  {
     "id": "e92da080266bf31e7626af7225aa2123f8cfd0a02ee6d1c4efa1c990c9f2ace0",
     "org": "International Center for Journalists",
     "title": "The Michael Elliott Award for Excellence in African Storytelling",
@@ -321,7 +345,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
     "apply": "https://www.icfj.org/our-work/michael-elliott-award-excellence-african-storytelling"
   },
-{
+  {
     "id": "aeb17cc9e73c9b1e90943c9395e4a744b479dd98185de751236bfff7c42d2e70",
     "org": "Global Investigative Journalism Network",
     "title": "Bolsa GIJC27 para jornalistas investigativos",
@@ -340,7 +364,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gijn.org/stories/gijc2027-fellowship-application/",
     "apply": "https://docs.google.com/forms/d/1BFw81_Kv0nZ94FjNi_0VuQziRLLYyTACK0IKbYbeqV0/viewform"
   },
-{
+  {
     "id": "aa86c5407507443429e5eeae9475627660a2e821197611724894cf75c71e60d1",
     "org": "New Competition School",
     "title": "NCS Award for Best Commentary",
@@ -358,7 +382,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://newcompetitionschool.com/ncs-award-for-best-commentary/",
     "apply": "https://newcompetitionschool.com/ncs-award-for-best-commentary/"
   },
-{
+  {
     "id": "73c57f2a3f0535f5c2d9a347aaf84daf5df0b3f55473b95a2f3565fa86b339d6",
     "org": "Journalism & Women Symposium",
     "title": "Bolsa JAWS 2027 de Jornalismo de Saúde",
@@ -376,7 +400,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi",
     "apply": "https://www.jaws.org/news/nzlg6rdsgxbklipxuszwry8pgcjqxi"
   },
-{
+  {
     "id": "9c6858f503af6d3b6409b0f7da845ec1354b326dd0fdb270bc8573daa39a7523",
     "org": "Tableau",
     "title": "Iron Viz 2027 — classificatória do Tableau",
@@ -394,7 +418,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.tableau.com/community/iron-viz",
     "apply": "https://www.tableau.com/community/iron-viz"
   },
-{
+  {
     "id": "fae087a7abe9a96762328957fc1682114f539920236fd07ba4530bb611e046d6",
     "org": "International Women’s Media Foundation",
     "title": "Alicia C. Shepard Legacy Fellowship",
@@ -413,7 +437,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
     "apply": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
   },
-{
+  {
     "id": "auto-0dd712861ed75c7a",
     "title": "SEJ Environment Book Award 2026",
     "org": "Society of Environmental Journalists (SEJ)",
@@ -431,7 +455,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.sej.org/25th-annual-sej-awards-rules",
     "apply": "https://www.sej.org/25th-annual-sej-awards-how-enter-sejs-rachel-carson-environment-book-contest"
   },
-{
+  {
     "id": "7c4c4330b5d27e147e20e596495f838a24b2f99e0dbc8f8c879b3781ef2b974b",
     "title": "Sustainable Media for Democracy (SM4D)",
     "org": "Global Forum for Media Development",
@@ -449,7 +473,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/",
     "apply": "https://gfmd.info/fundings/sustainable-media-for-democracy-sm4d/"
   },
-{
+  {
     "id": "auto-c16c21f90bf1589c",
     "title": "Guardian Mid-Career Fellowship 2027",
     "org": "The Guardian",
@@ -467,7 +491,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://workwithus.theguardian.com/uk-programmes/mid-career-fellowship",
     "apply": "https://workwithus.theguardian.com/uk-programmes/mid-career-fellowship"
   },
-{
+  {
     "id": "auto-f69a2b7213eec40e",
     "title": "Gender Equality Grant — Pulitzer Center",
     "org": "Pulitzer Center",
@@ -486,7 +510,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant",
     "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/gender-equality-grant"
   },
-{
+  {
     "id": "auto-e47e7b91e10d58a9",
     "title": "Nieman-Berkman Klein Fellowship 2027–28 — candidatura internacional",
     "org": "Nieman Foundation for Journalism at Harvard",
@@ -506,7 +530,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
     "verified": "2026-12-04"
   },
-{
+  {
     "id": "auto-16657c34a2c8492d",
     "title": "RSF Berlin Fellowship 2027",
     "org": "Reporters Without Borders (RSF) Germany",
@@ -524,7 +548,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
     "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
   },
-{
+  {
     "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
     "title": "Rest & Resilience Fellowship 2027",
     "org": "The taz Panter Foundation",
@@ -536,13 +560,15 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Jornalistas profissionais de países com restrições à liberdade de imprensa e informação, que enfrentem risco ligado à atividade e possam retornar ao país de origem. Exige experiência profissional, inglês funcional e passaporte válido por ao menos 12 meses; o programa dura seis meses em Berlim.",
     "fit": 6,
     "deadline": "2026-12-06",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "deadlineStatus": "Inscrições encerradas em 06/12/2026 às 23h59 no horário da Europa Central.",
     "eligibility": "parcial",
     "status": "encerrada",
     "rules": "https://network.panterstiftung.de/opportunities-en/",
-    "apply": "https://network.panterstiftung.de/opportunities-en/"
+    "apply": "https://network.panterstiftung.de/opportunities-en/",
+    "deadlineAt": "2026-12-06T23:59:00+01:00",
+    "verified": "2026-12-18"
   },
-{
+  {
     "id": "auto-83e4332c60dac292",
     "title": "John S. Knight Journalism Fellowships",
     "org": "John S. Knight Journalism Fellowships",
@@ -560,7 +586,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://jsk.stanford.edu/become-a-fellow/faq",
     "apply": "https://jsk.stanford.edu/become-a-fellow/faq"
   },
-{
+  {
     "id": "auto-88af5c980681b9a5",
     "title": "IJ4EU Impact Award",
     "org": "IJ4EU",
@@ -580,7 +606,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://investigativejournalismforeu.net/faq/",
     "apply": "https://investigativejournalismforeu.net/faq/"
   },
-{
+  {
     "id": "auto-bb0102a309c11199",
     "title": "National Press Club Scholarship Opportunities - Journalism Institute",
     "org": "National Press Club Journalism Institute",
@@ -598,7 +624,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/",
     "apply": "https://www.pressclubinstitute.org/national-press-club-scholarship-opportunities/"
   },
-{
+  {
     "id": "auto-573df7014317ef17",
     "title": "Pulitzer Center Rainforest Reporting Grant",
     "org": "Pulitzer Center",
@@ -619,7 +645,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant",
     "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant"
   },
-{
+  {
     "id": "auto-4e15f03a4129d1d8",
     "title": "Fellowship for Advancing Science Journalism in Africa and the Middle East",
     "org": "The Knight Science Journalism Program @MIT",
@@ -638,7 +664,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/",
     "apply": "https://ksj.mit.edu/fellowships/africa-middle-east-fellowship/"
   },
-{
+  {
     "id": "4f8d53a2e6da3256e22435b61f80122508e27a9d28bcdfdc7f06d59bc794afad",
     "title": "Pulitzer Center — bolsa para reportagens sobre oceanos e pesca",
     "org": "Pulitzer Center",
@@ -657,7 +683,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/pulitzer-center-ocean-and-fisheries-reporting-grants/",
     "apply": "https://gfmd.info/fundings/pulitzer-center-ocean-and-fisheries-reporting-grants/"
   },
-{
+  {
     "id": "fd84e850b51d43d439eea917135e10b90b79fedd62c5f808a56248c50fb77c50",
     "title": "SA|AJP — chamadas de reportagem investigativa",
     "org": "Henry Nxumalo Foundation",
@@ -677,7 +703,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://henrynxumalofoundation.co.za/sa-ajp/",
     "apply": "https://henrynxumalofoundation.co.za/sa-ajp/"
   },
-{
+  {
     "id": "56c9f54211495a3c7d4e6a24422c89255fef3865246e9683380ac2a22bd3e35b",
     "title": "Spencer Fellowship for Education Reporting",
     "org": "Columbia Journalism School",
@@ -695,7 +721,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://spencerfellows.org/about-the-fellowship/",
     "apply": "https://spencerfellows.org/about-the-fellowship/"
   },
-{
+  {
     "id": "auto-dd02e3a4796ccaa2",
     "title": "California Health Equity Fellowship",
     "org": "USC Center for Health Journalism",
@@ -728,7 +754,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "6530d95d514e0315a32b8d162d842176e19c0ef110d0dde9ac04122c78b6f56c",
     "title": "Programa de Bolsas Aborto em Pílulas",
     "org": "Gênero e Número",
@@ -749,7 +775,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://www.generonumero.media/artigos/programa-de-bolsas-aborto-em-pilulas",
     "desc": "A Gênero e Número oferece bolsas de R$ 5 mil para jornalistas e comunicadoras produzirem reportagens aprofundadas sobre aborto e direitos reprodutivos no Brasil. A chamada informa acompanhamento editorial e exige conferência do edital, cronograma, elegibilidade e documentação antes da inscrição."
   },
-{
+  {
     "id": "b45070e9d4dabfb55eb4edbe6a851ffcd200473f6429555a374f7c0ac7db3e88",
     "title": "Knight-Wallace Fellowship at the University of Michigan – Grants for Journalists",
     "org": "University of Michigan",
@@ -769,7 +795,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://grantsforjournalists.com/grant/knight-wallace-fellowship-at-the-university-of-michigan",
     "desc": "Fellowship da Universidade de Michigan para jornalistas em meio de carreira, com apoio informado de US$ 85 mil e US$ 5 mil para mudança. O prazo cadastrado para candidaturas internacionais foi 1º de dezembro de 2026."
   },
-{
+  {
     "id": "088211e0604559fd090f68d856ea6e4968716c7d5800b9adbfa5ed659142df55",
     "title": "Knight-Wallace Fellowship (International Applicants)",
     "org": "Wallace House Center for Journalists",
@@ -787,7 +813,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants",
     "apply": "https://gfmd.info/fundings/knight-wallace-fellowship-international-applicants"
   },
-{
+  {
     "id": "0fa208338a4bcde2366d9b583e4b5146aa53ad03993c853df2a6945051acceb1",
     "title": "Fund for Investigative Journalism seed and regular grants",
     "org": "Fund for Investigative Journalism",
@@ -806,7 +832,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/fund-for-investigative-journalism-seed-and-regular-grants",
     "apply": "https://gfmd.info/fundings/fund-for-investigative-journalism-seed-and-regular-grants"
   },
-{
+  {
     "id": "1ce3ee0308c17d4729e3aa3c772a192ca488dde6407eb88cb91b5941437c1f01",
     "title": "The Gordon N. Fisher / Journalists for Human Rights Fellowship",
     "org": "Journalists for Human Rights",
@@ -824,7 +850,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/the-gordon-n-fisher-journalists-for-human-rights-fellowship",
     "apply": "https://gfmd.info/fundings/the-gordon-n-fisher-journalists-for-human-rights-fellowship"
   },
-{
+  {
     "id": "25f3ecac9078807ca06cb298c039f7081cf070b5cc38669093b8dccb9283f94b",
     "title": "International Nieman Fellowship",
     "org": "Nieman Foundation",
@@ -842,7 +868,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/international-nieman-fellowship",
     "apply": "https://gfmd.info/fundings/international-nieman-fellowship"
   },
-{
+  {
     "id": "2de5afaa39131e7ff861db2ee421b0f89093fb184f5519095b2b4da940402015",
     "title": "Equality Fund Global Journalism Fellowship 2026–2027",
     "org": "Equality Fund",
@@ -862,7 +888,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/equality-fund-global-journalism-fellowship-2026-2027",
     "apply": "https://gfmd.info/fundings/equality-fund-global-journalism-fellowship-2026-2027"
   },
-{
+  {
     "id": "2f8dbafd33f988df9c4c2792e6eafc2e4e67f6786c175432f1171eadfa3dc793",
     "title": "Creative Europe — projetos transfronteiriços de educação midiática 2027",
     "org": "European Commission",
@@ -880,7 +906,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/call-for-proposals-cross-border-media-literacy-2027",
     "apply": "https://gfmd.info/fundings/call-for-proposals-cross-border-media-literacy-2027"
   },
-{
+  {
     "id": "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810",
     "title": "Call for Proposals: Journalism Partnerships - Pluralism (2027)",
     "org": "European Commission",
@@ -899,7 +925,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-pluralism-2027",
     "apply": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-pluralism-2027"
   },
-{
+  {
     "id": "578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61",
     "title": "Call for Proposals: Journalism Partnerships - Collaborations (2027)",
     "org": "European Commission",
@@ -918,7 +944,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-collaborations-2027",
     "apply": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-collaborations-2027"
   },
-{
+  {
     "id": "293d94984420e56753951babff751db9ec0bfa21266971a89b9fcceda1102ff3",
     "title": "Human-Scale AI: Call for Proposals",
     "org": "Mozilla Foundation",
@@ -937,7 +963,7 @@ window.RADAR_PARTS.opportunities=[
     "apply": "https://gfmd.info/fundings/human-scale-ai-call-for-proposals",
     "desc": "A Mozilla Foundation seleciona sete projetos de inteligência artificial concebidos na escala do problema que pretendem resolver. A chamada informa financiamento de US$ 300 mil, com máximo potencial de US$ 500 mil, para equipes aptas a receber recursos de uma organização dos EUA."
   },
-{
+  {
     "id": "523a861d21eafb5ed7c23e495938271fdad067bc512470e5c737419607d68d02",
     "title": "2026 ArcGIS StoryMaps Competition",
     "org": "Esri",
@@ -955,7 +981,7 @@ window.RADAR_PARTS.opportunities=[
     "rules": "https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/contest",
     "apply": "https://www.esri.com/en-us/arcgis/products/arcgis-storymaps/contest"
   },
-{
+  {
     "id": "ijp-german-northern-european-fellowship-2027",
     "title": "IJP — German–Northern European Journalists' Fellowship 2027",
     "org": "Internationale Journalisten-Programme (IJP)",
@@ -999,7 +1025,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "rji-student-innovation-fellowships-2027",
     "title": "RJI — Student Innovation Fellowships 2027",
     "org": "Reynolds Journalism Institute / University of Missouri",
@@ -1043,7 +1069,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "ijp-german-latin-american-fellowship-2027",
     "title": "IJP — German–Latin American Journalists' Fellowship 2027",
     "org": "Internationale Journalisten-Programme (IJP)",
@@ -1089,7 +1115,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "european-press-prize-2027",
     "title": "European Press Prize 2027 — premiação jornalística",
     "org": "European Press Prize",
@@ -1133,7 +1159,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "publix-tech-journalism-fellowship-2027",
     "title": "Publix — Technology Journalism Fellowship 2027",
     "org": "Publix",
@@ -1179,7 +1205,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "premio-amm-jornalismo-2027",
     "title": "1º Prêmio AMM de Jornalismo — Município em Foco",
     "org": "Associação Mineira de Municípios (AMM)",
@@ -1223,7 +1249,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "un-dpoa-mtr-journalism-fellowship-2027",
     "title": "ONU — DPoA MTR Journalism Fellowship 2027",
     "org": "United Nations / UN-OHRLLS",
@@ -1274,7 +1300,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "eu-journalism-partnerships-pluralism-2027",
     "title": "União Europeia — Journalism Partnerships: Pluralism 2027",
     "org": "Comissão Europeia / Creative Europe",
@@ -1320,7 +1346,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "eu-media-freedom-rapid-response-2027",
     "title": "União Europeia — Media Freedom Rapid Response Mechanism 2027",
     "org": "Comissão Europeia / Creative Europe",
@@ -1366,7 +1392,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "cfr-edward-r-murrow-press-fellowship-2027-28",
     "title": "CFR — Edward R. Murrow Press Fellowship 2027–28",
     "org": "Council on Foreign Relations (CFR)",
@@ -1383,7 +1409,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "A página do CFR informa 30/11/2026; o formulário oficial informa encerramento em 01/12/2026 às 05:00 UTC (02:00 na Bahia). Status monitorado durante essa diferença de horário.",
     "eligibility": "restrita",
     "fit": 4,
-    "status": "monitorar",
+    "status": "encerrada",
     "value": "US$ 100.000 de estipêndio e apoio modesto para viagem",
     "duration": "10 meses, a partir de setembro de 2027",
     "modality": "Presencial em Nova York ou Washington, ao menos quatro dias por semana",
@@ -1415,7 +1441,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "mozilla-foundation-fellowships-2027-28",
     "title": "Mozilla Foundation — Fellowships 2027–28",
     "org": "Mozilla Foundation",
@@ -1434,7 +1460,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Carta de intenção até 17/12/2026, 23h59 horário do Pacífico (UTC−8); etapa completa apenas para pré-selecionados",
     "eligibility": "parcial",
     "fit": 8,
-    "status": "aberta",
+    "status": "encerrada",
     "value": "Embedded: US$ 75.000 de bolsa + US$ 25.000 para projeto; Independent: US$ 100.000 + US$ 25.000",
     "duration": "12 meses a partir de 1º/06/2027",
     "modality": "Projetos individuais; modalidade Embedded com organização anfitriã ou Independent",
@@ -1462,7 +1488,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "iwmf-fault-lines-reporting-fund",
     "title": "IWMF — Fault Lines Reporting Fund",
     "org": "International Women's Media Foundation (IWMF)",
@@ -1507,7 +1533,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "iwmf-fund-indigenous-journalists-mmip",
     "title": "IWMF — Fund for Indigenous Journalists (MMIP/WG2T)",
     "org": "International Women's Media Foundation (IWMF)",
@@ -1552,7 +1578,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "massey-gordon-fisher-jhr-2027-28",
     "title": "Gordon N. Fisher / JHR Journalism Fellowship 2027–28",
     "org": "Massey College / Journalists for Human Rights",
@@ -1597,7 +1623,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "eu-journalism-partnerships-collaborations-2027",
     "title": "União Europeia — Journalism Partnerships: Collaborations 2027",
     "org": "Comissão Europeia / Creative Europe",
@@ -1641,7 +1667,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "hiig-impact-ai-fellowship-2027",
     "title": "HIIG — Impact AI Fellowship 2027",
     "org": "Alexander von Humboldt Institute for Internet and Society (HIIG)",
@@ -1686,7 +1712,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "vital-impacts-environmental-photography-2027",
     "title": "Vital Impacts — Environmental Photography Fellowships 2027",
     "org": "Vital Impacts",
@@ -1740,7 +1766,7 @@ window.RADAR_PARTS.opportunities=[
       }
     ]
   },
-{
+  {
     "id": "ipys-transnational-investigations-2026",
     "title": "IPYS — Financiamento de investigações transnacionais 2026",
     "org": "Instituto Prensa y Sociedad (IPYS)",
@@ -1781,7 +1807,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://ipys.org/periodismo-de-investigaci%C3%B3n/ipys-anuncia-los-ganadores-de-la-convocatoria-de-financiamiento-para"
   },
-{
+  {
     "id": "ejn-bbnj-cop1-reporting-fellowship-2027",
     "title": "EJN — Bolsas de cobertura da BBNJ COP1 2027",
     "org": "Internews — Earth Journalism Network",
@@ -1825,7 +1851,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "verificationHistory": []
   },
-{
+  {
     "id": "new-america-better-life-lab-care-reporting-2026-27",
     "title": "Better Life Lab — Bolsas de reportagem sobre cuidado 2026–2027",
     "org": "New America — Better Life Lab",
@@ -1869,7 +1895,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-21",
     "verificationHistory": []
   },
-{
+  {
     "value": "Não informado; posição de governança em organização sem fins lucrativos",
     "duration": "Mandato de janeiro de 2027 a dezembro de 2028",
     "modality": "Internacional; entrevistas virtuais por Zoom",
@@ -1916,7 +1942,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://datavisualizationsociety.org/nominations/",
     "verified": "2026-10-31"
   },
-{
+  {
     "value": "R$ 1.800/mês para 40 horas semanais na tabela vigente da FAPESP; valor proporcional se a carga for menor",
     "duration": "Início previsto em novembro de 2026; duração não informada no anúncio",
     "modality": "São Bernardo do Campo (SP); regime de trabalho não detalhado",
@@ -1959,7 +1985,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://fapesp.br/oportunidades/centro-de-estudos-da-favela-(cefavela)/9915/",
     "verified": "2026-10-20"
   },
-{
+  {
     "value": "Financiamento integral do programa; benefícios variam por modalidade",
     "duration": "Ano letivo 2027–2028; rede de fellows vitalícia",
     "modality": "Residencial em Londres ou não residencial com atividades online e presenciais",
@@ -2008,7 +2034,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://www.lse.ac.uk/news/latest-news-from-lse/applications-open-for-the-2027-28-cohort-of-atlantic-fellows-for-social-and-economic-equity",
     "verified": "2026-10-19"
   },
-{
+  {
     "value": "Participação gratuita; certificado; sem bolsa em dinheiro anunciada",
     "duration": "6 meses a partir de janeiro de 2027",
     "modality": "Online, em inglês, com sessões obrigatórias",
@@ -2057,7 +2083,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://informedstories.org/en/informed-earth/opportunities/apply-informed-climate-journalism-network/",
     "notes": " Revisão de 02/11/2026: prazo de 01/11 já transcorrido; sem comprovação de prorrogação."
   },
-{
+  {
     "value": "Mensalidade de US$ 7.800, cobertura de matrícula e seguro saúde, conforme descrição institucional",
     "duration": "9 meses em Nova York",
     "modality": "Presencial em Nova York",
@@ -2100,7 +2126,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://journalism.columbia.edu/kb-apply"
   },
-{
+  {
     "value": "Troféu, diploma e divulgação institucional; sem premiação em dinheiro",
     "duration": "Trabalhos publicados de 01/10/2025 a 30/10/2026",
     "modality": "Inscrição online gratuita até 23h59, horário de Salvador",
@@ -2142,7 +2168,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.tjba.jus.br/portal/premio-de-jornalismo-narrativas-que-salvam-segue-com-inscricoes-abertas-ate-30-de-outubro/"
   },
-{
+  {
     "value": "US$ 6.600 ao longo de 12 meses",
     "duration": "12 meses a partir de 09/02/2027",
     "modality": "Remota, meio período (em média 5–7 horas por semana); inscrição em inglês",
@@ -2201,7 +2227,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://www.theopennotebook.com/early-career-fellowship-program/",
     "desc": "Atualização 01/11: Prazo oficial 31/10/2026 já encerrado; página ainda exibe chamada anterior."
   },
-{
+  {
     "value": "US$ 87.500 + US$ 5.000 de apoio para viagem e moradia",
     "duration": "9,5 meses (agosto de 2027 a maio de 2028)",
     "modality": "Presencial em Cambridge, Massachusetts",
@@ -2245,7 +2271,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://ksj.mit.edu/fellowships/academic-year-fellowship/",
     "notes": "Inscrições previstas de 15/11/2026 a 09/01/2027, conforme anúncio oficial."
   },
-{
+  {
     "value": "Premiação em dinheiro para primeiros colocados; consultar valores por categoria",
     "duration": "Trabalhos publicados entre 01/11/2025 e 31/10/2026",
     "modality": "Inscrição online; taxa de R$ 300 para não associados",
@@ -2286,7 +2312,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.premioaridejornalismo.com/pages/regulamento"
   },
-{
+  {
     "value": "Programa integralmente financiado; benefícios conforme edital",
     "duration": "Agosto a dezembro de 2027",
     "modality": "Presencial em Yale, Estados Unidos",
@@ -2325,7 +2351,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows"
   },
-{
+  {
     "value": "Em geral US$ 8 mil a US$ 15 mil, conforme orçamento",
     "duration": "Conforme projeto",
     "modality": "Proposta de reportagem; inscrições em português, inglês, espanhol, francês ou indonésio",
@@ -2366,7 +2392,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://pulitzercenter.org/journalism/initiatives/rainforest-reporting"
   },
-{
+  {
     "value": "R$ 30 mil para série; R$ 20 mil nacional; dois prêmios de R$ 10 mil regionais",
     "duration": "Trabalhos publicados de 01/10/2025 a 30/10/2026",
     "modality": "Inscrição online até 23h59",
@@ -2408,7 +2434,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.combustivellegal.com.br/premiodejornalismo/regulamento/"
   },
-{
+  {
     "value": "Mais de R$ 100 mil distribuídos entre as categorias",
     "duration": "Trabalhos publicados de 01/11/2025 a 31/10/2026",
     "modality": "Inscrição online",
@@ -2454,7 +2480,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://premioaciocesc.com.br/",
     "desc": "Atualização 01/11: Inscrições oficiais até 31/10/2026 23h59; prazo encerrado."
   },
-{
+  {
     "value": "Premiação por categorias; conferir valores no regulamento",
     "duration": "Consultar regulamento",
     "modality": "Inscrições de 14 a 31 de outubro de 2026",
@@ -2499,7 +2525,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://www.premiofiepedejornalismo.com.br/",
     "desc": "Atualização 01/11: Página oficial informa inscrições até 10/11/2026, corrigindo prazo antigo de 31/10."
   },
-{
+  {
     "value": "Troféus e diplomas; sem premiação em dinheiro",
     "duration": "Trabalhos publicados de 26/10/2025 a 25/10/2026",
     "modality": "Inscrição online até 23h59 de Brasília",
@@ -2545,7 +2571,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://direitoshumanosbr.org.br/home/inscricao.php?id=566917"
   },
-{
+  {
     "value": "R$ 30 mil, R$ 20 mil e R$ 10 mil por colocação em cada categoria",
     "duration": "Trabalhos publicados de 01/01 a 09/11/2026",
     "modality": "Inscrição no portal da ALMT",
@@ -2587,7 +2613,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveryUrl": "https://diariooficial.al.mt.gov.br/publicacoes/36040/",
     "deadlineSource": "https://olhardinamico.com/noticia/194877/inscricoes-do-2o-premio-almt-de-jornalismo-sao-prorrogadas-ate-17-de-novembro"
   },
-{
+  {
     "value": "Participação integralmente financiada (não é grant de pauta)",
     "duration": "18/06 a 02/07/2027",
     "modality": "Presencial, Alemanha e Polônia",
@@ -2641,7 +2667,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.faspe-ethics.org/journalism/"
   },
-{
+  {
     "value": "R$ 2.000 por mês durante 3 meses (ajuda de custo; sem vínculo empregatício)",
     "duration": "11/01 a 09/04/2027",
     "modality": "Presencial em Brasília, segunda a sexta em horário comercial",
@@ -2691,7 +2717,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.poder360.com.br/trainee-2027/"
   },
-{
+  {
     "value": "R$ 1.250 (profissional), R$ 750 (Troféu Rastilho), R$ 500 (estudante)",
     "duration": "Trabalhos publicados de 29/09/2025 a 28/09/2026",
     "modality": "Inscrição gratuita on-line até 23h59 de 25/10/2026; categoria Profissional exige MTb",
@@ -2744,7 +2770,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://livre.jor.br/regulamento-do-premio-livre-jor-de-jornalismo-mosca/"
   },
-{
+  {
     "value": "US$ 10 mil + mentoria editorial",
     "duration": "Parceria de um a dois anos; até 24 meses de desenvolvimento profissional",
     "modality": "Parceria institucional com encontros regulares de equipe editorial e de desenvolvimento",
@@ -2795,7 +2821,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://typeinvestigations.org/initiatives/springboard-project/"
   },
-{
+  {
     "value": "Até CAD 5 mil para despesas e viagem",
     "duration": "20 a 35 dias consecutivos entre 01/03 e 30/11/2027, exceto julho e agosto",
     "modality": "Residência presencial na Toronto Metropolitan University, no Canadá; candidatura online em inglês",
@@ -2853,7 +2879,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.linkedin.com/company/grants-for-journalists/"
   },
-{
+  {
     "value": "Até US$ 20 mil no Nível I ou US$ 100 mil no Nível II",
     "duration": "Até 1 ano no Nível I e até 2 anos no Nível II; o projeto deve começar pelo menos seis meses após o prazo",
     "modality": "Candidatura individual, em inglês, pelo portal de financiamento da National Geographic Society",
@@ -2904,7 +2930,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.linkedin.com/company/grants-for-journalists/"
   },
-{
+  {
     "value": "US$ 20 mil para cada vencedor nas categorias Pesquisa, Narrativa e Impacto",
     "duration": "Seleção para a edição 2027; 36 pessoas nominadas são convidadas para a cerimônia e o festival em Berna",
     "modality": "Inscrição online de uma reportagem escrita já publicada; textos em português são aceitos",
@@ -2961,7 +2987,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://mailchi.mp/gijn/behind-the-scenes-of-ocean-climate-exposs-finding-experts-documents-on-any-topic-reporting-in-exile"
   },
-{
+  {
     "value": "US$ 50 mil–US$ 500 mil+ por organização",
     "duration": "Em geral 1 ano nesta fase do programa; a organização pode propor a duração no formulário",
     "modality": "Grant institucional global para veículos, equipes, unidades de investigação, séries ou novos empreendimentos jornalísticos",
@@ -3013,7 +3039,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.linkedin.com/company/grants-for-journalists/"
   },
-{
+  {
     "value": "€ 5.000–50.000 por projeto; € 1,2 milhão previstos para o esquema no ciclo 2026/27",
     "duration": "Segunda chamada abre em 01/12/2026 e encerra em 02/02/2027; projetos financiados têm seis meses para publicação",
     "modality": "Candidatura online em inglês · investigação transfronteiriça com núcleo europeu",
@@ -3066,7 +3092,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://investigativejournalismforeu.net/2026-27-calendar/"
   },
-{
+  {
     "value": "Até € 20.000 por equipe, com mentoria, treinamento e networking; € 400 mil previstos para o esquema no ciclo 2026/27",
     "duration": "Segunda chamada abre em 01/12/2026 e encerra em 02/02/2027; execução e apoio durante seis meses",
     "modality": "Candidatura online em inglês · equipes predominantemente freelancers",
@@ -3119,7 +3145,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://investigativejournalismforeu.net/2026-27-calendar/"
   },
-{
+  {
     "value": "£ 80.000–120.000 anuais, conforme experiência e localização; residência de escrita remunerada antes da eventual oferta",
     "duration": "Tempo integral, com horários flexíveis; meio período pode ser considerado. Candidaturas analisadas mensalmente até preenchimento da vaga",
     "modality": "Remota internacional ou Oxford, Reino Unido; exige alguma sobreposição com o horário de trabalho britânico",
@@ -3173,7 +3199,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://gijn.org/jobs/writer/"
   },
-{
+  {
     "value": "US$ 54.500–62.000 anuais para empregados nos EUA; faixa internacional não informada",
     "duration": "Tempo integral; contratação aberta até preenchimento da vaga",
     "modality": "Remota · aberta a candidaturas de qualquer país",
@@ -3221,7 +3247,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://gijn.org/jobs/program-coordinator-ai-initiative/"
   },
-{
+  {
     "value": "US$ 500 por categoria; duas categorias premiadas",
     "duration": "Submissões até 09/10/2026; vencedores anunciados em 22/10/2026",
     "modality": "Prêmio internacional / submissão online",
@@ -3274,7 +3300,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://gatesinstitute.org/2026/08/demographics-planetary-health-story-prize-now-open/"
   },
-{
+  {
     "value": "Até US$ 2.000 para até 20 fellows; treinamento online gratuito para todos os selecionados",
     "duration": "Treinamento de 16–20/11/2026; reportagem apoiada deve ser publicada até 01/03/2027",
     "modality": "Online · sessões ao vivo, 8h–12h ET",
@@ -3323,7 +3349,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://nationalpress.org/programs/"
   },
-{
+  {
     "value": "US$ 5.000 por proposta",
     "duration": "4 meses de acompanhamento; início em novembro de 2026 e publicação até abril de 2027",
     "modality": "Principalmente remota",
@@ -3378,7 +3404,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://www.derechosdigitales.org/pt/noticias/inscricoes-abertas-para-a-primeira-edicao-do-programa-jornalismo-para-os-direitos-digitais/"
   },
-{
+  {
     "value": "US$ 135.000 + tuition e seguro-saúde; suplemento de saúde para dependentes cobertos",
     "duration": "9 meses · setembro de 2027 a maio de 2028",
     "modality": "Presencial · Stanford, Califórnia",
@@ -3433,7 +3459,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://jsk.stanford.edu/become-a-fellow"
   },
-{
+  {
     "value": "US$ 87.500 por 9 meses + apoios de saúde e childcare conforme regras",
     "duration": "ano acadêmico 2027–28",
     "modality": "Presencial · Harvard, Cambridge, Massachusetts",
@@ -3474,7 +3500,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "abre_primeira_semana_outubro",
     "eligibility": "elegível",
     "fit": 8.5,
-    "status": "preparar",
+    "status": "encerrada",
     "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
     "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
     "verified": "2026-10-02",
@@ -3484,7 +3510,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://nieman.harvard.edu/fellowships/how-to-apply/"
   },
-{
+  {
     "value": "salário do fellow coberto + apoio ao veículo; valor exato não publicado",
     "duration": "12 meses · início previsto em janeiro de 2027 para a quarta turma",
     "modality": "Fellowship internacional em rede",
@@ -3525,7 +3551,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "encerrado · recorrência anual confirmada",
     "eligibility": "elegível",
     "fit": 7.5,
-    "status": "monitorar",
+    "status": "encerrada",
     "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/apply-join-ocean-reporting-network-orn",
     "apply": null,
     "verified": "2026-10-02",
@@ -3535,7 +3561,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/apply-join-ocean-reporting-network-orn"
   },
-{
+  {
     "value": "R$ 3.270 mensais",
     "duration": null,
     "modality": "Presencial · FEA-USP, São Paulo",
@@ -3580,7 +3606,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "confirmado",
     "eligibility": "parcial",
     "fit": 7,
-    "status": "monitorar",
+    "status": "encerrada",
     "rules": "https://fapesp.br/oportunidades/cepid-bridge%3A-gestao-de-ecossistemas-para-transicoes-sustentaveis/9850/",
     "apply": "https://forms.gle/QAEurvfT7LfwQMRd7",
     "verified": "2026-10-02",
@@ -3590,7 +3616,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://fapesp.br/oportunidades/"
   },
-{
+  {
     "value": "CAD 4.000 + até CAD 500 para reportagem",
     "duration": "6 meses de programa + 3 meses para publicação (jan–set/2027)",
     "modality": "Online + encontro presencial com viagem coberta",
@@ -3646,7 +3672,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://gijn.org/rounduplink/"
   },
-{
+  {
     "value": "passagem, 6 noites de hospedagem, refeições e ajuda para transporte terrestre, visto e despesas relacionadas",
     "duration": "22–27/03/2027",
     "modality": "Presencial · Paris",
@@ -3697,7 +3723,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Aberta a jornalistas de qualquer país, inclusive freelancers. Seleciona 12–14 fellows e exige trajetória consistente de cobertura de trauma e seus impactos sobre indivíduos, famílias ou comunidades; recomendações podem ser enviadas até 27/10."
   },
-{
+  {
     "value": "até £3.000",
     "duration": "publicação até 30/05/2027; mensuração de impacto até 31/08/2027",
     "modality": "Grant + mentorias",
@@ -3752,7 +3778,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-15",
     "desc": "Aceita jornalista individual ou equipe no mundo, desde que vinculada a uma organização jornalística; a reportagem pode sair em qualquer idioma. O recorte de data centers só é adequado se partir de ação comunitária concreta e preservar o eixo investigativo sem deformá-lo para o edital."
   },
-{
+  {
     "value": "US$1.000 após conclusão do projeto",
     "duration": "nov/2026–abr/2027",
     "modality": "Online",
@@ -3803,7 +3829,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-04",
     "desc": "Programa para pesquisadores individuais do Sul Global, inclusive profissionais da América Latina. O prazo, prorrogado oficialmente para 02/10/2026, já encerrou. A edição previa 12 workshops ao longo de seis meses, desenvolvimento de pesquisa original e publicação conjunta em 2027; plenárias em inglês."
   },
-{
+  {
     "value": "US$1.000–5.000",
     "duration": "até 6 meses",
     "modality": "Grant por rodadas",
@@ -3853,7 +3879,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-19",
     "desc": "Financia pequenos encontros sobre jornalismo, tecnologia, IA e fluxos de informação. Freelancers podem concorrer com carta de apoio de organização anfitriã; os recursos são transferidos apenas a uma entidade. Primeira rodada encerrada em 15/10/2026; próxima data anunciada 31/01/2027. A página oficial atualmente exibe inscrições encerradas: NÃO anunciar inscrições abertas até o formulário reabrir."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -3895,7 +3921,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Cohort outubro–dezembro. A elegibilidade como mentee exige menos de cinco anos de experiência em visualização de dados e associação DVS Plus; como esses dois requisitos precisam estar satisfeitos no momento da candidatura, o Radar mantém a elegibilidade como parcial até confirmação."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -3935,7 +3961,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Apoio de viagem para a conferência mundial de jornalismo científico. Verificar novamente regras finais antes do envio."
   },
-{
+  {
     "value": "US$85 mil + US$5 mil de relocação",
     "duration": "8 meses (ago–abr)",
     "modality": "Presencial · Ann Arbor, Michigan",
@@ -3986,7 +4012,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-12-02",
     "desc": "As inscrições para 2027–28 estão abertas a cidadãos dos EUA até 1º de fevereiro de 2027. O prazo internacional foi 1º de dezembro de 2026. Exige ao menos cinco anos de experiência e atuação atual em jornalismo."
   },
-{
+  {
     "value": "taxas cobertas + £2.000/mês + viagem e visto",
     "duration": null,
     "modality": null,
@@ -4025,7 +4051,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "O ciclo 2026–27 está encerrado e as candidaturas reabrem em janeiro de 2027. O programa aceita jornalistas do mundo todo, inclusive freelancers, normalmente com pelo menos cinco anos de experiência. A maioria das fellowships é integralmente financiada, com stipend mensal de £2.000 e cobertura de viagem e visto."
   },
-{
+  {
     "value": "sem faixa fixa; maioria dos apoios anteriores US$10–20 mil",
     "duration": null,
     "modality": "Grant · rolling",
@@ -4082,7 +4108,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Apoio do Pulitzer Center para reportagens com uso de dados. Consulte as regras do programa, os requisitos de publicação e o formulário oficial."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4117,7 +4143,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-09-23",
     "desc": "Canal permanente de pitches; útil para recortes ambientais e climáticos."
   },
-{
+  {
     "value": "US$1.000 por reportagem",
     "duration": null,
     "modality": null,
@@ -4153,7 +4179,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-09-25",
     "desc": "Rest of World está comissionando reportagens de 800–1.000 palavras sobre trabalho e tecnologia no mundo, por US$1.000 cada. A chamada aceita pitches internacionais e exclui apenas reportagens na Índia ou de autores baseados na Índia. É particularmente pertinente para ângulos de emprego, trabalho e data centers."
   },
-{
+  {
     "value": "US$10 mil",
     "duration": "12 meses",
     "modality": "Remota · part-time",
@@ -4196,7 +4222,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Fellowship remota e part-time de 12 meses para jornalistas e outros profissionais mid-career. Aceita candidatos internacionais; stipend de US$10 mil."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4236,7 +4262,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Taller gratuito para 20 jornalistas de Ibero-América, de 20 a 23 de outubro; inclui possibilidade de mentorias editoriais individuais."
   },
-{
+  {
     "value": null,
     "duration": "preferência por projetos publicáveis em 1–4 meses",
     "modality": "Grant · rolling",
@@ -4284,7 +4310,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Propostas em fluxo contínuo para jornalistas no mundo; requer plano de distribuição e cartas de compromisso de publicação. Prioriza América do Sul entre as regiões e projetos concluíveis/publicáveis em 1–4 meses."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4319,7 +4345,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-09-23",
     "desc": "Arquivado: a página atual da IWMF informa que o fundo foi encerrado após dez anos. Mantido para impedir que resultados antigos voltem ao radar como oportunidade ativa."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4359,7 +4385,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Ciclo 2026–27 encerrado; mantido no arquivo para monitorar a próxima edição."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4399,7 +4425,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "A rodada de 01/10/2026 encerrou. A próxima chamada confirmada fecha em 07/01/2027 às 13h CET. Exige equipe de ao menos dois países europeus e pelo menos 80% do orçamento para jornalistas/mídia da UE; participantes de outros países podem integrar a equipe quando forem relevantes à investigação."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4437,7 +4463,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "Fundo para jornalismo investigativo com exigência de publicação em veículo neerlandófono na Bélgica."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4476,7 +4502,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "Arquivado: exige residência legal na Bélgica e equipe envolvendo jornalismo neerlandófono e francófono."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4511,7 +4537,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-30",
     "desc": "Financiamento para investigações jornalísticas transnacionais sobre o bem-estar de animais de produção, com interesse ou ligação europeia. A seleção depende da composição da equipe e dos requisitos específicos do edital; consultar o regulamento oficial antes da candidatura. Prazo indicado: 29/10/2026, às 13h no horário de Bruxelas. A especialização temática não é motivo para excluir a oportunidade do Radar."
   },
-{
+  {
     "value": "Bolsa integral cobre voo internacional, transfer aeroporto-hotel, quatro noites de hotel, inscrição e refeições selecionadas; possibilidade de bolsa parcial. Não cobre visto, diárias nem transporte até aeroporto de origem.",
     "duration": "Conferência presencial em Rotterdam, de 19 a 23/10/2027.",
     "modality": "Presencial, Países Baixos",
@@ -4563,7 +4589,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "discoveryUrl": "https://gijn.org/stories/gijc2027-fellowship-application/"
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4604,7 +4630,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "A chamada de atividades para o Coda.Br 2026 encerrou em 07/06/2026. A conferência ocorre em 12 e 13/11/2026, em São Paulo. O registro anterior misturava a chamada de atividades com uma suposta inscrição de participantes; a fonte oficial cadastrada sustenta apenas a chamada já encerrada."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4644,7 +4670,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-21",
     "desc": "Fellowship de soluções em saúde e pertencimento juvenil restrita a jornalistas baseados nos EUA."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4683,7 +4709,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-21",
     "desc": "Apoio de viagem para reportagens sobre cidades nos Estados Unidos."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4718,7 +4744,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-09-23",
     "desc": "Workshop presencial sobre soluções baseadas na natureza voltado a jornalistas na Índia."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": "Grant · rolling",
@@ -4765,7 +4791,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Fluxo contínuo, aberto a freelancers e jornalistas no mundo. O edital cita explicitamente impactos ambientais da IA, supply chains, regulação e governança; forte encaixe potencial para data centers."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": "Grant · rolling",
@@ -4817,7 +4843,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Grant para investigações que usem aprendizado de máquina, análise geoespacial ou outras técnicas computacionais."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4856,7 +4882,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "Apesar do nome internacional, é restrita a jornalistas baseados nos EUA. Arquivada para evitar falso positivo em futuras buscas."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4898,7 +4924,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "Reclassificada: elegibilidade condicionada a forte conexão com os EUA e publicação em inglês em veículo norte-americano. Próximo prazo: 29/01/2027."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4940,7 +4966,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "A edição 2027 encerrou em 01/10/2026. Critério central é foco nos EUA e publicação em veículo norte-americano; residência nos EUA não é obrigatória."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -4980,7 +5006,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Ciclo 2026 encerrou em março. É especialmente relevante para jornalistas fora dos EUA/Europa Ocidental e incentiva componentes multimídia; monitorar a abertura de 2027, sem apresentar como aberta."
   },
-{
+  {
     "value": "até US$15 mil",
     "duration": "variável conforme projeto",
     "modality": "Grant para reportagem",
@@ -5027,7 +5053,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-01",
     "desc": "Programa restrito a pessoas com vínculo fiscal, cidadania ou residência nos Estados Unidos. Consulte a chamada oficial para confirmar as condições de participação."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": "Fellowship de pesquisa",
@@ -5075,7 +5101,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "Fellowship de pesquisa em cartografia com espaço para GIS, deep mapping e métodos digitais."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5118,7 +5144,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Fellowship de jornalismo de dados em saúde; ciclo atual em andamento e próximo ciclo a monitorar."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5164,7 +5190,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Bolsa de jornalismo científico em São Paulo vinculada ao CEPID BRIDGE."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5205,7 +5231,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Ciclo encerrado, mas fonte de altíssima relevância: residência de um mês no VisLab, sem restrição regional/disciplinar, com cartografia e geovisualização. Monitorar nova edição."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5245,7 +5271,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Programa internacional de visual storytelling. A elegibilidade geral é global; o ciclo 2026 concedeu três fellowships de US$30 mil. Não há chamada 2027 aberta no momento, portanto permanece apenas em monitoramento até publicação das regras do próximo ciclo."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5285,7 +5311,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-21",
     "desc": "Estágios remunerados de verão de 2027 em jornalismo de dados e outras áreas. Inscrições até 11/11/2026; teste classificatório até 15/11/2026, às 23h59 ET. Exige matrícula universitária integral em 11/11/2026; estudantes internacionais devem já estar nos EUA com autorização de trabalho. Profissionais com um ano ou mais de experiência jornalística integral não são elegíveis. Documentos e formulário na página oficial."
   },
-{
+  {
     "value": "US$75 mil",
     "duration": "8 meses",
     "modality": "Remota + viagens custeadas ao RJI",
@@ -5335,7 +5361,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-11-06",
     "desc": "Inscrições abertas para 2027. Fellowship remota de oito meses, com stipend de US$ 75 mil, aberta a pessoas de qualquer país e sem exigência de perfil profissional específico. O projeto deve resultar em ferramenta, plataforma, recurso ou workshop gratuito e acessível para jornalistas e redações. Prazo: 08/01/2027."
   },
-{
+  {
     "value": "US$100 mil",
     "duration": "8 meses",
     "modality": "Remota + viagens custeadas ao RJI",
@@ -5385,7 +5411,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-11-06",
     "desc": "Inscrições abertas para 2027. Fellowship remota de oito meses, com stipend de US$ 100 mil, para desenvolver uma ferramenta ou recurso jornalístico em que uma tecnologia emergente seja essencial à solução. Aberta a pessoas de qualquer país; o produto final deve ser gratuito e acessível a jornalistas e redações. Prazo: 08/01/2027."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": "Prêmio",
@@ -5434,7 +5460,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-20",
     "desc": "Aceita trabalhos de qualquer pessoa ou equipe, incluindo freelancers, redações e universidades, em formatos estáticos, interativos ou animados. Sem restrição suíça declarada nas regras atuais."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5474,7 +5500,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Principal competição internacional de jornalismo de dados. A edição 2026 recebeu 543 inscrições de 84 países; monitorar abertura da edição 2027 para trabalhos publicados em 2026."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5515,7 +5541,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Premiação internacional para excelência e inovação em jornalismo digital."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5550,7 +5576,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-09-25",
     "desc": "Ciclo encerrado. Prêmio de US$1 mil para visual journalism com pelo menos três elementos não textuais; aceita independentes e criadores não tradicionais. Monitorar próxima edição."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5594,7 +5620,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Fellowship de inovação em mídia cívica e tecnologia para interesse público."
   },
-{
+  {
     "value": "US$ 75.000–120.000; Senior Fellows US$ 115.000–135.000",
     "duration": "12 meses · jun/2027–mai/2028",
     "modality": "Treinamento remoto + summit presencial + placement em newsroom",
@@ -5643,7 +5669,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Fellowship voltada a jornalismo sobre inteligência artificial e seus impactos."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5679,7 +5705,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-09-24",
     "desc": "Ciclo encerrado. Reúne jornalistas, OSINT investigators, pesquisadores e investigative artists; candidatos fora da UE podiam participar se autofinanciados. Fonte relevante para futuras residências de investigação visual/digital."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5719,7 +5745,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-21",
     "desc": "Fellowship de verão de 2027 em tecnologia de interesse público para estudantes de graduação (rising juniors e seniors) de universidades dos EUA. Prazo 10/01/2027; oferece bolsa e colocação em organização parceira. Estudantes internacionais podem concorrer, mas há menos colocações disponíveis e responsabilidade por questões de visto. Confirmar abertura efetiva do formulário na fonte oficial."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5760,7 +5786,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Prêmio de US$ 5 mil para reportagens investigativas produzidas por jornalistas afiliados à rede global da OCCRP. A edição cadastrada encerrou as inscrições em 15 de novembro de 2026."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5802,7 +5828,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Evento online de 26–30/10/2026 com mais de 50 sessões e 130+ palestrantes, incluindo Editor's Clinics para discutir pitches, pautas e carreira. A data de 26/10 é início do evento, não prazo de candidatura; por isso deixou de ser registrada como deadline."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5843,7 +5869,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-02",
     "desc": "Ciclo 2026 encerrado. Foram 15 bolsas de R$20 mil para jornalistas de todas as regiões, inclusive freelancers. Mantido como fonte recorrente a monitorar para nova edição."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5881,7 +5907,7 @@ window.RADAR_PARTS.opportunities=[
     "verified": "2026-10-22",
     "desc": "Edição 2026 encerrada; participação restrita a residentes na Argentina, Bolívia, México e Equador. Manter no radar global para futuras edições."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -5930,7 +5956,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Financiamento para jornalismo investigativo sobre o esporte. Consulte condições, direitos de publicação e processo de candidatura na fonte oficial.",
     "desc": "Financiamento para jornalismo investigativo sobre o esporte. Consulte condições, direitos de publicação e processo de candidatura na fonte oficial."
   },
-{
+  {
     "value": "sem faixa fixa; página menciona média geral de US$5 mil",
     "duration": null,
     "modality": null,
@@ -5979,7 +6005,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Apoio do Pulitzer Center para reportagens sobre gênero e desigualdades. Consulte requisitos e condições na chamada oficial.",
     "desc": "Apoio do Pulitzer Center para reportagens sobre gênero e desigualdades. Consulte requisitos e condições na chamada oficial."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -6026,7 +6052,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Rota geral alternativa do Pulitzer; não duplicar uma candidatura temática.",
     "desc": "Rota geral alternativa do Pulitzer; não duplicar uma candidatura temática."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -6060,7 +6086,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Programa encerrado em 2018; não é destino de nova candidatura.",
     "desc": "Correção da recomendação anterior: a página oficial informa que a última rodada terminou em abril de 2018 e não haverá novas chamadas. Diretrizes e FAQ antigos continuam online e não comprovam disponibilidade. Manter no arquivo para evitar nova recomendação equivocada."
   },
-{
+  {
     "value": "referência de 2026: média próxima de US$5 mil",
     "duration": null,
     "modality": null,
@@ -6107,7 +6133,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Programa da IWMF de apoio a reportagens. A disponibilidade de novas rodadas e os requisitos devem ser conferidos na fonte oficial.",
     "desc": "Programa da IWMF de apoio a reportagens. A disponibilidade de novas rodadas e os requisitos devem ser conferidos na fonte oficial."
   },
-{
+  {
     "value": "US$5 mil por grant anual na página do programa",
     "duration": null,
     "modality": null,
@@ -6150,7 +6176,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Programa da IWMF de apoio a reportagens. A disponibilidade de novas rodadas e os requisitos devem ser conferidos na fonte oficial.",
     "desc": "Programa da IWMF de apoio a reportagens. A disponibilidade de novas rodadas e os requisitos devem ser conferidos na fonte oficial."
   },
-{
+  {
     "value": "referência atual: microfellowships de até US$5 mil",
     "duration": null,
     "modality": null,
@@ -6199,7 +6225,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Apoio da Education Writers Association a projetos de jornalismo sobre educação. Consulte a situação da chamada e as condições de candidatura na fonte oficial.",
     "desc": "Apoio da Education Writers Association a projetos de jornalismo sobre educação. Consulte a situação da chamada e as condições de candidatura na fonte oficial."
   },
-{
+  {
     "value": null,
     "duration": null,
     "modality": null,
@@ -6244,7 +6270,7 @@ window.RADAR_PARTS.opportunities=[
     "summary": "Canal de publicação remunerada; exclusividade conflita com circulação paralela do mesmo pitch.",
     "desc": "Canal de publicação remunerada; exclusividade conflita com circulação paralela do mesmo pitch."
   },
-{
+  {
     "value": "Até US$ 10.000; seed até US$ 2.500",
     "duration": null,
     "modality": "Grant",
@@ -6291,7 +6317,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "próximo_ciclo_confirmado",
     "desc": "Grants do Fund for Investigative Journalism para reportagens investigativas, com regular grants de até US$10 mil e seed funding de até US$2,5 mil. Para pautas baseadas fora dos EUA, exige ângulo forte com EUA e publicação em inglês em veículo dos EUA."
   },
-{
+  {
     "value": "Orçamentos típicos de US$ 3.000 a US$ 6.000",
     "duration": null,
     "modality": "Pitch / copublicação investigativa",
@@ -6332,7 +6358,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "desc": "Newsroom investigativa sem fins lucrativos que trabalha com freelancers, cobre custos diretos, paga taxa complementar e ajuda a colocar a reportagem em veículo parceiro dos EUA."
   },
-{
+  {
     "value": "Consultoria inicial; Virtual Newsroom até US$ 12.500 após convite",
     "duration": null,
     "modality": "Apoio editorial / grant para freelancer",
@@ -6378,11 +6404,11 @@ window.RADAR_PARTS.opportunities=[
     ],
     "desc": "FIRE aceita freelancers investigativos fora dos EUA e sem restrição de cidadania, mas trabalha apenas com histórias para veículos em inglês. O caminho real começa pela FIRE Consultancy; grants da Virtual Newsroom dependem de convite posterior."
   },
-{
+  {
     "id": "premio-c6-jornalismo-2026",
     "title": "8º Prêmio C6 de Jornalismo",
     "org": "C6 Bank",
-    "summary": "Premia reportagens em português sobre educação financeira e finanças pessoais, macroeconomia ou tecnologia e inovação. Quatro categorias por formato: Texto, Áudio, Vídeo e Série especial.",
+    "summary": "O C6 Bank premia reportagens em português sobre educação financeira e finanças pessoais, macroeconomia ou tecnologia e inovação. Os prêmios são de R$ 15 mil para cada categoria de texto, áudio e vídeo e de R$ 20 mil para série especial.",
     "type": "Prêmio de jornalismo",
     "themes": [
       "Educação financeira",
@@ -6390,9 +6416,9 @@ window.RADAR_PARTS.opportunities=[
       "Tecnologia e inovação",
       "Jornalismo"
     ],
-    "scope": "Brasil · trabalhos em português publicados em veículos pertencentes a empresas privadas com sede ou representação no país.",
+    "scope": "Trabalhos em português publicados de 23/12/2025 a 18/12/2026 em veículos de empresas privadas com sede ou representação no Brasil. Cada pessoa pode inscrever até três trabalhos.",
     "deadline": "2026-12-18",
-    "deadlineStatus": "confirmado · inscrições até 18h (horário de Brasília)",
+    "deadlineStatus": "Inscrições até 18h de 18/12/2026, no horário de Brasília.",
     "eligibility": "restrita",
     "fit": 7,
     "status": "aberta",
@@ -6409,7 +6435,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "rules": "https://premioc6.com.br/docs/regulamento-8-premio-c6-de-jornalismo-2026.pdf",
     "apply": "https://premioc6.com.br/",
-    "verified": "2026-12-02",
+    "verified": "2026-12-18",
     "verificationHistory": [
       {
         "date": "2026-12-02",
@@ -6420,9 +6446,10 @@ window.RADAR_PARTS.opportunities=[
     "discoveredVia": [
       "8º Prêmio C6 de Jornalismo — fonte oficial"
     ],
-    "discoveryUrl": "https://premioc6.com.br/"
+    "discoveryUrl": "https://premioc6.com.br/",
+    "deadlineAt": "2026-12-18T18:00:00-03:00"
   },
-{
+  {
     "id": "premio-brasileiro-jornalismo-investigativo-abraji-2026",
     "title": "1º Prêmio Brasileiro de Jornalismo Investigativo",
     "org": "Abraji e Transparência Internacional — Brasil",
@@ -6437,7 +6464,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "scope": "Brasil · reportagens investigativas publicadas entre 01/01/2026 e 31/12/2026 e enquadradas nos temas e categorias do regulamento.",
     "deadline": "2027-01-08",
-    "deadlineStatus": "confirmado · inscrições gratuitas até 23h59; fuso não especificado na chamada",
+    "deadlineStatus": "Inscrições até 23h59 de 08/01/2027, no horário de Brasília.",
     "eligibility": "restrita",
     "fit": 8,
     "status": "aberta",
@@ -6451,9 +6478,9 @@ window.RADAR_PARTS.opportunities=[
       "Cada pessoa pode ser citada em até dois trabalhos",
       "Devem ser atendidos os temas e critérios do regulamento"
     ],
-    "rules": "https://abraji.org.br/regulamento-do-1o-premio-brasileiro-de-jornalismo-investigativo",
-    "apply": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo",
-    "verified": "2026-12-02",
+    "rules": "https://premio.abraji.org.br/",
+    "apply": "https://premio.abraji.org.br/",
+    "verified": "2026-12-18",
     "verificationHistory": [
       {
         "date": "2026-12-02",
@@ -6464,9 +6491,10 @@ window.RADAR_PARTS.opportunities=[
     "discoveredVia": [
       "Abraji — 1º Prêmio Brasileiro de Jornalismo Investigativo 2026"
     ],
-    "discoveryUrl": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo"
+    "discoveryUrl": "https://abraji.org.br/noticias/estao-abertas-as-inscricoes-para-o-1o-premio-brasileiro-de-jornalismo-investigativo",
+    "deadlineAt": "2027-01-08T23:59:00-03:00"
   },
-{
+  {
     "id": "ida-b-wells-investigative-reporting-fellowship-2027",
     "title": "Ida B. Wells Society Investigative Reporting Fellowship 2027",
     "org": "Ida B. Wells Society for Investigative Reporting",
@@ -6476,9 +6504,9 @@ window.RADAR_PARTS.opportunities=[
       "Jornalismo investigativo",
       "Jornalismo de dados"
     ],
-    "scope": "Estados Unidos · jornalistas baseados nos EUA, com pelo menos três anos de experiência profissional em reportagem.",
+    "scope": "Jornalistas sediados nos EUA, inclusive freelancers, com pelo menos três anos de experiência profissional em reportagem. Exige disponibilidade para quatro períodos presenciais em Atlanta e apoio à publicação do projeto.",
     "deadline": "2027-01-04",
-    "deadlineStatus": "confirmado · até 23h59 ET",
+    "deadlineStatus": "Inscrições até 23h59 de 04/01/2027, no horário do leste dos EUA.",
     "eligibility": "restrita",
     "fit": 6,
     "status": "aberta",
@@ -6498,7 +6526,7 @@ window.RADAR_PARTS.opportunities=[
     ],
     "rules": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
     "apply": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
-    "verified": "2026-12-02",
+    "verified": "2026-12-18",
     "verificationHistory": [
       {
         "date": "2026-12-02",
@@ -6509,6 +6537,7 @@ window.RADAR_PARTS.opportunities=[
     "discoveredVia": [
       "Ida B. Wells Society — Investigative Reporting Fellowship 2027"
     ],
-    "discoveryUrl": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/"
+    "discoveryUrl": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
+    "deadlineAt": "2027-01-04T23:59:00-05:00"
   }
 ];

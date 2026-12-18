@@ -18,3 +18,15 @@ test('never guesses a date or reopens a closed opportunity',()=>{
 });
 
 test('unknown time zone remains open until the date has ended worldwide',()=>{const r=[{id:'global',status:'aberta',deadline:'2026-12-07'}];assert.deepEqual(updateStatuses(r,new Date('2026-12-08T11:59:00Z')).changed,[]);assert.deepEqual(updateStatuses(r,new Date('2026-12-08T12:01:00Z')).changed,['global']);});
+
+test('uses the stated hour in both the updater and the browser rules',()=>{
+ const {isClosed,isRolling}=require('../data/deadlines');
+ const c6={id:'c6',status:'aberta',deadline:'2026-12-18',deadlineAt:'2026-12-18T18:00:00-03:00'};
+ const before=new Date('2026-12-18T20:59:59Z');
+ const at=new Date('2026-12-18T21:00:00Z');
+ assert.equal(isClosed(c6,before),false);
+ assert.equal(isClosed(c6,at),true);
+ assert.deepEqual(updateStatuses([c6],at).changed,['c6']);
+ assert.equal(isRolling({deadlineStatus:'Inscrições em fluxo contínuo conforme edital'}),true);
+ assert.equal(isRolling({deadline:'2027-01-01',deadlineStatus:'fluxo contínuo na edição anterior'}),false);
+});

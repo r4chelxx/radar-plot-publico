@@ -7,6 +7,7 @@ const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
 const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const {onlyEducationAidTargets,educationAidCollection}=require('./world-bank-indicator-evidence');
+const {deadlinePassed}=require('../data/deadlines');
 const {assertPublicationContent}=require('./public-content-policy');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
@@ -128,11 +129,12 @@ for(const entry of source.approved){
    const newDeadline=String(record.deadline||'');
    if(!machineValid||!machinePolicy||Date.now()-Date.parse(proof.checkedAt)>86400000||proof.renewal.previousTitle!==old.title
     ||proof.evidenceChecks?.deadline!==newDeadline||!/^\d{4}-\d{2}-\d{2}$/.test(newDeadline)
-    ||newDeadline<=old.deadline||newDeadline<today||record.status!=='aberta'
+    ||newDeadline<=old.deadline||deadlinePassed(record)||record.status!=='aberta'
     ||!['elegível','parcial','inelegível','restrita'].includes(record.eligibility))throw Error('Opportunity renewal lacks verified new edition and deadline: '+record.id);
    assertPublicationContent(category,record,{requireCompleteSummary:true});
    const previousDeadline=old.deadline;
-   for(const field of ['title','org','summary','desc','type','themes','scope','deadline','deadlineStatus','deadlineSource','status','rules','apply','value','funder','region','restrictions','duration','modality','opens','documents','verified'])if(Object.hasOwn(record,field))old[field]=record[field];
+   for(const field of ['title','org','summary','desc','type','themes','scope','deadline','deadlineAt','deadlineStatus','deadlineSource','status','rules','apply','value','funder','region','restrictions','duration','modality','opens','documents','verified'])if(Object.hasOwn(record,field))old[field]=record[field];
+   if(!Object.hasOwn(record,'deadlineAt'))delete old.deadlineAt;
    renewedOpportunityIds.add(old.id);renewals.push({id:old.id,title:old.title,previousDeadline,deadline:newDeadline});
    continue;
   }
@@ -160,7 +162,7 @@ for(const entry of source.approved){
   if(!record.deadlineStatus||!/confirm|oficial|official|fluxo contínuo|prazo contínuo|ongoing|rolling/i.test(String(record.deadlineStatus)))throw Error('Opportunity deadline state is not evidenced by the primary source: '+record.id);
   if(record.deadline){
    if(!/^\d{4}-\d{2}-\d{2}$/.test(record.deadline)||new Date(record.deadline+'T00:00:00Z').toISOString().slice(0,10)!==record.deadline)throw Error('Opportunity has an invalid deadline date: '+record.id);
-   if(record.deadline<today)throw Error('Opportunity deadline has passed: '+record.id);
+   if(deadlinePassed(record))throw Error('Opportunity deadline has passed: '+record.id);
   }else if(!/fluxo contínuo|prazo contínuo|ongoing|rolling|sem (?:data|prazo)|no deadline/i.test(String(record.deadlineStatus)))throw Error('Opportunity without a date must have an explicitly continuous or no-deadline status: '+record.id);
  }
  if(category==='datasets'){
@@ -214,10 +216,7 @@ if(duplicateAliases.size){
  fs.writeFileSync('data/changelog.js','window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.changelog='+JSON.stringify(D.changelog,null,2)+';\n');
 }
 // Archive existing calls after their stated local deadline without counting them as new.
-const pacificToday=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Los_Angeles',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
-const expired=new Set(D.opportunities.filter(record=>record.status==='aberta'&&
- /^\d{4}-\d{2}-\d{2}$/.test(record.deadline)&&
- record.deadline<(/23h59 do Pacífico/i.test(record.deadlineStatus)?pacificToday:today)).map(record=>record.id));
+const expired=new Set(D.opportunities.filter(record=>!['encerrada','descartada'].includes(record.status)&&deadlinePassed(record)).map(record=>record.id));
 const archived=expired.size, archivedIds=new Set(expired);
 if(archived){
  // Work on parsed records: the catalog mixes indentation styles, so matching
@@ -246,12 +245,15 @@ if(fs.existsSync(publicOpportunitiesPath)){
  vm.runInContext(fs.readFileSync(publicOpportunitiesPath,'utf8'),publicContext,{filename:publicOpportunitiesPath});
  const existing=publicContext.window.RADAR_PARTS.opportunities;
  if(!Array.isArray(existing))throw Error('Invalid public opportunity catalog');
- const fields=['id','title','org','summary','desc','type','themes','scope','deadline','deadlineStatus','deadlineSource','status','rules','apply','url','value','funder','region','restrictions','duration','modality','opens','documents','verified'];
+ const fields=['id','title','org','summary','desc','type','themes','scope','deadline','deadlineAt','deadlineStatus','deadlineSource','status','rules','apply','url','value','funder','region','restrictions','duration','modality','opens','documents','verified'];
  const sanitize=record=>Object.fromEntries(fields.filter(key=>Object.prototype.hasOwnProperty.call(record,key)).map(key=>[key,record[key]]));
  const current=new Map(D.opportunities.map(x=>[x.id,x]));
  const kept=existing.filter(x=>!duplicateAliases.has(x.id)).map(x=>{
   const next={...x};
-  if(renewedOpportunityIds.has(x.id)&&current.has(x.id))Object.assign(next,sanitize(current.get(x.id)));
+  if(renewedOpportunityIds.has(x.id)&&current.has(x.id)){
+   delete next.deadlineAt;
+   Object.assign(next,sanitize(current.get(x.id)));
+  }
   if(refreshedOpportunityIds.has(x.id)&&current.has(x.id))next.scope=current.get(x.id).scope;
   if(archivedIds.has(x.id))next.status='encerrada';
   return next;

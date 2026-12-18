@@ -1,20 +1,154 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
   {
-    "id": "auto-4adceb1ed49a2e01",
-    "title": "Applications Open for 2027 Richard C. Longworth Media Fellowships",
-    "org": "Pulitzer Center",
-    "summary": "Aplicações abertas para 2027 Richard C. Image Estamos agora a receber candidaturas para o 2027 Richard C. O prazo de candidatura é 1 de Fevereiro de 2027.",
+    "id": "premio-c6-jornalismo-2026",
+    "title": "8º Prêmio C6 de Jornalismo",
+    "org": "C6 Bank",
+    "summary": "O C6 Bank premia reportagens em português sobre educação financeira e finanças pessoais, macroeconomia ou tecnologia e inovação. Os prêmios são de R$ 15 mil para cada categoria de texto, áudio e vídeo e de R$ 20 mil para série especial.",
+    "type": "Prêmio de jornalismo",
+    "themes": [
+      "Educação financeira",
+      "Macroeconomia",
+      "Tecnologia e inovação",
+      "Jornalismo"
+    ],
+    "scope": "Trabalhos em português publicados de 23/12/2025 a 18/12/2026 em veículos de empresas privadas com sede ou representação no Brasil. Cada pessoa pode inscrever até três trabalhos.",
+    "deadline": "2026-12-18",
+    "deadlineStatus": "Inscrições até 18h de 18/12/2026, no horário de Brasília.",
+    "status": "aberta",
+    "value": "R$ 15 mil nas categorias Texto, Áudio e Vídeo; R$ 20 mil em Série especial (valores brutos).",
+    "documents": [
+      "Reportagem publicada no período elegível",
+      "Inscrição online na categoria correspondente"
+    ],
+    "restrictions": [
+      "Participantes maiores de 18 anos",
+      "Trabalho publicado entre 23/12/2025 e 18/12/2026",
+      "Até três inscrições por participante",
+      "Temas e veículo devem atender ao regulamento"
+    ],
+    "rules": "https://premioc6.com.br/docs/regulamento-8-premio-c6-de-jornalismo-2026.pdf",
+    "apply": "https://premioc6.com.br/",
+    "verified": "2026-12-18",
+    "deadlineAt": "2026-12-18T18:00:00-03:00"
+  },
+  {
+    "id": "premio-brasileiro-jornalismo-investigativo-abraji-2026",
+    "title": "1º Prêmio Brasileiro de Jornalismo Investigativo",
+    "org": "Abraji e Transparência Internacional — Brasil",
+    "summary": "Reconhece reportagens investigativas de interesse público publicadas em 2026. Categorias: reportagem investigativa nacional, local/regional, série ou cobertura e investigação guiada por dados. Prêmio honorífico, sem pagamento em dinheiro.",
+    "type": "Prêmio de jornalismo investigativo",
+    "themes": [
+      "Jornalismo investigativo",
+      "Dados",
+      "Direitos humanos",
+      "Meio ambiente",
+      "Transparência"
+    ],
+    "scope": "Brasil · reportagens investigativas publicadas entre 01/01/2026 e 31/12/2026 e enquadradas nos temas e categorias do regulamento.",
+    "deadline": "2027-01-08",
+    "deadlineStatus": "Inscrições até 23h59 de 08/01/2027, no horário de Brasília.",
+    "status": "aberta",
+    "value": "Sem prêmio em dinheiro; os vencedores recebem passagem e hospedagem para apresentar os trabalhos no Congresso Abraji em julho de 2027.",
+    "documents": [
+      "Reportagem publicada em 2026",
+      "Inscrição online na categoria correspondente"
+    ],
+    "restrictions": [
+      "A reportagem não pode ser inscrita em mais de uma categoria",
+      "Cada pessoa pode ser citada em até dois trabalhos",
+      "Devem ser atendidos os temas e critérios do regulamento"
+    ],
+    "rules": "https://premio.abraji.org.br/",
+    "apply": "https://premio.abraji.org.br/",
+    "verified": "2026-12-18",
+    "deadlineAt": "2027-01-08T23:59:00-03:00"
+  },
+  {
+    "id": "ida-b-wells-investigative-reporting-fellowship-2027",
+    "title": "Ida B. Wells Society Investigative Reporting Fellowship 2027",
+    "org": "Ida B. Wells Society for Investigative Reporting",
+    "summary": "Programa intensivo sem custo para jornalistas desenvolverem uma investigação com treinamento e orientação em Atlanta, em quatro períodos presenciais entre março e outubro de 2027.",
+    "type": "Fellowship de formação",
+    "themes": [
+      "Jornalismo investigativo",
+      "Jornalismo de dados"
+    ],
+    "scope": "Jornalistas sediados nos EUA, inclusive freelancers, com pelo menos três anos de experiência profissional em reportagem. Exige disponibilidade para quatro períodos presenciais em Atlanta e apoio à publicação do projeto.",
+    "deadline": "2027-01-04",
+    "deadlineStatus": "Inscrições até 23h59 de 04/01/2027, no horário do leste dos EUA.",
+    "status": "aberta",
+    "value": "Programa sem custo; a fonte informa manutenção do salário durante os treinamentos, conforme condições do empregador.",
+    "modality": "Quatro treinamentos presenciais em Atlanta, de março a outubro de 2027",
+    "documents": [
+      "Currículo",
+      "Amostras de trabalhos publicados",
+      "Proposta de investigação",
+      "Cartas de apoio do empregador ou de organização jornalística para freelancers"
+    ],
+    "restrictions": [
+      "Não estar atualmente alocado a uma equipe investigativa",
+      "Mínimo de três anos de experiência",
+      "Disponibilidade para quatro períodos presenciais em Atlanta",
+      "Empregador deve autorizar participação e publicação do trabalho; freelancers precisam de organização parceira"
+    ],
+    "rules": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
+    "apply": "https://idabwellssociety.org/news/2027-investigative-reporting-fellowship-applications-are-live/",
+    "verified": "2026-12-18",
+    "deadlineAt": "2027-01-04T23:59:00-05:00"
+  },
+  {
+    "id": "auto-d0e51ee0a5418915",
+    "title": "NAREE Bivins Fellowship 2027",
+    "org": "National Association of Real Estate Editors (NAREE)",
+    "summary": "Auxílio de viagem para jornalistas que cobrem o setor imobiliário participarem da conferência anual da NAREE em Austin, no Texas. A bolsa prevê até três diárias de hospedagem.",
+    "type": "Bolsa para conferência",
+    "themes": [
+      "Jornalismo",
+      "Desenvolvimento profissional"
+    ],
+    "scope": "Jornalistas em atividade, associados ativos da NAREE em situação regular ou profissionais não associados. A chamada traz condições próprias para cada grupo.",
+    "deadline": "2027-05-01",
+    "deadlineStatus": "Prazo oficial de inscrição até 01/05/2027.",
+    "status": "aberta",
+    "rules": "https://www.naree.org/bivins-fellowship",
+    "apply": "https://www.naree.org/bivins-fellowship",
+    "verified": "2026-12-18"
+  },
+  {
+    "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
+    "title": "Rest & Resilience Fellowship 2027",
+    "org": "The taz Panter Foundation",
+    "summary": "Oferece seis meses em Berlim a jornalistas profissionais estrangeiros em situação de risco por causa do trabalho. Exige inglês funcional, passaporte válido e possibilidade de retorno ao país de origem; a edição cadastrada recebe inscrições até 6 de dezembro de 2026.",
     "type": "Fellowship",
     "themes": [
       "Jornalismo"
     ],
-    "scope": "jornalistas, bem como freelancers são elegíveis para se candidatar",
+    "scope": "Jornalistas profissionais de países com restrições à liberdade de imprensa e informação, que enfrentem risco ligado à atividade e possam retornar ao país de origem. Exige experiência profissional, inglês funcional e passaporte válido por ao menos 12 meses; o programa dura seis meses em Berlim.",
+    "deadline": "2026-12-06",
+    "deadlineStatus": "Inscrições encerradas em 06/12/2026 às 23h59 no horário da Europa Central.",
+    "status": "encerrada",
+    "rules": "https://network.panterstiftung.de/opportunities-en/",
+    "apply": "https://network.panterstiftung.de/opportunities-en/",
+    "deadlineAt": "2026-12-06T23:59:00+01:00",
+    "verified": "2026-12-18"
+  },
+  {
+    "id": "auto-4adceb1ed49a2e01",
+    "title": "Richard C. Longworth Media Fellowships 2027",
+    "org": "Pulitzer Center",
+    "summary": "O Pulitzer Center oferece bolsas de US$ 8 mil a US$ 20 mil a jornalistas de Chicago e do Meio-Oeste dos Estados Unidos para reportagens internacionais de interesse regional. A proposta precisa prever a publicação do trabalho em veículos da região.",
+    "type": "Fellowship",
+    "themes": [
+      "Jornalismo"
+    ],
+    "scope": "Jornalistas de texto, áudio, vídeo ou meios digitais sediados em Chicago ou no Meio-Oeste dos Estados Unidos, incluindo freelancers e profissionais de redação.",
     "deadline": "2027-02-01",
-    "deadlineStatus": "Prazo confirmado na fonte consultada; conferir horário e fuso no edital.",
+    "deadlineStatus": "Inscrições até 01/02/2027, conforme a chamada oficial.",
     "status": "aberta",
     "rules": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships",
-    "apply": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships"
+    "apply": "https://pulitzercenter.org/blog/applications-open-2027-richard-c-longworth-media-fellowships",
+    "verified": "2026-12-18"
   },
   {
     "id": "auto-33ad91f3d6b46962",
@@ -1291,7 +1425,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Internacional, sujeito às regras de cada modalidade",
     "deadline": "2026-12-17",
     "deadlineStatus": "Carta de intenção até 17/12/2026, 23h59 horário do Pacífico (UTC−8); etapa completa apenas para pré-selecionados",
-    "status": "aberta",
+    "status": "encerrada",
     "value": "Embedded: US$ 75.000 de bolsa + US$ 25.000 para projeto; Independent: US$ 100.000 + US$ 25.000",
     "duration": "12 meses a partir de 1º/06/2027",
     "modality": "Projetos individuais; modalidade Embedded com organização anfitriã ou Independent",
@@ -3237,7 +3371,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Internacional",
     "deadline": "2026-12-01",
     "deadlineStatus": "abre_primeira_semana_outubro",
-    "status": "preparar",
+    "status": "encerrada",
     "rules": "https://nieman.harvard.edu/fellowships/how-to-apply/",
     "apply": "https://nieman.harvard.edu/fellowships/how-to-apply/",
     "verified": "2026-10-02",
@@ -3286,7 +3420,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Global",
     "deadline": "2026-09-13",
     "deadlineStatus": "encerrado · recorrência anual confirmada",
-    "status": "monitorar",
+    "status": "encerrada",
     "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/apply-join-ocean-reporting-network-orn",
     "apply": null,
     "verified": "2026-10-02",
@@ -3339,7 +3473,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Brasil / São Paulo",
     "deadline": "2026-10-12",
     "deadlineStatus": "confirmado",
-    "status": "monitorar",
+    "status": "encerrada",
     "rules": "https://fapesp.br/oportunidades/cepid-bridge%3A-gestao-de-ecossistemas-para-transicoes-sustentaveis/9850/",
     "apply": "https://forms.gle/QAEurvfT7LfwQMRd7",
     "verified": "2026-10-02",
