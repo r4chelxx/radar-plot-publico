@@ -570,7 +570,10 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Prazo confirmado na fonte oficial: 15 de dezembro de 2026, às 12h CET.",
     "status": "encerrada",
     "rules": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
-    "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/"
+    "apply": "https://resources.rsf.org/rsf-berlin-fellowship-2027-applications-now-open/",
+    "aliases": [
+      "auto-af617f7cd9e07ba7"
+    ]
   },
   {
     "id": "auto-bb0102a309c11199",
@@ -674,7 +677,10 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Fluxo contínuo confirmado na chamada; sem data final anunciada.",
     "status": "aberta",
     "rules": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant",
-    "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant"
+    "apply": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant",
+    "aliases": [
+      "pulitzer-rainforest-reporting-grant"
+    ]
   },
   {
     "id": "auto-4e15f03a4129d1d8",
@@ -910,40 +916,6 @@ window.RADAR_PARTS.opportunities=[
     "status": "aberta",
     "rules": "https://gfmd.info/fundings/call-for-proposals-cross-border-media-literacy-2027",
     "apply": "https://gfmd.info/fundings/call-for-proposals-cross-border-media-literacy-2027"
-  },
-  {
-    "id": "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810",
-    "title": "Call for Proposals: Journalism Partnerships - Pluralism (2027)",
-    "org": "European Commission",
-    "summary": "Apoia organizações intermediárias que financiem mídia local, regional ou comunitária, jornalismo investigativo e notícias de interesse público. Os projetos devem durar 24 meses e começar no fim de 2027.",
-    "type": "Grant",
-    "themes": [
-      "Jornalismo investigativo",
-      "Jornalismo"
-    ],
-    "scope": "Organizações intermediárias que possam criar e administrar esquemas de financiamento para mídia local, regional ou comunitária, jornalismo investigativo e notícias de interesse público em países participantes do Creative Europe.",
-    "deadline": "2027-02-04",
-    "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
-    "rules": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-pluralism-2027",
-    "apply": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-pluralism-2027"
-  },
-  {
-    "id": "578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61",
-    "title": "Call for Proposals: Journalism Partnerships - Collaborations (2027)",
-    "org": "European Commission",
-    "summary": "Sétima chamada anual para colaborações transfronteiriças entre organizações de mídia europeias, com foco em modelos de negócio inovadores ou projetos jornalísticos. Os projetos selecionados devem durar 24 meses.",
-    "type": "Grant",
-    "themes": [
-      "Jornalismo de dados",
-      "Jornalismo"
-    ],
-    "scope": "Consórcios transfronteiriços de organizações de mídia dos países participantes do Creative Europe, para colaboração jornalística ou inovação de modelos de negócio; projetos selecionados têm duração de 24 meses.",
-    "deadline": "2027-02-04",
-    "deadlineStatus": "Confirmado na página oficial; fuso horário não informado.",
-    "status": "aberta",
-    "rules": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-collaborations-2027",
-    "apply": "https://gfmd.info/fundings/call-for-proposals-journalism-partnerships-collaborations-2027"
   },
   {
     "id": "293d94984420e56753951babff751db9ec0bfa21266971a89b9fcceda1102ff3",
@@ -1320,6 +1292,9 @@ window.RADAR_PARTS.opportunities=[
         "status": "aberta",
         "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-journalism-partnerships-pluralism-2027"
       }
+    ],
+    "aliases": [
+      "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810"
     ]
   },
   {
@@ -1622,6 +1597,9 @@ window.RADAR_PARTS.opportunities=[
         "status": "aberta",
         "source": "https://digital-strategy.ec.europa.eu/en/funding/call-proposals-journalism-partnerships-collaborations-2027"
       }
+    ],
+    "aliases": [
+      "578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61"
     ]
   },
   {
@@ -2272,45 +2250,6 @@ window.RADAR_PARTS.opportunities=[
       "Yale World Fellows"
     ],
     "discoveryUrl": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows"
-  },
-  {
-    "value": "Em geral US$ 8 mil a US$ 15 mil, conforme orçamento",
-    "duration": "Conforme projeto",
-    "modality": "Proposta de reportagem; inscrições em português, inglês, espanhol, francês ou indonésio",
-    "documents": [
-      "Proposta editorial",
-      "Orçamento detalhado",
-      "Plano de publicação e distribuição"
-    ],
-    "restrictions": [
-      "Foco em florestas tropicais e questões subnoticiadas",
-      "Apoio sujeito à avaliação editorial e disponibilidade",
-      "Diferente da fellowship anual Rainforest Investigations Network"
-    ],
-    "opens": null,
-    "verificationHistory": [],
-    "verified": "2026-10-19",
-    "id": "pulitzer-rainforest-reporting-grant",
-    "title": "Pulitzer Center — Rainforest Reporting Grant",
-    "org": "Pulitzer Center",
-    "summary": "Financiamento para reportagens aprofundadas sobre florestas tropicais, especialmente Amazônia, Bacia do Congo e Sudeste Asiático.",
-    "type": "Grant",
-    "themes": [
-      "Meio ambiente",
-      "Florestas tropicais",
-      "Jornalismo investigativo",
-      "Governança"
-    ],
-    "scope": "Internacional; projetos na Amazônia elegíveis",
-    "deadline": null,
-    "deadlineStatus": "sem prazo fixo divulgado",
-    "status": "aberta",
-    "rules": "https://pulitzercenter.org/journalism/initiatives/rainforest-reporting",
-    "apply": "https://pulitzercenter.org/opportunities/grants-fellowships",
-    "discoveredVia": [
-      "Pulitzer Center"
-    ],
-    "discoveryUrl": "https://pulitzercenter.org/journalism/initiatives/rainforest-reporting"
   },
   {
     "value": "R$ 30 mil para série; R$ 20 mil nacional; dois prêmios de R$ 10 mil regionais",

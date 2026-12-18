@@ -4045,19 +4045,11 @@ window.RADAR_PARTS.changelog=[
         "title": "Call for Proposals - Cross-border Media Literacy (2027)"
       },
       {
-        "id": "41dcc31139cb1128b115d73c649326c90f292081ebb55d99a6e984e9d4227810",
-        "title": "Call for Proposals: Journalism Partnerships - Pluralism (2027)"
-      },
-      {
-        "id": "578ad193d27b574e54ef5fb0b29776357edd23ef315178e2dbb8f1ab025c1a61",
-        "title": "Call for Proposals: Journalism Partnerships - Collaborations (2027)"
-      },
-      {
         "id": "293d94984420e56753951babff751db9ec0bfa21266971a89b9fcceda1102ff3",
         "title": "Human-Scale AI: Call for Proposals"
       }
     ],
-    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship (International Applicants) - GFMD; Fund for Investigative Journalism seed and regular grants - GFMD; The Gordon N. Fisher / Journalists for Human Rights Fellowship - GFMD; International Nieman Fellowship - GFMD; Equality Fund Global Journalism Fellowship 2026–2027 - GFMD; Call for Proposals - Cross-border Media Literacy (2027) - GFMD; Call for Proposals: Journalism Partnerships - Pluralism (2027) - GFMD; Call for Proposals: Journalism Partnerships - Collaborations (2027) - GFMD; Human-Scale AI: Call for Proposals - GFMD."
+    "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Knight-Wallace Fellowship (International Applicants) - GFMD; Fund for Investigative Journalism seed and regular grants - GFMD; The Gordon N. Fisher / Journalists for Human Rights Fellowship - GFMD; International Nieman Fellowship - GFMD; Equality Fund Global Journalism Fellowship 2026–2027 - GFMD; Call for Proposals - Cross-border Media Literacy (2027) - GFMD; Human-Scale AI: Call for Proposals - GFMD."
   },
 {
     "date": "2026-11-10",

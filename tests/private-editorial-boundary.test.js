@@ -29,11 +29,11 @@ test('private links hydrate only after loading and are scrubbed on clear',()=>{
  const app=fs.readFileSync('app.js','utf8');
  const helpers=app.match(/const PUBLIC_CATALOG[\s\S]*?function clearPrivateStories\(\)[\s\S]*?(?=async function logoutRadar)/)[0];
  const ctx={
-  D:{opportunities:[{id:'public-opportunity'}],datasets:[{id:'public-dataset'}],stories:[],investigations:{}},
+  D:{opportunities:[{id:'public-opportunity',aliases:['legacy-opportunity']}],datasets:[{id:'public-dataset'}],stories:[],investigations:{}},
   EDITORIAL:{privateStoriesLoaded:false}
  };
  vm.runInNewContext(helpers,ctx);
- ctx.applyPrivateStoryLinks([{id:'private-story',story:{opportunityIds:['public-opportunity'],datasetIds:['public-dataset']}}]);
+ ctx.applyPrivateStoryLinks([{id:'private-story',story:{opportunityIds:['legacy-opportunity','public-opportunity'],datasetIds:['public-dataset']}}]);
  assert.deepEqual([...ctx.D.opportunities[0].story],['private-story']);
  assert.deepEqual([...ctx.D.datasets[0].story],['private-story']);
  ctx.D.stories=[{id:'private-story'}];
