@@ -39,6 +39,8 @@ on:
       - 'scripts/discover-linkedin-indexed.js'
       - 'tests/daily-external-discovery.test.js'
       - 'scripts/unify-discovery.js'
+      - 'scripts/discover-public-datasets.js'
+      - 'tests/public-dataset-discovery.test.js'
       - 'scripts/quality-gate-discovery.js'
       - 'scripts/public-catalog-index.js'
       - 'tests/public-catalog-reuse.test.js'

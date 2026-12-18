@@ -25,26 +25,56 @@ function factsPreserved(source,translation,detected){
  if(same(source,translation,true))return true;
  return /^en(?:-|$)/.test(detected)&&same(normalizeUsdGroups(source,','),normalizeUsdGroups(translation,'.'),true);
 }
-async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000,publishedIds=new Set(),now=new Date()}={}){
+function explicitlyPortuguese(value){
+ const text=String(value||'');
+ const markers=text.match(/\b(?:uma|um|dos|das|pelo|pela|para|dados|ferramenta|mapas|p[uú]blicos?|jornalistas|brasil|permite|oferece|est[aá]|at[eé]|inscri[cç][oõ]es|projetos|reportagens?|conforme|prazo|cobertura|licen[cç]a|an[aá]lise|pesquisa|ou|com|entre)\b/giu)||[];
+ const foreign=/\b(?:the|and|with|until|available|journalists|fellowship|deadline|application|enables|allows|les|une|avec|del|los|convocatoria|inscripciones|solicitud|personas|periodistas|pueden)\b/i;
+ return !foreign.test(text)&&(new Set(markers.map(word=>word.toLowerCase())).size>=3||
+  /^(?:prazo oficial|inscri[cç][oõ]es at[eé]|prazo at[eé])(?:\s|$)/i.test(text));
+}
+
+function needsService(draft, publishedIds, now) {
+ if(draft.record&&draft.review?.reviewPolicyVersion!=='radar-evidence-v1')return false;
+ const id=String(draft.category||'')+':'+String(draft.record?.id||draft.recordDraft?.id||draft.id||'');
+ const checkedAt=Date.parse(draft.review?.checkedAt||draft.source?.checkedAt||'');
+ const age=now.valueOf()-checkedAt;
+ return !publishedIds.has(id)||(Number.isFinite(age)&&age>=0&&age<=86400000);
+}
+
+function recordFields(draft) {
+ const record=draft.recordDraft||draft.record||{};
+ return (prose[draft.category]||[]).filter(field=>typeof record[field]==='string'&&record[field].trim());
+}
+function alreadyTranslated(draft,field,value) {
+ const prior=draft.translation;
+ return prior?.status==='translated'&&prior.target==='pt'&&prior.outputHashes?.[field]===digest(value)&&prior.sourceHashes?.[field];
+}
+function requiringTranslation(input,publishedIds=new Set(),now=new Date()) {
+ return (input.drafts||input.approved||[]).some(draft=>{
+  if(!needsService(draft,publishedIds,now))return false;
+  const record=draft.recordDraft||draft.record||{};
+  return recordFields(draft).some(field=>!alreadyTranslated(draft,field,record[field])&&!explicitlyPortuguese(record[field]));
+ });
+}
+async function translateDrafts(input,{endpoint,apiKey='',request=fetch,timeout=12000,publishedIds=new Set(),now=new Date(),deferWhenUnavailable=false}={}){
  const drafts=structuredClone(input),summary={translated:0,unchanged:0,failed:0,unconfigured:!endpoint,skippedPublished:0,failures:[]};
- if(!endpoint)return {drafts,summary};
- const base=new URL(endpoint);
- if(base.protocol!=='https:' && !(base.protocol==='http:'&&['localhost','127.0.0.1','::1','[::1]'].includes(base.hostname)))throw Error('Translation endpoint must use HTTPS or local HTTP');
- const target=new URL('translate',base.href.endsWith('/')?base.href:base.href+'/');
+ if(!endpoint&&!deferWhenUnavailable)return {drafts,summary};
+ const base=endpoint?new URL(endpoint):null;
+ if(base&&base.protocol!=='https:' && !(base.protocol==='http:'&&['localhost','127.0.0.1','::1','[::1]'].includes(base.hostname)))throw Error('Translation endpoint must use HTTPS or local HTTP');
+ const target=base?new URL('translate',base.href.endsWith('/')?base.href:base.href+'/'):null;
  const items=Array.isArray(drafts.drafts)?drafts.drafts:Array.isArray(drafts.approved)?drafts.approved:[];
  for(const draft of items){
   if(draft.record && draft.review?.reviewPolicyVersion!=='radar-evidence-v1')continue;
-  const identity=String(draft.category||'')+':'+String(draft.record?.id||draft.recordDraft?.id||draft.id||'');
-  const checkedAt=Date.parse(draft.review?.checkedAt||draft.source?.checkedAt||'');
-  const fresh=Number.isFinite(checkedAt)&&now.valueOf()-checkedAt>=0&&now.valueOf()-checkedAt<=86400000;
-  if(publishedIds.has(identity)&&!fresh){summary.skippedPublished++;continue;}
+  if(!needsService(draft,publishedIds,now)){summary.skippedPublished++;continue;}
   const original=draft.recordDraft||draft.record||{}, proposed={...original},sourceHashes={},outputHashes={};let changed=false,activeField='';
   try{
-   for(const field of prose[draft.category]||[]){
+   for(const field of recordFields(draft)){
     activeField=field;
     const value=original[field];if(typeof value!=='string'||!value.trim())continue;
     const prior=draft.translation;
-    if(prior?.status==='translated'&&prior.target==='pt'&&prior.outputHashes?.[field]===digest(value)&&prior.sourceHashes?.[field]){sourceHashes[field]=prior.sourceHashes[field];outputHashes[field]=prior.outputHashes[field];continue;}
+    if(alreadyTranslated(draft,field,value)){sourceHashes[field]=prior.sourceHashes[field];outputHashes[field]=prior.outputHashes[field];continue;}
+    if(explicitlyPortuguese(value))continue;
+    if(!target)throw Error('translation service unavailable; public language needs verification');
     const res=await request(target,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({q:value,source:'auto',target:'pt',format:'text',...(apiKey?{api_key:apiKey}:{})}),signal:AbortSignal.timeout(timeout)});
     if(!res.ok)throw Error('translation HTTP '+res.status);
     const json=await res.json(),translation=json.translatedText,detected=String(json.detectedLanguage?.language||'').toLowerCase();
@@ -75,9 +105,18 @@ function publishedCatalogIds(){
  return ids;
 }
 if(require.main===module){
- const file=process.argv[2];if(!file)throw Error('Usage: translate-editorial-drafts.js DRAFTS');
- translateDrafts(JSON.parse(fs.readFileSync(file,'utf8')),{endpoint:process.env.RADAR_TRANSLATION_URL,apiKey:process.env.RADAR_TRANSLATION_API_KEY||'',publishedIds:publishedCatalogIds()})
-  .then(({drafts,summary})=>{fs.writeFileSync(file,JSON.stringify(drafts,null,2)+'\n');console.log(JSON.stringify(summary));})
-  .catch(err=>{console.error(err.message);process.exitCode=1});
+ const [file,mode]=process.argv.slice(2);
+ if(!file)throw Error('Usage: translate-editorial-drafts.js DRAFTS [--plan|--defer-without-service]');
+ const input=JSON.parse(fs.readFileSync(file,'utf8'));
+ const publishedIds=publishedCatalogIds();
+ if(mode==='--plan'){
+  const required=requiringTranslation(input,publishedIds);
+  if(process.env.GITHUB_OUTPUT)fs.appendFileSync(process.env.GITHUB_OUTPUT,'required='+required+'\n');
+  console.log(JSON.stringify({required}));
+ }else{
+  translateDrafts(input,{endpoint:process.env.RADAR_TRANSLATION_URL,apiKey:process.env.RADAR_TRANSLATION_API_KEY||'',publishedIds,deferWhenUnavailable:mode==='--defer-without-service'})
+   .then(({drafts,summary})=>{fs.writeFileSync(file,JSON.stringify(drafts,null,2)+'\n');console.log(JSON.stringify(summary));})
+   .catch(err=>{console.error(err.message);process.exitCode=1});
+ }
 }
-module.exports={translateDrafts,protectedTokens,publishedCatalogIds};
+module.exports={translateDrafts,requiringTranslation,protectedTokens,publishedCatalogIds};

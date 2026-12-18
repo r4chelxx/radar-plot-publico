@@ -111,21 +111,7 @@ jobs:
         run: node --test tests/automated-publication.test.js tests/opportunity-renewal-publication.test.js
       - name: Test cumulative daily publication target
         run: node --test tests/daily-publication-target.test.js
-      - name: Start local translation service when no provider is configured
-        if: github.event_name != 'pull_request' && vars.RADAR_TRANSLATION_URL == ''
-        timeout-minutes: 12
-        run: |
-          docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt,de,it libretranslate/libretranslate@sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401
-          ready=false
-          for attempt in $(seq 1 120); do
-            if curl -fsS http://127.0.0.1:5000/languages > /tmp/radar-translation-languages.json; then ready=true; break; fi
-            sleep 5
-          done
-          if [ "$ready" != true ]; then docker logs --tail 100 radar-translation; exit 1; fi
       - name: Prepare combined approved manifest from fresh evidence drafts
-        env:
-          RADAR_TRANSLATION_URL: ${{ vars.RADAR_TRANSLATION_URL || 'http://127.0.0.1:5000' }}
-          RADAR_TRANSLATION_API_KEY: ${{ secrets.RADAR_TRANSLATION_API_KEY }}
         shell: bash
         run: |
           set -euo pipefail
@@ -150,8 +136,29 @@ jobs:
             node scripts/merge-source-approvals.js /tmp/radar-combined-approved.json "$source_approvals" /tmp/radar-source-combined-approved.json
             mv /tmp/radar-source-combined-approved.json /tmp/radar-combined-approved.json
           fi
-          node scripts/translate-editorial-drafts.js /tmp/radar-combined-approved.json > /tmp/radar-translation-summary.json
-          cat /tmp/radar-translation-summary.json
+      - name: Detect drafts that need translation
+        id: translation_plan
+        run: node scripts/translate-editorial-drafts.js /tmp/radar-combined-approved.json --plan
+      - name: Start local translation service
+        id: translation_service
+        if: github.event_name != 'pull_request' && steps.translation_plan.outputs.required == 'true' && vars.RADAR_TRANSLATION_URL == ''
+        continue-on-error: true
+        timeout-minutes: 4
+        run: |
+          set -e
+          timeout 90s docker run -d --name radar-translation -p 127.0.0.1:5000:5000 -e LT_LOAD_ONLY=en,es,fr,pt,de,it libretranslate/libretranslate@sha256:ebb53bc483dba812ada3544e64ed47a3ead042cd48bd50f00c10dd079a7e0401
+          for attempt in $(seq 1 20); do
+            if curl -fsS --max-time 2 http://127.0.0.1:5000/languages > /tmp/radar-translation-languages.json; then exit 0; fi
+            sleep 3
+          done
+          echo "::warning::Local translator unavailable. Drafts needing translation will be deferred."
+          exit 1
+      - name: Translate public prose and retain drafts that require review
+        env:
+          RADAR_TRANSLATION_URL: ${{ vars.RADAR_TRANSLATION_URL || (steps.translation_service.outcome == 'success' && 'http://127.0.0.1:5000') || '' }}
+          RADAR_TRANSLATION_API_KEY: ${{ secrets.RADAR_TRANSLATION_API_KEY }}
+        run: |
+          node scripts/translate-editorial-drafts.js /tmp/radar-combined-approved.json --defer-without-service
           node - <<'NODE'
           const fs=require('fs');
           const manifest=JSON.parse(fs.readFileSync('/tmp/radar-combined-approved.json','utf8'));
@@ -215,7 +222,7 @@ jobs:
           node - <<'NODE'
           const fs=require('fs');
           let html=fs.readFileSync('index.html','utf8');
-          for(const part of ['public-opportunities','datasets','sources','tools','changelog']){
+          for(const part of ['public-opportunities','datasets','sources','tools','changelog','dataset-collections','deadlines']){
             const rx=new RegExp('data/'+part+'[.]js[?]v=[^" ]+','g');
             html=html.replace(rx,'data/'+part+'.js?v=editorial-'+process.env.RUN_ID);
           }

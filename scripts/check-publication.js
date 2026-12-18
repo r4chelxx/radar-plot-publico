@@ -1,7 +1,7 @@
 'use strict';
 const fs = require('node:fs');
 const {bahiaDate} = require('./check-daily-publication-target');
-const {educationAidCollection} = require('./world-bank-indicator-evidence');
+const {datasetCollection} = require('../data/dataset-collections');
 
 const catalogs = {
   opportunities: {path:'data/public-opportunities.js', type:'nova-oportunidade', route:'oportunidade'},
@@ -33,10 +33,10 @@ function reconcilePublications(day, changelog, assets, base) {
       const record = records.get(id);
       if (!record) {missing.push(id); continue;}
       if (previouslyAnnounced.has(id)) {reannounced.push(id); continue;}
-      const collection = category === 'datasets' ? educationAidCollection(record) : null;
-      confirmed.push({id, title:record.title || record.name, origin:origins.get(id), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection} : {})});
+      const collection = category === 'datasets' ? datasetCollection(record) : null;
+      confirmed.push({id, title:record.title || record.name, origin:origins.get(id), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection:collection.label,collectionKey:collection.key} : {})});
     }
-    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(confirmed.map(item => item.collection || item.id)).size, automaticResources:new Set(confirmed.filter(item=>item.origin==='automatica').map(item=>item.collection||item.id)).size};
+    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(confirmed.map(item => item.collectionKey || item.id)).size, automaticResources:new Set(confirmed.filter(item=>item.origin==='automatica').map(item=>item.collectionKey||item.id)).size};
   }
   return result;
 }

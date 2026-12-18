@@ -6,7 +6,8 @@ const {cleanText,cleanTitle,cleanSummary}=require('./editorial-text');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-drafts');
 const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
-const {onlyEducationAidTargets,educationAidCollection}=require('./world-bank-indicator-evidence');
+const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
+const {datasetCollection}=require('../data/dataset-collections');
 const {deadlinePassed}=require('../data/deadlines');
 const {assertPublicationContent}=require('./public-content-policy');
 const manifest=process.argv[2]||'intake/approved-publications.json';
@@ -66,7 +67,8 @@ for(const entry of source.approved){
  const historicalRecord=D[category].find(x=>x.id===record.id&&x[rule.field]===record[rule.field])
   ||(category==='opportunities'&&aggregator(record)&&editionKey(record)&&D.opportunities.some(x=>primaryCall(x)&&editionKey(x)===editionKey(record)));
  const machinePolicy=proof.reviewPolicyVersion==='radar-evidence-v1'||proof.reviewedBy==='Radar evidence gate v1';
- if(category==='datasets'&&machinePolicy&&!historicalRecord&&educationAidCollection(record)&&[...D.datasets,...insertions.datasets].some(educationAidCollection)){
+ const collection=category==='datasets'?datasetCollection(record):null;
+ if(machinePolicy&&!historicalRecord&&collection&&[...D.datasets,...insertions.datasets].some(item=>datasetCollection(item)?.key===collection.key)){
   familyCovered.push(record.id);approvedIds.delete(record.id);continue;
  }
  const automatedReview=/auditoria automática|automatic(?:ally|ed)?|automated|\b(?:bot|robot)\b/i.test(String(proof.reviewedBy||''));
@@ -274,5 +276,5 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
 }));
 prepend('data/changelog.js','changelog',updates);
 prepend('data/changelog.js','changelog',renewals.length?[{date:today,type:'retificacao-oportunidade',title:'Oportunidades renovadas — '+today,items:renewals.map(x=>({id:x.id,title:x.title,previousDeadline:x.previousDeadline,deadline:x.deadline})),detail:'Novas edições confirmadas na fonte oficial: '+renewals.map(x=>x.title+' ('+x.previousDeadline+' → '+x.deadline+')').join('; ')+'.'}]:[]);
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,familyCovered:familyCovered.length,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length-renewals.length-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length-renewals.length-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 

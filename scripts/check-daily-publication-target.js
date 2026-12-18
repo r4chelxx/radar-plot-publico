@@ -4,7 +4,7 @@
 const fs=require('node:fs');
 const cp=require('node:child_process');
 const vm=require('node:vm');
-const {educationAidCollection}=require('./world-bank-indicator-evidence');
+const {datasetIdentity}=require('../data/dataset-collections');
 const categories=['opportunities','tools','datasets'];
 function parseCatalog(source,key){
  const context={window:{RADAR_PARTS:{}}};
@@ -14,7 +14,7 @@ function parseCatalog(source,key){
 }
 function addedCounts(before,after){
  return Object.fromEntries(categories.map(category=>{
-  const identity=record=>category==='datasets'?(educationAidCollection(record)||String(record.id)):String(record.id);
+  const identity=record=>category==='datasets'?datasetIdentity(record):String(record.id);
   const known=new Set((before[category]||[]).map(identity));
   const unique=new Set((after[category]||[]).map(identity));
   let added=0;
@@ -66,5 +66,5 @@ async function run(){
  console.log(JSON.stringify({date:day,counts,automaticCounts,targetMet:met,baseline:baseline||null}));
  return {date:day,counts,automaticCounts,targetMet:met};
 }
-if(require.main===module)run().catch(error=>{console.error(error.message);process.exitCode=1;});
 module.exports={addedCounts,targetMet,bahiaDate,parseCatalog};
+if(require.main===module)run().catch(error=>{console.error(error.message);process.exitCode=1;});

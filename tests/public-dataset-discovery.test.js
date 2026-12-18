@@ -7,25 +7,34 @@ test('dataset discovery emits only canonical dataset candidates from official AP
   if(String(url).includes('worldbank'))return {ok:true,json:async()=>[{},[{id:'SP.POP.TOTL',name:'Population, total'}]]};
   if(String(url).includes('gbif'))return {ok:true,json:async()=>({results:[{key:'abc',title:'Biodiversity records',homepage:'https://example.org/gbif/abc'}]})};
   if(String(url).includes('api.gsa.gov')){assert.equal(options.headers['X-Api-Key'],'test-key');return {ok:true,json:async()=>({results:[{slug:'air-quality',title:'Air quality'}]})};}
-  if(String(url).includes('data.europa.eu/api/hub/search/search'))return {ok:true,json:async()=>({result:{results:[{id:'https://data.europa.eu/id/dataset/abc',title:'EU air quality'}]}})};
+  if(String(url).includes('data.europa.eu/api/hub/search/search'))return {ok:true,json:async()=>({result:{results:[{id:'abc',type:'dataset',title:{pt:'Qualidade do ar',en:'Air quality'},publisher:{name:'Eurostat'},distributions:[{format:{id:'CSV'},download_url:['https://example.org/air.csv']}]}]}})};
+  if(String(url).includes('dados.recife'))return {ok:true,json:async()=>({success:true,result:{results:[{name:'diario-oficial',title:'Diário Oficial',organization:{title:'Prefeitura do Recife'},resources:[{format:'CSV',url:'https://dados.recife.pe.gov.br/diario.csv'}],author_email:'sample@example.org'},{name:'missing-permission',private:true}]}})};
   return {ok:true,json:async()=>({result:[]})};
  };
  const r=await collect(fetcher);
  if(previousKey===undefined)delete process.env.DATA_GOV_API_KEY;else process.env.DATA_GOV_API_KEY=previousKey;
- assert.equal(r.leads.length,4);
+ assert.equal(r.leads.length,5);
  assert(r.leads.every(x=>x.category==='datasets'&&x.editorialStatus==='unverified'));
  assert(r.leads.some(x=>x.url.includes('data.worldbank.org/indicator/SP.POP.TOTL')));
  const worldBank=r.leads.find(x=>x.url.includes('data.worldbank.org/indicator/SP.POP.TOTL'));
  assert.equal(worldBank.resourceLinks[0].label,'World Bank API');
  assert(worldBank.sourceEvidence.includes('SP.POP.TOTL'));
- assert(r.leads.some(x=>x.url.includes('data.europa.eu/id/dataset/abc')));
+ const european=r.leads.find(x=>x.url.includes('data.europa.eu/data/datasets/abc'));
+ assert.equal(european.title,'Qualidade do ar');
+ assert.equal(european.resourceLinks[0].label,'CSV');
+ assert(european.sourceEvidence.includes('Eurostat'));
+ const recife=r.leads.find(x=>x.url==='https://dados.recife.pe.gov.br/dataset/diario-oficial');
+ assert.equal(recife.title,'Diário Oficial');
+ assert.equal(recife.resourceLinks.length,1);
+ assert(!JSON.stringify(recife).includes('sample@example'));
+ assert(!r.leads.some(x=>x.url.includes('missing-permission')));
  assert(r.leads.some(x=>x.url.includes('catalog.data.gov/dataset/air-quality')));
  assert(r.health.every(x=>x.status==='ok'));
 });
 test('dataset discovery reports a source failure without hiding healthy sources',async()=>{
  const fetcher=async url=>{
   if(String(url).includes('worldbank'))return {ok:false,status:503,json:async()=>({})};
-  return {ok:true,json:async()=>({results:[],result:[]})};
+  return {ok:true,json:async()=>({success:true,results:[],result:{results:[]}})};
  };
  const r=await collect(fetcher);
  assert.equal(r.health.find(x=>x.source==='World Bank Open Data').status,'error');
@@ -36,7 +45,7 @@ test('Data.gov API discovery reports missing key without blocking other public c
  const previousKey=process.env.DATA_GOV_API_KEY;delete process.env.DATA_GOV_API_KEY;
  const called=[];
  try{
-  const r=await collect(async url=>{called.push(String(url));return {ok:true,json:async()=>({results:[]})};});
+  const r=await collect(async url=>{called.push(String(url));return {ok:true,json:async()=>({success:true,results:[],result:{results:[]}})};});
   assert.equal(called.some(url=>url.includes('api.gsa.gov/technology/datagov/v4/search')),false);
   assert.equal(r.health.find(x=>x.source==='Data.gov Catalog API').status,'needs-configuration');
   assert(r.health.some(x=>x.source==='European Data Portal'&&x.status==='ok'));
