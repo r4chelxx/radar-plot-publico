@@ -52,6 +52,8 @@ const rows=[
  '| Situação da cobertura técnica | '+coverageStatus+' |',
  '| Candidatos classificados aguardando rechecagem | '+(selection.waiting??'não informado')+' |',
  '| Links sem categoria selecionados para inspeção | '+(selection.explorationSelected??0)+' |',
+ '| Rechecagens comuns adiadas para primeiras visitas sem categoria | '+(selection.explorationRotatedRechecks??0)+' |',
+ '| Páginas de navegação excluídas da amostra sem categoria | '+(selection.explorationNavigationExcluded??0)+' |',
  '| Oportunidades arquivadas reauditoradas (reabertura exige revisão) | '+(evidence.archivedRechecks??0)+' |',
  '| Links com decisão editorial registrada | '+reviewed+' |',
  '| Links aprovados no histórico | '+approved+' |',
