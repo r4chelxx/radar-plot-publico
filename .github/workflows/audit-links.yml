@@ -6,6 +6,9 @@ on:
   pull_request:
     paths:
       - "data/opportunities.js"
+      - "data/public-opportunities.js"
+      - "scripts/project-link-audit.js"
+      - "tests/public-link-audit.test.js"
       - "data/datasets.js"
       - "data/sources.js"
       - "data/tools.js"
@@ -21,6 +24,9 @@ on:
     branches: [main]
     paths:
       - "data/opportunities.js"
+      - "data/public-opportunities.js"
+      - "scripts/project-link-audit.js"
+      - "tests/public-link-audit.test.js"
       - "data/datasets.js"
       - "data/sources.js"
       - "data/tools.js"
@@ -45,7 +51,7 @@ jobs:
         with:
           node-version: "22"
       - name: Test ArcGIS JSON service validation
-        run: node --test tests/arcgis-rest.test.js tests/catalog-link-extraction.test.js tests/link-audit-policy.test.js
+        run: node --test tests/arcgis-rest.test.js tests/catalog-link-extraction.test.js tests/link-audit-policy.test.js tests/public-link-audit.test.js
       - name: Audit URLs
         id: audit
         continue-on-error: true
@@ -64,6 +70,16 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp "$report_tmp" audit/link-audit-latest.json
+            if [ -f scripts/project-link-audit.js ]; then
+              node scripts/project-link-audit.js
+              node - <<'NODE'
+          const fs=require('node:fs'),crypto=require('node:crypto');
+          const version=crypto.createHash('sha256').update(fs.readFileSync('data/public-link-status.js')).digest('hex').slice(0,12);
+          const html=fs.readFileSync('index.html','utf8');
+          fs.writeFileSync('index.html',html.replace(/(data\/public-link-status\.js\?v=)[^"]+/, '$1audit-'+version));
+          NODE
+              git add data/public-link-status.js index.html
+            fi
             git add audit/link-audit-latest.json
             if git diff --cached --quiet; then
               pushed=true
