@@ -56,7 +56,10 @@ if(fs.existsSync(evidencePath)){
     if(urlKey(safeUrl)===urlKey(item.finalUrl))catalogTargetUrl=safeUrl;
    }catch{}
   }
-  next.leads[id]={...old,lastInspectedAt:now,pageStatus:item.pageStatus,httpStatus:item.httpStatus??null,retryAfterAt:item.retryAfterAt||null,
+  const recovered=categories.has(item.recoveredCategory)&&!categories.has(old.category);
+  const firstInspectedAt=old.firstInspectedAt||(!old.lastInspectedAt?now:old.inspectionCount===1?old.lastInspectedAt:null);
+  next.leads[id]={...old,...(recovered?{category:item.recoveredCategory}:{}),
+   ...(firstInspectedAt?{firstInspectedAt}:{}),lastInspectedAt:now,pageStatus:item.pageStatus,httpStatus:item.httpStatus??null,retryAfterAt:item.retryAfterAt||null,
    inspectionCount:(old.inspectionCount||0)+1,
    ...(catalogTargetUrl?{catalogTargetUrl}:{}),
    ...(item.sourceResolution?{sourceResolution:item.sourceResolution}:{}),

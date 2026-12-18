@@ -14,6 +14,8 @@ on:
       - 'tests/opportunity-renewal-publication.test.js'
       - 'scripts/translate-editorial-drafts.js'
       - 'scripts/summarize-review-needed.js'
+      - 'scripts/record-published-approvals.js'
+      - 'scripts/check-new-editorial-links.js'
       - 'scripts/review-retry-index.js'
       - 'scripts/persist-review-retries.sh'
       - 'tests/review-retry-index.test.js'
@@ -40,6 +42,8 @@ on:
       - 'scripts/build-automated-publications.js'
       - 'scripts/translate-editorial-drafts.js'
       - 'scripts/summarize-review-needed.js'
+      - 'scripts/record-published-approvals.js'
+      - 'scripts/check-new-editorial-links.js'
       - 'scripts/review-retry-index.js'
       - 'scripts/persist-review-retries.sh'
       - 'tests/review-retry-index.test.js'
@@ -97,7 +101,7 @@ jobs:
           github-token: ${{ github.token }}
       - name: Test editorial publication safeguards
         run: |
-          node --test tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
+          node --test tests/publication-handoff.test.js tests/check-new-editorial-links.test.js tests/primary-call-record.test.js tests/opportunity-alias.test.js tests/public-opportunity-sync.test.js tests/translate-editorial-drafts.test.js tests/summarize-review-needed.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
           bash -n scripts/persist-review-retries.sh
           bash -n scripts/persist-encrypted-review-queue.sh
           node scripts/test-editorial-pipeline.js
@@ -135,6 +139,11 @@ jobs:
             node scripts/build-editorial-record-drafts.js /tmp/radar-editorial-queue.json /tmp/radar-editorial-evidence-review.json "$draft_file"
           fi
           RADAR_ENABLE_AUTOMATIC_PUBLICATION=true node scripts/build-automated-publications.js "$draft_file" intake/approved-publications.json /tmp/radar-combined-approved.json
+          if [ "${{ github.event_name }}" != "pull_request" ] && git cat-file -e FETCH_HEAD:state/source-pending-approvals.json; then
+            git show FETCH_HEAD:state/source-pending-approvals.json > /tmp/radar-source-pending.json
+            node scripts/merge-source-approvals.js /tmp/radar-combined-approved.json /tmp/radar-source-pending.json /tmp/radar-source-combined-approved.json
+            mv /tmp/radar-source-combined-approved.json /tmp/radar-combined-approved.json
+          fi
           if [ "${{ github.event_name }}" = "workflow_run" ] && [ "${{ github.event.workflow_run.name }}" = "Radar source discovery" ]; then
             source_approvals=/tmp/radar-source-intake/auto-editorial-decisions.json
             test -s "$source_approvals"
@@ -153,6 +162,8 @@ jobs:
           NODE
       - name: Remove approvals rejected by the independent publication gate
         run: node scripts/filter-rejected-approvals.js /tmp/radar-combined-approved.json
+      - name: Check new and changed source URLs and defer inaccessible records
+        run: node scripts/check-new-editorial-links.js /tmp/radar-combined-approved.json
       - name: Persist encrypted review records when configured
         if: github.event_name != 'pull_request'
         env:
@@ -184,11 +195,14 @@ jobs:
         run: node scripts/repair-dataset-titles.js
       - name: Build catalog additions from human and evidence-gated approvals
         run: node scripts/publish-approved.js /tmp/radar-combined-approved.json
+      - name: Write the verified manifest with the public catalogs
+        run: |
+          node scripts/record-published-approvals.js /tmp/radar-combined-approved.json
       - name: Detect whether any approved records are new
         id: changes
         shell: bash
         run: |
-          if git diff --quiet -- data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js data/changelog.js; then
+          if git diff --quiet -- data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js data/changelog.js intake/approved-publications.json; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
@@ -225,9 +239,6 @@ jobs:
       - name: Test desktop and mobile
         if: steps.changes.outputs.changed == 'true'
         run: npx playwright test
-      - name: Audit new editorial record URLs before publication
-        if: steps.changes.outputs.changed == 'true'
-        run: node scripts/check-new-editorial-links.js
       - name: Report actual new records by category
         id: category-counts
         if: steps.changes.outputs.changed == 'true'
@@ -337,7 +348,6 @@ jobs:
       - name: Verify approved records on deployed public site
         if: github.event_name != 'pull_request' && steps.changes.outputs.changed == 'true'
         env:
-          RADAR_APPROVED_MANIFEST: /tmp/radar-combined-approved.json
           RADAR_DEPLOY_RETRIES: "10"
           RADAR_DEPLOY_DELAY_MS: "15000"
         run: node scripts/verify-published-records.js
