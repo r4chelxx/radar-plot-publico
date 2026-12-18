@@ -67,3 +67,20 @@ test('public reconciliation separates automatic inclusions from manual entries a
  assert.equal(tools.automaticResources,1);
  assert.equal(tools.confirmed.find(item=>item.id==='manual').origin,'manual');
 });
+
+test('World Bank geography and explicit collection identity are shared with the catalog list',()=>{
+ const {groupDatasetRecords}=require('../data/dataset-collections');
+ const indicator=(id,place,code,source)=>({id,api:'https://api.worldbank.org/v2/country/'+place+'/indicator/'+code+'?source='+source+'&format=json'});
+ const existing=indicator('existing','bra','SP.POP.TOTL',2);
+ const additions=[indicator('same-series','arg','SP.POP.TOTL',2),indicator('different-indicator','bra','SP.POP.GROW',2),indicator('different-method','bra','SP.POP.TOTL',57)];
+ const before={opportunities:[],tools:[],datasets:[existing]};
+ const after={...before,datasets:[existing,...additions]};
+ assert.equal(addedCounts(before,after).datasets,2);
+ assert.deepEqual(groupDatasetRecords(after.datasets).map(group=>group.records.length),[2,1,1]);
+ const records=[
+  {id:'sp',org:'IBGE',collection:{key:'demo-v1',label:'Série demonstrativa'}},
+  {id:'rj',org:'IBGE',collection:{key:'demo-v1',label:'Série demonstrativa'}},
+  {id:'rec',org:'Outra fonte',collection:{key:'demo-v1',label:'Outra série'}}
+ ];
+ assert.deepEqual(groupDatasetRecords(records).map(group=>group.records.length),[2,1]);
+});

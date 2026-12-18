@@ -134,3 +134,15 @@ test('English dollar amounts may change separators, but never their currency or 
   assert.equal(rejected.summary.failed,1);
  }
 });
+
+test('a translator outage defers the English draft and leaves validated Portuguese prose eligible',async()=>{
+ const {requiringTranslation}=require('../scripts/translate-editorial-drafts');
+ const portuguese={id:'pt',category:'tools',recordDraft:{desc:'Esta ferramenta permite criar mapas com dados públicos e oferece opções para exportar os resultados.'}};
+ const source={drafts:[portuguese,...input.drafts]};
+ assert.equal(requiringTranslation({drafts:[portuguese]}),false);
+ assert.equal(requiringTranslation(source),true);
+ const r=await translateDrafts(source,{deferWhenUnavailable:true});
+ assert.equal(r.drafts.drafts[0].translation.status,'unchanged');
+ assert.equal(r.drafts.drafts[1].translation.status,'needs_review');
+ assert.deepEqual(r.drafts.drafts[1].recordDraft,input.drafts[0].recordDraft);
+});

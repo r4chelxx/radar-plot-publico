@@ -20,7 +20,9 @@ try{
  if(second.published!==0)throw Error('Manifest publisher is not idempotent');
  const manifest=JSON.parse(fs.readFileSync(path.join(root,'intake/approved-publications.json'),'utf8'));
  const records=manifest.approved.map(x=>({category:x.category,id:x.record.id}));
+ const covered=new Set(first.familyCoveredIds||[]);
  for(const {category,id} of records){
+  if(category==='datasets'&&covered.has(id))continue;
   const text=fs.readFileSync(path.join(root,'data',category+'.js'),'utf8');
   const has=key=>text.includes('"id": "'+key+'"')||text.includes('"id":"'+key+'"');
   const alias=(second.publicationAliases||[]).find(x=>x.category===category&&x.id===id&&x.primaryId!==id);

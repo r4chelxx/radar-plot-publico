@@ -112,3 +112,7 @@ html{scroll-padding-top:90px}
 /* Keep the main homepage action readable inside the exports group. */
 .exports .btn.primary{background:var(--ink);color:var(--bg)}
 .exports .btn.primary:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+
+.dataset-collection { margin: .75rem 0; border: 1px solid var(--border, #d4dedc); border-radius: .6rem; }
+.dataset-collection > summary { cursor: pointer; padding: .8rem 1rem; font-weight: 600; }
+.dataset-collection > .list { margin: 0 .6rem .6rem; }
