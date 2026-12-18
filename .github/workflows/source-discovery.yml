@@ -128,12 +128,6 @@ jobs:
           node --test tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
           bash -n scripts/persist-review-retries.sh
           bash -n scripts/persist-encrypted-review-queue.sh
-      - name: Inspect monitored source websites
-        run: node scripts/source-intake.js
-      - name: Diagnose official alternative URLs (non-mutating)
-        run: node scripts/check-source-alternatives.js
-      - name: Compare extracted titles against catalog entries
-        run: node scripts/triage-candidates.js
       - name: Restore public lead history
         run: |
           set -euo pipefail
@@ -142,6 +136,12 @@ jobs:
           node -e "const fs=require('fs');const s=JSON.parse(fs.readFileSync('intake/lead-history-previous.json'));if(s.schemaVersion!==1||!s.leads||Array.isArray(s.leads))process.exit(1)"
           echo "Restored persisted lead history from radar-state."
 
+      - name: Inspect monitored source websites
+        run: node scripts/source-intake.js
+      - name: Diagnose official alternative URLs (non-mutating)
+        run: node scripts/check-source-alternatives.js
+      - name: Compare extracted titles against catalog entries
+        run: node scripts/triage-candidates.js
       - name: Restore public unified discovery candidates
         run: |
           set -euo pipefail

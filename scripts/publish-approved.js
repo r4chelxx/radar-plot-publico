@@ -175,7 +175,7 @@ for(const entry of source.approved){
   if(!/(?:access|free|paid|license|licen[çc]a|account|conta|demo|demonstra[cç][aã]o|availability|available|install|download|limitations|limita[cç][oõ]es|documentation|docs|github|cran|npm|python|browser|web app|online|cloud|desktop|api|open source|pricing|subscription|commercial|trial|gratuito|disponível|acesso|on your phone|mobile|\bpc\b)/i.test(proofText))throw Error('Tool evidence must record access, license or availability terms and limitations: '+record.id);
  }
  insertions[category].push(record);
- log.push({type:rule.type,id:record.id,title:record[rule.title],date:today,detail:proof.evidence});
+ log.push({type:rule.type,id:record.id,title:record[rule.title],date:today,origin:machinePolicy?'automatica':'manual',detail:proof.evidence});
  }catch(error){if(entry?.record?.id)approvedIds.delete(entry.record.id);rejected.push({id:entry?.record?.id||null,category:entry?.category||null,reason:String(error.message||error).slice(0,300)});}
 }
 // Reconcile an aggregator alias only when a primary record for the same named
@@ -269,7 +269,7 @@ if(fs.existsSync(publicOpportunitiesPath)){
 for(const [category,records] of Object.entries(insertions))prepend(spec[category].path,category,records);
 const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===rule.type)})).filter(x=>x.items.length).map(({rule,items})=>({
  date:today,type:rule.type,title:'Publicação editorial verificada — '+today,
- items:items.map(x=>({id:x.id,title:x.title})),
+ items:items.map(x=>({id:x.id,title:x.title,origin:x.origin})),
  detail:'Registros aprovados individualmente com documentação oficial e evidência editorial: '+items.map(x=>x.title).join('; ')+'.'
 }));
 prepend('data/changelog.js','changelog',updates);

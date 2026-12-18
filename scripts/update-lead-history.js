@@ -9,6 +9,19 @@ const loaded=fs.existsSync(path);
 const previous=loaded?JSON.parse(fs.readFileSync(path,'utf8')):{schemaVersion:1,updatedAt:null,leads:{}};
 if(previous.schemaVersion!==1||!previous.leads||Array.isArray(previous.leads))throw new Error('Unsupported history state');
 const now=new Date().toISOString(),next={schemaVersion:1,updatedAt:now,leads:{...previous.leads}};
+const sourcePath='intake/source-review.json';
+if(fs.existsSync(sourcePath)){
+ const report=JSON.parse(fs.readFileSync(sourcePath,'utf8'));
+ const sourceCoverage={...previous.sourceCoverage};
+ for(const row of report.results||[]){
+  if(!row.url||!Number.isFinite(Date.parse(row.checkedAt||'')))continue;
+  const last=sourceCoverage[row.url];
+  if(!last||Date.parse(row.checkedAt)>Date.parse(last))sourceCoverage[row.url]=row.checkedAt;
+ }
+ next.sourceCoverage=sourceCoverage;
+}else if(previous.sourceCoverage){
+ next.sourceCoverage=previous.sourceCoverage;
+}
 const delta={new:[],returning:[],changed:[],invalid:[],stateLoaded:loaded};
 const currentIds=new Set();
 const categories=new Set(['opportunities','datasets','tools']);

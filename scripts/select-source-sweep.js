@@ -15,7 +15,11 @@ function selectSourceSweep(sources, options={}) {
   const batchCount = Math.max(1, Math.ceil(rotating.length / limit));
   const now = options.now instanceof Date ? options.now.getTime() : Number(options.now ?? Date.now());
   const batchIndex = batchCount === 1 ? 0 : Math.floor(now / 86400000) % batchCount;
-  const selected = rotating.slice(batchIndex * limit, (batchIndex + 1) * limit);
+  const coverage = options.coverage;
+  const stateful = coverage !== undefined && !requestedAll;
+  const attemptedAt = source => Date.parse(coverage?.[source.url] || '') || 0;
+  const ordered = stateful ? rotating.slice().sort((a,b)=>attemptedAt(a)-attemptedAt(b)) : rotating;
+  const selected = stateful ? ordered.slice(0,limit) : ordered.slice(batchIndex * limit, (batchIndex + 1) * limit);
   const selectedSources = [...new Map([...daily, ...selected].map(source => [source.url, source])).values()];
   return {limit, daily, rotating, selected, selectedSources, batchCount, batchIndex};
 }

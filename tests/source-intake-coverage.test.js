@@ -83,3 +83,13 @@ test('connection timeout is distinguished from other network failures',async()=>
  assert.equal(offline.accessReason,'network-error');
  assert.equal(timeout.extractionStatus,'not-attempted');
 });
+
+test('a completed sweep advances rotation on the same day and keeps daily sources',()=>{
+ const stamp='2026-12-18T09:00:00Z';
+ const first=selectSourceSweep(sources,{now:Date.parse(stamp),coverage:{}});
+ const coverage=Object.fromEntries(first.selectedSources.map(source=>[source.url,stamp]));
+ const next=selectSourceSweep(sources,{now:Date.parse(stamp)+3600000,coverage});
+ assert.equal(next.selected.length,first.selected.length);
+ assert(next.selected.every(source=>!coverage[source.url]));
+ assert(next.daily.every(source=>next.selectedSources.includes(source)));
+});

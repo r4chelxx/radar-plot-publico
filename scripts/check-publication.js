@@ -24,7 +24,9 @@ function reconcilePublications(day, changelog, assets, base) {
   for (const [category, config] of Object.entries(catalogs)) {
     const records = new Map(assets[category].map(record => [record.id, record]));
     const idsFor = rows => new Set(rows.filter(row => row.type === config.type).flatMap(row => row.items || []).map(item => item.id).filter(Boolean));
-    const mentioned = idsFor(entries);
+    const categoryEntries=entries.filter(row=>row.type===config.type);
+    const mentioned = idsFor(categoryEntries);
+    const origins=new Map(categoryEntries.flatMap(row=>(row.items||[]).map(item=>[item.id,item.origin||row.origin||'não informada'])));
     const previouslyAnnounced = idsFor(changelog.filter(row => row.date < day));
     const missing = [], confirmed = [], reannounced = [];
     for (const id of mentioned) {
@@ -32,9 +34,9 @@ function reconcilePublications(day, changelog, assets, base) {
       if (!record) {missing.push(id); continue;}
       if (previouslyAnnounced.has(id)) {reannounced.push(id); continue;}
       const collection = category === 'datasets' ? educationAidCollection(record) : null;
-      confirmed.push({id, title:record.title || record.name, url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection} : {})});
+      confirmed.push({id, title:record.title || record.name, origin:origins.get(id), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection} : {})});
     }
-    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(confirmed.map(item => item.collection || item.id)).size};
+    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(confirmed.map(item => item.collection || item.id)).size, automaticResources:new Set(confirmed.filter(item=>item.origin==='automatica').map(item=>item.collection||item.id)).size};
   }
   return result;
 }

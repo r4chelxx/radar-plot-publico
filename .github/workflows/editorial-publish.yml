@@ -313,6 +313,13 @@ jobs:
             echo "final=false" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Verify approved records on deployed public site
+        if: github.event_name != 'pull_request' && steps.changes.outputs.changed == 'true'
+        env:
+          RADAR_DEPLOY_RETRIES: "10"
+          RADAR_DEPLOY_DELAY_MS: "15000"
+        run: node scripts/verify-published-records.js
+
       - name: Evaluate cumulative daily publication target
         id: daily-target
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || github.event_name == 'push'
@@ -344,13 +351,6 @@ jobs:
           title="Radar 1.0: fila aprovada esgotada — publicações diárias pendentes"
           issue_number=$(gh issue list --state open --limit 100 --json number,title --jq '.[] | select(.title == "Radar 1.0: fila aprovada esgotada — publicações diárias pendentes") | .number' | head -n 1)
           if [ -n "$issue_number" ]; then gh issue close "$issue_number" --comment "Meta diária cumulativa atingida em ${{ steps.daily-target.outputs.date }} (Salvador). Execução: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"; fi
-
-      - name: Verify approved records on deployed public site
-        if: github.event_name != 'pull_request' && steps.changes.outputs.changed == 'true'
-        env:
-          RADAR_DEPLOY_RETRIES: "10"
-          RADAR_DEPLOY_DELAY_MS: "15000"
-        run: node scripts/verify-published-records.js
 
       - name: Report final daily shortfall without blocking the radar
         if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'schedule' && github.event.schedule == '41 23 * * *') || (github.event_name == 'push' && steps.final-window.outputs.final == 'true')) && steps.daily-target.outputs.target_met != 'true'

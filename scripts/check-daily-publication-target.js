@@ -34,7 +34,7 @@ function loadAt(commit,category){
  const source=cp.execFileSync('git',['show',commit+':'+catalogPath(category)],{encoding:'utf8',maxBuffer:20*1024*1024});
  return parseCatalog(source,category);
 }
-function run(){
+async function run(){
  const day=process.env.RADAR_BAHIA_DATE||bahiaDate();
  const midnightUtc=new Date(day+'T00:00:00-03:00').toISOString();
  let baseline='';
@@ -43,15 +43,28 @@ function run(){
  const before=Object.fromEntries(categories.map(category=>[category,loadAt(baseline,category)]));
  const after=Object.fromEntries(categories.map(category=>[category,parseCatalog(fs.readFileSync(catalogPath(category),'utf8'),category)]));
  const counts=addedCounts(before,after);
+ const {readDeployed}=require('./check-publication');
+ const base=process.env.RADAR_PUBLIC_URL||'https://r4chelxx.github.io/radar-plot-publico/';
+ const deployed=await readDeployed(base,day);
+ const divergent=Object.entries(deployed.paths).some(([key,path])=>deployed.sources[key]!==fs.readFileSync(path,'utf8'));
+ if(divergent||Object.values(deployed.categories).some(category=>category.missing.length)){
+  throw Error('Daily publication count unavailable: deployed catalog or changelog differs from the evaluated revision.');
+ }
+ const automaticIds=Object.fromEntries(categories.map(category=>[
+  category,new Set(deployed.categories[category].confirmed.filter(item=>item.origin==='automatica').map(item=>item.id))
+ ]));
+ const automaticCounts=addedCounts(before,Object.fromEntries(categories.map(category=>[
+  category,after[category].filter(record=>automaticIds[category].has(record.id))
+ ])));
  const previousDatasetIds=new Set(before.datasets.map(record=>String(record.id)));
  const rawDatasetAdditions=new Set(after.datasets.filter(record=>!previousDatasetIds.has(String(record.id))).map(record=>String(record.id))).size;
- const met=targetMet(counts,Number(process.env.RADAR_DAILY_MINIMUM||2));
+ const met=targetMet(automaticCounts,Number(process.env.RADAR_DAILY_MINIMUM||2));
  const minimum=Number(process.env.RADAR_DAILY_MINIMUM||2);
- const lines=['### Meta diária cumulativa — fuso de Salvador','- Data local: '+day,...categories.map(category=>'- '+category+': '+counts[category]+' novo(s) no catálogo hoje'),'- Fichas de dados adicionadas: '+rawDatasetAdditions+'; coleções ou bases distintas novas: '+counts.datasets,'- Meta: pelo menos '+minimum+' por categoria','- Resultado: '+(met?'atingida':'não atingida')];
+ const lines=['### Meta diária cumulativa — fuso de Salvador','- Data local: '+day,...categories.map(category=>'- '+category+': '+automaticCounts[category]+' automático(s) no site hoje de '+counts[category]+' registro(s) novo(s) no catálogo'),'- Fichas de dados adicionadas: '+rawDatasetAdditions+'; coleções ou bases distintas novas: '+counts.datasets,'- Meta: pelo menos '+minimum+' por categoria','- Resultado: '+(met?'atingida':'não atingida')];
  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
- fs.appendFileSync(process.env.GITHUB_OUTPUT,'target_met='+met+'\ncounts='+JSON.stringify(counts)+'\ndate='+day+'\n');
- console.log(JSON.stringify({date:day,counts,targetMet:met,baseline:baseline||null}));
- return {date:day,counts,targetMet:met};
+ fs.appendFileSync(process.env.GITHUB_OUTPUT,'target_met='+met+'\ncounts='+JSON.stringify(automaticCounts)+'\ndate='+day+'\n');
+ console.log(JSON.stringify({date:day,counts,automaticCounts,targetMet:met,baseline:baseline||null}));
+ return {date:day,counts,automaticCounts,targetMet:met};
 }
-if(require.main===module)run();
+if(require.main===module)run().catch(error=>{console.error(error.message);process.exitCode=1;});
 module.exports={addedCounts,targetMet,bahiaDate,parseCatalog};
