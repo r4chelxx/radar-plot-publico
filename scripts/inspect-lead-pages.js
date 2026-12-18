@@ -5,6 +5,7 @@ const {cleanText,cleanTitle}=require('./editorial-text');
 const {hasDocumentedToolFunction,isEditorialPage}=require('./tool-publication-evidence');
 const {officialOpportunityTarget,isOpportunityAggregator}=require('./opportunity-primary-target');
 const {inspectionUrl}=require('./lead-identity');
+const {classifyLead}=require('./lead-category');
 const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
 const {inspectionHealth}=require('./inspection-health');
@@ -196,7 +197,11 @@ async function main(){
    const index=cursor++;
    if(index>=selected.length)return;
    const item=selected[index];
-   results[index]={...await inspect(item,{catalogIndex}),historicalId:item.id,historyAtSelection:item.origin,archivedRecheck:item.editorialStatus==='archived',requiresReopeningReview:item.editorialStatus==='archived'};
+   const evidence=await inspect(item,{catalogIndex});
+   const recoveredCategory=item.classificationSample&&evidence.pageStatus==='html-fetched'
+    ? classifyLead({pageTitle:evidence.pageTitle,evidenceText:evidence.pageDescription,url:evidence.finalUrl})
+    : null;
+   results[index]={...evidence,recoveredCategory,historicalId:item.id,historyAtSelection:item.origin,archivedRecheck:item.editorialStatus==='archived',requiresReopeningReview:item.editorialStatus==='archived'};
   }
  }
  await Promise.all(Array.from({length:Math.min(concurrency,selected.length)},()=>worker()));
@@ -205,7 +210,7 @@ async function main(){
  const catalogRediscoveries=statusCounts['catalog-match']||0;
  const health=inspectionHealth(statusCounts,results.length-catalogRediscoveries);
  const htmlFetched=health.htmlFetched;
- const out={statusCounts,httpStatusCounts,catalogRediscoveries,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,alreadyInCatalog:backlog.alreadyInCatalog,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},results};
+ const out={statusCounts,httpStatusCounts,catalogRediscoveries,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,alreadyInCatalog:backlog.alreadyInCatalog,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,explorationSelected:backlog.explorationSelected,explorationPool:backlog.explorationPool,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},results};
  fs.writeFileSync('intake/lead-evidence.json',JSON.stringify(out,null,2)+'\n');
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`### Fila de retomada\n- Índices: ${retryIds.size}\n- Encontrados no histórico ou na fila: ${matchedRetryIds.size}\n- Sem correspondência: ${retryIds.size-matchedRetryIds.size}\n- Selecionados para nova inspeção: ${out.selection.retrySelected}\n`);
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);

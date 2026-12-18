@@ -48,3 +48,22 @@ test('deployed audit counts IDs once and flags an announcement missing from the 
  assert.equal(report.categories.opportunities.confirmed[0].url,'https://example.org/radar/#oportunidade/public');
  assert.deepEqual(report.categories.opportunities.missing,['hidden']);
 });
+
+test('public reconciliation separates automatic inclusions from manual entries and retifications',()=>{
+ const {reconcilePublications}=require('../scripts/check-publication');
+ const day='2026-12-18';
+ const catalog={opportunities:[],datasets:[],tools:[
+  {id:'manual',name:'Manual'},
+  {id:'robot',name:'Automatic'},
+  {id:'corrected',name:'Corrected'}
+ ]};
+ const changelog=[
+  {date:day,type:'ferramentas',origin:'manual',items:[{id:'manual'}]},
+  {date:day,type:'ferramentas',items:[{id:'robot',origin:'automatica'}]},
+  {date:day,type:'retificacao',items:[{id:'corrected'}]}
+ ];
+ const {tools}=reconcilePublications(day,changelog,catalog,'https://example.org/');
+ assert.equal(tools.confirmed.length,2);
+ assert.equal(tools.automaticResources,1);
+ assert.equal(tools.confirmed.find(item=>item.id==='manual').origin,'manual');
+});

@@ -60,11 +60,13 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
   if(x.category==='datasets'&&(/^(?:skip to main content|related changes|what links here|dados abertos|datasets?\s*\(\d[\d,.]*\)|research group|in[ií]cio|home|data sources|data dictionary|our bulk data distributions)$/i.test(title)||/mediawiki\.org\/wiki\/Special:/i.test(url)||/opensanctions\.org\/datasets\/sources\/?|opensanctions\.org\/reference\/?/i.test(url)||/#content$/i.test(url)))return true;
   return false;
  }
+ const isCatalogCategory=item=>['opportunities','datasets','tools'].includes(item.category);
  const retryCategories=options.retryCategories instanceof Map?options.retryCategories:new Map();
- const classified=all.map(x=>{
+ const restored=all.map(x=>{
   const category=retryCategories.get(x.id);
   return (!x.category||x.category==='uncategorized')&&['opportunities','datasets','tools'].includes(category)?{...x,category}:x;
- }).filter(x=>['opportunities','datasets','tools'].includes(x.category)&&!isNoiseCandidate(x)).map(materializeResolution);
+ });
+ const classified=restored.filter(x=>isCatalogCategory(x)&&!isNoiseCandidate(x)).map(materializeResolution);
  const actionable=options.knownCatalog?classified.filter(item=>!options.knownCatalog(item)):classified;
  const alreadyInCatalog=classified.length-actionable.length;
  // Archived records use the most recent review or inspection as their recheck anchor.
@@ -163,9 +165,29 @@ function selectBacklog(previous,current,limit=10,now=new Date(),options={}){
  const selected=balancedTake(ordered,cap,reservedFirst);
  const archived=eligibleReady.filter(x=>isArchivedOpportunity(x)&&!x.catalogRenewalHint);
  selected.push(...archived.slice(0,cap-selected.length));
+ // Inspect a small sample of unclassified pages using spare capacity. This
+ // is for classification only. Leave direct candidates and rechecks first.
+ const explorationLimit=Math.min(cap-selected.length,Math.floor(cap/10),30);
+ const hostExploration=new Map();
+ const exploration=restored.filter(item=>!isCatalogCategory(item)&&!item.lastInspectedAt
+  &&!(Date.parse(item.retryAfterAt||'')>nowMs)&&!isGoogleNewsWrapper(item.url)
+  &&!/^(?:home|in[ií]cio|skip to main content|ir para o conte[uú]do|menu|login|sign in|contato|contact|privacy policy)$/i.test(String(item.title||'').trim())
+  &&(!options.knownCatalog||!options.knownCatalog(item)))
+  .sort((a,b)=>String(a.firstSeen||'').localeCompare(String(b.firstSeen||''))||a.id.localeCompare(b.id));
+ let explored=0;
+ for(const item of exploration){
+  if(explored>=explorationLimit)break;
+  const host=hostOf(item);
+  const count=hostExploration.get(host)||0;
+  if(!host||count>=3)continue;
+  selected.push({...item,classificationSample:true});
+  hostExploration.set(host,count+1);
+  explored++;
+ }
  return {
+  explorationSelected:explored, explorationPool:exploration.length,
   selected,total:all.length,alreadyInCatalog,ready:ready.length,waiting:actionable.length-ready.length,
-  eligibleReady:eligibleReady.length,deferredWrappers:ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).length,
+  eligibleReady:eligibleReady.length+explored,deferredWrappers:ready.filter(x=>isGoogleNewsWrapper(x.url)&&!x.sourceResolution?.primaryUrl&&!reserveIds.has(x.id)).length,
   deferredDatasetHost:ready.filter(x=>x.category==='datasets').length-eligibleReady.filter(x=>x.category==='datasets').length,
   deferredFailedHost:ready.filter(x=>!isGoogleNewsWrapper(x.url)).length-eligibleReady.filter(x=>!isGoogleNewsWrapper(x.url)).length,
   excluded:all.length-actionable.length

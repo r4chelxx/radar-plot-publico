@@ -16,7 +16,14 @@ const state=read('lead-history-next.json'),leads=Object.values(state.leads||{});
 const historical=leads.filter(x=>x.classification==='needs-editorial-review');
 const dailyCapacity=Math.min(600,Math.max(1,Number(evidence.capacity?.effective||process.env.LEAD_PAGE_LIMIT||600)));
 const observedInspections=Number(s.inspectedHistorical||0);
-const backlog=summarizeBacklog(state.leads,new Date(),observedInspections>0?observedInspections:dailyCapacity);
+const now=new Date();
+const firstVisits=leads.filter(lead=>{
+ const first=Date.parse(lead.firstInspectedAt||(lead.inspectionCount===1?lead.lastInspectedAt:null));
+ return Number.isFinite(first)&&first<=now.getTime()&&now.getTime()-first<86400000;
+}).length;
+const backlog=summarizeBacklog(state.leads,now,firstVisits||dailyCapacity);
+const selection=evidence.selection||{};
+const coverageStatus=evidence.inspectionHealth?.status||'unavailable';
 const visited=historical.filter(x=>x.lastInspectedAt).length;
 const reviewed=historical.filter(x=>x.reviewedAt).length;
 const approved=historical.filter(x=>x.editorialStatus==='approved').length;
@@ -35,11 +42,16 @@ const rows=[
  '| Oportunidades com rechecagem vencida | '+backlog.overdueOpportunities+' |',
  '| Rechecagens vencidas (todas as categorias) | '+backlog.overdueRechecks+' |',
  '| Idade máxima de links sem inspeção (dias) | '+backlog.oldestUninspectedDays+' |',
- '| Dias estimados para primeira passagem, sem novas entradas | '+(observedInspections>0?backlog.estimatedFirstPassDays:'sem estimativa; nenhuma inspeção observada')+' |',
+ '| Dias estimados para primeira passagem, sem novas entradas | '+(firstVisits>0?backlog.estimatedFirstPassDays:'sem estimativa (nenhuma primeira visita registrada nas últimas 24 h)')+' |',
  '| Pendências históricas classificadas para revisão | '+historical.length+' |',
  '| Links históricos com inspeção técnica registrada | '+visited+' |',
  '| Links históricos ainda sem inspeção técnica | '+(historical.length-visited)+' |',
- '| Inspeções técnicas realizadas nesta rodada | '+(s.inspectedHistorical??0)+' |',
+ '| Inspeções técnicas realizadas nesta rodada | '+observedInspections+' |',
+ '| Primeiras visitas registradas nas últimas 24 h | '+firstVisits+' |',
+ '| Páginas HTML recuperadas nesta rodada | '+(evidence.inspectionHealth?.htmlFetched??0)+' |',
+ '| Situação da cobertura técnica | '+coverageStatus+' |',
+ '| Candidatos classificados aguardando rechecagem | '+(selection.waiting??'não informado')+' |',
+ '| Links sem categoria selecionados para inspeção | '+(selection.explorationSelected??0)+' |',
  '| Oportunidades arquivadas reauditoradas (reabertura exige revisão) | '+(evidence.archivedRechecks??0)+' |',
  '| Links com decisão editorial registrada | '+reviewed+' |',
  '| Links aprovados no histórico | '+approved+' |',
@@ -70,7 +82,7 @@ const rows=[
  '| Links recorrentes | '+(s.returning??0)+' |',
  '| Links com mudanças detectadas | '+(s.changed??0)+' |',
  '',
- '**Pressão da fila:** '+backlog.status+'; estimativa teórica baseada nas '+observedInspections+' inspeções desta rodada (capacidade configurada: '+dailyCapacity+'), sem novas entradas e sem garantir prazo.',
+ '**Pressão da fila:** '+backlog.status+'; estimativa baseada em '+firstVisits+' primeiras visitas nas últimas 24 h (capacidade configurada por execução: '+dailyCapacity+'). Considera o estoque atual e é recalculada a cada dia.',
  '**Diagnóstico de fontes:** HTTP 200 não confirma extração produtiva; links temáticos ainda não são oportunidades verificadas.',
  ...sourceDiagnostics.slice(0,30).map(x=>'- '+String(x.name||'Fonte sem nome').replace(/[|\n\r]/g,' ')+' — '+x.status),
  sourceDiagnostics.length>30?'- Mais '+(sourceDiagnostics.length-30)+' fontes com lacunas no artefato source-review.json.':'',

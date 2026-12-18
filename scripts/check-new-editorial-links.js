@@ -2,20 +2,26 @@
 // The full historical link audit runs separately; publication validates only new URLs.
 const fs=require('node:fs'),vm=require('node:vm'),{execFileSync}=require('node:child_process');
 const categories=['opportunities','datasets','tools'];
-function load(source){const context={window:{RADAR_PARTS:{}}};vm.createContext(context);for(const c of categories){vm.runInContext(source(c),context,{filename:c+'.js'});}return context.window.RADAR_PARTS;}
+const catalogPath=category=>'data/'+(category==='opportunities'?'public-opportunities':category)+'.js';
+function load(source){
+ const context={window:{RADAR_PARTS:{}}};
+ vm.createContext(context);
+ for(const category of categories)vm.runInContext(source(category),context,{filename:catalogPath(category)});
+ return context.window.RADAR_PARTS;
+}
+function changedLinks(category,record,old){
+ const [primary,...extra]=category==='opportunities'?['rules','apply']:category==='datasets'?['url','docs','api']:['url'];
+ const fields=[primary,...extra.filter(field=>/^https?:\/\//i.test(record[field]||''))];
+ return [...new Set(fields.filter(field=>record[field]&&record[field]!==old?.[field]).map(field=>record[field]))];
+}
 function newUrls(){
- const current=load(c=>fs.readFileSync('data/'+c+'.js','utf8'));
- const old=load(c=>execFileSync('git',['show','HEAD:data/'+c+'.js'],{encoding:'utf8',maxBuffer:20*1024*1024}));
- const urls=[];
- for(const c of categories){
-  const seen=new Set((old[c]||[]).map(x=>x.id));
-  for(const record of current[c]||[])if(!seen.has(record.id)){
-   const url=c==='opportunities'?record.rules:record.url;
-   if(!url)throw Error('New '+c+' record missing URL: '+record.id);
-   urls.push({category:c,id:record.id,url});
-  }
- }
- return urls;
+ const current=load(category=>fs.readFileSync(catalogPath(category),'utf8'));
+ const old=load(category=>execFileSync('git',['show','HEAD:'+catalogPath(category)],{encoding:'utf8',maxBuffer:20*1024*1024}));
+ return categories.flatMap(category=>{
+  const previous=new Map((old[category]||[]).map(record=>[record.id,record]));
+  return (current[category]||[]).flatMap(record=>changedLinks(category,record,previous.get(record.id))
+   .map(url=>({category,id:record.id,url})));
+ });
 }
 function recentQueueEvidence(x,queuePath=process.env.RADAR_EDITORIAL_QUEUE||'/tmp/radar-editorial-queue.json',now=Date.now()){
  if(!fs.existsSync(queuePath))return false;
@@ -43,12 +49,62 @@ async function check(x,fetcher=fetch){
  if(!explicitHttpFailure&&/timed? out|timeout|aborted/i.test(error)&&recentQueueEvidence(x))return {...x,result:'recent-primary-evidence-after-timeout'};
  throw Error('New editorial URL unavailable: '+x.id+' '+x.url+' '+error);
 }
+async function preflightApprovals(manifest,catalog,probe=check){
+ const previous=Object.fromEntries(categories.map(category=>[category,new Map((catalog[category]||[]).map(record=>[record.id,record]))]));
+ const pending=[...(manifest.approved||[])];
+ const retained=[],accepted=new Set();
+ const worker=async()=>{
+  while(pending.length){
+   const entry=pending.shift();
+   const {category,record}=entry;
+   let reason=null;
+   for(const url of changedLinks(category,record,previous[category]?.get(record.id))){
+    const subject={category,id:record.id,url};
+    try {
+     const result=await probe(subject);
+     const freshPrimary=entry.review?.officialUrl===url&&entry.review?.sourceStatus===200
+      &&Date.now()-Date.parse(entry.review.checkedAt)>=0&&Date.now()-Date.parse(entry.review.checkedAt)<=86400000;
+     if(result.result==='manual-review-blocked'&&!freshPrimary&&!recentQueueEvidence(subject)){
+      reason='source-access: HTTP '+result.status+' without fresh evidence for this URL';
+      break;
+     }
+    } catch {
+     reason='source-access: URL could not be verified before publication';
+     break;
+    }
+   }
+   if(reason)retained.push({reason,retainedAt:new Date().toISOString(),entry});
+   else accepted.add(entry);
+  }
+ };
+ await Promise.all(Array.from({length:Math.min(4,pending.length)},worker));
+ return {manifest:{...manifest,approved:manifest.approved.filter(entry=>accepted.has(entry))},retained};
+}
+function replaceJson(file,data){
+ const temp=file+'.tmp';
+ fs.writeFileSync(temp,JSON.stringify(data,null,2)+'\n');
+ fs.renameSync(temp,file);
+}
 async function main(){
+ const manifestPath=process.argv[2];
+ if(manifestPath){
+  const manifest=JSON.parse(fs.readFileSync(manifestPath,'utf8'));
+  const catalog=load(category=>fs.readFileSync(catalogPath(category),'utf8'));
+  const {manifest:verified,retained}=await preflightApprovals(manifest,catalog);
+  const reviewPath=manifestPath+'.review-needed.json';
+  const review=fs.existsSync(reviewPath)?JSON.parse(fs.readFileSync(reviewPath,'utf8')):{schemaVersion:1,records:[]};
+  if(retained.length){
+   replaceJson(reviewPath,{...review,records:[...review.records,...retained]});
+   replaceJson(manifestPath,verified);
+  }
+  console.log(JSON.stringify({retained:retained.map(row=>({id:row.entry.record.id,category:row.entry.category,reason:row.reason})),ready:verified.approved.length}));
+  return;
+ }
  const urls=newUrls();
- if(!urls.length){console.log('No new editorial records; no URLs to audit');return;}
+ if(!urls.length){console.log('No new or changed editorial URLs to audit');return;}
  const results=[];
  for(const x of urls)results.push(await check(x));
  console.log(JSON.stringify({newEditorialUrls:results.length,results},null,2));
 }
-if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
-module.exports={newUrls,recentQueueEvidence,check};
+if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
+module.exports={newUrls,recentQueueEvidence,check,preflightApprovals};

@@ -21,3 +21,20 @@ test('a recent exact public audit corroborates only a transient timeout',async()
   fs.rmSync(dir,{recursive:true,force:true});
  }
 });
+
+test('an unavailable source defers only its approval and an updated URL is checked',async()=>{
+ const {preflightApprovals}=require('../scripts/check-new-editorial-links');
+ const make=(id,url)=>({category:'tools',record:{id,url},review:{}});
+ const approved=[make('revised','https://tools.example/new'),make('unavailable','https://tools.example/down'),make('valid','https://tools.example/ok'),make('old','https://tools.example/existing')];
+ const seen=[];
+ const probe=async ({url})=>{
+  seen.push(url);
+  if(url.endsWith('/down'))throw Error('HTTP 503');
+  return {result:'ok'};
+ };
+ const result=await preflightApprovals({approved},{tools:[{id:'revised',url:'https://tools.example/old'},{id:'old',url:'https://tools.example/existing'}]},probe);
+ assert.deepEqual(result.manifest.approved.map(entry=>entry.record.id),['revised','valid','old']);
+ assert.deepEqual(result.retained.map(row=>row.entry.record.id),['unavailable']);
+ assert(seen.includes('https://tools.example/new'));
+ assert(!seen.includes('https://tools.example/existing'));
+});

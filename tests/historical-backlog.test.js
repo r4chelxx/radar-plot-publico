@@ -213,3 +213,13 @@ test('expanded indirect resolution still protects direct leads and gives recent 
  assert(result.selected.some(x=>x.url===current.url));
  assert.equal(result.selected.length,60);
 });
+
+test('spare inspection slots sample unclassified pages without displacing actionable records',()=>{
+ const known=lead('verified-type',{url:'https://example.org/grant/verified-type'});
+ const samples=Array.from({length:5},(_,i)=>lead('unknown-'+i,{url:'https://example.org/'+i,category:'uncategorized'}));
+ const extra=lead('second-host',{url:'https://second.example.org/item',category:'uncategorized'});
+ const result=selectBacklog(state([known,...samples,extra]),[],50,new Date('2026-12-18T00:00:00Z'));
+ assert.equal(result.selected[0].url,known.url);
+ assert.equal(result.explorationSelected,4);
+ assert(result.selected.slice(1).every(x=>x.classificationSample));
+});

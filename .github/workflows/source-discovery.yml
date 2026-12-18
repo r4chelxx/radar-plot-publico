@@ -77,6 +77,9 @@ on:
       - 'tests/run-summary.test.js'
       - 'tests/lead-history.test.js'
       - 'scripts/select-historical-backlog.js'
+      - 'scripts/merge-pending-source-decisions.js'
+      - 'scripts/persist-pending-source-decisions.sh'
+      - 'scripts/build-historical-review-batch.js'
       - 'scripts/review-retry-index.js'
       - 'scripts/persist-review-retries.sh'
       - 'tests/review-retry-index.test.js'
@@ -125,12 +128,6 @@ jobs:
           node --test tests/lead-category.test.js tests/import-public-editorial-queue.test.js tests/review-retry-index.test.js tests/review-retry-selection.test.js tests/review-retry-persistence.test.js tests/merge-encrypted-review-queue.test.js tests/encrypted-review-persistence.test.js
           bash -n scripts/persist-review-retries.sh
           bash -n scripts/persist-encrypted-review-queue.sh
-      - name: Inspect monitored source websites
-        run: node scripts/source-intake.js
-      - name: Diagnose official alternative URLs (non-mutating)
-        run: node scripts/check-source-alternatives.js
-      - name: Compare extracted titles against catalog entries
-        run: node scripts/triage-candidates.js
       - name: Restore public lead history
         run: |
           set -euo pipefail
@@ -139,6 +136,12 @@ jobs:
           node -e "const fs=require('fs');const s=JSON.parse(fs.readFileSync('intake/lead-history-previous.json'));if(s.schemaVersion!==1||!s.leads||Array.isArray(s.leads))process.exit(1)"
           echo "Restored persisted lead history from radar-state."
 
+      - name: Inspect monitored source websites
+        run: node scripts/source-intake.js
+      - name: Diagnose official alternative URLs (non-mutating)
+        run: node scripts/check-source-alternatives.js
+      - name: Compare extracted titles against catalog entries
+        run: node scripts/triage-candidates.js
       - name: Restore public unified discovery candidates
         run: |
           set -euo pipefail
@@ -240,58 +243,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Promote explicit audited approvals to the public manifest
+      - name: Stage source decisions for the publisher
         env:
           GH_TOKEN: ${{ github.token }}
-          RADAR_REVIEW_QUEUE_KEY: ${{ secrets.RADAR_REVIEW_QUEUE_KEY }}
-        run: |
-          set -euo pipefail
-          if [ ! -f intake/approved-publications-next.json ]; then
-            echo "No generated approval manifest; leaving public manifest unchanged."
-            exit 0
-          fi
-          node -e "const fs=require('fs');const m=JSON.parse(fs.readFileSync('intake/approved-publications-next.json'));if(!Array.isArray(m.approved))throw Error('Generated approval manifest is invalid');for(const x of m.approved){if(x.review?.decision!=='approved'||!x.review?.officialUrl||!x.review?.evidence||!x.record?.id)throw Error('Generated approval lacks explicit evidence: '+(x.record?.id||'?'));}"
-          node scripts/filter-rejected-approvals.js intake/approved-publications-next.json
-          bash scripts/persist-encrypted-review-queue.sh intake/approved-publications-next.json.review-needed.json
-          bash scripts/persist-review-retries.sh intake/approved-publications-next.json.review-needed.json
-          RADAR_APPROVED_MANIFEST=intake/approved-publications-next.json node scripts/validate-approved-manifest.js
-          for attempt in 1 2 3; do
-            gh api "repos/${GITHUB_REPOSITORY}/contents/intake/approved-publications.json?ref=main" > intake/approved-manifest-response.json
-            node - <<'NODE'
-          const fs=require('fs');
-          const r=JSON.parse(fs.readFileSync('intake/approved-manifest-response.json','utf8'));
-          fs.writeFileSync('intake/approved-publications-current.json',Buffer.from(r.content,'base64'));
-          NODE
-          node scripts/merge-approved-manifests.js intake/approved-publications-current.json intake/approved-publications-next.json intake/approved-publications-merged.json > intake/approved-manifest-merge.json
-          RADAR_APPROVED_MANIFEST=intake/approved-publications-merged.json node scripts/validate-approved-manifest.js
-          node - <<'NODE'
-          const fs=require('fs');
-          const r=JSON.parse(fs.readFileSync('intake/approved-manifest-merge.json','utf8'));
-          const newApprovals=Math.max(0,r.merged-r.current);
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,['### Ponte auditoria → publicação','- Aprovações no manifesto atual: '+r.current,'- Registros reapresentados pela auditoria: '+r.incoming,'- Novas aprovações incorporadas nesta rodada: '+newApprovals,'- Edições renovadas no manifesto: '+(r.renewed||0),'- Aprovações após merge: '+r.merged].join('\n')+'\n');
-          NODE
-            if node -e "const fs=require('fs');const a=JSON.stringify(JSON.parse(fs.readFileSync('intake/approved-publications-merged.json')));const b=JSON.stringify(JSON.parse(fs.readFileSync('intake/approved-publications-current.json')));process.exit(a===b?0:1)"; then
-              echo "Public approval manifest is already current."
-              echo "### Manifesto de aprovações inalterado" >> "$GITHUB_STEP_SUMMARY"
-              echo "A descoberta não incorporou aprovações ao manifesto. O publicador verificará separadamente a fila persistida e registrará o resultado." >> "$GITHUB_STEP_SUMMARY"
-              exit 0
-            fi
-            node - <<'NODE'
-          const fs=require('fs');
-          const r=JSON.parse(fs.readFileSync('intake/approved-manifest-response.json','utf8'));
-          const content=fs.readFileSync('intake/approved-publications-merged.json').toString('base64');
-          fs.writeFileSync('intake/approved-manifest-update.json',JSON.stringify({branch:'main',message:'Promote explicitly audited publication approvals from source run '+process.env.GITHUB_RUN_ID,content,sha:r.sha}));
-          NODE
-            if gh api --method PUT "repos/${GITHUB_REPOSITORY}/contents/intake/approved-publications.json" --input intake/approved-manifest-update.json --silent; then
-              echo "### Manifesto de aprovações auditadas atualizado" >> "$GITHUB_STEP_SUMMARY"
-              echo "O manifesto público recebeu somente decisões com ficha completa, evidência oficial e aprovação explícita." >> "$GITHUB_STEP_SUMMARY"
-              echo "O publicador será acionado após a conclusão bem-sucedida desta descoberta e terá acesso ao artefato da rodada." >> "$GITHUB_STEP_SUMMARY"
-              exit 0
-            fi
-            if [ "$attempt" -lt 3 ]; then sleep 5; fi
-          done
-          echo "::error::Could not promote audited approval manifest after three attempts"
-          exit 1
+        run: bash scripts/persist-pending-source-decisions.sh intake/auto-editorial-decisions.json
 
       - name: Validate generated public history before persistence
         run: |
@@ -386,7 +341,8 @@ jobs:
           day=$(TZ=America/Bahia date +%F)
           title="Radar editorial: $day"
           issue=$(gh issue list --state open --search "$title in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
-          report="Lote histórico de 15 candidatos e evidências (historical-editorial-batch.json/.md): https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Revisar fontes oficiais, prazos, elegibilidade e duplicidades. Registrar decisões no manifesto; não publicar pistas não verificadas."
+          batch_size=$(node -p "require('./intake/historical-editorial-batch.json').counts.batchSize")
+          report="Lote histórico de ${batch_size} candidatos e evidências (historical-editorial-batch.json/.md): https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Revisar fontes oficiais, prazos, elegibilidade e duplicidades. Registrar decisões no manifesto; não publicar pistas não verificadas."
           if [ -n "$issue" ]; then
             gh issue comment "$issue" --body "$report"
           else
