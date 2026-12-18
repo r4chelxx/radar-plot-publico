@@ -13,10 +13,9 @@ test('staging keeps the newest evidence for each candidate and drops expired sna
  assert.deepEqual(mergePending({decisions:current},{decisions:incoming},now).decisions,[current[0],incoming[1]]);
 });
 
-test('only approvals with a matching public record or verified alias join the public manifest',()=>{
+test('only approvals with a matching public record join the public manifest',()=>{
  const entry=(id,category='opportunities',extra={})=>({category,record:{id,deadline:'2027-01-01'},review:extra});
  const approved=[entry('hidden'),entry('public'),entry('tool','tools'),entry('old-edition','opportunities',{renewal:{previousDeadline:'2026-12-01'}}),entry('alias')];
  const catalog={opportunities:[{id:'public'},{id:'old-edition',deadline:'2026-12-01'}],tools:[{id:'tool'}]};
- const aliases=[{id:'alias',primaryId:'public'}];
- assert.deepEqual(publishedApprovals(approved,catalog,aliases).map(e=>e.record.id),['public','tool','alias']);
+ assert.deepEqual(publishedApprovals(approved,catalog).map(e=>e.record.id),['public','tool']);
 });
