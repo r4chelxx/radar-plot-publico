@@ -33,6 +33,8 @@ function filterRejected(manifestPath,baseDir=process.cwd()){
    const source=path.join(baseDir,'data',part+'.js');
    if(fs.existsSync(source))fs.copyFileSync(source,path.join(root,'data',part+'.js'));
   }
+  const aliases='intake/publication-aliases.json';
+  if(fs.existsSync(path.join(baseDir,aliases)))fs.copyFileSync(path.join(baseDir,aliases),path.join(root,aliases));
   const copy=path.join(root,'intake/approved-publications.json');
   fs.writeFileSync(copy,JSON.stringify(manifest));
   const publisher=path.join(baseDir,'scripts/publish-approved.js');

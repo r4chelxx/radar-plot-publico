@@ -13,7 +13,7 @@ function load(root,key){const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx
 test('same call and deadline retain only the primary record and its restrictions',()=>{
  const root=fixture();try{
   const result=run(root);assert.equal(result.published,0);
-  assert.deepEqual(result.publicationAliases,[{category:'opportunities',id:'aggregator',primaryId:'official'}]);
+  assert.deepEqual(result.publicationAliases,[{category:'opportunities',id:'aggregator',primaryId:'official',rules:alias.rules,deadline:alias.deadline}]);
   assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,'intake/publication-aliases.json'),'utf8')).aliases,result.publicationAliases);
   const calls=load(root,'opportunities');assert.equal(calls.length,1);assert.equal(calls[0].id,'official');assert.equal(calls[0].eligibility,'restrita');assert.match(calls[0].scope,/green card/);assert.equal(load(root,'changelog').length,0);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
@@ -31,6 +31,10 @@ test('a repeated aggregator approval cannot reinsert its alias; a different dead
   const checkedAt=new Date(Date.now()-48*3600000).toISOString(),evidence='Applications and eligibility for this journalism fellowship were documented in the original source.';
   const oldMachine={...entry(alias),review:{decision:'approved',reviewedBy:'Radar evidence gate v1',reviewPolicyVersion:'radar-evidence-v1',officialUrl:alias.rules,checkedAt,reviewedAt:checkedAt.slice(0,10),sourceStatus:200,contentType:'text/html',evidence,evidenceHash:crypto.createHash('sha256').update(evidence).digest('hex'),evidenceChecks:{callSignal:true,eligibility:true}}};
   assert.equal(run(root,[oldMachine]).published,0);assert.equal(load(root,'opportunities').length,1);
+  assert.throws(()=>run(root,[entry({...alias,deadline:'2098-02-04'})]),/cannot be reused/);
+  const tracked={...alias,id:'reimported',rules:alias.rules+'/?utm_source=mail'};
+  assert.equal(run(root,[entry(tracked)]).published,0);
+  assert.equal(load(root,'opportunities').length,1);
   const next={...alias,id:'next-edition',deadline:'2098-02-04',rules:'https://opportunitydesk.org/next-edition'};
   assert.equal(run(root,[entry(next)]).published,1);assert.equal(load(root,'opportunities').length,2);
  }finally{fs.rmSync(root,{recursive:true,force:true})}

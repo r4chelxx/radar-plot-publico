@@ -110,3 +110,23 @@ test('private catalog is restored only for the signed-in account',async ({page})
  expect(await page.evaluate(()=>window.RADAR.opportunities[0].title)).not.toBe('Private catalog marker');
  expect(await page.evaluate(()=>window.RADAR.datasets.some(x=>x.id==='private-only'))).toBe(false);
 });
+
+test('former opportunity addresses and decisions still resolve after deduplication',async ({page})=>{
+ const alias='pulitzer-rainforest-reporting-grant';
+ const mock=privateSdkMock.replace(
+  "data:table==='private_stories'?records:[]",
+  "data:table==='private_stories'?records:table==='editorial_state'?["+
+   "{record_type:'opportunity',record_id:'"+alias+"',state:'vou_fazer',note:'Nota de teste no ID anterior'}]:[]"
+ );
+ await page.route('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0',
+  route=>route.fulfill({contentType:'application/javascript',body:mock}));
+ await page.goto('/#oportunidade/'+alias);
+ await expect(page.getByRole('heading',{name:'Pulitzer Center Rainforest Reporting Grant'})).toBeVisible();
+ await expect(page.locator('#estate-note')).toHaveValue('Nota de teste no ID anterior');
+ await expect(page.getByRole('link',{name:'Fonte oficial ↗'})).toHaveAttribute(
+  'href','https://pulitzercenter.org/grants-fellowships/opportunities-journalists/rainforest-reporting-grant'
+ );
+ await page.evaluate(()=>window.__authCallback('SIGNED_OUT',{user:null}));
+ await expect(page.locator('#estate-note')).toHaveCount(0);
+ await expect(page.getByRole('heading',{name:'Pulitzer Center Rainforest Reporting Grant'})).toBeVisible();
+});

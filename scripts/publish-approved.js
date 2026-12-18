@@ -10,6 +10,8 @@ const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {datasetCollection}=require('../data/dataset-collections');
 const {deadlinePassed}=require('../data/deadlines');
 const {assertPublicationContent}=require('./public-content-policy');
+const {correctionValues,correctedRecord,matchesCorrection}=require('./opportunity-correction');
+const {urlKey}=require('./public-catalog-index');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
 if(!Array.isArray(source.approved))throw Error('Manifest requires approved[]');
@@ -21,6 +23,15 @@ const spec={
 const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const name of [...Object.keys(spec).map(x=>spec[x].path),'data/changelog.js'])vm.runInContext(fs.readFileSync(name,'utf8'),ctx,{filename:name});
 if(fs.existsSync('data/sources.js'))vm.runInContext(fs.readFileSync('data/sources.js','utf8'),ctx,{filename:'data/sources.js'});
+const publicOpportunitiesPath='data/public-opportunities.js';
+const publicContext={window:{RADAR_PARTS:{}}};
+if(fs.existsSync(publicOpportunitiesPath)){
+ vm.runInNewContext(fs.readFileSync(publicOpportunitiesPath,'utf8'),publicContext,{filename:publicOpportunitiesPath});
+ if(!Array.isArray(publicContext.window.RADAR_PARTS.opportunities))throw Error('Invalid public opportunity catalog');
+}
+const existingPublic=publicContext.window.RADAR_PARTS.opportunities;
+const publicById=new Map((existingPublic||[]).map(record=>[record.id,record]));
+const corrections=new Map();
 const D=ctx.window.RADAR_PARTS,insertions={opportunities:[],datasets:[],tools:[]},log=[],rejected=[],familyCovered=[],refreshedOpportunityIds=new Set(),renewedOpportunityIds=new Set(),renewals=[];
 const dateParts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date()).map(p=>[p.type,p.value]));
 const today=[dateParts.year,dateParts.month,dateParts.day].join('-');
@@ -45,6 +56,22 @@ const programSources=new Set((D.sources||[]).filter(x=>/oportunidad/i.test(x.cat
 const primaryCall=record=>!aggregator(record)&&safeUrl(record.rules)&&programSources.has(canonicalUrl(record.rules));
 const existingUrls=new Map();
 for(const [category,rule] of Object.entries(spec))for(const existing of D[category]||[]){const value=existing[rule.field];if(safeUrl(value))existingUrls.set(canonicalUrl(value),existing.id)}
+const aliasPath='intake/publication-aliases.json';
+const registeredAliases=fs.existsSync(aliasPath)?JSON.parse(fs.readFileSync(aliasPath,'utf8')).aliases:[];
+const aliasesById=new Map(registeredAliases.map(alias=>[alias.id,alias]));
+for(const {id,primaryId,category} of registeredAliases){
+ if(category!=='opportunities'||!/^[-a-z0-9]+$/.test(id)||!/^[-a-z0-9]+$/.test(primaryId)||aliasesById.has(primaryId)){
+  throw Error('Invalid stored opportunity alias: '+id);
+ }
+}
+if(aliasesById.size!==registeredAliases.length)throw Error('Duplicate stored opportunity alias');
+const aliasEditionKey=(rules,deadline)=>{
+ const url=urlKey(rules);
+ return url?JSON.stringify([url,deadline??null]):null;
+};
+const aliasesByEdition=new Map(registeredAliases.filter(alias=>alias.rules).map(alias=>[
+ aliasEditionKey(alias.rules,alias.deadline),alias
+]));
 const approvedIds=new Set();
 for(const entry of source.approved){
  try{
@@ -64,6 +91,21 @@ for(const entry of source.approved){
  if(!record.id||!/^[-a-z0-9]+$/.test(record.id))throw Error('Invalid record ID');
  if(approvedIds.has(record.id))throw Error('Duplicate approval: '+record.id);
  approvedIds.add(record.id);
+ if(category==='opportunities'){
+  const edition=aliasEditionKey(record.rules,record.deadline);
+  const registered=aliasesById.get(record.id);
+  if(registered){
+   if(registered.rules&&aliasEditionKey(registered.rules,registered.deadline)!==edition){
+    throw Error('An opportunity alias cannot be reused for a different source or edition: '+record.id);
+   }
+   continue;
+  }
+  const duplicate=edition&&aliasesByEdition.get(edition);
+  if(duplicate&&record.id!==duplicate.primaryId&&!D.opportunities.some(item=>item.id===record.id)){
+   aliasesById.set(record.id,{...duplicate,id:record.id});
+   continue;
+  }
+ }
  const historicalRecord=D[category].find(x=>x.id===record.id&&x[rule.field]===record[rule.field])
   ||(category==='opportunities'&&aggregator(record)&&editionKey(record)&&D.opportunities.some(x=>primaryCall(x)&&editionKey(x)===editionKey(record)));
  const machinePolicy=proof.reviewPolicyVersion==='radar-evidence-v1'||proof.reviewedBy==='Radar evidence gate v1';
@@ -124,6 +166,29 @@ for(const entry of source.approved){
  const canonical=canonicalUrl(record[rule.field]);
  const matchingId=existingUrls.get(canonical);
  if(matchingId&&matchingId!==record.id)throw Error('Official URL already published under '+matchingId+': '+record.id);
+ if(proof.correction){
+  const released=publicById.get(record.id);
+  if(!released||!old||machinePolicy||automatedReview||proof.renewal||entry.translation?.status==='needs_review'){
+   throw Error('Correction requires an existing public opportunity and an explicit editorial approval: '+record.id);
+  }
+  const values=correctionValues(entry);
+  const revised=correctedRecord(entry,old,released,values,today);
+  if(canonicalUrl(proof.officialUrl)!==canonicalUrl(revised.rules)||
+     (revised.apply!=null&&!safeUrl(revised.apply))||
+     !['aberta','encerrada','preparar','monitorar','descartada'].includes(revised.status)||
+     !revised.deadlineStatus||String(revised.scope||'').trim().length<10){
+   throw Error('Correction requires a verified source, status and scope: '+record.id);
+  }
+  assertPublicationContent(category,revised,{requireCompleteSummary:true});
+  if(!matchesCorrection(old,values)||!matchesCorrection(released,values)){
+   const previousUrl=canonicalUrl(old.rules);
+   if(existingUrls.get(previousUrl)===record.id)existingUrls.delete(previousUrl);
+   existingUrls.set(canonical,record.id);
+   Object.assign(old,revised);
+   corrections.set(record.id,{values,title:revised.title,recordId:record.id});
+  }
+  continue;
+ }
  if(!old)existingUrls.set(canonical,record.id);
  if(old){
   if(old[rule.field]!==record[rule.field])throw Error('Existing record requires explicit update workflow: '+record.id);
@@ -195,7 +260,7 @@ if(toolNamesRepaired){
  fs.writeFileSync(spec.tools.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.tools='+JSON.stringify(D.tools,null,2)+';\n');
  fs.writeFileSync('data/changelog.js','window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.changelog='+JSON.stringify(D.changelog,null,2)+';\n');
 }
-if(renewals.length)fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
+if(renewals.length||corrections.size)fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
 function aggregator(record){try{return /(^|\.)(?:opportunitydesk\.org|gfmd\.info|grantsforjournalists\.com)$/.test(new URL(record.rules).hostname)}catch{return false}}
 function editionKey(record){
  if(!/^\d{4}-\d{2}-\d{2}$/.test(record.deadline||''))return null;
@@ -203,18 +268,44 @@ function editionKey(record){
  return name.length>=12?name+'|'+record.deadline:null;
 };
 const allCalls=[...D.opportunities,...insertions.opportunities];
-const primaryKeys=new Set(allCalls.filter(primaryCall).map(editionKey).filter(Boolean));
-const aliases=[...allCalls,...source.approved.filter(x=>x.category==='opportunities').map(x=>x.record)].filter(x=>aggregator(x)&&primaryKeys.has(editionKey(x)));
-const duplicateAliases=new Set(aliases.map(x=>x.id));
-const publicationAliases=[...new Map(aliases.map(alias=>[alias.id,{category:'opportunities',id:alias.id,primaryId:allCalls.find(call=>primaryCall(call)&&editionKey(call)===editionKey(alias)).id}])).values()];
+const primaryByEdition=new Map();
+for(const call of allCalls.filter(primaryCall)){
+ const key=editionKey(call);
+ if(key&&!primaryByEdition.has(key)&&!aliasesById.has(call.id))primaryByEdition.set(key,call.id);
+}
+for(const alias of [...allCalls,...source.approved.filter(x=>x.category==='opportunities').map(x=>x.record)]){
+ if(!alias||!aggregator(alias)||aliasesById.has(alias.id))continue;
+ const primaryId=primaryByEdition.get(editionKey(alias));
+ if(primaryId&&primaryId!==alias.id)aliasesById.set(alias.id,{
+  category:'opportunities',id:alias.id,primaryId,rules:alias.rules,deadline:alias.deadline
+ });
+}
+const foundIds=new Set(allCalls.map(call=>call.id));
+const publicationAliases=[...aliasesById.values()].filter(alias=>foundIds.has(alias.primaryId));
+const duplicateAliases=new Set(publicationAliases.map(alias=>alias.id));
+const aliasesByPrimary=new Map();
+for(const {id,primaryId} of publicationAliases){
+ const ids=aliasesByPrimary.get(primaryId)||[];
+ ids.push(id);
+ aliasesByPrimary.set(primaryId,ids);
+}
 fs.mkdirSync('intake',{recursive:true});
-fs.writeFileSync('intake/publication-aliases.json',JSON.stringify({aliases:publicationAliases},null,2)+'\n');
-if(duplicateAliases.size){
+const aliasesContent=JSON.stringify({aliases:[...aliasesById.values()]},null,2)+'\n';
+if(!fs.existsSync(aliasPath)||fs.readFileSync(aliasPath,'utf8')!==aliasesContent)fs.writeFileSync(aliasPath,aliasesContent);
+const removedAliases=allCalls.filter(call=>duplicateAliases.has(call.id)).length;
+if(removedAliases){
  D.opportunities=D.opportunities.filter(x=>!duplicateAliases.has(x.id));
  insertions.opportunities=insertions.opportunities.filter(x=>!duplicateAliases.has(x.id));
  log.splice(0,log.length,...log.filter(x=>!duplicateAliases.has(x.id)));
- D.changelog=D.changelog.map(entry=>Array.isArray(entry.items)?{...entry,items:entry.items.filter(x=>!duplicateAliases.has(x.id))}:entry).filter(entry=>!Array.isArray(entry.items)||entry.items.length);
  fs.writeFileSync(spec.opportunities.path,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify(D.opportunities,null,2)+';\n');
+}
+const deduplicatedChangelog=D.changelog.flatMap(entry=>{
+ if(!entry.items?.some(item=>duplicateAliases.has(item.id)))return [entry];
+ const items=entry.items.filter(item=>!duplicateAliases.has(item.id));
+ return items.length?[{...entry,items}]:[];
+});
+if(JSON.stringify(D.changelog)!==JSON.stringify(deduplicatedChangelog)){
+ D.changelog=deduplicatedChangelog;
  fs.writeFileSync('data/changelog.js','window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.changelog='+JSON.stringify(D.changelog,null,2)+';\n');
 }
 // Archive existing calls after their stated local deadline without counting them as new.
@@ -241,14 +332,14 @@ function prepend(path,variable,records){
 // Public pages load a separate sanitized catalog. Keep its existing selection,
 // update those entries, and include only newly approved records; do not expose
 // profile scores, personal decisions or private notes from the internal catalog.
-const publicOpportunitiesPath='data/public-opportunities.js';
-if(fs.existsSync(publicOpportunitiesPath)){
- const publicContext={window:{RADAR_PARTS:{}}};vm.createContext(publicContext);
- vm.runInContext(fs.readFileSync(publicOpportunitiesPath,'utf8'),publicContext,{filename:publicOpportunitiesPath});
- const existing=publicContext.window.RADAR_PARTS.opportunities;
- if(!Array.isArray(existing))throw Error('Invalid public opportunity catalog');
+if(existingPublic){
+ const existing=existingPublic;
  const fields=['id','title','org','summary','desc','type','themes','scope','deadline','deadlineAt','deadlineStatus','deadlineSource','status','rules','apply','url','value','funder','region','restrictions','duration','modality','opens','documents','verified'];
  const sanitize=record=>Object.fromEntries(fields.filter(key=>Object.prototype.hasOwnProperty.call(record,key)).map(key=>[key,record[key]]));
+ const withAliases=record=>{
+  const aliases=aliasesByPrimary.get(record.id);
+  return aliases?.length?{...record,aliases:[...new Set([...(record.aliases||[]),...aliases])]}:record;
+ };
  const current=new Map(D.opportunities.map(x=>[x.id,x]));
  const kept=existing.filter(x=>!duplicateAliases.has(x.id)).map(x=>{
   const next={...x};
@@ -257,14 +348,15 @@ if(fs.existsSync(publicOpportunitiesPath)){
    Object.assign(next,sanitize(current.get(x.id)));
   }
   if(refreshedOpportunityIds.has(x.id)&&current.has(x.id))next.scope=current.get(x.id).scope;
+  if(corrections.has(x.id))Object.assign(next,corrections.get(x.id).values);
   if(archivedIds.has(x.id))next.status='encerrada';
-  return next;
+  return withAliases(next);
  });
  const ids=new Set(kept.map(x=>x.id));
  // Repair missing public entries that passed verification in this run, including
  // previously published records. Do not count restoration as a new finding.
  const approvedExisting=source.approved.filter(x=>x.category==='opportunities'&&approvedIds.has(x.record?.id)&&current.has(x.record.id)).map(x=>({...x.record,status:current.get(x.record.id).status})).filter(record=>{try{assertPublicationContent('opportunities',record);return true;}catch{return false;}});
- const additions=[...insertions.opportunities,...approvedExisting].filter(x=>{if(ids.has(x.id))return false;ids.add(x.id);return true;}).map(sanitize);
+ const additions=[...insertions.opportunities,...approvedExisting].filter(x=>{if(ids.has(x.id))return false;ids.add(x.id);return true;}).map(record=>withAliases(sanitize(record)));
  if(additions.length||JSON.stringify(existing)!==JSON.stringify(kept))
   fs.writeFileSync(publicOpportunitiesPath,'window.RADAR_PARTS=window.RADAR_PARTS||{};\nwindow.RADAR_PARTS.opportunities='+JSON.stringify([...additions,...kept],null,2)+';\n');
 }
@@ -276,5 +368,10 @@ const updates=Object.values(spec).map(rule=>({rule,items:log.filter(x=>x.type===
 }));
 prepend('data/changelog.js','changelog',updates);
 prepend('data/changelog.js','changelog',renewals.length?[{date:today,type:'retificacao-oportunidade',title:'Oportunidades renovadas — '+today,items:renewals.map(x=>({id:x.id,title:x.title,previousDeadline:x.previousDeadline,deadline:x.deadline})),detail:'Novas edições confirmadas na fonte oficial: '+renewals.map(x=>x.title+' ('+x.previousDeadline+' → '+x.deadline+')').join('; ')+'.'}]:[]);
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases,duplicateAliasesRemoved:duplicateAliases.size,alreadyPresent:source.approved.length-log.length-renewals.length-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+if(corrections.size){
+ const items=[...corrections.values()].map(({recordId,title,values})=>({id:recordId,title,fields:Object.keys(values),origin:'manual'}));
+ prepend('data/changelog.js','changelog',[{date:today,type:'retificacao-oportunidade',title:'Retificações de fichas — '+today,items,
+  detail:'Campos corrigidos a partir das fontes oficiais com o mesmo identificador.'}]);
+}
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,corrected:corrections.size,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases,duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-corrections.size-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 

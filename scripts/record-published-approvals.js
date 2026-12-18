@@ -3,6 +3,7 @@
 
 const fs=require('node:fs');
 const vm=require('node:vm');
+const {correctionValues,matchesCorrection}=require('./opportunity-correction');
 
 const catalogs={
   opportunities:'data/public-opportunities.js',
@@ -19,7 +20,7 @@ function publishedApprovals(approved,catalog){
     const match=ids[entry.category]?.get(record?.id);
     if(!match)return false;
     if(entry.review?.renewal&&match.deadline!==record.deadline)return false;
-    return true;
+    return matchesCorrection(match,correctionValues(entry));
   });
 }
 
