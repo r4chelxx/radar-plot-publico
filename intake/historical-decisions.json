@@ -1,6 +1,20 @@
 {
   "policy": "Explicit editorial decisions for public historical links. Do not mark approved without a verified publication manifest or published without a matching catalog URL.",
   "decisions": [
+  {
+    "url": "https://docs.apify.com/",
+    "status": "rejected",
+    "reviewedBy": "Radar PLOT — revisão editorial assistida",
+    "reviewedAt": "2026-12-18",
+    "reason": "Documentação de produto já catalogado. A página é recurso complementar na ficha da Apify."
+  },
+  {
+    "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
+    "status": "rejected",
+    "reviewedBy": "Radar PLOT — revisão editorial assistida",
+    "reviewedAt": "2026-12-18",
+    "reason": "Curso oferecido pelo Knight Center e Indicator. Não possui função de aplicativo, biblioteca ou serviço de produção próprio."
+  },
     {
       "reviewedBy": "Radar PLOT — auditoria editorial",
       "reviewedAt": "2026-11-27",

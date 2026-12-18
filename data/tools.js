@@ -1,24 +1,6 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.tools=[
 {
-  "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
-  "name": "Apify Documentation",
-  "kind": "linguagem de programação",
-  "url": "https://docs.apify.com/",
-  "linkCheckedAt": "2026-12-17",
-  "linkCheckStatus": "ok",
-  "desc": "Apife Documentação Ir para o conteúdo principal Iniciar de graça Iniciar Atores Armazenamento Conta Proxy Integrações Segurança API API referência Client for JavaScript Client for Python Client for Go Client for PHP Client for Java Client for .NET Client for .NET Client for Rust SDK for JavaScript SDK for Python CLI Installation Quick start Command reference For AI agents Apifique Documentação Saiba como colocar a web para funcionar. Começar Apify é tudo sobre Atores - uma nova maneira de empacotar seu código para tornar mais fácil compartilhar, integrar e construir. O que é um ator Execute um ator existente Desenvolva seu próprio ator Publique e monetize sua plataforma de ator A referência completa da plataforma Apify. Atores Desenvolva, execute e compartilhe ferramentas de raspagem e automação na nuvem. Armazenamento Armazenar arquivos e resultados de seus trabalhos de raspagem web, e exportá-lo para vários formatos. Proxy Evite bloqueio por datacenter girando inteligentemente e endereços IP residenciais. Agendamentos Iniciar automaticamente Atores e tarefas salvas em horários específicos. Integrações Conecte Atores com seus aplicativos web favoritos e serviços em nuvem. Monitoramento Verifique o desempenho de seus Atores, valide a qualidade dos dados e receba alertas. Partilha de Colaboração"
-}, 
-{
-  "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
-  "name": "Investigating Platform and AI Safety Failures",
-  "kind": "software para análise de dados",
-  "url": "https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/",
-  "linkCheckedAt": "2026-12-17",
-  "linkCheckStatus": "ok",
-  "desc": "Como os editores fazem as notícias acontecer: um guia prático para edição de sala de notícias Além de edição de cópia Saiba mais Sua assinatura incluirá o acesso aos artigos apresentados no curso, bem como o arquivo completo de investigações, auditorias, guias e oficinas do Indicador."
-}, 
-{
   "id": "datasette-lite",
   "name": "Datasette Lite",
   "kind": "Exploração de dados no navegador",
@@ -395,16 +377,17 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok"
   },
 {
-    "id": "osint-vault-apify",
-    "name": "Apify",
-    "kind": "Busca e análise de infraestrutura digital",
-    "url": "https://apify.com/",
-    "desc": "Plataforma de coleta e automação web com extratores prontos, agendamento, APIs e exportação estruturada; cada extrator tem fontes, permissões e preços próprios. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
-    "lastChecked": "2026-11-20",
-    "discoveryUrl": "https://theosintvault.io/",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
-  },
+  "id": "osint-vault-apify",
+  "name": "Apify",
+  "kind": "Busca e análise de infraestrutura digital",
+  "url": "https://apify.com/",
+  "desc": "Plataforma de coleta e automação web com extratores prontos, agendamento, APIs e exportação estruturada; cada extrator tem fontes, permissões e preços próprios. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+  "lastChecked": "2026-11-20",
+  "discoveryUrl": "https://theosintvault.io/",
+  "linkCheckedAt": "2026-12-02",
+  "linkCheckStatus": "ok",
+  "docs": "https://docs.apify.com/"
+},
 {
     "id": "osint-vault-domain-dossier",
     "name": "Domain Dossier",

@@ -1,0 +1,13 @@
+# Files used by the site are served from the root. Keep working data and source
+# fixtures out of the GitHub Pages build.
+exclude:
+  - audit/
+  - audits/
+  - docs/
+  - editorial/
+  - intake/
+  - scripts/
+  - state/
+  - tests/
+  - playwright.config.cjs
+  - data/opportunities.js

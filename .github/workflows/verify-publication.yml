@@ -25,43 +25,14 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
-      - name: Verify GitHub Pages and public editorial catalog
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare deployed public assets and verify exclusions
         env:
-          RADAR_URL: https://r4chelxx.github.io/radar-plot-publico
-        run: |
-          set -euo pipefail
-          echo "Checking published Radar 1.0 at $RADAR_URL"
-          echo "Expected revision: $GITHUB_SHA"
-          echo "Comparing all public catalog files with the checked-out revision"
-          # Retry while GitHub Pages catches up with the main branch.
-          for attempt in 1 2 3 4 5; do
-            if curl --fail --location --silent --show-error --max-time 25 "$RADAR_URL/index.html?monitor=$GITHUB_RUN_ID" -o /tmp/radar-live-index.html \
-              && curl --fail --location --silent --show-error --max-time 25 "$RADAR_URL/data/changelog.js?monitor=$GITHUB_RUN_ID" -o /tmp/radar-live-changelog.js \
-              && grep -q 'RADAR_PARTS.changelog' /tmp/radar-live-changelog.js; then
-              if ! cmp -s index.html /tmp/radar-live-index.html; then
-                echo "Public index.html differs from main"
-              else
-                all_match=true
-                for file in data/*.js; do
-                if ! curl --fail --location --silent --show-error --max-time 25 "$RADAR_URL/$file?monitor=$GITHUB_RUN_ID" -o "/tmp/radar-live-$(basename "$file")" \
-                  || ! cmp -s "$file" "/tmp/radar-live-$(basename "$file")"; then
-                  echo "Public asset differs from main: $file"
-                  all_match=false
-                  break
-                fi
-                done
-                if [ "$all_match" = true ]; then
-                  echo "Pages reachable; public index and all data assets match main"
-                  echo "### Radar 1.0: index and all data assets match the checked-out main branch" >> "$GITHUB_STEP_SUMMARY"
-                  exit 0
-                fi
-              fi
-            fi
-            echo "Attempt $attempt/5 not confirmed; retrying"
-            if [ "$attempt" -lt 5 ]; then sleep 45; fi
-          done
-          echo "::error::Public Pages verification failed. Check Pages deployment, cache and public assets."
-          exit 1
+          RADAR_PUBLIC_URL: https://r4chelxx.github.io/radar-plot-publico/
+          RADAR_VERIFY_EXCLUSIONS: 'true'
+        run: node scripts/check-deployed-revision.js
       - name: Open publication incident on failure
         if: failure() && github.ref == 'refs/heads/main'
         env:

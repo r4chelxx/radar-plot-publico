@@ -94,3 +94,10 @@ test('the Onibaku article about four tools is not the identity of a single produ
  assert.equal(hasGenericToolIdentity(page),true);
  assert.equal(hasGenericToolIdentity({...page,url:'https://apify.com/onibaku/uk-food-hygiene-ratings'}),false);
 });
+
+test('recognizes a course storefront and a documentation homepage without blocking the product',()=>{
+ const {isEditorialPage,hasGenericToolIdentity}=require('../scripts/tool-publication-evidence');
+ assert.equal(isEditorialPage({name:'Investigating Platform and AI Safety Failures',url:'https://journalismcourses.org/product/investigating-platform-and-ai-safety-failures/'}),true);
+ assert.equal(hasGenericToolIdentity({name:'Apify Documentation',url:'https://docs.apify.com/'}),true);
+ assert.equal(hasGenericToolIdentity({name:'Apify',url:'https://apify.com/'}),false);
+});

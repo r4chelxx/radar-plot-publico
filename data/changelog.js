@@ -1,17 +1,50 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
-{
-  "date": "2026-12-17",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-17",
-  "items": [
-    {
-      "id": "de9852c166ed618353f22dd3bd80911b22b18fadc41c92a53ebd136f3aed83fe",
-      "title": "Apify Documentation"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Apify Documentation."
-}, 
+  {
+    "date": "2026-12-18",
+    "type": "nova-oportunidade",
+    "title": "Oportunidades incorporadas após revisão editorial",
+    "origin": "manual",
+    "items": [
+      {
+        "id": "premio-c6-jornalismo-2026",
+        "title": "8º Prêmio C6 de Jornalismo"
+      },
+      {
+        "id": "premio-brasileiro-jornalismo-investigativo-abraji-2026",
+        "title": "1º Prêmio Brasileiro de Jornalismo Investigativo"
+      },
+      {
+        "id": "ida-b-wells-investigative-reporting-fellowship-2027",
+        "title": "Ida B. Wells Society Investigative Reporting Fellowship 2027"
+      },
+      {
+        "id": "auto-d0e51ee0a5418915",
+        "title": "NAREE Bivins Fellowship 2027"
+      }
+    ],
+    "detail": "Chamadas conferidas nas fontes oficiais e incluídas no catálogo público."
+  },
+  {
+    "date": "2026-12-18",
+    "type": "retificacao",
+    "title": "Correções em oportunidades e ferramentas",
+    "items": [
+      {
+        "id": "auto-4adceb1ed49a2e01",
+        "title": "Richard C. Longworth Media Fellowships 2027"
+      },
+      {
+        "id": "osint-vault-apify",
+        "title": "Apify"
+      },
+      {
+        "id": "0818823314291163b0839f15267f9fbcf83e85040476ee78fc27944e599653bb",
+        "title": "Rest & Resilience Fellowship 2027"
+      }
+    ],
+    "detail": "Correção do público elegível da bolsa Longworth, integração da documentação à ficha da Apify e inclusão da edição encerrada da Rest & Resilience no arquivo. O curso do Knight Center e a ficha duplicada de documentação foram removidos da lista de ferramentas."
+  },
 {
   "date": "2026-12-17",
   "type": "nova-oportunidade",
@@ -19,26 +52,14 @@ window.RADAR_PARTS.changelog=[
   "items": [
     {
       "id": "auto-4adceb1ed49a2e01",
-      "title": "Applications Open for 2027 Richard C. Longworth Media Fellowships"
+      "title": "Richard C. Longworth Media Fellowships 2027"
     }
   ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Applications Open for 2027 Richard C. Longworth Media Fellowships."
+  "detail": "Publicação da chamada do Pulitzer Center para a edição de 2027."
 },
 {
   "date": "2026-12-17",
-  "type": "ferramentas",
-  "title": "Publicação editorial verificada — 2026-12-17",
-  "items": [
-    {
-      "id": "eddafadc05dbd92fea80c76ab8280e98658bd816746de816757b20e2db7877c6",
-      "title": "Investigating Platform and AI Safety Failures"
-    }
-  ],
-  "detail": "Registros aprovados individualmente com documentação oficial e evidência editorial: Investigating Platform and AI Safety Failures."
-}, 
-{
-  "date": "2026-12-17",
-  "type": "ferramentas",
+  "type": "retificacao",
   "title": "Correção editorial — Datasette Lite",
   "items": [
     {

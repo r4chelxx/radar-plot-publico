@@ -21,7 +21,7 @@ for(const p of paths) {
 // Global catalog must not be filtered by a user's private editorial decision.
 assert(/personalValues=state\?\[state\]:\["decidir"\][\s\S]*?matchesAny\(personal,personalValues\)/.test(app),
   "Default opportunity listing must leave personal state unrestricted until the user selects a filter");
-assert(/factual:o=>\["encerrada","descartada"\]\.includes\(o\.status\)/.test(app),
+assert(/factual:o=>deadlineRules.isClosed\(o\)/.test(app),
   "Factual archive must be based on factual status, not personal eligibility");
 assert(!/return st!==["']sem_interesse["']/.test(app),
   "Personal no-interest state must not hide global catalog entries");

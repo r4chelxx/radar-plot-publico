@@ -3,6 +3,7 @@ function harness(){
  const ctx={window:{RADAR:{opportunities:[{id:'opp',title:'Public',themes:[],fit:8,eligibility:'parcial'}],datasets:[],tools:[],changelog:[],stories:[],investigations:{}}},document:{querySelector:()=>({})},console,URLSearchParams,Intl,Date,location:{hash:''}};
  vm.createContext(ctx);
  const src=fs.readFileSync('app.js','utf8').split('window.addEventListener("hashchange"')[0];
+ vm.runInContext(fs.readFileSync('data/deadlines.js','utf8'),ctx);
  vm.runInContext(src,ctx);
  return {ctx,run:code=>vm.runInContext(code,ctx)};
 }
