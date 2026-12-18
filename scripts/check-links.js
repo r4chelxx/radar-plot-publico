@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 const fs=require("fs"),vm=require("vm"),path=require("path");
 const {isArcgisRest,validateArcgisPayload}=require("./validate-arcgis-rest");
-const files=["data/opportunities.js","data/datasets.js","data/sources.js","data/tools.js"];
+const opportunityCatalog=fs.existsSync("data/public-opportunities.js")?"data/public-opportunities.js":"data/opportunities.js";
+const files=[opportunityCatalog,"data/datasets.js","data/sources.js","data/tools.js"];
 const ctx={window:{RADAR_PARTS:{}}};vm.createContext(ctx);
 for(const file of files)vm.runInContext(fs.readFileSync(path.join(process.cwd(),file),"utf8"),ctx,{filename:file});
 const D=ctx.window.RADAR_PARTS;
