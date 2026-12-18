@@ -32,6 +32,9 @@ test('a repeated aggregator approval cannot reinsert its alias; a different dead
   const oldMachine={...entry(alias),review:{decision:'approved',reviewedBy:'Radar evidence gate v1',reviewPolicyVersion:'radar-evidence-v1',officialUrl:alias.rules,checkedAt,reviewedAt:checkedAt.slice(0,10),sourceStatus:200,contentType:'text/html',evidence,evidenceHash:crypto.createHash('sha256').update(evidence).digest('hex'),evidenceChecks:{callSignal:true,eligibility:true}}};
   assert.equal(run(root,[oldMachine]).published,0);assert.equal(load(root,'opportunities').length,1);
   assert.throws(()=>run(root,[entry({...alias,deadline:'2098-02-04'})]),/cannot be reused/);
+  const tracked={...alias,id:'reimported',rules:alias.rules+'/?utm_source=mail'};
+  assert.equal(run(root,[entry(tracked)]).published,0);
+  assert.equal(load(root,'opportunities').length,1);
   const next={...alias,id:'next-edition',deadline:'2098-02-04',rules:'https://opportunitydesk.org/next-edition'};
   assert.equal(run(root,[entry(next)]).published,1);assert.equal(load(root,'opportunities').length,2);
  }finally{fs.rmSync(root,{recursive:true,force:true})}

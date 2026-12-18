@@ -8,6 +8,8 @@ try{
   if(!fs.existsSync(path.resolve('data',part+'.js')))continue;
   fs.copyFileSync(path.resolve('data',part+'.js'),path.join(root,'data',part+'.js'));
  }
+ const aliases='intake/publication-aliases.json';
+ if(fs.existsSync(aliases))fs.copyFileSync(aliases,path.join(root,aliases));
  const manifestPath=process.env.RADAR_APPROVED_MANIFEST||'intake/approved-publications.json';
  fs.copyFileSync(path.resolve(manifestPath),path.join(root,'intake/approved-publications.json'));
  const publisher=path.resolve('scripts/publish-approved.js');

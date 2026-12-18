@@ -11,6 +11,7 @@ const {datasetCollection}=require('../data/dataset-collections');
 const {deadlinePassed}=require('../data/deadlines');
 const {assertPublicationContent}=require('./public-content-policy');
 const {correctionValues,correctedRecord,matchesCorrection}=require('./opportunity-correction');
+const {urlKey}=require('./public-catalog-index');
 const manifest=process.argv[2]||'intake/approved-publications.json';
 const source=JSON.parse(fs.readFileSync(manifest,'utf8'));
 if(!Array.isArray(source.approved))throw Error('Manifest requires approved[]');
@@ -64,6 +65,13 @@ for(const {id,primaryId,category} of registeredAliases){
  }
 }
 if(aliasesById.size!==registeredAliases.length)throw Error('Duplicate stored opportunity alias');
+const aliasEditionKey=(rules,deadline)=>{
+ const url=urlKey(rules);
+ return url?JSON.stringify([url,deadline??null]):null;
+};
+const aliasesByEdition=new Map(registeredAliases.filter(alias=>alias.rules).map(alias=>[
+ aliasEditionKey(alias.rules,alias.deadline),alias
+]));
 const approvedIds=new Set();
 for(const entry of source.approved){
  try{
@@ -83,12 +91,20 @@ for(const entry of source.approved){
  if(!record.id||!/^[-a-z0-9]+$/.test(record.id))throw Error('Invalid record ID');
  if(approvedIds.has(record.id))throw Error('Duplicate approval: '+record.id);
  approvedIds.add(record.id);
- if(category==='opportunities'&&aliasesById.has(record.id)){
-  const alias=aliasesById.get(record.id);
-  if(alias.rules&&(!safeUrl(record.rules)||canonicalUrl(alias.rules)!==canonicalUrl(record.rules)||alias.deadline!==(record.deadline??null))){
-   throw Error('An opportunity alias cannot be reused for a different source or edition: '+record.id);
+ if(category==='opportunities'){
+  const edition=aliasEditionKey(record.rules,record.deadline);
+  const registered=aliasesById.get(record.id);
+  if(registered){
+   if(registered.rules&&aliasEditionKey(registered.rules,registered.deadline)!==edition){
+    throw Error('An opportunity alias cannot be reused for a different source or edition: '+record.id);
+   }
+   continue;
   }
-  continue;
+  const duplicate=edition&&aliasesByEdition.get(edition);
+  if(duplicate&&record.id!==duplicate.primaryId&&!D.opportunities.some(item=>item.id===record.id)){
+   aliasesById.set(record.id,{...duplicate,id:record.id});
+   continue;
+  }
  }
  const historicalRecord=D[category].find(x=>x.id===record.id&&x[rule.field]===record[rule.field])
   ||(category==='opportunities'&&aggregator(record)&&editionKey(record)&&D.opportunities.some(x=>primaryCall(x)&&editionKey(x)===editionKey(record)));
