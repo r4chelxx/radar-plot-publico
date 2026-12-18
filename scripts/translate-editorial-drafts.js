@@ -27,10 +27,10 @@ function factsPreserved(source,translation,detected){
 }
 function explicitlyPortuguese(value){
  const text=String(value||'');
- const markers=text.match(/\b(?:uma|um|dos|das|pelo|pela|para|dados|ferramenta|mapas|p[uú]blicos?|jornalistas|brasil|permite|oferece|est[aá]|at[eé]|inscri[cç][oõ]es|projetos|reportagens?|conforme|prazo|cobertura|licen[cç]a|an[aá]lise|pesquisa|ou|com|entre)\b/giu)||[];
+ const markers=text.match(/\b(?:uma|um|dos|das|pelo|pela|para|dados|ferramenta|mapas|p[uú]blicos?|jornalistas|brasil|permite|oferece|est[aá]|at[eé]|inscri[cç][oõ]es|projetos|reportagem|reportagens|produ[cç][aã]o|jornal[ií]stic[oa]s?|reda[cç][oõ]es|qualquer|conforme|prazo|cobertura|licen[cç]a|an[aá]lise|pesquisa|ou|com|entre)\b/giu)||[];
  const foreign=/\b(?:the|and|with|until|available|journalists|fellowship|deadline|application|enables|allows|les|une|avec|del|los|convocatoria|inscripciones|solicitud|personas|periodistas|pueden)\b/i;
  return !foreign.test(text)&&(new Set(markers.map(word=>word.toLowerCase())).size>=3||
-  /^(?:prazo oficial|inscri[cç][oõ]es at[eé]|prazo at[eé])(?:\s|$)/i.test(text));
+  /^(?:prazo oficial|inscri[cç][oõ]es at[eé]|prazo at[eé]|prazo confirmado na fonte consultada|fluxo cont[ií]nuo confirmado na chamada)(?:[\s;.]|$)/i.test(text));
 }
 
 function needsService(draft, publishedIds, now) {
