@@ -28,14 +28,18 @@ test('daily workflow reloads the confirmed remote queue rather than the main che
 });
 
 
-test('daily persistence copies every local dependency of its temporary review scripts',()=>{
+test('daily persistence uses the source revision in a separate state worktree',()=>{
  const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');
  const step=yaml.split('      - name: Persist candidates on radar-state branch')[1]?.split('      - name: Reload current persisted editorial queue')[0]||'';
- for(const script of ['lead-identity','lead-category','editorial-page-evidence','html-scripts','editorial-text','structured-lead-metadata','tool-publication-evidence']){
-  assert.match(step,new RegExp('cp scripts/'+script+'\\.js /tmp/'+script+'\\.js'));
+ assert.match(step,/git worktree add --detach "\$state_dir" FETCH_HEAD/);
+ assert.match(step,/cd "\$state_dir"/);
+ for(const script of ['merge-editorial-queue','audit-editorial-queue','review-editorial-evidence','build-editorial-record-drafts','validate-editorial-record-drafts']){
+  assert(step.includes('node "$main_dir/scripts/'+script+'.js"'));
  }
+ assert.doesNotMatch(step,/cp scripts\//);
+ assert.doesNotMatch(step,/git switch/);
+ assert.match(step,/push origin HEAD:refs\/heads\/radar-state/);
 });
-
 
 test('unified intake runs on schedule or manual dispatch, not on code push',()=>{
  const yaml=fs.readFileSync(path.resolve('.github/workflows/unified-web-intake.yml'),'utf8');

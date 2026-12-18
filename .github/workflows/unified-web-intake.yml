@@ -73,6 +73,7 @@ on:
       - 'scripts/validate-approved-manifest.js'
       - 'intake/approved-publications.json'
       - 'intake/user-requested-candidates.json'
+      - 'intake/daily-audit-candidates.json'
       - '.github/workflows/editorial-publish.yml'
       - 'scripts/report-discovery-operations.js'
       - 'scripts/editorial-funnel.js'
@@ -119,23 +120,6 @@ jobs:
           node --check data/tools.js
           node --check scripts/inspect-lead-pages.js
           node --check scripts/google-news-link.js
-          node - <<'NODE'
-          const fs=require('node:fs');
-          const yaml=fs.readFileSync('.github/workflows/unified-web-intake.yml','utf8');
-          const start=yaml.indexOf('- name: Persist candidates on radar-state branch');
-          const end=yaml.indexOf('\n      - name:',start+1);
-          const block=yaml.slice(start,end<0?undefined:end);
-          const staged=new Map();
-          for(const match of block.matchAll(/^\s*cp scripts\/([^\s]+\.js) \/tmp\/([^\s]+\.js)\s*$/gm)){
-            staged.set(match[2],fs.readFileSync('scripts/'+match[1],'utf8'));
-          }
-          for(const [file,source] of staged){
-            for(const dependency of source.matchAll(/require\(['"]\.\/([^'"]+)['"]\)/g)){
-              const target=dependency[1]+'.js';
-              if(!staged.has(target))throw new Error('Unstaged /tmp dependency: '+file+' requires '+target);
-            }
-          }
-          NODE
       - name: Test Google News publisher URL resolution
         run: node --test tests/google-news-link.test.js
       - name: Test primary-source evidence extraction
@@ -301,7 +285,7 @@ jobs:
           if [ ! -f intake/public-dataset-discovery.json ]; then
             printf '{"source":"web","leads":[]}\n' > intake/public-dataset-discovery.json
           fi
-          node scripts/unify-discovery.js intake/live-web-discovery.json intake/dvs-public-discovery.json intake/web-discovery-input.json intake/user-requested-candidates.json intake/linkedin-public-candidates.json intake/public-funding-pages.json intake/opportunity-web-discovery.json intake/public-dataset-discovery.json intake/gmail-discovery.json intake/linkedin-indexed-discovery.json
+          node scripts/unify-discovery.js intake/live-web-discovery.json intake/dvs-public-discovery.json intake/web-discovery-input.json intake/user-requested-candidates.json intake/daily-audit-candidates.json intake/linkedin-public-candidates.json intake/public-funding-pages.json intake/opportunity-web-discovery.json intake/public-dataset-discovery.json intake/gmail-discovery.json intake/linkedin-indexed-discovery.json
       - name: Classify duplicate and navigation candidates
         if: github.event_name != 'pull_request'
         run: node scripts/quality-gate-discovery.js
@@ -347,42 +331,31 @@ jobs:
       - name: Persist candidates on radar-state branch
         if: github.event_name != 'pull_request'
         run: |
-          cp intake/discovery-quality.json /tmp/radar-discovery-quality.json
-          cp intake/lead-evidence.json /tmp/radar-lead-evidence.json
-          cp scripts/merge-editorial-queue.js /tmp/radar-merge-editorial-queue.js
-          mkdir -p /tmp/radar-public-catalog
-          cp data/opportunities.js data/public-opportunities.js data/datasets.js data/tools.js /tmp/radar-public-catalog/
-          cp scripts/lead-identity.js /tmp/lead-identity.js
-          cp scripts/lead-category.js /tmp/lead-category.js
-          cp scripts/audit-editorial-queue.js /tmp/audit-editorial-queue.js
-          cp scripts/public-catalog-index.js /tmp/public-catalog-index.js
-          cp scripts/google-news-link.js /tmp/google-news-link.js
-          cp scripts/editorial-page-evidence.js /tmp/editorial-page-evidence.js
-          cp scripts/primary-page-facts.js /tmp/primary-page-facts.js
-          cp scripts/opportunity-primary-target.js /tmp/opportunity-primary-target.js
-          cp scripts/world-bank-indicator-evidence.js /tmp/world-bank-indicator-evidence.js
-          cp scripts/html-scripts.js /tmp/html-scripts.js
-          cp scripts/editorial-text.js /tmp/editorial-text.js
-          cp scripts/structured-lead-metadata.js /tmp/structured-lead-metadata.js
-          cp scripts/review-editorial-evidence.js /tmp/review-editorial-evidence.js
-          cp scripts/tool-publication-evidence.js /tmp/tool-publication-evidence.js
-          cp scripts/build-editorial-record-drafts.js /tmp/build-editorial-record-drafts.js
-          cp scripts/validate-editorial-record-drafts.js /tmp/validate-editorial-record-drafts.js
-          cp intake/historical-decisions.json /tmp/radar-historical-decisions.json
+          set -euo pipefail
+          main_dir="$GITHUB_WORKSPACE"
+          state_parent=$(mktemp -d)
+          state_dir="$state_parent/radar-state"
+          cleanup() {
+            git -C "$main_dir" worktree remove --force "$state_dir" 2>/dev/null || true
+            rmdir "$state_parent" 2>/dev/null || true
+          }
+          trap cleanup EXIT
+          export RADAR_CATALOG_DIR="$main_dir/data"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git ls-remote --exit-code --heads origin radar-state >/dev/null; then
-            git fetch origin radar-state
-            git switch -c radar-state --track origin/radar-state
+          if git fetch origin refs/heads/radar-state; then
+            git worktree add --detach "$state_dir" FETCH_HEAD
           else
-            git switch -c radar-state
+            echo "::error::Cannot load the persistent radar-state branch; the queue and Gmail checkpoint were not advanced."
+            exit 1
           fi
-          cp /tmp/radar-lead-evidence.json intake/lead-evidence.json
-          RADAR_CATALOG_DIR=/tmp/radar-public-catalog RADAR_LEAD_EVIDENCE_PATH=intake/lead-evidence.json node /tmp/radar-merge-editorial-queue.js /tmp/radar-discovery-quality.json intake/editorial-queue.json state/lead-history.json /tmp/radar-historical-decisions.json
-          RADAR_CATALOG_DIR=/tmp/radar-public-catalog node /tmp/audit-editorial-queue.js intake/editorial-queue.json intake/editorial-queue-audit.json
-          node /tmp/review-editorial-evidence.js intake/editorial-queue.json intake/editorial-evidence-review.json
-          node /tmp/build-editorial-record-drafts.js intake/editorial-queue.json intake/editorial-evidence-review.json intake/publication-drafts.json
-          node /tmp/validate-editorial-record-drafts.js intake/editorial-queue.json intake/editorial-evidence-review.json intake/publication-drafts.json
+          cd "$state_dir"
+          cp "$main_dir/intake/lead-evidence.json" intake/lead-evidence.json
+          RADAR_LEAD_EVIDENCE_PATH=intake/lead-evidence.json node "$main_dir/scripts/merge-editorial-queue.js" "$main_dir/intake/discovery-quality.json" intake/editorial-queue.json state/lead-history.json "$main_dir/intake/historical-decisions.json"
+          node "$main_dir/scripts/audit-editorial-queue.js" intake/editorial-queue.json intake/editorial-queue-audit.json
+          node "$main_dir/scripts/review-editorial-evidence.js" intake/editorial-queue.json intake/editorial-evidence-review.json
+          node "$main_dir/scripts/build-editorial-record-drafts.js" intake/editorial-queue.json intake/editorial-evidence-review.json intake/publication-drafts.json
+          node "$main_dir/scripts/validate-editorial-record-drafts.js" intake/editorial-queue.json intake/editorial-evidence-review.json intake/publication-drafts.json
           node -e 'const fs=require("fs");const r=require("./intake/publication-drafts.json");const p=process.env.GITHUB_STEP_SUMMARY;fs.appendFileSync(p,["### Fichas editoriais preliminares",`Rascunhos com evidência suficiente: ${r.summary.drafts}`,`Por categoria: ${JSON.stringify(r.summary.byCategory)}`,`Autorizadas para publicação: ${r.summary.publicationReady}`,"Cada ficha mantém lacunas explícitas e não equivale a aprovação editorial."].join("\n")+"\n")'
           node - <<'NODE'
           const fs=require('node:fs');
@@ -424,7 +397,7 @@ jobs:
               exit 1
             fi
           fi
-          git switch -
+          cd "$main_dir"
       - name: Reload current persisted editorial queue for reporting
         if: github.event_name != 'pull_request'
         run: |
