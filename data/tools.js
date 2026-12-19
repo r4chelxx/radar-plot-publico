@@ -56,15 +56,6 @@ window.RADAR_PARTS.tools=[
     "desc": "Ferramentas Python livres e de código aberto para projetar infraestrutura de bicicletas bem conectadas, com visualizações interativas para cidades em todo o mundo."
   },
 {
-    "id": "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6",
-    "name": "DNSlytics",
-    "kind": "Consulta de domínios e DNS",
-    "url": "https://dnslytics.com/",
-    "linkCheckedAt": "2026-12-09",
-    "linkCheckStatus": "ok",
-    "desc": "Consulte informações atuais e históricas sobre domínios, endereços IP e provedores. O serviço oferece consultas abertas e recursos adicionais e API por assinatura."
-  },
-{
     "id": "auto-1533fbcba72b54d5",
     "name": "MW Geofind — Channel Search",
     "kind": "Busca de vídeos georreferenciados",
@@ -401,13 +392,20 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "osint-vault-dnslytics",
-    "name": "Dnslytics",
-    "kind": "Busca e análise de infraestrutura digital",
-    "url": "https://dnslytics.com/reverse-ip/",
-    "desc": "Combina IP reverso, análise de DNS e busca de infraestrutura relacionada. Relações de DNS, IP, certificados, serviços ou códigos compartilhados são pistas técnicas e não provam propriedade, controle ou irregularidade.",
+    "aliases": [
+      "ca07fa407a85ae8798c10b2b680aeb1e3d58c65c207185da57c8e8050c65ddb6"
+    ],
+    "alternateUrls": [
+      "https://dnslytics.com/reverse-ip/"
+    ],
+    "name": "DNSlytics",
+    "kind": "Consulta de domínios, DNS e IP reverso",
+    "url": "https://dnslytics.com/",
+    "docs": "https://dnslytics.com/reverse-ip/",
+    "desc": "Consulte domínios, endereços IP e registros DNS. A busca reversa por IP, integrada à busca de domínios, lista sites que compartilham infraestrutura. Algumas consultas são abertas e a API e recursos adicionais dependem de assinatura. Um IP compartilhado, por si só, não prova vínculo entre os responsáveis pelos sites.",
     "lastChecked": "2026-11-20",
     "discoveryUrl": "https://theosintvault.io/",
-    "linkCheckedAt": "2026-12-02",
+    "linkCheckedAt": "2026-12-19",
     "linkCheckStatus": "ok"
   },
 {
@@ -1867,16 +1865,6 @@ window.RADAR_PARTS.tools=[
     "linkCheckStatus": "ok"
   },
 {
-    "id": "quiteria-ia-feminista-azmina",
-    "name": "QuitérIA — IA feminista de monitoramento legislativo",
-    "kind": "monitoramento legislativo e análise de projetos de lei",
-    "url": "https://www.elasnocongresso.com.br/ia-feminista",
-    "desc": "Ferramenta do Elas no Congresso/AzMina que utiliza modelos BERTimbau para classificar projetos de lei federais em dez temas de gênero e estimar desfavorabilidade. Disponibiliza metodologia, dados, código e documentação de API. Classificações automatizadas exigem conferência humana; os resultados não substituem análise jurídica, contexto legislativo nem verificação das proposições originais.",
-    "discoveryUrl": "https://www.elasnocongresso.com.br/quiteria",
-    "linkCheckedAt": "2026-12-02",
-    "linkCheckStatus": "ok"
-  },
-{
     "id": "arctic-shift-reddit-archive",
     "name": "Arctic Shift — arquivo e API do Reddit",
     "kind": "pesquisa histórica de publicações e comentários do Reddit",
@@ -1921,6 +1909,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "indicator-osint-navigator",
+    "aliases": ["osint-navigator"],
     "name": "Indicator — OSINT Navigator",
     "kind": "busca e recomendação de ferramentas de investigação em fontes abertas",
     "url": "https://navigator.indicator.media/",
@@ -2375,16 +2364,24 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "quiteria-azmina",
-    "name": "QuitérIA",
-    "kind": "monitoramento legislativo de gênero e direitos humanos",
-    "url": "https://www.elasnocongresso.com.br/",
-    "desc": "Ferramenta do Instituto AzMina, integrada ao Elas no Congresso, que coleta e classifica proposições da Câmara e do Senado com recorte de gênero, raça e direitos das mulheres e pessoas LGBTQIAPN+. A QuitérIA combina processamento de linguagem natural, dados abertos e validação por organizações parceiras; o código e a metodologia estão disponíveis no GitHub do Instituto AzMina. As avaliações automáticas são pistas editoriais, não prova de impacto jurídico ou intenção parlamentar: confirmar cada proposição nas fontes oficiais e examinar classificações e limitações do modelo.",
+    "aliases": [
+      "quiteria-ia-feminista-azmina"
+    ],
+    "alternateUrls": [
+      "https://www.elasnocongresso.com.br/ia-feminista",
+      "https://www.elasnocongresso.com.br/"
+    ],
+    "name": "QuitérIA — IA feminista de monitoramento legislativo",
+    "kind": "Monitoramento legislativo e classificação de projetos de lei",
+    "url": "https://www.elasnocongresso.com.br/quiteria",
+    "docs": "https://github.com/institutoazmina/ia-feminista-elas-no-congresso",
+    "desc": "Ferramenta do Instituto AzMina e do Elas no Congresso que usa processamento de linguagem natural para coletar e classificar proposições legislativas federais sobre gênero e direitos de mulheres e pessoas LGBTQIAPN+. O código e a metodologia estão disponíveis no GitHub. Consulte as proposições nas fontes oficiais e confira as classificações antes de usá-las em uma reportagem.",
     "discoveredVia": [
       "AzMina / Elas no Congresso",
       "Observatório da Imprensa"
     ],
     "discoveryUrl": "https://azmina.com.br/reportagens/azmina-lanca-ia-feminista/",
-    "linkCheckedAt": "2026-12-02",
+    "linkCheckedAt": "2026-12-19",
     "linkCheckStatus": "ok"
   },
 {

@@ -16,12 +16,16 @@ function parseCatalog(source,key){
 function addedCounts(before,after){
  return Object.fromEntries(categories.map(category=>{
   const identity=record=>category==='datasets'?datasetIdentity(record):String(record.id);
-  const known=new Set((before[category]||[]).map(identity));
+  const previous=before[category]||[];
+  const known=new Set(previous.map(identity));
+  const knownIds=new Set(previous.flatMap(record=>[record.id,...(record.aliases||[])]));
   const records=after[category]||[];
-  const unique=new Set((category==='tools'?records.filter(isSoftware):records).map(identity));
-  let added=0;
-  for(const id of unique)if(!known.has(id))added++;
-  return [category,added];
+  const added=new Set();
+  for(const record of category==='tools'?records.filter(isSoftware):records){
+   if(known.has(identity(record))||[record.id,...(record.aliases||[])].some(id=>knownIds.has(id)))continue;
+   added.add(identity(record));
+  }
+  return [category,added.size];
  }));
 }
 function publicationDeficits(counts,minimum=2){

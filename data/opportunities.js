@@ -2309,6 +2309,7 @@ window.RADAR_PARTS.opportunities=[
     "verificationHistory": [],
     "verified": "2026-10-19",
     "id": "mit-ksj-academic-2027-28",
+    "aliases": ["auto-3e8cf5e94e464282"],
     "title": "MIT Knight Science Journalism Fellowship 2027–2028",
     "org": "Knight Science Journalism at MIT",
     "summary": "Residência remunerada de nove meses e meio em jornalismo científico, tecnologia, saúde e meio ambiente.",

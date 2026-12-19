@@ -146,3 +146,12 @@ test('resource type combines with purpose and search in tools',async ({page})=>{
  await page.getByRole('textbox',{name:'Buscar recurso'}).fill('qgis');
  await expect(page.locator('#tlist .toolcard')).toHaveCount(0);
 });
+
+test('historical dataset and tool routes lead to their canonical public records',async ({page})=>{
+ await page.route('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0',route=>route.abort());
+ await page.goto('/#base/auto-ec4fb6c7d60ac7c7');
+ await expect(page.locator('#app h1')).toHaveText('Ajuda à educação — UNICEF · Geórgia');
+ await page.goto('/#ferramentas/quiteria-ia-feminista-azmina');
+ await expect(page.locator('#tool-quiteria-azmina')).toBeVisible();
+ await expect(page.locator('#tool-quiteria-ia-feminista-azmina')).toHaveCount(0);
+});

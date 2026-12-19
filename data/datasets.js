@@ -964,6 +964,8 @@ window.RADAR_PARTS.datasets=[
 }, 
 {
   "id": "ec4fb6c7d60ac7c76d8745a6321e1775722f742ee2f71fe7368db747d0447f13",
+  "aliases": ["auto-ec4fb6c7d60ac7c7"],
+  "alternateUrls": ["https://data.worldbank.org/indicator/5.1.2_GEO.TOTA.AID.UNICEF"],
   "name": "Ajuda à educação — UNICEF · Geórgia",
   "org": "World Bank",
   "territoryTier": "Outros",
@@ -987,6 +989,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "2b830c2aa8a798c592e92a14301c33c2989a22597b857d80efaf8e9fb1a7e9f6",
+  "aliases": ["auto-2b830c2aa8a798c5"],
+  "alternateUrls": ["https://data.worldbank.org/indicator/5.1.6_GIN.TOTA.AID.ADPP.KFW"],
   "name": "Ajuda à educação — KfW · Guiné",
   "org": "World Bank",
   "territoryTier": "Outros",
@@ -1010,6 +1014,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "c8edffb844e0c9ee90d738af9f4c2b66fb36acb868cf449027cead31143b4049",
+  "aliases": ["auto-c8edffb844e0c9ee"],
+  "alternateUrls": ["https://data.worldbank.org/indicator/5.1.6_MOZ.TOTA.AID.DEU"],
   "name": "Ajuda à educação — Alemanha (GIZ e KfW) · Moçambique",
   "org": "World Bank",
   "territoryTier": "Outros",
@@ -1033,6 +1039,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "e14c628b4d6e9e57c228d5fce35df2d7ce3e0da721cc8c1da473163a786b4f16",
+  "aliases": ["auto-e14c628b4d6e9e57"],
+  "alternateUrls": ["https://data.worldbank.org/indicator/5.1.5_MWI.TOTA.AID.GPE"],
   "name": "Ajuda à educação — Parceria Global para a Educação · Malawi",
   "org": "World Bank",
   "territoryTier": "Outros",
@@ -1102,6 +1110,8 @@ window.RADAR_PARTS.datasets=[
 },
 {
   "id": "edbf5f189707fffba95860105541b9e6a51cd5659e2d0f382dd549e82ced0557",
+  "aliases": ["auto-edbf5f189707fffb"],
+  "alternateUrls": ["https://data.worldbank.org/indicator/5.1.6_BFA.TOTA.AID.NLD"],
   "name": "Ajuda à educação — Países Baixos · Burkina Faso",
   "org": "World Bank",
   "territoryTier": "Outros",
@@ -2886,6 +2896,8 @@ window.RADAR_PARTS.datasets=[
 }, 
 {
   "id": "9ab76409e70984d0e4ae09776b50f9fdbc0a2b34e9bae75f932f1189867a5000",
+  "aliases": ["auto-9ab76409e70984d0"],
+  "alternateUrls": ["https://data.worldbank.org/indicator/5.1.4_GHA.TOTA.AID.UNICEF"],
   "name": "Ajuda do UNICEF à educação",
   "org": "World Bank",
   "territoryTier": "Outros",
