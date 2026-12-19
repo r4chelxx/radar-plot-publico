@@ -54,7 +54,10 @@ test('rediscovery preserves category, archive metadata and HTTP status until rei
   fs.mkdirSync(intake);
   const url='https://example.org/fellowship',id=identity(url).id;
   const write=(name,data)=>fs.writeFileSync(path.join(intake,name+'.json'),JSON.stringify(data));
-  const prior={url,category:'opportunities',editorialStatus:'archived',archiveKind:'closed-opportunity',httpStatus:404,pageStatus:'http-error'};
+  const prior={url,category:'opportunities',editorialStatus:'archived',archiveKind:'closed-opportunity',
+   firstInspectedAt:'2026-10-01T12:00:00.000Z',lastInspectedAt:'2026-11-01T12:00:00.000Z',
+   deadline:'2026-10-31',archiveVerifiedAt:'2026-11-02',archiveSource:url,nextRecheckAt:'2027-01-01',
+   httpStatus:404,pageStatus:'http-error'};
   write('lead-history-previous',{schemaVersion:1,leads:{[id]:prior}});
   write('candidate-triage',{leads:[{url,category:'uncategorized',classification:'needs-editorial-review'}]});
   const run=()=>{
@@ -63,10 +66,15 @@ test('rediscovery preserves category, archive metadata and HTTP status until rei
   };
   const rediscovered=run();
   assert.equal(rediscovered.category,'opportunities');
-  assert.equal(rediscovered.archiveKind,'closed-opportunity');
+  for(const key of ['archiveKind','deadline','archiveVerifiedAt','archiveSource','nextRecheckAt','firstInspectedAt']){
+   assert.equal(rediscovered[key],prior[key],key);
+  }
   assert.equal(rediscovered.httpStatus,404);
   write('lead-evidence',{results:[{url,historicalId:id,httpStatus:200,pageStatus:'html-fetched'}]});
-  assert.equal(run().httpStatus,200);
+  const rechecked=run();
+  assert.equal(rechecked.httpStatus,200);
+  assert.equal(rechecked.firstInspectedAt,prior.firstInspectedAt);
+  assert.equal(rechecked.editorialStatus,'archived');
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
 
