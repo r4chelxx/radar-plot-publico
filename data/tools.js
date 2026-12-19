@@ -1909,6 +1909,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "indicator-osint-navigator",
+    "aliases": ["osint-navigator"],
     "name": "Indicator — OSINT Navigator",
     "kind": "busca e recomendação de ferramentas de investigação em fontes abertas",
     "url": "https://navigator.indicator.media/",

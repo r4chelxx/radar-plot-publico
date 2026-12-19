@@ -7,9 +7,8 @@ const base=process.env.RADAR_PUBLIC_URL||'https://r4chelxx.github.io/radar-plot-
 const approved=JSON.parse(fs.readFileSync(process.env.RADAR_APPROVED_MANIFEST||'intake/approved-publications.json','utf8')).approved||[];
 const aliasPath='intake/publication-aliases.json';
 const aliases=fs.existsSync(aliasPath)?JSON.parse(fs.readFileSync(aliasPath,'utf8')).aliases||[]:[];
-const publicTools=parsePublicArray(fs.readFileSync('data/tools.js','utf8'),'tools');
-const toolAliases=publicTools.flatMap(tool=>(tool.aliases||[]).map(id=>({id,primaryId:tool.id,category:'tools'})));
-const allAliases=[...aliases,...toolAliases];
+const resourceAliases=['tools','datasets'].flatMap(category=>parsePublicArray(fs.readFileSync('data/'+category+'.js','utf8'),category).flatMap(record=>(record.aliases||[]).map(id=>({id,primaryId:record.id,category}))));
+const allAliases=[...aliases,...resourceAliases];
 const aliasKey=(category,id)=>category+':'+id;
 const aliasById=new Map(allAliases.map(x=>[aliasKey(x.category,x.id),x]));
 const expected=approved.filter(x=>x.record?.id&&!aliasById.has(aliasKey(x.category,x.record.id))).map(x=>({id:x.record.id,category:x.category,correction:correctionValues(x),...(x.category==='opportunities'&&x.review?.renewal?{renewedDeadline:x.record.deadline}: {})}));
@@ -21,7 +20,7 @@ for(const alias of aliases){
  // when it is no longer part of the current approval manifest.
  expected.push({id:alias.primaryId,category:alias.category});
 }
-for(const alias of toolAliases)expected.push({id:alias.primaryId,category:alias.category});
+for(const alias of resourceAliases)expected.push({id:alias.primaryId,category:alias.category});
 const retries=Math.min(12,Math.max(1,Number(process.env.RADAR_DEPLOY_RETRIES||8)));
 const delay=Math.min(30000,Math.max(1000,Number(process.env.RADAR_DEPLOY_DELAY_MS||15000)));
 const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -42,7 +41,7 @@ const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
    }
    for(const alias of allAliases.filter(x=>x.category===category)){
     if(deployed.has(alias.id))missing.push('duplicate:'+alias.id);
-    if(category==='tools'&&!deployed.get(alias.primaryId)?.aliases?.includes(alias.id))missing.push('alias:'+alias.id);
+    if(['tools','datasets'].includes(category)&&!deployed.get(alias.primaryId)?.aliases?.includes(alias.id))missing.push('alias:'+alias.id);
    }
   }
   console.log(JSON.stringify({attempt:i,expected:expected.length,missing}));

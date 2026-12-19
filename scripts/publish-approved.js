@@ -57,13 +57,14 @@ const programSources=new Set((D.sources||[]).filter(x=>/oportunidad/i.test(x.cat
 const primaryCall=record=>!aggregator(record)&&safeUrl(record.rules)&&programSources.has(canonicalUrl(record.rules));
 const existingUrls=new Map();
 for(const [category,rule] of Object.entries(spec))for(const existing of D[category]||[]){const value=existing[rule.field];if(safeUrl(value))existingUrls.set(canonicalUrl(value),existing.id)}
-const toolAliases=new Map();
-const toolAlternateUrls=new Map();
-for(const tool of D.tools){
- const officialUrls=new Set([tool.url,...(tool.alternateUrls||[])].map(urlKey).filter(Boolean));
- if(!tool.aliases?.length)continue;
- for(const id of tool.aliases)toolAliases.set(id,{id,primaryId:tool.id,category:'tools',officialUrls});
- for(const url of officialUrls)toolAlternateUrls.set(url,tool.id);
+const resourceAliases=new Map();
+const resourceAlternateUrls=new Map();
+const resourceKey=(category,value)=>category+':'+value;
+for(const category of ['tools','datasets'])for(const resource of D[category]){
+ const officialUrls=new Set([resource.url,...(resource.alternateUrls||[])].map(urlKey).filter(Boolean));
+ if(!resource.aliases?.length)continue;
+ for(const id of resource.aliases)resourceAliases.set(resourceKey(category,id),{id,primaryId:resource.id,category,officialUrls});
+ for(const url of officialUrls)resourceAlternateUrls.set(resourceKey(category,url),resource.id);
 }
 const aliasPath='intake/publication-aliases.json';
 const registeredAliases=fs.existsSync(aliasPath)?JSON.parse(fs.readFileSync(aliasPath,'utf8')).aliases:[];
@@ -100,11 +101,11 @@ for(const entry of source.approved){
  if(!record.id||!/^[-a-z0-9]+$/.test(record.id))throw Error('Invalid record ID');
  if(approvedIds.has(record.id))throw Error('Duplicate approval: '+record.id);
  approvedIds.add(record.id);
- if(category==='tools'){
-  const aliases=toolAliases.get(record.id);
-  const alternateOwner=toolAlternateUrls.get(urlKey(record.url));
+ if(['tools','datasets'].includes(category)){
+  const aliases=resourceAliases.get(resourceKey(category,record.id));
+  const alternateOwner=resourceAlternateUrls.get(resourceKey(category,urlKey(record.url)));
   if(aliases){
-   if(!aliases.officialUrls.has(urlKey(record.url)))throw Error('A tool alias cannot be reused for a different URL: '+record.id);
+   if(!aliases.officialUrls.has(urlKey(record.url)))throw Error('A resource alias cannot be reused for a different URL: '+record.id);
    continue;
   }
   if(alternateOwner&&alternateOwner!==record.id)throw Error('Official URL already published under '+alternateOwner+': '+record.id);
@@ -393,5 +394,5 @@ if(corrections.size){
  prepend('data/changelog.js','changelog',[{date:today,type:'retificacao-oportunidade',title:'Retificações de fichas — '+today,items,
   detail:'Campos corrigidos a partir das fontes oficiais com o mesmo identificador.'}]);
 }
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,corrected:corrections.size,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases:[...publicationAliases,...[...toolAliases.values()].map(({id,primaryId,category})=>({id,primaryId,category}))],duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-corrections.size-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,corrected:corrections.size,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases:[...publicationAliases,...[...resourceAliases.values()].map(({id,primaryId,category})=>({id,primaryId,category}))],duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-corrections.size-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 

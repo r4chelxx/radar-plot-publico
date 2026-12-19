@@ -85,3 +85,16 @@ test('deployment verifier requires a tool alias on the served primary and scopes
   assert.match(verify(),/contains all approved/);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+test('historical dataset aliases cannot recreate records or be repurposed',()=>{
+ const root=fixture();try{
+  const dataset={id:'full-id',aliases:['old-short-id'],alternateUrls:['https://data.example/series/1'],name:'Complete series',url:'https://data.example/metadata/1'};
+  fs.writeFileSync(path.join(root,'data/datasets.js'),'window.RADAR_PARTS.datasets='+JSON.stringify([dataset])+';');
+  const entry={category:'datasets',record:{id:'old-short-id',url:dataset.alternateUrls[0]}};
+  const result=run(root,[entry]);
+  assert.equal(result.published,0);
+  assert.deepEqual(result.publicationAliases.filter(x=>x.category==='datasets'),[{id:'old-short-id',primaryId:'full-id',category:'datasets'}]);
+  assert.equal(load(root,'datasets').length,1);
+  assert.throws(()=>run(root,[{...entry,record:{...entry.record,url:'https://data.example/series/2'}}]),/cannot be reused/);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});

@@ -38,7 +38,7 @@ function reconcilePublications(day, changelog, assets, base) {
         else missing.push(id);
         continue;
       }
-      if (previouslyAnnounced.has(id)) {reannounced.push(id); continue;}
+      if ([id,...(record.aliases||[])].some(previous=>previouslyAnnounced.has(previous))) {reannounced.push(id); continue;}
       const collection = category === 'datasets' ? datasetCollection(record) : null;
       confirmed.push({id, title:record.title || record.name, origin:origins.get(id), ...(category==='tools'&&!isSoftware(record)?{referenceType:resourceType(record)}:{}), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection:collection.label,collectionKey:collection.key} : {})});
     }

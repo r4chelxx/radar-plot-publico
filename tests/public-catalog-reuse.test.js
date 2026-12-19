@@ -98,3 +98,29 @@ test('consolidated tool URLs resolve to one public record and historical aliases
  assert.deepEqual(report.consolidated,[{id:'previous',primaryId:'canonical'}]);
  assert.equal(report.automaticResources,0);
 });
+
+test('six historical education series retain their exact public destinations',()=>{
+ const fs=require('node:fs');
+ const {parsePublicArray,reconcilePublications}=require('../scripts/check-publication');
+ const datasets=parsePublicArray(fs.readFileSync('data/datasets.js','utf8'),'datasets');
+ const index=require('../scripts/public-catalog-index').loadCatalogIndex();
+ const codes={
+  'auto-ec4fb6c7d60ac7c7':'5.1.2_GEO.TOTA.AID.UNICEF',
+  'auto-c8edffb844e0c9ee':'5.1.6_MOZ.TOTA.AID.DEU',
+  'auto-e14c628b4d6e9e57':'5.1.5_MWI.TOTA.AID.GPE',
+  'auto-edbf5f189707fffb':'5.1.6_BFA.TOTA.AID.NLD',
+  'auto-2b830c2aa8a798c5':'5.1.6_GIN.TOTA.AID.ADPP.KFW',
+  'auto-9ab76409e70984d0':'5.1.4_GHA.TOTA.AID.UNICEF'
+ };
+ for(const [id,code] of Object.entries(codes)){
+  const record=datasets.find(x=>x.aliases?.includes(id));
+  assert.ok(record);assert.equal(record.id.startsWith(id.slice(5)),true);
+  assert.ok(record.api.includes('/indicator/'+code+'?source=34'));
+  assert.equal(findCatalogMatch(index,{url:'https://data.worldbank.org/indicator/'+code}).record.id,record.id);
+  assert.equal(datasets.some(x=>x.id===id),false);
+ }
+ const day='2026-12-12';
+ const changes=[{date:day,type:'dados',items:Object.keys(codes).map(id=>({id}))}];
+ const result=reconcilePublications(day,changes,{opportunities:[],tools:[],datasets},'https://example.org/').datasets;
+ assert.equal(result.consolidated.length,6);assert.equal(result.missing.length,0);assert.equal(result.distinctResources,0);
+});

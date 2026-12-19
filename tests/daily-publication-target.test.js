@@ -111,3 +111,17 @@ test('the daily monitor reports per-category shortfalls without treating manual 
  });
  assert.deepEqual(summarizeDelivery(null,'unavailable'),{status:'unavailable',counts:null,deficits:null});
 });
+
+test('a canonical ID replacing a historically announced alias is not a new resource',()=>{
+ const before={opportunities:[{id:'old-call'}],tools:[{id:'old-tool'}],datasets:[{id:'old-data'}]};
+ const after={opportunities:[{id:'new-call',aliases:['old-call']},{id:'genuine'}],tools:[{id:'new-tool',aliases:['old-tool']}],datasets:[{id:'new-data',aliases:['old-data']}]};
+ assert.deepEqual(addedCounts(before,after),{opportunities:1,tools:0,datasets:0});
+ const {reconcilePublications}=require('../scripts/check-publication');
+ const changes=[
+  {date:'2026-12-18',type:'ferramentas',items:[{id:'old-tool'}]},
+  {date:'2026-12-19',type:'ferramentas',origin:'automatica',items:[{id:'new-tool'}]}
+ ];
+ const report=reconcilePublications('2026-12-19',changes,after,'https://example.org/').tools;
+ assert.equal(report.automaticResources,0);
+ assert.deepEqual(report.reannounced,['new-tool']);
+});
