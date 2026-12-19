@@ -8,11 +8,11 @@ const {inspectionUrl}=require('./lead-identity');
 const {classifyLead}=require('./lead-category');
 const {selectBacklog}=require('./select-historical-backlog');
 const {auditCapacity}=require('./audit-capacity');
-const {inspectionHealth}=require('./inspection-health');
+const {inspectionHealth,inspectionBreakdown}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
-const {officialDatasetEvidence}=require('./official-dataset-evidence');
+const {officialDatasetEvidence,datasetEvidenceFields}=require('./official-dataset-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
 const configuredResolverLimit=Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT??30);
@@ -117,12 +117,7 @@ async function inspect(lead,options={}){
   const dataset=lead.category==='datasets'?await officialDatasetEvidence(finalUrl,fetcher,controller.signal):null;
   if(dataset){
    return {...lead,pageStatus:'html-fetched',httpStatus:response.status,contentType,finalUrl,
-    checkedAt:new Date().toISOString(),pageTitle:dataset.name,pageDescription:dataset.description,
-    evidenceText:[dataset.name,dataset.description,'Responsável: '+dataset.publisher.name+'.',
-     'Metadados oficiais: '+dataset.catalogMetadataUrl].join(' '),
-    structuredEvidence:{title:dataset.name,description:dataset.description,organization:dataset.publisher.name},
-    structuredData:[dataset],tabularData:[],
-    resourceLinks:dataset.distribution.map(file=>({url:file.contentUrl,label:file.encodingFormat})),
+    checkedAt:new Date().toISOString(),...datasetEvidenceFields(dataset),
     editoriallyVerified:false};
   }
   const structuredMetadata=extractStructuredMetadata(html,response.url||lead.url);
@@ -193,11 +188,10 @@ async function main(){
  const capacity=previous?auditCapacity(previous.leads):{limit,pressure:null,policy:'no-history'};
  const effectiveLimit=Math.min(limit,capacity.limit);
  const retryPath='intake/review-retry-index.json';
- const retryIndex=fs.existsSync(retryPath)?require('./review-retry-index').validate(JSON.parse(fs.readFileSync(retryPath,'utf8'))):{items:[]};
- const retryIds=new Set(retryIndex.items.map(x=>x.id));
- const retryCategories=new Map(retryIndex.items.map(x=>[x.id,x.category]));
- const matchedRetryIds=new Set(Object.keys(previous?.leads||{}).filter(id=>retryIds.has(id)));
- for(const item of input.leads||[]){try{const id=require('./lead-identity').identity(item.url).id;if(retryIds.has(id))matchedRetryIds.add(id)}catch{}}
+ const {validate,resolveRetryPointers}=require('./review-retry-index');
+ const retryIndex=fs.existsSync(retryPath)?validate(JSON.parse(fs.readFileSync(retryPath,'utf8'))):{items:[]};
+ const retries=resolveRetryPointers(retryIndex,previous?.leads,input.leads||[]);
+ const retryIds=retries.ids,retryCategories=retries.categoriesById;
  const catalogIndex=loadCatalogIndex();
  const backlog=selectBacklog(previous,input.leads||[],effectiveLimit,new Date(),{retryIds,retryCategories,googleNewsResolveLimit,knownCatalog:item=>existingRecord(item,catalogIndex)});
  const selected=backlog.selected;
@@ -222,7 +216,7 @@ async function main(){
  const catalogRediscoveries=statusCounts['catalog-match']||0;
  const health=inspectionHealth(statusCounts,results.length-catalogRediscoveries);
  const htmlFetched=health.htmlFetched;
- const out={statusCounts,httpStatusCounts,catalogRediscoveries,degraded:health.degraded,inspectionHealth:health,generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,alreadyInCatalog:backlog.alreadyInCatalog,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,explorationSelected:backlog.explorationSelected,explorationPool:backlog.explorationPool,explorationRotatedRechecks:backlog.explorationRotatedRechecks,explorationNavigationExcluded:backlog.explorationNavigationExcluded,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:matchedRetryIds.size,retryUnmatched:retryIds.size-matchedRetryIds.size,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},results};
+ const out={statusCounts,httpStatusCounts,catalogRediscoveries,degraded:health.degraded,inspectionHealth:health,inspectionByCategory:inspectionBreakdown(results),generatedAt:new Date().toISOString(),policy:'Unverified evidence only. Date mentions are NOT deadlines.',eligibleForPublication:0,eligibleCandidates:backlog.eligibleReady,inspected:results.length,archivedRechecks:results.filter(x=>x.archivedRecheck).length,capacity:{configured:limit,effective:effectiveLimit,pressure:capacity.pressure,policy:capacity.policy},selection:{historyLoaded:previous!==null,backlogTotal:backlog.total,alreadyInCatalog:backlog.alreadyInCatalog,ready:backlog.ready,waiting:backlog.waiting,eligibleReady:backlog.eligibleReady,deferredWrappers:backlog.deferredWrappers,excluded:backlog.excluded,explorationSelected:backlog.explorationSelected,explorationPool:backlog.explorationPool,explorationRotatedRechecks:backlog.explorationRotatedRechecks,explorationNavigationExcluded:backlog.explorationNavigationExcluded,noDueItems:backlog.eligibleReady===0,retryIndexCount:retryIds.size,retryMatched:retries.counts.exact+retries.counts.related,retryUnmatched:retries.counts.unmatched+retries.counts.ambiguous,retryOutcomes:retries.counts,retrySelected:selected.filter(item=>retryIds.has(item.id)).length,priorities:selected.reduce((a,x)=>{const group=x.origin==='new'?'new':x.editorialStatus==='archived'?'archivedRecheck':Number.isFinite(Date.parse(x.lastInspectedAt||''))?'dueRecheck':'historicalFirstInspection';a[group]=(a[group]||0)+1;return a;},{})},retryWaiting:retries.waiting,results};
  fs.writeFileSync('intake/lead-evidence.json',JSON.stringify(out,null,2)+'\n');
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`### Fila de retomada\n- Índices: ${retryIds.size}\n- Encontrados no histórico ou na fila: ${matchedRetryIds.size}\n- Sem correspondência: ${retryIds.size-matchedRetryIds.size}\n- Selecionados para nova inspeção: ${out.selection.retrySelected}\n`);
  const resolutions=results.filter(x=>x.sourceResolution?.primaryUrl);

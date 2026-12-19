@@ -99,3 +99,15 @@ test('published guides and documentation remain visible without satisfying the s
  assert.equal(tools.confirmed.find(item=>item.id==='guide').referenceType,'guide');
  assert.equal(addedCounts({tools:[]},assets).tools,1);
 });
+
+test('the daily monitor reports per-category shortfalls without treating manual work or pause as an outage',()=>{
+ const {summarizeDelivery}=require('../scripts/check-publication');
+ const categories={opportunities:{automaticResources:2},tools:{automaticResources:1},datasets:{automaticResources:0}};
+ assert.deepEqual(summarizeDelivery(categories,'confirmed'),{
+  status:'shortfall',counts:{opportunities:2,tools:1,datasets:0},deficits:{opportunities:0,tools:1,datasets:2}
+ });
+ assert.deepEqual(summarizeDelivery(categories,'confirmed',true),{
+  status:'paused',counts:{opportunities:2,tools:1,datasets:0},deficits:null
+ });
+ assert.deepEqual(summarizeDelivery(null,'unavailable'),{status:'unavailable',counts:null,deficits:null});
+});

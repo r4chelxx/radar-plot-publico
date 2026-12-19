@@ -59,7 +59,8 @@ jobs:
         if: github.event_name != 'push' || steps.pages.outputs.superseded != 'true'
         env:
           RADAR_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
-          FAIL_ON_EDITORIAL_STALE: ${{ github.event_name == 'schedule' && 'true' || 'false' }}
+          RADAR_PRODUCTION_PAUSED: ${{ vars.RADAR_RESUME_PRODUCTION != 'true' && 'true' || 'false' }}
+          FAIL_ON_EDITORIAL_STALE: ${{ github.event_name == 'schedule' && vars.RADAR_RESUME_PRODUCTION == 'true' && 'true' || 'false' }}
         run: node scripts/check-publication.js
       - name: Create or update a single failure issue
         if: failure()

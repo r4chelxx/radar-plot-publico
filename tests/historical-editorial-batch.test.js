@@ -31,3 +31,32 @@ test('opportunities precede tools when inspection rotation is otherwise equal',(
   assert.equal(result.candidates[0].category,'opportunities');
  }finally{fs.rmSync(dir,{recursive:true,force:true})}
 });
+
+test('mixed review reserves urgent and nearly ready records and segregates exploration',()=>{
+ const {buildHistoricalBatch}=require('../scripts/build-historical-review-batch');
+ const now=new Date('2026-12-19T12:00:00Z');
+ const as=(id,category,details={})=>({url:'https://example.org/'+id,title:id,category,
+  firstSeen:'2026-10-01',classification:'needs-editorial-review',editorialStatus:'unverified',...details});
+ const state={leads:{
+  urgent:as('urgent','opportunities',{lastEditorialQueuedAt:'2026-12-19T11:00:00Z'}),
+  ready:as('ready','datasets'), tool:as('tool','tools'),
+  closed:as('closed','opportunities'),unknown:as('unknown','uncategorized'),
+  approved:as('approved','opportunities',{editorialStatus:'approved'})
+ }};
+ const evidence={results:[
+  {historicalId:'urgent',pageStatus:'html-fetched',structuredEvidence:{deadline:'2026-12-21'}},
+  {historicalId:'closed',pageStatus:'html-fetched',structuredEvidence:{deadline:'2026-12-01'}},
+  {historicalId:'ready',pageStatus:'html-fetched'}
+ ]};
+ const review={candidates:[{id:'ready',missing:['duplicateReviewed']}]};
+ const batch=buildHistoricalBatch(state,review,evidence,10,now);
+ assert.deepEqual(batch.candidates.map(r=>[r.id,r.stage]),[
+  ['urgent','urgent'],['ready','nearly-complete'],['tool','verify-source'],['closed','verify-archive']
+ ]);
+ assert.equal(batch.counts.batchSize,batch.candidates.length);
+ assert.equal(batch.counts.explorationSize,1);
+ assert.equal(batch.exploration[0].id,'unknown');
+ assert.equal(state.leads.urgent.editorialQueueCount,1);
+ assert.equal(state.leads.approved.editorialStatus,'approved');
+ assert.equal(state.leads.unknown.lastEditorialQueuedAt,undefined);
+});

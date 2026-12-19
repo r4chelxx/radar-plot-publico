@@ -1,6 +1,6 @@
 'use strict';
 const fs = require('node:fs');
-const {bahiaDate} = require('./check-daily-publication-target');
+const {bahiaDate,publicationDeficits} = require('./check-daily-publication-target');
 const {datasetCollection} = require('../data/dataset-collections');
 const {isSoftware,resourceType,labels} = require('../data/tool-resource-types');
 
@@ -66,6 +66,14 @@ async function readDeployed(base, day, request = fetch) {
     latestChangelogDate:assets.changelog.map(row => row.date).filter(Boolean).sort().at(-1), sources, paths};
 }
 
+function summarizeDelivery(categories, status, paused=false, minimum=2) {
+  if (status !== 'confirmed') return { status:'unavailable', counts:null, deficits:null };
+  const counts=Object.fromEntries(Object.keys(catalogs).map(category=>[category,categories[category]?.automaticResources||0]));
+  if (paused) return { status:'paused', counts, deficits:null };
+  const deficits=publicationDeficits(counts,minimum);
+  return { status:Object.values(deficits).some(x=>x>0)?'shortfall':'met', counts, deficits };
+}
+
 async function main() {
   const day = process.env.RADAR_BAHIA_DATE || bahiaDate();
   let report;
@@ -74,11 +82,12 @@ async function main() {
     const {sources, paths, ...live} = await readDeployed(process.env.RADAR_URL, day);
     const differences = Object.entries(paths).filter(([key, path]) => sources[key] !== fs.readFileSync(path, 'utf8')).map(([, path]) => path);
     report = {...live, status:differences.length || Object.values(live.categories).some(category => category.missing.length) ? 'inconsistent' : 'confirmed', differences};
+    report.delivery=summarizeDelivery(live.categories,report.status,process.env.RADAR_PRODUCTION_PAUSED==='true');
     const age = (Date.parse(day) - Date.parse(live.latestChangelogDate)) / 86400000;
     if (differences.length || report.status === 'inconsistent') process.exitCode = 1;
     if (age > 1 && process.env.FAIL_ON_EDITORIAL_STALE === 'true') process.exitCode = 2;
   } catch (error) {
-    report = {date:day, status:'unavailable', reason:error.message};
+    report = {date:day, status:'unavailable', reason:error.message, delivery:summarizeDelivery(null,'unavailable')};
     process.exitCode = 1;
   }
   console.log(JSON.stringify(report));
@@ -93,10 +102,17 @@ async function main() {
       if (data.reannounced.length) rows.push('- Fichas já anunciadas antes: ' + data.reannounced.length);
       if (data.missing.length) rows.push('- IDs no changelog ausentes no catálogo: ' + data.missing.join(', '));
     }
+    if (report.delivery?.status==='paused') rows.push('Meta automática suspensa durante as correções.');
+    if (report.delivery?.deficits) {
+      rows.push('### Meta automática cumulativa');
+      for (const [category, missing] of Object.entries(report.delivery.deficits)) {
+        rows.push('- ' + category + ' · ' + report.delivery.counts[category] + ' confirmada(s), faltam ' + missing);
+      }
+    }
     if (report.differences.length) rows.push('Arquivos servidos diferem do checkout: ' + report.differences.join(', '));
   }
   fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, rows.join('\n') + '\n');
 }
 
 if (require.main === module) main();
-module.exports = {readDeployed, reconcilePublications, parsePublicArray};
+module.exports = {readDeployed, reconcilePublications, parsePublicArray, summarizeDelivery};
