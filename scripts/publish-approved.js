@@ -61,8 +61,9 @@ const toolAliases=new Map();
 const toolAlternateUrls=new Map();
 for(const tool of D.tools){
  const officialUrls=new Set([tool.url,...(tool.alternateUrls||[])].map(urlKey).filter(Boolean));
- for(const id of tool.aliases||[])toolAliases.set(id,officialUrls);
- for(const url of tool.alternateUrls||[])toolAlternateUrls.set(urlKey(url),tool.id);
+ if(!tool.aliases?.length)continue;
+ for(const id of tool.aliases)toolAliases.set(id,{id,primaryId:tool.id,category:'tools',officialUrls});
+ for(const url of officialUrls)toolAlternateUrls.set(url,tool.id);
 }
 const aliasPath='intake/publication-aliases.json';
 const registeredAliases=fs.existsSync(aliasPath)?JSON.parse(fs.readFileSync(aliasPath,'utf8')).aliases:[];
@@ -103,7 +104,7 @@ for(const entry of source.approved){
   const aliases=toolAliases.get(record.id);
   const alternateOwner=toolAlternateUrls.get(urlKey(record.url));
   if(aliases){
-   if(!aliases.has(urlKey(record.url)))throw Error('A tool alias cannot be reused for a different URL: '+record.id);
+   if(!aliases.officialUrls.has(urlKey(record.url)))throw Error('A tool alias cannot be reused for a different URL: '+record.id);
    continue;
   }
   if(alternateOwner&&alternateOwner!==record.id)throw Error('Official URL already published under '+alternateOwner+': '+record.id);
@@ -392,5 +393,5 @@ if(corrections.size){
  prepend('data/changelog.js','changelog',[{date:today,type:'retificacao-oportunidade',title:'Retificações de fichas — '+today,items,
   detail:'Campos corrigidos a partir das fontes oficiais com o mesmo identificador.'}]);
 }
-console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,corrected:corrections.size,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases,duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-corrections.size-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
+console.log(JSON.stringify({date:today,approved:source.approved.length,published:log.length,corrected:corrections.size,renewed:renewals.length,rejected,familyCovered:familyCovered.length,familyCoveredIds:familyCovered,archived,publicationAliases:[...publicationAliases,...[...toolAliases.values()].map(({id,primaryId,category})=>({id,primaryId,category}))],duplicateAliasesRemoved:removedAliases,alreadyPresent:source.approved.length-log.length-renewals.length-corrections.size-familyCovered.length,byCategory:Object.fromEntries(Object.entries(insertions).map(([k,v])=>[k,v.length]))}));
 
