@@ -270,7 +270,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const formats=[data.encodingFormat,...distributions.filter(item=>item.url).flatMap(item=>item.format)]
     .flat().filter(value=>typeof value==='string'&&datasetFormatPattern.test(value));
    const spatial=[].concat(data.spatialCoverage||[]).map(x=>typeof x==='string'?x:x?.name||x?.description||'').filter(Boolean).join('; ');
-   record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=explicitOrganization(text)||verifiedMetadataOrganization||org||knownOrganizationForUrl(url);
+   record.name=pageTitle.replace(/\s*[|—–-]\s*Portal Dados Abertos CVM$/i,'').trim();record.org=(data.catalogMetadataUrl?publisherName(data):null)||explicitOrganization(text)||verifiedMetadataOrganization||org||knownOrganizationForUrl(url);
    // An institutional suffix is attributable only when structured organization
    // identity points to this official site's own section, not a discovery feed.
    if(!record.org&&organization.url){
@@ -283,7 +283,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    if(record.org)for(const separator of [' — ',' – ',' | ',' - '])if(record.name.endsWith(separator+record.org))record.name=record.name.slice(0,-(separator+record.org).length).trim();
    // Administrative scale does not identify a country, state or city.
    record.territoryTier='Outros';
-   record.kind=/catalog|catálogo/i.test(pageTitle+' '+text)?'catalog':/portal/i.test(pageTitle+' '+text)?'portal':/system/i.test(pageTitle+' '+text)?'system':'dataset';
+   record.kind=data.catalogMetadataUrl?'dataset':/catalog|catálogo/i.test(pageTitle+' '+text)?'catalog':/portal/i.test(pageTitle+' '+text)?'portal':/system/i.test(pageTitle+' '+text)?'system':'dataset';
    record.themes=['Dados abertos'];
    const hasStructuredDataset=Boolean(data.name||data.description||data.distribution);
    const scopedText=hasStructuredDataset?clean(data.description||audit.pageDescription):text;
@@ -295,7 +295,7 @@ function buildDrafts(queue,review,generatedAt=new Date().toISOString()){
    const fileFormat=/\.(csv|tsv|json|geojson|xml|parquet|zip|xlsx?|gpkg|geotiff|tiff?|vrt)(?:$|[?#])/i;
    const linkedFormats=[...new Set((audit.resourceLinks||[]).map(x=>String(x.url||'').match(fileFormat)?.[1]?.toUpperCase()).filter(Boolean))];
    const textFormats=[...new Set((text.match(/\b(?:csv|tsv|json|xml|parquet|shapefile|geojson|zip|xlsx?|gpkg|geotiff|tiff?|vrt)\b/gi)||[]).map(x=>x.toUpperCase()))];
-   record.format=clean(formats.join(', '))||linkedFormats.join(', ')||textFormats.join(', ')||(/\bapi\b/i.test(text)?'API':null);
+   record.format=clean([...new Set(formats)].join(', '))||linkedFormats.join(', ')||textFormats.join(', ')||(/\bapi\b/i.test(text)?'API':null);
    record.period=clean(data.temporalCoverage)||sentence(scopedText,/\b20\d{2}\b.{0,30}\b20\d{2}\b/i)||unknown;
    record.granularity=sentence(scopedText,/(?:record-level|individual records|row-level|granular|microdata|microdados|nível de registro|spatial resolution|depth intervals)/i)||unknown;
    record.geoUnit=clean(spatial)||(!data.coverageSample&&sentence(scopedText,/\b(?:municipality|municipalities|city|cities|county|counties|province|provinces|countries|munic[ií]pios?|estados?|pa[ií]ses)\b/i))||unknown;

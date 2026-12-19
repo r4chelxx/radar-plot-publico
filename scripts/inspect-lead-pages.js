@@ -12,6 +12,7 @@ const {inspectionHealth}=require('./inspection-health');
 const {extractStructuredMetadata,metadataForLink}=require('./structured-lead-metadata');
 const {extractEvidence,enrichAtlasEvidence,readBoundedEvidence,retryAfterAt}=require('./editorial-page-evidence');
 const {worldBankIndicatorCode,enrichWorldBankIndicator}=require('./world-bank-indicator-evidence');
+const {officialDatasetEvidence}=require('./official-dataset-evidence');
 const {resolveGoogleNewsLinkFromPage,GOOGLE_NEWS_COOKIE,articleIdFromGoogleNewsUrl}=require('./google-news-link');
 const limit=Math.min(600,Math.max(1,Number(process.env.LEAD_PAGE_LIMIT||600)));
 const configuredResolverLimit=Number(process.env.LEAD_GOOGLE_NEWS_RESOLVE_LIMIT??30);
@@ -113,6 +114,17 @@ async function inspect(lead,options={}){
   return {...lead,pageStatus:response.ok?'non-html':'http-error',httpStatus:response.status,finalUrl:response.url||lead.url,retryAfterAt:retryAfterAt(response),editoriallyVerified:false};
  }
   const html=await readBoundedEvidence(response);
+  const dataset=lead.category==='datasets'?await officialDatasetEvidence(finalUrl,fetcher,controller.signal):null;
+  if(dataset){
+   return {...lead,pageStatus:'html-fetched',httpStatus:response.status,contentType,finalUrl,
+    checkedAt:new Date().toISOString(),pageTitle:dataset.name,pageDescription:dataset.description,
+    evidenceText:[dataset.name,dataset.description,'Responsável: '+dataset.publisher.name+'.',
+     'Metadados oficiais: '+dataset.catalogMetadataUrl].join(' '),
+    structuredEvidence:{title:dataset.name,description:dataset.description,organization:dataset.publisher.name},
+    structuredData:[dataset],tabularData:[],
+    resourceLinks:dataset.distribution.map(file=>({url:file.contentUrl,label:file.encodingFormat})),
+    editoriallyVerified:false};
+  }
   const structuredMetadata=extractStructuredMetadata(html,response.url||lead.url);
   const pageEvidence=extractEvidence(html,response.url||lead.url);
   const metadata=metadataForLink(structuredMetadata,response.url||lead.url,lead.category)||metadataForLink(structuredMetadata,lead.url,lead.category)||null;
