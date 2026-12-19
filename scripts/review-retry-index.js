@@ -15,9 +15,71 @@ function retryKind(reason){
  return null;
 }
 
+const terminal=new Set(['published','duplicate','rejected','archived']);
+function candidateHash(url){
+ try{return identity(url).id;}catch{return null;}
+}
+
+function resolveRetryPointers(index,history={},current=[]){
+ const candidates=new Map();
+ for(const [id,lead] of Object.entries(history))candidates.set(id,lead);
+ for(const lead of current){
+  const id=candidateHash(lead.url);
+  if(!id)continue;
+  const old=candidates.get(id);
+  candidates.set(id,{...lead,...old,sourceResolution:old?.sourceResolution||lead.sourceResolution});
+ }
+ const aliases=new Map();
+ for(const [id,lead] of candidates){
+  const resolutions=[lead.sourceResolution,lead.audit?.sourceResolution].filter(Boolean);
+  const sources=[lead.url,lead.discoveryUrl,lead.audit?.finalUrl,...resolutions.flatMap(r=>[r.primaryUrl,r.primaryFinalUrl])];
+  for(const source of sources){
+   const hash=candidateHash(source);
+   if(!hash||hash===id)continue;
+   if(!aliases.has(hash))aliases.set(hash,new Set());
+   aliases.get(hash).add(id);
+  }
+ }
+ const ids=new Set(),categoriesById=new Map();
+ const counts={exact:0,related:0,terminal:0,ambiguous:0,unmatched:0};
+ const waiting=[],byCandidate=new Map();
+ for(const item of index.items||[]){
+  const matches=candidates.has(item.id)?[item.id]:[...(aliases.get(item.id)||[])];
+  const compatible=matches.filter(id=>{
+   const category=candidates.get(id).category;
+   return !categories.has(category)||category===item.category;
+  });
+  if(compatible.length!==1){
+   const reason=matches.length?'ambiguous':'unmatched';
+   counts[reason]++;
+   waiting.push({id:item.id,reason});
+   continue;
+  }
+  const [id]=compatible;
+  const candidate=candidates.get(id);
+  if(terminal.has(candidate.editorialStatus||candidate.status)){
+   counts.terminal++;continue;
+  }
+  const pointers=byCandidate.get(id)||[];
+  pointers.push(item);
+  byCandidate.set(id,pointers);
+ }
+ for(const [id,items] of byCandidate){
+  const desired=new Set(items.map(item=>item.category));
+  if(desired.size>1){
+   counts.ambiguous+=items.length;
+   waiting.push(...items.map(item=>({id:item.id,reason:'ambiguous'})));
+   continue;
+  }
+  for(const item of items)counts[id===item.id?'exact':'related']++;
+  ids.add(id);
+  categoriesById.set(id,items[0].category);
+ }
+ return {ids,categoriesById,counts,waiting};
+}
+
 function collect(retained,previous={schemaVersion:1,items:[]},now=new Date(),queue=[]){
  if(previous.schemaVersion!==1||!Array.isArray(previous.items))throw Error('Invalid retry index');
- const terminal=new Set(['published','duplicate','rejected','archived']);
  const resolved=new Set(queue.filter(item=>terminal.has(item.status)).map(item=>item.id));
  const items=new Map(previous.items.filter(x=>!resolved.has(x.id)).map(x=>[x.id,x]));
  const removedResolved=previous.items.length-items.size;
@@ -27,7 +89,7 @@ function collect(retained,previous={schemaVersion:1,items:[]},now=new Date(),que
   const entry=row.entry||{},r=entry.record||{},category=entry.category;
   if(!categories.has(category)){unmatched++;continue;}
   let found=false;
-  for(const value of [entry.source?.discoveryUrl,entry.review?.discoveryUrl,r.discoveryUrl,r.url,r.rules,r.apply,entry.officialUrl,entry.review?.officialUrl]){
+  for(const value of [entry.source?.discoveryUrl,entry.source?.url,entry.source?.finalUrl,entry.review?.discoveryUrl,r.discoveryUrl,r.url,r.rules,r.apply,entry.officialUrl,entry.review?.officialUrl]){
    if(!value)continue;
    try{const {id}=identity(value),old=items.get(id);if(resolved.has(id))continue;items.set(id,{id,category,firstSeen:old?.firstSeen||now.toISOString(),lastSeen:now.toISOString(),kinds:[...new Set([...(old?.kinds||[]),kind])].sort()});found=true}catch{}
   }
@@ -44,4 +106,4 @@ if(require.main===module){
  const result=collect(rows,validate(current),new Date(),queue);validate(result.index);fs.writeFileSync(out,JSON.stringify(result.index,null,2)+'\n');
  console.log(JSON.stringify({total:result.index.items.length,matched:result.matched,unmatched:result.unmatched,removedResolved:result.removedResolved}));
 }
-module.exports={collect,validate,retryKind};
+module.exports={collect,validate,retryKind,resolveRetryPointers};

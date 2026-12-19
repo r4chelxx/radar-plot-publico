@@ -342,7 +342,8 @@ jobs:
           title="Radar editorial: $day"
           issue=$(gh issue list --state open --search "$title in:title" --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -n 1)
           batch_size=$(node -p "require('./intake/historical-editorial-batch.json').counts.batchSize")
-          report="Lote histórico de ${batch_size} candidatos e evidências (historical-editorial-batch.json/.md): https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Revisar fontes oficiais, prazos, elegibilidade e duplicidades. Registrar decisões no manifesto; não publicar pistas não verificadas."
+          exploration_size=$(node -p "require('./intake/historical-editorial-batch.json').counts.explorationSize")
+          report="Lote histórico com ${batch_size} fichas para revisão e ${exploration_size} pistas para triagem exploratória (historical-editorial-batch.json/.md): https://github.com/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}. Revisar fontes oficiais, prazos, elegibilidade e duplicidades. Registrar decisões no manifesto; não publicar pistas não verificadas."
           if [ -n "$issue" ]; then
             gh issue comment "$issue" --body "$report"
           else

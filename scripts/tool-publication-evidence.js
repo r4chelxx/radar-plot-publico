@@ -6,6 +6,8 @@ const editorialPath = /\/(?:press-releases?|articles?|blog|posts?)(?:\/|$)/i;
 const editorialReportRoute = /\/digital-news-report\/20\d{2}(?:\/|$)/i;
 const articleStructuredData = /["']@type["']\s*:\s*["'](?:NewsArticle|Article|BlogPosting|Report|ScholarlyArticle)["']/i;
 const editorialReportHeadline = /\b(?:news|research) report\s+20\d{2}\b/i;
+const outletProfilePath = /^\/(?:about(?:-us)?|how-we-work|sobre|quem-somos)?\/?$/i;
+const outletIdentity = /\b(?:investigative nonprofit newsroom|nonprofit investigative newsroom|pioneering collaborative journalism|we (?:work|partner) with (?:leading )?media to (?:deliver|produce)\b[^.!?]{0,110}\b(?:public interest journalism|investigative (?:journalism|reporting)))\b|\b(?:somos uma reda[cç][aã]o (?:de jornalismo )?investigativ[ao]|site de jornalismo investigativo)\b/i;
 const editorialStoryData = /globalContent\s*=\s*\{[\s\S]{0,1400}?["']type["']\s*:\s*["']story["'][\s\S]{0,300}?["']subtype["']\s*:\s*["']news["']/i;
 
 function isEditorialPage(record, proof = {}) {
@@ -19,6 +21,8 @@ function isEditorialPage(record, proof = {}) {
     if (/^(?:email\.)?datawrapper\.de$/i.test(parsed.hostname) && /^\/r\/[^/]+\//.test(path)) return true;
     if (/^(?:www\.)?cyberscoop\.com$/i.test(parsed.hostname) && /^\/[^/]+\/?$/.test(path)) return true;
     const bookEvidence = [record?.name, record?.desc, proof?.evidence].join(' ');
+    const affiliation = [record?.kind, String(record?.desc || '').slice(0, 500)].join(' ');
+    if (outletProfilePath.test(path) && outletIdentity.test(affiliation)) return true;
     if (/\/(?:book|books)\/?$/i.test(path) && /\b(?:this book|book introduces|preface|chapters|table of contents)\b/i.test(bookEvidence)) return true;
     if (editorialPath.test(decodeURIComponent(parsed.pathname)) || editorialReportRoute.test(decodeURIComponent(parsed.pathname))) return true;
   } catch {}

@@ -10,9 +10,15 @@ test('discovery operations detect partial feed outage without discarding candida
   write('public-funding-health.json',{health:[{source:'Grants for Journalists',status:'fallback',items:2,coverageStatus:'partial'},{source:'GFMD funding',status:'ok',items:0,coverageStatus:'no-relevant-static-links'}]});
   write('opportunity-web-health.json',{health:[{query:'journalism grants',status:'ok',items:8},{query:'fellowships',status:'error',items:0,reason:'HTTP 429'}]});
   write('discovery-quality.json',{counts:{total:22,catalogMatches:2,needsReview:20},summary:{highPriority:5,normalPriority:15}});
+  write('lead-evidence.json',{inspectionHealth:{status:'unavailable',htmlFetched:0},
+   results:[{pageStatus:'http-error',category:'datasets'}]});
   cp.execFileSync(process.execPath,[path.resolve('scripts/report-discovery-operations.js')],{cwd:root});
   const report=JSON.parse(fs.readFileSync(path.join(root,'intake/discovery-operations.json')));
   assert.equal(report.overallStatus,'degraded');
+  assert.equal(report.stages.inspection,'unavailable');
+  assert.equal(report.stages.publication,'outside-discovery');
+  assert.equal(report.inspectionByCategory.datasets.status,'unavailable');
+  assert(report.warnings.some(x=>x.includes('datasets: 0/1')));
   assert.equal(report.sourceLimitations.gmailConfigured,false);
   assert.equal(report.sourceLimitations.linkedinVerifiedFullCoverage,false);
   assert.equal(report.sourceLimitations.publicationConfirmed,false);

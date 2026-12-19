@@ -11,7 +11,7 @@ function assertInspectionCoverage(report){
 if(require.main===module){
  const report=JSON.parse(fs.readFileSync(process.argv[2]||'intake/lead-evidence.json','utf8'));
  const coverage=assertInspectionCoverage(report);
- if(['unavailable','degraded'].includes(coverage.status))console.log('::warning::Technical coverage '+coverage.status+': '+coverage.htmlFetched+'/'+coverage.inspected+' usable HTML responses. Preserving partial evidence for retry.');
+ if(['unavailable','degraded'].includes(coverage.status))console.log('::warning::Technical coverage '+coverage.status+': '+coverage.htmlFetched+'/'+Math.max(0,coverage.inspected-(Number(report.catalogRediscoveries)||0))+' usable HTML responses. Preserving partial evidence for retry.');
  console.log(JSON.stringify(coverage));
 }
 module.exports={assertInspectionCoverage};

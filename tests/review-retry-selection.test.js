@@ -56,3 +56,28 @@ test('small batches reserve a slot for due retries instead of repeatedly selecti
  const result=selectBacklog({leads:{[other.id]:other,[retry.id]:retry}},[],1,now,{retryIds:new Set([retry.id])});
  assert.equal(result.selected[0].id,retry.id);
 });
+
+test('retained source hashes map to one discovery lead and preserve terminal or ambiguous outcomes',()=>{
+ const {resolveRetryPointers}=require('../scripts/review-retry-index');
+ const discovery='https://example.org/discovery/grant',source='https://publisher.example/call';
+ const id=identity(discovery).id,primaryId=identity(source).id;
+ const missing=identity('https://publisher.example/unresolved').id;
+ const pointer={items:[{id:primaryId,category:'opportunities'},{id:missing,category:'opportunities'}]};
+ const row={url:discovery,category:'uncategorized',classification:'needs-editorial-review',
+  sourceResolution:{discoveryUrl:discovery,primaryUrl:source}};
+ const result=resolveRetryPointers(pointer,{[id]:row});
+ assert.deepEqual([...result.ids],[id]);
+ assert.equal(result.categoriesById.get(id),'opportunities');
+ assert.equal(result.counts.related,1);
+ assert.deepEqual(result.waiting,[{id:missing,reason:'unmatched'}]);
+ const terminal=resolveRetryPointers(pointer,{[id]:{...row,editorialStatus:'published'}});
+ assert.equal(terminal.counts.terminal,1);
+ assert.equal(terminal.ids.size,0);
+ const second=identity('https://example.org/discovery/second').id;
+ const ambiguous=resolveRetryPointers(pointer,{[id]:row,[second]:{...row,url:'https://example.org/discovery/second'}});
+ assert.equal(ambiguous.ids.size,0);
+ assert.equal(ambiguous.counts.ambiguous,1);
+ const conflicting=resolveRetryPointers({items:[...pointer.items,{id,category:'tools'}]},{[id]:row});
+ assert.equal(conflicting.ids.size,0);
+ assert.equal(conflicting.counts.ambiguous,2);
+});

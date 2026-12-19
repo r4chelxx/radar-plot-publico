@@ -8,7 +8,7 @@ const os = require('node:os');
 const path = require('node:path');
 const vm = require('node:vm');
 
-test('a verified draft reaches the public catalog while a failed source stays in review', () => {
+test('two verified drafts reach the public catalog while a failed source stays in review', () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'radar-publication-pipeline-'));
   const scripts = path.resolve(__dirname, '../scripts');
   const writeJson = (file, value) =>
@@ -57,7 +57,8 @@ test('a verified draft reaches the public catalog while a failed source stays in
     };
     const candidates = [
       candidate('bolsa-reportagem', 'Bolsa Exemplo de Reportagem Investigativa'),
-      candidate('bolsa-documentario', 'Bolsa Exemplo de Documentário')
+      candidate('bolsa-documentario', 'Bolsa Exemplo de Documentário'),
+      candidate('bolsa-investigacao', 'Bolsa Exemplo de Investigação Ambiental')
     ];
     const reviews = candidates.map(({ id, category }) => ({
       id, category, publicationReady: false,
@@ -71,7 +72,7 @@ test('a verified draft reaches the public catalog while a failed source stays in
     writeJson(persisted, { schemaVersion: 1, approved: [] });
     run('build-editorial-record-drafts.js', ['queue.json', 'evidence.json', 'drafts.json']);
     assert.equal(run('build-automated-publications.js',
-      ['drafts.json', persisted, combined]).automaticallyApproved, 2);
+      ['drafts.json', persisted, combined]).automaticallyApproved, 3);
     run('translate-editorial-drafts.js', [combined, '--defer-without-service']);
     const filter = run('filter-rejected-approvals.js', [combined]);
     assert.deepEqual(filter.rejected, []);
@@ -79,29 +80,29 @@ test('a verified draft reaches the public catalog while a failed source stays in
     // The publication preflight uses the real CLI with deterministic HTTP responses.
     fs.writeFileSync(path.join(root, 'http-fixture.cjs'), `
       global.fetch = async url => ({ status:
-        url === ${JSON.stringify(candidates[0].url)} ? 200 :
+        url === ${JSON.stringify(candidates[0].url)} || url === ${JSON.stringify(candidates[2].url)} ? 200 :
         url === ${JSON.stringify(candidates[1].url)} ? 503 : 404 });
     `);
     const preflight = run('check-new-editorial-links.js', [combined], 'http-fixture.cjs');
-    assert.equal(preflight.ready, 1);
+    assert.equal(preflight.ready, 2);
     assert.deepEqual(preflight.retained.map(item => item.id), ['bolsa-documentario']);
     assert.match(readJson(combined + '.review-needed.json').records[0].reason, /source-access/);
     const published = run('publish-approved.js', [combined]);
-    assert.equal(published.published, 1);
+    assert.equal(published.published, 2);
     assert.deepEqual(published.rejected, []);
 
     const catalog = readCatalog('data/public-opportunities.js').opportunities;
-    assert.deepEqual(catalog.map(item => item.id), ['bolsa-reportagem']);
+    assert.deepEqual(catalog.map(item => item.id), ['bolsa-reportagem','bolsa-investigacao']);
     assert.equal(catalog[0].scope, scope);
     assert.equal(catalog[0].deadline, deadline);
     const changelog = readCatalog('data/changelog.js').changelog;
-    assert.deepEqual(changelog.flatMap(entry => entry.items.map(item => item.id)), ['bolsa-reportagem']);
-    assert.equal(run('record-published-approvals.js', [combined]).catalogVerified, 1);
-    assert.deepEqual(readJson(persisted).approved.map(entry => entry.record.id), ['bolsa-reportagem']);
+    assert.deepEqual(changelog.flatMap(entry => entry.items.map(item => item.id)), ['bolsa-reportagem','bolsa-investigacao']);
+    assert.equal(run('record-published-approvals.js', [combined]).catalogVerified, 2);
+    assert.deepEqual(readJson(persisted).approved.map(entry => entry.record.id), ['bolsa-reportagem','bolsa-investigacao']);
 
     const repeated = run('build-automated-publications.js', ['drafts.json', persisted, combined]);
-    assert.equal(repeated.skipped.duplicate, 1);
-    assert.equal(run('check-new-editorial-links.js', [combined], 'http-fixture.cjs').ready, 1);
+    assert.equal(repeated.skipped.duplicate, 2);
+    assert.equal(run('check-new-editorial-links.js', [combined], 'http-fixture.cjs').ready, 2);
     assert.equal(run('publish-approved.js', [combined]).published, 0);
     assert.deepEqual(readCatalog('data/changelog.js').changelog, changelog);
   } finally {

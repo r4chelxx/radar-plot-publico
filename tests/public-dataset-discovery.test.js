@@ -74,6 +74,7 @@ test('dataset API pages rotate deterministically across days without changing pa
 
 test('official item APIs carry Recife and EU records from inspection through evidence approval',async()=>{
  const {inspect}=require('../scripts/inspect-lead-pages');
+ const {inspect:auditQueue}=require('../scripts/audit-editorial-queue');
  const {reviewCandidate}=require('../scripts/review-editorial-evidence');
  const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
  const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
@@ -100,13 +101,18 @@ test('official item APIs carry Recife and EU records from inspection through evi
  for(const item of records){
   const lead={id:item.id,url:item.url,category:'datasets',classification:'needs-editorial-review'};
   const calls=[];
-  const audit=await inspect(lead,{fetcher:async url=>{
+  const get=async url=>{
    calls.push(String(url));
    if(String(url)===item.url)return new Response('<html><title>Portal oficial de dados</title></html>',{headers:{'content-type':'text/html'}});
    if(String(url)===item.endpoint)return new Response(JSON.stringify(item.response),{headers:{'content-type':'application/json'}});
    throw Error('Unexpected request '+url);
-  }});
-  assert.deepEqual(calls,[item.url,item.endpoint]);
+  };
+  const audit=await inspect(lead,{fetcher:get});
+  const queue=await auditQueue(lead,true,get);
+  assert.deepEqual(calls,[item.url,item.endpoint,item.url,item.endpoint]);
+  for(const key of ['structuredData','structuredEvidence','resourceLinks','pageTitle','pageDescription','evidenceText']){
+   assert.deepEqual(queue.audit[key],audit[key]);
+  }
   assert.equal(audit.structuredData[0].catalogMetadataUrl,item.endpoint);
   assert.equal(audit.structuredData[0].distribution[0].contentUrl,item.file);
   assert.equal(audit.editoriallyVerified,false);

@@ -89,4 +89,15 @@ async function officialDatasetEvidence(landingUrl, request, signal) {
   }
 }
 
-module.exports = { officialDatasetEvidence };
+function datasetEvidenceFields(dataset) {
+  return {
+    pageTitle: dataset.name, pageDescription: dataset.description,
+    evidenceText: [dataset.name, dataset.description, 'Responsável: ' + dataset.publisher.name + '.',
+      'Metadados oficiais: ' + dataset.catalogMetadataUrl].join(' '),
+    structuredEvidence: { title: dataset.name, description: dataset.description, organization: dataset.publisher.name },
+    structuredData: [dataset], tabularData: [],
+    resourceLinks: dataset.distribution.map(file => ({ url: file.contentUrl, label: file.encodingFormat }))
+  };
+}
+
+module.exports = { officialDatasetEvidence, datasetEvidenceFields };

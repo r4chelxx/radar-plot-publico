@@ -24,8 +24,13 @@ function addedCounts(before,after){
   return [category,added];
  }));
 }
+function publicationDeficits(counts,minimum=2){
+ return Object.fromEntries(categories.map(category=>[
+  category,Math.max(0,minimum-(Number(counts[category])||0))
+ ]));
+}
 function targetMet(counts,minimum=2){
- return categories.every(category=>Number(counts[category]||0)>=minimum);
+ return Object.values(publicationDeficits(counts,minimum)).every(value=>value===0);
 }
 function bahiaDate(now=new Date()){
  const parts=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bahia',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(now).filter(x=>x.type!=='literal').map(x=>[x.type,x.value]));
@@ -60,13 +65,14 @@ async function run(){
  ])));
  const previousDatasetIds=new Set(before.datasets.map(record=>String(record.id)));
  const rawDatasetAdditions=new Set(after.datasets.filter(record=>!previousDatasetIds.has(String(record.id))).map(record=>String(record.id))).size;
- const met=targetMet(automaticCounts,Number(process.env.RADAR_DAILY_MINIMUM||2));
  const minimum=Number(process.env.RADAR_DAILY_MINIMUM||2);
- const lines=['### Meta diária cumulativa — fuso de Salvador','- Data local: '+day,...categories.map(category=>'- '+category+': '+automaticCounts[category]+' automático(s) no site hoje de '+counts[category]+' registro(s) novo(s) no catálogo'),'- Fichas de dados adicionadas: '+rawDatasetAdditions+'; coleções ou bases distintas novas: '+counts.datasets,'- Meta: pelo menos '+minimum+' por categoria','- Resultado: '+(met?'atingida':'não atingida')];
+ const deficits=publicationDeficits(automaticCounts,minimum);
+ const met=targetMet(automaticCounts,minimum);
+ const lines=['### Meta diária cumulativa — fuso de Salvador','- Data local: '+day,...categories.map(category=>'- '+category+': '+automaticCounts[category]+' automático(s) no site hoje de '+counts[category]+' registro(s) novo(s) no catálogo · faltam '+deficits[category]),'- Fichas de dados adicionadas: '+rawDatasetAdditions+'; coleções ou bases distintas novas: '+counts.datasets,'- Meta: pelo menos '+minimum+' por categoria','- Resultado: '+(met?'atingida':'não atingida')];
  fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.join('\n')+'\n');
  fs.appendFileSync(process.env.GITHUB_OUTPUT,'target_met='+met+'\ncounts='+JSON.stringify(automaticCounts)+'\ndate='+day+'\n');
- console.log(JSON.stringify({date:day,counts,automaticCounts,targetMet:met,baseline:baseline||null}));
- return {date:day,counts,automaticCounts,targetMet:met};
+ console.log(JSON.stringify({date:day,counts,automaticCounts,deficits,targetMet:met,baseline:baseline||null}));
+ return {date:day,counts,automaticCounts,deficits,targetMet:met};
 }
-module.exports={addedCounts,targetMet,bahiaDate,parseCatalog};
+module.exports={addedCounts,targetMet,bahiaDate,parseCatalog,publicationDeficits};
 if(require.main===module)run().catch(error=>{console.error(error.message);process.exitCode=1;});

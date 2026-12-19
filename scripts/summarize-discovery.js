@@ -37,6 +37,13 @@ if(funnel.runProgress)lines.push(
 if(!queueAvailable)lines.push('A fila persistida não foi carregada; os números do funil não são apresentados como zero.');
 lines.push('A categoria desconhecida indica registros legados sem classificação. Sinais por palavras-chave não equivalem a editais verificados.');
 lines.push('','### Cobertura por família de fontes');
+if(r.stages){
+ lines.push('### Etapas registradas','- Inspeção técnica · '+r.stages.inspection,'- Revisão editorial · '+r.stages.editorial);
+ for(const [category,item] of Object.entries(r.inspectionByCategory||{})){
+  lines.push('- '+category+' · '+item.htmlFetched+' páginas úteis em '+item.inspected+' consultas, '+item.catalogMatches+' já no catálogo');
+ }
+ lines.push('- A publicação é medida no monitor do site público.');
+}
 for(const [name,x] of Object.entries(r.coverage||{}))lines.push('- '+name+': '+x.healthy+'/'+x.total+' fontes acessíveis ('+(x.recovered||0)+' recuperadas); '+x.candidates+' links coletados');
 lines.push('','### Gmail e LinkedIn — cobertura diária');
 for(const name of ['gmail','linkedin']){
