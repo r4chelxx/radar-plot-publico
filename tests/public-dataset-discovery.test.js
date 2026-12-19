@@ -71,3 +71,72 @@ test('dataset API pages rotate deterministically across days without changing pa
   assert.equal(a.searchParams.get(name==='GBIF Dataset Search'?'limit':'per_page'),'25');
  }
 });
+
+test('official item APIs carry Recife and EU records from inspection through evidence approval',async()=>{
+ const {inspect}=require('../scripts/inspect-lead-pages');
+ const {reviewCandidate}=require('../scripts/review-editorial-evidence');
+ const {buildDrafts}=require('../scripts/build-editorial-record-drafts');
+ const {buildAutomaticPublications}=require('../scripts/build-automated-publications');
+ const date=new Date();
+ const records=[
+  { id:'gastos-municipais',url:'https://dados.recife.pe.gov.br/dataset/gastos-municipais',
+   endpoint:'https://dados.recife.pe.gov.br/api/3/action/package_show?id=gastos-municipais',organization:'Prefeitura do Recife',
+   file:'https://dados.recife.pe.gov.br/download/gastos-2025.csv',
+   response:{success:true,result:{name:'gastos-municipais',state:'active',private:false,title:'Gastos municipais do Recife',
+    notes:'Registros de despesas do município do Recife, no Brasil, de 2024 a 2025. O levantamento acompanha pagamentos efetuados por órgãos da prefeitura.',
+    organization:{title:'Prefeitura do Recife'},author_email:'ignored@example.test',
+    resources:[{name:'Dicionário de dados',format:'JSON',url:'https://dados.recife.pe.gov.br/download/dicionario.json'},
+     {name:'Pagamento de 2025',format:'CSV',url:'https://dados.recife.pe.gov.br/download/gastos-2025.csv'}]}}},
+  { id:'serie-ferroviaria',url:'https://data.europa.eu/data/datasets/serie-ferroviaria',
+   endpoint:'https://data.europa.eu/api/hub/search/datasets/serie-ferroviaria',organization:'Eurostat',
+   file:'https://ec.europa.eu/eurostat/api/data/rail?format=tsv',
+   response:{result:{id:'serie-ferroviaria',type:{id:'STATISTICAL',resource:'http://publications.europa.eu/resource/authority/dataset-type/STATISTICAL'},title:{pt:'Transporte ferroviário de passageiros'},
+    description:{pt:'A série reúne registros de transporte ferroviário em países europeus entre 2020 e 2025. As séries contam viagens realizadas em cada país.'},
+    publisher:{name:'Eurostat'},temporal:[{gte:'2020-01-01T00:00:00Z',lte:'2025-12-31T00:00:00Z'}],
+    spatial_resource:[{label:'França'},{label:'Portugal'}],
+    distributions:[{format:{id:'TSV'},download_url:['https://ec.europa.eu/eurostat/api/data/rail?format=tsv']}]} }}
+ ];
+ const candidates=[],decisions=[];
+ for(const item of records){
+  const lead={id:item.id,url:item.url,category:'datasets',classification:'needs-editorial-review'};
+  const calls=[];
+  const audit=await inspect(lead,{fetcher:async url=>{
+   calls.push(String(url));
+   if(String(url)===item.url)return new Response('<html><title>Portal oficial de dados</title></html>',{headers:{'content-type':'text/html'}});
+   if(String(url)===item.endpoint)return new Response(JSON.stringify(item.response),{headers:{'content-type':'application/json'}});
+   throw Error('Unexpected request '+url);
+  }});
+  assert.deepEqual(calls,[item.url,item.endpoint]);
+  assert.equal(audit.structuredData[0].catalogMetadataUrl,item.endpoint);
+  assert.equal(audit.structuredData[0].distribution[0].contentUrl,item.file);
+  assert.equal(audit.editoriallyVerified,false);
+  assert.doesNotMatch(JSON.stringify(audit),/ignored@example.test/);
+  const candidate={...lead,audit};
+  candidates.push(candidate);
+  const decision=reviewCandidate(candidate,date);
+  assert.equal(decision.decision,'evidence_complete_for_record_draft',JSON.stringify(decision));
+  decisions.push(decision);
+ }
+ const drafts=buildDrafts({candidates},{records:decisions});
+ assert.equal(drafts.drafts.length,2);
+ for(const [i,draft] of drafts.drafts.entries()){
+  assert.equal(draft.recordDraft.org,records[i].organization);
+  assert.equal(draft.recordDraft.kind,'dataset');
+  assert.equal(draft.recordDraft.api,records[i].file);
+  assert.deepEqual(draft.missingFields,[]);
+ }
+ const built=buildAutomaticPublications(drafts,{approved:[]},new Date());
+ assert.equal(built.summary.automaticallyApproved,2,JSON.stringify(built.summary));
+});
+
+test('an unrelated or inaccessible official metadata record cannot validate a portal page',async()=>{
+ const {inspect}=require('../scripts/inspect-lead-pages');
+ const url='https://data.europa.eu/data/datasets/unrelated';
+ for(const payload of [{result:{id:'different',type:'dataset'}}, {result:{id:'unrelated',type:'catalog'}}]){
+  const result=await inspect({url,category:'datasets'},{fetcher:async address=>String(address)===url
+   ?new Response('<html><title>Portal oficial de dados</title></html>',{headers:{'content-type':'text/html'}})
+   :new Response(JSON.stringify(payload),{headers:{'content-type':'application/json'}})});
+  assert.equal(result.structuredData.length,0);
+  assert.equal(result.editoriallyVerified,false);
+ }
+});

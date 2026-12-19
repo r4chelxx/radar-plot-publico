@@ -6,6 +6,7 @@ on:
       - 'tests/public-content-policy.test.js'
       - 'scripts/collect-web-leads.js'
       - 'scripts/inspect-lead-pages.js'
+      - 'scripts/official-dataset-evidence.js'
       - 'scripts/world-bank-indicator-evidence.js'
       - 'tests/primary-call-record.test.js'
       - 'scripts/google-news-link.js'
@@ -119,6 +120,7 @@ jobs:
           node --check data/datasets.js
           node --check data/tools.js
           node --check scripts/inspect-lead-pages.js
+          node --test tests/public-dataset-discovery.test.js
           node --check scripts/google-news-link.js
       - name: Test Google News publisher URL resolution
         run: node --test tests/google-news-link.test.js
