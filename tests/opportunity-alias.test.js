@@ -54,12 +54,34 @@ test('deployment verification requires the primary record and rejects both a liv
  const root=fixture();try{
   run(root,[{category:'opportunities',record:alias,review:{decision:'approved',reviewedBy:'Editorial QA',reviewedAt:'2026-11-16',officialUrl:alias.rules,evidence:'The application deadline and eligibility were checked on the referenced page.'}}]);
   const preload=path.join(root,'mock-fetch.cjs');
-  fs.writeFileSync(preload,"global.fetch=async()=>({ok:true,text:async()=>require('node:fs').readFileSync('served.json','utf8')});");
+  fs.writeFileSync(preload,"global.fetch=async()=>({ok:true,text:async()=>require('node:fs').readFileSync('served.js','utf8')});");
   const verify=()=>cp.execFileSync(process.execPath,['--require',preload,path.resolve('scripts/verify-published-records.js')],{cwd:root,env:{...process.env,RADAR_DEPLOY_RETRIES:'1'},encoding:'utf8',stdio:['ignore','pipe','pipe']});
-  fs.writeFileSync(path.join(root,'served.json'),JSON.stringify([primary]));assert.match(verify(),/contains all approved/);
-  fs.writeFileSync(path.join(root,'served.json'),JSON.stringify([primary,alias]));assert.throws(verify,/duplicate:aggregator/);
-  fs.writeFileSync(path.join(root,'served.json'),'[]');assert.throws(verify,/missing approved records/);
-  fs.writeFileSync(path.join(root,'served.json'),JSON.stringify([primary]));
+  fs.writeFileSync(path.join(root,'served.js'),'window.RADAR_PARTS.opportunities='+JSON.stringify([primary])+';');assert.match(verify(),/contains all approved/);
+  fs.writeFileSync(path.join(root,'served.js'),'window.RADAR_PARTS.opportunities='+JSON.stringify([primary,alias])+';');assert.throws(verify,/duplicate:aggregator/);
+  fs.writeFileSync(path.join(root,'served.js'),'window.RADAR_PARTS.opportunities=[];');assert.throws(verify,/missing approved records/);
+  fs.writeFileSync(path.join(root,'served.js'),'window.RADAR_PARTS.opportunities='+JSON.stringify([primary])+';');
   fs.writeFileSync(path.join(root,'intake/approved-publications.json'),JSON.stringify({approved:[{category:'opportunities',record:{id:'unknown'}}]}));assert.throws(verify,/unknown/);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
+});
+
+test('deployment verifier requires a tool alias on the served primary and scopes aliases to their category',()=>{
+ const root=fixture();try{
+  const tool={id:'canonical-tool',aliases:['tool-old'],name:'Example software',url:'https://software.example/'};
+  fs.writeFileSync(path.join(root,'data/tools.js'),'window.RADAR_PARTS.tools='+JSON.stringify([tool])+';');
+  fs.writeFileSync(path.join(root,'intake/approved-publications.json'),JSON.stringify({approved:[]}));
+  const preload=path.join(root,'mock-fetch.cjs');
+  fs.writeFileSync(preload,"global.fetch=async url=>({ok:true,text:async()=>require('node:fs').readFileSync(url.pathname.endsWith('/tools.js')?'served-tools.js':'served-datasets.js','utf8')});");
+  const verify=()=>cp.execFileSync(process.execPath,['--require',preload,path.resolve('scripts/verify-published-records.js')],{cwd:root,env:{...process.env,RADAR_DEPLOY_RETRIES:'1'},encoding:'utf8',stdio:['ignore','pipe','pipe']});
+  const serve=(records)=>fs.writeFileSync(path.join(root,'served-tools.js'),'window.RADAR_PARTS.tools='+JSON.stringify(records)+';');
+  serve([tool]);assert.match(verify(),/contains all approved/);
+  serve([{...tool,aliases:[]}]);assert.throws(verify,/alias:tool-old/);
+  serve([tool,{id:'tool-old'}]);assert.throws(verify,/duplicate:tool-old/);
+  serve([]);assert.throws(verify,/canonical-tool/);
+  serve([tool]);
+  fs.writeFileSync(path.join(root,'intake/approved-publications.json'),JSON.stringify({approved:[{category:'datasets',record:{id:'tool-old'}}]}));
+  fs.writeFileSync(path.join(root,'served-datasets.js'),'window.RADAR_PARTS.datasets=[];');
+  assert.throws(verify,/tool-old/);
+  fs.writeFileSync(path.join(root,'served-datasets.js'),'window.RADAR_PARTS.datasets=[{"id":"tool-old"}];');
+  assert.match(verify(),/contains all approved/);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });

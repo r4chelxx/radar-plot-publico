@@ -10,8 +10,9 @@ const aliases=fs.existsSync(aliasPath)?JSON.parse(fs.readFileSync(aliasPath,'utf
 const publicTools=parsePublicArray(fs.readFileSync('data/tools.js','utf8'),'tools');
 const toolAliases=publicTools.flatMap(tool=>(tool.aliases||[]).map(id=>({id,primaryId:tool.id,category:'tools'})));
 const allAliases=[...aliases,...toolAliases];
-const aliasById=new Map(allAliases.map(x=>[x.id,x]));
-const expected=approved.filter(x=>x.record?.id&&!aliasById.has(x.record.id)).map(x=>({id:x.record.id,category:x.category,correction:correctionValues(x),...(x.category==='opportunities'&&x.review?.renewal?{renewedDeadline:x.record.deadline}: {})}));
+const aliasKey=(category,id)=>category+':'+id;
+const aliasById=new Map(allAliases.map(x=>[aliasKey(x.category,x.id),x]));
+const expected=approved.filter(x=>x.record?.id&&!aliasById.has(aliasKey(x.category,x.record.id))).map(x=>({id:x.record.id,category:x.category,correction:correctionValues(x),...(x.category==='opportunities'&&x.review?.renewal?{renewedDeadline:x.record.deadline}: {})}));
 // The publisher writes this report during this run; aliases must be absent and their
 // registered primary records present. Never waive an arbitrary missing approval.
 for(const alias of aliases){
@@ -33,7 +34,7 @@ const sleep=ms=>new Promise(resolve=>setTimeout(resolve,ms));
    if(!response.ok)throw Error('Public '+category+' returned HTTP '+response.status);
    const deployed=new Map(parsePublicArray(await response.text(),category).map(record=>[record.id,record]));
    for(const record of expected.filter(x=>x.category===category)){
-    const alias=aliasById.get(record.id);
+    const alias=aliasById.get(aliasKey(category,record.id));
     const actual=deployed.get(alias?.primaryId||record.id);
     if(!actual)missing.push(record.id);
     else if((record.renewedDeadline||record.correction)&&
