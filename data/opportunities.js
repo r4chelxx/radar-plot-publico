@@ -1,5 +1,120 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.opportunities=[
+{
+  "id": "fpu-ciji-ai-investigations-2026",
+  "title": "Free Press Unlimited — bolsas para investigações sobre IA",
+  "org": "Free Press Unlimited",
+  "type": "Bolsa de reportagem ou desenvolvimento",
+  "themes": [
+    "Jornalismo investigativo",
+    "Inteligência artificial"
+  ],
+  "summary": "A Free Press Unlimited oferece até três bolsas de € 5 mil para investigações transfronteiriças sobre os impactos da inteligência artificial ou para desenvolver ferramentas que apoiem a apuração. Os projetos recebem mentoria.",
+  "scope": "Equipes lideradas por jornalistas ou profissionais de mídia. A chamada exige colaboração entre pelo menos dois jornalistas ou organizações sediados em dois países europeus elegíveis no Creative Europe. Profissionais técnicos podem compor a equipe.",
+  "deadline": "2026-12-31",
+  "deadlineStatus": "Prazo oficial de 31/12/2026, às 23h59 conforme a chamada. O edital usa a sigla CEST para dezembro. Confira o fuso no formulário.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 7,
+  "value": "Até três bolsas de € 5 mil cada",
+  "rules": "https://www.freepressunlimited.org/en/current/call-grants-investigations-impact-ai-or-development-ai-tools",
+  "apply": "https://cloud.exposingtheinvisible.org/apps/forms/s/fRxddMZGcPMXWY7FFjDkygiL",
+  "verified": "2026-12-18",
+  "discoveryUrl": "https://www.freepressunlimited.org/en/current/call-grants-investigations-impact-ai-or-development-ai-tools"
+},
+{
+  "id": "safe-ucrania-bolsas-jornalismo-2027",
+  "title": "SAFE — bolsas para meios independentes e jornalistas na Ucrânia",
+  "org": "Public Interest Journalism Lab e ECPMF",
+  "type": "Bolsa de apoio a jornalistas e redações",
+  "themes": [
+    "Liberdade de imprensa",
+    "Jornalismo local"
+  ],
+  "summary": "O programa SAFE oferece bolsas mensais para jornalistas e redações independentes que trabalham em regiões afetadas pela guerra ou enfrentam uma situação crítica na Ucrânia. O apoio cobre três meses para jornalistas e cinco para redações.",
+  "scope": "Jornalistas e redações independentes que continuem atuando na Ucrânia, tenham pelo menos dois anos de experiência no mercado local e produzam conteúdo próprio de interesse público.",
+  "deadline": "2027-01-01",
+  "deadlineAt": "2027-01-01T23:59:00+02:00",
+  "deadlineStatus": "Prazo oficial até 23h59 de 01/01/2027 no horário de Kyiv.",
+  "status": "aberta",
+  "eligibility": "restrita",
+  "fit": 5,
+  "value": "€ 600 mensais para jornalistas por três meses ou € 900 mensais para redações por cinco meses",
+  "rules": "https://houseofeurope.org.ua/en/opportunity/970",
+  "apply": "https://houseofeurope.org.ua/en/opportunity/970",
+  "verified": "2026-12-18",
+  "discoveryUrl": "https://euneighbourseast.eu/opportunities/ukraine-scholarship-scheme-for-independent-regional-media-organisations-and-journalists/"
+},
+{
+  "id": "reagan-fascell-democracy-fellowship-2027-28",
+  "title": "Reagan-Fascell Democracy Fellowship 2027–28",
+  "org": "National Endowment for Democracy",
+  "type": "Fellowship de pesquisa e atuação profissional",
+  "themes": [
+    "Democracia",
+    "Direitos humanos",
+    "Jornalismo"
+  ],
+  "summary": "A bolsa financia uma residência de cinco meses em Washington, D.C., para projetos sobre democracia e direitos humanos. Jornalistas com experiência na área podem concorrer pela trilha profissional. Há também uma trilha acadêmica.",
+  "scope": "Na trilha profissional, espera-se experiência substancial na promoção da democracia ou dos direitos humanos e um projeto relevante. A seleção exige domínio do inglês e disponibilidade para a residência presencial.",
+  "deadline": "2027-01-05",
+  "deadlineStatus": "Prazo oficial para a candidatura em 05/01/2027. As referências podem ser enviadas até 12/01/2027.",
+  "status": "aberta",
+  "eligibility": "parcial",
+  "fit": 7,
+  "duration": "Cinco meses, de novembro de 2027 a março de 2028 ou de maio a setembro de 2028",
+  "rules": "https://www.ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/",
+  "apply": "https://www.ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/",
+  "verified": "2026-12-18",
+  "discoveryUrl": "https://www.ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/"
+},
+{
+  "id": "erasmus-mundus-journalism-2027-29",
+  "title": "Mundus Journalism 2027–29 — mestrado e bolsas Erasmus Mundus",
+  "org": "Mundus Journalism Consortium",
+  "type": "Bolsa de mestrado",
+  "themes": [
+    "Formação",
+    "Jornalismo",
+    "Mídia"
+  ],
+  "summary": "O mestrado internacional em Jornalismo, Mídia e Globalização recebe candidaturas para a turma de 2027–29. A mesma seleção considera as bolsas Erasmus Mundus para quem solicita financiamento e atende aos requisitos.",
+  "scope": "Pessoas com graduação, pelo menos três meses de experiência jornalística e proficiência em inglês conforme a universidade escolhida. As bolsas Erasmus Mundus são abertas a todas as nacionalidades e têm critérios adicionais.",
+  "deadline": "2027-01-10",
+  "deadlineAt": "2027-01-10T13:00:00+01:00",
+  "deadlineStatus": "Prazo oficial de 10/01/2027, às 13h CET, para enviar a candidatura ao mestrado.",
+  "status": "aberta",
+  "eligibility": "parcial",
+  "fit": 8,
+  "value": "Bolsa Erasmus Mundus com cobertura das taxas e até € 1.400 mensais por 24 meses",
+  "rules": "https://mundusjournalism.com/admissions/application-process",
+  "apply": "https://mundusjournalism.com/admissions/application-process",
+  "verified": "2026-12-18",
+  "discoveryUrl": "https://mundusjournalism.com/admissions/application-process"
+},
+{
+  "id": "ferriss-uc-berkeley-psychedelic-journalism-2027",
+  "title": "Ferriss — UC Berkeley Psychedelic Journalism Fellowship 2027",
+  "org": "UC Berkeley Graduate School of Journalism",
+  "type": "Bolsa de reportagem",
+  "themes": [
+    "Ciência",
+    "Saúde",
+    "Jornalismo investigativo"
+  ],
+  "summary": "A UC Berkeley financia reportagens em texto ou áudio sobre ciência, políticas, negócios e cultura relacionados aos psicodélicos. A edição oferece oito bolsas de US$ 10 mil e duas de US$ 15 mil para investigações.",
+  "scope": "Jornalistas de qualquer nacionalidade podem enviar uma proposta de reportagem aprofundada, três trabalhos publicados ou veiculados e currículo com duas referências.",
+  "deadline": "2027-01-31",
+  "deadlineStatus": "Prazo de 31 de janeiro divulgado pela UC Berkeley. O formulário oficial identifica a edição de 2027.",
+  "status": "aberta",
+  "eligibility": "elegível",
+  "fit": 8,
+  "value": "Oito bolsas de US$ 10 mil e duas de US$ 15 mil",
+  "rules": "https://fellowships.journalism.berkeley.edu/bcsp/apply/",
+  "apply": "https://journalismfellows.submittable.com/submit/d847c2c0-b703-4bc6-a4c8-f805d56aeed9/the-ferris-uc-berkeley-psychedelic-journalism-fellowship-2027",
+  "verified": "2026-12-18",
+  "discoveryUrl": "https://fellowships.journalism.berkeley.edu/bcsp/apply/"
+},
   {
     "id": "auto-d0e51ee0a5418915",
     "title": "NAREE Bivins Fellowship 2027",
@@ -57,7 +172,8 @@ window.RADAR_PARTS.opportunities=[
     "status": "aberta",
     "rules": "https://www.fejrivers.org/guidelines",
     "apply": "https://www.fejrivers.org/guidelines",
-    "verified": "2026-12-16"
+    "verified": "2026-12-16",
+    "deadlineAt": "2026-12-18T23:59:00-08:00"
   },
   {
     "id": "wpi-fellowship-2027",
@@ -6326,7 +6442,7 @@ window.RADAR_PARTS.opportunities=[
     "deadlineStatus": "Inscrições até 18h de 18/12/2026, no horário de Brasília.",
     "eligibility": "restrita",
     "fit": 7,
-    "status": "aberta",
+    "status": "encerrada",
     "value": "R$ 15 mil nas categorias Texto, Áudio e Vídeo; R$ 20 mil em Série especial (valores brutos).",
     "documents": [
       "Reportagem publicada no período elegível",

@@ -1,6 +1,39 @@
 window.RADAR_PARTS=window.RADAR_PARTS||{};
 window.RADAR_PARTS.changelog=[
 {
+  "date": "2026-12-19",
+  "type": "nova-oportunidade",
+  "title": "Oportunidades verificadas da auditoria de 17/12",
+  "items": [
+    {
+      "id": "fpu-ciji-ai-investigations-2026",
+      "title": "Free Press Unlimited — bolsas para investigações sobre IA",
+      "origin": "manual"
+    },
+    {
+      "id": "safe-ucrania-bolsas-jornalismo-2027",
+      "title": "SAFE — bolsas para meios independentes e jornalistas na Ucrânia",
+      "origin": "manual"
+    },
+    {
+      "id": "reagan-fascell-democracy-fellowship-2027-28",
+      "title": "Reagan-Fascell Democracy Fellowship 2027–28",
+      "origin": "manual"
+    },
+    {
+      "id": "erasmus-mundus-journalism-2027-29",
+      "title": "Mundus Journalism 2027–29 — mestrado e bolsas Erasmus Mundus",
+      "origin": "manual"
+    },
+    {
+      "id": "ferriss-uc-berkeley-psychedelic-journalism-2027",
+      "title": "Ferriss — UC Berkeley Psychedelic Journalism Fellowship 2027",
+      "origin": "manual"
+    }
+  ],
+  "detail": "Inclusões editoriais após conferência das fontes oficiais, elegibilidade e prazos de inscrição."
+},
+{
   "date": "2026-12-18",
   "type": "retificacao-oportunidade",
   "title": "Retificações de oportunidades — 18/12/2026",

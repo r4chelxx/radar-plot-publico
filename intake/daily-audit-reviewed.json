@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "reportDate": "2026-12-17",
+  "reviewedAt": "2026-12-18",
+  "decisions": [
+    {
+      "candidateUrl": "https://www.internetsociety.org/fellowship/",
+      "status": "outside-editorial-scope",
+      "sources": [
+        "https://www.internetsociety.org/fellowship/"
+      ],
+      "reason": "Programa voltado a projetos de governança, conectividade e segurança da internet. O ciclo exige inscrição prévia na formação até 22 de novembro e só fornece o formulário a quem conclui os módulos."
+    },
+    {
+      "candidateUrl": "https://www.freepressunlimited.org/en/current/call-grants-investigations-impact-ai-or-development-ai-tools",
+      "recordId": "fpu-ciji-ai-investigations-2026",
+      "status": "verified-for-publication",
+      "sources": [
+        "https://www.freepressunlimited.org/en/current/call-grants-investigations-impact-ai-or-development-ai-tools"
+      ],
+      "reason": "A própria Free Press Unlimited informa até três bolsas de € 5 mil, a exigência de equipes transfronteiriças e o prazo de 31 de dezembro. A sigla CEST publicada para dezembro deixa dúvida sobre o fuso, portanto não foi inferido um horário UTC."
+    },
+    {
+      "candidateUrl": "https://euneighbourseast.eu/opportunities/ukraine-scholarship-scheme-for-independent-regional-media-organisations-and-journalists/",
+      "recordId": "safe-ucrania-bolsas-jornalismo-2027",
+      "status": "verified-for-publication",
+      "sources": [
+        "https://houseofeurope.org.ua/en/opportunity/970",
+        "https://euneighbourseast.eu/opportunities/ukraine-scholarship-scheme-for-independent-regional-media-organisations-and-journalists/"
+      ],
+      "reason": "O portal House of Europe identifica o PIJL e o ECPMF, os requisitos para atuação na Ucrânia e o prazo de 1º de janeiro de 2027 às 23h59 em Kyiv. Os formulários oficiais constam da chamada."
+    },
+    {
+      "candidateUrl": "https://www.ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/",
+      "recordId": "reagan-fascell-democracy-fellowship-2027-28",
+      "status": "verified-for-publication",
+      "sources": [
+        "https://www.ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/",
+        "https://www.ned.org/ned-opens-applications-for-2027-2028-democracy-fellowships/"
+      ],
+      "reason": "A página do Reagan-Fascell separa as trilhas profissional e acadêmica e confirma 5 de janeiro para a candidatura e 12 de janeiro para as referências. O outro programa do anúncio usa prazo próprio."
+    },
+    {
+      "candidateUrl": "https://mundusjournalism.com/admissions/application-process",
+      "recordId": "erasmus-mundus-journalism-2027-29",
+      "status": "verified-for-publication",
+      "sources": [
+        "https://mundusjournalism.com/admissions/application-process",
+        "https://mundusjournalism.com/admissions/admission-requirements",
+        "https://mundusjournalism.com/admissions/tuition-stipends-and-scholarships"
+      ],
+      "reason": "O consórcio confirma o prazo de admissão em 10 de janeiro de 2027 às 13h CET. As páginas do programa documentam os requisitos de formação, experiência e inglês e o processo competitivo de bolsas."
+    },
+    {
+      "candidateUrl": "https://fellowships.journalism.berkeley.edu/bcsp/apply/",
+      "recordId": "ferriss-uc-berkeley-psychedelic-journalism-2027",
+      "status": "verified-for-publication",
+      "sources": [
+        "https://fellowships.journalism.berkeley.edu/bcsp/apply/"
+      ],
+      "reason": "O guia da UC Berkeley informa prazo em 31 de janeiro e os materiais exigidos. O formulário da edição de 2027 confirma bolsas de US$ 10 mil e US$ 15 mil e aceita jornalistas de todas as nacionalidades."
+    },
+    {
+      "candidateUrl": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "recordId": "mozilla-foundation-fellowships-2027-28",
+      "status": "already-public",
+      "sources": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+      ],
+      "reason": "A edição já tem ficha no catálogo público, com o mesmo link e identificador confirmado."
+    }
+  ]
+}
