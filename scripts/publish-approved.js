@@ -57,6 +57,13 @@ const programSources=new Set((D.sources||[]).filter(x=>/oportunidad/i.test(x.cat
 const primaryCall=record=>!aggregator(record)&&safeUrl(record.rules)&&programSources.has(canonicalUrl(record.rules));
 const existingUrls=new Map();
 for(const [category,rule] of Object.entries(spec))for(const existing of D[category]||[]){const value=existing[rule.field];if(safeUrl(value))existingUrls.set(canonicalUrl(value),existing.id)}
+const toolAliases=new Map();
+const toolAlternateUrls=new Map();
+for(const tool of D.tools){
+ const officialUrls=new Set([tool.url,...(tool.alternateUrls||[])].map(urlKey).filter(Boolean));
+ for(const id of tool.aliases||[])toolAliases.set(id,officialUrls);
+ for(const url of tool.alternateUrls||[])toolAlternateUrls.set(urlKey(url),tool.id);
+}
 const aliasPath='intake/publication-aliases.json';
 const registeredAliases=fs.existsSync(aliasPath)?JSON.parse(fs.readFileSync(aliasPath,'utf8')).aliases:[];
 const aliasesById=new Map(registeredAliases.map(alias=>[alias.id,alias]));
@@ -92,6 +99,16 @@ for(const entry of source.approved){
  if(!record.id||!/^[-a-z0-9]+$/.test(record.id))throw Error('Invalid record ID');
  if(approvedIds.has(record.id))throw Error('Duplicate approval: '+record.id);
  approvedIds.add(record.id);
+ if(category==='tools'){
+  const aliases=toolAliases.get(record.id);
+  const alternateOwner=toolAlternateUrls.get(urlKey(record.url));
+  if(aliases){
+   if(!aliases.has(urlKey(record.url)))throw Error('A tool alias cannot be reused for a different URL: '+record.id);
+   continue;
+  }
+  if(alternateOwner&&alternateOwner!==record.id)throw Error('Official URL already published under '+alternateOwner+': '+record.id);
+ }
+
  if(category==='opportunities'){
   const edition=aliasEditionKey(record.rules,record.deadline);
   const registered=aliasesById.get(record.id);

@@ -24,21 +24,26 @@ function reconcilePublications(day, changelog, assets, base) {
   const result = {};
   for (const [category, config] of Object.entries(catalogs)) {
     const records = new Map(assets[category].map(record => [record.id, record]));
+    const aliases = new Map(assets[category].flatMap(record => (record.aliases || []).map(id => [id, record.id])));
     const idsFor = rows => new Set(rows.filter(row => row.type === config.type).flatMap(row => row.items || []).map(item => item.id).filter(Boolean));
     const categoryEntries=entries.filter(row=>row.type===config.type);
     const mentioned = idsFor(categoryEntries);
     const origins=new Map(categoryEntries.flatMap(row=>(row.items||[]).map(item=>[item.id,item.origin||row.origin||'não informada'])));
     const previouslyAnnounced = idsFor(changelog.filter(row => row.date < day));
-    const missing = [], confirmed = [], reannounced = [];
+    const missing = [], confirmed = [], reannounced = [], consolidated = [];
     for (const id of mentioned) {
       const record = records.get(id);
-      if (!record) {missing.push(id); continue;}
+      if (!record) {
+        if (aliases.has(id)) consolidated.push({id, primaryId:aliases.get(id)});
+        else missing.push(id);
+        continue;
+      }
       if (previouslyAnnounced.has(id)) {reannounced.push(id); continue;}
       const collection = category === 'datasets' ? datasetCollection(record) : null;
       confirmed.push({id, title:record.title || record.name, origin:origins.get(id), ...(category==='tools'&&!isSoftware(record)?{referenceType:resourceType(record)}:{}), url:base + '#' + config.route + '/' + encodeURIComponent(id), ...(collection ? {collection:collection.label,collectionKey:collection.key} : {})});
     }
     const eligible=confirmed.filter(item=>!item.referenceType);
-    result[category] = {confirmed, missing, reannounced, distinctResources:new Set(eligible.map(item => item.collectionKey || item.id)).size,
+    result[category] = {confirmed, missing, reannounced, consolidated, distinctResources:new Set(eligible.map(item => item.collectionKey || item.id)).size,
       automaticResources:new Set(eligible.filter(item=>item.origin==='automatica').map(item=>item.collectionKey||item.id)).size};
   }
   return result;
@@ -100,6 +105,7 @@ async function main() {
       rows.push(...data.confirmed.map(item => '- [' + item.title.replace(/[\[\]\r\n]/g, ' ') + '](' + item.url + ')' + (item.collection ? ' · ' + item.collection : '')+(item.referenceType?' · '+labels[item.referenceType]:'')));
       if (category === 'datasets') rows.push('- Coleções ou bases distintas: ' + data.distinctResources);
       if (data.reannounced.length) rows.push('- Fichas já anunciadas antes: ' + data.reannounced.length);
+      if (data.consolidated.length) rows.push('- IDs consolidados em fichas existentes: ' + data.consolidated.length);
       if (data.missing.length) rows.push('- IDs no changelog ausentes no catálogo: ' + data.missing.join(', '));
     }
     if (report.delivery?.status==='paused') rows.push('Meta automática suspensa durante as correções.');

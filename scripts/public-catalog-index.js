@@ -45,6 +45,7 @@ function buildCatalogIndex(catalogs){
    if(!raw.id)continue;
    const record={id:raw.id,category,name:raw.title||raw.name||'',url:raw.rules||raw.url||raw.apply,deadline:raw.deadline||null};
    index(byTitle,titleKey(record.name),record);
+   if(category==='tools')for(const url of raw.alternateUrls||[])index(byUrl,urlKey(url),record);
    for(const key of keys){
     index(byUrl,urlKey(raw[key]),record);
     if(category==='datasets')index(bySeries,educationAidSeries(raw[key]),record);

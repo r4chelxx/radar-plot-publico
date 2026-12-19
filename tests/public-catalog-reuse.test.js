@@ -76,3 +76,25 @@ test('the backlog skips an exact public match before fetching, while redirects r
  assert.equal(fetchCount,1);
  assert.equal(bodyCanceled,true);
 });
+
+test('consolidated tool URLs resolve to one public record and historical aliases keep their target',()=>{
+ const {loadCatalogIndex}=require('../scripts/public-catalog-index');
+ const {reconcilePublications}=require('../scripts/check-publication');
+ const index=loadCatalogIndex();
+ const pairs=[
+  ['https://dnslytics.com/reverse-ip/?utm_source=toolkit','osint-vault-dnslytics'],
+  ['https://www.elasnocongresso.com.br/ia-feminista','quiteria-azmina']
+ ];
+ for(const [url,id] of pairs)assert.equal(findCatalogMatch(index,{url}).record.id,id);
+ assert.equal(findCatalogMatch(index,{url:'https://dnslytics.com/unrelated'}),null);
+ const tool={id:'canonical',aliases:['previous']};
+ const assets={opportunities:[],tools:[tool],datasets:[]};
+ const entries=[
+  {date:'2026-12-18',type:'ferramentas',items:[{id:'canonical'}]},
+  {date:'2026-12-19',type:'ferramentas',origin:'automatica',items:[{id:'previous'},{id:'missing'}]}
+ ];
+ const report=reconcilePublications('2026-12-19',entries,assets,'https://example.org/').tools;
+ assert.deepEqual(report.missing,['missing']);
+ assert.deepEqual(report.consolidated,[{id:'previous',primaryId:'canonical'}]);
+ assert.equal(report.automaticResources,0);
+});
