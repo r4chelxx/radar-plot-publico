@@ -84,3 +84,18 @@ test('World Bank geography and explicit collection identity are shared with the 
  ];
  assert.deepEqual(groupDatasetRecords(records).map(group=>group.records.length),[2,1]);
 });
+
+test('published guides and documentation remain visible without satisfying the software target',()=>{
+ const day='2026-12-18';
+ const assets={opportunities:[],datasets:[],tools:[
+  {id:'software',name:'Software'},
+  {id:'guide',name:'Guide',resourceType:'guide'},
+  {id:'docs',name:'Documentation',resourceType:'documentation'}
+ ]};
+ const changelog=[{date:day,type:'ferramentas',items:assets.tools.map(record=>({id:record.id,origin:'automatica'}))}];
+ const {tools}=require('../scripts/check-publication').reconcilePublications(day,changelog,assets,'https://example.org/');
+ assert.equal(tools.confirmed.length,3);
+ assert.equal(tools.automaticResources,1);
+ assert.equal(tools.confirmed.find(item=>item.id==='guide').referenceType,'guide');
+ assert.equal(addedCounts({tools:[]},assets).tools,1);
+});

@@ -8,6 +8,7 @@ const {normalizeToolName,eligibilityScope}=require('./build-editorial-record-dra
 const {hasDocumentedToolFunction,isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
 const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {datasetCollection}=require('../data/dataset-collections');
+const {isSoftware}=require('../data/tool-resource-types');
 const {deadlinePassed}=require('../data/deadlines');
 const {assertPublicationContent}=require('./public-content-policy');
 const {correctionValues,correctedRecord,matchesCorrection}=require('./opportunity-correction');
@@ -147,6 +148,7 @@ for(const entry of source.approved){
   if(genericTitle||navNoise||!datasetSignal)throw Error('Dataset evidence is insufficient or page is generic/navigation: '+record.id);
  }
  if(category==='tools'){
+  if(machinePolicy&&!historicalRecord&&!isSoftware(record))throw Error('Automatic tool publication requires a software product: '+record.id);
   if(!record.kind||!record.desc||record.desc.length<70)throw Error('Tool requires kind and substantive description with limitations: '+record.id);
   if(isEditorialPage(record,proof))throw Error('Tool evidence identifies a news story or report, not a software product: '+record.id);
   if(hasGenericToolIdentity(record,proof))throw Error('Tool evidence describes an organization or generic function, not a named software product: '+record.id);

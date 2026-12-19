@@ -4,6 +4,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),path=require('node:path');
 const {onlyEducationAidTargets}=require('./world-bank-indicator-evidence');
 const {datasetCollection}=require('../data/dataset-collections');
+const {isSoftware}=require('../data/tool-resource-types');
 const {validDate}=require('./update-deadline-statuses');
 const {rollingApplicationEvidence}=require('./editorial-page-evidence');
 const {isEditorialPage,hasGenericToolIdentity}=require('./tool-publication-evidence');
@@ -108,6 +109,7 @@ function buildAutomaticPublications(drafts,manual={approved:[]},now=new Date(),p
   if((draft.missingFields||[]).length||requiredFields[category].some(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess))){skipped.missingFields++;retain(draft,'incomplete draft fields: '+requiredFields[category].filter(field=>!complete(record[field])&&!(field==='deadline'&&rolling)&&!(field==='api'&&webAccess)).join(', '));continue}
   // Keep drafts that the final public prose gate would reject in the retry
   // queue, instead of reporting them as approved and silently publishing zero.
+  if(category==='tools'&&!isSoftware(record)){failEvidence(draft,'tool-reference-needs-editorial-classification');continue}
   if(category==='tools'&&!/[.!?]/.test(String(record.desc||''))){failEvidence(draft,'tool-description-incomplete',true);continue}
   if(category==='opportunities'&&/(?:\.{3}|…)/.test(String(record.summary||''))){failEvidence(draft,'opportunity-summary-truncated',true);continue}
   if(['opportunities','datasets'].includes(category)&&!safeOrganization(record.org)){skipped.invalidOrganization=(skipped.invalidOrganization||0)+1;retain(draft,'invalid draft organization; attribution requires source review');continue}

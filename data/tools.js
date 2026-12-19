@@ -962,6 +962,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "osint-vault-privacytools-io",
+    "resourceType": "directory",
     "name": "Privacytools.Io",
     "kind": "Análise investigativa e extensão",
     "url": "https://privacytools.io/",
@@ -1028,6 +1029,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "osint-vault-osint-framework",
+    "resourceType": "directory",
     "name": "Osint Framework",
     "kind": "Diretório estruturado de recursos OSINT",
     "url": "https://osintframework.com/",
@@ -1342,6 +1344,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "bcf905a7d1b746329b76590ec887f5b37fe0993d4c6f81fd8269f04c0829e6d7",
+    "resourceType": "documentation",
     "name": "Data Analysis Expressions (DAX) Reference",
     "kind": "Referência de linguagem para análise de dados",
     "url": "https://learn.microsoft.com/en-us/dax",
@@ -1726,6 +1729,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "stac-specification",
+    "resourceType": "reference",
     "name": "STAC — SpatioTemporal Asset Catalog",
     "kind": "especificação e ecossistema para catálogos geoespaciais",
     "url": "https://stacspec.org/en/",
@@ -1944,6 +1948,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "bellingcat-wildfire-damage-guide",
+    "resourceType": "guide",
     "name": "Bellingcat — guia para investigar danos de incêndios florestais",
     "kind": "guia prático de investigação ambiental com imagens de satélite e SIG",
     "url": "https://www.bellingcat.com/resources/how-tos/2026/06/30/burning-forests-tools-for-tracking-and-reporting-wildfire-damage/",
@@ -1966,6 +1971,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "indicator-guides",
+    "resourceType": "directory",
     "name": "Indicator Guides",
     "kind": "acervo de guias práticos de OSINT e investigação digital",
     "url": "https://indicator.media/guides",
@@ -2039,6 +2045,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "gijn-investigative-impact",
+    "resourceType": "guide",
     "name": "GIJN — Investigative Impact",
     "kind": "guia e acervo de planejamento e avaliação de impacto jornalístico",
     "url": "https://impact.gijn.org/",
@@ -2074,6 +2081,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "caixa-ferramentas-jornalismo-dados",
+    "resourceType": "directory",
     "name": "Caixa de Ferramentas do Jornalismo de Dados",
     "kind": "catálogo colaborativo de ferramentas para jornalismo de dados",
     "url": "https://kit.jornalismodedados.org.br/",
@@ -2114,6 +2122,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "genero-numero-do-dado-a-decisao",
+    "resourceType": "guide",
     "name": "Gênero e Número — Do dado à decisão",
     "kind": "cartilha metodológica sobre evidências e violência de gênero",
     "url": "https://www.generonumero.media/artigos/cartilha-violencia-de-genero/",
@@ -2140,6 +2149,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "solutions-journalism-basic-toolkit",
+    "resourceType": "guide",
     "name": "Solutions Journalism Network — Kit de Ferramentas Básicas",
     "kind": "guia gratuito de metodologia e apuração em jornalismo de soluções",
     "url": "https://www.solutionsjournalism.org/learning-lab/toolkits-guides/kit-de-ferramentas-basicas",
@@ -2298,6 +2308,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "bellingcat-online-investigations-toolkit",
+    "resourceType": "directory",
     "name": "Bellingcat Online Investigations Toolkit",
     "kind": "catálogo colaborativo de ferramentas OSINT",
     "url": "https://bellingcat.gitbook.io/toolkit/",
@@ -2692,6 +2703,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "geohints",
+    "resourceType": "reference",
     "name": "GeoHints",
     "kind": "referência visual para geolocalização",
     "url": "https://geohints.com/",
@@ -2752,6 +2764,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "indicator-mobile-app-investigation-guide",
+    "resourceType": "guide",
     "name": "Indicator — 27 dicas para investigar aplicativos móveis",
     "kind": "guia de investigação digital",
     "url": "https://indicator.media/p/27-tips-for-investigating-mobile-apps",
@@ -2767,6 +2780,7 @@ window.RADAR_PARTS.tools=[
   },
 {
     "id": "indicator-usc-osint-tips",
+    "resourceType": "guide",
     "name": "Indicator — 28 ferramentas e dicas de OSINT",
     "kind": "guia de investigação digital",
     "url": "https://indicator.media/p/28-osint-tips-and-tools-i-learned-at-usc-open-source-journalism-conference",

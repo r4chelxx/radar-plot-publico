@@ -130,3 +130,19 @@ test('former opportunity addresses and decisions still resolve after deduplicati
  await expect(page.locator('#estate-note')).toHaveCount(0);
  await expect(page.getByRole('heading',{name:'Pulitzer Center Rainforest Reporting Grant'})).toBeVisible();
 });
+
+test('resource type combines with purpose and search in tools',async ({page})=>{
+ await page.goto('/#ferramentas');
+ const filters=page.locator('[data-filter="tresource"]');
+ await filters.locator('summary').click();
+ await filters.getByLabel('Documentação',{exact:true}).check();
+ await expect(page.locator('#tlist .toolcard')).toHaveCount(1);
+ await expect(page.locator('#tlist .toolcard')).toContainText('Data Analysis Expressions (DAX) Reference');
+ await filters.locator('summary').click();
+ const purpose=page.locator('[data-filter="tkind"]');
+ await purpose.locator('summary').click();
+ await purpose.getByLabel('Limpeza e análise de dados').check();
+ await expect(page.locator('#tlist .toolcard')).toHaveCount(1);
+ await page.getByRole('textbox',{name:'Buscar recurso'}).fill('qgis');
+ await expect(page.locator('#tlist .toolcard')).toHaveCount(0);
+});

@@ -100,7 +100,7 @@ function updateExcerpt(value){
  return sentences[0]||text;
 }
 function dailyUpdatePanel(){
- const types=[["nova-oportunidade","Oportunidades"],["dados","Dados & Bases"],["ferramentas","Ferramentas"]];
+ const types=[["nova-oportunidade","Oportunidades"],["dados","Dados & Bases"],["ferramentas","Ferramentas e referências"]];
  const entries=(D.changelog||[]).filter(x=>types.some(([type])=>type===x.type)).sort((a,b)=>b.date.localeCompare(a.date));
  const latest=entries[0]?.date,updates=entries.filter(x=>x.date===latest);
  if(!latest||!updates.length)return"";
@@ -204,6 +204,7 @@ function changes(embedded=false){let checks=D.opportunities.flatMap(o=>(o.verifi
 function submissionArchive(){let rows=allSubmissions();return rows.length?'<div class="submissionhistory">'+rows.map(x=>{let d=submissionData(x),s=story(d.storyId),result=d.resultDate?' · resultado em '+fmt(d.resultDate):'';return'<div class="submissionrow '+x.state+'"><div><div class="eyebrow submissionstate">'+labelState("submission",x.state)+'</div><b><a href="#pauta/'+d.storyId+'">'+escHTML(s?.title||"Pauta não localizada")+'</a></b><div class="meta">'+escHTML(d.destination||"Destino não informado")+' · enviada em '+fmt(d.date)+result+'</div></div><div class="submissionactions">'+(x.state==="submetida"?'<button class="btn" onclick="resolveSubmission(\''+x.record_id+'\',\'aceita\')">Aceita</button><button class="btn" onclick="resolveSubmission(\''+x.record_id+'\',\'rejeitada\')">Rejeitada</button>':'')+'</div></div>'}).join("")+'</div>':'<p class="meta">Nenhuma submissão registrada.</p>'}
 function archive(){let tab=route().split("/")[1]||"factual",ready=personalReady(),tests={factual:o=>deadlineRules.isClosed(o),sem_interesse:o=>editorialState("opportunity",o.id)?.state==="sem_interesse",concluidas:o=>editorialState("opportunity",o.id)?.state==="concluido"},personalTab=["sem_interesse","concluidas","submissoes"].includes(tab),unavailable='<div class="warning personalunavailable"><b>Seu histórico pessoal ainda não está sincronizado neste navegador.</b> Entre em “Minhas decisões” para consultar ou alterar estes registros.</div>',intro=tab==="sem_interesse"?'<div class="warning"><b>“Não agora” é temporário.</b> Use esta área como estacionamento editorial: a oportunidade sai das filas operacionais, mas permanece recuperável e pode voltar para “Vou fazer” ou “Em andamento” a qualquer momento.</div>':tab==="submissoes"?'<div class="warning"><b>Memória das submissões.</b> Cada envio mantém destino, data e resultado; uma rejeição não arquiva automaticamente a pauta.</div>':"",body;if(personalTab&&!ready)body=unavailable;else if(tab==="submissoes")body=submissionArchive();else{let a=D.opportunities.filter(tests[tab]||tests.factual);body='<div class="list">'+(a.map(orow).join("")||'<p class="meta">Nenhum registro nesta categoria.</p>')+'</div>'}return head("Memória","Arquivo","Histórico factual e editorial sem poluir suas filas de trabalho.")+'<div class="viewtoggle"><a class="btn '+(tab==="factual"?"primary":"")+'" href="#arquivo">Encerradas / descartadas</a><a class="btn '+(tab==="sem_interesse"?"primary":"")+'" href="#arquivo/sem_interesse">Não agora</a><a class="btn '+(tab==="concluidas"?"primary":"")+'" href="#arquivo/concluidas">Concluídas</a><a class="btn '+(tab==="submissoes"?"primary":"")+'" href="#arquivo/submissoes">Submissões</a></div>'+intro+body}
 function discoveryLine(item){return item.discoveredVia?.length?'<div class="meta">Referência de origem: '+item.discoveredVia.join(", ")+(item.discoveryUrl?' · <a target="_blank" rel="noopener" href="'+item.discoveryUrl+'">Consultar referência ↗</a>':"")+'</div>':""}
+const toolTypes=window.RADAR_TOOL_TYPES;
 function toolSources(t){return Array.isArray(t.discoveredVia)?[...new Set(t.discoveredVia.filter(Boolean))]:[]}
 const TOOL_CATEGORY_RULES=[
  ["Busca e investigação",/busca|pesquisa|investiga|osint|inteligencia|reconhecimento|empresas|societaria|identificadores|redes e cruzamento/],
@@ -218,7 +219,7 @@ const TOOL_CATEGORY_RULES=[
  ["Programação e desenvolvimento",/biblioteca|framework|linguagem de programacao|developerapplication|plugin|javascript|python|pacote r|codigo/],
  ["Guias e referências",/guia|cartilha|catalogo|diretorio|referencia|formacao|metodolog|toolkit/]
 ];
-function toolCategories(t){let text=normText([t.kind,t.name,t.desc].join(" ")),matches=TOOL_CATEGORY_RULES.filter(([,rx])=>rx.test(text)).map(([label])=>label);return matches.length?matches:["Outros recursos"]}
+function toolCategories(t){let text=normText([t.kind,t.name].join(" ")),matches=TOOL_CATEGORY_RULES.filter(([,rx])=>rx.test(text)).map(([label])=>label);return matches.length?matches:["Outros recursos"]}
 function publicLinkCheck(category,record,url){
  const state=window.RADAR_LINK_STATUS;
  const row=state?.links?.[category]?.[record.id];
@@ -235,9 +236,55 @@ function publicLinkBadge(check){
 function toolLinkCheck(tool){
  return publicLinkCheck("tools",tool,tool.url)||(tool.linkCheckedAt?{date:tool.linkCheckedAt,status:tool.linkCheckStatus}:null);
 }
-function toolCards(items){return'<div class="toolgrid">'+items.map(t=>{let sources=toolSources(t),checked=publicLinkBadge(toolLinkCheck(t))||(t.lastChecked?'<span class="meta">Conteúdo conferido em '+fmt(t.lastChecked)+'</span>':'<span class="meta">Data de verificação não registrada</span>');return'<article class="toolcard" id="tool-'+escHTML(t.id)+'"><div class="toolcardtop"><span class="purpose">'+escHTML(t.kind)+'</span>'+(sources.length?'<span class="meta">Fonte: '+escHTML(sources.join(", "))+'</span>':'')+'</div><h3>'+escHTML(t.name)+'</h3><p>'+escHTML(t.desc)+'</p><div class="toolcardfoot">'+checked+'<a class="btn" target="_blank" rel="noopener" href="'+t.url+'">Abrir recurso ↗</a></div></article>'}).join("")+'</div>'}
-function toolsPage(){let kinds=[...new Set(D.tools.flatMap(toolCategories))].sort();return head("Recursos de produção","Ferramentas","Encontre recursos para coleta, verificação, análise, programação e visualização. Filtre por finalidade e busque pelo nome ou pelo que precisa fazer.")+'<div class="metrics"><div class="metric"><b>'+D.tools.length+'</b><span>recursos catalogados</span></div><div class="metric"><b>'+kinds.length+'</b><span>categorias de uso</span></div></div><div class="filterhelp">Selecione várias categorias. Categorias diferentes somam critérios; a busca também procura no nome, na descrição e no tipo de recurso.</div><div class="toolbar tooltoolbar multibar"><input id="tq" placeholder="Buscar ferramenta, função ou formato">'+multiChoice("tkind","Categorias",kinds)+'<select id="tsort" aria-label="Ordenar ferramentas"><option value="name">Ordenar por nome</option><option value="recent">Ordenar por consulta do link</option></select><button class="btn clearfilters" type="button">Limpar filtros</button></div><div id="tcount" class="meta dataresultcount"></div><div id="tlist">'+toolCards(D.tools)+'</div>'}
-function toolsFilters(){let q=document.querySelector("#tq"),sort=document.querySelector("#tsort"),list=document.querySelector("#tlist"),count=document.querySelector("#tcount");if(!q)return;function go(){let needle=normText(q.value),kinds=selectedValues("tkind"),items=D.tools.filter(t=>normText([t.name,t.kind,t.desc,...toolCategories(t)].join(" ")).includes(needle)&&matchesAny(kinds,toolCategories(t)));items.sort(sort.value==="recent"?(a,b)=>(toolLinkCheck(b)?.date||b.lastChecked||"").localeCompare(toolLinkCheck(a)?.date||a.lastChecked||"")||a.name.localeCompare(b.name,"pt-BR"):(a,b)=>a.name.localeCompare(b.name,"pt-BR"));list.innerHTML=items.length?toolCards(items):'<div class="warning">Nenhuma ferramenta corresponde à combinação selecionada.</div>';count.textContent=items.length+' de '+D.tools.length+' recursos';updateMultiLabels()}document.querySelectorAll('.tooltoolbar input, .tooltoolbar select').forEach(x=>x.addEventListener("input",go));document.querySelector('.tooltoolbar .clearfilters')?.addEventListener("click",()=>{q.value="";document.querySelectorAll('.tooltoolbar input[type="checkbox"]').forEach(x=>x.checked=false);sort.value="name";go()});go()}
+function toolCards(items){
+ return '<div class="toolgrid">'+items.map(tool=>{
+  const sources=toolSources(tool);
+  const label=toolTypes.labels[toolTypes.resourceType(tool)];
+  const checked=publicLinkBadge(toolLinkCheck(tool))||(tool.lastChecked
+   ?'<span class="meta">Conteúdo conferido em '+fmt(tool.lastChecked)+'</span>'
+   :'<span class="meta">Data de verificação não registrada</span>');
+  const docs=/^https:\/\//i.test(tool.docs||"")?'<a class="btn" target="_blank" rel="noopener" href="'+escHTML(tool.docs)+'">Documentação ↗</a>':'';
+  return '<article class="toolcard" id="tool-'+escHTML(tool.id)+'"><div class="toolcardtop"><span class="purpose">'+escHTML(label)+'</span>'+
+   (sources.length?'<span class="meta">Fonte: '+escHTML(sources.join(", "))+'</span>':'')+'</div><h3>'+escHTML(tool.name)+
+   '</h3><div class="meta">'+escHTML(tool.kind)+'</div><p>'+escHTML(tool.desc)+'</p><div class="toolcardfoot">'+checked+docs+
+   '<a class="btn" target="_blank" rel="noopener" href="'+escHTML(tool.url)+'">Abrir recurso ↗</a></div></article>';
+ }).join("")+'</div>';
+}
+function toolsPage(){
+ const kinds=[...new Set(D.tools.flatMap(toolCategories))].sort();
+ const types=Object.entries(toolTypes.labels).map(([value,label])=>({value,label}));
+ const software=D.tools.filter(toolTypes.isSoftware).length;
+ return head("Recursos de produção","Ferramentas","Combine tipo de recurso, finalidade e busca para localizar software, guias e referências.")+
+  '<div class="metrics"><div class="metric"><b>'+software+'</b><span>softwares, bibliotecas e serviços</span></div>'+
+  '<div class="metric"><b>'+(D.tools.length-software)+'</b><span>guias e referências</span></div></div>'+
+  '<div class="toolbar tooltoolbar multibar"><input id="tq" aria-label="Buscar recurso" placeholder="Buscar recurso, função ou formato">'+
+  multiChoice("tresource","Tipos de recurso",types)+multiChoice("tkind","Categorias",kinds)+
+  '<select id="tsort" aria-label="Ordenar ferramentas"><option value="name">Ordenar por nome</option>'+
+  '<option value="recent">Ordenar por consulta do link</option></select><button class="btn clearfilters" type="button">Limpar filtros</button></div>'+
+  '<div id="tcount" class="meta dataresultcount" aria-live="polite"></div><div id="tlist">'+toolCards(D.tools)+'</div>';
+}
+function toolsFilters(){
+ const q=document.querySelector("#tq"),sort=document.querySelector("#tsort"),list=document.querySelector("#tlist"),count=document.querySelector("#tcount");
+ if(!q)return;
+ function go(){
+  const needle=normText(q.value),kinds=selectedValues("tkind"),types=selectedValues("tresource");
+  const byName=(a,b)=>a.name.localeCompare(b.name,"pt-BR");
+  const items=D.tools.filter(t=>matchesAny(types,[toolTypes.resourceType(t)])&&matchesAny(kinds,toolCategories(t))&&
+   normText([t.name,t.kind,t.desc,...toolCategories(t)].join(" ")).includes(needle));
+  items.sort(sort.value==="recent"?(a,b)=>(toolLinkCheck(b)?.date||b.lastChecked||"").localeCompare(toolLinkCheck(a)?.date||a.lastChecked||"")||byName(a,b):byName);
+  list.innerHTML=items.length?toolCards(items):'<div class="warning">Nenhum recurso corresponde à combinação selecionada.</div>';
+  count.textContent=items.length+' de '+D.tools.length+' recursos';
+  updateMultiLabels();
+ }
+ document.querySelectorAll('.tooltoolbar input, .tooltoolbar select').forEach(x=>x.addEventListener("input",go));
+ document.querySelector('.tooltoolbar .clearfilters')?.addEventListener("click",()=>{
+  q.value="";
+  document.querySelectorAll('.tooltoolbar input[type="checkbox"]').forEach(x=>x.checked=false);
+  sort.value="name";
+  go();
+ });
+ go();
+}
 function sourceStats(name){let items=[...D.opportunities,...D.datasets,...D.tools].filter(x=>(x.discoveredVia||[]).includes(name));let last=items.map(x=>x.verified||x.lastChecked).filter(Boolean).sort().reverse()[0];return{hits:items.length,last}}
 function sourceRole(s){return s.role||(/newsletter|curadoria|gmail/i.test(s.type+" "+s.name)?"curadoria":/pitch|veículo|editorial/i.test(s.type)?"veículo": "monitoramento")}
 
