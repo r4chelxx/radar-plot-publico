@@ -101,3 +101,15 @@ test('recognizes a course storefront and a documentation homepage without blocki
  assert.equal(hasGenericToolIdentity({name:'Apify Documentation',url:'https://docs.apify.com/'}),true);
  assert.equal(hasGenericToolIdentity({name:'Apify',url:'https://apify.com/'}),false);
 });
+
+test('an investigative newsroom homepage cannot borrow product evidence from its reporting',()=>{
+ const outlet={name:'Lighthouse Reports',url:'https://www.lighthousereports.com/',
+  desc:'We work with leading media to deliver deeply reported, public interest journalism.'};
+ assert.equal(isEditorialPage(outlet,{evidence:'Our investigations use data analysis and an open source library.'}),true);
+ assert.equal(isEditorialPage({
+  name:'Data Explorer',url:'https://tool.example.org/',desc:'A platform lets newsrooms query and export public data.'
+ }),false);
+ assert.equal(isEditorialPage({
+  name:'Independent news publisher data library',url:'https://example.org/products/library',desc:'We are an investigative nonprofit newsroom. This is a Python library.'
+ }),false);
+});
