@@ -567,7 +567,7 @@ window.RADAR_PARTS.opportunities=[
     "deadline": "2026-12-21",
     "deadlineStatus": "Prazo regular: 21 de dezembro de 2026, às 23h59 PT; prazo tardio: 4 de janeiro de 2027, com taxa adicional.",
     "eligibility": "parcial",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://www.sej.org/25th-annual-sej-awards-rules",
     "apply": "https://www.sej.org/25th-annual-sej-awards-how-enter-sejs-rachel-carson-environment-book-contest"
   },

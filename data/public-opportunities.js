@@ -621,7 +621,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Livro de não ficção sobre tema ambiental, com primeira publicação e copyright em 2025 ou 2026 e disponibilidade pública. Aceita versão digital ou PDF de prova para livro ainda não lançado; confira as demais regras e taxas da categoria.",
     "deadline": "2026-12-21",
     "deadlineStatus": "Prazo regular: 21 de dezembro de 2026, às 23h59 PT; prazo tardio: 4 de janeiro de 2027, com taxa adicional.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://www.sej.org/25th-annual-sej-awards-rules",
     "apply": "https://www.sej.org/25th-annual-sej-awards-how-enter-sejs-rachel-carson-environment-book-contest"
   },
