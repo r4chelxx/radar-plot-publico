@@ -13,7 +13,7 @@ window.RADAR_PARTS.opportunities=[
     "scope": "Equipes lideradas por jornalistas ou profissionais de mídia. A chamada exige colaboração entre pelo menos dois jornalistas ou organizações sediados em dois países europeus elegíveis no Creative Europe. Profissionais técnicos podem compor a equipe.",
     "deadline": "2026-12-31",
     "deadlineStatus": "Prazo oficial de 31/12/2026, às 23h59 conforme a chamada. O edital usa a sigla CEST para dezembro. Confira o fuso no formulário.",
-    "status": "aberta",
+    "status": "encerrada",
     "eligibility": "restrita",
     "fit": 7,
     "value": "Até três bolsas de € 5 mil cada",
