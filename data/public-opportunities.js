@@ -33,7 +33,7 @@ window.RADAR_PARTS.opportunities=[
     "deadline": "2027-01-01",
     "deadlineAt": "2027-01-01T23:59:00+02:00",
     "deadlineStatus": "Prazo oficial até 23h59 de 01/01/2027 no horário de Kyiv.",
-    "status": "aberta",
+    "status": "encerrada",
     "rules": "https://houseofeurope.org.ua/en/opportunity/970",
     "apply": "https://houseofeurope.org.ua/en/opportunity/970",
     "value": "€ 600 mensais para jornalistas por três meses ou € 900 mensais para redações por cinco meses",
